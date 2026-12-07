@@ -184,7 +184,7 @@ function rules() {
 
 export default function plus() {
   const sync = Store.Sync;
-  const syncTxt = { local: "Sur cet appareil", loading: "Synchronisation…", ok: "Synchronisé avec ton compte Claude", saving: "Enregistrement…", offline: "Hors ligne", error: "Enregistrement impossible" }[sync.status] || sync.status;
+  const syncTxt = { local: "Sur cet appareil", loading: "Synchronisation…", ok: sync.kind === "pseudo" ? "Synchronisé avec ton compte" : "Synchronisé avec ton compte Claude", saving: "Enregistrement…", offline: "Hors ligne", error: "Enregistrement impossible" }[sync.status] || sync.status;
   const ex = examDates();
   const nDates = ex.filter((e) => e.date && !e.provisoire).length;
   const pace = Number(S.pref("nouvelles", 0));
@@ -193,9 +193,10 @@ export default function plus() {
     compte: section("compte", "Compte, synchronisation et sauvegarde", "sync",
       h("p", null, h("span", { class: "sync-dot s-" + sync.status }), syncTxt),
       sync.message ? h("p", { class: "muted small" }, sync.message) : null,
+      Store.session() ? h("div", { class: "btns" }, h("span", { class: "badge soft" }, "Connecté : " + Store.session().pseudo), confirmBtn("Se déconnecter", "Confirmer la déconnexion", () => Store.logout(), "btn sm ghost")) : null,
       sync.status === "error" || sync.status === "offline" ? h("div", { class: "btns" }, h("button", { type: "button", class: "btn sm", on: { click: Store.retry } }, icon("sync", 15), "Réessayer")) : null,
       h("ul", { class: "tips" },
-        h("li", null, h("b", null, "Sur tous tes appareils. "), "Ouvre le même lien Verdict, connecté au même compte Claude (navigateur ou appli Claude, sur ton téléphone comme sur ton ordinateur). Tes coches, ta pile et tes notes suivent. Pour changer d'appareil sans compte : « Copier en texte » puis « Restaurer ce texte », juste en dessous."),
+        h("li", null, h("b", null, "Sur tous tes appareils. "), "Ouvre Verdict et connecte-toi avec le même pseudo et le même mot de passe, sur ton téléphone comme sur ton ordinateur. Tes coches, ta pile et tes notes suivent. Pour changer d'appareil sans compte : « Copier en texte » puis « Restaurer ce texte », juste en dessous."),
         h("li", null, h("b", null, "Chacun sa progression. "), "Si tu partages le lien, chaque personne qui l'ouvre avec son propre compte Claude a ses propres données : vos coches, cartes et notes ne se mélangent pas."),
         h("li", null, h("b", null, "Hors réseau. "), "Les changements attendent sur l'appareil et partent dès que la connexion revient.")),
 

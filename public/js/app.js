@@ -1,4 +1,5 @@
 // Verdict · démarrage : données de l'appareil, contenu, compte, navigation (barre latérale ou barre du bas).
+import { needsGate, gate } from "./views/auth.js";
 import * as Store from "./store.js";
 import { loadBase } from "./content.js";
 import * as S from "./state.js";
@@ -144,6 +145,7 @@ function daily() {
 }
 
 async function boot() {
+  if (needsGate()) await gate();
   const main = document.getElementById("main");
   Store.loadLocal();
   try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) { /* stockage durable refusé */ }

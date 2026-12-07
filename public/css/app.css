@@ -1034,3 +1034,14 @@ body.no-scroll .toast { z-index: 76; bottom: calc(96px + env(safe-area-inset-bot
 .tn-h { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 0 0 6px; }
 .tn-y { font-weight: 700; font-variant-numeric: tabular-nums; }
 .tn-q { margin: 6px 0 0; font-size: 0.92rem; } .tn-q summary { cursor: pointer; color: var(--ink2); } .tn-q li { margin: 4px 0; }
+
+.auth { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 20px; background: radial-gradient(120% 140% at 0% 0%, #13604a 0%, #0f3d2e 60%); overflow: auto; }
+.auth-card { width: min(420px, 100%); background: var(--card, #fff); color: var(--ink); border-radius: 20px; padding: 26px 22px; box-shadow: 0 30px 60px rgba(0,0,0,.3); display: grid; gap: 12px; }
+.auth-card h1 { font: 700 1.6rem/1.1 var(--fd, serif); margin: 4px 0 0; }
+.auth-card form { display: grid; gap: 10px; }
+.auth-card input { width: 100%; font-size: 16px; padding: 12px 14px; border: 1px solid var(--line, #cfdcd5); border-radius: 12px; background: transparent; color: inherit; }
+.auth-brand { display: flex; align-items: center; gap: 10px; } .auth-brand img { width: 40px; height: 40px; border-radius: 11px; } .auth-brand b { font: 700 1.3rem var(--fd, serif); }
+.auth-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; background: var(--line2, #e7efeb); padding: 4px; border-radius: 12px; }
+.auth-tab { border: 0; background: transparent; padding: 10px; border-radius: 9px; font-weight: 700; color: inherit; cursor: pointer; min-height: 44px; }
+.auth-tab.on { background: var(--card, #fff); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.auth-err { color: var(--danger); font-weight: 600; margin: 0; min-height: 0; } .auth-err:empty { display: none; }

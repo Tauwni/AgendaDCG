@@ -2,6 +2,9 @@
   publish = "public"
   command = ""
 
+[functions]
+  node_bundler = "esbuild"
+
 [[headers]]
   for = "/*"
   [headers.values]

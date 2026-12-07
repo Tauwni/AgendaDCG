@@ -158,12 +158,13 @@ function onRemote(changes, meta) {
 
 /** Branche le stockage du compte Claude (capacités db et user de l'artefact). */
 export async function connect() {
-  const d = await artifactDriver();
+  const d = (await artifactDriver()) || (await netlifyDriver());
   if (!d) { setStatus("local", "Données gardées sur cet appareil."); return false; }
   if (accountId && accountId !== d.id) { remote = {}; outbox = {}; inflight = {}; replaceIds = {}; docs = {}; rev++; persistNow(); notify(); }
   accountId = d.id;
   driver = d;
-  Sync.kind = "compte";
+  Sync.kind = d.pseudo ? "pseudo" : "compte";
+  Sync.pseudo = d.pseudo || null;
   setStatus("loading", "Synchronisation avec ton compte…");
   loadT = setTimeout(() => { if (!Sync.loaded) setStatus("offline", "Compte injoignable pour l'instant : tes données restent sur cet appareil."); }, 10000);
   let subN = 0;
@@ -295,4 +296,57 @@ export async function receiveTransfer(input) {
   for (const id of ids()) if (!(id in t.docs)) replace(id, {});
   for (const id in t.docs) if (isObj(t.docs[id])) replace(id, t.docs[id]);
   return t;
+}
+
+/* ---------- Compte Verdict (pseudo + mot de passe), hors claude.ai ---------- */
+const SESSION_LS = "verdict-session-v1";
+export function session() { try { return JSON.parse(localStorage.getItem(SESSION_LS) || "null"); } catch (e) { return null; } }
+export const hasClaude = () => !!(window.claude && typeof window.claude.use === "function");
+async function api(path, opt = {}, token) {
+  let r;
+  try { r = await fetch("/api/" + path, { ...opt, headers: { "content-type": "application/json", ...(token ? { authorization: "Bearer " + token } : {}) } }); }
+  catch (e) { throw Object.assign(new Error("Pas de réseau : réessaie."), { code: "unavailable" }); }
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw Object.assign(new Error(j.error || "Serveur indisponible, réessaie."), { code: r.status === 401 ? "revoked" : "unavailable", status: r.status });
+  return j;
+}
+/** Crée un compte (signup) ou s'y connecte (login). La progression de cet appareil part sur un compte neuf ; une connexion repart du compte. */
+export async function auth(kind, pseudo, password) {
+  const j = await api(kind, { method: "POST", body: JSON.stringify({ pseudo, password }) });
+  if (kind === "login") { remote = {}; outbox = {}; inflight = {}; replaceIds = {}; docs = {}; accountId = null; persistNow(); }
+  try { localStorage.setItem(SESSION_LS, JSON.stringify({ token: j.token, pseudo: j.pseudo })); } catch (e) { /* stockage bloqué */ }
+  return j;
+}
+export function logout() {
+  try { localStorage.removeItem(SESSION_LS); localStorage.removeItem(LS); } catch (e) { /* stockage bloqué */ }
+  location.reload();
+}
+async function netlifyDriver() {
+  const s = session();
+  if (!s || !s.token) return null;
+  const last = {};
+  let timer = null, onVis = null;
+  return {
+    id: "pseudo:" + String(s.pseudo || "").toLowerCase(),
+    pseudo: s.pseudo,
+    subscribe(onChanges, onErr) {
+      clearInterval(timer); if (onVis) document.removeEventListener("visibilitychange", onVis);
+      const pull = async () => {
+        try {
+          const j = await api("data", {}, s.token), ch = [];
+          for (const id of Object.keys(j.docs || {})) { const str = JSON.stringify(j.docs[id]); if (last[id] !== str) { last[id] = str; ch.push({ type: "modified", id, data: j.docs[id] }); } }
+          onChanges(ch, { fromCache: false });
+        } catch (e) { clearInterval(timer); if (e.code === "revoked") { try { localStorage.removeItem(SESSION_LS); } catch (x) { /* */ } } onErr(e); }
+      };
+      onVis = () => { if (document.visibilityState === "visible") pull(); };
+      document.addEventListener("visibilitychange", onVis);
+      timer = setInterval(pull, 30000);
+      pull();
+      return () => clearInterval(timer);
+    },
+    async write(docId, p, full, whole) {
+      await api("data/" + encodeURIComponent(docId), { method: "PUT", body: JSON.stringify({ data: whole ? full || {} : p, whole: !!whole }) }, s.token);
+      if (!whole) { remote[docId] = deepMerge(clone(remote[docId]) || {}, clone(p)); last[docId] = null; }
+    },
+  };
 }
