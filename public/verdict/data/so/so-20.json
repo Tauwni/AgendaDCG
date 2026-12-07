@@ -1,0 +1,1004 @@
+{
+ "id": "so-20",
+ "matiere": "so",
+ "num": "20",
+ "titre": "Le GIE",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 20 : le groupement d'intérêt économique (partie théorique avec l'application corrigée Stellios optique et ADG ; partie pratique : Gromarché, Galvanoplast, arrêt GIE C9)"
+ },
+ "inventaire": {
+  "definitions": [
+   "GIE, objet auxiliaire [b1]"
+  ],
+  "regles": [
+   "Fond [b2,b3,b4]",
+   "Forme [b5]",
+   "Administrateurs [b6,b7]",
+   "Assemblée [b8]",
+   "Responsabilité [b9]",
+   "Admission, exclusion, retrait [b10,b11]",
+   "Réserves [b12]",
+   "Contrôle [b13,b14,b15]",
+   "Dissolution [b16]"
+  ],
+  "exemples": [
+   "Stellios [b17]",
+   "ADG [b18]",
+   "Gromarché [b19]",
+   "Galvanoplast [b20]",
+   "C9 [b21]"
+  ],
+  "pieges": [
+   "Solidarité [b22]",
+   "Capacité [b23]",
+   "Formalités [b24]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": []
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "Présentation",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "Groupement d'intérêt économique (GIE)",
+      "texte": "Groupement constitué pour permettre à ses membres de mettre en œuvre tous moyens propres (financiers, de production…) à faciliter ou développer leur activité économique, à en améliorer ou accroître les résultats. Membres : personnes physiques ou morales, de droit privé ou public, exerçant une activité économique. Objet dans le prolongement de l'activité des membres : caractère auxiliaire.",
+      "source": "intro",
+      "tombe": [
+       "so-2025-d3-q3-1"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "I. Constitution",
+    "blocs": [
+     {
+      "id": "b2",
+      "type": "regle",
+      "titre": "Conditions générales de fond",
+      "texte": "Conditions communes : consentement réel et non vicié, capacité de contracter, contenu licite et certain. Particularités : objet civil ou commercial, qui donne au GIE un caractère civil ou commercial ; capacité civile des membres, quel que soit l'objet.",
+      "source": "I.A.1"
+     },
+     {
+      "id": "b3",
+      "type": "regle",
+      "titre": "Membres et capital",
+      "texte": "2 membres au moins, pas de maximum. GIE sans capital possible : financement par droit d'entrée ou cotisations selon le contrat constitutif. Avec capital : titres non négociables (parts sociales) ; le contrat fixe composition, libération et droits des membres ; capital variable possible.",
+      "source": "I.A.2.a",
+      "tombe": [
+       "so-2025-d3-q3-1"
+      ]
+     },
+     {
+      "id": "b4",
+      "type": "regle",
+      "titre": "Durée et dénomination",
+      "texte": "Durée forcément déterminée, librement choisie, prorogeable par les membres ; elle figure sur tous les actes et documents du GIE.",
+      "source": "I.A.2.b"
+     },
+     {
+      "id": "b5",
+      "type": "regle",
+      "titre": "Conditions de forme",
+      "texte": "Contrat constitutif écrit, sous signature privée ou notarié (ex. : apport d'un immeuble), avec les mentions obligatoires et l'identification des membres ; le plus souvent complété par un règlement intérieur. Formalités de publicité habituelles, sauf l'avis de constitution dans un JAL.",
+      "source": "I.B"
+     }
+    ]
+   },
+   {
+    "titre": "II.A. Les administrateurs",
+    "blocs": [
+     {
+      "id": "b6",
+      "type": "regle",
+      "titre": "Statut et nomination",
+      "texte": "Gestion par une ou plusieurs personnes physiques ou morales (avec représentant permanent), les administrateurs. Les premiers sont nommés par le contrat constitutif, puis par l'assemblée des membres. Cumul avec un contrat de travail aux conditions habituelles : emploi effectif, fonctions et rémunérations distinctes, lien de subordination.",
+      "source": "II.A.1"
+     },
+     {
+      "id": "b7",
+      "type": "regle",
+      "titre": "Pouvoirs et responsabilité",
+      "texte": "Pouvoirs fixés par le contrat constitutif (à défaut, par l'assemblée). Envers les tiers : pouvoirs les plus étendus pour agir au nom du GIE dans la limite de l'objet ; clauses limitatives inopposables aux tiers (de bonne foi, corrigé ADG). Responsabilité civile individuelle, ou solidaire en cas de co-administration (lois et règlements, fautes de gestion, violation du contrat) ; responsabilité pénale ; manquements = cause de révocation selon le contrat constitutif. Nomination et cessation publiées.",
+      "source": "II.A.2 et corrigé ADG"
+     }
+    ]
+   },
+   {
+    "titre": "II.B. Les membres",
+    "blocs": [
+     {
+      "id": "b8",
+      "type": "tableau",
+      "titre": "Assemblée des membres : règles supplétives",
+      "texte": "Compétence : décisions collectives (approbation des comptes, nomination et révocation des administrateurs…), en assemblée ordinaire ou extraordinaire.",
+      "colonnes": [
+       "Le contrat constitutif fixe",
+       "À défaut"
+      ],
+      "lignes": [
+       [
+        "Conditions de convocation",
+        "Demande par 1/4 des membres"
+       ],
+       [
+        "Nombre de voix de chaque membre",
+        "Un membre = une voix"
+       ],
+       [
+        "Majorité des décisions",
+        "Unanimité"
+       ]
+      ],
+      "source": "II.B.1 et corrigé ADG"
+     },
+     {
+      "id": "b9",
+      "type": "conditions",
+      "titre": "Responsabilité des membres",
+      "items": [
+       "Solidaire et indéfinie pour les dettes du groupement",
+       "Condition préalable : mise en demeure du GIE de payer, par acte extrajudiciaire",
+       "Mise en demeure restée vaine",
+       "Exception : le contrat peut permettre d'écarter la solidarité envers un créancier qui l'accepte ; chacun est alors tenu selon sa part dans le capital"
+      ],
+      "source": "II.B.2 et corrigé ADG"
+     },
+     {
+      "id": "b10",
+      "type": "regle",
+      "titre": "Admission et exclusion",
+      "texte": "Admission selon le contrat constitutif, à défaut agrément à l'unanimité ; les nouveaux membres ne répondent des dettes antérieures que si le contrat le prévoit. Exclusion pour les motifs énumérés par le contrat.",
+      "source": "II.B.3.a"
+     },
+     {
+      "id": "b11",
+      "type": "regle",
+      "titre": "Retrait",
+      "texte": "Aux conditions du contrat constitutif et seulement après exécution de tous ses engagements ; le membre répond des dettes jusqu'à l'inscription modificative de son retrait au RCS. Contrat muet : retrait sans délai (Cass. com. 20 mars 2012, art. L. 251-9 al. 2 C. com., disposition impérative).",
+      "article": "C. com., art. L. 251-9",
+      "source": "II.B.3.b et application corrigée partie 1"
+     },
+     {
+      "id": "b12",
+      "type": "regle",
+      "titre": "Résultats et réserves (application 3)",
+      "texte": "Le GIE n'a pas pour but de réaliser des bénéfices pour lui-même (art. L. 251-1 C. com.), mais tout ou partie des résultats peut être mis en réserve pour réaliser son objet ; à défaut de clause ou de décision d'assemblée, le membre qui se retire ou est exclu ne peut obtenir le remboursement de sa part dans les réserves régulièrement constituées.",
+      "article": "C. com., art. L. 251-1",
+      "source": "pratique, application 3",
+      "tombe": [
+       "so-2025-d3-q3-2"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "II.C. Le contrôle",
+    "blocs": [
+     {
+      "id": "b13",
+      "type": "regle",
+      "titre": "Contrôleur de gestion",
+      "texte": "Obligatoire, forcément personne physique, membre ou tiers (sauf clause). Le contrat fixe sa mission, sa nomination et la fin de ses fonctions. Il contrôle seul les comptes sans CAC, ou avec le CAC quand celui-ci est obligatoire.",
+      "source": "II.C.1 et corrigé ADG"
+     },
+     {
+      "id": "b14",
+      "type": "regle",
+      "titre": "Commissaire aux comptes",
+      "texte": "Obligatoire si le GIE émet des obligations ou a un effectif de 100 salariés à la clôture d'un exercice.",
+      "source": "II.C.2"
+     },
+     {
+      "id": "b15",
+      "type": "regle",
+      "titre": "Conventions réglementées",
+      "texte": "Le GIE, qui exerce une activité économique (objet civil ou commercial), y est soumis : conventions, directes ou par personne interposée, entre le GIE et un administrateur ; entre le GIE et une société dont un associé indéfiniment responsable, gérant, administrateur, DG, DGD, membre du directoire ou du conseil de surveillance, ou actionnaire de plus de 10 % des droits de vote est aussi administrateur du GIE.",
+      "source": "II.C.3"
+     }
+    ]
+   },
+   {
+    "titre": "III. Dissolution et liquidation",
+    "blocs": [
+     {
+      "id": "b16",
+      "type": "liste",
+      "titre": "Causes spécifiques de dissolution (en plus des causes communes)",
+      "texte": "La dissolution est publiée et entraîne la liquidation. Boni réparti selon le contrat, à défaut en parts égales (« parts viriles »).",
+      "items": [
+       "Décès d'un membre personne physique ou dissolution d'un membre personne morale (sauf clause)",
+       "Incapacité, faillite personnelle, interdiction de gérer, diriger ou administrer une entreprise commerciale d'un membre (sauf clause)",
+       "Nombre minimal de membres plus atteint",
+       "Transformation en une autre forme sociale : dissolution obligatoire, sauf transformation en SNC"
+      ],
+      "source": "III"
+     }
+    ]
+   },
+   {
+    "titre": "Applications",
+    "blocs": [
+     {
+      "id": "b17",
+      "type": "exemple",
+      "titre": "Application corrigée, partie 1 · Stellios optique",
+      "texte": "Cass. com. 20 mars 2012 : la SARL Stellios optique, membre du GIE Amiens Sud (commerçants d'un centre commercial, quote-part des frais d'animation), s'était engagée dans son bail avec Auchan à adhérer à l'organisme des exploitants ; membre plus de 16 ans, elle se retire par lettre du 30 juin 2007. Le GIE réclame les frais postérieurs. Rejet : l'art. L. 251-9 al. 2 est impératif ; les statuts ne réglementant pas le retrait, elle a pu se retirer sans délai.",
+      "source": "application corrigée partie 1"
+     },
+     {
+      "id": "b18",
+      "type": "exemple",
+      "titre": "Application corrigée, partie 2 · GIE ADG",
+      "texte": "GIE ADG (SA Alpha, Delta et Gama, construction automobile, recherche commune ; au plus 40 salariés, pas d'obligations ; M. Armand, 20 % des droits de vote de Delta, dirigeant). a) Achat de plus de 30 000 € sans l'accord exigé par les statuts, mais dans l'objet : GIE engagé ; M. Armand responsable envers le GIE et révocable. b) Renonciation du créancier à la solidarité : valable, les membres paient selon leur part du capital. c) Location d'un local par Delta au GIE : convention réglementée (actionnaire de plus de 10 % de Delta administrateur du GIE). d) Pas de CAC (moins de 100 salariés, pas d'obligations) ; contrôleur de gestion seul obligatoire. e) Contrat muet : une voix par membre, unanimité.",
+      "source": "application corrigée partie 2"
+     },
+     {
+      "id": "b19",
+      "type": "exemple",
+      "titre": "Application 1 · Gromarché (sans corrigé)",
+      "texte": "GIE Gromarché (une dizaine de primeurs, commandes mutualisées) : objet auxiliaire valable ; GIE sans capital possible ; responsabilité limitée à 10 000 € impossible (indéfinie et solidaire ; seule la solidarité peut être écartée avec l'accord d'un créancier) ; immatriculation et statuts écrits obligatoires ; administrateurs et contrôleur de gestion obligatoires ; l'unanimité est déjà la règle à défaut de clause.",
+      "source": "pratique, application 1"
+     },
+     {
+      "id": "b20",
+      "type": "exemple",
+      "titre": "Application 2 · Galvanoplast (sans corrigé)",
+      "texte": "Statuts du GIE Galvanoplast (trois entreprises de galvanoplastie, recherche ; capital : 600 000 € en numéraire, 600 000 € en nature, 50 000 € en industrie, total 1 250 000 €) : art. 2, assistance technique aux membres : objet auxiliaire valable ; art. 5, durée indéterminée : illégal (durée déterminée) ; JAL non exigé ; art. 6.4, apport en industrie de Mme Defacques incorporé au capital : contraire aux règles communes (industrie hors capital) ; art. 10, titres négociables : illégal (non négociables) ; art. 18 et 19, pouvoirs au-delà de l'objet : illégal (limite de l'objet). Thomas Sire, PCA du GIE et PDG du membre Galvanor, fait acheter des machines par le GIE puis les loue à Galvanor : convention réglementée, et achat douteux au regard de l'objet auxiliaire. Deux administrateurs sur 15 veulent saisir l'assemblée : la convocation se fait selon le contrat, à défaut à la demande de 1/4 des membres.",
+      "source": "pratique, application 2"
+     },
+     {
+      "id": "b21",
+      "type": "exemple",
+      "titre": "Application 3 · GIE C9 (sans corrigé)",
+      "texte": "GIE C9 : la SARL Alain Richard, membre exclue le 4 juillet 2008 puis en liquidation judiciaire ; le GIE avait affecté ses résultats positifs à la réserve facultative prévue par les statuts (assemblées des 8 juillet 2005, 7 juillet 2006, 22 juin 2007, 4 juillet 2008). La cour d'appel de Riom (9 avril 2014) accorde au liquidateur la quote-part des réserves : cassation (art. L. 251-1) ; renvoi devant la cour d'appel de Lyon ; la prescription triennale de l'art. 1844-14 C. civ. n'est pas opposable au liquidateur.",
+      "source": "pratique, application 3",
+      "tombe": [
+       "so-2025-d3-q3-2"
+      ]
+     },
+     {
+      "id": "b22",
+      "type": "piege",
+      "texte": "GIE : responsabilité SOLIDAIRE et indéfinie (comme la SNC), alors que l'associé de société civile n'est tenu que conjointement.",
+      "source": "II.B.2"
+     },
+     {
+      "id": "b23",
+      "type": "piege",
+      "texte": "Capacité CIVILE des membres même si l'objet du GIE est commercial.",
+      "source": "I.A.1"
+     },
+     {
+      "id": "b24",
+      "type": "piege",
+      "texte": "Pas de JAL pour la constitution du GIE, mais immatriculation au RCS ; durée forcément déterminée ; parts non négociables.",
+      "source": "I"
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Membres",
+    "valeur": "2 minimum, pas de maximum",
+    "source": "I.A.2"
+   },
+   {
+    "libelle": "Capital",
+    "valeur": "facultatif, titres non négociables, variable possible",
+    "source": "I.A.2"
+   },
+   {
+    "libelle": "Durée",
+    "valeur": "déterminée, prorogeable",
+    "source": "I.A.2"
+   },
+   {
+    "libelle": "Convocation de l'assemblée à défaut de clause",
+    "valeur": "1/4 des membres",
+    "source": "II.B.1"
+   },
+   {
+    "libelle": "Voix et majorité à défaut de clause",
+    "valeur": "1 membre = 1 voix ; unanimité",
+    "source": "II.B.1"
+   },
+   {
+    "libelle": "Admission à défaut de clause",
+    "valeur": "unanimité",
+    "source": "II.B.3"
+   },
+   {
+    "libelle": "CAC obligatoire",
+    "valeur": "émission d'obligations ou 100 salariés à la clôture",
+    "source": "II.C.2"
+   },
+   {
+    "libelle": "Conventions : actionnaire visé",
+    "valeur": "> 10 % des droits de vote",
+    "source": "II.C.3"
+   },
+   {
+    "libelle": "Boni à défaut de clause",
+    "valeur": "parts égales (viriles)",
+    "source": "III"
+   },
+   {
+    "libelle": "ADG",
+    "valeur": "≤ 40 salariés ; M. Armand 20 % de Delta ; seuil statutaire 30 000 €",
+    "source": "application corrigée"
+   },
+   {
+    "libelle": "Stellios optique",
+    "valeur": "retrait le 30 juin 2007, membre plus de 16 ans",
+    "source": "application corrigée"
+   },
+   {
+    "libelle": "Galvanoplast",
+    "valeur": "capital 1 250 000 € dont 50 000 € d'industrie ; révocation : 3/5 du conseil ; 15 administrateurs",
+    "source": "application 2"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-20-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Objet du GIE ?",
+   "verso": "Faciliter ou développer l'activité économique de ses membres : objet auxiliaire.",
+   "source": "intro",
+   "tombe": [
+    "so-2025-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-20-c02",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Caractère civil ou commercial du GIE ?",
+   "verso": "Selon son objet ; la capacité des membres est civile dans tous les cas.",
+   "source": "I.A.1"
+  },
+  {
+   "id": "so-20-c03",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Nombre de membres d'un GIE ?",
+   "verso": "2 au moins, pas de maximum.",
+   "source": "I.A.2",
+   "tombe": [
+    "so-2025-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-20-c04",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Un GIE peut-il être sans capital ?",
+   "verso": "Oui : droit d'entrée ou cotisations.",
+   "source": "I.A.2",
+   "tombe": [
+    "so-2025-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-20-c05",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Titres du GIE ?",
+   "verso": "Parts sociales non négociables.",
+   "source": "I.A.2"
+  },
+  {
+   "id": "so-20-c06",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Durée du GIE ?",
+   "verso": "Forcément déterminée, prorogeable.",
+   "source": "I.A.2"
+  },
+  {
+   "id": "so-20-c07",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Formalité de constitution écartée pour le GIE ?",
+   "verso": "L'avis de constitution dans un JAL.",
+   "source": "I.B"
+  },
+  {
+   "id": "so-20-c08",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Qui gère le GIE ?",
+   "verso": "Un ou plusieurs administrateurs, personnes physiques ou morales.",
+   "source": "II.A.1"
+  },
+  {
+   "id": "so-20-c09",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Pouvoirs des administrateurs envers les tiers ?",
+   "verso": "Les plus étendus dans la limite de l'objet ; limitations inopposables.",
+   "source": "II.A.2"
+  },
+  {
+   "id": "so-20-c10",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Règles supplétives de l'assemblée du GIE ?",
+   "verso": "Convocation par 1/4 des membres ; 1 voix par membre ; unanimité.",
+   "source": "II.B.1"
+  },
+  {
+   "id": "so-20-c11",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Responsabilité des membres du GIE ?",
+   "verso": "Indéfinie et solidaire, après mise en demeure vaine du GIE.",
+   "source": "II.B.2"
+  },
+  {
+   "id": "so-20-c12",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Peut-on écarter la solidarité ?",
+   "verso": "Oui, envers un créancier qui l'accepte : chacun paie selon sa part du capital.",
+   "source": "II.B.2"
+  },
+  {
+   "id": "so-20-c13",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Admission d'un nouveau membre à défaut de clause ?",
+   "verso": "Agrément à l'unanimité ; dettes antérieures seulement si le contrat le prévoit.",
+   "source": "II.B.3"
+  },
+  {
+   "id": "so-20-c14",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Retrait si le contrat est muet ?",
+   "verso": "Sans délai (Cass. com. 20 mars 2012).",
+   "source": "II.B.3"
+  },
+  {
+   "id": "so-20-c15",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Le membre exclu récupère-t-il sa part des réserves ?",
+   "verso": "Non, sauf clause ou décision d'assemblée (art. L. 251-1).",
+   "source": "application 3",
+   "tombe": [
+    "so-2025-d3-q3-2"
+   ]
+  },
+  {
+   "id": "so-20-c16",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Contrôleur de gestion ?",
+   "verso": "Obligatoire, personne physique, membre ou tiers.",
+   "source": "II.C.1"
+  },
+  {
+   "id": "so-20-c17",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "CAC obligatoire dans un GIE ?",
+   "verso": "Émission d'obligations ou 100 salariés à la clôture.",
+   "source": "II.C.2"
+  },
+  {
+   "id": "so-20-c18",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Le GIE est-il soumis aux conventions réglementées ?",
+   "verso": "Oui : il exerce une activité économique.",
+   "source": "II.C.3"
+  },
+  {
+   "id": "so-20-c19",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Transformation d'un GIE sans dissolution ?",
+   "verso": "Seulement en SNC.",
+   "source": "III"
+  },
+  {
+   "id": "so-20-c20",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Boni de liquidation du GIE à défaut de clause ?",
+   "verso": "Parts égales (viriles).",
+   "source": "III"
+  },
+  {
+   "id": "so-20-c21",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Décès d'un membre du GIE ?",
+   "verso": "Dissolution, sauf clause contraire.",
+   "source": "III"
+  },
+  {
+   "id": "so-20-c22",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Dettes du membre qui se retire ?",
+   "verso": "Jusqu'à l'inscription modificative du retrait au RCS.",
+   "source": "II.B.3"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Le GIE est-il adapté au projet ? (objet auxiliaire, avec ou sans capital, 2 membres)",
+   "question": "Le GIE est-il adapté au projet ?",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.1",
+   "ref": "so-2025-d3-q3-1",
+   "fois": 1
+  },
+  {
+   "regle": "Sort des bénéfices du GIE : partage ou mise en réserve",
+   "question": "Que peuvent faire les membres des bénéfices du GIE ?",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.2",
+   "ref": "so-2025-d3-q3-2",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "GIE : prolonger l'activité des membres (objet auxiliaire), 2 membres, capital facultatif, durée déterminée."
+  },
+  {
+   "texte": "Membres solidairement et indéfiniment responsables, après mise en demeure vaine du GIE."
+  },
+  {
+   "texte": "Assemblée à défaut de clause : 1 voix par membre, unanimité ; admission à l'unanimité ; retrait sans délai si le contrat est muet."
+  },
+  {
+   "texte": "Contrôleur de gestion toujours ; CAC si obligations ou 100 salariés ; conventions réglementées."
+  },
+  {
+   "texte": "Réserves possibles ; le membre exclu n'en récupère rien sans clause."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Constitution du GIE",
+   "parties": "I"
+  },
+  {
+   "titre": "Fonctionnement : administrateurs, membres, contrôle",
+   "parties": "II"
+  },
+  {
+   "titre": "Dissolution et applications",
+   "parties": "III, applications"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-20-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 20 · Le GIE",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Le projet Brie Logistique",
+     "points": 10,
+     "contexte": "Quatre entreprises briardes, la SARL Fromagerie Morin, la SAS Cidres de Brie, la SA Moulins Delaunay et Jeanne Ferrand, entrepreneuse individuelle (miel), veulent mutualiser leur transport et leur entrepôt. Elles n'ont pas de trésorerie à immobiliser. Jeanne souhaite que chacun ne risque pas plus que sa mise.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Le GIE est-il adapté à ce projet ?"
+      },
+      {
+       "num": "1.2",
+       "points": 2,
+       "texte": "Faut-il un capital ? Comment financer le GIE ?"
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Les craintes de Jeanne sont-elles fondées ? Quelles solutions ?"
+      },
+      {
+       "num": "1.4",
+       "points": 2,
+       "texte": "Quelles formalités pour constituer le GIE ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Les membres du projet Brie Logistique",
+       "lignes": [
+        [
+         "SARL Fromagerie Morin",
+         "Société"
+        ],
+        [
+         "SAS Cidres de Brie",
+         "Société"
+        ],
+        [
+         "SA Moulins Delaunay",
+         "Société"
+        ],
+        [
+         "Jeanne Ferrand (miel)",
+         "Entrepreneuse individuelle"
+        ]
+       ],
+       "colonnes": [
+        "Membre",
+        "Forme"
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "La vie du GIE Brie Logistique",
+     "points": 10,
+     "contexte": "Le GIE est créé ; son contrat constitutif ne dit rien des assemblées, du retrait, ni de l'affectation des résultats. Le GIE emploie 35 salariés. Paul Morin, gérant de la Fromagerie Morin, est administrateur du GIE ; le GIE loue un hangar à la Fromagerie Morin. L'assemblée décide de mettre en réserve les excédents de l'exercice ; la SAS Cidres de Brie, qui veut se retirer, réclame sa part.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 2,
+       "texte": "Comment l'assemblée prend-elle ses décisions ?"
+      },
+      {
+       "num": "2.2",
+       "points": 2.5,
+       "texte": "Quelle procédure pour la location du hangar ?"
+      },
+      {
+       "num": "2.3",
+       "points": 1.5,
+       "texte": "Le GIE doit-il nommer un CAC ?"
+      },
+      {
+       "num": "2.4",
+       "points": 2,
+       "texte": "La SAS Cidres de Brie peut-elle se retirer, et quand ?"
+      },
+      {
+       "num": "2.5",
+       "points": 2,
+       "texte": "Peut-elle obtenir sa part des réserves ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 2 · Données du GIE",
+       "lignes": [
+        [
+         "Salariés",
+         "35"
+        ],
+        [
+         "Obligations émises",
+         "Aucune"
+        ],
+        [
+         "Administrateur",
+         "Paul Morin, gérant de la Fromagerie Morin"
+        ],
+        [
+         "Bail du hangar",
+         "Le GIE loue un hangar à la Fromagerie Morin"
+        ],
+        [
+         "Contrat constitutif",
+         "Muet sur les assemblées, le retrait et l'affectation des résultats"
+        ]
+       ],
+       "colonnes": [
+        "Rubrique",
+        "Contenu"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Faits : quatre entreprises veulent mutualiser transport et entrepôt.",
+      "Règle : le GIE permet à des personnes physiques ou morales exerçant une activité économique de mettre en œuvre des moyens pour faciliter ou développer leur activité ; son objet prolonge celle des membres et reste auxiliaire ; 2 membres au moins.",
+      "Application : quatre membres, tous exerçant une activité économique (y compris l'entrepreneuse individuelle) ; le transport et l'entrepôt prolongent leur activité.",
+      "Conclusion : le GIE est adapté."
+     ],
+     "bareme": "1 pt règle objet, 1 pt membres, 1 pt conclusion."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : le GIE peut être constitué sans capital ; il est alors financé par un droit d'entrée ou des cotisations prévus par le contrat constitutif ; s'il a un capital, les parts sont non négociables.",
+      "Conclusion : sans trésorerie à immobiliser, le GIE sans capital, financé par des cotisations, convient."
+     ],
+     "bareme": "1 pt règle, 1 pt conclusion."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : les membres répondent indéfiniment et solidairement des dettes du GIE, après mise en demeure vaine de celui-ci par acte extrajudiciaire ; le contrat peut permettre d'écarter la solidarité envers un créancier qui l'accepte, chacun étant alors tenu selon sa part du capital.",
+      "Application : Jeanne, entrepreneuse individuelle, pourrait être poursuivie pour toute la dette.",
+      "Conclusion : ses craintes sont fondées ; seule la négociation, créancier par créancier, d'une renonciation à la solidarité limite le risque, jamais à sa seule mise."
+     ],
+     "bareme": "1,5 pt règle, 1,5 pt application."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : contrat constitutif écrit (sous signature privée, ou notarié en cas d'apport d'immeuble), souvent complété d'un règlement intérieur ; durée déterminée ; formalités habituelles (immatriculation au RCS), sans avis dans un JAL.",
+      "Conclusion : rédiger le contrat, nommer les administrateurs et le contrôleur de gestion, immatriculer le GIE."
+     ],
+     "bareme": "2 pts."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : à défaut de clause, chaque membre a une voix et les décisions sont prises à l'unanimité ; la convocation peut être demandée par 1/4 des membres.",
+      "Conclusion : 4 voix, décisions à l'unanimité."
+     ],
+     "bareme": "2 pts."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : le GIE est soumis aux conventions réglementées ; vise la convention entre le GIE et une société dont un gérant est aussi administrateur du GIE.",
+      "Application : Paul Morin, gérant de la Fromagerie, est administrateur du GIE.",
+      "Conclusion : la location est une convention réglementée, soumise à la procédure de contrôle des membres."
+     ],
+     "bareme": "1 pt règle, 1,5 pt application."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : CAC obligatoire si le GIE émet des obligations ou a 100 salariés à la clôture ; le contrôleur de gestion, personne physique, est toujours obligatoire.",
+      "Conclusion : 35 salariés, pas d'obligations : pas de CAC, un contrôleur de gestion."
+     ],
+     "bareme": "1,5 pt."
+    },
+    "2.4": {
+     "texte": [
+      "Règle : le retrait se fait aux conditions du contrat, après exécution des engagements ; contrat muet : retrait sans délai (Cass. com. 20 mars 2012) ; le membre répond des dettes jusqu'à l'inscription modificative au RCS.",
+      "Conclusion : la SAS peut se retirer sans délai, mais reste tenue jusqu'à la mention de son retrait au RCS."
+     ],
+     "bareme": "1 pt règle, 1 pt conclusion."
+    },
+    "2.5": {
+     "texte": [
+      "Règle : le GIE peut mettre ses résultats en réserve pour réaliser son objet (art. L. 251-1 C. com.) ; sans clause ni décision d'assemblée, le membre qui se retire ne peut obtenir sa part des réserves régulièrement constituées (arrêt GIE C9).",
+      "Conclusion : la SAS Cidres de Brie ne peut rien réclamer sur les réserves."
+     ],
+     "bareme": "1 pt règle, 1 pt conclusion."
+    }
+   },
+   "chapitres": [
+    "so-20"
+   ]
+  },
+  {
+   "id": "so-20-g1",
+   "invente": true,
+   "titre": "Sujet inventé · Gros sujet 3 h · GIE, association, coopérative",
+   "duree": 180,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Sujet complet au format de l'épreuve 2027 (sujet zéro) : 2 dossiers indépendants, base documentaire. La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Soin de la présentation, de l'expression et de l'orthographe.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Mutualiser entre artisans : GIE ou coopérative ?",
+     "points": 11,
+     "contexte": "Six boulangers de Seine-et-Marne, tous en SARL, veulent acheter ensemble leurs farines et partager un laboratoire de pâtisserie. Ils hésitent entre un GIE et une société coopérative (document 1). La SARL Pains Lambert propose que la SA Minoterie de l'Ourcq, dont Hélène Lambert, sa gérante, détient 25 % des droits de vote, fournisse la farine au groupement. Hélène serait administratrice (ou dirigeante) du groupement.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Comparer le GIE et la société coopérative pour ce projet."
+      },
+      {
+       "num": "1.2",
+       "points": 2,
+       "texte": "Dans un GIE, qui dirige et qui contrôle ? Avec quels pouvoirs envers les tiers ?"
+      },
+      {
+       "num": "1.3",
+       "points": 2,
+       "texte": "Le contrat d'approvisionnement avec la Minoterie de l'Ourcq est-il soumis à une procédure ?"
+      },
+      {
+       "num": "1.4",
+       "points": 2,
+       "texte": "Un fournisseur impayé de 48 000 € peut-il réclamer la totalité à la SARL Pains Lambert ?"
+      },
+      {
+       "num": "1.5",
+       "points": 2,
+       "texte": "Une septième boulangerie veut adhérer : à quelles conditions ? Répondra-t-elle des dettes passées ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Données du projet",
+       "lignes": [
+        [
+         "Membres",
+         "6 SARL de boulangerie"
+        ],
+        [
+         "Trésorerie disponible",
+         "faible : pas de capital souhaité"
+        ],
+        [
+         "Effectif prévu",
+         "8 salariés"
+        ],
+        [
+         "Souhait",
+         "une voix par membre, retrait facile"
+        ]
+       ],
+       "colonnes": [
+        "Élément",
+        "Valeur"
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "L'association Pain partagé et la SCOP Fournil",
+     "points": 9,
+     "contexte": "Les boulangers créent aussi l'association Pain partagé, qui distribue des invendus. Ses ressources moyennes des trois derniers exercices (hors fonds publics) sont de 240 000 € ; elle reçoit 160 000 € de subventions par an. Les membres veulent rémunérer la présidente, Sonia, et, à la dissolution, se partager le boni. Par ailleurs, les 12 salariés d'une boulangerie en difficulté veulent la reprendre en SCOP.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 3,
+       "texte": "Sonia peut-elle être rémunérée ? À quelles conditions ?"
+      },
+      {
+       "num": "2.2",
+       "points": 2,
+       "texte": "L'association doit-elle établir des comptes annuels et nommer un CAC ?"
+      },
+      {
+       "num": "2.3",
+       "points": 1.5,
+       "texte": "Les membres pourront-ils se partager le boni de liquidation ?"
+      },
+      {
+       "num": "2.4",
+       "points": 2.5,
+       "texte": "Présenter les règles de capital, de pouvoir et de répartition des excédents de la future SCOP."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : le GIE (2 membres au moins) prolonge l'activité de ses membres, peut n'avoir aucun capital et rend ses membres indéfiniment et solidairement responsables ; à défaut de clause, une voix par membre et unanimité. La coopérative est une société à capital variable dont les membres sont associés et clients ; gestion « un homme, une voix », porte ouverte, pas de dividende mais des ristournes, réserves impartageables ; en forme SARL, pas de capital minimum et responsabilité selon la forme.",
+      "Application : faible trésorerie, achats communs, une voix par membre, retrait facile.",
+      "Conclusion : les deux conviennent ; le GIE évite tout capital mais expose les boulangers solidairement ; la coopérative SARL limite leur risque et facilite entrées et sorties grâce au capital variable."
+     ],
+     "bareme": "1,5 pt GIE, 1,5 pt coopérative."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : le GIE est géré par un ou plusieurs administrateurs, personnes physiques ou morales, nommés par le contrat puis par l'assemblée ; envers les tiers, pouvoirs les plus étendus dans la limite de l'objet, limitations inopposables ; un contrôleur de gestion personne physique est obligatoire ; le CAC seulement en cas d'obligations ou de 100 salariés.",
+      "Application : 8 salariés, pas d'obligations.",
+      "Conclusion : administrateurs et contrôleur de gestion, sans CAC."
+     ],
+     "bareme": "1 pt direction, 1 pt contrôle."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : sont réglementées les conventions entre le GIE et une société dont un actionnaire de plus de 10 % des droits de vote est administrateur du GIE ; en coopérative, les règles de la forme choisie s'appliquent.",
+      "Application : Hélène détient 25 % des droits de vote de la Minoterie et serait administratrice.",
+      "Conclusion : convention réglementée, soumise au contrôle des membres."
+     ],
+     "bareme": "1 pt règle, 1 pt application."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : en GIE, les membres répondent indéfiniment et solidairement des dettes, après mise en demeure vaine du GIE ; sauf renonciation du créancier à la solidarité.",
+      "Application : la SARL peut être poursuivie pour 48 000 €, puis se retourner contre les autres membres ; en coopérative SARL, sa responsabilité serait limitée à ses apports.",
+      "Conclusion : oui en GIE, après mise en demeure vaine, sauf renonciation à la solidarité."
+     ],
+     "bareme": "1 pt règle, 1 pt application."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : en GIE, admission selon le contrat, à défaut à l'unanimité ; le nouveau membre ne répond des dettes antérieures que si le contrat le prévoit. En coopérative, la variabilité du capital permet l'entrée sans modification des statuts.",
+      "Conclusion : unanimité des six membres à défaut de clause ; dettes passées seulement si le contrat le prévoit."
+     ],
+     "bareme": "1 pt admission, 1 pt dettes."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : les fonctions sont en principe gratuites ; la rémunération respecte la gestion désintéressée : 1 dirigeant si les ressources (moyenne des 3 exercices, hors fonds publics) dépassent 200 000 €, 2 au-delà de 500 000 € ; prévue par les statuts, décidée à la majorité des 2/3 de l'organe délibérant ; élection régulière ; contrôle de l'AG ; mention en annexe ; rémunération proportionnée au travail effectif ; CAC obligatoire.",
+      "Application : 240 000 € > 200 000 €, mais < 500 000 €.",
+      "Conclusion : Sonia seule peut être rémunérée, si les statuts le prévoient et à la majorité des 2/3."
+     ],
+     "bareme": "1 pt seuil, 1 pt conditions, 1 pt conclusion."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : comptes annuels obligatoires notamment si les subventions dépassent 153 000 € par an ; CAC obligatoire dans ce cas et en cas de rémunération de dirigeants.",
+      "Application : 160 000 € > 153 000 €.",
+      "Conclusion : comptes annuels et CAC obligatoires."
+     ],
+     "bareme": "1 pt comptes, 1 pt CAC."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : le boni de liquidation d'une association ne peut être réparti entre ses membres ; il est dévolu selon les statuts ou la décision des membres, en pratique à une association d'objet voisin.",
+      "Conclusion : partage impossible."
+     ],
+     "bareme": "1,5 pt."
+    },
+    "2.4": {
+     "texte": [
+      "Règle : dans la SCOP, les salariés associés détiennent au moins 51 % du capital et 65 % des droits de vote ; capital variable ; gestion démocratique ; excédents : réserve légale de 15 % jusqu'au plus haut montant du capital, participation d'au moins 25 % aux salariés, intérêts sur capital au plus 25 % ; pas de dividende.",
+      "Application : les 12 salariés devront garder la majorité indiquée.",
+      "Conclusion : la SCOP assure le contrôle des salariés et réinvestit l'essentiel des excédents."
+     ],
+     "bareme": "1 pt capital et pouvoir, 1,5 pt excédents."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/so-20-g1-sujet.pdf",
+    "corrige": "docs/so-20-g1-corrige.pdf"
+   },
+   "chapitres": [
+    "so-20"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "La partie pratique (applications 1 à 3) est intitulée « corrigée » mais ne contient aucun corrigé.",
+   "raison": "Réponses rédigées en appliquant le cours ; à vérifier avec le prof."
+  },
+  {
+   "texte": "Application 3 : l'arrêt GIE C9 n'est pas daté dans le cours.",
+   "raison": "Le corrigé de l'annale 2025 cite Cass. 19 janvier 2016 sur ce point."
+  },
+  {
+   "texte": "Galvanoplast, art. 6.4 : le chapitre GIE ne traite pas de l'apport en industrie.",
+   "raison": "Réponse tirée de la règle commune (industrie hors capital) : à confirmer."
+  },
+  {
+   "texte": "Corrigé ADG : clauses limitatives inopposables aux tiers « de bonne foi », la théorie dit seulement « aux tiers ».",
+   "raison": "Les deux formulations sont reprises."
+  },
+  {
+   "texte": "Corrigé ADG : « un G » dans la liste des dirigeants visés.",
+   "raison": "Coquille pour DG."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-20-fiche.pdf",
+  "tombe": "docs/so-20-tombe.pdf",
+  "sujet": "docs/so-20-sujet.pdf",
+  "corrige": "docs/so-20-corrige.pdf"
+ }
+}

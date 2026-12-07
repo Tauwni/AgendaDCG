@@ -1,0 +1,1031 @@
+{
+ "id": "fi-03",
+ "matiere": "fi",
+ "num": "3",
+ "titre": "Appréhender la rentabilité et les risques",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Appréhender la rentabilité et les risques.pdf",
+  "pages": 13,
+  "auteur": "M. Perrin"
+ },
+ "inventaire": {
+  "definitions": [
+   "Coût variable, hypothèse de proportionnalité (p. 2)",
+   "Marge sur coût variable, taux de MCV (p. 2)",
+   "Compte de résultat différentiel (p. 2)",
+   "Seuil de rentabilité (p. 3)",
+   "Point mort (p. 3)",
+   "Marge et indice de sécurité (p. 3-4)",
+   "Levier d'exploitation (p. 4)",
+   "Rentabilité, capitaux économiques, capitaux financiers (p. 5)",
+   "Rentabilité financière (p. 5)",
+   "Rentabilité économique (p. 6)",
+   "Effet de levier financier, levier financier D/K, effet de massue (p. 6-7)",
+   "Charges fixes / variables (p. 8)"
+  ],
+  "regles": [
+   "Ordre de présentation du CR différentiel (p. 2)",
+   "TMCV constant à prix et conditions inchangés (p. 3)",
+   "3 leviers pour abaisser le point mort (p. 4)",
+   "Rf : intéresse les associés, pas fiable, peut se calculer sur le résultat courant (p. 5)",
+   "Re : performance industrielle et commerciale indépendamment du financement (p. 6)",
+   "Analyse de l'effet de levier : apparaît dès l'endettement, croît avec l'endettement et avec la baisse du taux (p. 7)",
+   "Emprunter tant que taux d'intérêt < rentabilité des investissements (p. 7)"
+  ],
+  "articles": [],
+  "chiffres": [
+   "Exemple levier : CA 1 000 000, CV 600 000, CF 300 000 → levier 4 (p. 4)",
+   "Entreprise X : 2 000 / 1 000 / 200 / 40 / 4 % (p. 7)",
+   "Skate&Co (p. 8-10)",
+   "Clarisse (p. 10-11)",
+   "Sébastien SA (p. 11-12)",
+   "Sophie SAS (p. 13)",
+   "Point mort : 12 mois ou 360 jours (p. 3)"
+  ],
+  "formules": [
+   "MCV = CA − CV ; TMCV = MCV / CA (p. 2)",
+   "Résultat = CA − charges totales = MCV − CF (p. 3)",
+   "SR = CF / TMCV (p. 3)",
+   "Point mort = SR / CA × 12 ou × 360 (p. 3)",
+   "MS = CA − SR ; IS = MS / CA (p. 3-4)",
+   "Levier d'exploitation = (ΔR/R)/(ΔCA/CA) = MCV / résultat (p. 4)",
+   "Capitaux économiques = AI + BFR ; capitaux financiers = CP + dettes financières nettes (p. 5)",
+   "Rf = RN / CP hors résultat (p. 5)",
+   "Re = RE net d'IS / (CP hors RN + dettes financières) = RE net d'IS / capitaux économiques (p. 6)",
+   "Rf = Re + (Re − i) × D/K (p. 6)",
+   "CA pour un résultat visé = (R + CF) / TMCV (p. 9)"
+  ],
+  "exemples": [
+   "Skate&Co",
+   "Clarisse",
+   "Sébastien SA",
+   "Sophie SAS",
+   "Entreprise X",
+   "Exemple du levier d'exploitation"
+  ],
+  "pieges": [
+   "SR en volume arrondi à l'unité supérieure (p. 9)",
+   "Main-d'œuvre mixte fixe + variable (p. 8)",
+   "Effet de massue si Re < i (p. 7)",
+   "Rf non fiable / déformée par l'exceptionnel (p. 5)"
+  ]
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "I. Le compte de résultat différentiel",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "Coût variable",
+      "texte": "Ensemble des charges variables, directes et indirectes, supposées exactement proportionnelles aux quantités fabriquées (en réalité : charge variable si sa corrélation avec l'activité est satisfaisante). Si l'activité double, il double ; si elle disparaît, il est nul.",
+      "source": "p. 2"
+     },
+     {
+      "id": "b2",
+      "type": "definition",
+      "titre": "Charges fixes et variables",
+      "texte": "Fixes : montant indépendant du niveau d'activité (CA). Variables : montant proportionnel au niveau d'activité.",
+      "source": "p. 8"
+     },
+     {
+      "id": "b3",
+      "type": "formule",
+      "titre": "Marge sur coût variable",
+      "formule": "MCV = CA − coûts variables ; taux de MCV = MCV / CA × 100",
+      "termes": "Le taux compare la performance des produits : plus il est élevé, plus le bien est performant. Il est constant à prix de vente et conditions de production inchangés.",
+      "source": "p. 2-3"
+     },
+     {
+      "id": "b4",
+      "type": "etapes",
+      "titre": "Compte de résultat différentiel (ordre à respecter)",
+      "etapes": [
+       "Chiffres d'affaires (quantité, prix unitaire, total)",
+       "− Charges variables = marge sur coût variable (et taux de MCV)",
+       "− Charges fixes (communes, non imputées aux produits) = résultat différentiel"
+      ],
+      "source": "p. 2"
+     }
+    ],
+    "source": "p. 2"
+   },
+   {
+    "titre": "II. Seuil de rentabilité et risque d'exploitation",
+    "blocs": [
+     {
+      "id": "b5",
+      "type": "definition",
+      "titre": "Seuil de rentabilité (ou de profitabilité)",
+      "texte": "Chiffre d'affaires pour lequel l'entreprise couvre la totalité de ses charges, variables et fixes : ni perte ni bénéfice. Il est atteint quand la MCV couvre les charges fixes.",
+      "source": "p. 3",
+      "tombe": [
+       "fi-2024-d2-q2-1"
+      ]
+     },
+     {
+      "id": "b6",
+      "type": "formule",
+      "titre": "Résultat",
+      "formule": "Résultat = CA − charges totales = MCV − charges fixes",
+      "source": "p. 3"
+     },
+     {
+      "id": "b7",
+      "type": "formule",
+      "titre": "Seuil de rentabilité",
+      "formule": "SR = charges fixes / taux de MCV ; SR en volume = SR en valeur / prix unitaire",
+      "exemple": "Skate&Co : 125 000 / 0,36 = 347 222,22 € ; 347 222,22 / 50 = 6 944,44, soit 6 945 skates.",
+      "source": "p. 3 et 9",
+      "tombe": [
+       "fi-2024-d2-q2-1"
+      ]
+     },
+     {
+      "id": "b8",
+      "type": "piege",
+      "texte": "SR en volume : arrondi obligatoire à l'unité supérieure (on ne vend pas un morceau de skate).",
+      "source": "p. 9"
+     },
+     {
+      "id": "b9",
+      "type": "formule",
+      "titre": "Point mort",
+      "formule": "Point mort = SR / CA × 12 mois (ou × 360 jours)",
+      "termes": "Date à laquelle le seuil est atteint : il montre la fragilité de l'entreprise ou la marge de sécurité dont elle dispose.",
+      "source": "p. 3"
+     },
+     {
+      "id": "b10",
+      "type": "formule",
+      "titre": "Marge de sécurité",
+      "formule": "MS = CA − SR",
+      "exemple": "Skate&Co : 500 000 − 347 222,22 = 152 777,78 €.",
+      "source": "p. 3",
+      "tombe": [
+       "fi-2024-d2-q2-1"
+      ]
+     },
+     {
+      "id": "b11",
+      "type": "formule",
+      "titre": "Indice de sécurité",
+      "formule": "IS = (CA − SR) / CA = MS / CA",
+      "termes": "Proportion dans laquelle on peut réduire les ventes en restant bénéficiaire.",
+      "exemple": "Skate&Co : 152 777,78 / 500 000 = 30,56 %.",
+      "interpretation": "Plus de 30 % : l'entreprise est à l'abri d'une forte baisse de son CA.",
+      "source": "p. 4 et 9",
+      "tombe": [
+       "fi-2024-d2-q2-1"
+      ]
+     },
+     {
+      "id": "b12",
+      "type": "liste",
+      "titre": "Abaisser le point mort",
+      "items": [
+       "Réduire les charges fixes ;",
+       "Réduire le coût variable unitaire ;",
+       "Augmenter le prix de vente."
+      ],
+      "source": "p. 4"
+     },
+     {
+      "id": "b13",
+      "type": "retenir",
+      "texte": "Le seuil de rentabilité est à la base de nombreux schémas de gestion, notamment les décisions d'investissement et l'évaluation du risque.",
+      "source": "p. 4"
+     },
+     {
+      "id": "b14",
+      "type": "formule",
+      "titre": "Levier d'exploitation (opérationnel)",
+      "formule": "Levier = (Δ résultat / résultat) / (Δ CA / CA) = MCV / résultat d'exploitation",
+      "termes": "Sensibilité du résultat à une variation de l'activité ; au-delà du seuil, toute MCV supplémentaire augmente d'autant le résultat.",
+      "exemple": "CA 1 000 000 €, CV 600 000 €, CF 300 000 € : MCV 400 000, résultat 100 000, levier = 4.",
+      "source": "p. 4",
+      "tombe": [
+       "fi-2024-d2-q2-2"
+      ]
+     },
+     {
+      "id": "b15",
+      "type": "formule",
+      "titre": "CA nécessaire pour un résultat visé",
+      "formule": "CA = (résultat visé + charges fixes) / taux de MCV",
+      "exemple": "Skate&Co, résultat doublé : (110 000 + 125 000) / 0,36 = 652 777,78 €, soit 13 055,56 skates.",
+      "source": "p. 9"
+     },
+     {
+      "id": "b16",
+      "type": "exemple",
+      "titre": "Skate&Co (10 000 skates à 50 €)",
+      "texte": "Charges 445 000 : matières 90 000 (V), main-d'œuvre 265 000 dont 35 000 fixes (F + V : une partie dépend de l'activité, peut-être de l'intérim), assurance 8 000, loyer 36 000, amortissement 46 000 (F). CF = 125 000 ; CV = 320 000 (32 € l'unité). CA 500 000 ; MCV 180 000 (36 %, 18 € l'unité) ; résultat 55 000 (5,5 € l'unité). Rentable : MCV > CF, CA > SR. Campagne publicitaire (+8 000 € de fixes, +20 % de quantités) : CA 600 000, MCV 216 000, CF 133 000, résultat 83 000 : à réaliser.",
+      "source": "p. 8-10"
+     }
+    ],
+    "source": "p. 3-4"
+   },
+   {
+    "titre": "III. La rentabilité",
+    "blocs": [
+     {
+      "id": "b17",
+      "type": "definition",
+      "titre": "Rentabilité",
+      "texte": "Rapport entre ce qui est obtenu (résultat) et ce qui est investi.",
+      "source": "p. 5"
+     },
+     {
+      "id": "b18",
+      "type": "formule",
+      "titre": "Capitaux économiques et financiers",
+      "formule": "Capitaux économiques = actifs immobilisés + BFR ; capitaux financiers = capitaux propres + dettes financières nettes (dettes financières − trésorerie)",
+      "termes": "Les deux totaux sont égaux (bilan économique).",
+      "source": "p. 5"
+     },
+     {
+      "id": "b19",
+      "type": "formule",
+      "titre": "Rentabilité financière (des capitaux propres)",
+      "formule": "Rf = résultat net / capitaux propres hors résultat × 100",
+      "termes": "Rentabilité des seuls capitaux propres : intéresse surtout les associés ; pas un indicateur fiable. Pour éviter la déformation par l'exceptionnel, on peut la calculer à partir du résultat courant.",
+      "interpretation": "Élevée, notamment supérieure au taux du marché financier : l'entreprise pourra facilement augmenter ses capitaux propres (et inversement).",
+      "source": "p. 5",
+      "tombe": [
+       "fi-2024-d2-q2-4"
+      ]
+     },
+     {
+      "id": "b20",
+      "type": "formule",
+      "titre": "Rentabilité économique",
+      "formule": "Re = résultat d'exploitation net d'IS / (capitaux propres hors résultat net + dettes financières) × 100 = résultat d'exploitation net d'IS / capitaux économiques",
+      "termes": "Rentabilité des capitaux investis : performance industrielle et commerciale indépendamment du financement, comparable dans le temps et l'espace.",
+      "exemple": "Clarisse : 90 / 1 000 = 9 %. Sébastien : 90 000 / 800 000 = 11,25 %.",
+      "source": "p. 6 et 10-12",
+      "tombe": [
+       "fi-2024-d2-q2-3"
+      ]
+     },
+     {
+      "id": "b21",
+      "type": "definition",
+      "titre": "Effet de levier financier",
+      "texte": "Capacité à augmenter la rentabilité des capitaux propres en finançant une partie des capitaux économiques par des capitaux empruntés à un taux plus faible que la rentabilité économique. Effet de levier = Rf − Re. Le rapport D/K est le levier financier : plus les dettes sont importantes, plus l'effet est important.",
+      "source": "p. 6-7",
+      "tombe": [
+       "fi-2024-d2-q2-4",
+       "fi-2024-d2-q2-5"
+      ]
+     },
+     {
+      "id": "b22",
+      "type": "formule",
+      "titre": "Formule de l'effet de levier",
+      "formule": "Rf = Re + (Re − i) × D/K",
+      "termes": "D = dettes financières ; K = capitaux propres ; i = taux d'intérêt ; (Re − i) × D/K = effet de levier. Après IS : multiplier par (1 − taux d'IS).",
+      "exemple": "Entreprise X : CP 2 000, dettes nettes 1 000, RE 200, intérêts 40 (4 %). Re = 200 / 3 000 = 6,67 % (5 % après IS) ; D/K = 50 % ; Rf = 6,67 % + (6,67 % − 4 %) × 0,5 = 8 % (6 % après IS). Vérification : (200 − 40) × 0,75 / 2 000 = 6 %. Effet de levier = 1,33 % avant IS, 1 % après IS.",
+      "source": "p. 6-7",
+      "tombe": [
+       "fi-2024-d2-q2-4"
+      ]
+     },
+     {
+      "id": "b23",
+      "type": "liste",
+      "titre": "Analyse de l'effet de levier",
+      "items": [
+       "Il apparaît dès que l'entreprise s'endette et grandit avec le niveau d'endettement.",
+       "Pour un endettement donné, il augmente quand le taux d'intérêt baisse, d'autant plus que le taux s'éloigne de la rentabilité des investissements.",
+       "Emprunter est intéressant tant que le taux d'intérêt est inférieur à la rentabilité des investissements financés ; sinon l'effet devient négatif : effet de massue."
+      ],
+      "source": "p. 7",
+      "tombe": [
+       "fi-2024-d2-q2-5"
+      ]
+     },
+     {
+      "id": "b24",
+      "type": "tableau",
+      "titre": "Clarisse : investissement 1 000 k€, emprunt à 4,5 %",
+      "colonnes": [
+       "",
+       "H1 (sans dette)",
+       "H2 (50/50)",
+       "H3 (70 % de dette)"
+      ],
+      "lignes": [
+       [
+        "Capitaux propres / dettes",
+        "1 000 / 0",
+        "500 / 500",
+        "300 / 700"
+       ],
+       [
+        "Re = 9 % (RE 90) : Rf",
+        "9 %",
+        "9 + 4,5 × 1 = 13,5 %",
+        "9 + 4,5 × 7/3 = 19,5 %"
+       ],
+       [
+        "Effet de levier",
+        "aucun",
+        "4,5 %",
+        "10,5 %"
+       ],
+       [
+        "Re = 3 % (RE 30) : Rf",
+        "3 %",
+        "3 − 1,5 × 1 = 1,5 %",
+        "3 − 1,5 × 7/3 = −0,5 %"
+       ],
+       [
+        "Effet (massue)",
+        "aucun",
+        "−1,5 %",
+        "−3,5 %"
+       ]
+      ],
+      "source": "p. 10-11"
+     },
+     {
+      "id": "b25",
+      "type": "exemple",
+      "titre": "Sébastien SA (business plan)",
+      "texte": "CA 1 500 000, MCV 40 % = 600 000, charges de structure 510 000 : RE 90 000. Capitaux investis = 400 000 + 96/360 × 1 500 000 = 800 000 ; Re = 11,25 %. Emprunt égal à l'apport (D/K = 1) à 6 % : Rf = 11,25 % + (11,25 % − 6 %) × 1 = 16,5 %. CA −10 % (1 350 000) : RE = 540 000 − 510 000 = 30 000 ; capitaux 400 000 + 360 000 = 760 000 ; Re = 3,95 % ; Rf = 3,95 % + (3,95 % − 6 %) × 1 = 1,9 % : effet de massue (16,5 % → 1,9 %).",
+      "source": "p. 11-12"
+     },
+     {
+      "id": "b26",
+      "type": "exemple",
+      "titre": "Sophie SAS (1 000 k€, taux 6 %)",
+      "texte": "H1 : 1 000 de CP ; H2 : 600 / 400 ; H3 : 200 / 800. Re nécessaire pour Rf = 9 % : H1 9 % ; H2 0,09 = x + (x − 0,06) × 400/600 → 7,8 % ; H3 → 6,6 %. Pour Rf = 1 % : H2 3,0 % ; H3 5,0 %. Rf élevée (> i) : plus on est endetté, moins la Re exigée est forte (effet de levier) ; Rf faible : plus on est endetté, plus la Re exigée est forte (effet de massue).",
+      "source": "p. 13"
+     }
+    ],
+    "source": "p. 5-7"
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Point mort",
+    "valeur": "SR / CA × 12 mois ou × 360 jours",
+    "source": "p. 3"
+   },
+   {
+    "libelle": "Skate&Co",
+    "valeur": "TMCV 36 % ; SR 347 222,22 € (6 945 skates) ; IS 30,56 %",
+    "source": "p. 9"
+   },
+   {
+    "libelle": "Levier d'exploitation (exemple)",
+    "valeur": "4",
+    "source": "p. 4"
+   },
+   {
+    "libelle": "Entreprise X",
+    "valeur": "Re 6,67 % ; Rf 8 % (6 % après IS) ; effet 1,33 % (1 % après IS)",
+    "source": "p. 7"
+   },
+   {
+    "libelle": "Clarisse",
+    "valeur": "Re 9 % : Rf 13,5 % / 19,5 % ; Re 3 % : Rf 1,5 % / −0,5 %",
+    "source": "p. 10-11"
+   },
+   {
+    "libelle": "Sébastien",
+    "valeur": "Re 11,25 % → Rf 16,5 % ; après −10 % de CA : 3,95 % → 1,9 %",
+    "source": "p. 11-12"
+   }
+  ]
+ },
+ "formules": [
+  {
+   "nom": "Marge sur coût variable",
+   "formule": "MCV = CA − coûts variables ; taux de MCV = MCV / CA × 100",
+   "termes": "Le taux compare la performance des produits : plus il est élevé, plus le bien est performant. Il est constant à prix de vente et conditions de production inchangés."
+  },
+  {
+   "nom": "Résultat",
+   "formule": "Résultat = CA − charges totales = MCV − charges fixes"
+  },
+  {
+   "nom": "Seuil de rentabilité",
+   "formule": "SR = charges fixes / taux de MCV ; SR en volume = SR en valeur / prix unitaire"
+  },
+  {
+   "nom": "Point mort",
+   "formule": "Point mort = SR / CA × 12 mois (ou × 360 jours)",
+   "termes": "Date à laquelle le seuil est atteint : il montre la fragilité de l'entreprise ou la marge de sécurité dont elle dispose."
+  },
+  {
+   "nom": "Marge de sécurité",
+   "formule": "MS = CA − SR"
+  },
+  {
+   "nom": "Indice de sécurité",
+   "formule": "IS = (CA − SR) / CA = MS / CA",
+   "termes": "Proportion dans laquelle on peut réduire les ventes en restant bénéficiaire.",
+   "interpretation": "Plus de 30 % : l'entreprise est à l'abri d'une forte baisse de son CA."
+  },
+  {
+   "nom": "Levier d'exploitation (opérationnel)",
+   "formule": "Levier = (Δ résultat / résultat) / (Δ CA / CA) = MCV / résultat d'exploitation",
+   "termes": "Sensibilité du résultat à une variation de l'activité ; au-delà du seuil, toute MCV supplémentaire augmente d'autant le résultat."
+  },
+  {
+   "nom": "CA nécessaire pour un résultat visé",
+   "formule": "CA = (résultat visé + charges fixes) / taux de MCV"
+  },
+  {
+   "nom": "Capitaux économiques et financiers",
+   "formule": "Capitaux économiques = actifs immobilisés + BFR ; capitaux financiers = capitaux propres + dettes financières nettes (dettes financières − trésorerie)",
+   "termes": "Les deux totaux sont égaux (bilan économique)."
+  },
+  {
+   "nom": "Rentabilité financière (des capitaux propres)",
+   "formule": "Rf = résultat net / capitaux propres hors résultat × 100",
+   "termes": "Rentabilité des seuls capitaux propres : intéresse surtout les associés ; pas un indicateur fiable. Pour éviter la déformation par l'exceptionnel, on peut la calculer à partir du résultat courant.",
+   "interpretation": "Élevée, notamment supérieure au taux du marché financier : l'entreprise pourra facilement augmenter ses capitaux propres (et inversement)."
+  },
+  {
+   "nom": "Rentabilité économique",
+   "formule": "Re = résultat d'exploitation net d'IS / (capitaux propres hors résultat net + dettes financières) × 100 = résultat d'exploitation net d'IS / capitaux économiques",
+   "termes": "Rentabilité des capitaux investis : performance industrielle et commerciale indépendamment du financement, comparable dans le temps et l'espace."
+  },
+  {
+   "nom": "Formule de l'effet de levier",
+   "formule": "Rf = Re + (Re − i) × D/K",
+   "termes": "D = dettes financières ; K = capitaux propres ; i = taux d'intérêt ; (Re − i) × D/K = effet de levier. Après IS : multiplier par (1 − taux d'IS)."
+  }
+ ],
+ "cartes": [
+  {
+   "id": "fi-03-c01",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Taux de marge sur coût variable ?",
+   "verso": "MCV / CA × 100, avec MCV = CA − coûts variables.",
+   "source": "I.A, p. 2"
+  },
+  {
+   "id": "fi-03-c02",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Seuil de rentabilité ?",
+   "verso": "CA pour lequel toutes les charges sont couvertes : résultat nul (MCV = CF).",
+   "source": "II.A, p. 3",
+   "tombe": [
+    "fi-2024-d2-q2-1"
+   ]
+  },
+  {
+   "id": "fi-03-c03",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Formule du seuil de rentabilité ?",
+   "verso": "SR = charges fixes / taux de MCV.",
+   "source": "II.A, p. 3",
+   "tombe": [
+    "fi-2024-d2-q2-1"
+   ]
+  },
+  {
+   "id": "fi-03-c04",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Point mort ?",
+   "verso": "SR / CA × 12 mois (ou × 360 jours) : une date.",
+   "source": "II.B, p. 3"
+  },
+  {
+   "id": "fi-03-c05",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Indice de sécurité ?",
+   "verso": "(CA − SR) / CA = marge de sécurité / CA.",
+   "source": "II.C, p. 4",
+   "tombe": [
+    "fi-2024-d2-q2-1"
+   ]
+  },
+  {
+   "id": "fi-03-c06",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "3 actions pour abaisser le point mort ?",
+   "verso": "Réduire les charges fixes, réduire le coût variable unitaire, augmenter le prix de vente.",
+   "source": "II.C, p. 4"
+  },
+  {
+   "id": "fi-03-c07",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Levier d'exploitation ?",
+   "verso": "(ΔR/R) / (ΔCA/CA) = MCV / résultat d'exploitation.",
+   "source": "II.D, p. 4",
+   "tombe": [
+    "fi-2024-d2-q2-2"
+   ]
+  },
+  {
+   "id": "fi-03-c08",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Capitaux économiques ?",
+   "verso": "Actifs immobilisés + BFR (= CP + dettes financières nettes).",
+   "source": "III, p. 5"
+  },
+  {
+   "id": "fi-03-c09",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Rentabilité financière ?",
+   "verso": "Résultat net / capitaux propres hors résultat.",
+   "source": "III.A, p. 5",
+   "tombe": [
+    "fi-2024-d2-q2-4"
+   ]
+  },
+  {
+   "id": "fi-03-c10",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Rentabilité économique ?",
+   "verso": "Résultat d'exploitation net d'IS / capitaux économiques.",
+   "source": "III.B, p. 6",
+   "tombe": [
+    "fi-2024-d2-q2-3"
+   ]
+  },
+  {
+   "id": "fi-03-c11",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Formule de l'effet de levier ?",
+   "verso": "Rf = Re + (Re − i) × D/K.",
+   "source": "III.C, p. 6",
+   "tombe": [
+    "fi-2024-d2-q2-4"
+   ]
+  },
+  {
+   "id": "fi-03-c12",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Effet de massue ?",
+   "verso": "Effet de levier négatif quand le taux d'intérêt dépasse la rentabilité économique.",
+   "source": "III.D, p. 7",
+   "tombe": [
+    "fi-2024-d2-q2-5"
+   ]
+  },
+  {
+   "id": "fi-03-c13",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Quand l'effet de levier augmente-t-il ?",
+   "verso": "Quand l'endettement augmente et quand le taux d'intérêt baisse.",
+   "source": "III.D, p. 7",
+   "tombe": [
+    "fi-2024-d2-q2-5"
+   ]
+  },
+  {
+   "id": "fi-03-c14",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : la rentabilité financière est un indicateur fiable.",
+   "verso": "Faux selon le cours : on peut préférer le résultat courant pour éviter l'exceptionnel.",
+   "source": "III.A, p. 5"
+  },
+  {
+   "id": "fi-03-c15",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "CA pour atteindre un résultat visé ?",
+   "verso": "(Résultat visé + CF) / taux de MCV.",
+   "source": "Appl. 1, p. 9"
+  },
+  {
+   "id": "fi-03-c16",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Skate&Co : SR, MS et IS ?",
+   "verso": "347 222,22 € (6 945 skates) ; 152 777,78 € ; 30,56 %.",
+   "source": "Appl. 1, p. 9"
+  },
+  {
+   "id": "fi-03-c17",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "SR en volume 6 944,44 : quelle réponse ?",
+   "verso": "6 945 : arrondi obligatoire à l'unité supérieure.",
+   "source": "Appl. 1, p. 9"
+  },
+  {
+   "id": "fi-03-c18",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Levier : CA 1 000 000, CV 600 000, CF 300 000 ?",
+   "verso": "MCV 400 000 / résultat 100 000 = 4.",
+   "source": "II.D, p. 4"
+  },
+  {
+   "id": "fi-03-c19",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Entreprise X : Re 6,67 %, i 4 %, D/K 0,5. Rf ?",
+   "verso": "8 % avant IS (6 % après IS).",
+   "source": "III.C, p. 7"
+  },
+  {
+   "id": "fi-03-c20",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Clarisse H3 (D/K 7/3, i 4,5 %) avec Re 3 % ?",
+   "verso": "Rf = −0,5 % : effet de massue de −3,5 %.",
+   "source": "Appl. 2, p. 11"
+  },
+  {
+   "id": "fi-03-c21",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Sébastien : capitaux investis ?",
+   "verso": "400 000 + 96/360 × 1 500 000 = 800 000 €.",
+   "source": "Appl. 3, p. 12"
+  },
+  {
+   "id": "fi-03-c22",
+   "niveau": "bonus",
+   "type": "retenir",
+   "recto": "Sophie : Rf faible et endettement élevé ?",
+   "verso": "Plus on est endetté, plus la Re exigée est forte (massue).",
+   "source": "Appl. 4, p. 13"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Seuil de rentabilité et indice de sécurité",
+   "question": "Risque d'exploitation : seuil de rentabilité et indice de sécurité ; interpréter.",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "fi-2024-d2-q2-1",
+   "fois": 1
+  },
+  {
+   "regle": "Levier d'exploitation (autre indicateur du risque d'exploitation)",
+   "question": "Proposer un autre indicateur du risque d'exploitation (levier d'exploitation).",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.2",
+   "ref": "fi-2024-d2-q2-2",
+   "fois": 1
+  },
+  {
+   "regle": "Rentabilité économique après IS",
+   "question": "Définir la rentabilité économique et la calculer après IS.",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.3",
+   "ref": "fi-2024-d2-q2-3",
+   "fois": 1
+  },
+  {
+   "regle": "Taux d'intérêt des dettes et rentabilité financière (effet de levier)",
+   "question": "Taux d'intérêt des dettes financières ; rentabilité financière (effet de levier).",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.4",
+   "ref": "fi-2024-d2-q2-4",
+   "fois": 1
+  },
+  {
+   "regle": "Améliorer la rentabilité financière par l'endettement (effet de levier ou de massue)",
+   "question": "Comparer avec une autre société et expliquer comment améliorer la rentabilité financière.",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.5",
+   "ref": "fi-2024-d2-q2-5",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "Tombé une seule fois, mais en dossier entier (2024, dossier 2, 4,5 points).",
+ "points_cles": [
+  {
+   "texte": "MCV, taux de MCV, CR différentiel."
+  },
+  {
+   "texte": "SR = CF / TMCV ; en volume arrondi au supérieur."
+  },
+  {
+   "texte": "Point mort, marge et indice de sécurité, leviers pour abaisser le point mort."
+  },
+  {
+   "texte": "Levier d'exploitation = MCV / résultat."
+  },
+  {
+   "texte": "Capitaux économiques = AI + BFR ; capitaux financiers = CP + dettes nettes."
+  },
+  {
+   "texte": "Rf = RN / CP hors résultat ; Re = RE net d'IS / capitaux économiques."
+  },
+  {
+   "texte": "Rf = Re + (Re − i) × D/K ; effet de levier, effet de massue."
+  },
+  {
+   "texte": "Exemples : Skate&Co, X, Clarisse, Sébastien, Sophie."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "CR différentiel, SR, point mort, sécurité, levier d'exploitation",
+   "parties": "I et II (p. 2-4)"
+  },
+  {
+   "titre": "Rentabilité économique, financière, effet de levier",
+   "parties": "III (p. 5-7)"
+  },
+  {
+   "titre": "Skate&Co : refaire les 9 questions",
+   "parties": "IV (p. 8-10)"
+  },
+  {
+   "titre": "Clarisse, Sébastien, Sophie : refaire les calculs de levier",
+   "parties": "V à VII (p. 10-13)"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "fi-03-s1",
+   "invente": true,
+   "matiere": "fi",
+   "chapitres": [
+    "fi-03"
+   ],
+   "titre": "Rentabilité et risques de la SAS Ondéa",
+   "duree": 180,
+   "documents": "Aucun document autorisé. Calculatrice en mode examen (ou type « collège »).",
+   "consignes": "Sujet inventé à partir du cours du chapitre 3 (ce n'est pas un sujet officiel). 2 dossiers indépendants. Les calculs doivent apparaître ; pourcentages à deux décimales.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Le risque d'exploitation",
+     "points": 10,
+     "contexte": "La SAS Ondéa fabrique des planches de paddle gonflables. En N, elle a vendu 8 000 planches à 400 € HT.",
+     "annexes": [
+      {
+       "titre": "Annexe 1 · Charges de N (€)",
+       "colonnes": [
+        "Charge",
+        "Montant",
+        "Précision"
+       ],
+       "lignes": [
+        [
+         "Matières et accessoires",
+         "1 120 000",
+         "proportionnels aux quantités"
+        ],
+        [
+         "Main-d'œuvre de production",
+         "880 000",
+         "dont 240 000 de salaires fixes"
+        ],
+        [
+         "Commissions des distributeurs",
+         "160 000",
+         "5 % du CA"
+        ],
+        [
+         "Loyer et assurances",
+         "210 000",
+         ""
+        ],
+        [
+         "Dotations aux amortissements",
+         "180 000",
+         ""
+        ]
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 1,
+       "texte": "Rappelez la définition des charges fixes et variables et classez les charges."
+      },
+      {
+       "num": "1.2",
+       "points": 2,
+       "texte": "Présentez le compte de résultat différentiel (total et unitaire)."
+      },
+      {
+       "num": "1.3",
+       "points": 2.5,
+       "texte": "Calculez le seuil de rentabilité en valeur et en volume, le point mort (en mois) et l'indice de sécurité. Interprétez."
+      },
+      {
+       "num": "1.4",
+       "points": 1.5,
+       "texte": "Calculez le levier d'exploitation et expliquez ce qu'il signifie pour Ondéa."
+      },
+      {
+       "num": "1.5",
+       "points": 1.5,
+       "texte": "Quel CA faudrait-il réaliser pour obtenir un résultat de 600 000 € ?"
+      },
+      {
+       "num": "1.6",
+       "points": 1.5,
+       "texte": "Le dirigeant hésite entre deux actions : baisser le prix de 5 % pour vendre 15 % de planches en plus, ou automatiser une étape (+60 000 € de charges fixes, −10 € de coût variable unitaire). Conseillez-le."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Rentabilité et effet de levier",
+     "points": 10,
+     "contexte": "Ondéa veut financer une nouvelle ligne de production. Taux d'IS : 25 %.",
+     "annexes": [
+      {
+       "titre": "Annexe 2 · Bilan économique simplifié après investissement (k€)",
+       "colonnes": [
+        "Emplois",
+        "Montant",
+        "Ressources",
+        "H1",
+        "H2"
+       ],
+       "lignes": [
+        [
+         "Actif immobilisé",
+         "2 400",
+         "Capitaux propres (hors résultat)",
+         "3 200",
+         "1 600"
+        ],
+        [
+         "BFR",
+         "800",
+         "Dettes financières nettes (taux 5 %)",
+         "0",
+         "1 600"
+        ]
+       ],
+       "note": "Résultat d'exploitation attendu : 400 k€. Scénario pessimiste : 160 k€."
+      }
+     ],
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 1.5,
+       "texte": "Définissez la rentabilité économique et la rentabilité financière. Qui s'intéresse à chacune ?"
+      },
+      {
+       "num": "2.2",
+       "points": 2,
+       "texte": "Calculez la rentabilité économique après IS dans le scénario attendu et le scénario pessimiste."
+      },
+      {
+       "num": "2.3",
+       "points": 3,
+       "texte": "Calculez la rentabilité financière après IS dans chaque hypothèse de financement et chaque scénario, avec la formule de l'effet de levier. Vérifiez un résultat par le calcul direct."
+      },
+      {
+       "num": "2.4",
+       "points": 2,
+       "texte": "Quel est le taux de rentabilité économique minimal pour que l'endettement (H2) soit favorable ? Expliquez."
+      },
+      {
+       "num": "2.5",
+       "points": 1.5,
+       "texte": "Conseillez l'associé majoritaire, qui souhaite une rentabilité des capitaux propres élevée mais redoute le risque."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Charges fixes : indépendantes du niveau d'activité ; variables : proportionnelles à l'activité.",
+      "Variables : matières 1 120 000 ; main-d'œuvre variable 640 000 ; commissions 160 000 → 1 920 000.",
+      "Fixes : salaires fixes 240 000 ; loyer et assurances 210 000 ; amortissements 180 000 → 630 000."
+     ],
+     "bareme": "0,5 définitions ; 0,5 classement."
+    },
+    "1.2": {
+     "texte": [
+      "CA = 8 000 × 400 = 3 200 000 €.",
+      "CV = 1 920 000 (240 € l'unité) ; MCV = 1 280 000 (160 € l'unité), taux de MCV = 40 %.",
+      "Charges fixes 630 000 ; résultat = 650 000 € (81,25 € l'unité)."
+     ],
+     "bareme": "0,5 par ligne juste (CA, CV, MCV et taux, résultat)."
+    },
+    "1.3": {
+     "texte": [
+      "SR = 630 000 / 0,40 = 1 575 000 € ; en volume : 1 575 000 / 400 = 3 937,5, soit 3 938 planches (arrondi au supérieur).",
+      "Point mort = 1 575 000 / 3 200 000 × 12 = 5,9 mois, soit fin juin (activité supposée régulière).",
+      "MS = 3 200 000 − 1 575 000 = 1 625 000 € ; IS = 1 625 000 / 3 200 000 = 50,78 %.",
+      "Ondéa peut perdre la moitié de ses ventes avant d'être en perte : risque d'exploitation faible."
+     ],
+     "bareme": "0,75 SR ; 0,5 point mort ; 0,75 IS ; 0,5 interprétation."
+    },
+    "1.4": {
+     "texte": [
+      "Levier d'exploitation = MCV / résultat = 1 280 000 / 650 000 = 1,97.",
+      "Une variation de 1 % du CA entraîne une variation de 1,97 % du résultat, dans le même sens. Un levier proche de 2 traduit des charges fixes modérées : faible sensibilité, donc faible risque."
+     ],
+     "bareme": "0,75 + 0,75."
+    },
+    "1.5": {
+     "texte": [
+      "CA = (600 000 + 630 000) / 0,40 = 3 075 000 € — inférieur au CA actuel : Ondéa dépasse déjà cet objectif (résultat actuel 650 000)."
+     ],
+     "bareme": "1 calcul ; 0,5 remarque."
+    },
+    "1.6": {
+     "texte": [
+      "Coût variable unitaire actuel = 140 (matières) + 80 (main-d'œuvre variable) + 20 (commission 5 %) = 240 €.",
+      "Action 1 : prix 380 €, 9 200 planches. CV unitaire = 140 + 80 + 19 = 239 € ; MCV unitaire 141 € ; MCV = 1 297 200 ; résultat = 1 297 200 − 630 000 = 667 200 € ; taux de MCV 37,11 %, SR = 1 697 872 €, IS = 51,43 %.",
+      "Action 2 : CV unitaire 230 €, MCV unitaire 170 €, MCV = 1 360 000 ; CF = 690 000 ; résultat = 670 000 € ; taux de MCV 42,5 %, SR = 1 623 529 €, IS = 49,26 %.",
+      "Conseil : les deux actions donnent un résultat proche (+17 200 et +20 000). L'action 1 repose sur une hausse incertaine de 15 % des ventes ; l'action 2 ne dépend que de l'entreprise mais alourdit les charges fixes. Retenir l'automatisation, plus sûre, en surveillant le levier d'exploitation."
+     ],
+     "bareme": "0,5 par action ; 0,5 conseil."
+    },
+    "2.1": {
+     "texte": [
+      "Rentabilité économique : résultat d'exploitation net d'IS rapporté aux capitaux économiques (AI + BFR) ; elle mesure la performance industrielle et commerciale indépendamment du financement ; elle intéresse tous les apporteurs de capitaux et le dirigeant.",
+      "Rentabilité financière : résultat net rapporté aux capitaux propres hors résultat ; elle intéresse surtout les associés."
+     ],
+     "bareme": "0,75 + 0,75."
+    },
+    "2.2": {
+     "texte": [
+      "Capitaux économiques = 2 400 + 800 = 3 200 k€.",
+      "Attendu : Re = 400 × 0,75 / 3 200 = 9,38 %.",
+      "Pessimiste : Re = 160 × 0,75 / 3 200 = 3,75 %."
+     ],
+     "bareme": "0,5 capitaux ; 0,75 par scénario."
+    },
+    "2.3": {
+     "texte": [
+      "H1 (pas de dette) : Rf = Re, soit 9,38 % ou 3,75 %.",
+      "H2 : D/K = 1 600 / 1 600 = 1 ; taux après IS = 5 % × 0,75 = 3,75 %.",
+      "Attendu : Rf = 9,38 % + (9,38 % − 3,75 %) × 1 = 15,00 %.",
+      "Pessimiste : Rf = 3,75 % + (3,75 % − 3,75 %) × 1 = 3,75 % : effet nul.",
+      "Vérification (attendu, H2) : intérêts = 1 600 × 5 % = 80 ; RN = (400 − 80) × 0,75 = 240 ; Rf = 240 / 1 600 = 15,00 %."
+     ],
+     "bareme": "0,5 H1 ; 1,5 H2 ; 1 vérification."
+    },
+    "2.4": {
+     "texte": [
+      "L'effet de levier est positif tant que Re > coût de la dette. Après IS, le seuil est Re = 3,75 % (soit un résultat d'exploitation de 160 k€, le scénario pessimiste).",
+      "En dessous, l'endettement réduit la rentabilité des capitaux propres : effet de massue."
+     ],
+     "bareme": "1 seuil ; 1 explication."
+    },
+    "2.5": {
+     "texte": [
+      "L'endettement fait passer Rf de 9,38 % à 15 % dans le scénario attendu, et ne la dégrade pas dans le scénario pessimiste (effet nul).",
+      "Mais tout résultat inférieur à 160 k€ ou toute hausse du taux d'intérêt créerait un effet de massue ; l'endettement augmente aussi le risque financier (remboursements).",
+      "Conseil : H2 est favorable si les prévisions sont fiables et le taux fixe ; à défaut, un endettement plus modéré limite le risque."
+     ],
+     "bareme": "0,5 par argument."
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "Clarisse : tableau du passif libellé « Actif immobilisé 1000 / 500 / 300 ; BFR 500 / 700 ».",
+   "raison": "Lu comme capitaux propres 1 000 / 500 / 300 et dettes 0 / 500 / 700, ce qui redonne les calculs du cours."
+  },
+  {
+   "texte": "Clarisse H3 avec Re 3 % : effet de levier écrit « 0,035, soit −3,5 % ».",
+   "raison": "(0,03 − 0,045) × 7/3 = −0,035."
+  },
+  {
+   "texte": "Sébastien : « Rf = 0,029, soit 1,9 % ».",
+   "raison": "0,0395 + (0,0395 − 0,06) × 1 = 0,019, soit 1,9 %."
+  },
+  {
+   "texte": "Sébastien, question 4 : « rentabilité financière nette d'impôts » mais aucun impôt n'est appliqué dans la correction.",
+   "raison": "Taux d'IS non donné ; calcul repris tel quel."
+  },
+  {
+   "texte": "Rentabilité économique : dénominateur « capitaux propres hors résultat + dettes financières » puis « capitaux économiques ».",
+   "raison": "Les deux écritures sont reprises ; à l'examen, préciser celle retenue (dettes brutes ou nettes)."
+  },
+  {
+   "texte": "Titre : « Chapitre III – L'analyse de la rentabilité » en page de titre, « Chapitre IIII » en en-tête.",
+   "raison": "Chapitre 3 retenu."
+  }
+ ]
+}

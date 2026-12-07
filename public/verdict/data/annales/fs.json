@@ -1,0 +1,2215 @@
+{
+ "matiere": "fs",
+ "maj": "2026-12-05",
+ "sessions": [
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  "2024 NC",
+  2025,
+  2026,
+  "sujet zéro",
+  "sujet zéro 2027"
+ ],
+ "manquantes": [],
+ "notes": [
+  "2021, 2024, 2024 NC, 2025 et le corrigé du sujet zéro sont des scans : lus par reconnaissance de caractères.",
+  "« 2024 NC » : sujet et corrigé NC-24DCG-UE4 du projet.",
+  "Le sujet zéro 2027 suit le nouveau programme (approche par compétences, 2 dossiers).",
+  "Session 2019 volontairement exclue (avant la réforme du DCG, à la demande de Tony).",
+  "2026 : sujet en texte ; la proposition de corrigé (Compta Online) est un scan."
+ ],
+ "questions": [
+  {
+   "id": "fs-2020-d1-q1.1",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Qualifier les opérations du mois (ventes à 5,5 % et 10 %, prestations logistiques, achats France, UE et hors UE, maintenance, crédit-bail d'un véhicule de tourisme, avocat) et calculer la TVA due.",
+   "regles": [
+    "Taux réduits 5,5 % et 10 %, taux normal 20 %",
+    "Exigibilité : livraison pour les biens, encaissement pour les services (sauf option débits)",
+    "Acquisition intracommunautaire : autoliquidation",
+    "Importation : autoliquidation sur la CA3",
+    "Déduction des services : à l'encaissement chez le prestataire, sauf facture « débits »",
+    "Exclusion du droit à déduction des véhicules de tourisme"
+   ],
+   "chapitres": [
+    "fs-02a",
+    "fs-02b",
+    "fs-02c",
+    "fs-02d",
+    "fs-02e"
+   ],
+   "calculs": [
+    "tva-liquidation",
+    "tva-exigibilite"
+   ],
+   "notions": [
+    "Acquisitions intracommunautaires : autoliquidation",
+    "Importations : TVA à l'importation et autoliquidation",
+    "Taux de TVA (5,5 %, 10 %, 20 %, 2,10 %)",
+    "Exigibilité : livraison pour les biens, encaissement pour les services, acomptes",
+    "Naissance et délai du droit à déduction (biens à la livraison, services au paiement)",
+    "Exclusions du droit à déduction : véhicules de tourisme, hébergement, cadeaux de plus de 73 €",
+    "Liquidation d'une CA3 mensuelle (TVA due ou crédit)"
+   ]
+  },
+  {
+   "id": "fs-2020-d1-q1.2",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Argumenter l'intérêt d'opter pour le paiement de la TVA d'après les débits (impact de trésorerie).",
+   "regles": [
+    "Option pour les débits : TVA exigible dès la facturation, au lieu de l'encaissement"
+   ],
+   "chapitres": [
+    "fs-02c"
+   ],
+   "calculs": [],
+   "notions": [
+    "Option pour le paiement de la TVA d'après les débits"
+   ]
+  },
+  {
+   "id": "fs-2020-d1-q1.3",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Analyser la cession d'un local commercial acquis neuf en 2012 : TVA, régularisation et droits d'enregistrement selon le régime choisi.",
+   "regles": [
+    "Livraison d'un immeuble achevé depuis plus de 5 ans : exonérée, option possible",
+    "Régularisation de la TVA déduite sur immeuble (vingtièmes)",
+    "Droits d'enregistrement en l'absence de TVA"
+   ],
+   "chapitres": [
+    "fs-02a",
+    "fs-02d",
+    "fs-06a"
+   ],
+   "calculs": [],
+   "notions": [
+    "TVA immobilière : cession d'un immeuble achevé depuis plus ou moins de 5 ans, option",
+    "Régularisations : variation du coefficient, cession d'un immeuble, biens volés",
+    "Droits d'enregistrement sur la cession d'un immeuble selon le régime de TVA"
+   ]
+  },
+  {
+   "id": "fs-2020-d2-q2.1",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Calculer et qualifier le résultat de cession de titres de participation (méthode PEPS, deux lots).",
+   "regles": [
+    "Plus-value à long terme si titres de participation détenus depuis au moins 2 ans, sinon court terme"
+   ],
+   "chapitres": [
+    "fs-04c"
+   ],
+   "calculs": [
+    "pv-pro"
+   ],
+   "notions": [
+    "Titres de participation : qualification (2 ans, 5 %), plus-value exonérée et quote-part de 12 %"
+   ]
+  },
+  {
+   "id": "fs-2020-d2-q2.2",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Analyser le traitement fiscal de la cession des titres de participation.",
+   "regles": [
+    "Plus-value nette à long terme sur titres de participation : exonérée sauf quote-part de frais et charges de 12 %",
+    "Plus-value à court terme : imposée au taux normal"
+   ],
+   "chapitres": [
+    "fs-04c"
+   ],
+   "calculs": [],
+   "notions": [
+    "Titres de participation : qualification (2 ans, 5 %), plus-value exonérée et quote-part de 12 %"
+   ]
+  },
+  {
+   "id": "fs-2020-d2-q2.3",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Conseiller sur l'opportunité de reporter la cession de quelques jours (seuil des 2 ans de détention).",
+   "regles": [
+    "Délai de détention de 2 ans pour le long terme"
+   ],
+   "chapitres": [
+    "fs-04c"
+   ],
+   "calculs": [],
+   "notions": [
+    "Titres de participation : qualification (2 ans, 5 %), plus-value exonérée et quote-part de 12 %"
+   ]
+  },
+  {
+   "id": "fs-2020-d2-q2.4",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Calculer la dépréciation de titres de participation et exposer son traitement fiscal.",
+   "regles": [
+    "Dépréciation des titres de participation : régime du long terme, non déductible"
+   ],
+   "chapitres": [
+    "fs-04c"
+   ],
+   "calculs": [],
+   "notions": [
+    "Dépréciation des titres de participation"
+   ]
+  },
+  {
+   "id": "fs-2020-d2-q2.5",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.5 à 2.7",
+   "question": "Justifier le recours au rescrit fiscal et rédiger la situation de fait et la question posée.",
+   "regles": [
+    "Rescrit fiscal (art. L. 80 B LPF) : prise de position formelle opposable à l'administration"
+   ],
+   "chapitres": [
+    "fs-02c",
+    "fs-08a"
+   ],
+   "calculs": [],
+   "notions": [
+    "Taux de TVA (5,5 %, 10 %, 20 %, 2,10 %)",
+    "Rescrit fiscal"
+   ]
+  },
+  {
+   "id": "fs-2020-d3-q3.1",
+   "annee": 2020,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Rédiger une présentation de l'IFI (champ, base, imposition) OU du prélèvement à la source sur les salaires.",
+   "regles": [
+    "IFI : redevables, assiette immobilière, seuil, barème",
+    "Prélèvement à la source : taux, retenue, régularisation"
+   ],
+   "chapitres": [
+    "fs-06b",
+    "fs-05e"
+   ],
+   "calculs": [],
+   "notions": [
+    "Prélèvement à la source : taux, retenue, régularisation",
+    "IFI : redevables, assiette (biens professionnels, résidence principale, dettes), barème"
+   ]
+  },
+  {
+   "id": "fs-2021-d1-q1.1",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Calculer les acomptes théoriques de TVA du régime réel simplifié et leurs dates.",
+   "regles": [
+    "RSI : acomptes de 55 % (juillet) et 40 % (décembre) de la TVA due l'année précédente avant déduction de la TVA sur immobilisations"
+   ],
+   "chapitres": [
+    "fs-02e"
+   ],
+   "calculs": [],
+   "notions": [
+    "Réel simplifié : acomptes (55 %, 40 %), modulation et sanction"
+   ]
+  },
+  {
+   "id": "fs-2021-d1-q1.2",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Évaluer la possibilité de diminuer le premier acompte de TVA (modulation).",
+   "regles": [
+    "Modulation des acomptes RSI : possible si la TVA due est inférieure d'au moins 10 %"
+   ],
+   "chapitres": [
+    "fs-02e"
+   ],
+   "calculs": [],
+   "notions": [
+    "Réel simplifié : acomptes (55 %, 40 %), modulation et sanction"
+   ]
+  },
+  {
+   "id": "fs-2021-d1-q1.3",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Note sur les risques de la modulation de l'acompte (majoration).",
+   "regles": [
+    "Erreur de modulation de plus de 10 % : majoration de 5 % et intérêt de retard"
+   ],
+   "chapitres": [
+    "fs-02e",
+    "fs-08b"
+   ],
+   "calculs": [],
+   "notions": [
+    "Réel simplifié : acomptes (55 %, 40 %), modulation et sanction",
+    "Sanctions des retards : intérêt de retard, majorations de 5 % et de 10 %"
+   ]
+  },
+  {
+   "id": "fs-2021-d1-q1.4",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Argumenter l'opportunité de la franchise en base de TVA (pas de déduction, investissement prévu).",
+   "regles": [
+    "Franchise en base : pas de TVA facturée ni déduite, seuils, option pour le paiement de la TVA"
+   ],
+   "chapitres": [
+    "fs-02e",
+    "fs-02d"
+   ],
+   "calculs": [],
+   "notions": [
+    "Franchise en base : intérêt et limites"
+   ]
+  },
+  {
+   "id": "fs-2021-d2-q2.1",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Calculer et qualifier la plus-value réalisée sur un local détruit par sinistre (société à l'IS).",
+   "regles": [
+    "Plus-value à court terme à hauteur des amortissements, long terme au-delà si détention ≥ 2 ans ; à l'IS tout est à court terme sauf titres"
+   ],
+   "chapitres": [
+    "fs-04c",
+    "fs-03f"
+   ],
+   "calculs": [
+    "pv-pro"
+   ],
+   "notions": [
+    "Plus et moins-values professionnelles : calcul et qualification court / long terme",
+    "Plus-values à court terme à l'IS (VMP, immobilisations, sinistre)"
+   ]
+  },
+  {
+   "id": "fs-2021-d2-q2.2",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Optimiser le traitement fiscal de la plus-value de sinistre pour maximiser le déficit.",
+   "regles": [
+    "Étalement de la plus-value de sinistre (provision pour impôt / réintégration sur la durée d'amortissement)"
+   ],
+   "chapitres": [
+    "fs-04c",
+    "fs-03f"
+   ],
+   "calculs": [],
+   "notions": [
+    "Plus-values de sinistre : étalement",
+    "Plus-values à court terme à l'IS (VMP, immobilisations, sinistre)"
+   ]
+  },
+  {
+   "id": "fs-2021-d2-q2.3",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Déterminer le résultat fiscal d'une SARL à l'IS (rémunération du gérant majoritaire, intérêts de compte courant, assurance homme clé, plus-value).",
+   "regles": [
+    "Rémunération du gérant majoritaire déductible (art. 62)",
+    "Intérêts de compte courant : limite du taux moyen (TMPV) et capital libéré",
+    "Assurance homme clé : primes déductibles, indemnité imposable, étalement possible"
+   ],
+   "chapitres": [
+    "fs-04b",
+    "fs-03d",
+    "fs-03c"
+   ],
+   "calculs": [
+    "rf-passage"
+   ],
+   "notions": [
+    "Indemnités d'assurance (homme clé) : imposition et étalement",
+    "Primes d'assurance-vie et homme clé, assurances des véhicules",
+    "Intérêts de comptes courants d'associés (taux maximal)",
+    "Rémunération des dirigeants et des administrateurs",
+    "Intérêts des comptes courants à l'IS"
+   ]
+  },
+  {
+   "id": "fs-2021-d2-q2.4",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Présenter le report en arrière des déficits et calculer la créance d'IS.",
+   "regles": [
+    "Report en arrière : sur le bénéfice de N-1, limité à 1 M€, hors bénéfices distribués ; créance au taux de l'IS"
+   ],
+   "chapitres": [
+    "fs-04d"
+   ],
+   "calculs": [
+    "deficit-report"
+   ],
+   "notions": [
+    "Report en arrière des déficits et créance"
+   ]
+  },
+  {
+   "id": "fs-2021-d3-q3.1",
+   "annee": 2021,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Note sur les options TS (frais réels), RCM (PFU ou barème) et revenus fonciers (micro ou réel) pour alléger l'IR.",
+   "regles": [
+    "Frais réels ou déduction forfaitaire de 10 %",
+    "PFU 12,8 % ou option globale pour le barème",
+    "Micro-foncier ou régime réel"
+   ],
+   "chapitres": [
+    "fs-05b",
+    "fs-05c"
+   ],
+   "calculs": [],
+   "notions": [
+    "Salaires : frais réels ou déduction de 10 %",
+    "Revenus fonciers : micro-foncier ou réel, déficit foncier",
+    "Dividendes : PFU ou option pour le barème (abattement de 40 %, CSG déductible)"
+   ]
+  },
+  {
+   "id": "fs-2021-d4-q4.1",
+   "annee": 2021,
+   "dossier": 4,
+   "numero": "4.1",
+   "question": "Rattachement d'un enfant majeur étudiant ou déduction d'une pension alimentaire.",
+   "regles": [
+    "Rattachement : moins de 21 ans, ou moins de 25 ans si étudiant ; ou pension alimentaire déductible plafonnée"
+   ],
+   "chapitres": [
+    "fs-05a",
+    "fs-05e"
+   ],
+   "calculs": [],
+   "notions": [
+    "Rattachement d'un enfant majeur ou pension alimentaire",
+    "Nombre de parts et quotient familial",
+    "Crédits d'impôt (garde d'enfants) et charges déductibles (pension alimentaire)"
+   ]
+  },
+  {
+   "id": "fs-2022-d1-q1.1",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Justifier le régime d'assujetti partiel (dividendes hors champ).",
+   "regles": [
+    "Opérations hors champ : coefficient d'assujettissement inférieur à 1"
+   ],
+   "chapitres": [
+    "fs-02d",
+    "fs-02a"
+   ],
+   "calculs": [],
+   "notions": [
+    "Qualifier une opération : imposable, exonérée ou hors champ (dividendes, produits financiers, indemnités, VMP)",
+    "Coefficient de déduction : assujettissement, taxation, admission"
+   ]
+  },
+  {
+   "id": "fs-2022-d1-q1.2",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Note sur les composantes du coefficient de déduction et le droit à déduction selon l'affectation des biens.",
+   "regles": [
+    "Coefficient de déduction = assujettissement × taxation × admission",
+    "Biens hors champ : pas de déduction ; biens mixtes : coefficient"
+   ],
+   "chapitres": [
+    "fs-02d"
+   ],
+   "calculs": [
+    "tva-coef"
+   ],
+   "notions": [
+    "Coefficient de déduction : assujettissement, taxation, admission"
+   ]
+  },
+  {
+   "id": "fs-2022-d1-q1.3",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Liquider la TVA du mois (export, acompte sur prestation, cession de machine, usage privé d'un camion, livraisons intracommunautaires, dividendes, cadeaux, acquisition intracommunautaire, bien mixte).",
+   "regles": [
+    "Export et LIC exonérées",
+    "Exigibilité des prestations à l'encaissement",
+    "Prestation à soi-même : usage privé d'un bien de l'entreprise",
+    "Cadeaux : déduction si ≤ 73 € TTC par bénéficiaire et par an",
+    "Acquisition intracommunautaire : autoliquidation"
+   ],
+   "chapitres": [
+    "fs-02a",
+    "fs-02b",
+    "fs-02c",
+    "fs-02d",
+    "fs-02e"
+   ],
+   "calculs": [
+    "tva-liquidation",
+    "tva-coef"
+   ],
+   "notions": [
+    "Qualifier une opération : imposable, exonérée ou hors champ (dividendes, produits financiers, indemnités, VMP)",
+    "Livraisons à soi-même et prélèvements pour usage privé (prélèvement en stock, usage privé d'un bien)",
+    "Cession de biens d'investissement mobiliers et de véhicules d'occasion",
+    "Exportations et livraisons intracommunautaires exonérées",
+    "Acquisitions intracommunautaires : autoliquidation",
+    "Taux de TVA (5,5 %, 10 %, 20 %, 2,10 %)",
+    "Exigibilité : livraison pour les biens, encaissement pour les services, acomptes",
+    "Coefficient de déduction : assujettissement, taxation, admission",
+    "Exclusions du droit à déduction : véhicules de tourisme, hébergement, cadeaux de plus de 73 €",
+    "Liquidation d'une CA3 mensuelle (TVA due ou crédit)"
+   ]
+  },
+  {
+   "id": "fs-2022-d1-q1.4",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Justifier et calculer la régularisation de TVA sur un ensemble informatique.",
+   "regles": [
+    "Régularisation annuelle si le coefficient varie de plus de 10 points"
+   ],
+   "chapitres": [
+    "fs-02d"
+   ],
+   "calculs": [
+    "tva-coef"
+   ],
+   "notions": [
+    "Régularisations : variation du coefficient, cession d'un immeuble, biens volés"
+   ]
+  },
+  {
+   "id": "fs-2022-d1-q1.5",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Créances irrécouvrables après liquidation judiciaire : problème de droit, règle, conséquences TVA.",
+   "regles": [
+    "Récupération de la TVA sur créance irrécouvrable dès le jugement de liquidation (art. 272 CGI), facture rectificative"
+   ],
+   "chapitres": [
+    "fs-02c"
+   ],
+   "calculs": [],
+   "notions": [
+    "Créances irrécouvrables et affaires impayées"
+   ]
+  },
+  {
+   "id": "fs-2022-d2-q2.1",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Conditions permettant à une SARL d'imposer ses résultats à l'IR (SARL de famille).",
+   "regles": [
+    "SARL de famille : option pour l'IR (associés parents en ligne directe, frères et sœurs, conjoints)"
+   ],
+   "chapitres": [
+    "fs-03a",
+    "fs-03b",
+    "fs-04a"
+   ],
+   "calculs": [],
+   "notions": [
+    "SARL de famille et sociétés à l'IR : conditions de l'option",
+    "Options entre IR et IS (SARL de famille, option temporaire des jeunes sociétés, option pour l'IS)"
+   ]
+  },
+  {
+   "id": "fs-2022-d2-q2.2",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Déterminer le résultat fiscal BIC d'une SARL de famille (plus-value, écart de conversion, rémunération des gérants associés, charges sociales, intérêts de compte courant).",
+   "regles": [
+    "Plus-values court terme / long terme",
+    "Écarts de conversion : imposables",
+    "Rémunération des associés d'une société à l'IR non déductible",
+    "Intérêts de compte courant : limite du taux"
+   ],
+   "chapitres": [
+    "fs-03c",
+    "fs-03d",
+    "fs-03f",
+    "fs-03g"
+   ],
+   "calculs": [
+    "rf-passage",
+    "pv-pro"
+   ],
+   "notions": [
+    "Répartition du bénéfice d'une société à l'IR et cotisations sociales des dirigeants",
+    "Écarts de conversion et pertes ou gains de change",
+    "Rémunération de l'exploitant et des associés d'une société à l'IR",
+    "Intérêts de comptes courants d'associés (taux maximal)",
+    "Plus et moins-values professionnelles : calcul et qualification court / long terme"
+   ]
+  },
+  {
+   "id": "fs-2022-d2-q2.3",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Simuler le passage à l'IS : résultat fiscal, liquidation (taux réduit PME), paiement (acomptes et solde).",
+   "regles": [
+    "Résultat fiscal à l'IS",
+    "Taux réduit 15 % PME et taux normal 25 %",
+    "Acomptes trimestriels et solde"
+   ],
+   "chapitres": [
+    "fs-04b",
+    "fs-04d",
+    "fs-04a"
+   ],
+   "calculs": [
+    "is-calcul"
+   ],
+   "notions": [
+    "Options entre IR et IS (SARL de famille, option temporaire des jeunes sociétés, option pour l'IS)",
+    "Rémunération des dirigeants et des administrateurs",
+    "Taux réduit des PME : conditions et calcul de l'IS",
+    "Acomptes et solde de l'IS"
+   ]
+  },
+  {
+   "id": "fs-2022-d2-q2.4",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Note sur l'imposition chez les associés du bénéfice d'une société à l'IR au régime réel.",
+   "regles": [
+    "Imposition de la quote-part de bénéfice au nom de chaque associé, dans sa catégorie"
+   ],
+   "chapitres": [
+    "fs-03a",
+    "fs-03g"
+   ],
+   "calculs": [],
+   "notions": [
+    "Transparence fiscale : imposition du bénéfice chez les associés d'une société à l'IR"
+   ]
+  },
+  {
+   "id": "fs-2022-d2-q2.5",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.5",
+   "question": "Déterminer le montant BIC imposable d'une associée.",
+   "regles": [
+    "Quote-part du résultat fiscal + rémunération non déductible"
+   ],
+   "chapitres": [
+    "fs-03g",
+    "fs-03a"
+   ],
+   "calculs": [],
+   "notions": [
+    "Transparence fiscale : imposition du bénéfice chez les associés d'une société à l'IR",
+    "Répartition du bénéfice d'une société à l'IR et cotisations sociales des dirigeants"
+   ]
+  },
+  {
+   "id": "fs-2022-d2-q2.6",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.6",
+   "question": "Catégorie et montant imposable des loyers d'un meublé de tourisme.",
+   "regles": [
+    "Location meublée : BIC (micro-BIC avec abattement)"
+   ],
+   "chapitres": [
+    "fs-05c",
+    "fs-05b",
+    "fs-03b",
+    "fs-03g"
+   ],
+   "calculs": [],
+   "notions": [
+    "Location meublée (LMNP) : BIC",
+    "Régimes micro et réels : choix du régime"
+   ]
+  },
+  {
+   "id": "fs-2022-d2-q2.7",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.7",
+   "question": "Calculer la plus-value immobilière imposable et son taux.",
+   "regles": [
+    "Plus-value immobilière des particuliers : prix d'acquisition majoré, abattements pour durée de détention, taux de 19 %"
+   ],
+   "chapitres": [
+    "fs-05d"
+   ],
+   "calculs": [],
+   "notions": [
+    "Plus-value immobilière des particuliers : calcul, abattements, taux"
+   ]
+  },
+  {
+   "id": "fs-2023-d1-q1.1",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "RSI : date et montant du second acompte de TVA, justifier sa limitation.",
+   "regles": [
+    "RSI : second acompte de 40 % en décembre, modulation possible"
+   ],
+   "chapitres": [
+    "fs-02e"
+   ],
+   "calculs": [],
+   "notions": [
+    "Réel simplifié : acomptes (55 %, 40 %), modulation et sanction"
+   ]
+  },
+  {
+   "id": "fs-2023-d1-q1.2",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Justifier le passage obligatoire au réel normal.",
+   "regles": [
+    "Seuils de CA et TVA annuelle > 15 000 € : réel normal"
+   ],
+   "chapitres": [
+    "fs-02e"
+   ],
+   "calculs": [],
+   "notions": [
+    "Seuils des régimes (réel normal, réel simplifié, franchise) et options"
+   ]
+  },
+  {
+   "id": "fs-2023-d1-q1.3",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Présenter l'imposition à la TVA des locations d'immeubles.",
+   "regles": [
+    "Locations nues de locaux : exonérées, option possible pour les locaux professionnels"
+   ],
+   "chapitres": [
+    "fs-02a"
+   ],
+   "calculs": [],
+   "notions": [
+    "Locations d'immeubles nus : exonération et option pour la TVA"
+   ]
+  },
+  {
+   "id": "fs-2023-d1-q1.4",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Note sur les conséquences de l'option pour la TVA sur les loyers (bailleur et locataires).",
+   "regles": [
+    "Option : droit à déduction pour le bailleur ; TVA récupérable pour le locataire redevable, coût pour le locataire en franchise"
+   ],
+   "chapitres": [
+    "fs-02a",
+    "fs-02d",
+    "fs-02e"
+   ],
+   "calculs": [],
+   "notions": [
+    "Locations d'immeubles nus : exonération et option pour la TVA",
+    "Franchise en base : intérêt et limites"
+   ]
+  },
+  {
+   "id": "fs-2023-d1-q1.5",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Liquider la TVA de février (acompte sur livraison, LIC, encaissement d'une réparation, loyers exonérés, importation, crédit-bail VP, bien affecté à l'activité exonérée, cession d'un photocopieur).",
+   "regles": [
+    "Depuis 2023 : TVA exigible à l'encaissement des acomptes sur livraisons",
+    "Coefficient de taxation",
+    "Importation : autoliquidation",
+    "Véhicules de tourisme exclus"
+   ],
+   "chapitres": [
+    "fs-02a",
+    "fs-02b",
+    "fs-02c",
+    "fs-02d"
+   ],
+   "calculs": [
+    "tva-liquidation",
+    "tva-exigibilite",
+    "tva-coef"
+   ],
+   "notions": [
+    "Locations d'immeubles nus : exonération et option pour la TVA",
+    "Cession de biens d'investissement mobiliers et de véhicules d'occasion",
+    "Exportations et livraisons intracommunautaires exonérées",
+    "Importations : TVA à l'importation et autoliquidation",
+    "Exigibilité : livraison pour les biens, encaissement pour les services, acomptes",
+    "Naissance et délai du droit à déduction (biens à la livraison, services au paiement)",
+    "Mentions de la facture : condition de forme de la déduction",
+    "Coefficient de déduction : assujettissement, taxation, admission",
+    "Exclusions du droit à déduction : véhicules de tourisme, hébergement, cadeaux de plus de 73 €"
+   ]
+  },
+  {
+   "id": "fs-2023-d2-q2.1",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Déterminer le résultat fiscal à l'IS (SICAV, quote-part de SNC déficitaire, rémunération du gérant, taxe sur véhicules, don, provision pour perte de change, amende, amortissement d'un véhicule de tourisme).",
+   "regles": [
+    "Écarts de valeur liquidative des OPCVM imposables",
+    "Quote-part de résultat d'une société de personnes",
+    "Taxes sur véhicules et amendes non déductibles",
+    "Dons : non déductibles, réduction d'impôt",
+    "Amortissement excédentaire des véhicules de tourisme"
+   ],
+   "chapitres": [
+    "fs-04b",
+    "fs-03d",
+    "fs-03e",
+    "fs-04e"
+   ],
+   "calculs": [
+    "rf-passage"
+   ],
+   "notions": [
+    "Impôts non déductibles (taxes sur les véhicules) et amendes",
+    "Dons et mécénat",
+    "Amortissement des véhicules de tourisme (plafond)",
+    "Provisions : perte de change, créances douteuses",
+    "Quote-part de résultat d'une société de personnes",
+    "OPCVM et SICAV : écarts de valeur liquidative",
+    "Rémunération des dirigeants et des administrateurs",
+    "Impôts non déductibles à l'IS (IS, taxes sur les véhicules)",
+    "Réduction d'impôt mécénat"
+   ]
+  },
+  {
+   "id": "fs-2023-d2-q2.2",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Confirmer le bénéfice du régime de faveur des PME et ses conséquences.",
+   "regles": [
+    "Taux réduit de 15 % : CA < 10 M€, capital libéré, détenu à 75 % par des personnes physiques"
+   ],
+   "chapitres": [
+    "fs-04d"
+   ],
+   "calculs": [
+    "is-calcul"
+   ],
+   "notions": [
+    "Taux réduit des PME : conditions et calcul de l'IS"
+   ]
+  },
+  {
+   "id": "fs-2023-d2-q2.3",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Note sur un examen de comptabilité : lieu, document à transmettre et délai, garanties.",
+   "regles": [
+    "Examen de comptabilité : au bureau, envoi du FEC sous 15 jours, garanties (charte, avis)"
+   ],
+   "chapitres": [
+    "fs-08a"
+   ],
+   "calculs": [],
+   "notions": [
+    "Examen de comptabilité : lieu, FEC sous 15 jours, garanties"
+   ]
+  },
+  {
+   "id": "fs-2023-d3-q3.1",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Rattachement d'un enfant étudiant de 22 ans au foyer fiscal et avantages.",
+   "regles": [
+    "Rattachement possible jusqu'à 25 ans s'il poursuit ses études ; demi-part"
+   ],
+   "chapitres": [
+    "fs-05a"
+   ],
+   "calculs": [],
+   "notions": [
+    "Rattachement d'un enfant majeur ou pension alimentaire",
+    "Nombre de parts et quotient familial"
+   ]
+  },
+  {
+   "id": "fs-2023-d3-q3.2",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Modalités d'imposition des dividendes et des loyers, préconisations.",
+   "regles": [
+    "PFU ou barème avec abattement de 40 % et CSG déductible",
+    "Micro-foncier ou réel"
+   ],
+   "chapitres": [
+    "fs-05c"
+   ],
+   "calculs": [],
+   "notions": [
+    "Revenus fonciers : micro-foncier ou réel, déficit foncier",
+    "Dividendes : PFU ou option pour le barème (abattement de 40 %, CSG déductible)"
+   ]
+  },
+  {
+   "id": "fs-2023-d3-q3.3",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Déterminer si les époux sont redevables de l'IFI.",
+   "regles": [
+    "IFI : seuil de 1,3 M€, abattement de 30 % sur la résidence principale, biens professionnels exonérés, dettes déductibles"
+   ],
+   "chapitres": [
+    "fs-06b"
+   ],
+   "calculs": [],
+   "notions": [
+    "IFI : redevables, assiette (biens professionnels, résidence principale, dettes), barème"
+   ]
+  },
+  {
+   "id": "fs-2024-d1-q1.1",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Trois raisons pour lesquelles l'entreprise ne peut pas relever du réel simplifié de TVA.",
+   "regles": [
+    "Seuils de CA du RSI, TVA annuelle > 15 000 €"
+   ],
+   "chapitres": [
+    "fs-02e"
+   ],
+   "calculs": [],
+   "notions": [
+    "Seuils des régimes (réel normal, réel simplifié, franchise) et options"
+   ]
+  },
+  {
+   "id": "fs-2024-d1-q1.2",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Territorialité des ventes à distance à des particuliers italiens.",
+   "regles": [
+    "Ventes à distance intracommunautaires : taxables dans l'État d'arrivée au-delà de 10 000 €"
+   ],
+   "chapitres": [
+    "fs-02b"
+   ],
+   "calculs": [],
+   "notions": [
+    "Ventes à distance à des particuliers de l'UE"
+   ]
+  },
+  {
+   "id": "fs-2024-d1-q1.3",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Liquider la TVA de mai (ventes France, LIC, ventes à distance, acomptes reçus, prestations de pose, prélèvement pour usage privé, acquisitions intracommunautaires, publicité).",
+   "regles": [
+    "Exigibilité des acomptes sur livraisons",
+    "Prestations : encaissement",
+    "Prélèvement pour usage privé : livraison à soi-même taxable",
+    "Acquisition intracommunautaire : autoliquidation"
+   ],
+   "chapitres": [
+    "fs-02a",
+    "fs-02b",
+    "fs-02c",
+    "fs-02d"
+   ],
+   "calculs": [
+    "tva-liquidation",
+    "tva-exigibilite"
+   ],
+   "notions": [
+    "Livraisons à soi-même et prélèvements pour usage privé (prélèvement en stock, usage privé d'un bien)",
+    "Exportations et livraisons intracommunautaires exonérées",
+    "Acquisitions intracommunautaires : autoliquidation",
+    "Ventes à distance à des particuliers de l'UE",
+    "Exigibilité : livraison pour les biens, encaissement pour les services, acomptes",
+    "Option pour le paiement de la TVA d'après les débits",
+    "Naissance et délai du droit à déduction (biens à la livraison, services au paiement)"
+   ]
+  },
+  {
+   "id": "fs-2024-d1-q1.4",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Conséquences d'une activité exonérée de formation sur le droit à déduction.",
+   "regles": [
+    "Coefficient de taxation pour les biens à usage mixte"
+   ],
+   "chapitres": [
+    "fs-02d"
+   ],
+   "calculs": [
+    "tva-coef"
+   ],
+   "notions": [
+    "Coefficient de déduction : assujettissement, taxation, admission"
+   ]
+  },
+  {
+   "id": "fs-2024-d1-q1.5",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Impact sur le résultat de cession de l'absence d'option pour la TVA sur la vente d'un local.",
+   "regles": [
+    "Cession d'immeuble de plus de 5 ans exonérée ; régularisation de la TVA déduite (vingtièmes)"
+   ],
+   "chapitres": [
+    "fs-02a",
+    "fs-02d"
+   ],
+   "calculs": [],
+   "notions": [
+    "TVA immobilière : cession d'un immeuble achevé depuis plus ou moins de 5 ans, option",
+    "Régularisations : variation du coefficient, cession d'un immeuble, biens volés"
+   ]
+  },
+  {
+   "id": "fs-2024-d2-q2.1",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Déterminer le résultat fiscal à l'IS (rémunération de la gérante, cession de titres de participation, VMP, pertes et gains de change, dividendes mère-fille, amortissements différés et excédentaires, concession de brevet).",
+   "regles": [
+    "Titres de participation : long terme, quote-part de 12 %",
+    "Gain de change latent imposable",
+    "Régime mère-fille : quote-part de frais et charges de 5 %",
+    "Amortissements irrégulièrement différés non déductibles",
+    "Concession de brevet : taux de 10 %"
+   ],
+   "chapitres": [
+    "fs-04b",
+    "fs-04c",
+    "fs-03e",
+    "fs-03c"
+   ],
+   "calculs": [
+    "rf-passage",
+    "pv-pro"
+   ],
+   "notions": [
+    "Écarts de conversion et pertes ou gains de change",
+    "Amortissements différés et dérogatoires (durée d'usage)",
+    "Régime mère-fille : conditions et quote-part de 5 %",
+    "Rémunération des dirigeants et des administrateurs",
+    "Titres de participation : qualification (2 ans, 5 %), plus-value exonérée et quote-part de 12 %",
+    "Plus-values à court terme à l'IS (VMP, immobilisations, sinistre)",
+    "Brevets : régime de faveur à 10 %"
+   ]
+  },
+  {
+   "id": "fs-2024-d2-q2.2",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Calculer l'IS (taux réduit et normal) et le résultat net comptable.",
+   "regles": [
+    "Taux de 15 % jusqu'à 42 500 €, 25 % au-delà"
+   ],
+   "chapitres": [
+    "fs-04d"
+   ],
+   "calculs": [
+    "is-calcul"
+   ],
+   "notions": [
+    "Taux réduit des PME : conditions et calcul de l'IS"
+   ]
+  },
+  {
+   "id": "fs-2024-d2-q2.3",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Justifier la faisabilité de l'option pour l'IR d'une SARL nouvelle.",
+   "regles": [
+    "Option temporaire pour l'IR (sociétés de moins de 5 ans, conditions de taille et de détention)"
+   ],
+   "chapitres": [
+    "fs-03a",
+    "fs-03b",
+    "fs-04a"
+   ],
+   "calculs": [],
+   "notions": [
+    "Options entre IR et IS (SARL de famille, option temporaire des jeunes sociétés, option pour l'IS)"
+   ]
+  },
+  {
+   "id": "fs-2024-d2-q2.4",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Conséquences d'un déficit avec ou sans option pour l'IR.",
+   "regles": [
+    "Option IR : déficit imputé chez les associés ; IS : report en avant"
+   ],
+   "chapitres": [
+    "fs-03a",
+    "fs-03b",
+    "fs-04d",
+    "fs-04a"
+   ],
+   "calculs": [],
+   "notions": [
+    "Transparence fiscale : imposition du bénéfice chez les associés d'une société à l'IR",
+    "Options entre IR et IS (SARL de famille, option temporaire des jeunes sociétés, option pour l'IS)",
+    "Report en avant des déficits"
+   ]
+  },
+  {
+   "id": "fs-2024-d3-q3.1",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Revenu net catégoriel traitements et salaires du foyer.",
+   "regles": [
+    "Déduction forfaitaire de 10 % ou frais réels"
+   ],
+   "chapitres": [
+    "fs-05b"
+   ],
+   "calculs": [],
+   "notions": [
+    "Salaires : frais réels ou déduction de 10 %",
+    "Rémunération des dirigeants imposée en TS"
+   ]
+  },
+  {
+   "id": "fs-2024-d3-q3.2",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Comparer PFU et barème pour des dividendes.",
+   "regles": [
+    "PFU 12,8 % ou barème avec abattement de 40 %"
+   ],
+   "chapitres": [
+    "fs-05c"
+   ],
+   "calculs": [],
+   "notions": [
+    "Dividendes : PFU ou option pour le barème (abattement de 40 %, CSG déductible)"
+   ]
+  },
+  {
+   "id": "fs-2024-d3-q3.3",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Calculer l'impôt sur la plus-value de cession d'un appartement.",
+   "regles": [
+    "Plus-value immobilière : abattement pour durée de détention, taux de 19 %"
+   ],
+   "chapitres": [
+    "fs-05d"
+   ],
+   "calculs": [],
+   "notions": [
+    "Plus-value immobilière des particuliers : calcul, abattements, taux"
+   ]
+  },
+  {
+   "id": "fs-2024-d3-q3.4",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.4",
+   "question": "Qualifier une demande de justificatifs de l'administration et rassurer.",
+   "regles": [
+    "Contrôle sur pièces / demande de renseignements"
+   ],
+   "chapitres": [
+    "fs-05e",
+    "fs-08a"
+   ],
+   "calculs": [],
+   "notions": [
+    "Crédits d'impôt (garde d'enfants) et charges déductibles (pension alimentaire)",
+    "Contrôle sur pièces et demande de justifications"
+   ]
+  },
+  {
+   "id": "fs-2024nc-d1-q1.1",
+   "annee": "2024 NC",
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Qualifier les activités au regard du champ de la TVA (placements financiers).",
+   "regles": [
+    "Produits financiers de la simple détention : hors champ"
+   ],
+   "chapitres": [
+    "fs-02a"
+   ],
+   "calculs": [],
+   "notions": [
+    "Qualifier une opération : imposable, exonérée ou hors champ (dividendes, produits financiers, indemnités, VMP)"
+   ]
+  },
+  {
+   "id": "fs-2024nc-d1-q1.2",
+   "annee": "2024 NC",
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Déterminer le régime de TVA applicable.",
+   "regles": [
+    "Seuils des régimes d'imposition"
+   ],
+   "chapitres": [
+    "fs-02e"
+   ],
+   "calculs": [],
+   "notions": [
+    "Seuils des régimes (réel normal, réel simplifié, franchise) et options"
+   ]
+  },
+  {
+   "id": "fs-2024nc-d1-q1.3",
+   "annee": "2024 NC",
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Liquider la TVA de décembre (livraisons, prestation avec acompte, LIC, export, importation avec frais de douane, AIC, objets publicitaires, restaurant et hôtel, revente d'une voiture).",
+   "regles": [
+    "Base de l'importation : valeur + droits de douane",
+    "Cadeaux ≤ 73 € TTC",
+    "Hébergement exclu, restauration déductible",
+    "Revente d'un véhicule dont la TVA n'a pas été déduite"
+   ],
+   "chapitres": [
+    "fs-02a",
+    "fs-02b",
+    "fs-02c",
+    "fs-02d"
+   ],
+   "calculs": [
+    "tva-liquidation"
+   ],
+   "notions": [
+    "Cession de biens d'investissement mobiliers et de véhicules d'occasion",
+    "Exportations et livraisons intracommunautaires exonérées",
+    "Acquisitions intracommunautaires : autoliquidation",
+    "Importations : TVA à l'importation et autoliquidation",
+    "Base d'imposition : éléments inclus (frais accessoires, majorations, droits de douane)",
+    "Exigibilité : livraison pour les biens, encaissement pour les services, acomptes",
+    "Exclusions du droit à déduction : véhicules de tourisme, hébergement, cadeaux de plus de 73 €"
+   ]
+  },
+  {
+   "id": "fs-2024nc-d1-q1.4",
+   "annee": "2024 NC",
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Note sur l'option pour les débits pour simplifier la déclaration.",
+   "regles": [
+    "Option pour le paiement d'après les débits"
+   ],
+   "chapitres": [
+    "fs-02c"
+   ],
+   "calculs": [],
+   "notions": [
+    "Option pour le paiement de la TVA d'après les débits"
+   ]
+  },
+  {
+   "id": "fs-2024nc-d2-q2.1",
+   "annee": "2024 NC",
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Déterminer les retraitements du résultat fiscal d'une SA (cadeaux, assurances, assurance-vie, taxes sur véhicules, rémunération et allocation du PDG, administrateurs, dépréciation, dégrèvement, dividendes, crédit d'impôt, plus-value sur titres).",
+   "regles": [
+    "Assurance-vie au profit de l'entreprise non déductible (sauf homme clé)",
+    "Taxes sur véhicules non déductibles",
+    "Rémunérations des administrateurs plafonnées",
+    "Dividendes mère-fille",
+    "Titres de participation : quote-part de 12 %"
+   ],
+   "chapitres": [
+    "fs-04b",
+    "fs-04c",
+    "fs-03d",
+    "fs-03c",
+    "fs-03e"
+   ],
+   "calculs": [
+    "rf-passage"
+   ],
+   "notions": [
+    "Dégrèvements d'impôts : produit imposable ou non",
+    "Primes d'assurance-vie et homme clé, assurances des véhicules",
+    "Cadeaux, déplacements et relevé des frais généraux",
+    "Impôts non déductibles (taxes sur les véhicules) et amendes",
+    "Provisions : perte de change, créances douteuses",
+    "Régime mère-fille : conditions et quote-part de 5 %",
+    "Dividendes hors mère-fille et crédits d'impôt étrangers",
+    "Rémunération des dirigeants et des administrateurs",
+    "Impôts non déductibles à l'IS (IS, taxes sur les véhicules)",
+    "Titres de participation : qualification (2 ans, 5 %), plus-value exonérée et quote-part de 12 %"
+   ]
+  },
+  {
+   "id": "fs-2024nc-d3-q3.1",
+   "annee": "2024 NC",
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Conséquences d'une naissance, d'un déficit agricole et d'un changement d'emploi sur l'IR.",
+   "regles": [
+    "Quotient familial, imputation des déficits, prélèvement à la source"
+   ],
+   "chapitres": [
+    "fs-05a",
+    "fs-05e",
+    "fs-05b"
+   ],
+   "calculs": [],
+   "notions": [
+    "Foyer fiscal : mariage, naissance, changements de situation",
+    "Nombre de parts et quotient familial",
+    "Bénéfices agricoles : déficit agricole",
+    "Crédits d'impôt (garde d'enfants) et charges déductibles (pension alimentaire)"
+   ]
+  },
+  {
+   "id": "fs-2024nc-d3-q3.2",
+   "annee": "2024 NC",
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Revenu net global imposable et revenus hors barème.",
+   "regles": [
+    "Revenus catégoriels, PFU sur dividendes et plus-values mobilières"
+   ],
+   "chapitres": [
+    "fs-05b",
+    "fs-05c",
+    "fs-05d",
+    "fs-05a",
+    "fs-05e"
+   ],
+   "calculs": [],
+   "notions": [
+    "Déficits catégoriels et revenu net global",
+    "Salaires : frais réels ou déduction de 10 %",
+    "Bénéfices agricoles : déficit agricole",
+    "Dividendes : PFU ou option pour le barème (abattement de 40 %, CSG déductible)",
+    "Calcul de l'impôt du foyer"
+   ]
+  },
+  {
+   "id": "fs-2024nc-d3-q3.3",
+   "annee": "2024 NC",
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Expliquer un remboursement d'impôt (crédit garde d'enfants) et l'intérêt de renoncer au PFU.",
+   "regles": [
+    "Crédit d'impôt garde d'enfants, option pour le barème"
+   ],
+   "chapitres": [
+    "fs-05e",
+    "fs-05c"
+   ],
+   "calculs": [],
+   "notions": [
+    "Dividendes : PFU ou option pour le barème (abattement de 40 %, CSG déductible)",
+    "Prélèvement à la source : taux, retenue, régularisation"
+   ]
+  },
+  {
+   "id": "fs-2024nc-d3-q3.4",
+   "annee": "2024 NC",
+   "dossier": 3,
+   "numero": "3.4",
+   "question": "Comparer micro-foncier et réel pour une location nue.",
+   "regles": [
+    "Micro-foncier (abattement 30 %) ou réel"
+   ],
+   "chapitres": [
+    "fs-05c"
+   ],
+   "calculs": [],
+   "notions": [
+    "Revenus fonciers : micro-foncier ou réel, déficit foncier"
+   ]
+  },
+  {
+   "id": "fs-2025-d1-q1.1",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Liquider la TVA de janvier (ventes France, LIC, export, acompte reçu, achat d'étain avec majoration, AIC, formation avec option débits).",
+   "regles": [
+    "Exigibilité des acomptes sur livraisons",
+    "Base d'imposition : majorations incluses",
+    "AIC : autoliquidation",
+    "Déduction sur facture débits"
+   ],
+   "chapitres": [
+    "fs-02a",
+    "fs-02b",
+    "fs-02c",
+    "fs-02d"
+   ],
+   "calculs": [
+    "tva-liquidation",
+    "tva-exigibilite"
+   ],
+   "notions": [
+    "Exportations et livraisons intracommunautaires exonérées",
+    "Acquisitions intracommunautaires : autoliquidation",
+    "Base d'imposition : éléments inclus (frais accessoires, majorations, droits de douane)",
+    "Exigibilité : livraison pour les biens, encaissement pour les services, acomptes",
+    "Option pour le paiement de la TVA d'après les débits",
+    "Naissance et délai du droit à déduction (biens à la livraison, services au paiement)"
+   ]
+  },
+  {
+   "id": "fs-2025-d1-q1.2",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Vol de stock : absence de régularisation et indemnité hors champ.",
+   "regles": [
+    "Pas de régularisation en cas de vol justifié",
+    "Indemnité sans contrepartie : hors champ"
+   ],
+   "chapitres": [
+    "fs-02d",
+    "fs-02a"
+   ],
+   "calculs": [],
+   "notions": [
+    "Qualifier une opération : imposable, exonérée ou hors champ (dividendes, produits financiers, indemnités, VMP)",
+    "Régularisations : variation du coefficient, cession d'un immeuble, biens volés"
+   ]
+  },
+  {
+   "id": "fs-2025-d1-q1.3",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Cession d'un véhicule de tourisme et crédit-bail d'un véhicule électrique (redevances, électricité).",
+   "regles": [
+    "Véhicules de tourisme exclus du droit à déduction",
+    "Électricité des véhicules électriques déductible"
+   ],
+   "chapitres": [
+    "fs-02d",
+    "fs-02a"
+   ],
+   "calculs": [],
+   "notions": [
+    "Cession de biens d'investissement mobiliers et de véhicules d'occasion",
+    "Exclusions du droit à déduction : véhicules de tourisme, hébergement, cadeaux de plus de 73 €"
+   ]
+  },
+  {
+   "id": "fs-2025-d1-q1.4",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Territorialité de travaux par un prestataire belge sur un immeuble en France et redevable.",
+   "regles": [
+    "Prestations sur immeuble : lieu de l'immeuble ; autoliquidation par le preneur"
+   ],
+   "chapitres": [
+    "fs-02b"
+   ],
+   "calculs": [],
+   "notions": [
+    "Prestations de services : lieu du preneur, dérogations (immeuble), redevable"
+   ]
+  },
+  {
+   "id": "fs-2025-d2-q2.1",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Retraitements fiscaux à l'IS (rémunération de la présidente, intérêts de compte courant, véhicule de tourisme, dividendes et cession de titres de participation, provision pour hausse des prix, don).",
+   "regles": [
+    "Intérêts de compte courant : limite du taux",
+    "Amortissement excédentaire VP",
+    "Mère-fille : quote-part de 5 %",
+    "Titres de participation : 2 ans, quote-part de 12 %",
+    "Provision pour hausse des prix",
+    "Dons : réintégration, réduction d'impôt"
+   ],
+   "chapitres": [
+    "fs-04b",
+    "fs-04c",
+    "fs-03e",
+    "fs-03d",
+    "fs-04e"
+   ],
+   "calculs": [
+    "rf-passage"
+   ],
+   "notions": [
+    "Intérêts de comptes courants d'associés (taux maximal)",
+    "Dons et mécénat",
+    "Amortissement des véhicules de tourisme (plafond)",
+    "Provision pour hausse des prix",
+    "Régime mère-fille : conditions et quote-part de 5 %",
+    "Rémunération des dirigeants et des administrateurs",
+    "Intérêts des comptes courants à l'IS",
+    "Titres de participation : qualification (2 ans, 5 %), plus-value exonérée et quote-part de 12 %",
+    "Réduction d'impôt mécénat"
+   ]
+  },
+  {
+   "id": "fs-2025-d2-q2.2",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Justifier le bénéfice du taux réduit d'IS des PME.",
+   "regles": [
+    "Taux réduit : CA < 10 M€, capital libéré et détenu à 75 % par des personnes physiques"
+   ],
+   "chapitres": [
+    "fs-04d"
+   ],
+   "calculs": [],
+   "notions": [
+    "Taux réduit des PME : conditions et calcul de l'IS"
+   ]
+  },
+  {
+   "id": "fs-2025-d2-q2.3",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Calculer les acomptes 1 et 3 et le solde d'IS.",
+   "regles": [
+    "Acomptes de 8 1/3 % et 25 % du bénéfice de référence ; régularisation ; solde"
+   ],
+   "chapitres": [
+    "fs-04d"
+   ],
+   "calculs": [
+    "is-calcul"
+   ],
+   "notions": [
+    "Acomptes et solde de l'IS"
+   ]
+  },
+  {
+   "id": "fs-2025-d2-q2.4",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Lieu d'imposition d'un atelier en Chine (établissement stable).",
+   "regles": [
+    "Territorialité de l'IS : bénéfices des entreprises exploitées en France"
+   ],
+   "chapitres": [
+    "fs-04a"
+   ],
+   "calculs": [],
+   "notions": [
+    "Territorialité de l'IS : établissement à l'étranger"
+   ]
+  },
+  {
+   "id": "fs-2025-d3-q3.1",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Traitements et salaires : allocation forfaitaire et option pour les frais réels.",
+   "regles": [
+    "Allocation forfaitaire imposable, frais réels ou 10 %"
+   ],
+   "chapitres": [
+    "fs-05b"
+   ],
+   "calculs": [],
+   "notions": [
+    "Salaires : frais réels ou déduction de 10 %"
+   ]
+  },
+  {
+   "id": "fs-2025-d3-q3.2",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Revenus fonciers : régime de plein droit, revenu net, conséquences de gros travaux (déficit foncier).",
+   "regles": [
+    "Micro-foncier si loyers ≤ 15 000 €, sinon réel ; déficit foncier imputable sur le revenu global (10 700 €)"
+   ],
+   "chapitres": [
+    "fs-05c"
+   ],
+   "calculs": [],
+   "notions": [
+    "Revenus fonciers : micro-foncier ou réel, déficit foncier"
+   ]
+  },
+  {
+   "id": "fs-2025-d3-q3.3",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Conséquences fiscales d'un mariage et d'une naissance.",
+   "regles": [
+    "Imposition commune, quotient familial"
+   ],
+   "chapitres": [
+    "fs-05a",
+    "fs-05e"
+   ],
+   "calculs": [],
+   "notions": [
+    "Foyer fiscal : mariage, naissance, changements de situation",
+    "Nombre de parts et quotient familial",
+    "Prélèvement à la source : taux, retenue, régularisation"
+   ]
+  },
+  {
+   "id": "fs-sz-d1-q1",
+   "annee": "sujet zéro",
+   "dossier": 1,
+   "numero": "1",
+   "question": "Qualifier les opérations d'une SAS et leur traitement TVA (export, DOM, acompte sur conseil avec option débits, LIC, prestation à un club italien, réparation VP, AIC sans facture, importation, honoraires, cession d'entrepôt).",
+   "regles": [
+    "Exportation et LIC exonérées",
+    "Prestations B to B : lieu du preneur",
+    "Exigibilité et option débits",
+    "Exclusion VP"
+   ],
+   "chapitres": [
+    "fs-02a",
+    "fs-02b",
+    "fs-02c",
+    "fs-02d"
+   ],
+   "calculs": [
+    "tva-liquidation"
+   ],
+   "notions": [
+    "Qualifier une opération : imposable, exonérée ou hors champ (dividendes, produits financiers, indemnités, VMP)",
+    "Livraisons à soi-même et prélèvements pour usage privé (prélèvement en stock, usage privé d'un bien)",
+    "TVA immobilière : cession d'un immeuble achevé depuis plus ou moins de 5 ans, option",
+    "Exportations et livraisons intracommunautaires exonérées",
+    "Acquisitions intracommunautaires : autoliquidation",
+    "Importations : TVA à l'importation et autoliquidation",
+    "Prestations de services : lieu du preneur, dérogations (immeuble), redevable",
+    "DROM et COM",
+    "Exigibilité : livraison pour les biens, encaissement pour les services, acomptes",
+    "Naissance et délai du droit à déduction (biens à la livraison, services au paiement)",
+    "Exclusions du droit à déduction : véhicules de tourisme, hébergement, cadeaux de plus de 73 €"
+   ]
+  },
+  {
+   "id": "fs-sz-d1-q2",
+   "annee": "sujet zéro",
+   "dossier": 1,
+   "numero": "2",
+   "question": "Déterminer la TVA due ou le crédit du mois (crédit antérieur de 5 000 €).",
+   "regles": [
+    "TVA nette = collectée - déductible - crédit antérieur"
+   ],
+   "chapitres": [
+    "fs-02e",
+    "fs-02d"
+   ],
+   "calculs": [
+    "tva-liquidation"
+   ],
+   "notions": [
+    "Crédit de TVA : report sur la période suivante",
+    "Liquidation d'une CA3 mensuelle (TVA due ou crédit)"
+   ]
+  },
+  {
+   "id": "fs-sz-d1-q3",
+   "annee": "sujet zéro",
+   "dossier": 1,
+   "numero": "3",
+   "question": "Justifier le régime d'imposition TVA et les options possibles.",
+   "regles": [
+    "Seuils RSI / réel normal, option pour le réel normal"
+   ],
+   "chapitres": [
+    "fs-02e"
+   ],
+   "calculs": [],
+   "notions": [
+    "Seuils des régimes (réel normal, réel simplifié, franchise) et options"
+   ]
+  },
+  {
+   "id": "fs-sz-d1-q4",
+   "annee": "sujet zéro",
+   "dossier": 1,
+   "numero": "4",
+   "question": "Formalité pour acquitter la TVA d'après les débits.",
+   "regles": [
+    "Option par lettre au SIE, globale, à compter du mois suivant"
+   ],
+   "chapitres": [
+    "fs-02c"
+   ],
+   "calculs": [],
+   "notions": [
+    "Option pour le paiement de la TVA d'après les débits"
+   ]
+  },
+  {
+   "id": "fs-sz-d1-q5",
+   "annee": "sujet zéro",
+   "dossier": 1,
+   "numero": "5",
+   "question": "TVA déductible chez le cessionnaire d'un entrepôt et régularisations.",
+   "regles": [
+    "Déduction selon le coefficient de déduction, régularisation globale"
+   ],
+   "chapitres": [
+    "fs-02d"
+   ],
+   "calculs": [
+    "tva-coef"
+   ],
+   "notions": [
+    "Coefficient de déduction : assujettissement, taxation, admission",
+    "Régularisations : variation du coefficient, cession d'un immeuble, biens volés"
+   ]
+  },
+  {
+   "id": "fs-sz-d2-q1",
+   "annee": "sujet zéro",
+   "dossier": 2,
+   "numero": "1",
+   "question": "Composition du foyer fiscal et rattachement des enfants majeurs.",
+   "regles": [
+    "Rattachement des enfants majeurs, quotient familial"
+   ],
+   "chapitres": [
+    "fs-05a"
+   ],
+   "calculs": [],
+   "notions": [
+    "Foyer fiscal : mariage, naissance, changements de situation",
+    "Rattachement d'un enfant majeur ou pension alimentaire",
+    "Nombre de parts et quotient familial"
+   ]
+  },
+  {
+   "id": "fs-sz-d2-q2",
+   "annee": "sujet zéro",
+   "dossier": 2,
+   "numero": "2",
+   "question": "Régime d'imposition BNC d'un médecin et obligations comptables.",
+   "regles": [
+    "Micro-BNC ou déclaration contrôlée"
+   ],
+   "chapitres": [
+    "fs-05b"
+   ],
+   "calculs": [],
+   "notions": [
+    "BNC : micro-BNC ou déclaration contrôlée, bénéfice imposable"
+   ]
+  },
+  {
+   "id": "fs-sz-d2-q3",
+   "annee": "sujet zéro",
+   "dossier": 2,
+   "numero": "3",
+   "question": "Calculer le revenu BNC imposable (rétrocessions, logiciel, véhicule plafonné, charges non déductibles).",
+   "regles": [
+    "Recettes - dépenses ; amortissement plafonné des véhicules de tourisme"
+   ],
+   "chapitres": [
+    "fs-05b",
+    "fs-03e"
+   ],
+   "calculs": [],
+   "notions": [
+    "Amortissement des véhicules de tourisme (plafond)",
+    "BNC : micro-BNC ou déclaration contrôlée, bénéfice imposable"
+   ]
+  },
+  {
+   "id": "fs-sz-d3-qA",
+   "annee": "sujet zéro",
+   "dossier": 3,
+   "numero": "A1 à A4",
+   "question": "Report en arrière : modalités, créance disponible, utilisation, sort du déficit non reporté.",
+   "regles": [
+    "Report en arrière sur N-1 hors distributions, créance remboursable après 5 ans, report en avant du solde"
+   ],
+   "chapitres": [
+    "fs-04d"
+   ],
+   "calculs": [
+    "deficit-report"
+   ],
+   "notions": [
+    "Report en arrière des déficits et créance",
+    "Report en avant des déficits"
+   ]
+  },
+  {
+   "id": "fs-sz-d3-qB1",
+   "annee": "sujet zéro",
+   "dossier": 3,
+   "numero": "B1",
+   "question": "Conditions du régime mère-fille.",
+   "regles": [
+    "Détention ≥ 5 %, titres nominatifs, conservation 2 ans"
+   ],
+   "chapitres": [
+    "fs-04b"
+   ],
+   "calculs": [],
+   "notions": [
+    "Régime mère-fille : conditions et quote-part de 5 %"
+   ]
+  },
+  {
+   "id": "fs-sz-d3-qB2",
+   "annee": "sujet zéro",
+   "dossier": 3,
+   "numero": "B2",
+   "question": "Plus-values professionnelles d'une société à l'IS (titres, sinistre) et imposition.",
+   "regles": [
+    "Titres de participation : long terme ; autres : court terme"
+   ],
+   "chapitres": [
+    "fs-04c"
+   ],
+   "calculs": [
+    "pv-pro"
+   ],
+   "notions": [
+    "Titres de participation : qualification (2 ans, 5 %), plus-value exonérée et quote-part de 12 %",
+    "Plus-values à court terme à l'IS (VMP, immobilisations, sinistre)"
+   ]
+  },
+  {
+   "id": "fs-sz-d3-qB3",
+   "annee": "sujet zéro",
+   "dossier": 3,
+   "numero": "B3",
+   "question": "Retraitements du résultat fiscal (dividendes mère-fille, SICAV, quote-part de SNC, provision pour impôt).",
+   "regles": [
+    "Mère-fille, OPCVM, sociétés de personnes"
+   ],
+   "chapitres": [
+    "fs-04b",
+    "fs-04c"
+   ],
+   "calculs": [
+    "rf-passage"
+   ],
+   "notions": [
+    "Régime mère-fille : conditions et quote-part de 5 %",
+    "Quote-part de résultat d'une société de personnes",
+    "OPCVM et SICAV : écarts de valeur liquidative"
+   ]
+  },
+  {
+   "id": "fs-sz27-d1-q1.1",
+   "annee": "sujet zéro 2027",
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Finaliser l'agenda fiscal du semestre (TVA, IS) OU note sur les retards, la remise gracieuse et les services compétents.",
+   "regles": [
+    "Échéances CA3 et IS (acomptes, solde, liasse)",
+    "Sanctions de retard, remise gracieuse, SIE"
+   ],
+   "chapitres": [
+    "fs-02e",
+    "fs-04d",
+    "fs-08b",
+    "fs-01"
+   ],
+   "calculs": [],
+   "notions": [
+    "Services fiscaux compétents : SIE pour les entreprises, SIP pour les particuliers",
+    "Liquidation d'une CA3 mensuelle (TVA due ou crédit)",
+    "Acomptes et solde de l'IS",
+    "Sanctions des retards : intérêt de retard, majorations de 5 % et de 10 %",
+    "Recours gracieux (remise, délais de paiement)"
+   ]
+  },
+  {
+   "id": "fs-sz27-d1-q1.2",
+   "annee": "sujet zéro 2027",
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Liquider la TVA du mois en vue de la CA3 (entretien, AIC, vente avec installation, VMP, LIC, crédit antérieur).",
+   "regles": [
+    "Exigibilité, AIC autoliquidée, LIC exonérée, report de crédit"
+   ],
+   "chapitres": [
+    "fs-02a",
+    "fs-02b",
+    "fs-02c",
+    "fs-02e",
+    "fs-02d"
+   ],
+   "calculs": [
+    "tva-liquidation"
+   ],
+   "notions": [
+    "Qualifier une opération : imposable, exonérée ou hors champ (dividendes, produits financiers, indemnités, VMP)",
+    "Exportations et livraisons intracommunautaires exonérées",
+    "Acquisitions intracommunautaires : autoliquidation",
+    "Exigibilité : livraison pour les biens, encaissement pour les services, acomptes",
+    "Crédit de TVA : report sur la période suivante",
+    "Liquidation d'une CA3 mensuelle (TVA due ou crédit)"
+   ]
+  },
+  {
+   "id": "fs-sz27-d1-q1.3",
+   "annee": "sujet zéro 2027",
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Analyser la cession d'un entrepôt neuf et de titres de participation (TVA et imposition des bénéfices) et conseiller.",
+   "regles": [
+    "Immeuble neuf : TVA obligatoire dans les 5 ans, puis exonéré avec régularisation",
+    "Plus-value à l'IS ; titres de participation détenus 2 ans : long terme"
+   ],
+   "chapitres": [
+    "fs-02a",
+    "fs-02d",
+    "fs-04c"
+   ],
+   "calculs": [
+    "pv-pro"
+   ],
+   "notions": [
+    "TVA immobilière : cession d'un immeuble achevé depuis plus ou moins de 5 ans, option",
+    "Régularisations : variation du coefficient, cession d'un immeuble, biens volés",
+    "Titres de participation : qualification (2 ans, 5 %), plus-value exonérée et quote-part de 12 %",
+    "Plus-values à court terme à l'IS (VMP, immobilisations, sinistre)"
+   ]
+  },
+  {
+   "id": "fs-sz27-d2-q2.1",
+   "annee": "sujet zéro 2027",
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Justifier les revenus catégoriels d'une simulation d'IR (salaires, BNC, location meublée).",
+   "regles": [
+    "Frais réels ou 10 %, micro-BNC, micro-BIC LMNP"
+   ],
+   "chapitres": [
+    "fs-05b",
+    "fs-05c",
+    "fs-03b",
+    "fs-03g"
+   ],
+   "calculs": [],
+   "notions": [
+    "Location meublée (LMNP) : BIC",
+    "Régimes micro et réels : choix du régime",
+    "Salaires : frais réels ou déduction de 10 %",
+    "BNC : micro-BNC ou déclaration contrôlée, bénéfice imposable"
+   ]
+  },
+  {
+   "id": "fs-sz27-d2-q2.2",
+   "annee": "sujet zéro 2027",
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Expliquer l'écart des dividendes sur l'avis et l'assiette au barème.",
+   "regles": [
+    "Dividendes bruts, PFU, abattement de 40 %"
+   ],
+   "chapitres": [
+    "fs-05c"
+   ],
+   "calculs": [],
+   "notions": [
+    "Dividendes : PFU ou option pour le barème (abattement de 40 %, CSG déductible)"
+   ]
+  },
+  {
+   "id": "fs-sz27-d2-q2.3",
+   "annee": "sujet zéro 2027",
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Calculer la plus-value immobilière et l'impôt OU le revenu imposable d'une EURL à l'IR et ses obligations.",
+   "regles": [
+    "Plus-value immobilière des particuliers",
+    "Imposition d'une EURL à l'IR"
+   ],
+   "chapitres": [
+    "fs-05d",
+    "fs-03b",
+    "fs-05b"
+   ],
+   "calculs": [],
+   "notions": [
+    "SARL de famille et sociétés à l'IR : conditions de l'option",
+    "Plus-value immobilière des particuliers : calcul, abattements, taux"
+   ]
+  },
+  {
+   "id": "fs-sz27-d2-q2.4",
+   "annee": "sujet zéro 2027",
+   "dossier": 2,
+   "numero": "2.4 et 2.5",
+   "question": "Revenu global des époux et incidences d'une option pour l'IS de l'EURL.",
+   "regles": [
+    "Revenu global ; option IS : rémunération et dividendes"
+   ],
+   "chapitres": [
+    "fs-05e",
+    "fs-04a",
+    "fs-05a"
+   ],
+   "calculs": [],
+   "notions": [
+    "Options entre IR et IS (SARL de famille, option temporaire des jeunes sociétés, option pour l'IS)",
+    "Déficits catégoriels et revenu net global",
+    "Calcul de l'impôt du foyer"
+   ]
+  },
+  {
+   "id": "fs-2026-d1-q1.1",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Note sur les effets de l'option pour le paiement de la TVA d'après les débits, ses avantages et inconvénients pour la SARL et ses clients.",
+   "regles": [
+    "Option pour les débits : TVA des services exigible dès la facturation, déduction anticipée chez le client"
+   ],
+   "chapitres": [
+    "fs-02c"
+   ],
+   "calculs": [],
+   "notions": [
+    "Option pour le paiement de la TVA d'après les débits"
+   ]
+  },
+  {
+   "id": "fs-2026-d1-q1.2",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Analyser la TVA du mois (ventes France et Allemagne, prestations encaissées, dividendes, acomptes sur ventes, AIC espagnole, maintenance « débits », crédit-bail VP, cadeaux de pruneaux).",
+   "regles": [
+    "Exigibilité : livraison et acomptes pour les biens, encaissement pour les services",
+    "LIC exonérée, AIC autoliquidée",
+    "Dividendes hors champ",
+    "Déduction des services au paiement sauf facture « débits »",
+    "Exclusion des VP ; cadeaux ≤ 73 € TTC"
+   ],
+   "chapitres": [
+    "fs-02a",
+    "fs-02b",
+    "fs-02c",
+    "fs-02d"
+   ],
+   "calculs": [
+    "tva-liquidation",
+    "tva-exigibilite"
+   ],
+   "notions": [
+    "Qualifier une opération : imposable, exonérée ou hors champ (dividendes, produits financiers, indemnités, VMP)",
+    "Exportations et livraisons intracommunautaires exonérées",
+    "Acquisitions intracommunautaires : autoliquidation",
+    "Exigibilité : livraison pour les biens, encaissement pour les services, acomptes",
+    "Option pour le paiement de la TVA d'après les débits",
+    "Naissance et délai du droit à déduction (biens à la livraison, services au paiement)",
+    "Exclusions du droit à déduction : véhicules de tourisme, hébergement, cadeaux de plus de 73 €"
+   ]
+  },
+  {
+   "id": "fs-2026-d1-q1.3",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Note sur un contrôle de TVA : livraisons à soi-même (adaptation d'une machine pour démonstrations, entretien gratuit du tracteur d'une commune), délai de reprise et sanctions d'un contribuable de bonne foi.",
+   "regles": [
+    "LASM de biens et de services (prestations gratuites à soi-même ou à des tiers)",
+    "Délai de reprise de la TVA : fin de la 3e année suivant l'exigibilité",
+    "Intérêt de retard 0,20 % par mois ; pas de majoration si bonne foi"
+   ],
+   "chapitres": [
+    "fs-02a",
+    "fs-08a",
+    "fs-08b"
+   ],
+   "calculs": [],
+   "notions": [
+    "Livraisons à soi-même et prélèvements pour usage privé (prélèvement en stock, usage privé d'un bien)",
+    "Sanctions des retards : intérêt de retard, majorations de 5 % et de 10 %",
+    "Délai de reprise de la TVA, fin de la 3e année suivant l'exigibilité",
+    "Insuffisance de déclaration de bonne foi : pas de majoration"
+   ]
+  },
+  {
+   "id": "fs-2026-d2-q2.1",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Calculer et qualifier les plus-values de cession d'un véhicule utilitaire et de titres (méthode PEPS) d'une SARL à l'IR.",
+   "regles": [
+    "Plus-values professionnelles : court terme à hauteur des amortissements et si détention < 2 ans, long terme au-delà",
+    "Titres détenus depuis 2 ans au moins : long terme"
+   ],
+   "chapitres": [
+    "fs-03f"
+   ],
+   "calculs": [
+    "pv-pro"
+   ],
+   "notions": [
+    "Plus et moins-values professionnelles : calcul et qualification court / long terme",
+    "Titres en portefeuille d'une entreprise à l'IR : qualification"
+   ]
+  },
+  {
+   "id": "fs-2026-d2-q2.2",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Déterminer le résultat fiscal BIC d'une SARL de famille (concession de brevet, dividendes, rémunération et cotisations du gérant, assurances, dépréciation de créances, change, subvention d'exploitation).",
+   "regles": [
+    "Rémunération du gérant d'une société à l'IR non déductible",
+    "Brevets : régime de faveur",
+    "Écarts de change et provisions",
+    "Assurance-vie en garantie d'emprunt",
+    "Subvention d'exploitation imposable"
+   ],
+   "chapitres": [
+    "fs-03c",
+    "fs-03d",
+    "fs-03e",
+    "fs-03f",
+    "fs-03g",
+    "fs-03b"
+   ],
+   "calculs": [
+    "rf-passage"
+   ],
+   "notions": [
+    "Répartition du bénéfice d'une société à l'IR et cotisations sociales des dirigeants",
+    "Écarts de conversion et pertes ou gains de change",
+    "Primes d'assurance-vie et homme clé, assurances des véhicules",
+    "Rémunération de l'exploitant et des associés d'une société à l'IR",
+    "Provisions : perte de change, créances douteuses",
+    "Brevets : concession et régime de faveur",
+    "Affectation du patrimoine : titres sans lien avec l'activité",
+    "Subventions d'exploitation"
+   ]
+  },
+  {
+   "id": "fs-2026-d2-q2.3",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Schématiser la répartition du résultat fiscal entre associés d'une société à l'IR et calculer la quote-part BIC du gérant.",
+   "regles": [
+    "Répartition : rémunérations et charges propres à chaque associé, puis quote-part selon les droits"
+   ],
+   "chapitres": [
+    "fs-03a",
+    "fs-03g"
+   ],
+   "calculs": [],
+   "notions": [
+    "Transparence fiscale : imposition du bénéfice chez les associés d'une société à l'IR",
+    "Répartition du bénéfice d'une société à l'IR et cotisations sociales des dirigeants"
+   ]
+  },
+  {
+   "id": "fs-2026-d2-q2.4",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Conséquences d'une cession de parts de SARL de famille à un tiers : droits d'enregistrement pour l'acheteur, plus-value du vendeur, sort de l'option pour l'IR de la SARL.",
+   "regles": [
+    "Droits de 3 % après abattement de 23 000 € rapporté au nombre de parts",
+    "Plus-value sur titres des particuliers : PFU",
+    "SARL de famille : l'entrée d'un associé hors famille fait perdre l'option IR"
+   ],
+   "chapitres": [
+    "fs-06a",
+    "fs-05d",
+    "fs-03b",
+    "fs-04a"
+   ],
+   "calculs": [],
+   "notions": [
+    "SARL de famille et sociétés à l'IR : conditions de l'option",
+    "Options entre IR et IS (SARL de famille, option temporaire des jeunes sociétés, option pour l'IS)",
+    "Cession de parts sociales : 3 % après abattement de 23 000 €",
+    "Plus-values sur titres des particuliers : PFU ou barème"
+   ]
+  },
+  {
+   "id": "fs-2026-d3-q3.1",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Justifier le régime micro-BNC d'une infirmière libérale et calculer son résultat imposable.",
+   "regles": [
+    "Micro-BNC : recettes ≤ seuil, abattement de 34 %"
+   ],
+   "chapitres": [
+    "fs-05b"
+   ],
+   "calculs": [],
+   "notions": [
+    "BNC : micro-BNC ou déclaration contrôlée, bénéfice imposable"
+   ]
+  },
+  {
+   "id": "fs-2026-d3-q3.2",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Résultat imposable en déclaration contrôlée (comptabilité de trésorerie, charges mixtes) et conclusion.",
+   "regles": [
+    "Déclaration contrôlée : recettes encaissées − dépenses payées professionnelles"
+   ],
+   "chapitres": [
+    "fs-05b"
+   ],
+   "calculs": [],
+   "notions": [
+    "BNC : micro-BNC ou déclaration contrôlée, bénéfice imposable"
+   ]
+  }
+ ]
+}

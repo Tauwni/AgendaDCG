@@ -1,0 +1,2160 @@
+{
+ "id": "fi-07",
+ "matiere": "fi",
+ "num": "7",
+ "titre": "Le diagnostic de performance durable",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 7 Le diagnostic de performance durable-cours.pdf",
+  "pages": 13,
+  "auteur": "M. Perrin"
+ },
+ "inventaire": {
+  "definitions": [
+   "Diagnostic financier (p. 2)",
+   "Performance durable (p. 3)",
+   "Critères ESG : environnement, social, gouvernance (p. 3)",
+   "Modèle économique de l'entreprise (p. 3)",
+   "Règle des 80/20 ou loi de Pareto (p. 4)",
+   "Données objectives quantitatives / subjectives qualitatives (p. 4)"
+  ],
+  "regles": [
+   "Les 4 étapes de la démarche de diagnostic (p. 2)",
+   "Les 4 apports de la performance durable (p. 3)",
+   "Diagnostic dans le temps et dans l'espace ; sources internes et externes (p. 3)",
+   "Objectif général de l'analyste ; relier aux événements ; nuancer (p. 4)",
+   "Écueils à éviter en épreuve et règle d'or (p. 4)",
+   "Pertinence d'un indicateur RSE (p. 12)",
+   "Accompagnement RSE par l'expert-comptable : rapport VSME volontaire (p. 13)"
+  ],
+  "articles": [],
+  "chiffres": [
+   "80/20 (p. 4)",
+   "Bébé-Doux : CA, taux d'exportation, compte de résultat, rendement et productivité, point mort, répartition de la VA, N-3 à N (p. 5-8)",
+   "Fleur d'érable : 8 salariés, SIG, tableau de financement, tableau de bord RSE (p. 9-13)"
+  ],
+  "formules": [
+   "Taux d'évolution ; taux d'exportation (p. 5)",
+   "Rendement et productivité du personnel ; part du personnel dans la VA (p. 6)",
+   "Résultat par le point mort : MCV − frais fixes (ACE + I&T + FP + DA) (p. 6)",
+   "Taux de marge nette ; taux de marge brute (EBE / CA) ; poids de la CAF dans les ressources (p. 11-12)"
+  ],
+  "exemples": [
+   "Application 1 : Bébé-Doux, diagnostic de l'activité et de la profitabilité (p. 5-8)",
+   "Application 2 : Fleur d'érable, performance financière et indicateurs RSE d'une TPE (p. 9-13)"
+  ],
+  "pieges": [
+   "Bien lire les questions et y répondre précisément (p. 4)",
+   "Un rapport long n'est pas un critère de qualité ; calculs en annexe (p. 4)",
+   "Un indicateur de volume d'activité (surface, kilomètres) n'est pas un indicateur RSE (p. 12)",
+   "Baisse du CA plus forte que le marché = perte de parts de marché (p. 7)"
+  ]
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "I. La démarche du diagnostic financier",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "Diagnostic financier",
+      "texte": "Analyse des données comptables et financières d'une entreprise pour évaluer sa situation, sa performance et ses perspectives, généralement à partir du bilan, du compte de résultat et parfois du tableau de flux de trésorerie.",
+      "source": "p. 2"
+     },
+     {
+      "id": "b2",
+      "type": "etapes",
+      "titre": "Les étapes du diagnostic",
+      "items": [
+       "Constituer la base de connaissances (états financiers).",
+       "Prendre en compte la réalité économique et construire les outils (SIG, ratios…).",
+       "Analyser : l'activité (ch. 2), la rentabilité (ch. 3), la structure financière (ch. 4), les tableaux de flux (ch. 5), les ratios (ch. 6).",
+       "Synthèse : mettre en évidence les points forts et les points faibles, et proposer des plans d'actions."
+      ],
+      "source": "p. 2",
+      "tombe": [
+       "fi-2026-d1-q1-6",
+       "fi-2025-d1-q1-4",
+       "fi-2024-d1-q1-4",
+       "fi-2023-d1-q1-5",
+       "fi-2022-d1-q1-5",
+       "fi-2024-nc-d1-q1-5"
+      ]
+     }
+    ],
+    "source": "p. 2"
+   },
+   {
+    "titre": "II. La performance durable",
+    "blocs": [
+     {
+      "id": "b3",
+      "type": "definition",
+      "titre": "Performance durable",
+      "texte": "Capacité d'une entreprise à atteindre ses objectifs économiques en intégrant les critères ESG sur le long terme. Les entreprises ne sont plus évaluées uniquement sur leurs résultats financiers : la performance durable doit être intégrée dans le diagnostic.",
+      "source": "p. 3"
+     },
+     {
+      "id": "b4",
+      "type": "liste",
+      "titre": "Ce qu'elle permet à l'entreprise",
+      "items": [
+       "Mieux anticiper les risques : réglementaires (taxes carbone), énergétiques et climatiques (coût de l'énergie, décarbonation obligatoire…), sociaux (conflits, arrêts de travail…).",
+       "Améliorer sa rentabilité future : intégrer les coûts et les gains potentiels (coûts énergétiques, coûts de la conformité réglementaire, investissements verts, gains énergétiques…).",
+       "Renforcer sa crédibilité financière : s'aligner sur les normes et les attentes des investisseurs, accéder à des financements verts, obtenir des subventions.",
+       "Soutenir sa pérennité en devenant plus attractive."
+      ],
+      "source": "p. 3"
+     },
+     {
+      "id": "b5",
+      "type": "tableau",
+      "titre": "Les données ESG",
+      "colonnes": [
+       "Critère",
+       "Exemples du cours"
+      ],
+      "lignes": [
+       [
+        "Environnementaux",
+        "Pollution, déchets, économie circulaire…"
+       ],
+       [
+        "Sociaux",
+        "Santé et sécurité, dialogue social, absentéisme, diversité et inclusion…"
+       ],
+       [
+        "Gouvernance",
+        "Éthique et conformité, composition du CA, transparence, cybersécurité…"
+       ]
+      ],
+      "source": "p. 3"
+     }
+    ],
+    "source": "p. 3"
+   },
+   {
+    "titre": "III. Recommandations",
+    "blocs": [
+     {
+      "id": "b6",
+      "type": "regle",
+      "titre": "Situer l'entreprise dans le temps et dans l'espace",
+      "texte": "Dans le temps : évolution N / N-1. Si possible, dans l'espace : par rapport au secteur. Sources internes (états financiers N et N-1, SIG, bilan fonctionnel, ratios, tableau de flux, informations de l'annexe), plus rarement externes (étude de marché, syndicat professionnel, chambre de commerce et d'industrie…).",
+      "source": "p. 3",
+      "tombe": [
+       "fi-2026-d1-q1-6",
+       "fi-2025-d1-q1-4",
+       "fi-2024-d1-q1-4",
+       "fi-2023-d1-q1-5",
+       "fi-2022-d1-q1-5",
+       "fi-2024-nc-d1-q1-5"
+      ]
+     },
+     {
+      "id": "b7",
+      "type": "liste",
+      "titre": "Intégrer le diagnostic dans l'étude du modèle économique",
+      "items": [
+       "L'offre proposée au marché (positionnement dans la chaîne de valeur, intensité capitalistique, concurrence…) et le positionnement face aux clients et aux fournisseurs (dépendance technologique, délais de paiement plus ou moins longs…).",
+       "La place de l'entreprise dans son cycle de vie (une start-up ne rencontre pas les mêmes conditions qu'une entreprise en croissance).",
+       "La maturité de l'organisation : principales forces et faiblesses (politique commerciale, production, formation et savoir-faire des salariés, management…)."
+      ],
+      "source": "p. 3"
+     },
+     {
+      "id": "b8",
+      "type": "retenir",
+      "texte": "Les données financières doivent être repositionnées dans leur décor environnemental.",
+      "source": "p. 3"
+     },
+     {
+      "id": "b9",
+      "type": "liste",
+      "titre": "Avant tout diagnostic",
+      "items": [
+       "Garder en vue l'objectif général de l'analyste : comprendre l'évolution passée au travers des flux financiers ; juger les possibilités d'évolution future au vu de la situation financière et environnementale ; se rapprocher d'une norme sectorielle (par exemple les scores de la Banque de France).",
+       "Relier les conclusions tirées des documents aux événements qui ont affecté l'entreprise pendant la période.",
+       "Aller à l'essentiel et nuancer ses jugements selon la qualité des informations obtenues et des retraitements effectués : l'analyse précède généralement une prise de décision."
+      ],
+      "source": "p. 4",
+      "tombe": [
+       "fi-2026-d1-q1-6",
+       "fi-2025-d1-q1-4",
+       "fi-2024-d1-q1-4",
+       "fi-2023-d1-q1-5",
+       "fi-2022-d1-q1-5",
+       "fi-2024-nc-d1-q1-5"
+      ]
+     },
+     {
+      "id": "b10",
+      "type": "definition",
+      "titre": "Règle des 80/20 (loi de Pareto)",
+      "texte": "20 % des causes génèrent 80 % des résultats : privilégier les causes les plus importantes pour expliquer au moins 80 % des effets.",
+      "source": "p. 4"
+     },
+     {
+      "id": "b11",
+      "type": "retenir",
+      "titre": "Ce que le décideur prend en compte",
+      "texte": "Les données objectives quantitatives (surtout le diagnostic financier, mais aussi tous les documents ESG proposés dans les sujets) et les données subjectives ou qualitatives. Tous les éléments disponibles doivent être étudiés et analysés.",
+      "source": "p. 4"
+     },
+     {
+      "id": "b12",
+      "type": "piege",
+      "titre": "Écueils à éviter à l'examen",
+      "texte": "Gérer son temps selon l'importance de la question de diagnostic par rapport au reste du sujet. Idéal : un rapport, avec les calculs en annexe. Beaucoup de pages n'est pas un critère de qualité. Style, orthographe et écriture soignés. Règle d'or : bien lire les questions posées et y répondre précisément.",
+      "source": "p. 4",
+      "tombe": [
+       "fi-2026-d1-q1-6",
+       "fi-2025-d1-q1-4",
+       "fi-2024-d1-q1-4",
+       "fi-2023-d1-q1-5",
+       "fi-2022-d1-q1-5",
+       "fi-2024-nc-d1-q1-5"
+      ]
+     }
+    ],
+    "source": "p. 3-4"
+   },
+   {
+    "titre": "IV. Application 1 : Bébé-Doux, activité et profitabilité",
+    "blocs": [
+     {
+      "id": "b13",
+      "type": "exemple",
+      "titre": "Le contexte",
+      "texte": "Commerce de petite puériculture. Trois décisions : réduction de la gamme à partir de N-2 (produits vendus à perte) ; en N-2, inventaire réel des stocks, dont une part importante était sans valeur (impact désastreux sur le taux de marge N-2) ; adaptation de la structure à la baisse du CA (frais et personnel en baisse).",
+      "source": "p. 5"
+     },
+     {
+      "id": "b14",
+      "type": "tableau",
+      "titre": "Bébé-Doux : chiffres clés (k€)",
+      "colonnes": [
+       "",
+       "N-3",
+       "N-2",
+       "N-1",
+       "N",
+       "Évol. N"
+      ],
+      "lignes": [
+       [
+        "CA France",
+        "35 262",
+        "31 680",
+        "29 071",
+        "24 811",
+        "−14,7 %"
+       ],
+       [
+        "CA export",
+        "8 940",
+        "8 103",
+        "6 446",
+        "3 930",
+        "−39,0 %"
+       ],
+       [
+        "Chiffre d'affaires",
+        "44 202",
+        "39 783",
+        "35 517",
+        "28 741",
+        "−19,1 %"
+       ],
+       [
+        "Taux d'exportation",
+        "20,2 %",
+        "20,4 %",
+        "18,1 %",
+        "13,7 %",
+        ""
+       ],
+       [
+        "Production de l'exercice",
+        "44 336",
+        "39 486",
+        "34 836",
+        "28 572",
+        "−18,0 %"
+       ],
+       [
+        "Achats de marchandises",
+        "26 046",
+        "25 673",
+        "20 184",
+        "14 888",
+        "−26,2 %"
+       ],
+       [
+        "Marge commerciale",
+        "18 290",
+        "13 813",
+        "14 652",
+        "13 684",
+        "−6,6 %"
+       ],
+       [
+        "Autres achats et charges externes",
+        "9 006",
+        "8 349",
+        "6 408",
+        "4 740",
+        "−26,0 %"
+       ],
+       [
+        "Valeur ajoutée",
+        "9 284",
+        "5 464",
+        "8 244",
+        "8 944",
+        "+8,5 %"
+       ],
+       [
+        "Impôts et taxes",
+        "849",
+        "1 017",
+        "728",
+        "691",
+        "−5,1 %"
+       ],
+       [
+        "Frais de personnel",
+        "8 410",
+        "8 230",
+        "7 419",
+        "6 716",
+        "−9,5 %"
+       ],
+       [
+        "EBE",
+        "25",
+        "−3 783",
+        "97",
+        "1 537",
+        "× 15,8"
+       ],
+       [
+        "Autres produits et charges d'exploitation",
+        "−493",
+        "−628",
+        "−534",
+        "−316",
+        "−40,8 %"
+       ],
+       [
+        "Dotations aux amortissements",
+        "1 033",
+        "777",
+        "655",
+        "744",
+        "+13,6 %"
+       ],
+       [
+        "Dotations nettes aux provisions d'exploitation",
+        "−75",
+        "436",
+        "−1 227",
+        "85",
+        "ns"
+       ],
+       [
+        "Résultat d'exploitation retraité",
+        "−1 426",
+        "−5 624",
+        "135",
+        "392",
+        "× 2,9"
+       ],
+       [
+        "CAF",
+        "−162",
+        "−4 786",
+        "−1 171",
+        "445",
+        "ns"
+       ]
+      ],
+      "source": "p. 5-6"
+     },
+     {
+      "id": "b15",
+      "type": "formule",
+      "titre": "Taux d'évolution",
+      "formule": "(Valeur N − valeur N-1) / valeur N-1 × 100",
+      "termes": "Sert pour chaque ligne du tableau (« Évol. en % ») ; « × 15,8 » quand le rapport est très élevé, « ns » (non significatif) pour les lignes qui changent de signe dans le tableau.",
+      "exemple": "Bébé-Doux : CA (28 741 − 35 517) / 35 517 = −19,1 % ; sur 3 ans 28 741 / 44 202 − 1 = −35 %.",
+      "source": "p. 5-7"
+     },
+     {
+      "id": "b16",
+      "type": "formule",
+      "titre": "Taux d'exportation",
+      "formule": "CA export / CA total × 100",
+      "termes": "CA export : ventes hors de France ; CA total : France + export.",
+      "exemple": "Bébé-Doux N : 3 930 / 28 741 = 13,7 % (20,2 % en N-3 : −6,5 points).",
+      "interpretation": "Mesure la dépendance au marché national.",
+      "source": "p. 5 et 7"
+     },
+     {
+      "id": "b17",
+      "type": "formule",
+      "titre": "Rendement du personnel",
+      "formule": "CA / frais de personnel",
+      "termes": "Euros de CA réalisés pour 1 € de charges de personnel.",
+      "exemple": "Bébé-Doux : 5,26 (N-3) ; 4,83 ; 4,79 ; 4,28 (N) = 28 741 / 6 716.",
+      "source": "p. 6 (formule retrouvée à partir des chiffres du tableau)"
+     },
+     {
+      "id": "b18",
+      "type": "formule",
+      "titre": "Productivité du personnel",
+      "formule": "Valeur ajoutée / frais de personnel",
+      "termes": "Euros de VA créés pour 1 € de charges de personnel.",
+      "exemple": "Bébé-Doux : 1,10 ; 0,66 ; 1,11 ; 1,33 en N (8 944 / 6 716).",
+      "interpretation": "1,33 € de VA pour 1 € de charges de personnel en N contre 1,11 € en N-1 : la productivité s'est nettement améliorée.",
+      "source": "p. 6-7"
+     },
+     {
+      "id": "b19",
+      "type": "formule",
+      "titre": "Part du personnel dans la valeur ajoutée",
+      "formule": "Frais de personnel / valeur ajoutée × 100",
+      "termes": "Répartition de la VA : personnel (FP), État (impôts et taxes), apporteurs de capitaux (EBE dans le tableau du cours).",
+      "exemple": "Bébé-Doux : 90,6 % ; 150,6 % ; 90,0 % ; 75,1 % en N (6 716 / 8 944).",
+      "interpretation": "La part réservée au personnel passe de 90 % à 75 %.",
+      "source": "p. 6 et 8"
+     },
+     {
+      "id": "b20",
+      "type": "formule",
+      "titre": "Résultat par le point mort",
+      "formule": "Marge sur coût variable − frais fixes ; frais fixes = ACE + impôts et taxes + frais de personnel + dotations aux amortissements",
+      "termes": "Marge sur coût variable : la marge commerciale dans l'application.",
+      "exemple": "Bébé-Doux N : 13 684 − 12 891 = 793 (N-1 : 14 652 − 15 210 = −558 ; N-3 : −1 008 ; N-2 : −4 560). Frais fixes −15,2 % en N.",
+      "interpretation": "La réduction de la taille de l'entreprise abaisse le point mort.",
+      "source": "p. 6 et 8"
+     },
+     {
+      "id": "b21",
+      "type": "liste",
+      "titre": "Corrigé : opportunités et menaces du secteur",
+      "items": [
+       "Le nombre de naissances explique un des vecteurs de croissance ou de décroissance du marché ; le CA et le taux de marge du secteur renseignent sur le marché et la concurrence : diagnostic dans l'espace.",
+       "CA du secteur en régression constante depuis N-3 ; naissances −2,2 % en N-1, −6,6 % en N, −7,8 % en 4 ans : la baisse du CA est bien plus forte que celle de la natalité.",
+       "Opportunité : l'élévation du niveau de vie des marchés émergents ouvre l'export."
+      ],
+      "source": "p. 7"
+     },
+     {
+      "id": "b22",
+      "type": "liste",
+      "titre": "Corrigé : CA face au marché et à la concurrence",
+      "items": [
+       "Taux de marge du secteur autour de 50 %, en baisse de 4 points en 3 ans.",
+       "CA de Bébé-Doux −35 % en 3 ans : −10 % en N-2, −10,7 % en N-1, −19,1 % en N.",
+       "Forte dépendance au marché français (export 13,7 %, −6,5 points en 3 ans) ; recul national moins fort qu'à l'international.",
+       "Le CA du secteur baisse, mais moins que celui de l'entreprise : elle perd des parts de marché.",
+       "Conclusion : marché baissier, perte de parts de marché, dépendance accrue au marché national."
+      ],
+      "source": "p. 7"
+     },
+     {
+      "id": "b23",
+      "type": "liste",
+      "titre": "Corrigé : profitabilité et leviers",
+      "items": [
+       "Résultat d'exploitation redevenu positif en N-1, multiplié par 3 en N.",
+       "Levier 1, taux de marge : retard sur le secteur de 8 points (N-3), 17 (N-2), 8 (N-1), 1 (N) ; +7 points en 3 ans.",
+       "Levier 2, frais généraux (ACE) : −47,3 %, bien plus que le CA (−35 %).",
+       "Levier 3, frais de personnel : −20,1 % en 3 ans ; productivité 1,33 contre 1,11 ; part du personnel dans la VA de 90 % à 75 %.",
+       "CAF négative de N-3 à N-1, positive en N.",
+       "Conclusion : réduire la gamme a amélioré le taux de marge, réduire la taille a abaissé le point mort : profitabilité nettement meilleure malgré un CA en forte baisse, mais au prix de parts de marché."
+      ],
+      "source": "p. 7-8"
+     }
+    ],
+    "source": "p. 5-8"
+   },
+   {
+    "titre": "V. Application 2 : Fleur d'érable, accompagner une TPE vers la performance globale",
+    "blocs": [
+     {
+      "id": "b24",
+      "type": "exemple",
+      "titre": "Le contexte",
+      "texte": "TPE bretonne de 8 salariés (création et entretien d'espaces verts). Des parties prenantes lui demandent des indicateurs RSE ; le dirigeant veut être accompagné. Données : SIG N / N-1, tableau de financement N (parties 1 et 2), tableau de bord RSE (N, N-1, secteur).",
+      "source": "p. 9"
+     },
+     {
+      "id": "b25",
+      "type": "tableau",
+      "titre": "Fleur d'érable : données financières (€)",
+      "colonnes": [
+       "",
+       "N",
+       "N-1"
+      ],
+      "lignes": [
+       [
+        "Production vendue (CA)",
+        "570 620",
+        "616 564"
+       ],
+       [
+        "Production de l'exercice",
+        "594 180",
+        "623 262"
+       ],
+       [
+        "Consommations en provenance des tiers",
+        "183 878",
+        "201 865"
+       ],
+       [
+        "Valeur ajoutée",
+        "410 302",
+        "421 397"
+       ],
+       [
+        "Charges de personnel",
+        "221 095",
+        "249 530"
+       ],
+       [
+        "EBE",
+        "179 716",
+        "162 904"
+       ],
+       [
+        "Résultat d'exploitation",
+        "125 076",
+        "103 803"
+       ],
+       [
+        "Résultat net",
+        "78 891",
+        "65 256"
+       ],
+       [
+        "CAF (tableau de financement)",
+        "133 531",
+        ""
+       ],
+       [
+        "Variation du FRNG (ressource nette)",
+        "90 768",
+        ""
+       ]
+      ],
+      "source": "p. 9-10"
+     },
+     {
+      "id": "b26",
+      "type": "formule",
+      "titre": "Taux de marge nette",
+      "formule": "Résultat net / CA × 100",
+      "termes": "CA : production vendue.",
+      "exemple": "Fleur d'érable : 78 891 / 570 620 = 13,82 % (+30,62 % par rapport à N-1).",
+      "source": "p. 11"
+     },
+     {
+      "id": "b27",
+      "type": "formule",
+      "titre": "Taux de marge brute (EBE / CA)",
+      "formule": "EBE / CA × 100",
+      "termes": "Indicateur de la performance économique selon le corrigé.",
+      "exemple": "Fleur d'érable N : 179 716 / 570 620 = 31,49 %.",
+      "source": "p. 11"
+     },
+     {
+      "id": "b28",
+      "type": "liste",
+      "titre": "Corrigé 1 : la performance financière",
+      "items": [
+       "Activité : RN +20,89 % (78 891 €) alors que le CA baisse de 7,45 % ; VA −2,63 % seulement grâce à la maîtrise des achats (dont eau et carburant) et des charges de personnel : bonne profitabilité.",
+       "Tableau de financement, partie 1 : ressource nette de 90 768 € ; les ressources durables couvrent les emplois stables ; la CAF est la principale ressource ; emprunt de 35 220 € pour 9 387 € d'investissements ; distribution raisonnable (25 811 €) ; désendettement (remboursements 42 785 € > emprunt 35 220 €).",
+       "Partie 2 : BFR +48 359 € et trésorerie +42 409 € ; BFRE +47 059 € (créances clients +20 078 €, dettes d'exploitation −26 981 € : les clients paient plus tard, l'entreprise paie plus vite ses fournisseurs) ; BFRHE +1 300 € (autres créditeurs).",
+       "Conseil : surveiller les créances clients (acomptes, escomptes financiers)."
+      ],
+      "source": "p. 11-12"
+     },
+     {
+      "id": "b29",
+      "type": "liste",
+      "titre": "Corrigé 2 : indicateurs peu pertinents",
+      "items": [
+       "Surface totale entretenue : mesure le volume d'activité, pas la performance environnementale ou sociale ; à relier à la consommation d'eau par m², aux émissions de CO₂ par chantier, aux déchets valorisés par surface.",
+       "Kilomètres parcourus : ne mesurent ni la pollution réelle, ni la consommation d'énergie, ni les gaz à effet de serre (un véhicule électrique qui roule beaucoup peut polluer moins qu'un vieux diesel).",
+       "Abonnés Instagram : n'évaluent ni les impacts sociaux ou environnementaux, ni les engagements RSE.",
+       "Cafés consommés par salarié : ne mesurent ni les conditions de travail, ni l'environnement, ni la RSE.",
+       "Tous les autres indicateurs sont pertinents."
+      ],
+      "source": "p. 12"
+     },
+     {
+      "id": "b30",
+      "type": "piege",
+      "texte": "Un indicateur qui mesure le volume d'activité (surface entretenue, kilomètres parcourus) ou la notoriété (abonnés) n'est pas un indicateur de performance RSE.",
+      "source": "p. 12"
+     },
+     {
+      "id": "b31",
+      "type": "liste",
+      "titre": "Corrigé 3 : indicateurs adaptés à une entreprise d'espaces verts",
+      "items": [
+       "Consommation d'eau.",
+       "Taux de valorisation des déchets verts.",
+       "Émissions de CO₂ des véhicules et engins.",
+       "Nombre de formations sécurité suivies par les salariés.",
+       "Part de matériel électrique dans les équipements."
+      ],
+      "source": "p. 12"
+     },
+     {
+      "id": "b32",
+      "type": "liste",
+      "titre": "Corrigé 4 : la RSE améliore la performance financière",
+      "items": [
+       "Arrosage économe : nappes protégées, coût de l'eau en baisse, donc charges en baisse et résultat en hausse.",
+       "Déchets valorisés (méthanisation, gaz naturel) : vendus, ils deviennent une source de revenus.",
+       "Formations : moins d'accidents du travail, moins d'arrêts et de désorganisation, meilleure image."
+      ],
+      "source": "p. 13"
+     },
+     {
+      "id": "b33",
+      "type": "retenir",
+      "titre": "Corrigé 5 : le rôle de l'expert-comptable",
+      "texte": "Proposer un diagnostic RSE par un premier rapport VSME : la TPE n'a pas d'obligation réglementaire de communication RSE, mais ses parties prenantes la demandent. Identifier les indicateurs demandés pour les intégrer au rapport volontaire, puis guider le dirigeant dans des actions RSE cohérentes et pertinentes.",
+      "source": "p. 13"
+     }
+    ],
+    "source": "p. 9-13"
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Loi de Pareto",
+    "valeur": "20 % des causes → 80 % des effets",
+    "source": "p. 4"
+   },
+   {
+    "libelle": "Bébé-Doux : CA en 3 ans",
+    "valeur": "−35 % (−10 % ; −10,7 % ; −19,1 %)",
+    "source": "p. 7"
+   },
+   {
+    "libelle": "Bébé-Doux : taux d'exportation",
+    "valeur": "20,2 % → 13,7 % (−6,5 points)",
+    "source": "p. 5"
+   },
+   {
+    "libelle": "Bébé-Doux : ACE et frais de personnel en 3 ans",
+    "valeur": "−47,3 % ; −20,1 %",
+    "source": "p. 7"
+   },
+   {
+    "libelle": "Bébé-Doux : productivité",
+    "valeur": "1,11 (N-1) → 1,33 (N)",
+    "source": "p. 6"
+   },
+   {
+    "libelle": "Bébé-Doux : part du personnel dans la VA",
+    "valeur": "90 % → 75 %",
+    "source": "p. 8"
+   },
+   {
+    "libelle": "Bébé-Doux : résultat par le point mort N",
+    "valeur": "793 k€",
+    "source": "p. 6"
+   },
+   {
+    "libelle": "Fleur d'érable : salariés",
+    "valeur": "8",
+    "source": "p. 9"
+   },
+   {
+    "libelle": "Fleur d'érable : CA / RN",
+    "valeur": "−7,45 % / +20,89 %",
+    "source": "p. 11"
+   },
+   {
+    "libelle": "Fleur d'érable : marge nette / EBE sur CA",
+    "valeur": "13,82 % / 31,49 %",
+    "source": "p. 11"
+   },
+   {
+    "libelle": "Fleur d'érable : ΔFRNG, ΔBFR, Δtrésorerie",
+    "valeur": "+90 768 ; +48 359 ; +42 409 €",
+    "source": "p. 10-12"
+   }
+  ]
+ },
+ "formules": [
+  {
+   "nom": "Taux d'évolution",
+   "formule": "(Valeur N − valeur N-1) / valeur N-1 × 100",
+   "termes": "Sert pour chaque ligne du tableau (« Évol. en % ») ; « × 15,8 » quand le rapport est très élevé, « ns » (non significatif) pour les lignes qui changent de signe dans le tableau."
+  },
+  {
+   "nom": "Taux d'exportation",
+   "formule": "CA export / CA total × 100",
+   "termes": "CA export : ventes hors de France ; CA total : France + export.",
+   "interpretation": "Mesure la dépendance au marché national."
+  },
+  {
+   "nom": "Rendement du personnel",
+   "formule": "CA / frais de personnel",
+   "termes": "Euros de CA réalisés pour 1 € de charges de personnel."
+  },
+  {
+   "nom": "Productivité du personnel",
+   "formule": "Valeur ajoutée / frais de personnel",
+   "termes": "Euros de VA créés pour 1 € de charges de personnel.",
+   "interpretation": "1,33 € de VA pour 1 € de charges de personnel en N contre 1,11 € en N-1 : la productivité s'est nettement améliorée."
+  },
+  {
+   "nom": "Part du personnel dans la valeur ajoutée",
+   "formule": "Frais de personnel / valeur ajoutée × 100",
+   "termes": "Répartition de la VA : personnel (FP), État (impôts et taxes), apporteurs de capitaux (EBE dans le tableau du cours).",
+   "interpretation": "La part réservée au personnel passe de 90 % à 75 %."
+  },
+  {
+   "nom": "Résultat par le point mort",
+   "formule": "Marge sur coût variable − frais fixes ; frais fixes = ACE + impôts et taxes + frais de personnel + dotations aux amortissements",
+   "termes": "Marge sur coût variable : la marge commerciale dans l'application.",
+   "interpretation": "La réduction de la taille de l'entreprise abaisse le point mort."
+  },
+  {
+   "nom": "Taux de marge nette",
+   "formule": "Résultat net / CA × 100",
+   "termes": "CA : production vendue."
+  },
+  {
+   "nom": "Taux de marge brute (EBE / CA)",
+   "formule": "EBE / CA × 100",
+   "termes": "Indicateur de la performance économique selon le corrigé."
+  }
+ ],
+ "cartes": [
+  {
+   "id": "fi-07-c01",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Les 4 étapes du diagnostic financier ?",
+   "verso": "Base de connaissances ; réalité économique et outils (SIG, ratios) ; analyses (activité, rentabilité, structure, flux, ratios) ; synthèse.",
+   "source": "I, p. 2",
+   "tombe": [
+    "fi-2026-d1-q1-6",
+    "fi-2025-d1-q1-4",
+    "fi-2024-d1-q1-4",
+    "fi-2023-d1-q1-5",
+    "fi-2022-d1-q1-5",
+    "fi-2024-nc-d1-q1-5"
+   ]
+  },
+  {
+   "id": "fi-07-c02",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Que contient la synthèse du diagnostic ?",
+   "verso": "Les points forts, les points faibles et des propositions de plans d'actions.",
+   "source": "I, p. 2",
+   "tombe": [
+    "fi-2026-d1-q1-6",
+    "fi-2025-d1-q1-4",
+    "fi-2024-d1-q1-4",
+    "fi-2023-d1-q1-5",
+    "fi-2022-d1-q1-5",
+    "fi-2024-nc-d1-q1-5"
+   ]
+  },
+  {
+   "id": "fi-07-c03",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Performance durable ?",
+   "verso": "Capacité à atteindre ses objectifs économiques en intégrant les critères ESG sur le long terme.",
+   "source": "II, p. 3"
+  },
+  {
+   "id": "fi-07-c04",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Les 4 apports de la performance durable ?",
+   "verso": "Anticiper les risques ; améliorer la rentabilité future ; renforcer la crédibilité financière ; soutenir la pérennité.",
+   "source": "II, p. 3"
+  },
+  {
+   "id": "fi-07-c05",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Les 3 familles de risques à anticiper ?",
+   "verso": "Réglementaires (taxes carbone), énergétiques et climatiques (coût de l'énergie, décarbonation), sociaux (conflits, arrêts de travail).",
+   "source": "II, p. 3"
+  },
+  {
+   "id": "fi-07-c06",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Crédibilité financière grâce à l'ESG ?",
+   "verso": "S'aligner sur les attentes des investisseurs, accéder aux financements verts, obtenir des subventions.",
+   "source": "II, p. 3"
+  },
+  {
+   "id": "fi-07-c07",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Exemples de données E, S et G ?",
+   "verso": "E : pollution, déchets, économie circulaire. S : santé-sécurité, dialogue social, absentéisme, diversité. G : éthique, composition du CA, transparence, cybersécurité.",
+   "source": "II, p. 3"
+  },
+  {
+   "id": "fi-07-c08",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Dans le temps et dans l'espace ?",
+   "verso": "Temps : évolution N / N-1. Espace : comparaison au secteur.",
+   "source": "III, p. 3",
+   "tombe": [
+    "fi-2026-d1-q1-6",
+    "fi-2025-d1-q1-4",
+    "fi-2024-d1-q1-4",
+    "fi-2023-d1-q1-5",
+    "fi-2022-d1-q1-5",
+    "fi-2024-nc-d1-q1-5"
+   ]
+  },
+  {
+   "id": "fi-07-c09",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Sources internes et externes du diagnostic ?",
+   "verso": "Internes : états financiers, SIG, bilan fonctionnel, ratios, tableau de flux, annexe. Externes : étude de marché, syndicat professionnel, CCI.",
+   "source": "III, p. 3"
+  },
+  {
+   "id": "fi-07-c10",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Les 3 points du modèle économique à étudier ?",
+   "verso": "L'offre et le positionnement face aux clients et aux fournisseurs ; la place dans le cycle de vie ; la maturité de l'organisation.",
+   "source": "III, p. 3"
+  },
+  {
+   "id": "fi-07-c11",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Objectif général de l'analyste financier ?",
+   "verso": "Comprendre l'évolution passée par les flux ; juger l'évolution future (situation financière et environnementale) ; se rapprocher d'une norme sectorielle.",
+   "source": "III, p. 4"
+  },
+  {
+   "id": "fi-07-c12",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Règle des 80/20 ?",
+   "verso": "20 % des causes génèrent 80 % des résultats : expliquer au moins 80 % des effets par les causes principales.",
+   "source": "III, p. 4"
+  },
+  {
+   "id": "fi-07-c13",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Données que le décideur prend en compte ?",
+   "verso": "Objectives quantitatives (diagnostic financier, documents ESG) et subjectives ou qualitatives.",
+   "source": "III, p. 4"
+  },
+  {
+   "id": "fi-07-c14",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Règle d'or à l'examen ?",
+   "verso": "Bien lire les questions posées et y répondre précisément.",
+   "source": "III, p. 4",
+   "tombe": [
+    "fi-2026-d1-q1-6",
+    "fi-2025-d1-q1-4",
+    "fi-2024-d1-q1-4",
+    "fi-2023-d1-q1-5",
+    "fi-2022-d1-q1-5",
+    "fi-2024-nc-d1-q1-5"
+   ]
+  },
+  {
+   "id": "fi-07-c15",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Forme idéale d'un diagnostic à l'examen ?",
+   "verso": "Un rapport avec les calculs en annexe ; la longueur n'est pas un critère de qualité ; style et orthographe soignés.",
+   "source": "III, p. 4",
+   "tombe": [
+    "fi-2026-d1-q1-6",
+    "fi-2025-d1-q1-4",
+    "fi-2024-d1-q1-4",
+    "fi-2023-d1-q1-5",
+    "fi-2022-d1-q1-5",
+    "fi-2024-nc-d1-q1-5"
+   ]
+  },
+  {
+   "id": "fi-07-c16",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Productivité et rendement du personnel ?",
+   "verso": "Productivité = VA / frais de personnel ; rendement = CA / frais de personnel.",
+   "source": "IV, p. 6"
+  },
+  {
+   "id": "fi-07-c17",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Frais fixes dans le point mort de Bébé-Doux ?",
+   "verso": "ACE + impôts et taxes + frais de personnel + dotations aux amortissements.",
+   "source": "IV, p. 6"
+  },
+  {
+   "id": "fi-07-c18",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "CA qui baisse plus que le secteur : conclusion ?",
+   "verso": "L'entreprise perd des parts de marché.",
+   "source": "IV, p. 7"
+  },
+  {
+   "id": "fi-07-c19",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Les 3 leviers de profitabilité de Bébé-Doux ?",
+   "verso": "Taux de marge (+7 points), frais généraux (−47,3 %), frais de personnel (−20,1 %).",
+   "source": "IV, p. 7"
+  },
+  {
+   "id": "fi-07-c20",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Pourquoi la surface entretenue n'est pas un indicateur RSE ?",
+   "verso": "Elle mesure le volume d'activité ; il faut la relier à l'eau par m², au CO₂ par chantier, aux déchets valorisés.",
+   "source": "V, p. 12"
+  },
+  {
+   "id": "fi-07-c21",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Indicateurs RSE adaptés aux espaces verts ?",
+   "verso": "Eau, valorisation des déchets verts, CO₂ des véhicules et engins, formations sécurité, part de matériel électrique.",
+   "source": "V, p. 12"
+  },
+  {
+   "id": "fi-07-c22",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Comment la RSE améliore la performance financière ?",
+   "verso": "Moins de charges (eau), nouveaux revenus (déchets valorisés), moins d'accidents et d'arrêts (formations).",
+   "source": "V, p. 13"
+  },
+  {
+   "id": "fi-07-c23",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Rôle de l'expert-comptable pour une TPE sans obligation RSE ?",
+   "verso": "Diagnostic RSE par un premier rapport VSME volontaire, puis accompagnement dans des actions cohérentes.",
+   "source": "V, p. 13"
+  },
+  {
+   "id": "fi-07-c24",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Bébé-Doux : productivité N et N-1 ?",
+   "verso": "1,33 € de VA pour 1 € de frais de personnel en N, contre 1,11 € en N-1.",
+   "source": "IV, p. 6-7"
+  },
+  {
+   "id": "fi-07-c25",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Bébé-Doux : résultat par le point mort en N ?",
+   "verso": "13 684 − 12 891 = 793 k€ (−558 en N-1).",
+   "source": "IV, p. 6"
+  },
+  {
+   "id": "fi-07-c26",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Fleur d'érable : CA et résultat net en N ?",
+   "verso": "CA −7,45 % ; RN +20,89 % (78 891 €) ; marge nette 13,82 %.",
+   "source": "V, p. 11"
+  },
+  {
+   "id": "fi-07-c27",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Fleur d'érable : pourquoi le BFRE augmente de 47 059 € ?",
+   "verso": "Créances clients +20 078 € et dettes d'exploitation −26 981 €.",
+   "source": "V, p. 12"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Rédiger un diagnostic de synthèse à partir des calculs et des documents (activité et profitabilité, équilibre financier, trésorerie)",
+   "question": "Analyse de la situation financière : activité, équilibre financier, trésorerie. — Corrigé vérifié (VA −7,91 %, EBE −6,76 %, RE −31 %, matières consommées +14,5 %, FRNG +66 513, trésorerie −33 507). Petite erreur : il appelle « BFR » le BFRE de 1 050 885 (BFR total : 1 043 932).",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.6",
+   "ref": "fi-2026-d1-q1-6",
+   "fois": 6
+  },
+  {
+   "regle": "Rédiger un diagnostic de synthèse à partir des calculs et des documents (activité et profitabilité, équilibre financier, trésorerie)",
+   "question": "Diagnostic : profitabilité et activité, équilibre financier, trésorerie.",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "fi-2025-d1-q1-4",
+   "fois": 6
+  },
+  {
+   "regle": "Rédiger un diagnostic de synthèse à partir des calculs et des documents (activité et profitabilité, équilibre financier, trésorerie)",
+   "question": "Diagnostic financier expliquant l'évolution de la trésorerie.",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "fi-2024-d1-q1-4",
+   "fois": 6
+  },
+  {
+   "regle": "Rédiger un diagnostic de synthèse à partir des calculs et des documents (activité et profitabilité, équilibre financier, trésorerie)",
+   "question": "Commentaire structuré sur les préoccupations de la dirigeante.",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "fi-2023-d1-q1-5",
+   "fois": 6
+  },
+  {
+   "regle": "Rédiger un diagnostic de synthèse à partir des calculs et des documents (activité et profitabilité, équilibre financier, trésorerie)",
+   "question": "Commentaire structuré sur les deux axes (endettement, trésorerie).",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "fi-2022-d1-q1-5",
+   "fois": 6
+  },
+  {
+   "regle": "Rédiger un diagnostic de synthèse à partir des calculs et des documents (activité et profitabilité, équilibre financier, trésorerie)",
+   "question": "Analyse de la situation financière et capacité à investir.",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "fi-2024-nc-d1-q1-5",
+   "fois": 6,
+   "session": "2024-NC"
+  }
+ ],
+ "deja_tombe_statut": "La question finale de synthèse du dossier 1 tombe à chaque session depuis 2022 (6 fois, 2024 NC compris). La performance durable et les indicateurs ESG ne sont jamais tombés en session d'examen.",
+ "points_cles": [
+  {
+   "texte": "Les 4 étapes du diagnostic, jusqu'à la synthèse (forces, faiblesses, plans d'actions)."
+  },
+  {
+   "texte": "Performance durable : définition, 4 apports, données E, S, G."
+  },
+  {
+   "texte": "Diagnostic dans le temps et dans l'espace ; sources internes et externes ; modèle économique."
+  },
+  {
+   "texte": "Objectif de l'analyste, relier aux événements, nuancer, Pareto 80/20."
+  },
+  {
+   "texte": "Données quantitatives et qualitatives ; écueils de l'examen ; règle d'or."
+  },
+  {
+   "texte": "Bébé-Doux : parts de marché, leviers de profitabilité, point mort, productivité."
+  },
+  {
+   "texte": "Fleur d'érable : performance financière par le tableau de financement."
+  },
+  {
+   "texte": "Pertinence des indicateurs RSE ; RSE et performance financière ; rapport VSME."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Démarche, performance durable et recommandations",
+   "parties": "I à III (p. 2-4)"
+  },
+  {
+   "titre": "Bébé-Doux : diagnostic de l'activité et de la profitabilité",
+   "parties": "IV (p. 5-8)"
+  },
+  {
+   "titre": "Fleur d'érable : performance financière et indicateurs RSE",
+   "parties": "V (p. 9-13)"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "fi-07-s1",
+   "invente": true,
+   "matiere": "fi",
+   "chapitres": [
+    "fi-07"
+   ],
+   "titre": "Diagnostic de performance durable : SAS Oréade et Atelier Brizard",
+   "duree": 180,
+   "documents": "Aucun document autorisé. Calculatrice en mode examen (ou type « collège »).",
+   "consignes": "Sujet inventé à partir du cours du chapitre 7 (ce n'est pas un sujet officiel). 2 dossiers indépendants. Les calculs doivent apparaître ; pourcentages à deux décimales.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Diagnostic de l'activité et de la profitabilité",
+     "points": 11,
+     "contexte": "La SAS Oréade distribue des luminaires aux particuliers et aux professionnels, en France et à l'export. Depuis N-1, elle a réduit sa gamme (abandon des références vendues à perte), renégocié ses achats et réduit ses effectifs. Le secteur subit la concurrence des plateformes en ligne ; la rénovation énergétique des logements soutient la demande d'éclairage basse consommation. Le président vous demande un commentaire structuré.",
+     "annexes": [
+      {
+       "titre": "Annexe 1 · Données internes (k€)",
+       "colonnes": [
+        "",
+        "N-2",
+        "N-1",
+        "N"
+       ],
+       "lignes": [
+        [
+         "CA France",
+         "18 000",
+         "17 100",
+         "16 400"
+        ],
+        [
+         "CA export",
+         "4 000",
+         "3 600",
+         "3 280"
+        ],
+        [
+         "Achats de marchandises (stock compris)",
+         "13 200",
+         "12 006",
+         "10 824"
+        ],
+        [
+         "Autres achats et charges externes (ACE)",
+         "3 300",
+         "3 000",
+         "2 600"
+        ],
+        [
+         "Impôts et taxes",
+         "400",
+         "380",
+         "360"
+        ],
+        [
+         "Frais de personnel",
+         "4 800",
+         "4 600",
+         "4 300"
+        ],
+        [
+         "Dotations aux amortissements",
+         "600",
+         "580",
+         "560"
+        ]
+       ]
+      },
+      {
+       "titre": "Annexe 2 · Données du secteur",
+       "colonnes": [
+        "",
+        "N-2",
+        "N-1",
+        "N"
+       ],
+       "lignes": [
+        [
+         "Évolution du CA du secteur",
+         "",
+         "−3,0 %",
+         "−2,5 %"
+        ],
+        [
+         "Taux de marge commerciale du secteur",
+         "46 %",
+         "45 %",
+         "44 %"
+        ]
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 1.5,
+       "texte": "Présentez les étapes de la démarche de diagnostic financier."
+      },
+      {
+       "num": "1.2",
+       "points": 3,
+       "texte": "Calculez pour N-2, N-1 et N : chiffre d'affaires et son taux d'évolution, taux d'exportation, marge commerciale et taux de marge, valeur ajoutée, EBE."
+      },
+      {
+       "num": "1.3",
+       "points": 2,
+       "texte": "Calculez pour les trois années le rendement et la productivité du personnel, la part du personnel dans la valeur ajoutée, et le résultat par le point mort (marge commerciale − frais fixes)."
+      },
+      {
+       "num": "1.4",
+       "points": 1.5,
+       "texte": "Quel est votre diagnostic sur l'évolution du chiffre d'affaires au regard du marché et de la concurrence ?"
+      },
+      {
+       "num": "1.5",
+       "points": 3,
+       "texte": "Quel est votre diagnostic sur l'évolution de la profitabilité ? Quels leviers l'ont améliorée ?"
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Accompagner une TPE vers la performance durable",
+     "points": 9,
+     "contexte": "L'Atelier Brizard, TPE normande de 6 salariés, fabrique des meubles en bois massif sur mesure. Un grand client lui demande ses indicateurs RSE. Le gérant vous mandate.",
+     "annexes": [
+      {
+       "titre": "Annexe 3 · Données financières (k€)",
+       "colonnes": [
+        "",
+        "N",
+        "N-1"
+       ],
+       "lignes": [
+        [
+         "Chiffre d'affaires",
+         "820",
+         "760"
+        ],
+        [
+         "Achats de bois",
+         "250",
+         "240"
+        ],
+        [
+         "Énergie (électricité de l'atelier)",
+         "38",
+         "30"
+        ],
+        [
+         "Résultat net",
+         "41",
+         "30"
+        ]
+       ]
+      },
+      {
+       "titre": "Annexe 4 · Tableau de bord proposé",
+       "colonnes": [
+        "Indicateur",
+        "N",
+        "N-1",
+        "Secteur"
+       ],
+       "lignes": [
+        [
+         "Consommation d'électricité (MWh)",
+         "190",
+         "185",
+         "160"
+        ],
+        [
+         "Part des chutes de bois valorisées",
+         "40 %",
+         "25 %",
+         "55 %"
+        ],
+        [
+         "Part de bois certifié dans les achats",
+         "60 %",
+         "45 %",
+         "50 %"
+        ],
+        [
+         "Kilomètres parcourus pour les livraisons",
+         "22 000",
+         "20 000",
+         "25 000"
+        ],
+        [
+         "Nombre de plantes vertes dans l'atelier",
+         "12",
+         "8",
+         "NC"
+        ],
+        [
+         "Nombre d'accidents du travail",
+         "2",
+         "3",
+         "1"
+        ],
+        [
+         "Heures de formation sécurité par salarié",
+         "4",
+         "2",
+         "7"
+        ],
+        [
+         "Taux d'absentéisme",
+         "5 %",
+         "6 %",
+         "4 %"
+        ],
+        [
+         "Nombre de « j'aime » sur la page Facebook",
+         "1 800",
+         "900",
+         "NC"
+        ],
+        [
+         "Part de fournisseurs locaux",
+         "70 %",
+         "65 %",
+         "40 %"
+        ],
+        [
+         "Nombre de condamnations pénales",
+         "0",
+         "0",
+         "0"
+        ]
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 2,
+       "texte": "Définissez la performance durable et présentez ce qu'elle apporte à l'entreprise."
+      },
+      {
+       "num": "2.2",
+       "points": 2.5,
+       "texte": "Classez les indicateurs de l'annexe 4 selon les critères E, S et G et analysez leur pertinence."
+      },
+      {
+       "num": "2.3",
+       "points": 1.5,
+       "texte": "Identifiez les indicateurs les plus adaptés à l'activité de l'atelier et commentez-les."
+      },
+      {
+       "num": "2.4",
+       "points": 2,
+       "texte": "Montrez que des actions RSE peuvent améliorer la performance financière de l'atelier."
+      },
+      {
+       "num": "2.5",
+       "points": 1,
+       "texte": "Comment l'expert-comptable peut-il accompagner l'atelier ?"
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "1. Constituer la base de connaissances : les états financiers.",
+      "2. Prendre en compte la réalité économique et construire les outils : SIG, ratios.",
+      "3. Analyser l'activité, la rentabilité, la structure financière, les tableaux de flux et les ratios.",
+      "4. Synthèse : points forts, points faibles et propositions de plans d'actions. Le diagnostic situe l'entreprise dans le temps (évolution) et dans l'espace (secteur)."
+     ],
+     "bareme": "0,25 par étape ; 0,5 pour le temps et l'espace."
+    },
+    "1.2": {
+     "texte": [
+      "CA = France + export. Taux d'évolution = (CA N − CA N-1) / CA N-1. Taux d'exportation = CA export / CA. Taux de marge = marge commerciale / CA.",
+      "Évolution du CA : (20 700 − 22 000) / 22 000 = −5,91 % ; (19 680 − 20 700) / 20 700 = −4,93 % ; sur deux ans −10,55 %.",
+      "Valeur ajoutée = marge commerciale − ACE ; EBE = VA − impôts et taxes − frais de personnel."
+     ],
+     "calculs": [
+      {
+       "titre": "Activité (k€)",
+       "colonnes": [
+        "",
+        "N-2",
+        "N-1",
+        "N"
+       ],
+       "lignes": [
+        [
+         "Chiffre d'affaires",
+         "22 000",
+         "20 700",
+         "19 680"
+        ],
+        [
+         "Évolution du CA",
+         "",
+         "−5,91 %",
+         "−4,93 %"
+        ],
+        [
+         "Taux d'exportation",
+         "18,18 %",
+         "17,39 %",
+         "16,67 %"
+        ],
+        [
+         "Marge commerciale",
+         "8 800",
+         "8 694",
+         "8 856"
+        ],
+        [
+         "Taux de marge",
+         "40,00 %",
+         "42,00 %",
+         "45,00 %"
+        ],
+        [
+         "Valeur ajoutée",
+         "5 500",
+         "5 694",
+         "6 256"
+        ],
+        [
+         "EBE",
+         "300",
+         "714",
+         "1 596"
+        ]
+       ]
+      }
+     ],
+     "bareme": "0,5 par ligne (sauf CA et évolution : 0,5 ensemble)."
+    },
+    "1.3": {
+     "texte": [
+      "Rendement = CA / frais de personnel ; productivité = VA / frais de personnel ; part du personnel = frais de personnel / VA.",
+      "Frais fixes = ACE + impôts et taxes + frais de personnel + dotations : 3 300 + 400 + 4 800 + 600 = 9 100 (N-2) ; 8 560 (N-1) ; 7 820 (N)."
+     ],
+     "calculs": [
+      {
+       "titre": "Personnel et point mort (k€)",
+       "colonnes": [
+        "",
+        "N-2",
+        "N-1",
+        "N"
+       ],
+       "lignes": [
+        [
+         "Rendement du personnel",
+         "4,58",
+         "4,50",
+         "4,58"
+        ],
+        [
+         "Productivité du personnel",
+         "1,15",
+         "1,24",
+         "1,45"
+        ],
+        [
+         "Part du personnel dans la VA",
+         "87,27 %",
+         "80,79 %",
+         "68,73 %"
+        ],
+        [
+         "Frais fixes",
+         "9 100",
+         "8 560",
+         "7 820"
+        ],
+        [
+         "Résultat (marge commerciale − frais fixes)",
+         "−300",
+         "134",
+         "1 036"
+        ]
+       ]
+      }
+     ],
+     "bareme": "0,5 par indicateur."
+    },
+    "1.4": {
+     "texte": [
+      "Le CA baisse de 10,55 % en deux ans (−5,91 % puis −4,93 %), alors que le secteur ne recule que de 5,43 % (0,97 × 0,975) : Oréade perd des parts de marché.",
+      "L'export recule plus vite (−10 % puis −8,89 %) que la France (−5 % puis −4,09 %) : le taux d'exportation passe de 18,18 % à 16,67 %, la dépendance au marché national augmente.",
+      "La réduction de gamme explique une partie de la baisse ; la concurrence des plateformes en ligne est une menace, la rénovation énergétique une opportunité à saisir.",
+      "Conclusion : marché baissier, perte de parts de marché, dépendance accrue au marché français."
+     ],
+     "bareme": "0,5 parts de marché ; 0,5 export ; 0,5 conclusion."
+    },
+    "1.5": {
+     "texte": [
+      "Le résultat par le point mort passe de −300 à +1 036 k€ et l'EBE de 300 à 1 596 k€, malgré un CA en baisse : la profitabilité s'améliore nettement.",
+      "Levier 1, le taux de marge : de 40 % à 45 % (+5 points), il dépasse désormais le secteur (44 %) alors qu'il était 6 points en dessous en N-2 : effet de la réduction de gamme et de la renégociation des achats.",
+      "Levier 2, les frais généraux : ACE −21,21 % en deux ans, bien plus que le CA (−10,55 %).",
+      "Levier 3, le personnel : frais −10,42 % ; productivité de 1,15 à 1,45 ; part du personnel dans la VA de 87,27 % à 68,73 %.",
+      "Les frais fixes baissent de 14,07 % (9 100 → 7 820) : le point mort s'abaisse.",
+      "Conclusion : la profitabilité est restaurée en réduisant la gamme et la taille de l'entreprise, mais au prix de parts de marché ; il faut maintenant relancer le CA, par exemple sur l'éclairage basse consommation."
+     ],
+     "bareme": "0,5 constat ; 0,5 par levier ; 0,5 point mort ; 0,5 conclusion."
+    },
+    "2.1": {
+     "texte": [
+      "La performance durable est la capacité d'une entreprise à atteindre ses objectifs économiques en intégrant les critères ESG sur le long terme.",
+      "Elle permet de mieux anticiper les risques (réglementaires, énergétiques et climatiques, sociaux), d'améliorer la rentabilité future (coûts et gains énergétiques, investissements verts), de renforcer la crédibilité financière (attentes des investisseurs, financements verts, subventions) et de soutenir la pérennité en rendant l'entreprise plus attractive."
+     ],
+     "bareme": "0,5 définition ; 0,375 par apport."
+    },
+    "2.2": {
+     "texte": [
+      "Environnement : électricité, chutes valorisées, bois certifié, kilomètres, plantes vertes. Social : accidents, formation sécurité, absentéisme, « j'aime ». Gouvernance : fournisseurs locaux, condamnations pénales.",
+      "Peu pertinents : les kilomètres parcourus mesurent le volume d'activité, pas la pollution réelle ni les émissions ; les plantes vertes et les « j'aime » ne mesurent ni les impacts sociaux ou environnementaux, ni les engagements RSE.",
+      "Les autres indicateurs sont pertinents."
+     ],
+     "bareme": "1 classement ; 1,5 pertinence (0,5 par indicateur écarté)."
+    },
+    "2.3": {
+     "texte": [
+      "Les plus adaptés à une menuiserie : consommation d'électricité (190 MWh, en hausse et au-dessus du secteur à 160), chutes de bois valorisées (40 %, en progrès mais sous le secteur à 55 %), bois certifié (60 %, au-dessus du secteur), accidents du travail et formation sécurité (2 accidents contre 1 dans le secteur ; 4 h de formation contre 7)."
+     ],
+     "bareme": "0,25 par indicateur ; 0,5 commentaire."
+    },
+    "2.4": {
+     "texte": [
+      "Énergie : la facture passe de 30 à 38 k€ (+26,67 %) ; réduire la consommation baisse les charges et augmente le résultat.",
+      "Chutes de bois : les valoriser (vente, chauffage de l'atelier) crée un revenu ou réduit la facture d'énergie.",
+      "Formation sécurité : moins d'accidents, moins d'arrêts et de désorganisation, meilleure image.",
+      "Bois certifié et indicateurs fiables : répondre au grand client, c'est conserver le chiffre d'affaires et renforcer la crédibilité de l'atelier (financements verts, subventions)."
+     ],
+     "bareme": "0,5 par argument."
+    },
+    "2.5": {
+     "texte": [
+      "L'atelier n'a pas d'obligation réglementaire de communication RSE, mais ses clients en demandent. L'expert-comptable peut proposer un diagnostic RSE par un premier rapport VSME volontaire, en intégrant les indicateurs demandés, puis guider le gérant dans des actions RSE cohérentes et pertinentes."
+     ],
+     "bareme": "1."
+    }
+   }
+  },
+  {
+   "id": "fi-t1-s1",
+   "invente": true,
+   "matiere": "fi",
+   "chapitres": [
+    "fi-01",
+    "fi-02",
+    "fi-03",
+    "fi-04",
+    "fi-05",
+    "fi-06",
+    "fi-07"
+   ],
+   "titre": "Thème 1 complet · Diagnostic de la SAS Varanne",
+   "duree": 180,
+   "documents": "Aucun document autorisé. Calculatrice en mode examen (ou type « collège »).",
+   "consignes": "Sujet inventé couvrant tout le thème 1 (chapitres 1 à 7) ; ce n'est pas un sujet officiel. 3 dossiers indépendants, une copie par dossier. Montants en k€. Taux d'IS : 25 %. Les calculs doivent apparaître ; pourcentages à deux décimales.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Activité, profitabilité et rentabilité",
+     "points": 8,
+     "contexte": "La SAS Varanne fabrique du mobilier de bureau éco-conçu (bois certifié, pièces détachées réparables). Elle vend à de grandes entreprises et à des collectivités. Sa présidente prépare une demande de financement pour une nouvelle ligne de production et vous confie le diagnostic de l'exercice N.",
+     "annexes": [
+      {
+       "titre": "Annexe 1 · Compte de résultat N (k€)",
+       "colonnes": [
+        "Charges",
+        "N",
+        "Produits",
+        "N"
+       ],
+       "lignes": [
+        [
+         "Achats de matières",
+         "4 800",
+         "Production vendue",
+         "12 000"
+        ],
+        [
+         "Variation de stocks de matières",
+         "−100",
+         "Production stockée",
+         "200"
+        ],
+        [
+         "Autres achats et charges externes (dont intérim 300, redevance de crédit-bail 260)",
+         "2 400",
+         "Subventions d'exploitation",
+         "50"
+        ],
+        [
+         "Impôts et taxes",
+         "180",
+         "Reprises sur dépréciations d'exploitation",
+         "40"
+        ],
+        [
+         "Salaires et traitements",
+         "2 600",
+         "",
+         ""
+        ],
+        [
+         "Charges sociales",
+         "1 000",
+         "",
+         ""
+        ],
+        [
+         "Dotations aux amortissements",
+         "520",
+         "",
+         ""
+        ],
+        [
+         "Dotations aux dépréciations d'exploitation",
+         "60",
+         "",
+         ""
+        ],
+        [
+         "Intérêts des emprunts",
+         "140",
+         "",
+         ""
+        ],
+        [
+         "Participation des salariés",
+         "60",
+         "",
+         ""
+        ],
+        [
+         "Impôt sur les bénéfices",
+         "200",
+         "",
+         ""
+        ]
+       ],
+       "note": "Crédit-bail : machine de 1 000 k€ mise en service il y a deux ans, contrat de 5 ans, sans valeur de rachat. Varanne emploie 62 salariés."
+      },
+      {
+       "titre": "Annexe 2 · Données N-1 et données analytiques (k€)",
+       "colonnes": [
+        "Élément",
+        "N-1"
+       ],
+       "lignes": [
+        [
+         "Chiffre d'affaires",
+         "11 200"
+        ],
+        [
+         "Valeur ajoutée (PCG)",
+         "4 900"
+        ],
+        [
+         "EBE (PCG)",
+         "1 450"
+        ],
+        [
+         "Résultat net",
+         "520"
+        ],
+        [
+         "CAF",
+         "1 050"
+        ]
+       ],
+       "note": "Analyse des charges de N : charges variables 6 000 ; charges fixes d'exploitation 5 170 (on raisonne sur le CA de 12 000 et un résultat d'exploitation de 830)."
+      }
+     ],
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Justifiez les retraitements préconisés par la Banque de France, puis présentez les SIG du PCG et les SIG retraités de N, de la marge à la valeur ajoutée jusqu'au résultat net."
+      },
+      {
+       "num": "1.2",
+       "points": 1.5,
+       "texte": "Calculez la CAF par les deux méthodes, puis la CAF retraitée. Pourquoi l'EBE ne suffit-il pas à mesurer la trésorerie dégagée ?"
+      },
+      {
+       "num": "1.3",
+       "points": 2,
+       "texte": "Calculez le seuil de rentabilité, le point mort, l'indice de sécurité et le levier d'exploitation. Interprétez."
+      },
+      {
+       "num": "1.4",
+       "points": 1.5,
+       "texte": "Calculez la rentabilité économique après IS (capitaux économiques : immobilisations nettes retraitées + BFRE, voir dossier 2) et la rentabilité financière (capitaux propres hors résultat : 3 870). Que concluez-vous sur l'effet de levier ?"
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Structure financière et flux de trésorerie",
+     "points": 7,
+     "contexte": "La banque souhaite une analyse fonctionnelle et un tableau de flux de trésorerie.",
+     "annexes": [
+      {
+       "titre": "Annexe 3 · Bilan au 31/12/N avant répartition (k€)",
+       "colonnes": [
+        "Actif",
+        "Brut",
+        "Amort.",
+        "Net"
+       ],
+       "lignes": [
+        [
+         "Immobilisations",
+         "6 800",
+         "3 200",
+         "3 600"
+        ],
+        [
+         "Stocks",
+         "1 300",
+         "",
+         "1 300"
+        ],
+        [
+         "Clients",
+         "2 900",
+         "",
+         "2 900"
+        ],
+        [
+         "Autres créances d'exploitation",
+         "200",
+         "",
+         "200"
+        ],
+        [
+         "Disponibilités",
+         "150",
+         "",
+         "150"
+        ],
+        [
+         "Total",
+         "11 350",
+         "3 200",
+         "8 150"
+        ]
+       ]
+      },
+      {
+       "titre": "Annexe 4 · Passif au 31/12/N (k€)",
+       "colonnes": [
+        "Passif",
+        "N"
+       ],
+       "lignes": [
+        [
+         "Capital",
+         "2 000"
+        ],
+        [
+         "Réserves",
+         "1 870"
+        ],
+        [
+         "Résultat",
+         "430"
+        ],
+        [
+         "Provisions pour risques",
+         "100"
+        ],
+        [
+         "Emprunts et dettes financières (dont CBC 450 et intérêts courus 30)",
+         "1 400"
+        ],
+        [
+         "Fournisseurs",
+         "1 330"
+        ],
+        [
+         "Dettes fiscales et sociales (dont IS 80)",
+         "900"
+        ],
+        [
+         "Dettes sur immobilisations",
+         "120"
+        ],
+        [
+         "Total",
+         "8 150"
+        ]
+       ],
+       "note": "Effets escomptés non échus : 250 (N) et 150 (N-1). Agrégats fonctionnels N-1 (EENE et crédit-bail retraités) : FRNG 1 600 ; BFRE 1 900 ; BFRHE −290 ; trésorerie −10."
+      },
+      {
+       "titre": "Annexe 5 · Informations pour le tableau de flux (k€)",
+       "colonnes": [
+        "Élément",
+        "Montant"
+       ],
+       "lignes": [
+        [
+         "BFRE hors EENE : N-1",
+         "1 750"
+        ],
+        [
+         "BFR hors exploitation (hors dettes sur immobilisations) : N-1",
+         "−90"
+        ],
+        [
+         "Acquisitions d'immobilisations de N",
+         "900"
+        ],
+        [
+         "Dettes sur immobilisations N-1",
+         "200"
+        ],
+        [
+         "Nouvel emprunt / remboursements de N",
+         "500 / 300"
+        ],
+        [
+         "Dividendes versés en N",
+         "150"
+        ],
+        [
+         "Disponibilités / CBC N-1",
+         "400 / 260"
+        ]
+       ],
+       "note": "Tableau de flux selon la méthode du cours (OEC) : crédit-bail et EENE non retraités."
+      }
+     ],
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 2.5,
+       "texte": "Présentez le bilan fonctionnel de N en grandes masses, après retraitements et reclassements."
+      },
+      {
+       "num": "2.2",
+       "points": 1.5,
+       "texte": "Calculez FRNG, BFRE, BFRHE et trésorerie nette (deux méthodes), le BFRE en jours de CA, et comparez avec N-1."
+      },
+      {
+       "num": "2.3",
+       "points": 2,
+       "texte": "Calculez l'ETE, le flux de trésorerie lié à l'activité, les flux liés à l'investissement et au financement, et vérifiez la variation de trésorerie."
+      },
+      {
+       "num": "2.4",
+       "points": 1,
+       "texte": "Varanne subit-elle un effet ciseaux ? Justifiez."
+      }
+     ]
+    },
+    {
+     "num": 3,
+     "titre": "Ratios, performance durable et synthèse",
+     "points": 5,
+     "contexte": "La présidente veut présenter à la banque un dossier complet, qui inclut des indicateurs extra-financiers.",
+     "annexes": [
+      {
+       "titre": "Annexe 6 · Indicateurs extra-financiers",
+       "colonnes": [
+        "Indicateur",
+        "N",
+        "N-1"
+       ],
+       "lignes": [
+        [
+         "Part du bois certifié dans les achats",
+         "78 %",
+         "64 %"
+        ],
+        [
+         "Consommation d'énergie (MWh)",
+         "1 450",
+         "1 520"
+        ],
+        [
+         "Taux d'accidents du travail",
+         "3,1 %",
+         "4,4 %"
+        ],
+        [
+         "Heures de formation par salarié",
+         "21",
+         "14"
+        ],
+        [
+         "Femmes au comité de direction",
+         "2 sur 6",
+         "1 sur 6"
+        ]
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "num": "3.1",
+       "points": 1.5,
+       "texte": "Calculez pour N le taux de marge brute d'exploitation, le taux de marge nette (avec N-1), le taux d'endettement (dettes financières y compris crédit-bail / capitaux propres comptables de 4 300), la capacité de remboursement (avec la CAF retraitée) et l'indépendance financière. Comparez aux normes du cours."
+      },
+      {
+       "num": "3.2",
+       "points": 1.5,
+       "texte": "Classez les indicateurs de l'annexe 6 selon les critères ESG et expliquez ce que la performance durable peut apporter à Varanne."
+      },
+      {
+       "num": "3.3",
+       "points": 2,
+       "texte": "Rédigez la synthèse du diagnostic : forces, faiblesses et plans d'actions, en vue de la demande de financement."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Intérim (300) : charge externe pour le PCG, charge de personnel pour la BDF. Crédit-bail (260) : on fait comme si Varanne était propriétaire et avait emprunté : dotation = 1 000 / 5 = 200 ; intérêts = 260 − 200 = 60. Participation (60, obligatoire au-delà de 50 salariés) : rémunération du personnel.",
+      "PCG : production = 12 000 + 200 = 12 200 ; consommations = 4 800 − 100 + 2 400 = 7 100 ; VA = 5 100 ; EBE = 5 100 + 50 − 180 − 3 600 = 1 370 ; RE = 1 370 + 40 − 520 − 60 = 830 ; RF = −140 ; RCAI = 690 ; RN = 690 − 60 − 200 = 430.",
+      "Retraité : consommations = 7 100 − 300 − 260 = 6 540 ; VA = 5 660 ; personnel = 3 600 + 300 + 60 = 3 960 ; EBE = 5 660 + 50 − 180 − 3 960 = 1 570 ; DA = 520 + 200 = 720 ; RE = 1 570 + 40 − 720 − 60 = 830 ; RF = −140 − 60 = −200 ; RCAI = 630 ; participation 0 ; RN = 630 − 200 = 430 : inchangé."
+     ],
+     "calculs": [
+      {
+       "titre": "SIG (k€)",
+       "colonnes": [
+        "Solde",
+        "PCG",
+        "Retraité"
+       ],
+       "lignes": [
+        [
+         "Production de l'exercice",
+         "12 200",
+         "12 200"
+        ],
+        [
+         "Valeur ajoutée",
+         "5 100",
+         "5 660"
+        ],
+        [
+         "EBE",
+         "1 370",
+         "1 570"
+        ],
+        [
+         "Résultat d'exploitation",
+         "830",
+         "830"
+        ],
+        [
+         "Résultat financier",
+         "−140",
+         "−200"
+        ],
+        [
+         "RCAI",
+         "690",
+         "630"
+        ],
+        [
+         "Résultat net",
+         "430",
+         "430"
+        ]
+       ]
+      }
+     ],
+     "bareme": "1 justifications ; 1 SIG PCG ; 1 SIG retraités."
+    },
+    "1.2": {
+     "texte": [
+      "Additive : 430 + 520 + 60 − 40 = 970. Soustractive : 1 370 − 140 − 60 − 200 = 970.",
+      "CAF retraitée = 970 + 200 (dotation du crédit-bail) = 1 170.",
+      "L'EBE et la CAF sont des flux de fonds, potentiels : ils ignorent les décalages de paiement (stocks, clients, fournisseurs). Seul l'ETE (EBE − ΔBFRE) mesure la trésorerie réellement dégagée par l'exploitation."
+     ],
+     "bareme": "0,5 + 0,5 + 0,5."
+    },
+    "1.3": {
+     "texte": [
+      "MCV = 12 000 − 6 000 = 6 000 ; taux de MCV = 50 %. SR = 5 170 / 0,5 = 10 340 k€.",
+      "Point mort = 10 340 / 12 000 × 12 = 10,3 mois, soit vers le 10 novembre.",
+      "IS = (12 000 − 10 340) / 12 000 = 13,83 %.",
+      "Levier = MCV / résultat = 6 000 / 830 = 7,23.",
+      "Risque d'exploitation élevé : une baisse de 14 % du CA suffit à annuler le résultat, et 1 % de CA en moins fait perdre 7,2 % de résultat, à cause du poids des charges fixes."
+     ],
+     "bareme": "0,5 SR ; 0,5 point mort et IS ; 0,5 levier ; 0,5 interprétation."
+    },
+    "1.4": {
+     "texte": [
+      "Capitaux économiques = immobilisations nettes retraitées (6 800 − 3 200 + 1 000 − 400 = 4 200) + BFRE (2 500, dossier 2) = 6 700. Re après IS = 830 × 0,75 / 6 700 = 9,29 %.",
+      "Rf = 430 / 3 870 = 11,11 %.",
+      "Rf > Re : l'endettement produit un effet de levier positif (le coût de la dette après IS est inférieur à Re). Il reste modeste : un recul de l'activité, vu le levier d'exploitation, pourrait le transformer en effet de massue."
+     ],
+     "bareme": "0,5 + 0,5 + 0,5."
+    },
+    "2.1": {
+     "texte": [
+      "Emplois stables = 6 800 + crédit-bail 1 000 = 7 800.",
+      "Ressources propres = 2 000 + 1 870 + 430 + 100 + 3 200 + 400 (amortissements du crédit-bail) = 8 000. Dettes financières stables = 1 400 − 450 (CBC) − 30 (intérêts courus) + 600 (crédit-bail restant) = 1 520. Ressources durables = 9 520.",
+      "ACE = 1 300 + 2 900 + 200 + 250 (EENE) = 4 650 ; PCE = 1 330 + 900 − 80 = 2 150.",
+      "ACHE = 0 ; PCHE = 80 (IS) + 120 + 30 = 230.",
+      "Trésorerie actif = 150 ; trésorerie passif = 450 + 250 = 700.",
+      "Totaux : 7 800 + 4 650 + 150 = 12 600 = 9 520 + 2 150 + 230 + 700."
+     ],
+     "calculs": [
+      {
+       "titre": "Bilan fonctionnel N (k€)",
+       "colonnes": [
+        "Emplois",
+        "Montant",
+        "Ressources",
+        "Montant"
+       ],
+       "lignes": [
+        [
+         "Emplois stables",
+         "7 800",
+         "Ressources durables",
+         "9 520"
+        ],
+        [
+         "ACE",
+         "4 650",
+         "PCE",
+         "2 150"
+        ],
+        [
+         "ACHE",
+         "0",
+         "PCHE",
+         "230"
+        ],
+        [
+         "Trésorerie actif",
+         "150",
+         "Trésorerie passif",
+         "700"
+        ],
+        [
+         "Total",
+         "12 600",
+         "Total",
+         "12 600"
+        ]
+       ]
+      }
+     ],
+     "bareme": "0,5 crédit-bail ; 1,5 masses ; 0,5 équilibre."
+    },
+    "2.2": {
+     "texte": [
+      "FRNG = 9 520 − 7 800 = 1 720 ; BFRE = 4 650 − 2 150 = 2 500 ; BFRHE = −230 ; BFR = 2 270 ; trésorerie = 150 − 700 = −550 = 1 720 − 2 270.",
+      "BFRE en jours : N = 2 500 / 12 000 × 360 = 75 j ; N-1 = 1 900 / 11 200 × 360 = 61 j.",
+      "Le FRNG progresse un peu (+120) mais le BFR bondit (+660, dont BFRE +600) : la trésorerie passe de −10 à −550."
+     ],
+     "bareme": "0,5 agrégats ; 0,5 jours ; 0,5 commentaire."
+    },
+    "2.3": {
+     "texte": [
+      "BFRE hors EENE N = 2 500 − 250 = 2 250 ; variation = +500. ETE = 1 370 − 500 = 870.",
+      "BFRHE hors dettes sur immobilisations N = −(80 + 30) = −110 ; variation = −20. Flux d'activité = 970 − (500 − 20) = 490.",
+      "Investissement = −(900 + 200 − 120) = −980. Financement = 500 − 300 − 150 = +50.",
+      "Variation = 490 − 980 + 50 = −440. Trésorerie hors EENE : N = 150 − 450 = −300 ; N-1 = 400 − 260 = 140 ; variation −440 : vérifié."
+     ],
+     "bareme": "0,5 ETE ; 0,5 activité ; 0,5 investissement et financement ; 0,5 vérification."
+    },
+    "2.4": {
+     "texte": [
+      "Oui : le CA progresse de 7,14 % mais l'EBE recule (1 370 contre 1 450, −5,52 %) alors que le BFRE augmente de 31,6 % (75 jours de CA contre 61). La croissance absorbe la trésorerie : l'ETE (870) ne représente que 64 % de l'EBE."
+     ],
+     "bareme": "1."
+    },
+    "3.1": {
+     "texte": [
+      "Marge brute d'exploitation = 1 370 / 12 000 = 11,42 % (N-1 : 1 450 / 11 200 = 12,95 %). Marge nette = 3,58 % (4,64 %).",
+      "Endettement = (920 + 600) / 4 300 = 0,35 (< 1). Capacité de remboursement = 1 520 / 1 170 = 1,3 an (< 4). Indépendance financière = 4 300 / 8 150 = 0,53 (≈ 0,5).",
+      "Profitabilité en baisse mais structure financière saine et faiblement endettée."
+     ],
+     "bareme": "0,5 profitabilité ; 0,75 endettement ; 0,25 comparaison."
+    },
+    "3.2": {
+     "texte": [
+      "Environnement : part du bois certifié, consommation d'énergie. Social : taux d'accidents du travail, heures de formation. Gouvernance : composition du comité de direction (diversité).",
+      "Tous les indicateurs s'améliorent. La performance durable aide Varanne à anticiper les risques (réglementaires, énergétiques, sociaux), à améliorer sa rentabilité future (économies d'énergie), à renforcer sa crédibilité financière (financements verts, subventions, attentes des clients publics) et à soutenir sa pérennité par son attractivité."
+     ],
+     "bareme": "0,75 classement ; 0,75 apports."
+    },
+    "3.3": {
+     "texte": [
+      "Forces : activité en croissance (+7,14 %), création de valeur (VA retraitée 5 660), CAF retraitée de 1 170, structure financière saine (endettement 0,35, remboursement 1,3 an, indépendance 0,53), effet de levier positif, indicateurs ESG en progrès, atout auprès des acheteurs publics.",
+      "Faiblesses : profitabilité en recul (EBE / CA de 12,95 % à 11,42 %), risque d'exploitation élevé (IS 13,83 %, levier 7,2), BFRE qui dérape (75 jours), trésorerie négative (−550) et effet ciseaux, investissements financés en partie par les concours bancaires.",
+      "Plans d'actions : réduire les délais clients et les stocks avant d'investir ; financer la nouvelle ligne par un emprunt à moyen terme ou un crédit-bail (capacité d'endettement disponible), voire un financement vert ; consolider les CBC en dettes longues ; surveiller les charges fixes pour abaisser le point mort.",
+      "Conclusion : le financement est envisageable si Varanne présente en même temps un plan de maîtrise du BFR."
+     ],
+     "bareme": "0,5 forces ; 0,5 faiblesses ; 0,75 actions ; 0,25 conclusion."
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "Bébé-Doux : les données externes (naissances, CA et taux de marge du secteur) sont citées dans le corrigé, mais ne figurent pas dans le cours.",
+   "raison": "Les chiffres −2,2 %, −6,6 %, −7,8 % en 4 ans, « autour de 50 % » et « −4 points » ne peuvent pas être vérifiés."
+  },
+  {
+   "texte": "Bébé-Doux : naissances −2,2 % en N-1 et −6,6 % en N, mais « −7,8 % en 4 ans ».",
+   "raison": "Les deux seules baisses donnent déjà −8,65 % (0,978 × 0,934) : chiffre douteux, sauf hausse les années précédentes."
+  },
+  {
+   "texte": "Bébé-Doux : « en 3 ans, le taux de marge a progressé de 7 points ».",
+   "raison": "Marge commerciale / CA : 41,4 % en N-3 et 47,6 % en N, soit +6,2 points."
+  },
+  {
+   "texte": "Bébé-Doux : la « marge commerciale » du tableau est calculée sur la production de l'exercice.",
+   "raison": "28 572 − 14 888 = 13 684 ; avec le CA : 28 741 − 14 888 = 13 853."
+  },
+  {
+   "texte": "Fleur d'érable : consommations en provenance des tiers N-1 = 201 865.",
+   "raison": "37 745 + 167 120 = 204 865 ; la VA N-1 (421 397) est calculée avec 201 865."
+  },
+  {
+   "texte": "Fleur d'érable : EBE N-1 = 162 904.",
+   "raison": "La subvention d'exploitation de 3 500 n'est pas ajoutée : avec elle, 166 404."
+  },
+  {
+   "texte": "Fleur d'érable : « la CAF correspond à 80,18 % des ressources ».",
+   "raison": "133 531 / 168 751 = 79,13 %."
+  },
+  {
+   "texte": "Fleur d'érable : « investissements corporels et incorporels lourds (9 387 €) ».",
+   "raison": "Le tableau ne montre que 9 387 € d'immobilisations corporelles (incorporelles : 0)."
+  },
+  {
+   "texte": "Fleur d'érable, document 2 : « Part de matériel électrique dans les équipements » figure à la fois dans le critère environnemental et dans le critère social.",
+   "raison": "Doublon probable."
+  },
+  {
+   "texte": "Fleur d'érable, corrigé 3 : « émissions de CO₂ des véhicules et engins ».",
+   "raison": "Cet indicateur n'est pas dans le tableau de bord (seule la consommation de carburant y est)."
+  },
+  {
+   "texte": "En-tête des pages : « diagnostic de performance global » ; titre : « diagnostic de performance durable ».",
+   "raison": "Simple différence d'intitulé."
+  }
+ ]
+}

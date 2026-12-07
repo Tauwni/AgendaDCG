@@ -1,0 +1,49 @@
+/* Verdict · documents à imprimer ou exporter en PDF (A4) : fiche, « Déjà tombé », sujet, corrigé. */
+@page { size: A4; margin: 14mm 13mm 16mm; }
+* { box-sizing: border-box; }
+body { margin: 0; color: #0f2419; font: 10.5pt/1.45 "Manrope", system-ui, sans-serif; background: #fff; }
+main { max-width: 186mm; margin: 0 auto; }
+.d-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 10px; padding-bottom: 6px; border-bottom: 2.5px solid #13604a; margin-bottom: 10px; }
+.d-head h1 { margin: 0; font: 700 18pt/1.15 "Fraunces", Georgia, serif; color: #0f3d2e; }
+.d-head p { margin: 2px 0 0; color: #4b6354; font-weight: 700; font-size: 9.5pt; }
+.d-tag { padding: 3px 9px; border-radius: 99px; background: #e4efe8; color: #13604a; font-weight: 800; font-size: 8.5pt; white-space: nowrap; }
+.d-tag.warn { background: #fff4e5; color: #b85c00; }
+h2 { margin: 12px 0 6px; font: 700 13pt/1.2 "Fraunces", Georgia, serif; color: #13604a; break-after: avoid; }
+h3 { margin: 8px 0 4px; font-size: 11pt; break-after: avoid; }
+p { margin: 3px 0; }
+.bloc { margin: 6px 0; padding: 6px 9px; border: 1px solid #dbe7df; border-left: 3.5px solid var(--b, #cfe0d5); border-radius: 6px; break-inside: avoid; }
+.t-definition { --b: #2f5d8a; } .t-formule { --b: #19a37a; background: #f3faf6; } .t-exemple { --b: #a86a12; } .t-retenir, .t-liste { --b: #13604a; }
+.t-piege { --b: #b42318; background: #fdf4f3; } .t-etapes, .t-conditions { --b: #7a4f8e; } .t-tableau { --b: #6d8577; } .t-regle { --b: #b83a6b; }
+.bl-head { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; }
+.bl-type { font-size: 7.5pt; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: #6d8577; }
+.bl-t { font-weight: 800; }
+.formula { margin: 3px 0; padding: 3px 8px; border-radius: 5px; background: #e9f3ee; font-weight: 700; }
+.bl-int { color: #13604a; }
+.src { color: #6d8577; font-size: 8pt; }
+ul, ol { margin: 3px 0; padding-left: 16px; }
+li { margin: 1.5px 0; }
+.flow { list-style: none; padding: 0; counter-reset: f; }
+.flow li { counter-increment: f; position: relative; margin: 0 0 9px; padding: 3px 8px 3px 26px; border: 1px solid #dbe7df; border-radius: 5px; background: #f4f8f5; }
+.flow li::before { content: counter(f); position: absolute; left: 6px; top: 3px; width: 15px; height: 15px; border-radius: 50%; background: #13604a; color: #fff; font-size: 8pt; font-weight: 800; display: grid; place-items: center; }
+.flow li + li::after { content: "↓"; position: absolute; left: 9px; top: -12px; color: #13604a; font-size: 8pt; }
+table { width: 100%; border-collapse: collapse; margin: 4px 0; font-size: 9pt; break-inside: avoid; }
+th, td { padding: 3px 6px; border: 1px solid #cfe0d5; text-align: left; vertical-align: top; }
+thead th { background: #e4efe8; }
+tbody th { font-weight: 700; }
+td { font-variant-numeric: tabular-nums; }
+.consignes { padding: 6px 9px; border: 1px solid #cfe0d5; border-radius: 6px; background: #f4f8f5; }
+.dossier { break-before: auto; }
+.q { margin: 6px 0; padding: 5px 8px; border: 1px solid #dbe7df; border-radius: 6px; break-inside: avoid; }
+.q b.num { margin-right: 4px; }
+.pts { color: #4b6354; font-weight: 800; white-space: nowrap; }
+.corr p { margin: 3px 0; }
+.bareme { color: #4b6354; font-size: 9pt; font-style: italic; }
+.foot { margin-top: 12px; color: #6d8577; font-size: 8pt; text-align: right; }
+.empty { padding: 8px; border: 1px dashed #cfe0d5; border-radius: 6px; color: #4b6354; }
+.tombe { padding: 5px 8px; border-left: 3.5px solid #b42318; background: #fdf4f3; border-radius: 5px; margin: 5px 0; break-inside: avoid; }
+/* Rapport du jury */
+.jury { margin: 8px 0 10px; padding: 7px 10px; border: 1px solid #e2c98f; border-left: 3.5px solid #a86a12; border-radius: 6px; background: #fdf9ef; break-inside: avoid; }
+.jury-h { margin: 0 0 3px; font-weight: 800; color: #7a4d0c; font-size: 9.5pt; }
+.jury-h span { font-weight: 600; color: #8a7a5a; font-size: 8.5pt; }
+.jury-n { margin: 2px 0 4px; font-weight: 700; }
+.jury ul, ul.jl { margin: 2px 0; padding-left: 16px; } .jury li, ul.jl li { margin: 1.5px 0; }

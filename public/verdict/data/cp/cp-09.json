@@ -1,0 +1,1518 @@
+{
+ "id": "cp-09",
+ "matiere": "cp",
+ "num": "9",
+ "titre": "Les contrats à long terme",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 9 - Compta appro (scan 12 p. + TOP contrat long terme 6 p.) + Corrigé des applications, dossier 4 (GOMORA)",
+  "pages": 18
+ },
+ "inventaire": {
+  "definitions": [
+   "contrat à long terme (380-1)",
+   "achèvement",
+   "avancement",
+   "contrat bénéficiaire/déficitaire",
+   "passif externe"
+  ],
+  "regles": [
+   "4 conditions",
+   "aucune méthode de référence depuis 2018",
+   "même méthode pour tous les contrats",
+   "dépréciation déductible",
+   "provision non déductible, reprise non imposable",
+   "pas de dépréciation à l'avancement",
+   "3 conditions de fiabilité",
+   "2 manières de mesurer le %",
+   "plus de 2 exercices : variation du CA",
+   "non fiable : CA = coût",
+   "coûts inclus/exclus",
+   "intérêts : 4 conditions"
+  ],
+  "articles": [
+   "380-1 PCG"
+  ],
+  "chiffres": [
+   "2 exercices",
+   "2018"
+  ],
+  "formules": [
+   "% = coût réalisé ÷ coût total",
+   "CA partiel = CA × %",
+   "dépréciation = perte × %",
+   "provision = perte − dépréciation",
+   "provision avancement = perte − perte constatée",
+   "FAE = CA partiel − facturé"
+  ],
+  "exemples": [
+   "facturation intermédiaire 500/100/800/100",
+   "TRANSAT",
+   "SORAL",
+   "TOO",
+   "MAEVA",
+   "CONSTBAT avancement",
+   "CONSTBAT achèvement",
+   "facturation intermédiaire TOP",
+   "sous-activité et intérêts 785 833",
+   "GOMORA"
+  ],
+  "pieges": [
+   "681 vs 68173/6815",
+   "compte 34 pour un service",
+   "706/705",
+   "44587"
+  ]
+ },
+ "ecritures": [
+  {
+   "partie": "I. Définition",
+   "titre": "Règle · Définition (art. 380-1 PCG) et 4 conditions",
+   "lignes": [],
+   "justification": "Contrat d'une durée généralement longue, spécifiquement négocié dans le cadre d'un projet unique portant sur la construction, la réalisation ou, le cas échéant, la participation en qualité de sous-traitant à la réalisation d'un bien, d'un service ou d'un ensemble de biens ou services fréquemment complexes, dont l'exécution s'étend sur au moins deux périodes comptables ou exercices. Le droit de l'entité à percevoir les revenus contractuels est fonction de la conformité au contrat du travail exécuté. 4 conditions : 1) contrat spécifiquement négocié (sur mesure) ; 2) bien ou service fréquemment complexe ; 3) droit à percevoir les revenus contractuels en conformité au contrat exécuté ; 4) exécution sur au moins deux exercices. Exemples : constructions d'usines, de navires, de centrales nucléaires, de voies ferroviaires, de lignes de métro.",
+   "source": "p. 1 ; TOP p. 1"
+  },
+  {
+   "partie": "I. Définition",
+   "titre": "Règle · Deux méthodes, au choix, appliquées à tous les contrats",
+   "lignes": [],
+   "justification": "Le PCG (1999) prévoit la méthode à l'achèvement et la méthode à l'avancement. L'entité choisit l'une ou l'autre : aucune n'est méthode de référence (depuis 2018). La méthode choisie doit ensuite être appliquée à tous les contrats à long terme. Contrat bénéficiaire si prix de vente > coût ; déficitaire si prix de vente < coût. Pour calculer la dépréciation du stock (achèvement) et le CA partiel (avancement), il faut d'abord déterminer le degré d'avancement.",
+   "source": "p. 1 ; TOP p. 1",
+   "tombe": [
+    "cp-2023-d3-q2"
+   ]
+  },
+  {
+   "partie": "II-A. Méthode à l'achèvement",
+   "titre": "Règle · Principe de l'achèvement : prudence",
+   "lignes": [],
+   "justification": "Le résultat et le chiffre d'affaires ne sont acquis qu'à la livraison du bien ou à l'achèvement de la prestation. En cours d'exécution, les en-cours sont valorisés et constatés à la clôture à hauteur des charges engagées : aucun bénéfice ni chiffre d'affaires. Respecte le principe de prudence : le résultat n'est enregistré qu'au moment où il se concrétise (rien tant que le projet n'est pas fini).",
+   "source": "p. 1 ; TOP p. 1",
+   "tombe": [
+    "cp-2023-d3-q1"
+   ]
+  },
+  {
+   "partie": "II-A. Méthode à l'achèvement",
+   "titre": "Achèvement ① · Neutralisation des dépenses au 31/12/N",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "335",
+     "intitule": "Travaux en cours",
+     "montant": "dépenses engagées N"
+    },
+    {
+     "sens": "C",
+     "compte": "71335",
+     "intitule": "Variation des stocks des travaux en cours",
+     "montant": "dépenses engagées N"
+    }
+   ],
+   "justification": "Les charges de N sont neutralisées par un stock d'en-cours : résultat du contrat nul en N. Compte 34 s'il s'agit d'un service ; l'utilisation des comptes 33 ou 34 suffit au débit (MAEVA : 33 / 7133).",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2023-d3-q1"
+   ]
+  },
+  {
+   "partie": "II-A. Méthode à l'achèvement",
+   "titre": "Achèvement ② · Contrepassation au 01/01/N+1",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "71335",
+     "intitule": "Variation des stocks des en-cours",
+     "montant": "stock N"
+    },
+    {
+     "sens": "C",
+     "compte": "335",
+     "intitule": "En-cours",
+     "montant": "stock N"
+    }
+   ],
+   "justification": "Le stock d'ouverture est annulé : les dépenses de N redeviennent des charges de N+1, année où le produit est constaté.",
+   "source": "p. 2"
+  },
+  {
+   "partie": "II-A. Méthode à l'achèvement",
+   "titre": "Achèvement ③ · Chiffre d'affaires à l'achèvement",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "411",
+     "intitule": "Clients",
+     "montant": "prix TTC"
+    },
+    {
+     "sens": "C",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "prix HT"
+    },
+    {
+     "sens": "C",
+     "compte": "44571",
+     "intitule": "État – TVA collectée",
+     "montant": "TVA"
+    }
+   ],
+   "justification": "Tout le CA est constaté à la livraison. 706 pour les prestations de services, 705 pour les études.",
+   "source": "p. 2"
+  },
+  {
+   "partie": "II-A. Méthode à l'achèvement",
+   "titre": "Achèvement, contrat déficitaire ④ · Dépréciation des en-cours",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "68173",
+     "intitule": "Dotations aux dépréciations des stocks et en-cours",
+     "montant": "perte × % d'avancement"
+    },
+    {
+     "sens": "C",
+     "compte": "393",
+     "intitule": "Dépréciation des en-cours",
+     "montant": "perte × % d'avancement"
+    }
+   ],
+   "justification": "Le cours écrit 681 dans le modèle et 68173 dans les applications. La dépréciation est calculée en fonction du pourcentage d'avancement des travaux, sur la base de la perte globale. Déductible fiscalement.",
+   "source": "p. 2"
+  },
+  {
+   "partie": "II-A. Méthode à l'achèvement",
+   "titre": "Achèvement, contrat déficitaire ⑤ · Provision pour perte sur contrat",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions d'exploitation",
+     "montant": "perte − dépréciation"
+    },
+    {
+     "sens": "C",
+     "compte": "1516",
+     "intitule": "Provisions pour pertes sur contrats (ou 1518)",
+     "montant": "perte − dépréciation"
+    }
+   ],
+   "justification": "Provision = perte à terminaison − dépréciation. Non déductible fiscalement : réintégration extra-comptable l'année de la dotation.",
+   "source": "p. 2"
+  },
+  {
+   "partie": "II-A. Méthode à l'achèvement",
+   "titre": "Achèvement, fin des travaux · Reprises",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "393",
+     "intitule": "Dépréciation des en-cours",
+     "montant": "dépréciation"
+    },
+    {
+     "sens": "C",
+     "compte": "7817",
+     "intitule": "Reprises sur dépréciations des actifs circulants",
+     "montant": "dépréciation"
+    },
+    {
+     "sens": "D",
+     "compte": "1516",
+     "intitule": "Provisions pour pertes sur contrats",
+     "montant": "provision"
+    },
+    {
+     "sens": "C",
+     "compte": "7815",
+     "intitule": "Reprises sur provisions d'exploitation",
+     "montant": "provision"
+    }
+   ],
+   "justification": "À la fin des travaux, on reprend les dépréciations et les provisions précédentes. La reprise de la provision est non imposable (déduction extra-comptable). Les corrigés manuscrits regroupent les deux reprises au crédit d'un seul compte 781.",
+   "source": "p. 3 ; TRANSAT 7)"
+  },
+  {
+   "partie": "II-B. Méthode à l'avancement",
+   "titre": "Règle · Principe de l'avancement : indépendance des exercices",
+   "lignes": [],
+   "justification": "Le résultat et le CA sont comptabilisés à l'avancement, que la marge prévisionnelle soit bénéficiaire ou déficitaire. À chaque clôture, une fraction du CA est enregistrée forfaitairement selon le pourcentage d'avancement, déterminé par rapport au coût total prévu. Avantages : 1) meilleure information ; 2) renforce le principe d'indépendance des exercices (l'exercice prend en compte les prestations réalisées qui le concernent) ; 3) évite d'attribuer à un seul exercice l'ensemble du résultat.",
+   "source": "p. 3 ; TOP p. 1",
+   "tombe": [
+    "cp-2023-d3-q1"
+   ]
+  },
+  {
+   "partie": "II-B. Méthode à l'avancement",
+   "titre": "Règle · Formules",
+   "lignes": [],
+   "justification": "% d'avancement fin N = coût des travaux réalisés fin N ÷ coût total prévu. CA partiel = CA total × % d'avancement. Si l'exécution dépasse 2 exercices, on n'enregistre à chaque clôture que la variation (l'accroissement) du chiffre d'affaires.",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2023-d3-q3"
+   ]
+  },
+  {
+   "partie": "II-B. Méthode à l'avancement",
+   "titre": "Règle · Trois conditions de fiabilité",
+   "lignes": [],
+   "justification": "Le résultat du projet doit pouvoir être déterminé de manière fiable : 1) identifier clairement le montant total des produits du contrat ; 2) identifier clairement le montant total des coûts imputables au contrat, acceptés par le cocontractant ; 3) disposer d'outils de gestion, de comptabilité analytique et de contrôle interne permettant de valider le % d'avancement. Ce % se détermine, au choix : coûts engagés et acceptés en fin d'année ÷ coût de revient total du projet ; ou études ou mesures physiques du degré d'avancement. Le TOP ajoute : pouvoir percevoir des revenus en fonction des travaux réalisés.",
+   "source": "p. 3 ; TOP p. 3",
+   "tombe": [
+    "cp-2023-d3-q4"
+   ]
+  },
+  {
+   "partie": "II-B. Méthode à l'avancement",
+   "titre": "Avancement ① · CA partiel à l'inventaire",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "4181",
+     "intitule": "Clients – factures à établir",
+     "montant": "CA partiel TTC"
+    },
+    {
+     "sens": "C",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "CA partiel HT"
+    },
+    {
+     "sens": "C",
+     "compte": "4458",
+     "intitule": "État – TVA à régulariser (44587)",
+     "montant": "TVA"
+    }
+   ],
+   "justification": "Le CA partiel (CA total × %) est rattaché à N. Les applications utilisent 44587.",
+   "source": "p. 4",
+   "tombe": [
+    "cp-2023-d3-q3"
+   ]
+  },
+  {
+   "partie": "II-B. Méthode à l'avancement",
+   "titre": "Avancement ② · Contrepassation au 01/01/N+1",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "CA partiel HT"
+    },
+    {
+     "sens": "D",
+     "compte": "4458",
+     "intitule": "État – TVA à régulariser",
+     "montant": "TVA"
+    },
+    {
+     "sens": "C",
+     "compte": "4181",
+     "intitule": "Clients – factures à établir",
+     "montant": "CA partiel TTC"
+    }
+   ],
+   "justification": "Annule la facture à établir ; la facture définitive porte le prix total.",
+   "source": "p. 4"
+  },
+  {
+   "partie": "II-B. Méthode à l'avancement",
+   "titre": "Avancement ③ · Facturation à l'achèvement",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "411",
+     "intitule": "Clients",
+     "montant": "prix TTC"
+    },
+    {
+     "sens": "C",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "prix HT"
+    },
+    {
+     "sens": "C",
+     "compte": "44571",
+     "intitule": "État – TVA collectée",
+     "montant": "TVA"
+    }
+   ],
+   "justification": "Après la contrepassation, le CA net de N+1 = prix total − CA partiel de N.",
+   "source": "p. 4"
+  },
+  {
+   "partie": "II-B. Méthode à l'avancement",
+   "titre": "Avancement, contrat déficitaire · Provision pour perte sur contrat",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions d'exploitation",
+     "montant": "perte à terminaison − perte déjà constatée"
+    },
+    {
+     "sens": "C",
+     "compte": "1516",
+     "intitule": "Provisions pour pertes sur contrats",
+     "montant": "perte à terminaison − perte déjà constatée"
+    }
+   ],
+   "justification": "Provision = perte globale à terminaison − perte déjà constatée en comptabilité (CA partiel − coûts engagés). Pas de dépréciation à l'avancement. Non déductible ; reprise (1516 / 7815) à la fin du contrat, non imposable.",
+   "source": "p. 3-4"
+  },
+  {
+   "partie": "II-B. Méthode à l'avancement",
+   "titre": "Règle · La provision est un passif externe",
+   "lignes": [],
+   "justification": "Obligation actuelle (contrat signé avant la clôture) ; sortie certaine ou probable de ressources (le contrôle de gestion sait que le projet sera déficitaire : la prestation a une valeur supérieure au prix) ; sans contrepartie équivalente. C'est une provision car le montant peut être déterminé de façon fiable, mais le montant ou l'échéance n'est pas fixé de façon précise (la perte peut évoluer tout au long du projet). CONSTBAT : contrat signé en N avec la ville (obligation actuelle envers un tiers) ; perte de 100 000 € (sortie probable) ; la ville ne fournira rien en échange (pas de contrepartie) ; perte évaluée par le contrôle de gestion (estimation fiable) ; imprévus ou retard possibles (montant ou échéance imprécis).",
+   "source": "p. 4 ; TOP p. 5"
+  },
+  {
+   "partie": "III. Problèmes particuliers",
+   "titre": "Règle · Coût à retenir pour l'en-cours",
+   "lignes": [],
+   "justification": "À inclure : 1) coûts directs de production liés au projet ; 2) coûts indirects de production liés au projet ; 3) frais généraux de fabrication liés au projet ; 4) coûts de commercialisation liés au projet ; 5) intérêts d'emprunts si la période de fabrication est longue. À exclure : 1) frais administratifs généraux ; 2) frais de commercialisation ne concernant pas le projet ; 3) frais de recherche et développement ; 4) sous-activité sur les charges fixes de production.",
+   "source": "p. 5"
+  },
+  {
+   "partie": "III. Problèmes particuliers",
+   "titre": "Règle · Intégrer les intérêts : conditions",
+   "lignes": [],
+   "justification": "L'actif doit être éligible : longue période de production ; il procurera des avantages économiques futurs ; intérêts et coût du projet calculés de façon fiable ; seuls les intérêts de la période de production sont retenus. TOP : capacité à 80 % → sous-activité de 20 % du coût indirect fixe (100 000 × 20 % = 20 000 à exclure) ; emprunt de 100 000 € à 5 % sur 14 mois : 100 000 × 5 % × 14/12 = 5 833 € ; nouveau coût de revient = 800 000 − 20 000 + 5 833 = 785 833 €.",
+   "source": "TOP p. 6"
+  },
+  {
+   "partie": "III. Problèmes particuliers",
+   "titre": "Règle · Résultat non estimable de façon fiable",
+   "lignes": [],
+   "justification": "À l'avancement, si le résultat ne peut être estimé de façon fiable, le CA retenu est égal au coût comptabilisé : aucun résultat n'apparaît à l'inventaire.",
+   "source": "p. 5"
+  },
+  {
+   "partie": "III. Problèmes particuliers",
+   "titre": "Facturations intermédiaires (méthode à l'avancement)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "411",
+     "intitule": "Clients",
+     "montant": "120 000"
+    },
+    {
+     "sens": "C",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "100 000"
+    },
+    {
+     "sens": "C",
+     "compte": "44571",
+     "intitule": "État – TVA collectée",
+     "montant": "20 000"
+    },
+    {
+     "sens": "D",
+     "compte": "4181",
+     "intitule": "Clients – factures à établir",
+     "montant": "72 000"
+    },
+    {
+     "sens": "C",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "60 000"
+    },
+    {
+     "sens": "C",
+     "compte": "44587",
+     "intitule": "État – TVA à régulariser",
+     "montant": "12 000"
+    }
+   ],
+   "justification": "Exemple du cours : projet débuté en mars N, coût total 500 000 €, coût N 100 000 €, prix 800 000 €, facture intermédiaire du 1/9/N 100 000 € HT. % = 100 000 ÷ 500 000 = 20 % ; CA N = 800 000 × 20 % = 160 000 € ; déjà facturé 100 000 € : FAE 160 000 − 100 000 = 60 000 € HT au 31/12/N.",
+   "source": "p. 5",
+   "tombe": [
+    "cp-2023-d3-q3"
+   ]
+  },
+  {
+   "partie": "Applications du cours",
+   "titre": "TRANSAT · Achèvement, contrat bénéficiaire",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "335",
+     "intitule": "Travaux en cours",
+     "montant": "5 500 000"
+    },
+    {
+     "sens": "C",
+     "compte": "71335",
+     "intitule": "Variation des stocks des travaux en cours",
+     "montant": "5 500 000"
+    },
+    {
+     "sens": "D",
+     "compte": "71335",
+     "intitule": "Variation des stocks des travaux en cours",
+     "montant": "5 500 000"
+    },
+    {
+     "sens": "C",
+     "compte": "335",
+     "intitule": "Travaux en cours",
+     "montant": "5 500 000"
+    },
+    {
+     "sens": "D",
+     "compte": "411",
+     "intitule": "Clients",
+     "montant": "10 200 000"
+    },
+    {
+     "sens": "C",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "8 500 000"
+    },
+    {
+     "sens": "C",
+     "compte": "44571",
+     "intitule": "État – TVA collectée",
+     "montant": "1 700 000"
+    }
+   ],
+   "justification": "Projet du 01/05/2018 au 15/06/2019, prix ferme 8 500 000 €, coût estimé 7 000 000 €, dépenses 2018 5 500 000 €. Résultat global 1 500 000 € (bénéficiaire). 31/12/2018 : stock ; 01/01/2019 : contrepassation ; 2019 : facture. Résultat 2018 = 5 500 000 (stock) − 5 500 000 (charges) = 0 ; résultat 2019 = 8 500 000 − 5 500 000 − 1 500 000 = 1 500 000.",
+   "source": "p. 6"
+  },
+  {
+   "partie": "Applications du cours",
+   "titre": "TRANSAT · Achèvement, contrat déficitaire (prix 6 500 000 €)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "68173",
+     "intitule": "Dotations aux dépréciations des stocks et en-cours",
+     "montant": "392 857"
+    },
+    {
+     "sens": "C",
+     "compte": "393",
+     "intitule": "Dépréciation des en-cours",
+     "montant": "392 857"
+    },
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions d'exploitation",
+     "montant": "107 143"
+    },
+    {
+     "sens": "C",
+     "compte": "1516",
+     "intitule": "Provisions pour pertes sur contrats",
+     "montant": "107 143"
+    }
+   ],
+   "justification": "Perte 6 500 000 − 7 000 000 = −500 000 €. Avancement 5 500 000 ÷ 7 000 000 = 78,57 % (11/14) : dépréciation 500 000 × 11/14 = 392 857 € ; provision 500 000 − 392 857 = 107 143 €. 31/12/2019 : reprises 393 392 857 et 1516 107 143. Fiscal : en 2018 la dépréciation est déductible, la provision de 107 143 € est réintégrée ; en 2019 sa reprise est déduite (non imposable). Le corrigé arrondit à 79 % (395 000 / 105 000) mais à 78 % pour l'avancement : on garde le taux exact.",
+   "source": "p. 7"
+  },
+  {
+   "partie": "Applications du cours",
+   "titre": "TRANSAT · Avancement (prix 8 500 000 €)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "4181",
+     "intitule": "Clients – factures à établir",
+     "montant": "8 014 285"
+    },
+    {
+     "sens": "C",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "6 678 571"
+    },
+    {
+     "sens": "C",
+     "compte": "4458",
+     "intitule": "État – TVA à régulariser",
+     "montant": "1 335 714"
+    }
+   ],
+   "justification": "Avancement exact 78,57 % (11/14) → CA 2018 = 8 500 000 × 11/14 = 6 678 571 € (le corrigé arrondit à 78 % : 6 630 000). 01/01/2019 : contrepassation ; 2019 : facture 411 10 200 000 / 704 8 500 000 / 44571 1 700 000. Résultat 2018 = 6 678 571 − 5 500 000 = 1 178 571 € (= 1 500 000 × 11/14) ; produits 2019 = 8 500 000 − 6 678 571 = 1 821 429 € ; résultat 2019 = 1 821 429 − 1 500 000 = 321 429 € ; total 1 500 000. Avec un prix de 6 500 000 € : CA 2018 = 6 500 000 × 11/14 = 5 107 143 ; perte constatée 392 857 ; provision 500 000 − 392 857 = 107 143 € ; pas de dépréciation à l'avancement.",
+   "source": "p. 7-8"
+  },
+  {
+   "partie": "Applications du cours",
+   "titre": "SORAL · Avancement, contrat déficitaire",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "4181",
+     "intitule": "Clients – factures à établir",
+     "montant": "475 200"
+    },
+    {
+     "sens": "C",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "396 000"
+    },
+    {
+     "sens": "C",
+     "compte": "4458",
+     "intitule": "État – TVA à régulariser",
+     "montant": "79 200"
+    },
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions d'exploitation",
+     "montant": "126 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1516",
+     "intitule": "Provisions pour pertes sur contrats",
+     "montant": "126 000"
+    }
+   ],
+   "justification": "Coût de production cumulé 550 000 € (n) puis 980 000 € (n+1), frais de commercialisation 20 000 €, prix 720 000 €. Coût total 1 000 000 € ; perte 280 000 €. Calcul refait (voir signalements) : % = 550 000 ÷ 1 000 000 = 55 % ; CA n = 396 000 € ; résultat n = −154 000 € ; provision 280 000 − 154 000 = 126 000 €. n+1 : contrepassation, facture 864 000 TTC, reprise 1516 / 7815 126 000 ; résultat n+1 = 0. Fiscal : réintégration de 126 000 € en n, déduction en n+1.",
+   "source": "p. 9"
+  },
+  {
+   "partie": "Applications du cours",
+   "titre": "TOO SA · Achèvement, coût du projet à intégrer",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "335",
+     "intitule": "Travaux en cours",
+     "montant": "140 000"
+    },
+    {
+     "sens": "C",
+     "compte": "71335",
+     "intitule": "Variation des stocks des travaux en cours",
+     "montant": "140 000"
+    }
+   ],
+   "justification": "Chantier de juin n à n+1, TVA négligée, intérêts intégrés. Coût n (calcul refait) = 80 000 + 30 000 + 10 000 × 80 % + 20 000 + 2 000 = 140 000 € (frais administratifs exclus, sous-activité de 2 000 exclue). n+1 = 100 000 + 46 000 + 8 000 + 24 000 + 40 000 + 2 000 = 220 000 € ; global 360 000 €. H1 (420 000 €) : bénéfice 60 000 € ; 411 / 704 420 000 en n+1 ; résultat du contrat n = 0, n+1 = 60 000. H2 (300 000 €) : perte 60 000 € ; % = 140 000 ÷ 360 000 = 7/18 (38,89 %) ; dépréciation 60 000 × 7/18 = 23 333 € ; provision 60 000 − 23 333 = 36 667 €. H2 à l'avancement : CA n = 300 000 × 7/18 = 116 667 € ; perte constatée 140 000 − 116 667 = 23 333 € ; provision 36 667 € ; pas de dépréciation.",
+   "source": "p. 10-11"
+  },
+  {
+   "partie": "Applications du cours",
+   "titre": "MAEVA · Avancement avec changement d'estimation",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "4181",
+     "intitule": "Clients – factures à établir",
+     "montant": "8 000"
+    },
+    {
+     "sens": "C",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "8 000"
+    },
+    {
+     "sens": "D",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "8 000"
+    },
+    {
+     "sens": "C",
+     "compte": "4181",
+     "intitule": "Clients – factures à établir",
+     "montant": "8 000"
+    },
+    {
+     "sens": "D",
+     "compte": "4181",
+     "intitule": "Clients – factures à établir",
+     "montant": "36 000"
+    },
+    {
+     "sens": "C",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "36 000"
+    },
+    {
+     "sens": "D",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "36 000"
+    },
+    {
+     "sens": "C",
+     "compte": "4181",
+     "intitule": "Clients – factures à établir",
+     "montant": "36 000"
+    },
+    {
+     "sens": "D",
+     "compte": "411",
+     "intitule": "Clients",
+     "montant": "48 000"
+    },
+    {
+     "sens": "C",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "48 000"
+    }
+   ],
+   "justification": "CA 48 000 € (TVA ignorée). N : dépenses 5 000 € sur 30 000 € prévus (1/6) → CA 8 000 €. 31/12/N+1, ajustement : 23 700 ÷ (23 700 + 7 900) = 75 % → CA cumulé 36 000 €. N+2 : dépenses 8 300 €, facture 48 000 €. Résultats : N 3 000 ; N+1 36 000 − 8 000 − 18 700 = 9 300 ; N+2 48 000 − 36 000 − 8 300 = 3 700 ; total 16 000. À l'achèvement : 33 / 7133 5 000 en N et 18 700 en N+1, puis 7133 / 33 23 700 au 1/1/N+2 ; résultats 0, 0 et 48 000 − 23 700 − 8 300 = 16 000.",
+   "source": "p. 12"
+  },
+  {
+   "partie": "TOP contrat long terme",
+   "titre": "CONSTBAT · Avancement, prix 1 200 000 €",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "4181",
+     "intitule": "Clients – factures à établir",
+     "montant": "900 000"
+    },
+    {
+     "sens": "C",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "750 000"
+    },
+    {
+     "sens": "C",
+     "compte": "44587",
+     "intitule": "État – TVA à régulariser",
+     "montant": "150 000"
+    }
+   ],
+   "justification": "Contrat avec la ville de Montpellier (40 lots), du 01/04/2025 au 31/12/2026 ; coût 800 000 € dont 500 000 € en 2025. Méthode qui augmente le bénéfice dès la première année : l'avancement. Résultat à terminaison 400 000 €. % = 500 000 ÷ 800 000 = 62,5 % ; CA 2025 = 750 000 €. 01/01/2026 : contrepassation ; 31/12/2026 : 411 1 440 000 / 704 1 200 000 / 44571 240 000. R2025 = 750 000 − 500 000 = 250 000 ; R2026 = 1 200 000 − 750 000 − 300 000 = 150 000 (indépendance des exercices).",
+   "source": "TOP p. 2"
+  },
+  {
+   "partie": "TOP contrat long terme",
+   "titre": "CONSTBAT · Avancement, prix 700 000 €",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "4181",
+     "intitule": "Clients – factures à établir",
+     "montant": "525 000"
+    },
+    {
+     "sens": "C",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "437 500"
+    },
+    {
+     "sens": "C",
+     "compte": "44587",
+     "intitule": "État – TVA à régulariser",
+     "montant": "87 500"
+    },
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions d'exploitation",
+     "montant": "37 500"
+    },
+    {
+     "sens": "C",
+     "compte": "1516",
+     "intitule": "Provisions pour pertes sur contrats",
+     "montant": "37 500"
+    }
+   ],
+   "justification": "Perte 100 000 €. CA 2025 = 700 000 × 62,5 % = 437 500 € ; résultat 2025 = 437 500 − 500 000 = −62 500 € ; provision 100 000 − 62 500 = 37 500 €. 2026 : contrepassation, facture 411 840 000 / 704 700 000 / 44571 140 000, reprise 1516 / 7815 37 500. Résultat 2026 = 700 000 − 437 500 − 300 000 + 37 500 = 0.",
+   "source": "TOP p. 3"
+  },
+  {
+   "partie": "TOP contrat long terme",
+   "titre": "CONSTBAT · Achèvement, prix 1 200 000 € puis 700 000 €",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "335",
+     "intitule": "Travaux en cours",
+     "montant": "500 000"
+    },
+    {
+     "sens": "C",
+     "compte": "71335",
+     "intitule": "Variation des stocks des travaux en cours",
+     "montant": "500 000"
+    },
+    {
+     "sens": "D",
+     "compte": "68173",
+     "intitule": "Dotations aux dépréciations des stocks et en-cours",
+     "montant": "62 500"
+    },
+    {
+     "sens": "C",
+     "compte": "393",
+     "intitule": "Dépréciation des en-cours",
+     "montant": "62 500"
+    },
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions d'exploitation",
+     "montant": "37 500"
+    },
+    {
+     "sens": "C",
+     "compte": "1516",
+     "intitule": "Provisions pour pertes sur contrats",
+     "montant": "37 500"
+    }
+   ],
+   "justification": "Méthode qui respecte la prudence : l'achèvement. Prix 1 200 000 € : R2025 = 0 ; 2026 : contrepassation 500 000, facture 1 440 000 TTC ; R2026 = 1 200 000 − 500 000 − 300 000 = 400 000, totalement rattaché à 2026. Prix 700 000 € : dépréciation 100 000 × 62,5 % = 62 500 € ; provision 37 500 € ; R2025 = 500 000 − 500 000 − 100 000 = −100 000 ; 2026 : contrepassation, facture 840 000 TTC, reprises 62 500 + 37 500 ; R2026 = 700 000 + 100 000 − 500 000 − 300 000 = 0.",
+   "source": "TOP p. 4-5"
+  },
+  {
+   "partie": "TOP contrat long terme",
+   "titre": "Facturation intermédiaire · Avancement",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "411",
+     "intitule": "Clients",
+     "montant": "96 000"
+    },
+    {
+     "sens": "C",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "80 000"
+    },
+    {
+     "sens": "C",
+     "compte": "44571",
+     "intitule": "État – TVA collectée",
+     "montant": "16 000"
+    },
+    {
+     "sens": "D",
+     "compte": "4181",
+     "intitule": "Clients – factures à établir",
+     "montant": "204 000"
+    },
+    {
+     "sens": "C",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "170 000"
+    },
+    {
+     "sens": "C",
+     "compte": "44587",
+     "intitule": "État – TVA à régulariser",
+     "montant": "34 000"
+    },
+    {
+     "sens": "D",
+     "compte": "411",
+     "intitule": "Clients",
+     "montant": "1 104 000"
+    },
+    {
+     "sens": "C",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "920 000"
+    },
+    {
+     "sens": "C",
+     "compte": "44571",
+     "intitule": "État – TVA collectée",
+     "montant": "184 000"
+    }
+   ],
+   "justification": "Immeuble du 01/10/2025 au 01/12/2026 ; facture intermédiaire du 01/11/2025 80 000 € HT ; coûts 200 000 € (2025) et 600 000 € (2026) ; prix 1 000 000 €. Bénéfice 200 000 € ; % = 200 000 ÷ 800 000 = 25 % ; CA 2025 = 250 000 € ; FAE 250 000 − 80 000 = 170 000 €. 01/01/2026 : contrepassation de la FAE ; 01/12/2026 : facture du solde 920 000 € HT. R2025 = 80 000 + 170 000 − 200 000 = 50 000 ; R2026 = 920 000 − 170 000 − 600 000 = 150 000 ; total 200 000.",
+   "source": "TOP p. 5-6",
+   "tombe": [
+    "cp-2023-d3-q3"
+   ]
+  },
+  {
+   "partie": "Applications du cours",
+   "titre": "ALPHATECH / GOMORA · Avancement, contrat déficitaire",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "4181",
+     "intitule": "Clients – factures à établir",
+     "montant": "300 000"
+    },
+    {
+     "sens": "C",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "250 000"
+    },
+    {
+     "sens": "C",
+     "compte": "4458",
+     "intitule": "État – TVA à régulariser",
+     "montant": "50 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions d'exploitation",
+     "montant": "30 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1516",
+     "intitule": "Provisions pour pertes sur contrats",
+     "montant": "30 000"
+    }
+   ],
+   "justification": "Usine du 12/03/N au 12/07/N+1 ; prix 400 000 €, coût total 480 000 €, coûts N 300 000 €. Perte 80 000 €. % = 300 000 ÷ 480 000 = 62,5 % ; CA N 250 000 € ; résultat N −50 000 € déjà constaté ; provision 30 000 €. Les deux manières de mesurer l'avancement : coûts engagés ÷ coût total, ou mesures physiques.",
+   "source": "Corrigé des applications, dossier 4"
+  }
+ ],
+ "cartes": [
+  {
+   "id": "cp-09-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Article du PCG qui définit le contrat à long terme ?",
+   "verso": "Art. 380-1.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-09-c02",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Les 4 conditions du contrat à long terme ?",
+   "verso": "Spécifiquement négocié ; bien ou service complexe ; revenus selon le travail exécuté ; au moins 2 exercices.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-09-c03",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Méthode de référence pour les contrats à long terme ?",
+   "verso": "Aucune depuis 2018 : achèvement ou avancement, au choix.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2023-d3-q2"
+   ]
+  },
+  {
+   "id": "cp-09-c04",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Peut-on changer de méthode pour minimiser le résultat ?",
+   "verso": "Non : la méthode choisie s'applique à tous les contrats ; changement seulement pour une meilleure information.",
+   "source": "p. 1 ; 2023",
+   "tombe": [
+    "cp-2023-d3-q2"
+   ]
+  },
+  {
+   "id": "cp-09-c05",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Achèvement : quel principe ?",
+   "verso": "Prudence : résultat et CA constatés à la livraison.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2023-d3-q1"
+   ]
+  },
+  {
+   "id": "cp-09-c06",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Avancement : quel principe ?",
+   "verso": "Indépendance des exercices : résultat au fur et à mesure.",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2023-d3-q1"
+   ]
+  },
+  {
+   "id": "cp-09-c07",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "% d'avancement ?",
+   "verso": "Coût des travaux réalisés fin N ÷ coût total prévu.",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2023-d3-q3"
+   ]
+  },
+  {
+   "id": "cp-09-c08",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "CA partiel ?",
+   "verso": "CA total × % d'avancement.",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2023-d3-q3"
+   ]
+  },
+  {
+   "id": "cp-09-c09",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Achèvement, écriture au 31/12/N ?",
+   "verso": "335 (ou 34) au débit, 71335 au crédit, pour les dépenses engagées.",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-09-c10",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Avancement, écriture au 31/12/N ?",
+   "verso": "4181 au débit ; 704 et 4458 au crédit.",
+   "source": "p. 4",
+   "tombe": [
+    "cp-2023-d3-q3"
+   ]
+  },
+  {
+   "id": "cp-09-c11",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Achèvement, contrat déficitaire : 2 écritures en plus ?",
+   "verso": "Dépréciation des en-cours (68173 / 393) et provision (6815 / 1516).",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-09-c12",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Achèvement : dépréciation et provision ?",
+   "verso": "Dépréciation = perte × % ; provision = perte − dépréciation.",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-09-c13",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Avancement : provision pour perte ?",
+   "verso": "Perte à terminaison − perte déjà constatée.",
+   "source": "p. 4"
+  },
+  {
+   "id": "cp-09-c14",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Avancement, contrat déficitaire : dépréciation ?",
+   "verso": "Non, seulement une provision.",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-09-c15",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Fiscalité de la dépréciation et de la provision ?",
+   "verso": "Dépréciation déductible ; provision non déductible, reprise non imposable.",
+   "source": "p. 2-4"
+  },
+  {
+   "id": "cp-09-c16",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "3 conditions de fiabilité de l'avancement ?",
+   "verso": "Produits totaux identifiés ; coûts totaux identifiés et acceptés ; outils de gestion validant le %.",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2023-d3-q4"
+   ]
+  },
+  {
+   "id": "cp-09-c17",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "2 manières de mesurer l'avancement ?",
+   "verso": "Coûts engagés ÷ coût total, ou mesures physiques.",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2023-d3-q4"
+   ]
+  },
+  {
+   "id": "cp-09-c18",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Facturation intermédiaire à l'avancement ?",
+   "verso": "FAE = CA partiel − déjà facturé.",
+   "source": "p. 5",
+   "tombe": [
+    "cp-2023-d3-q3"
+   ]
+  },
+  {
+   "id": "cp-09-c19",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Coûts exclus de l'en-cours ?",
+   "verso": "Frais administratifs généraux, commercialisation hors projet, R&D, sous-activité.",
+   "source": "p. 5"
+  },
+  {
+   "id": "cp-09-c20",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Coûts inclus dans l'en-cours ?",
+   "verso": "Directs, indirects, frais généraux de fabrication et commercialisation liés au projet ; intérêts si fabrication longue.",
+   "source": "p. 5"
+  },
+  {
+   "id": "cp-09-c21",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Résultat non estimable de façon fiable ?",
+   "verso": "CA = coût comptabilisé : aucun résultat.",
+   "source": "p. 5"
+  },
+  {
+   "id": "cp-09-c22",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Contrat sur plus de 2 exercices ?",
+   "verso": "On n'enregistre que la variation du CA à chaque clôture.",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-09-c23",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Pourquoi la provision est-elle un passif ?",
+   "verso": "Obligation actuelle, sortie probable, sans contrepartie ; montant ou échéance imprécis.",
+   "source": "p. 4"
+  },
+  {
+   "id": "cp-09-c24",
+   "niveau": "bonus",
+   "type": "condition",
+   "recto": "Conditions pour intégrer les intérêts ?",
+   "verso": "Longue production, avantages futurs, calcul fiable, intérêts de la seule période de production.",
+   "source": "TOP p. 6"
+  },
+  {
+   "id": "cp-09-c25",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Annexe d'un contrat à long terme ?",
+   "verso": "Méthode retenue et modalités de calcul du % d'avancement.",
+   "source": "Annale 2023",
+   "tombe": [
+    "cp-2023-d3-q4"
+   ]
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Achèvement (prudence, résultat à la fin) contre avancement (indépendance, résultat au fur et à mesure)",
+   "question": "Expliquer pourquoi l'achèvement minimiserait le résultat 2022 (aucun calcul).",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.1",
+   "ref": "cp-2023-d3-q1",
+   "fois": 1
+  },
+  {
+   "regle": "Méthode choisie appliquée à tous les contrats ; changement seulement pour une meilleure information",
+   "question": "La société peut-elle passer à l'achèvement pour minimiser son résultat ?",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.2",
+   "ref": "cp-2023-d3-q2",
+   "fois": 1
+  },
+  {
+   "regle": "Avancement avec facturations intermédiaires : CA cumulé − produits déjà enregistrés → 4181 / 704 / 4458",
+   "question": "Évaluer et comptabiliser l'écriture d'avancement au 31/12/2022 (3 500 000 € de prix, 2 000 000 € de coût, factures 450 000 et 950 000 €).",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.3",
+   "ref": "cp-2023-d3-q3",
+   "fois": 1
+  },
+  {
+   "regle": "Annexe : méthode retenue et modalités de calcul du % d'avancement",
+   "question": "Éléments du contrat à faire figurer dans l'annexe.",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.4",
+   "ref": "cp-2023-d3-q4",
+   "fois": 1
+  }
+ ],
+ "points_cles": [
+  {
+   "texte": "4 conditions : sur mesure, complexe, revenus selon le travail exécuté, 2 exercices au moins (art. 380-1 PCG)."
+  },
+  {
+   "texte": "Achèvement = prudence : 335 / 71335, contrepassation, 411 / 704 / 44571 à la livraison."
+  },
+  {
+   "texte": "Avancement = indépendance : % = coûts réalisés ÷ coût total ; CA partiel = prix × % ; 4181 / 704 / 4458."
+  },
+  {
+   "texte": "Déficit à l'achèvement : dépréciation = perte × % (déductible) + provision = perte − dépréciation (non déductible)."
+  },
+  {
+   "texte": "Déficit à l'avancement : provision = perte totale − perte déjà constatée ; pas de dépréciation."
+  },
+  {
+   "texte": "Facturation intermédiaire : FAE = CA partiel − déjà facturé."
+  },
+  {
+   "texte": "Coût : exclure frais administratifs, R&D, commercialisation hors projet, sous-activité ; intérêts si production longue."
+  },
+  {
+   "texte": "Une méthode pour tous les contrats ; changement seulement pour une meilleure information ; annexe : méthode et calcul du %."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Définition, achèvement et contrat déficitaire",
+   "parties": "p. 1-3, TRANSAT"
+  },
+  {
+   "titre": "Avancement, fiabilité, provision",
+   "parties": "p. 3-4, SORAL, GOMORA"
+  },
+  {
+   "titre": "Coût du projet et facturations intermédiaires",
+   "parties": "p. 5, TOO, MAEVA"
+  },
+  {
+   "titre": "TOP CONSTBAT et facturation intermédiaire",
+   "parties": "TOP p. 1-6, annale 2023 d3"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "cp-09-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Les chantiers de la SA Bâtir",
+   "duree": 180,
+   "documents": "Liste des comptes du plan comptable général, à l'exclusion de toute autre information. Calculatrice autorisée (session 2027).",
+   "consignes": "Le sujet comporte des dossiers indépendants. Toute information calculée doit être justifiée. Les écritures comptables doivent comporter les numéros et les noms des comptes et un libellé. Si le sujet vous conduit à formuler une hypothèse, mentionnez-la explicitement.",
+   "chapitres": [
+    "cp-09"
+   ],
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Le cadre des contrats à long terme",
+     "points": 4,
+     "contexte": "Le directeur financier de la SA Bâtir, qui applique l'avancement depuis plusieurs années, propose de passer à la méthode à l'achèvement pour l'exercice N, afin de réduire le résultat imposable.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 1,
+       "texte": "Définir le contrat à long terme et citer ses quatre conditions."
+      },
+      {
+       "num": "1.2",
+       "points": 1,
+       "texte": "Présenter les deux méthodes et le principe comptable que chacune respecte."
+      },
+      {
+       "num": "1.3",
+       "points": 1,
+       "texte": "La proposition du directeur financier est-elle recevable ? Justifier."
+      },
+      {
+       "num": "1.4",
+       "points": 1,
+       "texte": "Indiquer les informations à donner dans l'annexe."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Le chantier de la médiathèque",
+     "points": 8,
+     "contexte": "La SA Bâtir (BTP, clôture au 31/12, TVA 20 %) a signé le 15/02/N avec une communauté de communes un contrat de construction d'une médiathèque conçue selon un cahier des charges propre au client. Travaux du 01/03/N au 30/06/N+1 ; prix ferme 2 400 000 € HT accepté par le client ; coût total prévu par le contrôle de gestion : 2 000 000 €. La SA Bâtir applique la méthode à l'avancement. Charges de N liées au chantier : coûts directs 560 000 € ; coûts indirects variables de production 140 000 € ; coûts indirects fixes de production 100 000 €, capacités utilisées à 90 % ; quote-part de frais administratifs généraux 40 000 € ; intérêts de l'emprunt finançant le chantier pendant la fabrication 10 000 € (la société a choisi de les intégrer). Une facture intermédiaire de 700 000 € HT a été émise et comptabilisée le 01/10/N. Coûts de N+1 jusqu'à la fin des travaux : 1 200 000 €.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 1,
+       "texte": "Justifier que ce contrat est un contrat à long terme et que la méthode à l'avancement peut être appliquée."
+      },
+      {
+       "num": "2.2",
+       "points": 1.5,
+       "texte": "Calculer le coût du projet à retenir pour N en justifiant chaque élément."
+      },
+      {
+       "num": "2.3",
+       "points": 1.5,
+       "texte": "Calculer le pourcentage d'avancement, le chiffre d'affaires et le résultat à rattacher à N."
+      },
+      {
+       "num": "2.4",
+       "points": 2,
+       "texte": "Passer l'écriture d'inventaire au 31/12/N."
+      },
+      {
+       "num": "2.5",
+       "points": 2,
+       "texte": "Passer les écritures de N+1 (facture du solde à l'achèvement) et calculer le résultat du contrat en N+1."
+      }
+     ]
+    },
+    {
+     "num": 3,
+     "titre": "Le chantier de la passerelle",
+     "points": 6,
+     "contexte": "La SA Bâtir a aussi signé en N un contrat de construction d'une passerelle, au prix ferme de 900 000 € HT. Coût total prévu : 1 000 000 € ; coûts engagés en N : 600 000 €. Travaux achevés en N+1. On envisage successivement les deux méthodes.",
+     "questions": [
+      {
+       "num": "3.1",
+       "points": 0.5,
+       "texte": "Calculer le résultat à terminaison et le qualifier."
+      },
+      {
+       "num": "3.2",
+       "points": 2,
+       "texte": "Méthode à l'achèvement : calculer et comptabiliser au 31/12/N la dépréciation et la provision."
+      },
+      {
+       "num": "3.3",
+       "points": 1,
+       "texte": "Indiquer les retraitements fiscaux de N et de N+1."
+      },
+      {
+       "num": "3.4",
+       "points": 1.5,
+       "texte": "Méthode à l'avancement : calculer et comptabiliser ce qu'il faut au 31/12/N."
+      },
+      {
+       "num": "3.5",
+       "points": 1,
+       "texte": "Montrer que la provision répond à la définition d'un passif."
+      }
+     ]
+    },
+    {
+     "num": 4,
+     "titre": "Analyse",
+     "points": 2,
+     "contexte": "Le conseil d'administration souhaite comprendre l'effet du choix de méthode sur le résultat de N du chantier de la médiathèque.",
+     "questions": [
+      {
+       "num": "4.1",
+       "points": 1,
+       "texte": "Comparer le résultat de N de la médiathèque selon les deux méthodes et commenter. Que se passerait-il si le résultat ne pouvait pas être estimé de façon fiable ?"
+      },
+      {
+       "num": "4.2",
+       "points": 1,
+       "texte": "Bâtir Rénov, filiale de Bâtir, appliquait la méthode à l'achèvement. Elle adopte l'avancement au 01/01/N+1 pour mieux informer. Un seul contrat est en cours au 31/12/N : prix 1 000 000 € HT, coût total prévu 800 000 €, coûts engagés 400 000 € inscrits en 335, aucune facture émise. Qualifier l'opération, dire quel principe elle met en cause et passer l'écriture du 01/01/N+1 (sans tenir compte de l'impôt)."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Art. 380-1 du PCG : contrat d'une durée généralement longue, spécifiquement négocié dans le cadre d'un projet unique de construction ou de réalisation d'un bien ou service fréquemment complexe, dont l'exécution s'étend sur au moins deux exercices.",
+      "Conditions : contrat spécifiquement négocié ; bien ou service complexe ; droit de percevoir les revenus en conformité au travail exécuté ; exécution sur au moins deux exercices."
+     ],
+     "bareme": "0,5 + 0,5"
+    },
+    "1.2": {
+     "texte": [
+      "Achèvement : CA et résultat constatés à la livraison ; en cours de contrat, les dépenses sont stockées en en-cours. Principe de prudence.",
+      "Avancement : à chaque clôture, CA partiel = prix × % d'avancement ; le résultat est réparti sur la durée du contrat. Principe d'indépendance des exercices. Aucune des deux n'est méthode de référence depuis 2018."
+     ],
+     "bareme": "0,5 + 0,5"
+    },
+    "1.3": {
+     "texte": [
+      "La méthode choisie doit être appliquée à tous les contrats à long terme et de façon permanente. Un changement n'est admis que s'il donne une meilleure information financière. Réduire le résultat imposable n'est pas un motif recevable : la proposition est rejetée."
+     ],
+     "bareme": "1"
+    },
+    "1.4": {
+     "texte": [
+      "L'annexe indique la méthode retenue (avancement) et les modalités de calcul du pourcentage d'avancement (coûts engagés ÷ coût total prévu)."
+     ],
+     "bareme": "1"
+    },
+    "2.1": {
+     "texte": [
+      "Contrat négocié sur mesure (cahier des charges propre au client), ouvrage complexe, prix dû selon les travaux, exécution de mars N à juin N+1 : deux exercices. C'est un contrat à long terme.",
+      "Avancement possible car le résultat est fiable : prix total connu (2 400 000 €), coûts totaux identifiés et acceptés (2 000 000 €), contrôle de gestion capable de valider le %."
+     ],
+     "bareme": "0,5 + 0,5"
+    },
+    "2.2": {
+     "texte": [
+      "Inclus : coûts directs 560 000 ; indirects variables 140 000 ; indirects fixes limités à la capacité utilisée 100 000 × 90 % = 90 000 (la sous-activité de 10 000 € est exclue) ; intérêts de la période de fabrication 10 000 (production longue, choix d'intégration).",
+      "Exclus : frais administratifs généraux 40 000 €.",
+      "Coût N = 560 000 + 140 000 + 90 000 + 10 000 = 800 000 €."
+     ],
+     "calculs": [
+      "560 000 + 140 000 + 90 000 + 10 000 = 800 000"
+     ],
+     "bareme": "1,5"
+    },
+    "2.3": {
+     "texte": [
+      "% = 800 000 ÷ 2 000 000 = 40 %.",
+      "CA N = 2 400 000 × 40 % = 960 000 €.",
+      "Résultat N = 960 000 − 800 000 = 160 000 € (= 40 % du bénéfice total de 400 000 €)."
+     ],
+     "bareme": "0,5 × 3"
+    },
+    "2.4": {
+     "texte": [
+      "Déjà comptabilisé : facture intermédiaire de 700 000 € HT. Reste à rattacher à N : 960 000 − 700 000 = 260 000 € HT.",
+      "31/12/N : 4181 Clients – factures à établir au débit 312 000 ; 704 Travaux au crédit 260 000 ; 44587 État – TVA à régulariser au crédit 52 000. Justification : produit acquis en N au titre de l'avancement mais non encore facturé."
+     ],
+     "bareme": "1 calcul + 1 écriture"
+    },
+    "2.5": {
+     "texte": [
+      "01/01/N+1 : contrepassation : 704 260 000 et 44587 52 000 au débit, 4181 312 000 au crédit.",
+      "30/06/N+1, facture du solde : 2 400 000 − 700 000 = 1 700 000 € HT : 411 au débit 2 040 000 ; 704 au crédit 1 700 000 ; 44571 au crédit 340 000.",
+      "Résultat N+1 = (1 700 000 − 260 000) − 1 200 000 = 240 000 €. Contrôle : 160 000 + 240 000 = 400 000 €."
+     ],
+     "bareme": "0,5 + 0,75 + 0,75"
+    },
+    "3.1": {
+     "texte": [
+      "900 000 − 1 000 000 = −100 000 € : contrat déficitaire."
+     ],
+     "bareme": "0,5"
+    },
+    "3.2": {
+     "texte": [
+      "% = 600 000 ÷ 1 000 000 = 60 %. Dépréciation = 100 000 × 60 % = 60 000 € ; provision = 100 000 − 60 000 = 40 000 €.",
+      "31/12/N : 335 / 71335, 600 000 € (neutralisation des dépenses) ; 68173 / 393, 60 000 € (dépréciation des en-cours) ; 6815 / 1516, 40 000 € (provision pour perte sur contrat)."
+     ],
+     "bareme": "0,5 calcul + 1,5 écritures"
+    },
+    "3.3": {
+     "texte": [
+      "N : dépréciation déductible ; provision de 40 000 € non déductible : réintégration extra-comptable.",
+      "N+1 : reprises (393 / 7817 60 000 ; 1516 / 7815 40 000) ; la reprise de la provision est non imposable : déduction extra-comptable de 40 000 €."
+     ],
+     "bareme": "0,5 + 0,5"
+    },
+    "3.4": {
+     "texte": [
+      "CA N = 900 000 × 60 % = 540 000 € ; perte déjà constatée = 600 000 − 540 000 = 60 000 € ; provision = 100 000 − 60 000 = 40 000 €. Pas de dépréciation à l'avancement.",
+      "31/12/N : 4181 648 000 / 704 540 000 / 44587 108 000 ; 6815 / 1516, 40 000 €."
+     ],
+     "bareme": "0,75 + 0,75"
+    },
+    "3.5": {
+     "texte": [
+      "Obligation actuelle : le contrat est signé en N, avant la clôture. Sortie de ressources probable : le contrôle de gestion prévoit 100 000 € de pertes. Sans contrepartie : le client ne paiera rien de plus. C'est une provision car le montant, évalué de façon fiable, peut encore évoluer jusqu'à la fin des travaux."
+     ],
+     "bareme": "1"
+    },
+    "4.1": {
+     "texte": [
+      "À l'avancement, le résultat de N de la médiathèque est de 160 000 € ; à l'achèvement, il serait nul (800 000 € stockés en 335 et la facture intermédiaire neutralisée), et les 400 000 € seraient constatés en N+1. L'avancement donne une meilleure image de l'activité réelle de chaque exercice (indépendance) ; l'achèvement est plus prudent mais concentre le résultat sur l'année de livraison.",
+      "Si le résultat n'était pas estimable de façon fiable, le CA retenu en N serait égal au coût comptabilisé (800 000 €) : aucun résultat en N."
+     ],
+     "bareme": "0,5 + 0,5"
+    },
+    "4.2": {
+     "texte": [
+      "C'est un changement de méthode comptable : il déroge au principe de permanence des méthodes et n'est admis que parce qu'il donne une meilleure information (passage à l'avancement, méthode qui respecte l'indépendance des exercices). Il s'applique de façon rétrospective : l'effet sur les exercices antérieurs est imputé sur les capitaux propres d'ouverture (report à nouveau), pas sur le résultat de N+1, comme pour le passage à la provision pour retraite (ch. 6).",
+      "Avancement au 31/12/N = 400 000 ÷ 800 000 = 50 % ; CA = 1 000 000 × 50 % = 500 000 € HT ; résultat = 500 000 − 400 000 = 100 000 €.",
+      "01/01/N+1 : 4181 Clients – factures à établir au débit 600 000 ; 44587 État – TVA à régulariser au crédit 100 000 ; 335 Travaux en cours au crédit 400 000 ; 110 Report à nouveau au crédit 100 000. Justification : on remplace l'en-cours par la créance qu'aurait constatée l'avancement ; l'écart (100 000 €) est le résultat des exercices antérieurs, porté en capitaux propres. L'annexe doit expliquer le changement et son incidence."
+     ],
+     "calculs": [
+      "400 000 / 800 000 = 50 %",
+      "1 000 000 × 50 % = 500 000",
+      "500 000 − 400 000 = 100 000"
+     ],
+     "bareme": "0,5 qualification + 0,5 écriture"
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "TRANSAT (p. 6), tableau des résultats 2018 : produits 2018 = 0 et résultat non calculé.",
+   "raison": "La variation de stock 71335 (5 500 000 €) est un produit de 2018 : résultat 2018 = 0 ; 2019 : 8 500 000 − 1 500 000 − 5 500 000 = 1 500 000."
+  },
+  {
+   "texte": "TRANSAT : degré d'avancement arrondi à 79 % à l'achèvement (395 000 / 105 000) mais à 78 % à l'avancement (6 630 000).",
+   "raison": "5 500 000 ÷ 7 000 000 = 78,57 %. Valeurs exactes : dépréciation 392 857 €, provision 107 143 €, CA 6 678 571 €. Corrigé dans Verdict avec le taux exact."
+  },
+  {
+   "texte": "TRANSAT 8) : « 2018 : la dotation est déductible ; 2019 : aucun retraitement ».",
+   "raison": "Selon le cours, la provision (105 000 €) n'est pas déductible : réintégration en 2018 ; sa reprise est non imposable : déduction en 2019."
+  },
+  {
+   "texte": "TRANSAT avancement, facture 2019 : 401 Fournisseur 7 956 000 / 704 6 630 000 / 4458.",
+   "raison": "La facture du client porte le prix total : 411 10 200 000 / 704 8 500 000 / 44571 1 700 000."
+  },
+  {
+   "texte": "TRANSAT avancement au prix de 6 500 000 € : CA 6 630 000, résultat +1 130 000, provision 1 500 000, « oui » à la dépréciation.",
+   "raison": "Calcul refait avec les règles du cours : CA = 6 500 000 × 78 % = 5 070 000 ; résultat 2018 −430 000 ; provision 500 000 − 430 000 = 70 000 ; pas de dépréciation à l'avancement (p. 3)."
+  },
+  {
+   "texte": "SORAL : perte écrite −180 000 ; provision « 980 000 − 550 000 = 430 000 », puis écritures avec un CA de 720 000 et une provision de 146 800.",
+   "raison": "Perte = 720 000 − 980 000 − 20 000 = −280 000. Calcul refait avec un coût total de 1 000 000 € (frais de commercialisation liés au projet inclus, p. 5) : 55 %, CA 396 000, provision 126 000. Avec le % du corrigé (56 %, base 980 000) : CA 403 200, perte constatée 146 800, provision 133 200. À faire confirmer par le prof."
+  },
+  {
+   "texte": "SORAL 4) : « aucune dotation car contrat déficitaire ».",
+   "raison": "Au 31/12/n+1, la provision est reprise (1516 / 7815) et la reprise est déduite fiscalement (non imposable)."
+  },
+  {
+   "texte": "TOO SA : coût n 142 000 €, global 364 000 €, résultat 56 000 € ; H2 : 39 %, 24 960 €, 39 040 €.",
+   "raison": "La sous-activité (20 % des charges fixes, 2 000 € par an) doit être exclue (p. 5) : coût n 140 000 €, global 360 000 €, bénéfice 60 000 € ; H2 : perte 60 000 €, 39 %, dépréciation 23 400 €, provision 36 600 €."
+  },
+  {
+   "texte": "TOO SA H1 : facture 411 420 000 / 704 336 000 / 44571 84 000 ; résultat n+1 « 420 000 − (222 000 − 142 000) = 340 000 ».",
+   "raison": "La TVA est négligée et 420 000 € est le prix : 411 / 704 420 000. Résultat n+1 = 420 000 − 220 000 − 140 000 = 60 000 €."
+  },
+  {
+   "texte": "TOO SA H2 à l'avancement : le corrigé passe les écritures de l'achèvement (335 / 71335) et reprend une dépréciation.",
+   "raison": "À l'avancement : CA n = 300 000 × 39 % = 117 000 € (4181 / 704) ; provision 60 000 − 23 000 = 37 000 € ; pas de dépréciation."
+  },
+  {
+   "texte": "MAEVA à l'avancement : dépenses N+2 « 83200 » ; à l'achèvement, le stock de N n'est pas contrepassé au 1/1/N+1.",
+   "raison": "Coquille pour 8 300 €. Pour l'achèvement, le cours (p. 2) contrepasse chaque année ; MAEVA cumule le stock (5 000 + 18 700) et l'annule au 1/1/N+2 : résultats identiques."
+  },
+  {
+   "texte": "TOP CONSTBAT avancement (700 000 €) : facture 2026 « 704 760 000 ».",
+   "raison": "Coquille : 700 000 € HT (TTC 840 000 €)."
+  },
+  {
+   "texte": "Dotations : le modèle du cours (p. 2) écrit 681 pour la dépréciation et la provision ; les reprises manuscrites créditent 781.",
+   "raison": "Comptes détaillés retenus dans les fiches : 68173 / 393, 6815 / 1516, reprises 7817 et 7815."
+  },
+  {
+   "texte": "Annale 2023 (corrigé officiel) : à l'achèvement, les facturations intermédiaires sont neutralisées par des produits constatés d'avance.",
+   "raison": "Le cours ne traite pas de ce cas : à connaître pour l'examen, non ajouté aux écritures types."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/cp-09-fiche.pdf",
+  "tombe": "docs/cp-09-tombe.pdf",
+  "sujet": "docs/cp-09-sujet.pdf",
+  "corrige": "docs/cp-09-corrige.pdf"
+ }
+}

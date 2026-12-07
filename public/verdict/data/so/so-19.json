@@ -1,0 +1,902 @@
+{
+ "id": "so-19",
+ "matiere": "so",
+ "num": "19",
+ "titre": "Les sociétés agricoles",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 19 : société coopérative agricole, GAEC, EARL (partie théorique avec l'application corrigée Agri'bio, partie pratique corrigée : applications 1 à 3)"
+ },
+ "inventaire": {
+  "definitions": [
+   "Sociétés agricoles [b1]",
+   "Coopérative agricole [b2]",
+   "GAEC [b8]",
+   "EARL [b19]"
+  ],
+  "regles": [
+   "Coopérative : constitution, associés [b3,b4]",
+   "Coopérative : direction, sociétaires, CAC [b5,b6,b7]",
+   "GAEC : associés, capital [b9]",
+   "GAEC : activités, total/partiel [b11,b12]",
+   "GAEC : formalités, gérance [b13,b14]",
+   "GAEC : associés, responsabilité [b15,b16]",
+   "GAEC : retrait, cession, exclusion, dissolution [b17,b18]",
+   "EARL : atouts, associés, capital [b20,b21]",
+   "EARL : gérance, associés, dissolution [b22,b23,b24]"
+  ],
+  "exemples": [
+   "Libération du capital [b10]",
+   "Agri'bio [b25]",
+   "Poulettes [b26]",
+   "Lait de là-bas [b27]",
+   "Poules, Cass. 1995 [b28]"
+  ],
+  "pieges": [
+   "Plafonds de responsabilité [b29]",
+   "Capital et rémunération [b30]",
+   "Gérant [b31]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": []
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "Présentation",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "Sociétés agricoles",
+      "texte": "Elles relèvent des dispositions du Code rural et de la pêche maritime : société coopérative agricole, GAEC, EARL.",
+      "source": "intro"
+     }
+    ]
+   },
+   {
+    "titre": "I. La société coopérative agricole",
+    "blocs": [
+     {
+      "id": "b2",
+      "type": "definition",
+      "titre": "Société coopérative agricole",
+      "texte": "Société ayant pour objet l'utilisation en commun par des agriculteurs de tous moyens propres à faciliter ou développer leur activité économique et à améliorer ou accroître les résultats de cette activité, sur un territoire donné.",
+      "source": "I"
+     },
+     {
+      "id": "b3",
+      "type": "regle",
+      "titre": "Constitution",
+      "texte": "Société à capital variable, constituée en principe de 7 associés, personnes physiques ou morales du secteur agricole. Agrément du Haut conseil de la coopération agricole (HCCA), statuts homologués par le ministère de l'Agriculture, immatriculation au RCS.",
+      "source": "I.A"
+     },
+     {
+      "id": "b4",
+      "type": "liste",
+      "titre": "Les associés",
+      "items": [
+       "Coopérateurs (agriculteur, GAEC, société coopérative agricole…)",
+       "Non-coopérateurs : plus de la moitié du capital doit rester détenue par des coopérateurs",
+       "Tiers non coopérateurs : peuvent bénéficier des services de la coopérative dans la limite de 20 % du chiffre d'affaires annuel"
+      ],
+      "source": "I.A"
+     },
+     {
+      "id": "b5",
+      "type": "regle",
+      "titre": "Direction",
+      "texte": "Conseil d'administration, réuni au moins une fois par trimestre ; il peut nommer un directeur, qui agit sous sa direction, son contrôle et sa surveillance, et fixe sa rémunération.",
+      "source": "I.B.1"
+     },
+     {
+      "id": "b6",
+      "type": "regle",
+      "titre": "Sociétaires",
+      "texte": "Droits pécuniaires : règles des décisions collectives des sociétés coopératives (chapitre 15). Excédents nets de gestion : réserve légale obligatoire de 15 %, puis répartition selon les statuts. Responsabilité limitée au double du montant des parts souscrites.",
+      "source": "I.B.2"
+     },
+     {
+      "id": "b7",
+      "type": "regle",
+      "titre": "Commissaire aux comptes",
+      "texte": "Au moins un CAC et un suppléant si, à la clôture, les comptes dépassent les seuils : plus de 10 salariés ; CA HT supérieur à 534 000 € ; total du bilan supérieur à 267 000 €.",
+      "source": "I.B.2"
+     }
+    ]
+   },
+   {
+    "titre": "II. Le GAEC",
+    "blocs": [
+     {
+      "id": "b8",
+      "type": "definition",
+      "titre": "Groupement agricole d'exploitation en commun (GAEC)",
+      "texte": "Société civile agricole de personnes créée par la loi du 8 août 1962, régie essentiellement par le Code rural et de la pêche maritime : des agriculteurs associés réalisent un travail en commun dans des conditions comparables aux exploitations familiales (superficie limitée) et vendent en commun le fruit de leur travail.",
+      "source": "II"
+     },
+     {
+      "id": "b9",
+      "type": "regle",
+      "titre": "Associés et capital",
+      "texte": "2 à 10 agriculteurs, personnes physiques, forcément majeurs ; des époux (pacsés ou concubins) peuvent être les seuls associés. Capital en parts sociales, fixe ou variable, minimum 1 500 € (part minimale 7,50 €). Numéraire libéré d'au moins 1/4 à la constitution ; la libération du numéraire et des apports en nature doit au moins atteindre 1 500 €. Apports en industrie possibles, hors capital, distincts du travail de l'associé.",
+      "source": "II.A.1"
+     },
+     {
+      "id": "b10",
+      "type": "exemple",
+      "titre": "Libération du capital du GAEC",
+      "texte": "Capital prévu 10 000 € : le quart vaut 2 500 € ≥ 1 500 €, la libération peut être de 2 500 €. Capital prévu 5 500 € : le quart vaut 1 375 € < 1 500 €, les associés doivent libérer davantage pour atteindre 1 500 €.",
+      "source": "II.A.1"
+     },
+     {
+      "id": "b11",
+      "type": "tableau",
+      "titre": "Activités du GAEC",
+      "colonnes": [
+       "Admises",
+       "Interdites"
+      ],
+      "lignes": [
+       [
+        "Production agricole ; activités dans le prolongement de la production ayant pour support l'exploitation, sans autorisation (accueil paysan, ferme pédagogique…)",
+        "Activités commerciales : prestations de services, achat-revente de produits d'autres exploitations"
+       ],
+       [
+        "Tolérées : déneigement et salage pour les collectivités locales, photovoltaïque, entraide entre exploitants",
+        ""
+       ]
+      ],
+      "source": "II.A.1"
+     },
+     {
+      "id": "b12",
+      "type": "regle",
+      "titre": "GAEC total et partiel",
+      "texte": "GAEC total : mise en commun de la totalité des activités agricoles des associés. GAEC partiel : mise en commun d'une partie seulement ; inconvénient : il ne permet pas d'ajouter des activités agricoles par rattachement ou par détermination de la loi (ex. : tourisme à la ferme).",
+      "source": "application 2 Q1"
+     },
+     {
+      "id": "b13",
+      "type": "etapes",
+      "titre": "Formalités de constitution",
+      "etapes": [
+       "Statuts écrits",
+       "Agrément départemental du préfet",
+       "Publication au JAL",
+       "Immatriculation au RCS (dispense de BODACC)"
+      ],
+      "source": "II.A.2"
+     },
+     {
+      "id": "b14",
+      "type": "regle",
+      "titre": "Gérance",
+      "texte": "Un ou plusieurs gérants, forcément associés, nommés par les statuts ou par décision collective.",
+      "source": "II.B.1"
+     },
+     {
+      "id": "b15",
+      "type": "regle",
+      "titre": "Associés en fonctionnement",
+      "texte": "Participation égale aux travaux et à la gestion ; activité exclusive et à temps complet dans le GAEC, sauf dérogation du comité départemental d'agrément. Rémunération mensuelle au moins égale au SMIC, au plus 6 SMIC. Assemblées : « un homme, une voix », sauf statuts. Un salarié n'est pas associé : on ne peut pas l'introduire comme membre (application 2).",
+      "source": "II.B.2 et application 2 Q2"
+     },
+     {
+      "id": "b16",
+      "type": "tableau",
+      "titre": "Responsabilité des associés du GAEC",
+      "texte": "Dans les deux cas, le créancier ne peut agir contre les associés qu'après avoir préalablement et vainement poursuivi le groupement.",
+      "colonnes": [
+       "Dettes",
+       "Étendue"
+      ],
+      "lignes": [
+       [
+        "Contractuelles",
+        "Limitée à 2 fois la fraction du capital détenue (sauf exception statutaire)"
+       ],
+       [
+        "Extracontractuelles (ex. : dettes légales)",
+        "Droit commun des sociétés civiles : indéfinie et proportionnelle à la fraction du capital"
+       ]
+      ],
+      "source": "II.B.2 et application 2 Q5"
+     },
+     {
+      "id": "b17",
+      "type": "regle",
+      "titre": "Retrait, cession, exclusion",
+      "texte": "Retrait : motif grave et légitime, et autorisation des autres associés ou du tribunal. Cession à des tiers : unanimité (sauf statuts). Exclusion : causes statutaires, majorité prévue par le pacte d'associés.",
+      "source": "II.B.2"
+     },
+     {
+      "id": "b18",
+      "type": "regle",
+      "titre": "Dissolution du GAEC",
+      "texte": "Causes de droit commun (réalisation de l'objet…) et mésentente paralysant le fonctionnement. Le décès, la faillite personnelle, la sauvegarde, le redressement ou la liquidation judiciaire d'un membre n'entraînent pas la dissolution.",
+      "source": "II.B.2"
+     }
+    ]
+   },
+   {
+    "titre": "III. L'EARL",
+    "blocs": [
+     {
+      "id": "b19",
+      "type": "definition",
+      "titre": "Exploitation agricole à responsabilité limitée (EARL)",
+      "texte": "Société civile agricole de personnes créée par la loi n° 85-697 du 11 juillet 1985 (EURL et EARL), régie essentiellement par le Code rural et de la pêche maritime ; objet : mise en valeur d'une exploitation agricole (superficie limitée). Peut être unipersonnelle (EAURL).",
+      "source": "III"
+     },
+     {
+      "id": "b20",
+      "type": "tableau",
+      "titre": "Atouts et limites de l'EARL",
+      "colonnes": [
+       "Atouts",
+       "Limites"
+      ],
+      "lignes": [
+       [
+        "Associé unique possible",
+        "Capital minimum"
+       ],
+       [
+        "Rôle de certains associés limité au financement",
+        "Responsabilité engagée en cas de garantie personnelle"
+       ],
+       [
+        "Responsabilité limitée aux apports",
+        "Taille limitée"
+       ]
+      ],
+      "source": "III"
+     },
+     {
+      "id": "b21",
+      "type": "regle",
+      "titre": "Associés et capital",
+      "texte": "1 à 10 associés, personnes physiques capables ; possible entre deux époux. Associés exploitants (participent aux travaux, obligatoirement majoritaires : plus de 50 % du capital) et non exploitants (apporteurs de capitaux). Capital fixe ou variable de 7 500 € ; apports en numéraire, nature et industrie. Commissaire aux apports pour les apports en nature, sauf si leur valeur totale n'excède pas la moitié du capital et qu'aucun ne dépasse 30 000 €. Avis au JAL, RCS, BODACC.",
+      "source": "III.A"
+     },
+     {
+      "id": "b22",
+      "type": "regle",
+      "titre": "Gérance",
+      "texte": "Forcément un gérant associé exploitant, nommé en AG ou par les statuts, à la majorité de plus de la moitié des parts. Durée, démission, révocation et pouvoirs : règles de la société civile (chapitre 11).",
+      "source": "III.B"
+     },
+     {
+      "id": "b23",
+      "type": "regle",
+      "titre": "Associés en fonctionnement",
+      "texte": "Décisions en AG, par consultation écrite ou par acte constatant l'accord de tous (règles de la SARL selon le corrigé Agri'bio). Votes proportionnels au capital, mais les associés exploitants peuvent se répartir égalitairement leurs voix. Droit à l'information. Rémunération : dividende et éventuellement contrepartie du travail, entre 1 et 3 SMIC (1 à 4 pour le gérant). Pertes et dettes sociales : à hauteur des apports.",
+      "source": "III.B"
+     },
+     {
+      "id": "b24",
+      "type": "liste",
+      "titre": "Dissolution de l'EARL",
+      "items": [
+       "Causes de droit commun : annulation du contrat, dissolution anticipée, arrivée du terme, réalisation ou extinction de l'objet, mésentente paralysant la société (application 1)",
+       "Dissolution judiciaire encourue si les parts des exploitants n'excèdent plus la moitié du capital ou si le gérant n'est plus exploitant",
+       "Dissolution encourue si le capital est réduit sous le minimum légal"
+      ],
+      "source": "III.B et application 1"
+     }
+    ]
+   },
+   {
+    "titre": "Applications corrigées",
+    "blocs": [
+     {
+      "id": "b25",
+      "type": "exemple",
+      "titre": "Application · EARL Agri'bio",
+      "texte": "Statuts de l'EARL Agri'bio (Joan, agriculteur exploitant, apporte une ferme de 400 000 € ; Armand, agriculteur, un cheptel de 50 000 € ; Jean, mécanicien non exploitant, 40 000 € en numéraire libérés de 15 000 € dans le mois de l'immatriculation, le solde sur appel de la gérance ; parts de 10 € ; durée 15 ans). Capital : fixe ou variable, trois types d'apports, libération selon la décision des associés. Décès : pas de dissolution, continuation avec les héritiers sans agrément (art. 13). Cession : libre au conjoint, aux ascendants, descendants, coassociés et à leur conjoint ; aux autres, agrément de tous ; jamais à une personne morale ou à un mineur, ni au-delà de 10 associés, ni en abaissant sous 50 % la part des exploitants (art. 10). Gérant exploitant nommé sans limitation de durée ; révocation sans dissolution ; gérant révoqué ne se retire qu'avec l'accord des autres ou du juge ; achat ou vente d'immeuble soumis à l'autorisation des associés (art. 17 et 18). Décisions en assemblée, consultation écrite ou acte ; représentation par le conjoint, concubin ou un associé ; non-exploitant : une voix par part ; exploitants : voix réparties égalitairement (art. 21).",
+      "source": "application de la partie théorique"
+     },
+     {
+      "id": "b26",
+      "type": "exemple",
+      "titre": "Application 1 · Les Poulettes",
+      "texte": "EARL Les Poulettes (Bernadette et Sophie, sœurs, capital 10 000 €, poules en plein air) : en cas de mésentente, Bernadette (5 000 € de parts) ne peut que faire décider la dissolution par les associés, ou la demander au juge si la mésentente paralyse la société et qu'elle n'en est pas à l'origine.",
+      "source": "application 1"
+     },
+     {
+      "id": "b27",
+      "type": "exemple",
+      "titre": "Application 2 · Le Lait de là-bas",
+      "texte": "GAEC Le Lait de là-bas (Elvire, ferme héritée, un salarié, 60 vaches ; Pascale, ingénieure agronome, ferme des Trois étoiles ; objectif 750 000 l de lait par an et 140 kg de fromage par jour). Q1 : GAEC partiel possible, mais sans le tourisme à la ferme d'Elvire. Q2 : le salarié ne peut pas être membre. Q3 (art. 22 des statuts types) : faillite personnelle (sanction civile et professionnelle interdisant de diriger, gérer, administrer ou contrôler une entreprise) ou liquidation des biens d'un associé = exclusion, sauf dissolution anticipée décidée à l'unanimité des autres ; motif grave (sérieux, suites fâcheuses : ne plus exploiter) et légitime (reconnu en droit : ni discriminatoire, ni malveillant) ; droits de la défense : motifs précis, organe (assemblée à majorité qualifiée, par ex. 2/3 de toutes les voix, l'exclu votant), procédure contradictoire, rachat des parts (associés, tiers agréé ou société ; prix d'accord ou expertise de l'art. 1843-4 C. civ. aux frais de la société) ; information du préfet (agrément, qui peut être retiré) ; publicité : statuts mis à jour, RCS, JAL. Q4 (art. 23) : dissolution de plein droit au terme, sauf prorogation décidée un an avant ; réunion des parts en une main sans dissolution automatique, un an pour agréer un nouvel associé, puis dissolution à la demande de tout intéressé : pas de GAEC unipersonnel. Q5 : le fournisseur impayé agit contre les associés après poursuite vaine du GAEC, dans la limite de 2 fois leur fraction du capital.",
+      "source": "application 2"
+     },
+     {
+      "id": "b28",
+      "type": "exemple",
+      "titre": "Application 3 · Les éleveurs de poules",
+      "texte": "Zoé (25 ans) et Hector (35 ans) exploitent, quatre financiers (Farid, Melissa, Linda, Alex) apportent les fonds pour élever des poules et vendre des œufs. L'élevage pour vendre les œufs est civil : Cass. 11 avril 1995 (n° 93-16064), pas d'achat pour revendre malgré 6,2 t d'aliments achetées par semaine. Arbre de décision : GAEC non (travail en commun de tous, or quatre veulent seulement financer) ; EARL oui, si les exploitants détiennent ensemble plus de 50 % du capital.",
+      "source": "application 3"
+     },
+     {
+      "id": "b29",
+      "type": "piege",
+      "texte": "Deux plafonds à ne pas confondre : coopérative agricole, responsabilité au double des parts souscrites ; GAEC, 2 fois la fraction du capital pour les dettes contractuelles seulement ; EARL, limitée aux apports.",
+      "source": "I, II, III"
+     },
+     {
+      "id": "b30",
+      "type": "piege",
+      "texte": "Capital minimum : 1 500 € pour le GAEC, 7 500 € pour l'EARL ; rémunération : 1 à 6 SMIC en GAEC, 1 à 3 SMIC (4 pour le gérant) en EARL.",
+      "source": "II et III"
+     },
+     {
+      "id": "b31",
+      "type": "piege",
+      "texte": "Gérant de GAEC : forcément associé ; gérant d'EARL : forcément associé exploitant.",
+      "source": "II.B.1 et III.B"
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Coopérative agricole : associés",
+    "valeur": "7 en principe",
+    "source": "I.A"
+   },
+   {
+    "libelle": "Coopérative : capital détenu par les coopérateurs",
+    "valeur": "> 1/2",
+    "source": "I.A"
+   },
+   {
+    "libelle": "Coopérative : services aux tiers",
+    "valeur": "≤ 20 % du CA annuel",
+    "source": "I.A"
+   },
+   {
+    "libelle": "Coopérative : réunion du CA",
+    "valeur": "au moins 1 fois par trimestre",
+    "source": "I.B.1"
+   },
+   {
+    "libelle": "Coopérative : réserve légale",
+    "valeur": "15 % des excédents nets",
+    "source": "I.B.2"
+   },
+   {
+    "libelle": "Coopérative : responsabilité",
+    "valeur": "2 × les parts souscrites",
+    "source": "I.B.2"
+   },
+   {
+    "libelle": "Coopérative : seuils CAC",
+    "valeur": "> 10 salariés ; CA HT > 534 000 € ; bilan > 267 000 €",
+    "source": "I.B.2"
+   },
+   {
+    "libelle": "GAEC : loi",
+    "valeur": "8 août 1962",
+    "source": "II"
+   },
+   {
+    "libelle": "GAEC : associés",
+    "valeur": "2 à 10, majeurs",
+    "source": "II.A.1"
+   },
+   {
+    "libelle": "GAEC : capital minimum",
+    "valeur": "1 500 € (part ≥ 7,50 €)",
+    "source": "II.A.1"
+   },
+   {
+    "libelle": "GAEC : libération du numéraire",
+    "valeur": "≥ 1/4, et au total ≥ 1 500 €",
+    "source": "II.A.1"
+   },
+   {
+    "libelle": "GAEC : rémunération",
+    "valeur": "SMIC à 6 SMIC",
+    "source": "II.B.2"
+   },
+   {
+    "libelle": "GAEC : dettes contractuelles",
+    "valeur": "2 × la fraction du capital",
+    "source": "II.B.2"
+   },
+   {
+    "libelle": "GAEC : réunion des parts en une main",
+    "valeur": "1 an pour agréer un nouvel associé",
+    "source": "application 2"
+   },
+   {
+    "libelle": "GAEC : prorogation",
+    "valeur": "décidée 1 an avant le terme",
+    "source": "application 2"
+   },
+   {
+    "libelle": "EARL : loi",
+    "valeur": "n° 85-697 du 11 juillet 1985",
+    "source": "III"
+   },
+   {
+    "libelle": "EARL : associés",
+    "valeur": "1 à 10",
+    "source": "III.A"
+   },
+   {
+    "libelle": "EARL : exploitants",
+    "valeur": "> 50 % du capital",
+    "source": "III.A"
+   },
+   {
+    "libelle": "EARL : capital",
+    "valeur": "7 500 €",
+    "source": "III.A"
+   },
+   {
+    "libelle": "EARL : dispense de commissaire aux apports",
+    "valeur": "nature ≤ 1/2 du capital et aucun apport > 30 000 €",
+    "source": "III.A"
+   },
+   {
+    "libelle": "EARL : nomination du gérant",
+    "valeur": "> 1/2 des parts",
+    "source": "III.B"
+   },
+   {
+    "libelle": "EARL : rémunération du travail",
+    "valeur": "1 à 3 SMIC (1 à 4 pour le gérant)",
+    "source": "III.B"
+   },
+   {
+    "libelle": "Agri'bio",
+    "valeur": "Joan 400 000 €, Armand 50 000 €, Jean 40 000 € (15 000 € libérés) ; parts de 10 € ; 15 ans",
+    "source": "application"
+   },
+   {
+    "libelle": "Les Poulettes",
+    "valeur": "capital 10 000 €, parts de Bernadette 5 000 €",
+    "source": "application 1"
+   },
+   {
+    "libelle": "Le Lait de là-bas",
+    "valeur": "60 vaches, ~100 bêtes, 750 000 l de lait/an, 140 kg de fromage/jour",
+    "source": "application 2"
+   },
+   {
+    "libelle": "Cass. 11 avril 1995",
+    "valeur": "6,2 t d'aliments par semaine",
+    "source": "application 3"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-19-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Objet de la société coopérative agricole ?",
+   "verso": "Utilisation en commun par des agriculteurs de moyens pour développer leur activité, sur un territoire donné.",
+   "source": "I"
+  },
+  {
+   "id": "so-19-c02",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Nombre d'associés d'une coopérative agricole ?",
+   "verso": "7 en principe ; capital variable.",
+   "source": "I.A"
+  },
+  {
+   "id": "so-19-c03",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Agrément et statuts de la coopérative agricole ?",
+   "verso": "Agrément du HCCA ; statuts homologués par le ministère de l'Agriculture.",
+   "source": "I.A"
+  },
+  {
+   "id": "so-19-c04",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Services d'une coopérative agricole aux tiers ?",
+   "verso": "Dans la limite de 20 % du CA annuel.",
+   "source": "I.A"
+  },
+  {
+   "id": "so-19-c05",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Réserve légale de la coopérative agricole ?",
+   "verso": "15 % des excédents nets de gestion.",
+   "source": "I.B.2"
+  },
+  {
+   "id": "so-19-c06",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Responsabilité des sociétaires de coopérative agricole ?",
+   "verso": "Limitée au double des parts souscrites.",
+   "source": "I.B.2"
+  },
+  {
+   "id": "so-19-c07",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "GAEC ?",
+   "verso": "Société civile agricole de personnes (loi du 8 août 1962) : travail et vente en commun.",
+   "source": "II"
+  },
+  {
+   "id": "so-19-c08",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Associés d'un GAEC ?",
+   "verso": "2 à 10 agriculteurs personnes physiques majeurs.",
+   "source": "II.A.1"
+  },
+  {
+   "id": "so-19-c09",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Capital minimum du GAEC ?",
+   "verso": "1 500 € ; numéraire libéré d'au moins 1/4.",
+   "source": "II.A.1"
+  },
+  {
+   "id": "so-19-c10",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Formalités du GAEC ?",
+   "verso": "Agrément du préfet, JAL, RCS (pas de BODACC).",
+   "source": "II.A.2"
+  },
+  {
+   "id": "so-19-c11",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Rémunération d'un associé de GAEC ?",
+   "verso": "Au moins le SMIC, au plus 6 SMIC.",
+   "source": "II.B.2"
+  },
+  {
+   "id": "so-19-c12",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Dettes contractuelles du GAEC ?",
+   "verso": "Associés tenus à 2 fois leur fraction du capital, après poursuite vaine du GAEC.",
+   "source": "II.B.2"
+  },
+  {
+   "id": "so-19-c13",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Le décès d'un associé dissout-il le GAEC ?",
+   "verso": "Non (ni faillite, sauvegarde, RJ ou LJ d'un membre).",
+   "source": "II.B.2"
+  },
+  {
+   "id": "so-19-c14",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "GAEC partiel : inconvénient ?",
+   "verso": "Pas d'activités par rattachement (ex. : tourisme à la ferme).",
+   "source": "application 2"
+  },
+  {
+   "id": "so-19-c15",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Associés d'une EARL ?",
+   "verso": "1 à 10 personnes physiques ; exploitants > 50 % du capital.",
+   "source": "III.A"
+  },
+  {
+   "id": "so-19-c16",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Capital de l'EARL ?",
+   "verso": "7 500 €.",
+   "source": "III.A"
+  },
+  {
+   "id": "so-19-c17",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Gérant d'EARL ?",
+   "verso": "Forcément un associé exploitant.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-19-c18",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Responsabilité des associés d'EARL ?",
+   "verso": "Limitée aux apports.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-19-c19",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Causes spéciales de dissolution de l'EARL ?",
+   "verso": "Exploitants ≤ 1/2 du capital, gérant non exploitant, capital sous le minimum.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-19-c20",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Élever des poules pour vendre les œufs : civil ou commercial ?",
+   "verso": "Civil (Cass. 11 avril 1995) : pas d'achat pour revendre.",
+   "source": "application 3"
+  },
+  {
+   "id": "so-19-c21",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Seuils CAC de la coopérative agricole ?",
+   "verso": "> 10 salariés, CA HT > 534 000 €, bilan > 267 000 €.",
+   "source": "I.B.2"
+  },
+  {
+   "id": "so-19-c22",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Rémunération du travail en EARL ?",
+   "verso": "1 à 3 SMIC, 1 à 4 pour le gérant.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-19-c23",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Commissaire aux apports en EARL : dispense ?",
+   "verso": "Nature ≤ 1/2 du capital et aucun apport > 30 000 €.",
+   "source": "III.A"
+  },
+  {
+   "id": "so-19-c24",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "GAEC réduit à un associé ?",
+   "verso": "Pas de dissolution automatique : 1 an pour agréer un nouvel associé.",
+   "source": "application 2"
+  }
+ ],
+ "deja_tombe": [],
+ "deja_tombe_statut": "Rien de ce chapitre n'est tombé aux sujets officiels du Projet (2020 à 2026, Nouvelle-Calédonie 2024, sujet zéro 2027 ; 2019 écartée car antérieure à la réforme).",
+ "points_cles": [
+  {
+   "texte": "Coopérative agricole : 7 associés, HCCA, CA trimestriel, réserve 15 %, responsabilité au double des parts."
+  },
+  {
+   "texte": "GAEC : 2 à 10 agriculteurs majeurs travaillant en commun, 1 500 €, agrément du préfet, dettes contractuelles à 2 fois la part."
+  },
+  {
+   "texte": "EARL : 1 à 10 associés, exploitants majoritaires, 7 500 €, gérant exploitant, responsabilité limitée aux apports."
+  },
+  {
+   "texte": "Choix GAEC ou EARL : financeurs non exploitants, donc EARL (application 3)."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "La coopérative agricole",
+   "parties": "I"
+  },
+  {
+   "titre": "Le GAEC et l'application Le Lait de là-bas",
+   "parties": "II, application 2"
+  },
+  {
+   "titre": "L'EARL, Agri'bio, Poulettes, choix de la forme",
+   "parties": "III, applications 1 et 3"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-19-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 19 · Les sociétés agricoles",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Les vergers de la Marne",
+     "points": 12,
+     "contexte": "Clément et Yasmine, arboriculteurs à Coulommiers, veulent réunir leurs vergers. Trois amis, Malik, Rose et Damien, apporteraient seulement des fonds et ne travailleraient pas sur l'exploitation (document 1). Ils hésitent entre un GAEC et une EARL. Clément apporterait un tracteur de 35 000 € et Yasmine un hangar de 20 000 €.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Le GAEC est-il possible ? Quelle forme conseiller ?"
+      },
+      {
+       "num": "1.2",
+       "points": 3,
+       "texte": "La répartition du capital du document 1 permet-elle de créer une EARL ?"
+      },
+      {
+       "num": "1.3",
+       "points": 2,
+       "texte": "Faut-il un commissaire aux apports ?"
+      },
+      {
+       "num": "1.4",
+       "points": 2,
+       "texte": "Qui peut être gérant ? Quelle rémunération du travail ?"
+      },
+      {
+       "num": "1.5",
+       "points": 2,
+       "texte": "Un fournisseur impayé de 30 000 € peut-il poursuivre Malik ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Projet de capital (75 000 €)",
+       "lignes": [
+        [
+         "Clément (exploitant)",
+         "35 000 € en nature"
+        ],
+        [
+         "Yasmine (exploitante)",
+         "20 000 € en nature"
+        ],
+        [
+         "Malik",
+         "10 000 € en numéraire"
+        ],
+        [
+         "Rose",
+         "6 000 € en numéraire"
+        ],
+        [
+         "Damien",
+         "4 000 € en numéraire"
+        ]
+       ],
+       "colonnes": [
+        "Associé",
+        "Apport"
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Le GAEC des Deux Fermes",
+     "points": 8,
+     "contexte": "Le GAEC des Deux Fermes réunit Lucien et Odile, éleveurs, au capital de 8 000 € (4 000 € chacun). Lucien veut céder ses parts à un voisin agriculteur. Odile se demande ce qu'il adviendrait si elle restait seule. Une banque réclame 20 000 € au titre d'un prêt impayé.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 2,
+       "texte": "Lucien peut-il céder librement ses parts ?"
+      },
+      {
+       "num": "2.2",
+       "points": 3,
+       "texte": "Si Odile restait seule, le GAEC serait-il dissous ?"
+      },
+      {
+       "num": "2.3",
+       "points": 3,
+       "texte": "Combien la banque peut-elle réclamer à chaque associé, et à quelle condition ?"
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Faits : deux exploitants et trois financiers qui ne travailleront pas sur l'exploitation.",
+      "Règle : le GAEC suppose que tous les associés, agriculteurs, participent de façon égale aux travaux, à titre exclusif et à temps complet ; l'EARL admet des associés non exploitants, simples apporteurs de capitaux (application 3, éleveurs de poules).",
+      "Application : Malik, Rose et Damien ne veulent que financer.",
+      "Conclusion : le GAEC est impossible ; l'EARL est la forme adaptée."
+     ],
+     "bareme": "1 pt règle GAEC, 1 pt EARL, 1 pt conclusion."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : EARL de 1 à 10 associés personnes physiques ; capital d'au moins 7 500 € ; associés exploitants détenant plus de 50 % du capital.",
+      "Application : 5 associés ; capital 75 000 € ≥ 7 500 € ; exploitants : 35 000 + 20 000 = 55 000 €, soit 55 000 / 75 000 = 73 % > 50 %.",
+      "Conclusion : l'EARL peut être créée."
+     ],
+     "bareme": "1 pt par condition."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : les apports en nature sont évalués par un commissaire aux apports, sauf si leur valeur totale n'excède pas la moitié du capital et qu'aucun ne dépasse 30 000 €.",
+      "Application : total en nature 55 000 € > 37 500 € (moitié du capital) ; le tracteur vaut 35 000 € > 30 000 €.",
+      "Conclusion : un commissaire aux apports est obligatoire."
+     ],
+     "bareme": "1 pt règle, 1 pt application."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : l'EARL est dirigée par un gérant associé exploitant, nommé par les statuts ou en AG à plus de la moitié des parts ; la rémunération du travail va de 1 à 3 SMIC, de 1 à 4 SMIC pour le gérant.",
+      "Conclusion : seuls Clément ou Yasmine peuvent être gérants ; le gérant touchera de 1 à 4 SMIC, l'autre exploitant de 1 à 3."
+     ],
+     "bareme": "1 pt gérant, 1 pt rémunération."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : dans l'EARL, la responsabilité des associés pour les dettes sociales est limitée à leurs apports, sauf garantie personnelle.",
+      "Application : Malik a apporté 10 000 € ; il n'a donné aucune caution.",
+      "Conclusion : le fournisseur ne peut poursuivre que l'EARL ; Malik ne perd que son apport."
+     ],
+     "bareme": "1 pt règle, 1 pt conclusion."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : la cession de parts de GAEC à des tiers exige l'unanimité des associés, sauf statuts contraires ; le cessionnaire doit pouvoir être associé (agriculteur majeur).",
+      "Conclusion : Lucien doit obtenir l'accord d'Odile ; le voisin, agriculteur, peut entrer ; le préfet est informé (agrément) et la publicité faite."
+     ],
+     "bareme": "1 pt unanimité, 1 pt conditions."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : le GAEC compte 2 à 10 associés ; il n'existe pas de GAEC unipersonnel ; d'après les statuts types (art. 23), la réunion des parts en une main n'entraîne pas de plein droit la dissolution : l'associé unique a un an pour agréer un nouvel associé, puis tout intéressé peut demander la dissolution.",
+      "Conclusion : le GAEC ne serait pas dissous immédiatement ; Odile aurait un an pour trouver un nouvel associé (ou transformer en EARL, qui admet un associé unique)."
+     ],
+     "bareme": "2 pts règle, 1 pt conclusion."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : pour les dettes contractuelles, chaque associé de GAEC répond dans la limite de 2 fois la fraction du capital qu'il détient, après poursuite préalable et vaine du groupement.",
+      "Application : chacun détient 4 000 € ; plafond 2 × 4 000 = 8 000 € chacun, soit 16 000 € au total.",
+      "Conclusion : la banque doit d'abord poursuivre le GAEC ; elle peut ensuite réclamer 8 000 € à chacun, et non 20 000 €."
+     ],
+     "bareme": "1 pt règle, 1 pt calcul, 1 pt condition."
+    }
+   },
+   "chapitres": [
+    "so-19"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Corrigé Agri'bio (question 1) : capital minimum de 1 500 € pour l'EARL.",
+   "raison": "C'est le minimum du GAEC ; la théorie donne 7 500 € pour l'EARL. La fiche garde 7 500 €."
+  },
+  {
+   "texte": "Le cours abrège la société coopérative agricole en « SCA ».",
+   "raison": "À ne pas confondre avec la société en commandite par actions (chapitre 16)."
+  },
+  {
+   "texte": "Seuils de CAC de la coopérative agricole : le cours ne dit pas combien de seuils doivent être dépassés.",
+   "raison": "Repris tels quels."
+  },
+  {
+   "texte": "Statuts types du GAEC (art. 22) : « liquidation des biens ».",
+   "raison": "Ancienne procédure, aujourd'hui liquidation judiciaire."
+  },
+  {
+   "texte": "Exclusion du GAEC : la théorie renvoie à la majorité du « pacte d'associés », l'art. 22 exige l'unanimité des autres, le corrigé propose 2/3 des voix.",
+   "raison": "Trois versions reprises, selon la source."
+  },
+  {
+   "texte": "Corrigé Agri'bio (question 3) : décisions selon « les règles de la SARL », alors que la théorie renvoie à la société civile pour le gérant.",
+   "raison": "Repris tel quel."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-19-fiche.pdf",
+  "tombe": "docs/so-19-tombe.pdf",
+  "sujet": "docs/so-19-sujet.pdf",
+  "corrige": "docs/so-19-corrige.pdf"
+ }
+}

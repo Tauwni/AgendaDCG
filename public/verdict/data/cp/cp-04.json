@@ -1,0 +1,1801 @@
+{
+ "id": "cp-04",
+ "matiere": "cp",
+ "num": "4",
+ "titre": "L'affectation du résultat",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 4 - Compta appro (scan) + CAPI, RENOIR, DST dossier 3",
+  "pages": 13
+ },
+ "inventaire": {
+  "definitions": [
+   "bénéfice distribuable",
+   "RAN débiteur et créditeur",
+   "réserve légale",
+   "réserve statutaire",
+   "réserve facultative",
+   "premier dividende (intérêt statutaire)",
+   "superdividende",
+   "actions de préférence",
+   "acompte sur dividendes",
+   "paiement en actions",
+   "soulte"
+  ],
+  "regles": [
+   "AGO 6 mois",
+   "paiement 9 mois",
+   "frais de constitution non amortis",
+   "RL 5 % plafond 10 %",
+   "RL et statutaire non disponibles",
+   "prorata temporis",
+   "non libéré et amorti exclus du premier dividende",
+   "libération anticipée",
+   "superdividende égalitaire",
+   "préférence : libérées, 25 %/50 %, avantages",
+   "option 3 mois",
+   "PE ≥ VN ou actif net/expert",
+   "PE coté 90 % des 20 cours − dividende net",
+   "acompte : bilan certifié, plafond",
+   "perte : 4 destinations",
+   "CAC sans conseil"
+  ],
+  "articles": [],
+  "chiffres": [
+   "6 mois",
+   "9 mois",
+   "5 %",
+   "10 %",
+   "25 %",
+   "50 %",
+   "3 mois",
+   "90 %",
+   "20 séances",
+   "3 années",
+   "7,5 % (LUCIE)"
+  ],
+  "formules": [
+   "bénéfice distribuable",
+   "dotation RL",
+   "premier dividende",
+   "superdividende unitaire",
+   "dividende par action",
+   "actions à émettre",
+   "PE minimum coté",
+   "résultat par action"
+  ],
+  "exemples": [
+   "PE 58 − 2,2",
+   "dividende 20 000 à 150",
+   "perte 50 000",
+   "H2O",
+   "SWOOT",
+   "SURLESABLE",
+   "APA",
+   "BLACK EIGHT",
+   "LUCIE",
+   "CAPI",
+   "RENOIR",
+   "DST ALPHA"
+  ],
+  "pieges": [
+   "plafond RL",
+   "actions amorties",
+   "arrondi et soulte",
+   "acompte imputé à l'AGO",
+   "réserves non disponibles"
+  ]
+ },
+ "ecritures": [
+  {
+   "partie": "I. Bénéfice distribuable et réserves",
+   "titre": "Règle · Qui affecte le bénéfice, et quand",
+   "lignes": [],
+   "justification": "L'AGO affecte le bénéfice ; elle se réunit chaque année au plus tard 6 mois après la clôture. Le bénéfice est soit distribué (dividendes), soit mis en réserves. Le dividende est mis en paiement au plus tard 9 mois après la clôture. L'écriture d'affectation est passée à la date de l'AGO.",
+   "source": "p. 1 (H2O q1)",
+   "tombe": [
+    "cp-sz27-d2-q2"
+   ]
+  },
+  {
+   "partie": "I. Bénéfice distribuable et réserves",
+   "titre": "Règle · Frais de constitution non amortis",
+   "lignes": [],
+   "justification": "Aucun dividende tant que les frais de constitution ne sont pas totalement amortis, sauf réserves libres d'un montant suffisant. Exemple RENOIR : frais 9 600 €, amortis 4 800 € : 4 800 € non amortis < réserves facultatives 350 000 € : pas d'obstacle.",
+   "source": "p. 1 ; RENOIR 2.1",
+   "tombe": [
+    "cp-2021-d2-q2"
+   ]
+  },
+  {
+   "partie": "I. Bénéfice distribuable et réserves",
+   "titre": "Règle · Bénéfice distribuable",
+   "lignes": [],
+   "justification": "Bénéfice distribuable = bénéfice net − report à nouveau débiteur − réserve légale − réserve statutaire + report à nouveau créditeur. L'AGO peut l'augmenter en prélevant sur les réserves disponibles (réserve facultative, prime d'émission). RAN débiteur = pertes antérieures ou reliquat négatif de la répartition précédente ; RAN créditeur = reliquat positif (« le reste ») de la répartition précédente.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2021-d2-q1",
+    "cp-2021-d2-q3",
+    "cp-2025-d3-q2",
+    "cp-sz27-d2-q1"
+   ]
+  },
+  {
+   "partie": "I. Bénéfice distribuable et réserves",
+   "titre": "Règle · Réserve légale",
+   "lignes": [],
+   "justification": "Obligatoire, gage des créanciers. 5 % du (bénéfice net − RAN débiteur), jusqu'à ce qu'elle atteigne 10 % du capital (plus obligatoire au-delà). Dotation = le plus petit de 5 % et de (10 % du capital − réserve légale existante). H2O : 5 % × 995 000 = 49 750 € mais plafond 60 000 − 50 000 = 10 000 € ; RENOIR : 16 000 € mais plafond 12 000 €.",
+   "source": "p. 1 et 5 ; RENOIR 2.3",
+   "tombe": [
+    "cp-2021-d2-q1",
+    "cp-2021-d2-q3",
+    "cp-2025-d3-q2",
+    "cp-sz27-d2-q1"
+   ]
+  },
+  {
+   "partie": "I. Bénéfice distribuable et réserves",
+   "titre": "Règle · Réserve statutaire et réserves facultatives",
+   "lignes": [],
+   "justification": "Réserve statutaire : prévue par les statuts (SURLESABLE : 2 × la réserve légale de l'année ; DST ALPHA : 10 % du bénéfice). Réserves légale et statutaire ne sont pas disponibles : pas affectables aux dividendes. Réserve facultative : décidée par l'AGO, pour consolider l'autofinancement, réduire le ratio d'endettement et la dépendance financière, permettre l'investissement et le développement.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2021-d2-q3",
+    "cp-2025-d3-q2",
+    "cp-sz27-d2-q1"
+   ]
+  },
+  {
+   "partie": "II. Premier dividende et superdividende",
+   "titre": "Règle · Pourquoi distribuer",
+   "lignes": [],
+   "justification": "Dividendes : rémunération attendue par les actionnaires, les fidéliser, attirer des investisseurs, augmenter la valeur boursière. Deux types : premier dividende et superdividende.",
+   "source": "p. 1"
+  },
+  {
+   "partie": "II. Premier dividende et superdividende",
+   "titre": "Règle · Premier dividende (intérêt statutaire)",
+   "lignes": [],
+   "justification": "Taux prévu par les statuts, appliqué à la valeur nominale libérée. Libération en cours d'année : prorata temporis. Capital non libéré et capital amorti : pas de premier dividende. Actions libérées par anticipation : en principe pas de droit, sauf statuts ou décision de l'AG. Distribué avant ou après la réserve facultative, au choix. Sans taux statutaire, rémunération totale décidée par l'AGO.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2021-d2-q3",
+    "cp-2025-d3-q2",
+    "cp-sz27-d2-q1"
+   ]
+  },
+  {
+   "partie": "II. Premier dividende et superdividende",
+   "titre": "Règle · Superdividende (dividende complémentaire)",
+   "lignes": [],
+   "justification": "Attribué à toutes les actions, libérées ou non (et amorties), de manière égalitaire ; après le premier dividende, avant ou après la réserve facultative. Arrondi en général à l'euro inférieur, le reliquat en report à nouveau. Dividende total = premier dividende + superdividende ; dividende par action = dividende total ÷ nombre d'actions.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2021-d2-q3",
+    "cp-2025-d3-q2",
+    "cp-sz27-d2-q1"
+   ]
+  },
+  {
+   "partie": "II. Premier dividende et superdividende",
+   "titre": "Règle · Actions de préférence",
+   "lignes": [],
+   "justification": "Avec ou sans droit de vote ; avantages prévus par les statuts : taux de dividende plus fort, distribution prioritaire, rattrapage des 3 années passées. Elles doivent être totalement libérées. Maximum 25 % du capital (sociétés cotées) et 50 % (non cotées). LUCIE : dividende prioritaire non versé faute de bénéfice reporté sur les exercices suivants, payé en priorité ; au moins le premier dividende et au moins 7,5 % du capital libéré des actions de préférence.",
+   "source": "p. 2 et 12"
+  },
+  {
+   "partie": "II. Premier dividende et superdividende",
+   "titre": "Affectation du bénéfice à l'AGO",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "120",
+     "intitule": "Résultat de l'exercice (bénéfice)",
+     "montant": "bénéfice N"
+    },
+    {
+     "sens": "D",
+     "compte": "110",
+     "intitule": "Report à nouveau (solde créditeur)",
+     "montant": "RAN créditeur antérieur (s'il est distribué)"
+    },
+    {
+     "sens": "D",
+     "compte": "1068",
+     "intitule": "Autres réserves",
+     "montant": "réserves distribuées (si décidé)"
+    },
+    {
+     "sens": "C",
+     "compte": "119",
+     "intitule": "Report à nouveau (solde débiteur)",
+     "montant": "RAN débiteur apuré"
+    },
+    {
+     "sens": "C",
+     "compte": "1061",
+     "intitule": "Réserve légale",
+     "montant": "dotation"
+    },
+    {
+     "sens": "C",
+     "compte": "1063",
+     "intitule": "Réserves statutaires",
+     "montant": "dotation"
+    },
+    {
+     "sens": "C",
+     "compte": "1068",
+     "intitule": "Autres réserves (réserve facultative)",
+     "montant": "dotation"
+    },
+    {
+     "sens": "C",
+     "compte": "457",
+     "intitule": "Associés – dividendes à payer",
+     "montant": "dividende total"
+    },
+    {
+     "sens": "C",
+     "compte": "110",
+     "intitule": "Report à nouveau (solde créditeur)",
+     "montant": "reliquat"
+    }
+   ],
+   "justification": "Écriture datée du jour de l'AGO. Avec plusieurs catégories d'actions, le 457 est éclaté (4571 actions ordinaires, 4572 actions de préférence…). Le résultat est soldé : il vaut 0 après affectation.",
+   "source": "p. 4-8",
+   "tombe": [
+    "cp-2021-d2-q3",
+    "cp-2025-d3-q2",
+    "cp-sz27-d2-q1",
+    "cp-sz27-d2-q2"
+   ]
+  },
+  {
+   "partie": "II. Premier dividende et superdividende",
+   "titre": "Paiement des dividendes en numéraire",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "457",
+     "intitule": "Associés – dividendes à payer",
+     "montant": "dividende"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "dividende"
+    }
+   ],
+   "justification": "Au plus tard 9 mois après la clôture. SURLESABLE 01/06/2021 : 4571 44 250 + 4572 19 600 = 63 850 €.",
+   "source": "p. 8",
+   "tombe": [
+    "cp-2025-d3-q3"
+   ]
+  },
+  {
+   "partie": "III. Paiement du dividende en actions",
+   "titre": "Règle · Conditions du paiement en actions",
+   "lignes": [],
+   "justification": "Possible si les statuts le prévoient ; c'est une option de l'actionnaire, à exercer dans un délai de 3 mois maximum à compter de l'AGO. La société réalise une augmentation de capital. Actions à émettre = dividende à payer en actions ÷ prix d'émission. Arrondi à l'entier inférieur : la société verse une soulte en numéraire ; arrondi supérieur : l'actionnaire verse la soulte.",
+   "source": "p. 2-3"
+  },
+  {
+   "partie": "III. Paiement du dividende en actions",
+   "titre": "Règle · Prix d'émission minimum",
+   "lignes": [],
+   "justification": "Société non cotée : PE ≥ VN, déterminé en fonction de l'actif net ou par un expert désigné en justice. Société cotée : PE ≥ 90 % de la moyenne des cours des 20 séances de bourse précédant le jour de la décision de mise en distribution, diminuée du montant net du dividende. Exemple : cours moyen 58 €, dividende 2,20 € : 58 × 0,9 − 2,2 = 50 €.",
+   "source": "p. 3"
+  },
+  {
+   "partie": "III. Paiement du dividende en actions",
+   "titre": "Paiement du dividende en actions (arrondi inférieur)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "457",
+     "intitule": "Associés – dividendes à payer",
+     "montant": "dividende payé en actions"
+    },
+    {
+     "sens": "C",
+     "compte": "101",
+     "intitule": "Capital",
+     "montant": "actions × VN"
+    },
+    {
+     "sens": "C",
+     "compte": "1041",
+     "intitule": "Primes d'émission",
+     "montant": "actions × (PE − VN)"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "soulte versée par la société"
+    }
+   ],
+   "justification": "Exemple du cours : dividende 20 000 €, PE 150 €, VN 100 € : 20 000 ÷ 150 = 133,33 → 133 actions (19 950 €). 101 13 300 ; 1041 6 650 ; 512 50 (soulte).",
+   "source": "p. 3"
+  },
+  {
+   "partie": "III. Paiement du dividende en actions",
+   "titre": "Paiement en actions avec arrondi supérieur (soulte reçue)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "457",
+     "intitule": "Associés – dividendes à payer",
+     "montant": "dividende total"
+    },
+    {
+     "sens": "C",
+     "compte": "101",
+     "intitule": "Capital",
+     "montant": "actions × VN"
+    },
+    {
+     "sens": "C",
+     "compte": "1041",
+     "intitule": "Primes d'émission",
+     "montant": "actions × (PE − VN)"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "numéraire versé − soulte reçue"
+    }
+   ],
+   "justification": "RENOIR : porteurs de 4 000 actions × 20 € = 80 000 € ; PE 120 € : 666,67 → 700 (centaine supérieure) = 84 000 € ; soulte reçue 4 000 €. 457 200 000 ; 101 70 000 ; 1041 14 000 ; 512 116 000 (120 000 en numéraire − 4 000).",
+   "source": "RENOIR 3.3"
+  },
+  {
+   "partie": "IV. Acompte sur dividendes",
+   "titre": "Règle · Conditions de l'acompte sur dividendes",
+   "lignes": [],
+   "justification": "Distribué avant l'AGO. Deux conditions : un bilan intermédiaire certifié par un commissaire aux comptes (bénéfice réel et suffisant) ; un acompte ≤ bénéfice constaté diminué des pertes antérieures, du RAN débiteur et de la réserve légale. Vérifier aussi que les frais de constitution et d'augmentation sont totalement amortis, sinon pas d'acompte sauf réserves libres suffisantes. Le CAC certifie mais ne conseille pas la politique de dividendes (indépendance).",
+   "source": "p. 3 ; RENOIR 1.1-1.2"
+  },
+  {
+   "partie": "IV. Acompte sur dividendes",
+   "titre": "Versement de l'acompte",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "1209",
+     "intitule": "Résultat affecté aux acomptes (acomptes sur dividendes)",
+     "montant": "acompte"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "acompte"
+    }
+   ],
+   "justification": "Hypothèse SURLESABLE : acompte de 10 000 € aux actionnaires privilégiés le 15/02/2021. Variante BLACK EIGHT (par catégorie) : 1209 au débit, 457x au crédit à la décision, puis 457x / 512 au versement.",
+   "source": "p. 9"
+  },
+  {
+   "partie": "IV. Acompte sur dividendes",
+   "titre": "Affectation avec acompte",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "120",
+     "intitule": "Résultat de l'exercice",
+     "montant": "bénéfice"
+    },
+    {
+     "sens": "C",
+     "compte": "1209",
+     "intitule": "Acomptes sur dividendes",
+     "montant": "acompte déjà versé"
+    },
+    {
+     "sens": "C",
+     "compte": "457",
+     "intitule": "Associés – dividendes à payer",
+     "montant": "dividende total − acompte"
+    },
+    {
+     "sens": "C",
+     "compte": "…",
+     "intitule": "réserves, report à nouveau",
+     "montant": "comme sans acompte"
+    }
+   ],
+   "justification": "Le 1209 est crédité à l'AGO. SURLESABLE : 4572 = 19 600 − 10 000 = 9 600 €.",
+   "source": "p. 9"
+  },
+  {
+   "partie": "V. Affectation d'une perte",
+   "titre": "Affectation d'une perte",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "119",
+     "intitule": "Report à nouveau (solde débiteur)",
+     "montant": "part reportée"
+    },
+    {
+     "sens": "D",
+     "compte": "1068",
+     "intitule": "Réserve facultative",
+     "montant": "part imputée"
+    },
+    {
+     "sens": "D",
+     "compte": "1061",
+     "intitule": "Réserve légale",
+     "montant": "part imputée (si décidé)"
+    },
+    {
+     "sens": "D",
+     "compte": "101",
+     "intitule": "Capital",
+     "montant": "part imputée (réduction)"
+    },
+    {
+     "sens": "C",
+     "compte": "129",
+     "intitule": "Résultat de l'exercice (perte)",
+     "montant": "perte"
+    }
+   ],
+   "justification": "Quatre destinations : RAN débiteur, réserve facultative, réserve légale, capital (diminution). Exemple : perte 2025 50 000 €, 20 000 € sur la réserve facultative, le reste en RAN : 1068 20 000, 119 30 000 / 129 50 000.",
+   "source": "p. 4"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "TOP EXO 1 H2O · Actions amorties et partiellement libérées",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "120",
+     "intitule": "Résultat de l'exercice",
+     "montant": "1 000 000"
+    },
+    {
+     "sens": "C",
+     "compte": "119",
+     "intitule": "Report à nouveau (débiteur)",
+     "montant": "5 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1061",
+     "intitule": "Réserve légale",
+     "montant": "10 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1068",
+     "intitule": "Réserve facultative",
+     "montant": "50 000"
+    },
+    {
+     "sens": "C",
+     "compte": "457",
+     "intitule": "Associés – dividendes à payer",
+     "montant": "930 750"
+    },
+    {
+     "sens": "C",
+     "compte": "110",
+     "intitule": "Report à nouveau (créditeur)",
+     "montant": "4 250"
+    },
+    {
+     "sens": "D",
+     "compte": "457",
+     "intitule": "Associés – dividendes à payer",
+     "montant": "930 750"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "930 750"
+    }
+   ],
+   "justification": "6 000 actions de 100 € : 4 000 libérées (24 000 € à 6 %), 1 000 amorties (pas de premier dividende), 1 000 émises le 1/7/2025 libérées du quart (1 000 × 25 × 6 % × 6/12 = 750 €). Distribuable 985 000 ; premier dividende 24 750 ; réserve facultative 50 000 ; superdividende 910 250 ÷ 6 000 = 151,7 → 151 € (906 000) ; RAN 4 250. Dividende unitaire : libérées 157 €, amorties 151 €, nouvelles 151,75 €. AGO 15/04/2026 (< 6 mois) et paiement 1/08/2026 (< 9 mois) : délais respectés. Passif après : capital 600 000, RL 60 000, réserves 150 000, RAN 4 250.",
+   "source": "p. 4-5"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "Application 3 SURLESABLE · Actions de préférence",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "120",
+     "intitule": "Résultat de l'exercice",
+     "montant": "180 000"
+    },
+    {
+     "sens": "C",
+     "compte": "119",
+     "intitule": "Report à nouveau (débiteur)",
+     "montant": "1 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1061",
+     "intitule": "Réserve légale",
+     "montant": "5 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1063",
+     "intitule": "Réserve statutaire",
+     "montant": "10 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1068",
+     "intitule": "Réserve facultative",
+     "montant": "100 000"
+    },
+    {
+     "sens": "C",
+     "compte": "110",
+     "intitule": "Report à nouveau (créditeur)",
+     "montant": "150"
+    },
+    {
+     "sens": "C",
+     "compte": "4571",
+     "intitule": "Dividendes actions ordinaires",
+     "montant": "44 250"
+    },
+    {
+     "sens": "C",
+     "compte": "4572",
+     "intitule": "Dividendes actions de préférence",
+     "montant": "19 600"
+    }
+   ],
+   "justification": "1 400 actions : 600 ordinaires libérées, 400 ordinaires libérées du quart (1/7/2020), 400 de préférence. RL 5 000 (plafond 14 000 − 9 000) ; statutaire 2 × 5 000 ; distribuable 164 000. Premier dividende : 3 000 + 250 + 3 200 (8 %) = 6 450. Superdividende 57 550 ÷ 1 400 → 41 € = 57 400 ; RAN 150. Dividende global 63 850 € (45,61 €/action). Capitaux propres après : 140 000 ; 14 000 ; 35 000 ; 120 000 ; 150. Paiement en actions (hypothèse) de 7 250 € à 145 € : 50 actions, 101 5 000, 1041 2 250, 512 56 600. Résultat par action : ordinaires 127 214 ÷ 1 000 = 127,21 € ; préférence 52 786 ÷ 400 = 131,97 € ; ensemble 180 000 ÷ 1 400 = 128,57 €.",
+   "source": "p. 7-9"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "Application 2 SWOOT · Libération anticipée (corrigé calculé)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "120",
+     "intitule": "Résultat de l'exercice",
+     "montant": "85 000"
+    },
+    {
+     "sens": "C",
+     "compte": "119",
+     "intitule": "Report à nouveau (débiteur)",
+     "montant": "5 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1061",
+     "intitule": "Réserve légale",
+     "montant": "2 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1068",
+     "intitule": "Réserve facultative",
+     "montant": "10 000"
+    },
+    {
+     "sens": "C",
+     "compte": "110",
+     "intitule": "Report à nouveau (créditeur)",
+     "montant": "2 733,33"
+    },
+    {
+     "sens": "C",
+     "compte": "457",
+     "intitule": "Associés – dividendes à payer",
+     "montant": "65 266,67"
+    }
+   ],
+   "justification": "Pas de corrigé dans le cours. 12 000 actions de 10 €. RL : 5 % × 80 000 = 4 000 mais plafond 12 000 − 10 000 = 2 000. Distribuable 78 000. Premier dividende 5 % : 10 000 × 10 × 5 % = 5 000 ; 1 600 nouvelles × 2,50 × 5 % × 8/12 = 133,33 ; AUCHAN 400 × 10 × 5 % × 8/12 = 133,33 (droit accordé par l'AGO). Superdividende 62 733,33 ÷ 12 000 → 5 € (60 000). NATHALIE (1/6/2026, dividende 4 000 €) : option possible (statuts art. 12, dans les 3 mois de l'AGO). PE 15 € : 266 actions (3 990 €) : 101 2 660, 1041 1 330, 512 10 de soulte.",
+   "source": "p. 6"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "Application 4 APA · Distribution de réserves (corrigé calculé)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "120",
+     "intitule": "Résultat de l'exercice",
+     "montant": "200 000"
+    },
+    {
+     "sens": "D",
+     "compte": "1068",
+     "intitule": "Autres réserves",
+     "montant": "440 000"
+    },
+    {
+     "sens": "C",
+     "compte": "119",
+     "intitule": "Report à nouveau (débiteur)",
+     "montant": "80 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1061",
+     "intitule": "Réserve légale",
+     "montant": "6 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1068",
+     "intitule": "Réserve facultative",
+     "montant": "100 000"
+    },
+    {
+     "sens": "C",
+     "compte": "110",
+     "intitule": "Report à nouveau (créditeur)",
+     "montant": "15 250"
+    },
+    {
+     "sens": "C",
+     "compte": "457",
+     "intitule": "Associés – dividendes à payer",
+     "montant": "438 750"
+    }
+   ],
+   "justification": "Pas de corrigé dans le cours. 50 000 actions de 100 €, dont 10 000 émises le 1/10/N libérées de moitié. RL 5 % × 120 000 = 6 000 (plafond 30 000). Distribuable 120 000 − 6 000 + 440 000 = 554 000. Premier dividende 7 % : 40 000 × 100 × 7 % = 280 000 + 10 000 × 50 × 7 % × 3/12 = 8 750, soit 288 750. Superdividende 165 250 ÷ 50 000 → 3 € (150 000) ; RAN 15 250. Libérées 400 000 ; partielles 38 750. Paiement 1/07/N+1 : 457 / 512 438 750.",
+   "source": "p. 9-10"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "BLACK EIGHT (DCG 2012) · Acompte par catégorie (corrigé calculé)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "1209",
+     "intitule": "Acomptes sur dividendes",
+     "montant": "19 000"
+    },
+    {
+     "sens": "C",
+     "compte": "4571",
+     "intitule": "Dividendes actions de préférence",
+     "montant": "12 000"
+    },
+    {
+     "sens": "C",
+     "compte": "4572",
+     "intitule": "Dividendes ordinaires anciennes",
+     "montant": "5 000"
+    },
+    {
+     "sens": "C",
+     "compte": "4573",
+     "intitule": "Dividendes ordinaires nouvelles",
+     "montant": "2 000"
+    },
+    {
+     "sens": "D",
+     "compte": "120",
+     "intitule": "Résultat de l'exercice",
+     "montant": "120 000"
+    },
+    {
+     "sens": "D",
+     "compte": "110",
+     "intitule": "Report à nouveau (créditeur)",
+     "montant": "2 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1061",
+     "intitule": "Réserve légale",
+     "montant": "5 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1068",
+     "intitule": "Réserve facultative",
+     "montant": "46 000"
+    },
+    {
+     "sens": "C",
+     "compte": "110",
+     "intitule": "Report à nouveau (créditeur)",
+     "montant": "6 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1209",
+     "intitule": "Acomptes sur dividendes",
+     "montant": "19 000"
+    },
+    {
+     "sens": "C",
+     "compte": "4571",
+     "intitule": "Dividendes actions de préférence",
+     "montant": "24 000"
+    },
+    {
+     "sens": "C",
+     "compte": "4572",
+     "intitule": "Dividendes ordinaires anciennes",
+     "montant": "15 000"
+    },
+    {
+     "sens": "C",
+     "compte": "4573",
+     "intitule": "Dividendes ordinaires nouvelles",
+     "montant": "7 000"
+    }
+   ],
+   "justification": "Pas de corrigé dans le cours. 15 000 actions de 40 € : 6 000 de préférence, 5 000 ordinaires anciennes, 4 000 nouvelles libérées du quart le 1/7/2010. Acompte 2/2/2011 : 2 €, 1 €, 0,50 € (versé le 15/2 : 457x / 512). RL 5 000 (plafond 60 000 − 55 000). Distribuable 120 000 − 5 000 + 2 000 = 117 000. Premier dividende : 24 000 (10 %) + 10 000 (5 %) + 4 000 × 10 × 5 % × 6/12 = 1 000. Superdividende 36 000 ÷ 15 000 → 2 € ; RAN 6 000. Dividendes : 6 € ; 4 € ; 2,25 €. Paiement 1/07/2011 : 457x / 512 46 000.",
+   "source": "p. 11-12"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "Application 5 LUCIE · Dividende prioritaire cumulatif (corrigé calculé)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "120",
+     "intitule": "Résultat de l'exercice",
+     "montant": "35 000"
+    },
+    {
+     "sens": "C",
+     "compte": "119",
+     "intitule": "Report à nouveau (débiteur)",
+     "montant": "9 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1061",
+     "intitule": "Réserve légale",
+     "montant": "1 300"
+    },
+    {
+     "sens": "C",
+     "compte": "1068",
+     "intitule": "Réserve facultative",
+     "montant": "5 000"
+    },
+    {
+     "sens": "C",
+     "compte": "110",
+     "intitule": "Report à nouveau (créditeur)",
+     "montant": "700"
+    },
+    {
+     "sens": "C",
+     "compte": "4571",
+     "intitule": "Dividendes actions de préférence",
+     "montant": "8 500"
+    },
+    {
+     "sens": "C",
+     "compte": "4572",
+     "intitule": "Dividendes actions ordinaires",
+     "montant": "10 500"
+    }
+   ],
+   "justification": "Pas de corrigé dans le cours. 1 000 actions de 200 € : 250 de préférence SDV (50 000 €), 750 ordinaires. RL 5 % × 26 000 = 1 300. Distribuable 24 700. Préférence 7,5 % × 50 000 = 3 750 pour N−1 (perte, non versé) + 3 750 pour N ; ordinaires 5 % × 150 000 = 7 500. Réserve facultative 5 000. Superdividende 4 700 ÷ 1 000 → 4 € ; RAN 700. Dividende unitaire : préférence 34 € ; ordinaires 14 €.",
+   "source": "p. 12-13"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "CAPI · Dividende en actions (centaine inférieure)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "120",
+     "intitule": "Résultat de l'exercice",
+     "montant": "50 000"
+    },
+    {
+     "sens": "C",
+     "compte": "119",
+     "intitule": "Report à nouveau (débiteur)",
+     "montant": "5 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1061",
+     "intitule": "Réserve légale",
+     "montant": "2 250"
+    },
+    {
+     "sens": "C",
+     "compte": "1068",
+     "intitule": "Réserve facultative",
+     "montant": "2 750"
+    },
+    {
+     "sens": "C",
+     "compte": "457",
+     "intitule": "Associés – dividendes à payer",
+     "montant": "34 400"
+    },
+    {
+     "sens": "C",
+     "compte": "110",
+     "intitule": "Report à nouveau (créditeur)",
+     "montant": "5 600"
+    },
+    {
+     "sens": "D",
+     "compte": "457",
+     "intitule": "Associés – dividendes à payer",
+     "montant": "13 760"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "13 760"
+    },
+    {
+     "sens": "D",
+     "compte": "457",
+     "intitule": "Associés – dividendes à payer",
+     "montant": "20 640"
+    },
+    {
+     "sens": "C",
+     "compte": "101",
+     "intitule": "Capital",
+     "montant": "18 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1041",
+     "intitule": "Primes d'émission",
+     "montant": "1 800"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque (soulte)",
+     "montant": "840"
+    }
+   ],
+   "justification": "Bénéfice à répartir 50 000 − 5 000 = 45 000 ; réserve légale 5 % = 2 250 (plafond 42 000 − 20 000 non atteint) ; distribuable 42 750. Premier dividende 4 % sur le capital libéré, prorata temporis : anciennes 10 000 × 30 × 4 % = 12 000 ; nouvelles 4 000 × 7,50 × 4 % × 11/12 = 1 100 (quart libéré le 1/2) + 4 000 × 22,50 × 4 % × 1/12 = 300 (solde libéré le 1/12) = 1 400 ; total 13 400. Superdividende 1,50 × 14 000 = 21 000. RAN 42 750 − 13 400 − 2 750 − 21 000 = 5 600. Dividendes 34 400 ; 60 % en actions = 20 640 ÷ 33 = 625,45 → 600 actions (centaine inférieure) = 19 800 (capital 18 000, prime 1 800) ; soulte 840 versée par la société ; numéraire 13 760. Le corrigé du cours oublie le solde libéré le 1/12 (1 100 au lieu de 1 400, d'où 34 100, 5 900, 13 640, 20 460, 660).",
+   "source": "Exercice CAPI"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "DST ALPHA SERVICES · Distribution du RAN créditeur",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "120",
+     "intitule": "Résultat de l'exercice",
+     "montant": "40 000"
+    },
+    {
+     "sens": "D",
+     "compte": "110",
+     "intitule": "Report à nouveau (créditeur)",
+     "montant": "1 500"
+    },
+    {
+     "sens": "C",
+     "compte": "1061",
+     "intitule": "Réserve légale",
+     "montant": "1 500"
+    },
+    {
+     "sens": "C",
+     "compte": "1063",
+     "intitule": "Réserve statutaire",
+     "montant": "4 000"
+    },
+    {
+     "sens": "C",
+     "compte": "457",
+     "intitule": "Associés – dividendes à payer",
+     "montant": "31 625"
+    },
+    {
+     "sens": "C",
+     "compte": "110",
+     "intitule": "Report à nouveau (créditeur)",
+     "montant": "4 375"
+    }
+   ],
+   "justification": "RL 2 000 limitée à 20 000 − 18 500 = 1 500 ; statutaire 10 % × 40 000. Distribuable 36 000. Premier dividende 5 000 + (1 000 × 25 × 5 % × 6/12 = 625) = 5 625 ; superdividende 13 × 2 000 = 26 000. Le RAN de 4 375 € augmentera le bénéfice distribuable de l'année suivante.",
+   "source": "DST dossier 3"
+  }
+ ],
+ "cartes": [
+  {
+   "id": "cp-04-c01",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Délai de réunion de l'AGO d'approbation ?",
+   "verso": "6 mois au plus tard après la clôture.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-sz27-d2-q2"
+   ]
+  },
+  {
+   "id": "cp-04-c02",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Délai de mise en paiement du dividende ?",
+   "verso": "9 mois au plus tard après la clôture.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2025-d3-q3"
+   ]
+  },
+  {
+   "id": "cp-04-c03",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Bénéfice distribuable ?",
+   "verso": "Bénéfice − RAN débiteur − réserve légale − réserve statutaire + RAN créditeur (+ réserves prélevées sur décision).",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2021-d2-q1",
+    "cp-2021-d2-q3",
+    "cp-2025-d3-q2",
+    "cp-sz27-d2-q1"
+   ]
+  },
+  {
+   "id": "cp-04-c04",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Dotation à la réserve légale ?",
+   "verso": "5 % du (bénéfice − RAN débiteur), jusqu'à 10 % du capital.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2021-d2-q1",
+    "cp-2021-d2-q3",
+    "cp-2025-d3-q2",
+    "cp-sz27-d2-q1"
+   ]
+  },
+  {
+   "id": "cp-04-c05",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Plafond de la réserve légale : comment calculer la dotation ?",
+   "verso": "Le plus petit de 5 % et de (10 % du capital − réserve légale existante).",
+   "source": "p. 5",
+   "tombe": [
+    "cp-2021-d2-q1"
+   ]
+  },
+  {
+   "id": "cp-04-c06",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Frais de constitution non amortis : peut-on distribuer ?",
+   "verso": "Non, sauf réserves libres au moins égales.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2021-d2-q2"
+   ]
+  },
+  {
+   "id": "cp-04-c07",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Base du premier dividende ?",
+   "verso": "Taux statutaire × valeur nominale libérée, prorata temporis si libération en cours d'année.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2021-d2-q3",
+    "cp-2025-d3-q2",
+    "cp-sz27-d2-q1"
+   ]
+  },
+  {
+   "id": "cp-04-c08",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Actions amorties et capital non libéré : premier dividende ?",
+   "verso": "Non ; mais superdividende oui.",
+   "source": "p. 2 et 4",
+   "tombe": [
+    "cp-2021-d2-q3",
+    "cp-2025-d3-q2",
+    "cp-sz27-d2-q1"
+   ]
+  },
+  {
+   "id": "cp-04-c09",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qui reçoit le superdividende ?",
+   "verso": "Toutes les actions, libérées ou non, de manière égalitaire.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2021-d2-q3",
+    "cp-2025-d3-q2",
+    "cp-sz27-d2-q1"
+   ]
+  },
+  {
+   "id": "cp-04-c10",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Compte des dividendes à payer ?",
+   "verso": "457 Associés – dividendes à payer (4571, 4572… par catégorie).",
+   "source": "p. 4-8",
+   "tombe": [
+    "cp-2021-d2-q3",
+    "cp-2025-d3-q2",
+    "cp-sz27-d2-q1",
+    "cp-2025-d3-q3"
+   ]
+  },
+  {
+   "id": "cp-04-c11",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Date de l'écriture d'affectation ?",
+   "verso": "Le jour de l'AGO.",
+   "source": "p. 4",
+   "tombe": [
+    "cp-sz27-d2-q2"
+   ]
+  },
+  {
+   "id": "cp-04-c12",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Comptes de la réserve légale, statutaire, facultative ?",
+   "verso": "1061, 1063, 1068.",
+   "source": "p. 8"
+  },
+  {
+   "id": "cp-04-c13",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Reliquat après superdividende arrondi ?",
+   "verso": "Report à nouveau créditeur (110).",
+   "source": "p. 5",
+   "tombe": [
+    "cp-2021-d2-q3",
+    "cp-2025-d3-q2",
+    "cp-sz27-d2-q1"
+   ]
+  },
+  {
+   "id": "cp-04-c14",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Deux conditions de l'acompte sur dividendes ?",
+   "verso": "Bilan intermédiaire certifié par un CAC ; acompte ≤ bénéfice − pertes antérieures − RAN débiteur − réserve légale.",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-04-c15",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Compte de l'acompte sur dividendes ?",
+   "verso": "1209, débité au versement, crédité à l'AGO.",
+   "source": "p. 9"
+  },
+  {
+   "id": "cp-04-c16",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Nombre d'actions à émettre pour un dividende en actions ?",
+   "verso": "Dividende payé en actions ÷ prix d'émission, arrondi.",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-04-c17",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Paiement du dividende en actions : conditions ?",
+   "verso": "Prévu par les statuts ; option exercée dans les 3 mois de l'AGO.",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-04-c18",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Prix d'émission minimum, société cotée ?",
+   "verso": "90 % de la moyenne des 20 derniers cours − dividende net (58 × 0,9 − 2,2 = 50 €).",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-04-c19",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Quatre destinations d'une perte ?",
+   "verso": "RAN débiteur, réserve facultative, réserve légale, capital.",
+   "source": "p. 4"
+  },
+  {
+   "id": "cp-04-c20",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Arrondi inférieur ou supérieur : qui verse la soulte ?",
+   "verso": "Inférieur : la société ; supérieur : l'actionnaire.",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-04-c21",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Plafond des actions de préférence ?",
+   "verso": "25 % du capital (cotées), 50 % (non cotées) ; totalement libérées.",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-04-c22",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Trois avantages possibles des actions de préférence ?",
+   "verso": "Taux plus fort, priorité de distribution, rattrapage des 3 années passées.",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-04-c23",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Libération anticipée : premier dividende ?",
+   "verso": "En principe non, sauf statuts ou décision de l'AG.",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-04-c24",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Prix d'émission minimum, société non cotée ?",
+   "verso": "Au moins la VN ; selon l'actif net ou par un expert désigné en justice.",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-04-c25",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Le CAC peut-il conseiller la politique de dividendes ?",
+   "verso": "Non : il contrôle (certifie, vérifie le bénéfice), il ne gère pas.",
+   "source": "RENOIR 1.2"
+  },
+  {
+   "id": "cp-04-c26",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Pourquoi doter une réserve facultative ?",
+   "verso": "Autofinancement, moindre endettement et dépendance financière, investissement.",
+   "source": "p. 1"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Tableau d'affectation du résultat (réserve légale, premier dividende, superdividende, RAN) et écriture",
+   "question": "Présenter le tableau d'affectation du résultat et l'écriture d'affectation.",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.3",
+   "ref": "cp-2021-d2-q3",
+   "fois": 3
+  },
+  {
+   "regle": "Tableau d'affectation du résultat (réserve légale, dividende statutaire, superdividende, RAN) et écriture",
+   "question": "Tableau d'affectation du résultat 2023 et écriture.",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.2",
+   "ref": "cp-2025-d3-q2",
+   "fois": 3
+  },
+  {
+   "regle": "Tableau d'affectation en justifiant chaque montant",
+   "question": "Tableau d'affectation du résultat 2024.",
+   "annee": 2027,
+   "dossier": 2,
+   "numero": "2.1 (sujet zéro 2027)",
+   "ref": "cp-sz27-d2-q1",
+   "fois": 3
+  },
+  {
+   "regle": "Capitaux propres après affectation",
+   "question": "Présenter les capitaux propres après affectation.",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.4",
+   "ref": "cp-2021-d2-q4",
+   "fois": 3
+  },
+  {
+   "regle": "Capitaux propres après paiement des dividendes",
+   "question": "Capitaux propres après paiement des dividendes.",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.4",
+   "ref": "cp-2025-d3-q4",
+   "fois": 3
+  },
+  {
+   "regle": "Variation des capitaux propres avec l'affectation",
+   "question": "Tableau de variation des capitaux propres.",
+   "annee": 2027,
+   "dossier": 2,
+   "numero": "2.3 (sujet zéro 2027)",
+   "ref": "cp-sz27-d2-q3",
+   "fois": 3
+  },
+  {
+   "regle": "Bénéfice distribuable et réserve légale (5 % jusqu'à 10 % du capital)",
+   "question": "Déterminer le bénéfice distribuable.",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "cp-2021-d2-q1",
+   "fois": 1
+  },
+  {
+   "regle": "Frais d'établissement non amortis : pas de distribution sauf réserves libres suffisantes",
+   "question": "Vérifier que les frais d'établissement ne bloquent pas la distribution.",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.2",
+   "ref": "cp-2021-d2-q2",
+   "fois": 1
+  },
+  {
+   "regle": "Paiement des dividendes (457 / 512)",
+   "question": "Comptabiliser le paiement des dividendes.",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.3",
+   "ref": "cp-2025-d3-q3",
+   "fois": 1
+  },
+  {
+   "regle": "Écriture d'affectation à la date de l'AGO",
+   "question": "Écriture d'affectation et date d'enregistrement.",
+   "annee": 2027,
+   "dossier": 2,
+   "numero": "2.2 (sujet zéro 2027)",
+   "ref": "cp-sz27-d2-q2",
+   "fois": 1
+  }
+ ],
+ "points_cles": [
+  {
+   "texte": "AGO dans les 6 mois, paiement dans les 9 mois de la clôture ; écriture à la date de l'AGO."
+  },
+  {
+   "texte": "Distribuable = bénéfice − RAN débiteur − RL − statutaire + RAN créditeur (+ réserves prélevées)."
+  },
+  {
+   "texte": "RL = 5 % de (bénéfice − RAN débiteur), plafonnée à 10 % du capital − RL existante."
+  },
+  {
+   "texte": "Premier dividende sur le nominal libéré, prorata temporis ; rien pour les actions amorties ni le non libéré ; superdividende égalitaire pour toutes."
+  },
+  {
+   "texte": "Affectation : 120 au débit ; 119, 1061, 1063, 1068, 457, 110 au crédit ; acompte 1209."
+  },
+  {
+   "texte": "Dividende en actions : statuts + option 3 mois ; actions = dividende ÷ PE ; 457 / 101 + 1041 + 512 (soulte)."
+  },
+  {
+   "texte": "Perte : 129 au crédit ; 119, 1068, 1061 ou 101 au débit."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Bénéfice distribuable et réserves",
+   "parties": "Partie I (p. 1)"
+  },
+  {
+   "titre": "Premier dividende, superdividende, actions amorties et partiellement libérées",
+   "parties": "Partie II (p. 2) + H2O (p. 4-5)"
+  },
+  {
+   "titre": "Actions de préférence et acompte",
+   "parties": "SURLESABLE (p. 7-9), LUCIE (p. 12-13)"
+  },
+  {
+   "titre": "Dividende en actions et perte",
+   "parties": "Parties III-V (p. 2-4) + CAPI, RENOIR"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "cp-04-s1",
+   "invente": true,
+   "titre": "Sujet inventé · L'affectation des résultats du groupe Littoral",
+   "duree": 180,
+   "documents": "Liste des comptes du plan comptable général, à l'exclusion de toute autre information. Calculatrice autorisée (session 2027).",
+   "consignes": "Le sujet comporte des dossiers indépendants. Toute information calculée doit être justifiée. Les écritures comptables doivent comporter les numéros et les noms des comptes et un libellé. Si le sujet vous conduit à formuler une hypothèse, mentionnez-la explicitement.",
+   "chapitres": [
+    "cp-04"
+   ],
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Affectation du bénéfice de la SA Brisant",
+     "points": 9,
+     "contexte": "La SA Brisant (non cotée) a un capital de 800 000 € divisé en 8 000 actions de 100 € : 5 000 actions anciennes entièrement libérées, 1 000 actions anciennes amorties en totalité en N−3, et 2 000 actions émises le 1er avril N, libérées du minimum légal, aucune autre fraction n'ayant été appelée. Les statuts prévoient un intérêt statutaire de 5 % et une réserve statutaire égale à 5 % du bénéfice de l'exercice. Au 31/12/N (avant affectation) : capital 800 000 € ; réserve légale 72 000 € ; réserve statutaire 30 000 € ; autres réserves 60 000 € ; report à nouveau débiteur (12 000 €) ; résultat 260 000 €. Frais de constitution : 9 000 € bruts, amortis pour 6 000 €. L'AGO du 20 mai N+1 décide de doter 40 000 € à la réserve facultative après le premier dividende, puis un superdividende arrondi à l'euro inférieur, le reliquat en report à nouveau. Paiement le 30 juin N+1.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 1.5,
+       "texte": "Vérifier que les délais légaux sont respectés et que les frais de constitution ne font pas obstacle à la distribution."
+      },
+      {
+       "num": "1.2",
+       "points": 1,
+       "texte": "Rappeler la règle de dotation à la réserve légale et calculer la dotation."
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Présenter le tableau d'affectation du résultat N en justifiant chaque montant."
+      },
+      {
+       "num": "1.4",
+       "points": 1.5,
+       "texte": "Calculer le dividende unitaire de chaque catégorie d'actions et commenter les écarts."
+      },
+      {
+       "num": "1.5",
+       "points": 1,
+       "texte": "Comptabiliser l'affectation et le paiement des dividendes."
+      },
+      {
+       "num": "1.6",
+       "points": 1,
+       "texte": "Présenter les capitaux propres après affectation et commenter leur évolution."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Actions de préférence et acompte à la SA Calanque",
+     "points": 6,
+     "contexte": "La SA Calanque (non cotée) a un capital de 300 000 € : 3 000 actions de 100 € entièrement libérées, dont 1 000 actions de préférence sans droit de vote. Les statuts prévoient un dividende prioritaire de 8 % pour les actions de préférence, reporté sur les exercices suivants s'il n'a pu être versé, et un premier dividende de 4 % pour les actions ordinaires. L'exercice N−1 s'est soldé par une perte : aucun dividende n'a été versé. Au vu d'un bilan intermédiaire, un acompte de 2 € par action de préférence a été versé le 15/10/N. Au 31/12/N : réserve légale 30 000 € ; report à nouveau débiteur (20 000 €) ; résultat 90 000 €. L'AGO du 15/04/N+1 dote 11 000 € à la réserve facultative et attribue un superdividende arrondi à l'euro inférieur.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 1,
+       "texte": "Indiquer les conditions de versement d'un acompte sur dividendes et le rôle du commissaire aux comptes."
+      },
+      {
+       "num": "2.2",
+       "points": 0.5,
+       "texte": "Comptabiliser le versement de l'acompte."
+      },
+      {
+       "num": "2.3",
+       "points": 2.5,
+       "texte": "Présenter le tableau d'affectation du résultat N et le dividende de chaque catégorie."
+      },
+      {
+       "num": "2.4",
+       "points": 1,
+       "texte": "Comptabiliser l'affectation du résultat."
+      },
+      {
+       "num": "2.5",
+       "points": 1,
+       "texte": "Analyser les avantages des actions de préférence et la limite à leur émission."
+      }
+     ]
+    },
+    {
+     "num": 3,
+     "titre": "Dividende en actions et perte à la SA Rivage",
+     "points": 5,
+     "contexte": "La SA Rivage (non cotée, actions de 50 €) a décidé lors de l'AGO du 10/05/N+1 un dividende global de 120 000 €. Les statuts prévoient l'option du paiement en actions. Les actionnaires représentant 40 % du capital choisissent cette option le 20/06/N+1 ; le prix d'émission est fixé à 62 € ; le nombre d'actions est arrondi à l'unité inférieure. Le paiement et l'augmentation de capital ont lieu le 1/07/N+1. L'exercice N+1 se solde par une perte de 45 000 € ; l'AGO de N+2 décide d'en imputer 15 000 € sur la réserve facultative, le reste étant reporté.",
+     "questions": [
+      {
+       "num": "3.1",
+       "points": 1,
+       "texte": "Vérifier que l'option est valablement exercée et que le prix d'émission est régulier."
+      },
+      {
+       "num": "3.2",
+       "points": 2,
+       "texte": "Calculer le nombre d'actions émises et la soulte, puis comptabiliser le paiement de l'ensemble du dividende."
+      },
+      {
+       "num": "3.3",
+       "points": 0.5,
+       "texte": "Si la société était cotée (moyenne des 20 derniers cours 80 €, dividende net 3 €), quel serait le prix d'émission minimum ?"
+      },
+      {
+       "num": "3.4",
+       "points": 1.5,
+       "texte": "Comptabiliser l'affectation de la perte de N+1 et commenter les autres choix possibles."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : AGO au plus tard 6 mois après la clôture, paiement au plus tard 9 mois après. AGO le 20/05/N+1 (avant le 30/06) et paiement le 30/06/N+1 (avant le 30/09) : délais respectés.",
+      "Règle : pas de dividende si les frais de constitution ne sont pas totalement amortis, sauf réserves libres suffisantes. Frais non amortis : 9 000 − 6 000 = 3 000 € ; réserves libres (autres réserves) 60 000 € > 3 000 € : pas d'obstacle."
+     ],
+     "bareme": "0,75 + 0,75"
+    },
+    "1.2": {
+     "texte": [
+      "Règle : 5 % du (bénéfice − RAN débiteur), jusqu'à ce que la réserve atteigne 10 % du capital.",
+      "5 % × (260 000 − 12 000) = 12 400 € ; plafond 10 % × 800 000 = 80 000 € ; marge 80 000 − 72 000 = 8 000 €. Dotation : 8 000 €."
+     ],
+     "bareme": "0,5 + 0,5"
+    },
+    "1.3": {
+     "calculs": [
+      {
+       "titre": "Tableau d'affectation N",
+       "colonnes": [
+        "Élément",
+        "Montant"
+       ],
+       "lignes": [
+        [
+         "Bénéfice net",
+         "260 000"
+        ],
+        [
+         "− RAN débiteur",
+         "12 000"
+        ],
+        [
+         "= Bénéfice à répartir",
+         "248 000"
+        ],
+        [
+         "− Réserve légale",
+         "8 000"
+        ],
+        [
+         "− Réserve statutaire (5 % × 260 000)",
+         "13 000"
+        ],
+        [
+         "= Bénéfice distribuable",
+         "227 000"
+        ],
+        [
+         "Premier dividende : 5 000 × 100 × 5 %",
+         "25 000"
+        ],
+        [
+         "Premier dividende : amorties",
+         "0"
+        ],
+        [
+         "Premier dividende : 2 000 × 25 × 5 % × 9/12",
+         "1 875"
+        ],
+        [
+         "Réserve facultative",
+         "40 000"
+        ],
+        [
+         "Solde : 160 125 ÷ 8 000 = 20,01 → 20 €",
+         "160 000"
+        ],
+        [
+         "Report à nouveau créditeur",
+         "125"
+        ]
+       ]
+      }
+     ],
+     "texte": [
+      "Les actions amorties n'ont pas droit au premier dividende ; les actions nouvelles n'y ont droit que sur le nominal libéré (25 € = minimum légal du quart), pour 9 mois (1/4 au 31/12). Le superdividende est attribué à toutes les actions, y compris amorties et partiellement libérées."
+     ],
+     "bareme": "0,5 RL et statutaire, 1,5 premier dividende, 1 superdividende et RAN."
+    },
+    "1.4": {
+     "calculs": [
+      {
+       "titre": "Dividendes par catégorie",
+       "colonnes": [
+        "Catégorie",
+        "Premier",
+        "Super",
+        "Unitaire",
+        "Total"
+       ],
+       "lignes": [
+        [
+         "Libérées (5 000)",
+         "5",
+         "20",
+         "25 €",
+         "125 000"
+        ],
+        [
+         "Amorties (1 000)",
+         "0",
+         "20",
+         "20 €",
+         "20 000"
+        ],
+        [
+         "Nouvelles (2 000)",
+         "0,9375",
+         "20",
+         "20,94 €",
+         "41 875"
+        ],
+        [
+         "Total",
+         "",
+         "",
+         "",
+         "186 875"
+        ]
+       ]
+      }
+     ],
+     "texte": [
+      "Les écarts viennent du premier dividende, qui rémunère le capital réellement libéré et non remboursé : les actions amorties ont déjà été remboursées, les nouvelles n'ont libéré qu'un quart depuis 9 mois. Le superdividende, égalitaire, est la part principale."
+     ],
+     "bareme": "1 calcul + 0,5 commentaire."
+    },
+    "1.5": {
+     "texte": [
+      "20/05/N+1 : 120 Résultat de l'exercice 260 000 au débit ; 119 Report à nouveau 12 000, 1061 Réserve légale 8 000, 1063 Réserves statutaires 13 000, 1068 Autres réserves 40 000, 110 Report à nouveau créditeur 125, 457 Associés – dividendes à payer 186 875 au crédit. Justification : l'affectation est décidée par l'AGO, l'écriture est datée de ce jour.",
+      "30/06/N+1 : 457 au débit, 512 Banque au crédit, 186 875 €."
+     ],
+     "bareme": "0,75 + 0,25"
+    },
+    "1.6": {
+     "calculs": [
+      {
+       "titre": "Capitaux propres",
+       "colonnes": [
+        "Poste",
+        "Avant",
+        "Après"
+       ],
+       "lignes": [
+        [
+         "Capital",
+         "800 000",
+         "800 000"
+        ],
+        [
+         "Réserve légale",
+         "72 000",
+         "80 000"
+        ],
+        [
+         "Réserve statutaire",
+         "30 000",
+         "43 000"
+        ],
+        [
+         "Autres réserves",
+         "60 000",
+         "100 000"
+        ],
+        [
+         "Report à nouveau",
+         "(12 000)",
+         "125"
+        ],
+        [
+         "Résultat",
+         "260 000",
+         "0"
+        ],
+        [
+         "Total",
+         "1 210 000",
+         "1 023 125"
+        ]
+       ]
+      }
+     ],
+     "texte": [
+      "Les capitaux propres baissent de 186 875 €, montant des dividendes sortis de la société ; le reste du bénéfice (73 125 €) est mis en réserves, ce qui renforce l'autofinancement. La réserve légale atteint son plafond : plus de dotation obligatoire."
+     ],
+     "bareme": "0,5 + 0,5"
+    },
+    "2.1": {
+     "texte": [
+      "Conditions : bilan intermédiaire certifié par un commissaire aux comptes faisant apparaître un bénéfice réel ; acompte au plus égal au bénéfice constaté diminué des pertes antérieures, du RAN débiteur et de la réserve légale. Le CAC certifie le bilan et vérifie le bénéfice ; il ne conseille pas la politique de dividendes (indépendance)."
+     ],
+     "bareme": "1"
+    },
+    "2.2": {
+     "texte": [
+      "15/10/N : 1209 Acomptes sur dividendes au débit, 512 Banque au crédit, 1 000 × 2 = 2 000 €. Le 1209 sera soldé à l'AGO."
+     ],
+     "bareme": "0,5"
+    },
+    "2.3": {
+     "calculs": [
+      {
+       "titre": "Tableau d'affectation N",
+       "colonnes": [
+        "Élément",
+        "Montant"
+       ],
+       "lignes": [
+        [
+         "Bénéfice net",
+         "90 000"
+        ],
+        [
+         "− RAN débiteur",
+         "20 000"
+        ],
+        [
+         "− Réserve légale (déjà 10 % du capital)",
+         "0"
+        ],
+        [
+         "= Bénéfice distribuable",
+         "70 000"
+        ],
+        [
+         "Préférence : dividende prioritaire N−1 (8 % × 100 000)",
+         "8 000"
+        ],
+        [
+         "Préférence : dividende prioritaire N",
+         "8 000"
+        ],
+        [
+         "Ordinaires : 2 000 × 100 × 4 %",
+         "8 000"
+        ],
+        [
+         "Réserve facultative",
+         "11 000"
+        ],
+        [
+         "Solde : 35 000 ÷ 3 000 = 11,67 → 11 €",
+         "33 000"
+        ],
+        [
+         "Report à nouveau créditeur",
+         "2 000"
+        ]
+       ]
+      },
+      {
+       "titre": "Dividendes",
+       "colonnes": [
+        "Catégorie",
+        "Unitaire",
+        "Total",
+        "Reste à payer"
+       ],
+       "lignes": [
+        [
+         "Préférence (1 000)",
+         "16 + 11 = 27 €",
+         "27 000",
+         "27 000 − 2 000 = 25 000"
+        ],
+        [
+         "Ordinaires (2 000)",
+         "4 + 11 = 15 €",
+         "30 000",
+         "30 000"
+        ]
+       ]
+      }
+     ],
+     "texte": [
+      "Réserve légale : 30 000 € = 10 % de 300 000 € : plus de dotation. Le dividende prioritaire de N−1, non versé faute de bénéfice, est rattrapé en priorité."
+     ],
+     "bareme": "0,5 RL, 1 rattrapage, 1 superdividende et tableau."
+    },
+    "2.4": {
+     "texte": [
+      "15/04/N+1 : 120 90 000 au débit ; 119 20 000, 1068 11 000, 110 2 000, 1209 2 000, 4571 Dividendes actions ordinaires 30 000, 4572 Dividendes actions de préférence 25 000 au crédit. Justification : l'acompte déjà versé est imputé sur le dividende des actions de préférence."
+     ],
+     "bareme": "1"
+    },
+    "2.5": {
+     "texte": [
+      "Avantages : taux plus élevé (8 % contre 4 %), priorité de distribution, rattrapage des années sans dividende ; contrepartie : pas de droit de vote. Elles doivent être totalement libérées et ne peuvent dépasser 50 % du capital dans une société non cotée (25 % si cotée) : ici 100 000 ÷ 300 000 = 33 %, la limite est respectée."
+     ],
+     "bareme": "1"
+    },
+    "3.1": {
+     "texte": [
+      "Option prévue par les statuts, exercée le 20/06/N+1, dans les 3 mois de l'AGO (jusqu'au 10/08/N+1) : valable. Société non cotée : PE ≥ VN, fixé selon l'actif net ou par un expert : 62 € ≥ 50 € : régulier."
+     ],
+     "bareme": "0,5 + 0,5"
+    },
+    "3.2": {
+     "texte": [
+      "Dividende payé en actions : 120 000 × 40 % = 48 000 € ; 48 000 ÷ 62 = 774,19 → 774 actions = 47 988 € ; soulte versée par la société : 12 €.",
+      "Capital : 774 × 50 = 38 700 € ; prime : 774 × 12 = 9 288 €. Numéraire : 72 000 + 12 = 72 012 €.",
+      "1/07/N+1 : 457 120 000 au débit ; 101 Capital 38 700, 1041 Primes d'émission 9 288, 512 Banque 72 012 au crédit."
+     ],
+     "bareme": "1 calcul + 1 écriture."
+    },
+    "3.3": {
+     "texte": [
+      "PE minimum = 90 % × 80 − 3 = 72 − 3 = 69 €."
+     ],
+     "bareme": "0,5"
+    },
+    "3.4": {
+     "texte": [
+      "AGO N+2 : 1068 Autres réserves 15 000 et 119 Report à nouveau (débiteur) 30 000 au débit ; 129 Résultat (perte) 45 000 au crédit.",
+      "Autres choix : tout en RAN débiteur (qui réduira le bénéfice distribuable futur), imputation sur la réserve légale ou sur le capital (réduction). Imputer sur la réserve facultative assainit le bilan sans toucher au gage des créanciers."
+     ],
+     "bareme": "0,75 + 0,75"
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "TOP EXO 1 H2O, corrigé manuscrit p. 5 : dividende par action (186 € et 242 €), écriture du 01/08/2026 (457 / 101 + 1041 + 512) et extrait du passif (capital 500 000, RL 10 000, réserves 50 000) sont faux.",
+   "raison": "Valeurs justes : 157 € (libérées), 151 € (amorties), 151,75 € (nouvelles) ; affectation 120 / 119 5 000, 1061 10 000, 1068 50 000, 457 930 750, 110 4 250 ; paiement 457 / 512 ; passif : capital 600 000, RL 60 000, réserves 150 000, RAN 4 250."
+  },
+  {
+   "texte": "Exemple d'affectation d'une perte (p. 4) daté du 31/12/25.",
+   "raison": "L'affectation est décidée et enregistrée à l'AGO, pas à la clôture."
+  },
+  {
+   "texte": "SURLESABLE p. 7 : total des actions ordinaires partielles écrit 16 690 €.",
+   "raison": "250 + 16 400 = 16 650 €."
+  },
+  {
+   "texte": "SURLESABLE p. 9 : résultat non distribué des actions ordinaires écrit 82 274 € ; et 4572 noté « (14 600 − 10 000) ».",
+   "raison": "116 150 × 1 000 ÷ 1 400 = 82 964 € (le total 127 214 € est juste) ; 19 600 − 10 000 = 9 600 €."
+  },
+  {
+   "texte": "Applications SWOOT, APA, BLACK EIGHT et LUCIE : pas de corrigé dans le cours ; les montants de Verdict sont calculés avec les règles du cours.",
+   "raison": "Hypothèses : prorata 8/12 (SWOOT, y compris AUCHAN), 3/12 (APA), 6/12 (BLACK EIGHT) ; LUCIE : 7,5 % du capital libéré des actions de préférence, rattrapé pour N−1. À faire valider par le prof."
+  },
+  {
+   "texte": "CAPI corrigé : réserve facultative passée au 1068 pour 2 250 € et « 600 × 300 = 19 800 ».",
+   "raison": "1068 = 2 750 € (l'écriture n'est équilibrée qu'ainsi) ; 600 × 33 = 19 800 €."
+  },
+  {
+   "texte": "CAPI : premier dividende des actions nouvelles calculé 4 000 × 7,50 × 4 % × 11/12 = 1 100 €, sans tenir compte du solde libéré le 1er décembre.",
+   "raison": "Corrigé dans Verdict : 1 100 + 300 (solde libéré le 1/12, 1 mois) = 1 400 € ; dividendes 34 400, RAN 5 600, soulte 840."
+  },
+  {
+   "texte": "RENOIR corrigé : « (6 900 − 4 800) = 4 800 » et « 50 000 – 150 000 = 200 000 ».",
+   "raison": "9 600 − 4 800 = 4 800 € ; 50 000 + 150 000 = 200 000 €."
+  },
+  {
+   "texte": "DST ALPHA SERVICES : réserve statutaire au compte 1064 et ligne « Réserve créditeur ».",
+   "raison": "Le cours (SURLESABLE) utilise 1063 Réserves statutaires ; il s'agit du RAN créditeur."
+  },
+  {
+   "texte": "BLACK EIGHT est un sujet DCG 2012 : antérieur à 2019, il n'est pas compté dans « Déjà tombé ».",
+   "raison": "Règle du projet (annales 2019 et suivantes)."
+  },
+  {
+   "texte": "Annale 2025 question 3.3 : le paiement des dividendes y fait intervenir le prélèvement à la source, absent du cours.",
+   "raison": "Notion hors cours, signalée sans être ajoutée."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/cp-04-fiche.pdf",
+  "tombe": "docs/cp-04-tombe.pdf",
+  "sujet": "docs/cp-04-sujet.pdf",
+  "corrige": "docs/cp-04-corrige.pdf"
+ }
+}

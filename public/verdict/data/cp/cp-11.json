@@ -1,0 +1,1276 @@
+{
+ "id": "cp-11",
+ "matiere": "cp",
+ "num": "11",
+ "titre": "L'emprunt obligataire",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 11 - Emprunt obligataire classique (version professeur, 14 p.)",
+  "pages": 14
+ },
+ "inventaire": {
+  "definitions": [
+   "emprunt obligataire",
+   "obligation",
+   "coupon",
+   "VN",
+   "PE",
+   "PR",
+   "prime",
+   "in fine",
+   "frais d'émission"
+  ],
+  "regles": [
+   "conditions SA/SAS",
+   "conditions SARL",
+   "compétence",
+   "seuls in fine au programme",
+   "frais : 2 options",
+   "option générale",
+   "amortissement direct",
+   "sans prorata sauf mention",
+   "ICNE",
+   "rachat : boni/mali",
+   "3 motifs de rachat",
+   "annexe"
+  ],
+  "articles": [],
+  "chiffres": [
+   "5 à 15 ans",
+   "2 bilans / 3 exercices",
+   "5 M€ / 10 M€ / 50"
+  ],
+  "formules": [
+   "coupon = VN × i",
+   "prime = (PR − PE) × N",
+   "ICNE = coupon × mois/12"
+  ],
+  "exemples": [
+   "TARTUF",
+   "ENDETT",
+   "Floriane",
+   "AWAW",
+   "Application 4"
+  ],
+  "pieges": [
+   "pas de compte 2869/1869",
+   "481 vs 6272",
+   "1638 vs 1683"
+  ]
+ },
+ "ecritures": [
+  {
+   "partie": "Définition et conditions",
+   "titre": "Règle · Définition",
+   "lignes": [],
+   "justification": "Emprunt émis par une entreprise, une collectivité publique ou l'État, divisé en parts égales appelées obligations ; chaque obligation est une fraction de la créance globale. L'obligataire devient créancier et prête en échange d'un intérêt régulier (le coupon) et du remboursement du capital à une échéance fixée (terme ou in fine).",
+   "source": "p. 1"
+  },
+  {
+   "partie": "Définition et conditions",
+   "titre": "Règle · Conditions d'émission",
+   "lignes": [],
+   "justification": "SA, SAS : capital entièrement libéré ; deux bilans régulièrement approuvés par les actionnaires (sinon vérification de l'actif et du passif par un CAC avant le lancement). Compétence : le dirigeant ou l'organe de direction (CA, directoire) dans la SA ; selon les statuts dans la SAS. SARL : avoir désigné un CAC (désignation obligatoire même sous les seuils de 5 000 000 € de bilan, 10 000 000 € de CA HT ou 50 salariés) ; comptes des trois derniers exercices approuvés ; obligations nominatives, sans offre au public ; le gérant convoque l'AG des associés et ne peut décider l'émission sans leur vote favorable.",
+   "source": "p. 1 ; TARTUF, ENDETT, Floriane"
+  },
+  {
+   "partie": "II. Caractéristiques",
+   "titre": "Règle · Vocabulaire",
+   "lignes": [],
+   "justification": "Durée : en général 5 à 15 ans. N : nombre d'obligations émises. i : taux d'intérêt ; coupon = valeur nominale × taux. VN : valeur nominale, base de calcul de l'intérêt. PE : prix d'émission payé par le souscripteur, inférieur ou égal à la VN (au pair). PR : prix de remboursement, égal ou supérieur à la VN. Prime de remboursement = PR − PE : pour l'émetteur, un intérêt supplémentaire ; pour le souscripteur, un complément d'intérêts. Remboursement in fine (seul mode au programme DCG) ; amortissements constants et annuités constantes hors programme. Frais d'émission : publicité, commissions des banques qui placent l'emprunt.",
+   "source": "p. 1"
+  },
+  {
+   "partie": "III. Émission, souscription, versement",
+   "titre": "Émission",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "471",
+     "intitule": "Compte d'attente – Obligations à placer",
+     "montant": "PE × N"
+    },
+    {
+     "sens": "D",
+     "compte": "169",
+     "intitule": "Primes de remboursement des obligations",
+     "montant": "(PR − PE) × N"
+    },
+    {
+     "sens": "C",
+     "compte": "163",
+     "intitule": "Autres emprunts obligataires",
+     "montant": "PR × N"
+    }
+   ],
+   "justification": "Date à laquelle la société lance l'emprunt et en fixe les conditions. La dette est inscrite au prix de remboursement ; la prime est à l'actif.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2025-d2-q3",
+    "cp-2025-d2-q4"
+   ]
+  },
+  {
+   "partie": "III. Émission, souscription, versement",
+   "titre": "Fin des souscriptions",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "4671",
+     "intitule": "Obligataires – compte de souscription",
+     "montant": "PE × N"
+    },
+    {
+     "sens": "C",
+     "compte": "471",
+     "intitule": "Obligations à placer",
+     "montant": "PE × N"
+    }
+   ],
+   "justification": "L'emprunt est confié à une banque qui recueille les souscriptions ; l'argent n'est pas encore encaissé.",
+   "source": "p. 2"
+  },
+  {
+   "partie": "III. Émission, souscription, versement",
+   "titre": "Versement des fonds par la banque",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "PE × N"
+    },
+    {
+     "sens": "C",
+     "compte": "4671",
+     "intitule": "Obligataires – compte de souscription",
+     "montant": "PE × N"
+    }
+   ],
+   "justification": "Si émission, souscription et libération ont lieu le même jour (Floriane) : 512 et 169 au débit, 163 au crédit.",
+   "source": "p. 2 ; Floriane",
+   "tombe": [
+    "cp-2025-d2-q3",
+    "cp-2025-d2-q4"
+   ]
+  },
+  {
+   "partie": "IV-V. Frais et prime",
+   "titre": "Frais d'émission",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6272",
+     "intitule": "Commissions et frais sur émission d'emprunts",
+     "montant": "frais HT"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "État – TVA déductible",
+     "montant": "TVA"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "frais TTC"
+    }
+   ],
+   "justification": "Commission bancaire, publicité… Deux choix, aucun de référence : charge immédiate (6272) ou étalement.",
+   "source": "p. 2-3",
+   "tombe": [
+    "cp-2025-d2-q3",
+    "cp-2025-d2-q4",
+    "cp-2020-d2-q1"
+   ]
+  },
+  {
+   "partie": "IV-V. Frais et prime",
+   "titre": "Option étalement : transfert à l'actif au 31/12",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "481",
+     "intitule": "Frais d'émission des emprunts",
+     "montant": "frais HT"
+    },
+    {
+     "sens": "C",
+     "compte": "6272",
+     "intitule": "Commissions et frais sur émission d'emprunts",
+     "montant": "frais HT"
+    }
+   ],
+   "justification": "Option générale, valable pour tous les emprunts (permanence des méthodes). Les applications acceptent aussi de débiter 481 directement (application 4).",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2025-d2-q3",
+    "cp-2025-d2-q4",
+    "cp-2020-d2-q1"
+   ]
+  },
+  {
+   "partie": "IV-V. Frais et prime",
+   "titre": "Amortissement direct des frais",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6862",
+     "intitule": "Dotations aux amortissements des frais d'émission d'emprunts",
+     "montant": "frais ÷ durée"
+    },
+    {
+     "sens": "C",
+     "compte": "481",
+     "intitule": "Frais d'émission des emprunts",
+     "montant": "frais ÷ durée"
+    }
+   ],
+   "justification": "Par fractions égales sur la durée de l'emprunt, sans prorata la 1re année sauf mention « avec prorata » (au prorata de la rémunération courue : hors programme). Pas de compte d'amortissement : amortissement direct, seul le net figure au bilan (poste IV de l'actif).",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2025-d2-q3",
+    "cp-2025-d2-q4",
+    "cp-2020-d2-q1"
+   ]
+  },
+  {
+   "partie": "IV-V. Frais et prime",
+   "titre": "Amortissement direct de la prime",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6861",
+     "intitule": "Dotations aux amortissements des primes de remboursement",
+     "montant": "prime ÷ durée"
+    },
+    {
+     "sens": "C",
+     "compte": "169",
+     "intitule": "Primes de remboursement des obligations",
+     "montant": "prime ÷ durée"
+    }
+   ],
+   "justification": "Linéaire sur la durée de l'emprunt, sans prorata la 1re année sauf mention (au prorata des intérêts : hors programme). Pas de compte d'amortissement : le net figure à l'actif (poste V).",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2025-d2-q3",
+    "cp-2025-d2-q4"
+   ]
+  },
+  {
+   "partie": "VI-VII. Intérêts et échéances",
+   "titre": "Intérêts courus au 31/12 (emprunt lancé en cours d'année)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6611",
+     "intitule": "Charges d'intérêts",
+     "montant": "coupon × mois courus ÷ 12"
+    },
+    {
+     "sens": "C",
+     "compte": "1638",
+     "intitule": "Intérêts courus sur autres emprunts obligataires",
+     "montant": "coupon × mois courus ÷ 12"
+    }
+   ],
+   "justification": "Indépendance des exercices : rattacher à N les intérêts qui le concernent. Augmente les charges financières (baisse du résultat financier) et les dettes financières. Le cours écrit 1638 ; les applications écrivent 1683.",
+   "source": "p. 4",
+   "tombe": [
+    "cp-2025-d2-q3",
+    "cp-2025-d2-q4",
+    "cp-2020-d2-q1"
+   ]
+  },
+  {
+   "partie": "VI-VII. Intérêts et échéances",
+   "titre": "Contrepassation au 1/1 et paiement du coupon",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "1638",
+     "intitule": "Intérêts courus sur autres emprunts obligataires",
+     "montant": "ICNE"
+    },
+    {
+     "sens": "C",
+     "compte": "6611",
+     "intitule": "Charges d'intérêts",
+     "montant": "ICNE"
+    },
+    {
+     "sens": "D",
+     "compte": "6611",
+     "intitule": "Charges d'intérêts",
+     "montant": "coupon"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "coupon"
+    }
+   ],
+   "justification": "In fine : à chaque échéance on ne paie que le coupon. Charge nette de N+1 = coupon − ICNE. (Amortissements ou annuités constantes, hors programme : 6611 et 163 au débit, 512 au crédit.)",
+   "source": "p. 4 ; TARTUF 6)"
+  },
+  {
+   "partie": "VI-VII. Intérêts et échéances",
+   "titre": "Remboursement in fine",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "163",
+     "intitule": "Autres emprunts obligataires",
+     "montant": "PR × N"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "PR × N"
+    }
+   ],
+   "justification": "À la dernière échéance, avec le dernier coupon (TARTUF : annuité 5 = 20 000 + 550 000 = 570 000 €).",
+   "source": "p. 5"
+  },
+  {
+   "partie": "VIII. Rachat",
+   "titre": "Rachat de ses propres obligations",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "505",
+     "intitule": "Obligations et bons émis par la société et rachetés par elle",
+     "montant": "cours × nombre"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "cours × nombre"
+    },
+    {
+     "sens": "D",
+     "compte": "163",
+     "intitule": "Autres emprunts obligataires",
+     "montant": "PR × nombre"
+    },
+    {
+     "sens": "C",
+     "compte": "505",
+     "intitule": "Obligations rachetées",
+     "montant": "cours × nombre"
+    },
+    {
+     "sens": "C",
+     "compte": "7683",
+     "intitule": "Boni provenant du rachat d'obligations émises par elle-même",
+     "montant": "PR − prix de rachat"
+    }
+   ],
+   "justification": "Rachat pour annulation. Boni (7683) si le prix d'achat est inférieur au PR ; sinon mali (6683, au débit). Motifs : baisse du cours de l'obligation ; baisse des taux (rembourser et réemprunter moins cher) ; volonté de rembourser vite pour réduire l'endettement.",
+   "source": "p. 4 ; TARTUF 10)"
+  },
+  {
+   "partie": "IX. Annexe",
+   "titre": "Règle · Informations dans l'annexe",
+   "lignes": [],
+   "justification": "Image fidèle et sincère : informations significatives pour les tiers. L'emprunt obligataire est un fait marquant : état des échéances des dettes ; recours à l'emprunt et ses caractéristiques (nombre d'obligations, durée, coupon, mode de remboursement) ; frais d'émission et choix comptable (charge ou étalement) ; prime de remboursement et son traitement ; garanties données aux prêteurs (engagements hors bilan) ; rachat éventuel et ses raisons.",
+   "source": "p. 5 ; p. 8",
+   "tombe": [
+    "cp-2020-d2-q2"
+   ]
+  },
+  {
+   "partie": "Exemples et applications",
+   "titre": "TARTUF · Émission, souscription, versement, frais",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "471",
+     "intitule": "Obligations à placer",
+     "montant": "525 000"
+    },
+    {
+     "sens": "D",
+     "compte": "169",
+     "intitule": "Primes de remboursement",
+     "montant": "25 000"
+    },
+    {
+     "sens": "C",
+     "compte": "163",
+     "intitule": "Autres emprunts obligataires",
+     "montant": "550 000"
+    },
+    {
+     "sens": "D",
+     "compte": "4671",
+     "intitule": "Obligataires – compte de souscription",
+     "montant": "525 000"
+    },
+    {
+     "sens": "C",
+     "compte": "471",
+     "intitule": "Obligations à placer",
+     "montant": "525 000"
+    },
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "525 000"
+    },
+    {
+     "sens": "C",
+     "compte": "4671",
+     "intitule": "Obligataires – compte de souscription",
+     "montant": "525 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6272",
+     "intitule": "Commissions et frais d'émission",
+     "montant": "20 000"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "État – TVA déductible",
+     "montant": "4 000"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "24 000"
+    }
+   ],
+   "justification": "SA créée il y a 20 ans, capital libéré, bilans approuvés : peut émettre. CA du 01/06/N : 5 000 obligations, VN 100 €, PE 105 €, PR 110 €, 5 ans, 4 %, in fine ; jouissance 01/07/N ; souscription 1/7, versement 5/7, frais 4 € HT par obligation facturés le 10/7. Dette 550 000 ; payé 525 000 ; prime 25 000 ; coupon 4 € soit 20 000 € par an.",
+   "source": "p. 5-6"
+  },
+  {
+   "partie": "Exemples et applications",
+   "titre": "TARTUF · Inventaire N et coupon N+1",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6611",
+     "intitule": "Charges d'intérêts",
+     "montant": "10 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1638",
+     "intitule": "Intérêts courus",
+     "montant": "10 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6861",
+     "intitule": "Dotations primes de remboursement",
+     "montant": "5 000"
+    },
+    {
+     "sens": "C",
+     "compte": "169",
+     "intitule": "Primes de remboursement",
+     "montant": "5 000"
+    },
+    {
+     "sens": "D",
+     "compte": "481",
+     "intitule": "Frais d'émission des emprunts",
+     "montant": "20 000"
+    },
+    {
+     "sens": "C",
+     "compte": "6272",
+     "intitule": "Commissions et frais d'émission",
+     "montant": "20 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6862",
+     "intitule": "Dotations frais d'émission",
+     "montant": "4 000"
+    },
+    {
+     "sens": "C",
+     "compte": "481",
+     "intitule": "Frais d'émission des emprunts",
+     "montant": "4 000"
+    }
+   ],
+   "justification": "ICNE 20 000 × 6/12 = 10 000. Prime 25 000 ÷ 5 = 5 000 (net 20 000). Frais 20 000 ÷ 5 = 4 000 (net 16 000 ; impact sur le résultat 4 000 au lieu de 20 000). N+1 : contrepassation 10 000 ; 1/7 : 6611 / 512 20 000 ; charge N+1 = 10 000. État des échéances au 31/12/N (hors ICNE) : 550 000 € à plus d'1 an et 5 ans au plus. Rachat le 01/03/N+2 à 107 € : 505 / 512 535 000 ; 163 550 000 / 505 535 000 / 7683 15 000 (gain de 3 € par obligation) ; économie d'intérêts : il reste 4 coupons (1/7/N+2 à 1/7/N+5), soit 4 × 20 000 = 80 000 € (le corrigé dit 60 000) ; information en annexe.",
+   "source": "p. 6-8"
+  },
+  {
+   "partie": "Exemples et applications",
+   "titre": "ENDETT · Emprunt au pair émis sous le pair",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "471",
+     "intitule": "Obligations à placer",
+     "montant": "1 960 000"
+    },
+    {
+     "sens": "D",
+     "compte": "169",
+     "intitule": "Primes de remboursement",
+     "montant": "40 000"
+    },
+    {
+     "sens": "C",
+     "compte": "163",
+     "intitule": "Autres emprunts obligataires",
+     "montant": "2 000 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6611",
+     "intitule": "Charges d'intérêts",
+     "montant": "30 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1683",
+     "intitule": "Intérêts courus",
+     "montant": "30 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6862",
+     "intitule": "Dotations frais d'émission",
+     "montant": "1 250"
+    },
+    {
+     "sens": "C",
+     "compte": "481",
+     "intitule": "Frais d'émission des emprunts",
+     "montant": "1 250"
+    },
+    {
+     "sens": "D",
+     "compte": "6861",
+     "intitule": "Dotations primes de remboursement",
+     "montant": "5 000"
+    },
+    {
+     "sens": "C",
+     "compte": "169",
+     "intitule": "Primes de remboursement",
+     "montant": "5 000"
+    }
+   ],
+   "justification": "15/09/N : 10 000 obligations de 200 € (PR au pair), émises à 196 €, 6 % (coupon 12 €, 120 000 €/an), in fine le 01/10/N+7 ; jouissance 01/10/N ; commission 10 000 € HT le 05/10 ; frais et prime étalés sur 8 ans. Souscription 1/10, versement 5/10, frais 6272 10 000 / 44566 2 000 / 512 12 000. 31/12/N : ICNE 120 000 × 3/12 ; transfert 481 / 6272 10 000 ; frais 10 000 ÷ 8 ; prime 40 000 ÷ 8. 1/1/N+1 : contrepassation ; coupon 120 000 (intérêts totaux 960 000). Capital libéré (augmentation de N-10 : solde à libérer dans les 5 ans) et 20 ans d'existence : émission possible.",
+   "source": "p. 9-10"
+  },
+  {
+   "partie": "Exemples et applications",
+   "titre": "SARL Floriane · Émission, souscription et libération le même jour",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "99 000"
+    },
+    {
+     "sens": "D",
+     "compte": "169",
+     "intitule": "Primes de remboursement",
+     "montant": "21 000"
+    },
+    {
+     "sens": "C",
+     "compte": "163",
+     "intitule": "Autres emprunts obligataires",
+     "montant": "120 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6272",
+     "intitule": "Commissions et frais d'émission",
+     "montant": "3 000"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "État – TVA déductible",
+     "montant": "600"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "3 600"
+    }
+   ],
+   "justification": "SARL créée en N-20, capital versé, CAC : 1 000 obligations nominatives émises le 1/4/N à 99 €, VN 100, PR 120, 3 %, 4 ans in fine ; frais 3 000 € HT en charges. Coupons 3 000 €/an ; total 12 000 ; annuités 132 000. Correction du stagiaire au 31/12/N : ICNE 3 000 × 9/12 = 2 250 en 661 / 1683 (et non 512) ; prime 21 000 ÷ 4 = 5 250 en 6861 / 169 (et non 681 / 1869 : pas de compte d'amortissement de la prime).",
+   "source": "p. 11-12"
+  },
+  {
+   "partie": "Exemples et applications",
+   "titre": "AWAW · Correction des frais",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "471",
+     "intitule": "Obligations à placer",
+     "montant": "9 800 000"
+    },
+    {
+     "sens": "D",
+     "compte": "169",
+     "intitule": "Primes de remboursement",
+     "montant": "700 000"
+    },
+    {
+     "sens": "C",
+     "compte": "163",
+     "intitule": "Autres emprunts obligataires",
+     "montant": "10 500 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6272",
+     "intitule": "Commissions et frais d'émission",
+     "montant": "50 000"
+    },
+    {
+     "sens": "C",
+     "compte": "481",
+     "intitule": "Frais d'émission des emprunts",
+     "montant": "50 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6861",
+     "intitule": "Dotations primes de remboursement",
+     "montant": "140 000"
+    },
+    {
+     "sens": "C",
+     "compte": "169",
+     "intitule": "Primes de remboursement",
+     "montant": "140 000"
+    }
+   ],
+   "justification": "1/3/N : 1 000 000 obligations de 10 €, émises à 98 % (9,80 €), remboursées à 105 % (10,50 €) dans 5 ans, 4 % ; souscription au 31/3 (4671 / 471 9 800 000) ; ICNE 400 000 × 9/12 = 300 000 (661 / 1683). Frais de 50 000 € HT portés en 481 alors que la direction a choisi la charge (économie d'IS) : correction 6272 / 481. Prime 700 000 ÷ 5.",
+   "source": "p. 12-13"
+  },
+  {
+   "partie": "Exemples et applications",
+   "titre": "Application 4 · Rachat après une baisse des taux",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "505",
+     "intitule": "Obligations rachetées",
+     "montant": "16 128 000"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "16 128 000"
+    },
+    {
+     "sens": "D",
+     "compte": "163",
+     "intitule": "Autres emprunts obligataires",
+     "montant": "16 080 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6683",
+     "intitule": "Mali provenant du rachat d'obligations",
+     "montant": "48 000"
+    },
+    {
+     "sens": "C",
+     "compte": "505",
+     "intitule": "Obligations rachetées",
+     "montant": "16 128 000"
+    }
+   ],
+   "justification": "10/05/N : 16 000 obligations de 1 000 €, jouissance 1/5, PE 999, PR 1 005, 10 ans, 8 %, frais 120 000 € HT (activés directement). Dette 16 080 000 ; payé 15 984 000 ; prime 96 000 ; coupon 80 € soit 1 280 000 € ; coût sur 10 ans 12 896 000. 31/12/N : ICNE 1 280 000 × 8/12 = 853 333 ; prime 9 600 ; frais 12 000. Rachat le 1/5/N+5 à 1 008 € : mali 48 000, mais nouveau coupon à 2 % (320 000 €) : économie de 960 000 € par an.",
+   "source": "p. 13-14"
+  }
+ ],
+ "cartes": [
+  {
+   "id": "cp-11-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Emprunt obligataire ?",
+   "verso": "Emprunt divisé en obligations égales ; l'obligataire reçoit un coupon et le remboursement.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-11-c02",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Conditions d'émission en SA ?",
+   "verso": "Capital entièrement libéré et deux bilans approuvés (sinon vérification par un CAC).",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-11-c03",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Conditions d'émission en SARL ?",
+   "verso": "CAC désigné, 3 exercices approuvés, obligations nominatives sans offre au public, vote des associés.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-11-c04",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qui décide l'émission dans la SA ?",
+   "verso": "Le dirigeant ou l'organe de direction (CA, directoire) ; dans la SAS, selon les statuts.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-11-c05",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Coupon ?",
+   "verso": "Valeur nominale × taux.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-11-c06",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Prime de remboursement ?",
+   "verso": "(PR − PE) × N.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2025-d2-q3",
+    "cp-2025-d2-q4"
+   ]
+  },
+  {
+   "id": "cp-11-c07",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Seul mode de remboursement au programme ?",
+   "verso": "In fine.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-11-c08",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Écriture d'émission ?",
+   "verso": "471 (PE × N) et 169 (prime) au débit ; 163 (PR × N) au crédit.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2025-d2-q3",
+    "cp-2025-d2-q4"
+   ]
+  },
+  {
+   "id": "cp-11-c09",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Écriture de fin des souscriptions ?",
+   "verso": "4671 / 471.",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-11-c10",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Frais d'émission : 2 options ?",
+   "verso": "Charge (6272) ou étalement (481) ; aucune de référence.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2025-d2-q3",
+    "cp-2025-d2-q4"
+   ]
+  },
+  {
+   "id": "cp-11-c11",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Amortissement des frais étalés ?",
+   "verso": "6862 / 481, fractions égales sur la durée, sans prorata sauf mention.",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2025-d2-q3",
+    "cp-2025-d2-q4"
+   ]
+  },
+  {
+   "id": "cp-11-c12",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Amortissement de la prime ?",
+   "verso": "6861 / 169, linéaire sur la durée, sans prorata sauf mention.",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2025-d2-q3",
+    "cp-2025-d2-q4"
+   ]
+  },
+  {
+   "id": "cp-11-c13",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Compte d'amortissement de la prime ou des frais ?",
+   "verso": "Aucun : amortissement direct, seul le net figure au bilan.",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-11-c14",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Intérêts courus au 31/12 ?",
+   "verso": "6611 / 1638 (indépendance des exercices).",
+   "source": "p. 4",
+   "tombe": [
+    "cp-2025-d2-q3",
+    "cp-2025-d2-q4",
+    "cp-2020-d2-q1"
+   ]
+  },
+  {
+   "id": "cp-11-c15",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Option d'étalement des frais : portée ?",
+   "verso": "Générale : tous les emprunts (permanence des méthodes).",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-11-c16",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Rachat de ses obligations : comptes ?",
+   "verso": "505 au rachat ; annulation 163 / 505 avec boni 7683 ou mali 6683.",
+   "source": "p. 4"
+  },
+  {
+   "id": "cp-11-c17",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "3 motifs de rachat ?",
+   "verso": "Baisse du cours, baisse des taux, désendettement rapide.",
+   "source": "p. 4"
+  },
+  {
+   "id": "cp-11-c18",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Informations de l'annexe ?",
+   "verso": "Échéances des dettes, caractéristiques, frais et prime (traitement), garanties, rachat.",
+   "source": "p. 5",
+   "tombe": [
+    "cp-2020-d2-q2"
+   ]
+  },
+  {
+   "id": "cp-11-c19",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Durée habituelle d'un emprunt obligataire ?",
+   "verso": "5 à 15 ans.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-11-c20",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Où figure la prime au bilan ?",
+   "verso": "À l'actif (poste V « Primes de remboursement des obligations »), pour son net.",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-11-c21",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Seuils cités pour le CAC de la SARL ?",
+   "verso": "5 000 000 € de bilan, 10 000 000 € de CA HT, 50 salariés.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-11-c22",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "PE et PR par rapport à la VN ?",
+   "verso": "PE ≤ VN ; PR ≥ VN.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-11-c23",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Prime pour l'émetteur et pour le souscripteur ?",
+   "verso": "Intérêt supplémentaire payé ; complément d'intérêts reçu.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-11-c24",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Émission, souscription et libération le même jour ?",
+   "verso": "512 et 169 / 163.",
+   "source": "Floriane"
+  },
+  {
+   "id": "cp-11-c25",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Frais en 481 alors que la direction a choisi la charge ?",
+   "verso": "Correction 6272 / 481.",
+   "source": "AWAW"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Émission (512 / 169 / 163), frais activés (481), intérêts courus (6611 / 1638), amortissement de la prime (6861 / 169) et des frais (6862 / 481)",
+   "question": "Écritures 2024 de l'emprunt obligataire de la SAS BREZA (10 000 obligations de 200 € à 98 %, 5 %, 5 ans, frais 15 000 €) et des BSO.",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.4",
+   "ref": "cp-2025-d2-q4",
+   "fois": 1
+  },
+  {
+   "regle": "Frais d'émission : charge ou activation, aucune méthode de référence ; choix selon l'objectif (maximiser le résultat → activer)",
+   "question": "Exposer les traitements des frais d'émission et la méthode retenue.",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.3",
+   "ref": "cp-2025-d2-q3",
+   "fois": 1
+  },
+  {
+   "regle": "Frais d'émission étalés (4816) et intérêts courus d'un emprunt",
+   "question": "Comptabiliser les opérations d'un emprunt (participatif) en 2019 : émission, frais étalés sur 4 ans, intérêts courus.",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "cp-2020-d2-q1",
+   "fois": 1
+  },
+  {
+   "regle": "Annexe : méthode des frais d'émission, état des échéances des dettes",
+   "question": "Rôle de l'annexe et informations à donner sur l'emprunt.",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.2",
+   "ref": "cp-2020-d2-q2",
+   "fois": 1
+  },
+  {
+   "regle": "Bilan : emprunt + intérêts courus au passif, frais à étaler (net) à l'actif",
+   "question": "Extrait de bilan au 31/12/2019 (emprunt 25 594 €, frais 600 €).",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.3",
+   "ref": "cp-2020-d2-q3",
+   "fois": 1
+  },
+  {
+   "regle": "BSO : hors cours (souscription, produit constaté d'avance, étalement)",
+   "question": "Règles et écritures des bons de souscription d'obligations ; écritures chez un souscripteur.",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.1, 2.2, 2.5",
+   "ref": "cp-2025-d2-q1",
+   "fois": 1
+  }
+ ],
+ "points_cles": [
+  {
+   "texte": "SA : capital libéré + 2 bilans approuvés ; SARL : CAC + 3 exercices + nominatives sans offre au public + vote des associés."
+  },
+  {
+   "texte": "Émission : 471 (PE × N) + 169 (prime) / 163 (PR × N) ; souscription 4671 / 471 ; versement 512 / 4671."
+  },
+  {
+   "texte": "Frais : 6272 (charge) ou étalement 481 / 6272 puis 6862 / 481 ; option générale pour tous les emprunts."
+  },
+  {
+   "texte": "Prime : 6861 / 169 chaque année ; amortissement direct, net à l'actif."
+  },
+  {
+   "texte": "ICNE au 31/12 : 6611 / 1638 ; contrepassation au 1/1 ; coupon 6611 / 512."
+  },
+  {
+   "texte": "Rachat : 505 / 512 puis 163 / 505 avec boni 7683 ou mali 6683."
+  },
+  {
+   "texte": "Annexe : échéances, caractéristiques, frais, prime, garanties, rachat."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Conditions, vocabulaire, émission",
+   "parties": "p. 1-2"
+  },
+  {
+   "titre": "Frais, prime, intérêts, rachat, annexe",
+   "parties": "p. 2-5"
+  },
+  {
+   "titre": "TARTUF",
+   "parties": "p. 5-8"
+  },
+  {
+   "titre": "ENDETT, Floriane, AWAW, application 4",
+   "parties": "p. 9-14"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "cp-11-s1",
+   "invente": true,
+   "titre": "Sujet inventé · L'emprunt obligataire de la SA Orbis",
+   "duree": 180,
+   "documents": "Liste des comptes du plan comptable général, à l'exclusion de toute autre information. Calculatrice autorisée (session 2027).",
+   "consignes": "Le sujet comporte des dossiers indépendants. Toute information calculée doit être justifiée. Les écritures comptables doivent comporter les numéros et les noms des comptes et un libellé. Si le sujet vous conduit à formuler une hypothèse, mentionnez-la explicitement.",
+   "chapitres": [
+    "cp-11"
+   ],
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Le cadre",
+     "points": 4,
+     "contexte": "Le directeur financier d'Orbis hésite entre un emprunt obligataire et une émission par sa filiale, une SARL de 8 ans sans commissaire aux comptes.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 1.5,
+       "texte": "Présenter les conditions d'émission d'un emprunt obligataire dans une SA et dans une SARL ; la filiale peut-elle émettre ?"
+      },
+      {
+       "num": "1.2",
+       "points": 1,
+       "texte": "Définir la prime de remboursement et expliquer ce qu'elle représente pour l'émetteur et pour le souscripteur."
+      },
+      {
+       "num": "1.3",
+       "points": 1.5,
+       "texte": "Présenter les traitements possibles des frais d'émission et leur portée."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "L'emprunt de N",
+     "points": 10,
+     "contexte": "La SA Orbis (clôture au 31/12, capital entièrement libéré, 12 ans d'existence) émet le 01/04/N un emprunt obligataire : 20 000 obligations de valeur nominale 50 €, émises à 49 €, remboursables in fine à 52 € le 01/05/N+6 ; taux 5 % ; coupon payé chaque 1er mai à partir du 01/05/N+1 ; date de jouissance et fin des souscriptions le 01/05/N ; la banque vire les fonds le 05/05/N et facture le 10/05/N une commission de 30 000 € HT (TVA 20 %). La société étale les frais et amortit la prime par fractions égales sur 6 ans, sans prorata.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 1.5,
+       "texte": "Calculer le montant de la dette, le prix payé par les souscripteurs, la prime et le coupon annuel ; présenter le tableau de remboursement."
+      },
+      {
+       "num": "2.2",
+       "points": 2.5,
+       "texte": "Comptabiliser l'émission, la souscription, le versement et les frais."
+      },
+      {
+       "num": "2.3",
+       "points": 3,
+       "texte": "Comptabiliser les écritures d'inventaire au 31/12/N en justifiant chacune."
+      },
+      {
+       "num": "2.4",
+       "points": 1.5,
+       "texte": "Comptabiliser les écritures de N+1 relatives aux intérêts et calculer la charge d'intérêts de N+1."
+      },
+      {
+       "num": "2.5",
+       "points": 1.5,
+       "texte": "Présenter les postes du bilan au 31/12/N liés à l'emprunt et l'état des échéances."
+      }
+     ]
+    },
+    {
+     "num": 3,
+     "titre": "Le rachat",
+     "points": 4,
+     "contexte": "Le 01/05/N+3, après le paiement du coupon, l'obligation Orbis cote 50,50 €. La SA rachète la totalité de ses obligations pour les annuler.",
+     "questions": [
+      {
+       "num": "3.1",
+       "points": 2,
+       "texte": "Comptabiliser le rachat et l'annulation des obligations."
+      },
+      {
+       "num": "3.2",
+       "points": 1,
+       "texte": "Expliquer les raisons possibles et l'impact de ce rachat."
+      },
+      {
+       "num": "3.3",
+       "points": 1,
+       "texte": "Ce rachat doit-il figurer dans l'annexe ? Quelles autres informations sur l'emprunt y figurent ?"
+      }
+     ]
+    },
+    {
+     "num": 4,
+     "titre": "Analyse",
+     "points": 2,
+     "contexte": "La direction veut présenter le meilleur résultat N possible.",
+     "questions": [
+      {
+       "num": "4.1",
+       "points": 2,
+       "texte": "Comparer l'impact sur le résultat de N des deux traitements des frais d'émission et conclure."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "SA : capital entièrement libéré et deux bilans régulièrement approuvés (sinon vérification de l'actif et du passif par un CAC) ; décision du CA ou du directoire.",
+      "SARL : CAC désigné (même sous les seuils), comptes des trois derniers exercices approuvés, obligations nominatives sans offre au public, vote favorable des associés.",
+      "La filiale n'a pas de CAC : elle ne peut pas émettre tant qu'elle n'en a pas désigné un."
+     ],
+     "bareme": "0,5 × 3"
+    },
+    "1.2": {
+     "texte": [
+      "Prime = (PR − PE) × N. Pour l'émetteur, intérêt supplémentaire payé au souscripteur ; pour le souscripteur, complément d'intérêts. Elle est inscrite à l'actif (169) et amortie sur la durée de l'emprunt."
+     ],
+     "bareme": "1"
+    },
+    "1.3": {
+     "texte": [
+      "Deux choix, aucun de référence : charge immédiate en 6272 (impact immédiat sur le résultat) ou étalement : transfert en 481 au 31/12, puis amortissement direct (6862 / 481) par fractions égales sur la durée.",
+      "L'option d'étalement est générale : elle vaut pour tous les emprunts (permanence des méthodes)."
+     ],
+     "bareme": "1 + 0,5"
+    },
+    "2.1": {
+     "texte": [
+      "Dette = 20 000 × 52 = 1 040 000 €. Prix payé = 20 000 × 49 = 980 000 €. Prime = 60 000 €. Coupon = 50 × 5 % = 2,50 €, soit 50 000 € par an.",
+      "Tableau in fine : du 01/05/N+1 au 01/05/N+5, 20 000 obligations vivantes, intérêts 50 000, amortissement 0, annuité 50 000 ; au 01/05/N+6 : intérêts 50 000, 20 000 obligations remboursées 1 040 000, annuité 1 090 000."
+     ],
+     "bareme": "0,75 + 0,75"
+    },
+    "2.2": {
+     "texte": [
+      "01/04/N : 471 980 000 et 169 60 000 au débit ; 163 1 040 000 au crédit (émission).",
+      "01/05/N : 4671 / 471, 980 000 (fin des souscriptions).",
+      "05/05/N : 512 / 4671, 980 000 (versement).",
+      "10/05/N : 6272 30 000 et 44566 6 000 / 512 36 000 (frais)."
+     ],
+     "bareme": "0,75 + 0,5 + 0,5 + 0,75"
+    },
+    "2.3": {
+     "texte": [
+      "Intérêts courus du 01/05 au 31/12/N : 50 000 × 8/12 = 33 333 € : 6611 / 1638 (indépendance des exercices).",
+      "Prime : 60 000 ÷ 6 = 10 000 € : 6861 / 169.",
+      "Frais : transfert 481 / 6272 30 000 € (option d'étalement), puis 30 000 ÷ 6 = 5 000 € : 6862 / 481."
+     ],
+     "bareme": "1 + 1 + 1"
+    },
+    "2.4": {
+     "texte": [
+      "01/01/N+1 : contrepassation 1638 / 6611, 33 333 €.",
+      "01/05/N+1 : 6611 / 512, 50 000 €.",
+      "Charge N+1 sur ce coupon = 50 000 − 33 333 = 16 667 € (janvier à avril) ; au 31/12/N+1, nouveaux ICNE de 33 333 € : charge totale N+1 = 50 000 €."
+     ],
+     "bareme": "0,5 + 0,5 + 0,5"
+    },
+    "2.5": {
+     "texte": [
+      "Actif : frais d'émission des emprunts 25 000 € net ; primes de remboursement 50 000 € net.",
+      "Passif : autres emprunts obligataires 1 040 000 € + intérêts courus 33 333 € = 1 073 333 €.",
+      "État des échéances (hors ICNE) : remboursement le 01/05/N+6, plus de 5 ans après la clôture : 1 040 000 € à plus de 5 ans."
+     ],
+     "bareme": "0,5 × 3"
+    },
+    "3.1": {
+     "texte": [
+      "Rachat : 505 / 512, 20 000 × 50,50 = 1 010 000 €.",
+      "Annulation : 163 1 040 000 au débit ; 505 1 010 000 et 7683 30 000 au crédit (boni : prix de rachat inférieur au PR)."
+     ],
+     "bareme": "1 + 1"
+    },
+    "3.2": {
+     "texte": [
+      "Le cours a baissé (ou les taux) : Orbis éteint une dette de 1 040 000 € en payant 1 010 000 €, soit un gain de 30 000 €, et ne paiera plus les coupons des 3 années restantes (3 × 50 000 = 150 000 €). Elle se désendette."
+     ],
+     "bareme": "1"
+    },
+    "3.3": {
+     "texte": [
+      "Oui : le rachat est un fait marquant qui modifie la structure financière ; on indique le rachat et ses raisons. L'annexe donne aussi : état des échéances, caractéristiques de l'emprunt, traitement des frais et de la prime, garanties données."
+     ],
+     "bareme": "0,5 + 0,5"
+    },
+    "4.1": {
+     "texte": [
+      "En charge : 30 000 € pèsent sur N. Avec l'étalement : 5 000 € seulement en N, 25 000 € restant à l'actif. L'étalement maximise le résultat de N et respecte mieux le rattachement du coût à la durée d'utilisation des fonds ; la charge immédiate réduit l'impôt de N. Le choix vaut ensuite pour tous les emprunts (permanence)."
+     ],
+     "bareme": "1 + 1"
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "Compte des intérêts courus : 1638 dans le cours (p. 4) et TARTUF, 1683 dans ENDETT, Floriane, AWAW et l'application 4.",
+   "raison": "Le corrigé officiel 2025 utilise 1638 (accepte 16883). « 1683 » semble une inversion de chiffres."
+  },
+  {
+   "texte": "TARTUF 5) : « Autres emprunts obligataires : 535 000 € dont 10 000 € d'intérêts courus ».",
+   "raison": "Le 163 est de 550 000 € : avec les ICNE, 560 000 €."
+  },
+  {
+   "texte": "TARTUF 6) : « le poste AEO au 1/7/n+1 redevient à 525 000 € ».",
+   "raison": "Le poste redevient 550 000 € (prix de remboursement)."
+  },
+  {
+   "texte": "TARTUF 8) : ligne Total de l'état des échéances avec 550 000 € « à plus de 5 ans ».",
+   "raison": "La colonne « plus de 5 ans » vaut 0 ; seul 550 000 € de 1 à 5 ans."
+  },
+  {
+   "texte": "TARTUF 10) : « elle économise les 60 000 € d'intérêts des 3 dernières années ».",
+   "raison": "Rachat le 01/03/N+2 : il reste les coupons du 1/7/N+2 au 1/7/N+5, soit 4 × 20 000 = 80 000 €. Corrigé dans Verdict."
+  },
+  {
+   "texte": "TARTUF 7) : libellés « Frais émission des emplois » et « Activation de la PR » sous l'écriture 481 / 6272.",
+   "raison": "Coquilles : il s'agit des frais d'émission des emprunts."
+  },
+  {
+   "texte": "ENDETT : tableau de remboursement (capital « 10 000 », annuités « 2 000 000 » chaque année) ; coupon daté du 1/7/N+1 ; transfert des frais au crédit du 6271.",
+   "raison": "Capital 2 000 000, annuités 120 000 puis 2 120 000 ; échéance le 1/10/N+1 ; compte 6272."
+  },
+  {
+   "texte": "ENDETT : remboursement le 01/10/N+7 alors que l'emprunt est dit « en 8 ans » (8 lignes de N à N+7, frais et prime ÷ 8).",
+   "raison": "Du 01/10/N au 01/10/N+7 il y a 7 ans : durée à faire confirmer."
+  },
+  {
+   "texte": "AWAW : écriture de souscription datée du 01/04/N, ICNE sur 9 mois sans date de jouissance donnée.",
+   "raison": "Hypothèse implicite d'une jouissance au 01/04/N."
+  },
+  {
+   "texte": "Annale 2025 (BREZA) : bons de souscription d'obligations (BSO), produit constaté d'avance 487 / 768, et obligations chez le souscripteur (506, 5082, 65088).",
+   "raison": "Notions absentes du cours : à connaître pour l'examen."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/cp-11-fiche.pdf",
+  "tombe": "docs/cp-11-tombe.pdf",
+  "sujet": "docs/cp-11-sujet.pdf",
+  "corrige": "docs/cp-11-corrige.pdf"
+ }
+}

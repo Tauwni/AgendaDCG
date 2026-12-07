@@ -1,0 +1,1706 @@
+{
+ "id": "cp-01",
+ "matiere": "cp",
+ "num": "1",
+ "titre": "La constitution des sociétés",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "CHAP_1_CA.pdf (cours de M. Bordjah 2026/2027) + 6 captures du corrigé des applications",
+  "pages": 15
+ },
+ "inventaire": {
+  "definitions": [
+   "apport en numéraire",
+   "apport en nature (créances, VMP, fonds de commerce, brevet)",
+   "apport en industrie",
+   "capital social",
+   "CAA",
+   "versement anticipé",
+   "retardataire",
+   "défaillant",
+   "frais de constitution"
+  ],
+  "regles": [
+   "CAA obligatoire SA/SAS ; SARL dispense 30 000 € et 50 %",
+   "désignation CAA unanimité ou président du tribunal de commerce",
+   "industrie interdite en SA, titres inaliénables en SARL/SAS",
+   "libération 50 % SA/SAS, 20 % SARL, solde 5 ans après RCS",
+   "nature libérée à la constitution",
+   "libération totale possible par volonté des associés",
+   "mise en demeure, vente des actions",
+   "frais : charges (référence) ou 2011 amorti 5 ans max sans prorata",
+   "pas de dividendes si frais non amortis sauf réserves libres",
+   "créance apportée au nominal ou en dessous, 471",
+   "apport de dettes"
+  ],
+  "articles": [],
+  "chiffres": [
+   "30 000 €",
+   "50 % du capital",
+   "50 %",
+   "20 %",
+   "5 ans",
+   "5 ans max amortissement"
+  ],
+  "formules": [
+   "minimum appelé = nature + 50 % numéraire",
+   "reversement défaillant = prix − part due − frais",
+   "intérêts = part due × taux × durée/12",
+   "capital = bien − dette + autres apports"
+  ],
+  "exemples": [
+   "SARL machine 35 000 four 5 000 argent 60 000",
+   "JALIBER",
+   "LIBERTAR",
+   "MARC 800 000/20 000",
+   "MARCEL 600 000/40 000/29 800/19 480/−520",
+   "créance 230 000/200 000",
+   "Paul 5 M/1 M/6 M",
+   "frais 4 000 (1 500 + 2 500)",
+   "application démonstrative SAS 4 amis",
+   "TOP EXO 1 BARBAT",
+   "TOP EXO 2 HALLBORD",
+   "TOP EXO 3 CREA",
+   "Exercice 4 SARL DCG"
+  ],
+  "pieges": [
+   "créance + CAA : vérification",
+   "45621 SA/SAS vs 45625 SARL",
+   "TVA seulement sur honoraires",
+   "bien lire l'énoncé : libération totale possible"
+  ]
+ },
+ "ecritures": [
+  {
+   "partie": "A. Les apports",
+   "titre": "Règle · Pourquoi des apports",
+   "lignes": [],
+   "justification": "Les sociétés ont la personnalité juridique et détiennent donc leur propre patrimoine : à la création, les associés ou actionnaires réalisent des apports. Capital social = apports en numéraire + apports en nature. Les apports en industrie ne sont pas intégrés dans le capital figurant au bilan (trop difficiles à évaluer).",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2024-d1-q1",
+    "cp-nc24-d2-q1",
+    "cp-nc24-d2-q2"
+   ]
+  },
+  {
+   "partie": "A. Les apports",
+   "titre": "Règle · Apport en numéraire",
+   "lignes": [],
+   "justification": "Des liquidités (de l'argent). Autorisé dans la SA, la SARL (EURL) et la SAS (SASU).",
+   "source": "p. 1"
+  },
+  {
+   "partie": "A. Les apports",
+   "titre": "Règle · Apport en nature et commissaire aux apports (CAA)",
+   "lignes": [],
+   "justification": "Des biens matériels ; sont aussi assimilés à des apports en nature : les créances, les VMP (actions), le fonds de commerce, le brevet. SA : un CAA est obligatoire pour évaluer les apports ; il réalise un rapport d'évaluation annexé aux statuts ; il est désigné à l'unanimité des actionnaires ou par le président du tribunal de commerce. SARL : CAA obligatoire, mais dispense possible si deux conditions cumulatives sont remplies : la valeur d'un bien ne dépasse pas 30 000 € ET la valeur totale des biens ne dépasse pas 50 % du capital social ; désignation et rapport comme en SA. Exemple du cours (SARL) : machine 35 000 €, four 5 000 €, 60 000 € en argent : le CAA est obligatoire car un bien dépasse 30 000 €. Piège : en cas d'apport de créance client avec CAA obligatoire, le CAA vérifie que la créance existe réellement et que le client n'est pas en difficulté (il peut réduire sa valeur).",
+   "source": "p. 1",
+   "tombe": [
+    "cp-nc24-d2-q1"
+   ]
+  },
+  {
+   "partie": "A. Les apports",
+   "titre": "Règle · Apport en industrie",
+   "lignes": [],
+   "justification": "Le savoir-faire (compétence technique). Non autorisé en SA (« ce qui compte, c'est l'argent »). Autorisé en SARL et SAS : l'apporteur a droit à des parts, au partage des bénéfices, aux votes en AG ; mais les titres attribués sont inaliénables (ils ne peuvent être cédés). Jamais dans le capital du bilan.",
+   "source": "p. 1"
+  },
+  {
+   "partie": "B. La libération",
+   "titre": "Règle · Libération des apports",
+   "lignes": [],
+   "justification": "Numéraire : SA et SAS, minimum 50 % libéré à la constitution ; SARL, minimum 20 %. Le reste dans un délai maximum de 5 ans après l'immatriculation au RCS (en une ou plusieurs fois), par appels réguliers (par exemple chaque année). Nature : à libérer dès la constitution. Par la volonté des associés, la totalité du capital peut être libérée dès la constitution : bien lire l'énoncé.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-nc24-d2-q3",
+    "cp-sz-d2-q6"
+   ]
+  },
+  {
+   "partie": "B. La libération",
+   "titre": "Promesse d'apport (signature des statuts, souscription)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "45611",
+     "intitule": "Associés – apports en nature",
+     "montant": "valeur des biens"
+    },
+    {
+     "sens": "D",
+     "compte": "45615",
+     "intitule": "Associés – apports en numéraire",
+     "montant": "montant promis"
+    },
+    {
+     "sens": "C",
+     "compte": "1011",
+     "intitule": "Capital souscrit – non appelé",
+     "montant": "capital total"
+    }
+   ],
+   "justification": "Les associés s'engagent à apporter : la société a une créance sur eux, le capital est souscrit mais pas encore appelé. Exemple JALIBER SA (1/1/N) : 45611 100 000 et 45615 100 000 au débit, 1011 200 000 au crédit.",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2024-d1-q1"
+   ]
+  },
+  {
+   "partie": "B. La libération",
+   "titre": "Appel des apports (minimum légal)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "45621",
+     "intitule": "Actionnaires – capital souscrit appelé, non versé",
+     "montant": "nature + fraction appelée du numéraire"
+    },
+    {
+     "sens": "D",
+     "compte": "109",
+     "intitule": "Actionnaires – capital souscrit non appelé",
+     "montant": "numéraire non appelé"
+    },
+    {
+     "sens": "C",
+     "compte": "45611",
+     "intitule": "Associés – apports en nature"
+    },
+    {
+     "sens": "C",
+     "compte": "45615",
+     "intitule": "Associés – apports en numéraire"
+    }
+   ],
+   "justification": "La société appelle ce qui doit être libéré tout de suite (100 % de la nature, au moins 50 % du numéraire en SA/SAS) ; le reste du numéraire passe en 109, à l'actif (1re ligne du bilan). Le 45621 sert aux appels en SA et SAS ; on utilise le 45625 dans les autres sociétés (SARL). Exemple LIBERTAR SA (10 000 actions de 10 €) : 45621 50 000 et 109 50 000 au débit, 45615 100 000 au crédit.",
+   "source": "p. 3-4",
+   "tombe": [
+    "cp-2024-d1-q1",
+    "cp-nc24-d2-q4"
+   ]
+  },
+  {
+   "partie": "B. La libération",
+   "titre": "Virement pour ordre · capital appelé",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "1011",
+     "intitule": "Capital souscrit – non appelé",
+     "montant": "montant appelé"
+    },
+    {
+     "sens": "C",
+     "compte": "1012",
+     "intitule": "Capital souscrit – appelé, non versé",
+     "montant": "montant appelé"
+    }
+   ],
+   "justification": "Reclassement du capital : le montant appelé quitte le 1011 pour le 1012. Passée à chaque appel.",
+   "source": "p. 3"
+  },
+  {
+   "partie": "B. La libération",
+   "titre": "Libération (versement) des apports",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque (ou 4671 Notaire X)",
+     "montant": "numéraire versé"
+    },
+    {
+     "sens": "D",
+     "compte": "2…",
+     "intitule": "Immobilisation apportée (213 Local, 2182, 2183…)",
+     "montant": "valeur d'apport"
+    },
+    {
+     "sens": "C",
+     "compte": "45621",
+     "intitule": "Actionnaires – capital souscrit appelé, non versé",
+     "montant": "montant appelé"
+    }
+   ],
+   "justification": "Les apports appelés sont réalisés : la banque (ou le notaire, 4671, tant que les fonds sont bloqués) reçoit l'argent et les biens entrent à l'actif. Exemple JALIBER : 512 100 000 et 213 100 000 au débit, 45621 200 000 au crédit.",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2024-d1-q1"
+   ]
+  },
+  {
+   "partie": "B. La libération",
+   "titre": "Virement pour ordre · capital versé",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "1012",
+     "intitule": "Capital souscrit – appelé, non versé",
+     "montant": "montant versé"
+    },
+    {
+     "sens": "C",
+     "compte": "1013",
+     "intitule": "Capital souscrit – appelé, versé",
+     "montant": "montant versé"
+    }
+   ],
+   "justification": "Le capital appelé et effectivement versé passe en 1013. Passée après chaque libération.",
+   "source": "p. 3"
+  },
+  {
+   "partie": "B. La libération",
+   "titre": "Appels ultérieurs (3e puis 4e quart)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "45621",
+     "intitule": "Actionnaires – capital souscrit appelé, non versé",
+     "montant": "quart appelé"
+    },
+    {
+     "sens": "C",
+     "compte": "109",
+     "intitule": "Actionnaires – capital souscrit non appelé",
+     "montant": "quart appelé"
+    },
+    {
+     "sens": "D",
+     "compte": "1011",
+     "intitule": "Capital souscrit – non appelé",
+     "montant": "quart appelé"
+    },
+    {
+     "sens": "C",
+     "compte": "1012",
+     "intitule": "Capital souscrit – appelé, non versé",
+     "montant": "quart appelé"
+    },
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "quart versé"
+    },
+    {
+     "sens": "C",
+     "compte": "45621",
+     "intitule": "Actionnaires – capital souscrit appelé, non versé",
+     "montant": "quart versé"
+    },
+    {
+     "sens": "D",
+     "compte": "1012",
+     "intitule": "Capital souscrit – appelé, non versé",
+     "montant": "quart versé"
+    },
+    {
+     "sens": "C",
+     "compte": "1013",
+     "intitule": "Capital souscrit – appelé, versé",
+     "montant": "quart versé"
+    }
+   ],
+   "justification": "Chaque appel ultérieur solde une partie du 109. Exemple LIBERTAR SA : le 3e/4 (25 000 €) est appelé et libéré le 1/1/n+1, le 4e/4 le 1/1/n+2, avec les quatre écritures ci-dessus à chaque fois.",
+   "source": "p. 4",
+   "tombe": [
+    "cp-nc24-d2-q4",
+    "cp-sz-d2-q6"
+   ]
+  },
+  {
+   "partie": "C. Versement anticipé",
+   "titre": "Versement anticipé (au moment d'un appel)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "appel + anticipation"
+    },
+    {
+     "sens": "C",
+     "compte": "45621",
+     "intitule": "Actionnaires – capital souscrit appelé, non versé",
+     "montant": "montant appelé"
+    },
+    {
+     "sens": "C",
+     "compte": "4564",
+     "intitule": "Associés – versements anticipés",
+     "montant": "part non encore appelée versée d'avance"
+    }
+   ],
+   "justification": "Un associé peut verser l'intégralité de son apport sans attendre le délai de 5 ans : la somme versée en avance est une dette de la société envers lui (4564) tant que l'appel n'a pas eu lieu. Exemple (SA 800 000 €, MARC 20 000 € de capital) : au 3e quart, 512 205 000 au débit, 45621 200 000 et 4564 5 000 au crédit. Le virement 1012/1013 ne porte que sur le montant appelé (200 000).",
+   "source": "p. 2 et 5",
+   "tombe": [
+    "cp-nc24-d2-q3",
+    "cp-sz-d2-q5"
+   ]
+  },
+  {
+   "partie": "C. Versement anticipé",
+   "titre": "Appel suivant · imputation du versement anticipé",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "appel − anticipation"
+    },
+    {
+     "sens": "D",
+     "compte": "4564",
+     "intitule": "Associés – versements anticipés",
+     "montant": "anticipation"
+    },
+    {
+     "sens": "C",
+     "compte": "45621",
+     "intitule": "Actionnaires – capital souscrit appelé, non versé",
+     "montant": "montant appelé"
+    }
+   ],
+   "justification": "Lors de l'appel suivant, le versement anticipé est soldé : l'associé n'a plus rien à verser. Exemple MARC : 512 195 000 et 4564 5 000 au débit, 45621 200 000 au crédit.",
+   "source": "p. 5"
+  },
+  {
+   "partie": "D. Retardataires et défaillants",
+   "titre": "Actionnaire défaillant à la date limite",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "montant reçu"
+    },
+    {
+     "sens": "D",
+     "compte": "4566",
+     "intitule": "Actionnaires défaillants",
+     "montant": "part non versée"
+    },
+    {
+     "sens": "C",
+     "compte": "45621",
+     "intitule": "Actionnaires – capital souscrit appelé, non versé",
+     "montant": "montant appelé"
+    }
+   ],
+   "justification": "L'associé qui ne verse pas sa part reçoit une mise en demeure. Exemple (SA 600 000 €, MARCEL 40 000 €) : au 3e quart, 512 140 000 et 4566 10 000 au débit, 45621 150 000 au crédit.",
+   "source": "p. 2 et 6"
+  },
+  {
+   "partie": "D. Retardataires et défaillants",
+   "titre": "Vente des actions du défaillant",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "prix de vente"
+    },
+    {
+     "sens": "C",
+     "compte": "4566",
+     "intitule": "Actionnaires défaillants",
+     "montant": "prix de vente"
+    }
+   ],
+   "justification": "Si la mise en demeure reste sans effet, la société peut vendre les actions sur le marché ou aux enchères publiques ; un nouvel actionnaire prend la place. Exemple : actions de MARCEL libérées des 3/4 vendues 29 800 € fin août.",
+   "source": "p. 2 et 6"
+  },
+  {
+   "partie": "D. Retardataires et défaillants",
+   "titre": "Facturation des frais et des intérêts de retard",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "4566",
+     "intitule": "Actionnaires défaillants (ou retardataire)",
+     "montant": "TTC frais + intérêts"
+    },
+    {
+     "sens": "C",
+     "compte": "708",
+     "intitule": "Produits des activités annexes",
+     "montant": "frais HT"
+    },
+    {
+     "sens": "C",
+     "compte": "44571",
+     "intitule": "TVA collectée",
+     "montant": "TVA sur les frais"
+    },
+    {
+     "sens": "C",
+     "compte": "763",
+     "intitule": "Revenus des autres créances",
+     "montant": "intérêts de retard"
+    }
+   ],
+   "justification": "Retardataire ou défaillant : la société peut facturer des intérêts de retard (763) et refacturer les frais déjà engagés (708, avec TVA). Exemple MARCEL : intérêts 10 000 × 12 % × 2/12 = 200 € ; frais 100 € HT + TVA 20 € ; total 320 €.",
+   "source": "p. 2 et 6"
+  },
+  {
+   "partie": "D. Retardataires et défaillants",
+   "titre": "Reversement du solde au défaillant",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "4566",
+     "intitule": "Actionnaires défaillants",
+     "montant": "prix − part non versée − frais et intérêts"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "même montant"
+    }
+   ],
+   "justification": "La société garde ce qui lui était dû et rend le reste. Exemple : 29 800 − 10 000 − 320 = 19 480 €. Puis virement pour ordre 1012/1013 du quart appelé. Résultat pour MARCEL : il avait versé 20 000 €, il reçoit 19 480 € : perte de 520 €.",
+   "source": "p. 6-7"
+  },
+  {
+   "partie": "E. Frais de constitution",
+   "titre": "Règle · Frais de constitution · deux méthodes",
+   "lignes": [],
+   "justification": "Droits d'enregistrement, honoraires, étude de marché, publicité… Au choix de la société : en charges (classe 6), ce qui diminue le bénéfice et donc l'impôt ; ou à l'actif (2011 Frais de constitution), ce qui augmente le résultat de l'année. La méthode de référence est l'inscription directe en charges.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2024-d1-q3",
+    "cp-nc24-d2-q5",
+    "cp-nc24-d2-q6",
+    "cp-sz-d2-q2"
+   ]
+  },
+  {
+   "partie": "E. Frais de constitution",
+   "titre": "Frais de constitution en charges (méthode de référence)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6354",
+     "intitule": "Droits d'enregistrement",
+     "montant": "1 500"
+    },
+    {
+     "sens": "D",
+     "compte": "6226",
+     "intitule": "Honoraires",
+     "montant": "2 500"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "TVA déductible sur ABS",
+     "montant": "500"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "4 500"
+    }
+   ],
+   "justification": "Exemple du cours (SA, 4 000 € de frais) : la TVA ne porte que sur les honoraires (2 500 × 20 % = 500 €) ; les droits d'enregistrement n'en ont pas.",
+   "source": "p. 9",
+   "tombe": [
+    "cp-2024-d1-q3"
+   ]
+  },
+  {
+   "partie": "E. Frais de constitution",
+   "titre": "Frais de constitution à l'actif",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "2011",
+     "intitule": "Frais de constitution",
+     "montant": "4 000"
+    },
+    {
+     "sens": "D",
+     "compte": "44562",
+     "intitule": "TVA déductible sur immobilisations",
+     "montant": "500"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque (ou 404 Fournisseurs d'immobilisations)",
+     "montant": "4 500"
+    }
+   ],
+   "justification": "Activés, les frais sont étalés sur plusieurs années. TVA (honoraires seulement) en 44562.",
+   "source": "p. 9",
+   "tombe": [
+    "cp-nc24-d2-q6"
+   ]
+  },
+  {
+   "partie": "E. Frais de constitution",
+   "titre": "Amortissement des frais de constitution",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "68111",
+     "intitule": "Dotations aux amortissements des immobilisations incorporelles",
+     "montant": "frais ÷ durée"
+    },
+    {
+     "sens": "C",
+     "compte": "28011",
+     "intitule": "Amortissements des frais de constitution",
+     "montant": "frais ÷ durée"
+    }
+   ],
+   "justification": "Amortissement linéaire sur 5 ans maximum, sans prorata temporis. Exemple du cours : 1 000 € par an au 31/12/N. À la fin de la période, on annule (solde) le 28011 et le 2011.",
+   "source": "p. 3 et 9",
+   "tombe": [
+    "cp-nc24-d2-q6"
+   ]
+  },
+  {
+   "partie": "E. Frais de constitution",
+   "titre": "Règle · Frais non amortis et dividendes",
+   "lignes": [],
+   "justification": "Aucune distribution de dividendes tant que les frais de constitution ne sont pas totalement amortis, SAUF s'il existe des réserves libres au moins égales aux frais non encore amortis. Exemple : frais 4 000 €, amortis 1 000 € par an ; non amortis au 31/12/n+1 : 4 000 − 1 000 − 1 000 = 2 000 €. Réserves facultatives de 15 000 € : distribution autorisée ; aucune réserve : distribution interdite.",
+   "source": "p. 3 et 9",
+   "tombe": [
+    "cp-2021-d2-q2"
+   ]
+  },
+  {
+   "partie": "F. Apports de créances et de dettes",
+   "titre": "Règle · Apport de créance client",
+   "lignes": [],
+   "justification": "Une créance client apportée est un apport en nature. Elle peut être apportée à sa valeur nominale ou à une valeur inférieure (pour tenir compte du risque d'impayé). L'enregistrement à la valeur nominale permet de mieux suivre le règlement de la créance ; il exige un compte correcteur, le 471 Compte d'attente.",
+   "source": "p. 3"
+  },
+  {
+   "partie": "F. Apports de créances et de dettes",
+   "titre": "Créance apportée sous sa valeur nominale (hypothèse 1)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "411",
+     "intitule": "Clients",
+     "montant": "230 000 (nominal)"
+    },
+    {
+     "sens": "C",
+     "compte": "45621",
+     "intitule": "Actionnaires – capital souscrit appelé, non versé",
+     "montant": "200 000 (valeur d'apport)"
+    },
+    {
+     "sens": "C",
+     "compte": "471",
+     "intitule": "Compte d'attente",
+     "montant": "30 000"
+    }
+   ],
+   "justification": "Exemple du cours : créance de 230 000 € apportée pour 200 000 € et enregistrée au nominal. Avant : promesse 45611/1011, appel 45621/45611 et virement 1011/1012 pour 200 000 € ; après : virement 1012/1013 pour 200 000 €.",
+   "source": "p. 7"
+  },
+  {
+   "partie": "F. Apports de créances et de dettes",
+   "titre": "Règlement intégral de la créance (hypothèse 1)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "230 000"
+    },
+    {
+     "sens": "C",
+     "compte": "411",
+     "intitule": "Clients",
+     "montant": "230 000"
+    },
+    {
+     "sens": "D",
+     "compte": "471",
+     "intitule": "Compte d'attente",
+     "montant": "30 000"
+    },
+    {
+     "sens": "C",
+     "compte": "778",
+     "intitule": "Autres produits exceptionnels",
+     "montant": "30 000"
+    }
+   ],
+   "justification": "Le client paie tout : l'écart d'évaluation devient un gain d'apport (produit exceptionnel).",
+   "source": "p. 7"
+  },
+  {
+   "partie": "F. Apports de créances et de dettes",
+   "titre": "Créance apportée au nominal, client qui ne paie pas tout (hypothèse 2)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "200 000"
+    },
+    {
+     "sens": "C",
+     "compte": "411",
+     "intitule": "Clients",
+     "montant": "200 000"
+    },
+    {
+     "sens": "D",
+     "compte": "455",
+     "intitule": "Associés – comptes courants",
+     "montant": "30 000"
+    },
+    {
+     "sens": "C",
+     "compte": "411",
+     "intitule": "Clients",
+     "montant": "30 000"
+    }
+   ],
+   "justification": "L'associé a apporté la créance pour 230 000 € et la société l'a enregistrée à 230 000 € : si le client ne règle que 200 000 €, la différence est une dette de l'associé envers la société (455).",
+   "source": "p. 8"
+  },
+  {
+   "partie": "F. Apports de créances et de dettes",
+   "titre": "Apport d'un bien grevé d'une dette",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "213",
+     "intitule": "Constructions (immeuble)",
+     "montant": "5 000 000"
+    },
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "6 000 000"
+    },
+    {
+     "sens": "C",
+     "compte": "164",
+     "intitule": "Emprunts auprès des établissements de crédit",
+     "montant": "1 000 000"
+    },
+    {
+     "sens": "C",
+     "compte": "45621",
+     "intitule": "Actionnaires – capital souscrit appelé, non versé",
+     "montant": "10 000 000"
+    }
+   ],
+   "justification": "Un associé peut apporter des dettes (dette fournisseur, emprunt attaché à un bien). Exemple : Paul apporte un immeuble de 5 000 000 € sur lequel 1 000 000 € d'emprunt reste dû, repris par la SA ; les autres apportent 6 000 000 €. Capital = 5 000 000 − 1 000 000 + 6 000 000 = 10 000 000 €, dont 4 000 000 € d'apport en nature net (45611) et 6 000 000 € de numéraire (45615).",
+   "source": "p. 8-9"
+  },
+  {
+   "partie": "Applications",
+   "titre": "Application démonstrative · SAS de quatre amis (minimum légal)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "45611",
+     "intitule": "Associés – apports en nature",
+     "montant": "30 000"
+    },
+    {
+     "sens": "D",
+     "compte": "45615",
+     "intitule": "Associés – apports en numéraire",
+     "montant": "70 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1011",
+     "intitule": "Capital souscrit – non appelé",
+     "montant": "100 000"
+    },
+    {
+     "sens": "D",
+     "compte": "45621",
+     "intitule": "Actionnaires – capital souscrit appelé, non versé",
+     "montant": "65 000"
+    },
+    {
+     "sens": "D",
+     "compte": "109",
+     "intitule": "Actionnaires – capital souscrit non appelé",
+     "montant": "35 000"
+    },
+    {
+     "sens": "C",
+     "compte": "45611",
+     "intitule": "Associés – apports en nature",
+     "montant": "30 000"
+    },
+    {
+     "sens": "C",
+     "compte": "45615",
+     "intitule": "Associés – apports en numéraire",
+     "montant": "70 000"
+    },
+    {
+     "sens": "D",
+     "compte": "2182",
+     "intitule": "Matériel de transport",
+     "montant": "28 000"
+    },
+    {
+     "sens": "D",
+     "compte": "2183",
+     "intitule": "Matériel informatique",
+     "montant": "2 000"
+    },
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "35 000"
+    },
+    {
+     "sens": "C",
+     "compte": "45621",
+     "intitule": "Actionnaires – capital souscrit appelé, non versé",
+     "montant": "65 000"
+    },
+    {
+     "sens": "D",
+     "compte": "2011",
+     "intitule": "Frais de constitution",
+     "montant": "2 000"
+    },
+    {
+     "sens": "C",
+     "compte": "404",
+     "intitule": "Fournisseurs d'immobilisations",
+     "montant": "2 000"
+    }
+   ],
+   "justification": "A 50 000 €, B fourgon 28 000 €, C PC 2 000 €, D 20 000 € ; actions de 100 €. Nature 30 000 €, numéraire 70 000 € ; contrôle : A 50 %, B 28 %, C 2 %, D 20 %. Minimum appelé = 100 % de la nature + 50 % du numéraire = 65 000 €. Publicité 2 000 € à l'actif (méthode qui maximise le résultat N). Virements 1011/1012 puis 1012/1013 pour 65 000 €. CAA : dispense possible (aucun bien > 30 000 €, nature = 30 % < 50 % du capital).",
+   "source": "p. 10"
+  },
+  {
+   "partie": "Applications",
+   "titre": "Application démonstrative · 3e quart avec anticipation et défaillance",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "25 000"
+    },
+    {
+     "sens": "D",
+     "compte": "4566",
+     "intitule": "Actionnaires défaillants (D)",
+     "montant": "5 000"
+    },
+    {
+     "sens": "C",
+     "compte": "45621",
+     "intitule": "Actionnaires – capital souscrit appelé, non versé",
+     "montant": "17 500"
+    },
+    {
+     "sens": "C",
+     "compte": "4564",
+     "intitule": "Associés – versements anticipés (A)",
+     "montant": "12 500"
+    }
+   ],
+   "justification": "3e quart = 70 000 ÷ 4 = 17 500 €. A (50 000 €) se libère totalement : il verse son 3e quart et son 4e quart (12 500 € d'avance). D (20 000 €) ne verse pas ses 5 000 €. Ses actions sont vendues 13 000 € (512/4566) ; frais 100 € (708) et intérêts 80 € (763) facturés ; reversement 13 000 − 5 000 − 180 = 7 820 €. D avait versé 10 000 € : perte de 2 180 € (2 000 € de moins-value + 180 € de frais).",
+   "source": "p. 11-12"
+  },
+  {
+   "partie": "Applications",
+   "titre": "Application démonstrative · inventaire et bilan au 31/12/N",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "681",
+     "intitule": "Dotations aux amortissements",
+     "montant": "6 400"
+    },
+    {
+     "sens": "C",
+     "compte": "28011",
+     "intitule": "Amortissements des frais de constitution (2 000 ÷ 5)",
+     "montant": "400"
+    },
+    {
+     "sens": "C",
+     "compte": "28182",
+     "intitule": "Amortissements du matériel de transport (28 000 ÷ 5)",
+     "montant": "5 600"
+    },
+    {
+     "sens": "C",
+     "compte": "28183",
+     "intitule": "Amortissements du matériel informatique (2 000 ÷ 5)",
+     "montant": "400"
+    }
+   ],
+   "justification": "CA encaissé 30 000 €, charges décaissées 22 000 €, pas d'IS la première année. Résultat : 30 000 + 100 + 80 − 22 000 − 6 400 = 1 780 €. Bilan : 109 17 500 €, frais de constitution net 1 600 €, matériel de transport net 22 400 €, matériel informatique net 1 600 €, banque 71 180 € (35 000 − 2 000 + 25 000 + 13 000 − 7 820 − 22 000 + 30 000) ; passif : capital 100 000 €, résultat 1 780 €, versements anticipés 12 500 € ; total 114 280 €. Au 4e quart (N+1) : 512 5 000 et 4564 12 500 au débit, 45621 17 500 au crédit.",
+   "source": "p. 12-13",
+   "tombe": [
+    "cp-2024-d1-q2",
+    "cp-sz-d2-q4"
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "id": "cp-01-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Que contient le capital social au bilan ?",
+   "verso": "Les apports en numéraire + les apports en nature. Jamais les apports en industrie.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-nc24-d2-q2"
+   ]
+  },
+  {
+   "id": "cp-01-c02",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "SARL : à quelles conditions peut-on se passer de commissaire aux apports ?",
+   "verso": "Aucun bien ne dépasse 30 000 € ET la valeur totale des biens ne dépasse pas 50 % du capital (conditions cumulatives).",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-01-c03",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Minimum de numéraire libéré à la constitution en SA et SAS ?",
+   "verso": "50 % ; le reste dans les 5 ans suivant l'immatriculation au RCS.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-nc24-d2-q3"
+   ]
+  },
+  {
+   "id": "cp-01-c04",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Minimum de numéraire libéré à la constitution en SARL ?",
+   "verso": "20 % ; le reste dans les 5 ans.",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-01-c05",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Quand libère-t-on un apport en nature ?",
+   "verso": "Intégralement, dès la constitution.",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-01-c06",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Rôle du compte 109 ?",
+   "verso": "Actionnaires – capital souscrit non appelé : la part du capital pas encore appelée, en 1re ligne de l'actif.",
+   "source": "p. 4 et 11",
+   "tombe": [
+    "cp-2024-d1-q2",
+    "cp-sz-d2-q4"
+   ]
+  },
+  {
+   "id": "cp-01-c07",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Écriture de la promesse d'apport ?",
+   "verso": "45611 et 45615 au débit, 1011 Capital souscrit – non appelé au crédit.",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2024-d1-q1"
+   ]
+  },
+  {
+   "id": "cp-01-c08",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Que constate le virement 1011 → 1012 ?",
+   "verso": "Le capital qui vient d'être appelé (reclassement « capital appelé »).",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-01-c09",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Que constate le virement 1012 → 1013 ?",
+   "verso": "Le capital appelé qui a été effectivement versé.",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-01-c10",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Compte d'un versement anticipé ?",
+   "verso": "4564 Associés – versements anticipés (au crédit lors du versement, au débit à l'appel suivant).",
+   "source": "p. 2 et 5",
+   "tombe": [
+    "cp-nc24-d2-q3",
+    "cp-sz-d2-q5"
+   ]
+  },
+  {
+   "id": "cp-01-c11",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Compte de l'actionnaire qui ne verse pas sa part ?",
+   "verso": "4566 Actionnaires défaillants.",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-01-c12",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Comptes des intérêts de retard et des frais refacturés ?",
+   "verso": "Intérêts : 763 Revenus des autres créances. Frais : 708 Produits des activités annexes (+ TVA collectée).",
+   "source": "p. 2 et 6"
+  },
+  {
+   "id": "cp-01-c13",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Somme reversée au défaillant après la vente de ses actions ?",
+   "verso": "Prix de vente − part non versée − frais et intérêts facturés. Ex. : 29 800 − 10 000 − 320 = 19 480 €.",
+   "source": "p. 6"
+  },
+  {
+   "id": "cp-01-c14",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Méthode de référence pour les frais de constitution ?",
+   "verso": "L'inscription directe en charges (classe 6).",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2024-d1-q3",
+    "cp-nc24-d2-q5",
+    "cp-sz-d2-q2"
+   ]
+  },
+  {
+   "id": "cp-01-c15",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Amortissement des frais de constitution activés ?",
+   "verso": "Linéaire, sur 5 ans maximum, sans prorata temporis (68111 / 28011).",
+   "source": "p. 3",
+   "tombe": [
+    "cp-nc24-d2-q6"
+   ]
+  },
+  {
+   "id": "cp-01-c16",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Peut-on distribuer des dividendes avec des frais de constitution non amortis ?",
+   "verso": "Non, sauf si des réserves libres au moins égales aux frais non amortis existent.",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2021-d2-q2"
+   ]
+  },
+  {
+   "id": "cp-01-c17",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Compte correcteur d'une créance apportée sous son nominal et enregistrée au nominal ?",
+   "verso": "471 Compte d'attente ; s'il est payé en totalité, l'écart va en 778 (gain d'apport).",
+   "source": "p. 3 et 7"
+  },
+  {
+   "id": "cp-01-c18",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Capital quand un bien apporté est grevé d'un emprunt repris ?",
+   "verso": "Valeur du bien − emprunt repris + autres apports. Ex. : 5 M − 1 M + 6 M = 10 M€.",
+   "source": "p. 8"
+  },
+  {
+   "id": "cp-01-c19",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Vrai ou faux : l'apport en industrie est possible en SA.",
+   "verso": "Faux : il est interdit en SA ; autorisé en SARL et SAS, avec des titres inaliénables.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-01-c20",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Vrai ou faux : on utilise le 45621 pour les appels dans une SARL.",
+   "verso": "Faux : 45621 en SA et SAS ; 45625 dans les autres sociétés (SARL).",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-01-c21",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Vrai ou faux : les droits d'enregistrement portent de la TVA déductible.",
+   "verso": "Faux : dans l'exemple du cours, seule la TVA sur les honoraires est déductible.",
+   "source": "p. 9"
+  },
+  {
+   "id": "cp-01-c22",
+   "niveau": "bonus",
+   "type": "condition",
+   "recto": "Apport de créance avec CAA obligatoire : que vérifie le CAA ?",
+   "verso": "Que la créance existe réellement et que le client n'est pas en difficulté ; il peut réduire sa valeur.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-01-c23",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Créance apportée au nominal, le client ne paie pas tout : écriture de la différence ?",
+   "verso": "455 Compte courant de l'associé au débit, 411 au crédit : c'est une dette de l'associé.",
+   "source": "p. 8"
+  },
+  {
+   "id": "cp-01-c24",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Qui désigne le commissaire aux apports ?",
+   "verso": "Les associés à l'unanimité, ou le président du tribunal de commerce.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-01-c25",
+   "niveau": "bonus",
+   "type": "formule",
+   "recto": "Appel du minimum : montant au débit du 45621 ?",
+   "verso": "100 % des apports en nature + la fraction légale du numéraire (50 % en SA/SAS).",
+   "source": "p. 10"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Frais de constitution : méthode de référence (charges) ou activation et amortissement ; conséquences sur le résultat",
+   "question": "Exposer les traitements comptables de la facture du notaire et indiquer la méthode retenue.",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "cp-2024-d1-q3",
+   "fois": 4
+  },
+  {
+   "regle": "Frais de constitution : méthode de référence (charges) ou activation et amortissement ; conséquences sur le résultat",
+   "question": "La société a-t-elle opté pour la méthode de référence ? Écriture d'inventaire et comparaison des deux méthodes (Nouvelle-Calédonie).",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.5 et 2.6",
+   "ref": "cp-nc24-d2-q5",
+   "fois": 4
+  },
+  {
+   "regle": "Frais de constitution : méthode de référence (charges) ou activation et amortissement ; conséquences sur le résultat",
+   "question": "Exposer les règles de comptabilisation des frais de constitution et analyser les conséquences du choix (sujet zéro).",
+   "annee": 2019,
+   "dossier": 2,
+   "numero": "2",
+   "ref": "cp-sz-d2-q2",
+   "fois": 4
+  },
+  {
+   "regle": "Appel et libération du capital, versements anticipés (4564)",
+   "question": "Évaluer et comptabiliser les opérations de l'appel du 1er novembre (document 3).",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "cp-2024-d1-q4",
+   "fois": 3
+  },
+  {
+   "regle": "Appel et libération du capital, versements anticipés (4564)",
+   "question": "Fraction appelée, nombre d'actions, intérêt d'un versement anticipé ; écritures d'appel et de libération de juin (Nouvelle-Calédonie).",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.3 et 2.4",
+   "ref": "cp-nc24-d2-q3",
+   "fois": 3
+  },
+  {
+   "regle": "Appel et libération du capital, versements anticipés (4564)",
+   "question": "Retrouver le nombre d'actions libérées par anticipation ; appel du dernier quart (sujet zéro).",
+   "annee": 2019,
+   "dossier": 2,
+   "numero": "5 et 6",
+   "ref": "cp-sz-d2-q5",
+   "fois": 3
+  },
+  {
+   "regle": "Évaluer les apports (nature / numéraire), promesse, appel et libération du minimum",
+   "question": "Évaluer et comptabiliser les opérations de constitution du 10 janvier 2023.",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "cp-2024-d1-q1",
+   "fois": 2
+  },
+  {
+   "regle": "Évaluer les apports (nature / numéraire), promesse, appel et libération du minimum",
+   "question": "Nature et montant des apports ; capital social et apports en numéraire par associé (Nouvelle-Calédonie).",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.1 et 2.2",
+   "ref": "cp-nc24-d2-q1",
+   "fois": 2
+  },
+  {
+   "regle": "Bilan après constitution : capital souscrit non appelé (109) à l'actif",
+   "question": "Présenter le bilan de la société après les écritures du 10 janvier 2023.",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "cp-2024-d1-q2",
+   "fois": 2
+  },
+  {
+   "regle": "Bilan après constitution : capital souscrit non appelé (109) à l'actif",
+   "question": "Présenter l'extrait du bilan à partir de la balance (sujet zéro).",
+   "annee": 2019,
+   "dossier": 2,
+   "numero": "4",
+   "ref": "cp-sz-d2-q4",
+   "fois": 2
+  },
+  {
+   "regle": "Constitution vue de la société apporteuse (titres de participation) — non traité dans ce chapitre du cours",
+   "question": "Comptabiliser la constitution dans le journal de la société apporteuse et justifier le classement.",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "cp-2024-d1-q5",
+   "fois": 2
+  },
+  {
+   "regle": "Constitution vue de la société apporteuse (titres de participation) — non traité dans ce chapitre du cours",
+   "question": "Apport et libération chez la société apporteuse ; classement (Nouvelle-Calédonie).",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.7",
+   "ref": "cp-nc24-d2-q7",
+   "fois": 2
+  },
+  {
+   "regle": "Frais d'établissement non amortis : distribution seulement si réserves libres suffisantes",
+   "question": "Vérifier que les frais d'établissement ne bloquent pas la distribution de dividendes.",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.2",
+   "ref": "cp-2021-d2-q2",
+   "fois": 1
+  }
+ ],
+ "points_cles": [
+  {
+   "texte": "Capital = numéraire + nature ; l'industrie n'entre jamais au bilan (interdite en SA)."
+  },
+  {
+   "texte": "CAA : obligatoire en SA ; en SARL, dispense si chaque bien ≤ 30 000 € et total des biens ≤ 50 % du capital."
+  },
+  {
+   "texte": "Libération du numéraire : 50 % (SA, SAS) ou 20 % (SARL) à la constitution, le reste sous 5 ans ; la nature tout de suite."
+  },
+  {
+   "texte": "Chaîne des écritures : promesse (4561x/1011), appel (45621 + 109 / 4561x), virement 1011/1012, versement (512, immobilisations / 45621), virement 1012/1013."
+  },
+  {
+   "texte": "Versement anticipé : 4564 au crédit au versement, au débit à l'appel suivant."
+  },
+  {
+   "texte": "Défaillant : 4566 ; vente des actions ; frais en 708 + TVA, intérêts en 763 ; reversement = prix − part due − frais."
+  },
+  {
+   "texte": "Frais de constitution : charges (référence) ou 2011 amorti sur 5 ans maximum sans prorata ; pas de dividendes s'ils ne sont pas amortis, sauf réserves libres suffisantes."
+  },
+  {
+   "texte": "Créance apportée sous le nominal et enregistrée au nominal : 471, puis 778 si payée en totalité ; enregistrée au nominal et non payée : 455."
+  },
+  {
+   "texte": "Bien grevé d'une dette : capital = bien − dette reprise ; la dette passe au passif (164)."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Les apports, le CAA et la libération",
+   "parties": "A et B (p. 1-2)"
+  },
+  {
+   "titre": "La chaîne d'écritures : promesse, appel, versement (exemples 1 et 2)",
+   "parties": "p. 3-4"
+  },
+  {
+   "titre": "Versement anticipé et actionnaire défaillant (exemples 3 et 4)",
+   "parties": "C et D (p. 4-7)"
+  },
+  {
+   "titre": "Frais de constitution, apports de créances et de dettes (exemples 5 à 7)",
+   "parties": "E et F (p. 7-9)"
+  },
+  {
+   "titre": "Application démonstrative et TOP EXO 1 à 3",
+   "parties": "p. 10-15"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "cp-01-s1",
+   "invente": true,
+   "titre": "Sujet inventé · La constitution de la SAS Atelier Vauban",
+   "duree": 180,
+   "documents": "Liste des comptes du plan comptable général, à l'exclusion de toute autre information. Calculatrice autorisée (session 2027).",
+   "consignes": "Le sujet comporte des dossiers indépendants. Toute information calculée doit être justifiée. Les écritures comptables doivent comporter les numéros et les noms des comptes et un libellé. Si le sujet vous conduit à formuler une hypothèse, mentionnez-la explicitement.",
+   "chapitres": [
+    "cp-01"
+   ],
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Les apports et la constitution",
+     "points": 8,
+     "contexte": "Le 2 janvier N, quatre associés signent les statuts de la SAS Atelier Vauban (menuiserie). Valeur nominale de l'action : 100 €. Les associés décident de ne libérer que le minimum légal ; l'appel du minimum est fait le 2 janvier et le versement a lieu le 10 janvier N chez le notaire, qui reverse les fonds à la banque le 20 janvier N, après l'immatriculation. La société applique les méthodes de référence du PCG.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 1,
+       "texte": "Classer les apports de l'annexe 1 selon leur nature, calculer le capital social et le nombre d'actions, puis le pourcentage du capital de chaque associé."
+      },
+      {
+       "num": "1.2",
+       "points": 1.5,
+       "texte": "Indiquer, en justifiant votre réponse, si la société doit recourir à un commissaire aux apports et préciser le rôle de celui-ci pour la créance apportée par M. Roux."
+      },
+      {
+       "num": "1.3",
+       "points": 1,
+       "texte": "Expliquer pourquoi le savoir-faire de Mme Lemaire n'apparaît pas dans le capital social et quels droits il lui confère."
+      },
+      {
+       "num": "1.4",
+       "points": 3,
+       "texte": "Comptabiliser les écritures des 2, 10 et 20 janvier N (promesse, appel du minimum, versement et virements pour ordre)."
+      },
+      {
+       "num": "1.5",
+       "points": 1.5,
+       "texte": "Présenter l'extrait du bilan de la société au 20 janvier N (capital et comptes liés)."
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Annexe 1 · Apports prévus par les statuts",
+       "colonnes": [
+        "Associé",
+        "Nature de l'apport",
+        "Valeur"
+       ],
+       "lignes": [
+        [
+         "M. Vauban",
+         "Espèces",
+         "90 000 €"
+        ],
+        [
+         "Mme Lemaire",
+         "Espèces",
+         "40 000 €"
+        ],
+        [
+         "Mme Lemaire",
+         "Savoir-faire d'ébéniste (estimé)",
+         "15 000 €"
+        ],
+        [
+         "M. Roux",
+         "Raboteuse industrielle",
+         "24 000 €"
+        ],
+        [
+         "M. Roux",
+         "Créance sur un client (nominal 12 000 €), apportée pour",
+         "10 000 €"
+        ],
+        [
+         "SARL Bois du Nord",
+         "Espèces",
+         "26 000 €"
+        ]
+       ],
+       "note": "La créance est enregistrée à son nominal par la SAS."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Les appels ultérieurs",
+     "points": 7,
+     "contexte": "Le 1er juin N, la société appelle un quart du capital en numéraire (date limite de versement : 30 juin N). M. Vauban décide de se libérer entièrement à cette occasion. La SARL Bois du Nord ne verse rien le 30 juin malgré une mise en demeure. Le 15 septembre N, ses actions (libérées des trois quarts) sont vendues 21 000 € à un nouvel actionnaire. Le 20 septembre, la SAS facture à la SARL Bois du Nord 150 € HT de frais (TVA 20 %) et les intérêts de retard à 12 % l'an du 1er juillet au 15 septembre (2,5 mois), puis lui reverse le solde le 25 septembre. Le 1er juin N+1, le dernier quart est appelé et versé le 30 juin N+1 sans incident. Par ailleurs, le client de M. Roux règle 11 000 € le 15 octobre N et la société ne pourra rien récupérer de plus.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 3,
+       "texte": "Comptabiliser l'appel du 1er juin N et le versement du 30 juin N."
+      },
+      {
+       "num": "2.2",
+       "points": 2,
+       "texte": "Comptabiliser la vente des actions de la SARL Bois du Nord, la facturation des frais et intérêts et le reversement du solde ; calculer le résultat de l'opération pour cet associé."
+      },
+      {
+       "num": "2.3",
+       "points": 1,
+       "texte": "Comptabiliser le règlement du client apporté par M. Roux et commenter l'effet sur le résultat N."
+      },
+      {
+       "num": "2.4",
+       "points": 1,
+       "texte": "Comptabiliser l'appel et le versement du dernier quart en N+1."
+      }
+     ]
+    },
+    {
+     "num": 3,
+     "titre": "Les frais de constitution",
+     "points": 5,
+     "contexte": "Les frais de constitution payés le 20 janvier N s'élèvent à 6 600 € TTC : droits d'enregistrement 600 €, honoraires du notaire 4 000 € HT, annonce légale 1 000 € HT (TVA 20 % sur les honoraires et l'annonce). Le dirigeant hésite entre les deux méthodes. Au 31/12/N+1, il prévoit un bénéfice et souhaite distribuer un dividende ; les réserves facultatives s'élèveront à 2 000 €.",
+     "questions": [
+      {
+       "num": "3.1",
+       "points": 1.5,
+       "texte": "Exposer les deux traitements possibles des frais de constitution et comparer leurs effets sur le résultat N."
+      },
+      {
+       "num": "3.2",
+       "points": 1.5,
+       "texte": "Comptabiliser les frais selon la méthode de référence, puis selon la méthode de l'actif (avec la dotation au 31/12/N, amortissement sur 5 ans)."
+      },
+      {
+       "num": "3.3",
+       "points": 2,
+       "texte": "Dans l'hypothèse de l'activation, indiquer si la distribution d'un dividende est possible au titre de N+1 ; rédiger un court conseil au dirigeant."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Apports en numéraire : 90 000 + 40 000 + 26 000 = 156 000 €. Apports en nature : raboteuse 24 000 € + créance 10 000 € (une créance apportée est assimilée à un apport en nature) = 34 000 €. Le savoir-faire est un apport en industrie : il n'entre pas dans le capital.",
+      "Capital social = 156 000 + 34 000 = 190 000 € soit 1 900 actions de 100 €.",
+      "Répartition : M. Vauban 90 000 / 190 000 = 47,37 % ; Mme Lemaire 40 000 / 190 000 = 21,05 % ; M. Roux 34 000 / 190 000 = 17,89 % ; SARL Bois du Nord 26 000 / 190 000 = 13,68 %."
+     ],
+     "bareme": "0,5 pour le classement (créance = nature, industrie hors capital) ; 0,5 pour le capital et les pourcentages."
+    },
+    "1.2": {
+     "texte": [
+      "Règle du cours : dans une SAS, comme dans une SA, un commissaire aux apports est obligatoire pour évaluer les apports en nature ; il est désigné à l'unanimité des associés ou par le président du tribunal de commerce et son rapport est annexé aux statuts.",
+      "Application : la SAS reçoit des apports en nature (raboteuse, créance) : un CAA doit être désigné. Remarque : même en SARL, où la dispense est possible si chaque bien ≤ 30 000 € et si le total ≤ 50 % du capital (ici 24 000 € et 34 000 / 190 000 = 17,9 %), la dispense serait envisageable ; en SAS, le cours retient la règle de la SA.",
+      "Pour la créance : le CAA doit vérifier que la créance existe réellement et que le client n'est pas en difficulté ; il peut réduire sa valeur (c'est ce qui explique l'apport pour 10 000 € au lieu de 12 000 €)."
+     ],
+     "bareme": "0,5 règle, 0,5 application, 0,5 rôle sur la créance. Accepter la discussion sur la dispense si elle est argumentée."
+    },
+    "1.3": {
+     "texte": [
+      "L'apport en industrie (savoir-faire, compétence technique) est autorisé en SAS mais il est trop difficile à évaluer : il n'est jamais intégré dans le capital figurant au bilan.",
+      "Mme Lemaire reçoit des titres qui lui donnent droit au partage des bénéfices et au vote en AG, mais ces titres sont inaliénables : elle ne peut pas les céder."
+     ],
+     "bareme": "0,5 + 0,5"
+    },
+    "1.4": {
+     "calculs": [
+      {
+       "titre": "Calcul du minimum appelé",
+       "colonnes": [
+        "Élément",
+        "Montant"
+       ],
+       "lignes": [
+        [
+         "Apports en nature (100 %)",
+         "34 000"
+        ],
+        [
+         "Numéraire : 50 % × 156 000",
+         "78 000"
+        ],
+        [
+         "Total appelé le 2 janvier",
+         "112 000"
+        ],
+        [
+         "Numéraire non appelé (109)",
+         "78 000"
+        ]
+       ]
+      }
+     ],
+     "texte": [
+      "2/1/N · Promesse d'apport : 45611 Associés – apports en nature 34 000 et 45615 Associés – apports en numéraire 156 000 au débit ; 1011 Capital souscrit – non appelé 190 000 au crédit. Justification : signature des statuts, les associés s'engagent.",
+      "2/1/N · Appel du minimum : 45621 Actionnaires – capital souscrit appelé, non versé 112 000 et 109 Actionnaires – capital souscrit non appelé 78 000 au débit ; 45611 34 000 et 45615 156 000 au crédit. Justification : la nature est libérée dès la constitution, le numéraire à 50 % au moins en SAS.",
+      "2/1/N · Virement pour ordre : 1011 au débit, 1012 Capital souscrit – appelé, non versé au crédit, 112 000.",
+      "10/1/N · Versement : 4671 Notaire (fonds bloqués) 78 000, 2154 (ou 215) Raboteuse 24 000, 411 Clients 12 000 au débit ; 45621 112 000 et 471 Compte d'attente 2 000 au crédit. Justification : la créance est enregistrée à son nominal (12 000 €) alors qu'elle n'est apportée que pour 10 000 € ; l'écart est porté au compte correcteur 471.",
+      "10/1/N · Virement pour ordre : 1012 au débit, 1013 Capital souscrit – appelé, versé au crédit, 112 000.",
+      "20/1/N · Déblocage des fonds : 512 Banque au débit, 4671 Notaire au crédit, 78 000."
+     ],
+     "bareme": "0,5 par écriture juste et justifiée (6 écritures)."
+    },
+    "1.5": {
+     "calculs": [
+      {
+       "titre": "Extrait du bilan au 20/01/N",
+       "colonnes": [
+        "Actif",
+        "Montant",
+        "Passif",
+        "Montant"
+       ],
+       "lignes": [
+        [
+         "Capital souscrit non appelé (109)",
+         "78 000",
+         "Capital social (dont versé 112 000)",
+         "190 000"
+        ],
+        [
+         "Raboteuse",
+         "24 000",
+         "",
+         ""
+        ],
+        [
+         "Clients",
+         "12 000",
+         "Compte d'attente (471)",
+         "2 000"
+        ],
+        [
+         "Banque",
+         "78 000",
+         "",
+         ""
+        ],
+        [
+         "Total",
+         "192 000",
+         "Total",
+         "192 000"
+        ]
+       ]
+      }
+     ],
+     "texte": [
+      "Le capital non appelé figure en première ligne de l'actif ; le capital est présenté pour 190 000 € avec la mention du capital versé. Le compte d'attente de 2 000 € corrige la créance enregistrée à son nominal (on peut aussi le présenter en diminution des créances)."
+     ],
+     "bareme": "1 pour la présentation, 0,5 pour le commentaire."
+    },
+    "2.1": {
+     "calculs": [
+      {
+       "titre": "3e quart",
+       "colonnes": [
+        "Associé",
+        "Capital numéraire",
+        "Quart appelé",
+        "Versé le 30/06"
+       ],
+       "lignes": [
+        [
+         "M. Vauban",
+         "90 000",
+         "22 500",
+         "45 000 (dont 22 500 d'avance)"
+        ],
+        [
+         "Mme Lemaire",
+         "40 000",
+         "10 000",
+         "10 000"
+        ],
+        [
+         "SARL Bois du Nord",
+         "26 000",
+         "6 500",
+         "0"
+        ],
+        [
+         "Total",
+         "156 000",
+         "39 000",
+         "55 000"
+        ]
+       ]
+      }
+     ],
+     "texte": [
+      "1/6/N · Appel : 45621 au débit, 109 au crédit, 39 000 ; virement 1011 au débit, 1012 au crédit, 39 000.",
+      "30/6/N · Versement : 512 Banque 55 000 et 4566 Actionnaires défaillants 6 500 au débit ; 45621 39 000 et 4564 Associés – versements anticipés 22 500 au crédit. Justification : M. Vauban verse aussi son dernier quart, qui n'est pas encore appelé : c'est une dette de la société (4564). La SARL ne verse rien : sa part passe en 4566.",
+      "Virement pour ordre du capital versé : 1012 au débit, 1013 au crédit, 39 000 − 6 500 = 32 500 € (le capital de la SARL n'est pas versé)."
+     ],
+     "bareme": "1 appel, 1,5 versement, 0,5 virement."
+    },
+    "2.2": {
+     "calculs": [
+      {
+       "titre": "Intérêts et reversement",
+       "colonnes": [
+        "Élément",
+        "Calcul",
+        "Montant"
+       ],
+       "lignes": [
+        [
+         "Intérêts de retard",
+         "6 500 × 12 % × 2,5/12",
+         "162,50"
+        ],
+        [
+         "Frais HT",
+         "",
+         "150,00"
+        ],
+        [
+         "TVA sur frais",
+         "150 × 20 %",
+         "30,00"
+        ],
+        [
+         "Total facturé",
+         "",
+         "342,50"
+        ],
+        [
+         "Reversement",
+         "21 000 − 6 500 − 342,50",
+         "14 157,50"
+        ]
+       ]
+      }
+     ],
+     "texte": [
+      "15/9/N · Vente : 512 au débit, 4566 au crédit, 21 000 ; virement 1012 au débit, 1013 au crédit, 6 500 (le quart est maintenant versé par l'acquéreur).",
+      "20/9/N · Facturation : 4566 342,50 au débit ; 708 Produits des activités annexes 150, 44571 TVA collectée 30, 763 Revenus des autres créances 162,50 au crédit.",
+      "25/9/N · Reversement : 4566 au débit, 512 au crédit, 14 157,50.",
+      "Résultat pour la SARL Bois du Nord : elle avait versé 50 % de 26 000 = 13 000 € ; elle reçoit 14 157,50 € : gain de 1 157,50 €. Le prix de vente couvre sa mise, le quart impayé et les frais."
+     ],
+     "bareme": "0,5 par écriture, 0,5 pour le résultat."
+    },
+    "2.3": {
+     "texte": [
+      "15/10/N : 512 Banque 11 000 au débit, 411 Clients 11 000 au crédit. Il reste 1 000 € au 411 et 2 000 € au 471.",
+      "La société ne récupérera rien de plus : la perte sur la créance (1 000 €) est couverte par le compte d'attente. On solde : 471 au débit 2 000 ; 411 au crédit 1 000 et 778 Autres produits exceptionnels 1 000 au crédit.",
+      "Commentaire : la créance avait été apportée pour 10 000 € ; la société encaisse 11 000 € : elle réalise un gain d'apport de 1 000 €, produit exceptionnel qui améliore le résultat N."
+     ],
+     "bareme": "0,5 écritures, 0,5 commentaire."
+    },
+    "2.4": {
+     "texte": [
+      "1/6/N+1 · Appel du dernier quart : 45621 au débit, 109 au crédit, 39 000 ; 1011 au débit, 1012 au crédit, 39 000.",
+      "30/6/N+1 · Versement : 512 16 500 et 4564 22 500 au débit ; 45621 39 000 au crédit. Le versement anticipé de M. Vauban est soldé. Virement 1012 au débit, 1013 au crédit, 39 000."
+     ],
+     "bareme": "0,5 + 0,5"
+    },
+    "3.1": {
+     "texte": [
+      "Le PCG laisse le choix : soit les frais sont comptabilisés en charges (méthode de référence), soit ils sont inscrits à l'actif en 2011 Frais de constitution et amortis linéairement sur 5 ans au maximum, sans prorata temporis.",
+      "En charges, les 5 600 € HT réduisent le résultat N (et l'impôt) en une fois. À l'actif, seul l'amortissement de l'année (5 600 ÷ 5 = 1 120 €) pèse sur N : le résultat N est supérieur de 4 480 €, mais les années suivantes supportent la charge."
+     ],
+     "bareme": "0,5 règle, 1 comparaison chiffrée."
+    },
+    "3.2": {
+     "texte": [
+      "Méthode de référence, 20/1/N : 6354 Droits d'enregistrement 600, 6226 Honoraires 4 000, 6231 Annonces et insertions 1 000, 44566 TVA déductible 1 000 au débit ; 512 Banque 6 600 au crédit.",
+      "Méthode de l'actif, 20/1/N : 2011 Frais de constitution 5 600 et 44562 TVA déductible sur immobilisations 1 000 au débit ; 512 6 600 au crédit. 31/12/N : 68111 Dotations aux amortissements des immobilisations incorporelles au débit, 28011 au crédit, 1 120."
+     ],
+     "bareme": "0,75 + 0,75"
+    },
+    "3.3": {
+     "calculs": [
+      {
+       "titre": "Frais non amortis au 31/12/N+1",
+       "colonnes": [
+        "Élément",
+        "Montant"
+       ],
+       "lignes": [
+        [
+         "Frais de constitution",
+         "5 600"
+        ],
+        [
+         "Amortissements N et N+1 (2 × 1 120)",
+         "2 240"
+        ],
+        [
+         "Frais non amortis",
+         "3 360"
+        ],
+        [
+         "Réserves libres",
+         "2 000"
+        ]
+       ]
+      }
+     ],
+     "texte": [
+      "Règle : aucune distribution de dividendes n'est possible tant que les frais de constitution ne sont pas totalement amortis, sauf s'il existe des réserves libres au moins égales aux frais non amortis.",
+      "Application : 2 000 € de réserves < 3 360 € de frais non amortis : la distribution est impossible au titre de N+1.",
+      "Conseil : si le dirigeant veut distribuer rapidement, la méthode de référence (charges) est préférable ; avec l'activation, il faut doter des réserves libres d'au moins 3 360 € ou attendre la fin de l'amortissement."
+     ],
+     "bareme": "0,5 règle, 0,5 calcul, 1 conseil rédigé."
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "Page 1, tableau des apports en nature : la colonne SAS porte l'annotation manuscrite « pareil » (CAA obligatoire comme en SA), alors que le corrigé manuscrit de l'application démonstrative (SAS) retient la dispense possible.",
+   "raison": "Incohérence entre deux passages du cours : à faire préciser par le professeur."
+  },
+  {
+   "texte": "Corrigé des applications (captures, BARBAT, HALLBORD, CREA) : frais et intérêts facturés au défaillant en 791 et 76, et reversement à KEVIN = 62 000 − 20 000 sans déduire les 204 € facturés ; le cours 2026/2027 (p. 2 et 6) utilise 708 et 763 et déduit les frais.",
+   "raison": "Ancienne version du corrigé : les écritures types suivent le cours 2026/2027."
+  },
+  {
+   "texte": "Capture 4 (HALLBORD) : honoraires de notaire en 626 et publicité en 623 ; le cours (exemple 7) utilise 6226 Honoraires.",
+   "raison": "Numéro de compte à vérifier (622 Rémunérations d'intermédiaires et honoraires)."
+  },
+  {
+   "texte": "Exemple 7 : amortissement des frais de 4 000 € à 1 000 € par an (soit 4 ans) alors que la règle dit « 5 ans maximum ».",
+   "raison": "Cohérent (4 ans ≤ 5 ans), mais la durée n'est pas donnée dans l'énoncé."
+  },
+  {
+   "texte": "Application CREA (capture 5) : l'écart sur la créance (1 200 000 − 1 000 000) est crédité à un compte lu « 4199 » ; le cours (exemple 5) utilise 471 Compte d'attente.",
+   "raison": "Chiffre lisible mais numéro de compte douteux sur la photo."
+  },
+  {
+   "texte": "Application démonstrative p. 11 : virement 1012/1013 de 12 500 € après le versement du 3e quart (17 500 appelés, 5 000 non versés par D) ; le montant logique est 17 500 − 5 000 = 12 500 €.",
+   "raison": "Le montant est juste mais le corrigé manuscrit ne le justifie pas."
+  },
+  {
+   "texte": "Annales 2024 (1.5) et Nouvelle-Calédonie 2024 (2.7) : constitution vue de la société apporteuse (titres de participation, 269 Versements restant à effectuer) ; ce point n'est pas traité dans le chapitre 1 du cours.",
+   "raison": "Notion tombée deux fois, à voir avec le chapitre 12 (titres)."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/cp-01-fiche.pdf",
+  "tombe": "docs/cp-01-tombe.pdf",
+  "sujet": "docs/cp-01-sujet.pdf",
+  "corrige": "docs/cp-01-corrige.pdf"
+ }
+}

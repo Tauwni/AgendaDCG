@@ -1,0 +1,1852 @@
+{
+ "id": "cp-12",
+ "matiere": "cp",
+ "num": "12",
+ "titre": "L'évaluation des titres",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 12 Évaluation des titres 2026-2027 (version professeur, 24 p.) + capture du 05/12/2026 (FINEXA)",
+  "pages": 24
+ },
+ "sous_chapitres": [
+  {
+   "id": "cp-12a",
+   "num": "12a",
+   "titre": "Classement des titres et règles communes",
+   "parties": [
+    "Classement et règles communes"
+   ]
+  },
+  {
+   "id": "cp-12b",
+   "num": "12b",
+   "titre": "Les titres de participation",
+   "parties": [
+    "I. Titres de participation"
+   ]
+  },
+  {
+   "id": "cp-12c",
+   "num": "12c",
+   "titre": "TIAP et autres titres immobilisés",
+   "parties": [
+    "II-III. TIAP et autres titres immobilisés"
+   ]
+  },
+  {
+   "id": "cp-12d",
+   "num": "12d",
+   "titre": "Les valeurs mobilières de placement",
+   "parties": [
+    "IV. VMP"
+   ]
+  }
+ ],
+ "inventaire": {
+  "definitions": [
+   "TP",
+   "TIAP",
+   "271",
+   "272",
+   "VMP",
+   "valeur d'utilité",
+   "valeur probable de négociation",
+   "DS"
+  ],
+  "regles": [
+   "présomption > 10 %, OPA/OPE",
+   "frais TP au choix + annexe",
+   "dérogatoire 5 ans (209-VII)",
+   "réintégration/déduction si charges",
+   "pas de dérogatoire TIAP",
+   "référence = incorporation (271/272/273)",
+   "option globale et permanente",
+   "VMP frais en charges",
+   "brut vs net",
+   "CUMP/PEPS + permanence",
+   "plus-values latentes interdites",
+   "ligne par ligne",
+   "cours moyen du dernier mois",
+   "coupon couru achat/vente",
+   "annexe TIAP 832-6",
+   "DS suit le régime des titres",
+   "libération minimale"
+  ],
+  "articles": [
+   "209-VII CGI",
+   "221-6 PCG",
+   "832-6 PCG",
+   "221-1 et 213-8 PCG"
+  ],
+  "chiffres": [
+   "10 %",
+   "5 ans",
+   "25 % du nominal"
+  ],
+  "formules": [
+   "valeur après augmentation",
+   "DS",
+   "valeur comptable du DS",
+   "CUMP",
+   "coupon couru"
+  ],
+  "exemples": [
+   "ALTO",
+   "VALEXA OMEGA/ALPHA",
+   "VALEXA obligations",
+   "FINANCIÈRE SEYNE",
+   "FINEXA",
+   "WARIOR II",
+   "MAHUX",
+   "MARABOU",
+   "AUXBOIS"
+  ],
+  "pieges": [
+   "7671 vs 6671",
+   "480 vs 600",
+   "cotation en % coupon détaché",
+   "764 négatif"
+  ]
+ },
+ "ecritures": [
+  {
+   "partie": "Classement et règles communes",
+   "titre": "Règle · Les quatre catégories de titres",
+   "lignes": [],
+   "justification": "Titres de participation (261) : possession durable utile à l'activité, pour exercer une influence ou le contrôle ; présumés tels : plus de 10 % du capital, ou titres acquis par OPA ou OPE ; immobilisations financières. TIAP (273) : activité de portefeuille organisée pour une rentabilité satisfaisante à plus ou moins longue échéance (revenus et plus-values), sans intervention dans la gestion ; souvent holdings, sociétés de capital-risque, grandes sociétés dotées d'une direction financière. Autres titres immobilisés : conservés durablement, ni TP ni TIAP, acquis isolément : 271 droit de propriété (petit % pour un partenariat, actions obligatoires pour être sociétaire d'une banque mutualiste ou d'une coopérative, actions données en nantissement) ; 272 droit de créance (obligations gardées pour un revenu stable). VMP : gain à brève échéance (spéculation) ou placement de trésorerie : 503 actions, 506 obligations ; actif circulant.",
+   "source": "p. 1, 4, 6-7",
+   "tombe": [
+    "cp-2022-d4-q1"
+   ],
+   "sous": "cp-12a"
+  },
+  {
+   "partie": "Classement et règles communes",
+   "titre": "Règle · Tableau comparatif",
+   "lignes": [],
+   "justification": "TP 261 : classe 2, influence et synergies, valeur d'utilité, frais au choix, cession au brut 7671 / 6671, revenus 7611. Autres titres immobilisés 271/272 : classe 2, placement patrimonial, cours moyen du dernier mois, frais au choix (référence : incorporés), brut 7671 / 6671, revenus 7621. TIAP 273 : classe 2, rentabilité globale du portefeuille, valeur de marché et perspectives, frais au choix (référence : incorporés), cession au net 7672 / 6672, revenus 7621. VMP 50 : classe 5, trésorerie à court terme, cours moyen du dernier mois, frais obligatoirement en charges (62), net 7673 / 6673, revenus 764.",
+   "source": "p. 9",
+   "tombe": [
+    "cp-2022-d4-q1",
+    "cp-2022-d4-q2"
+   ],
+   "sous": "cp-12a"
+  },
+  {
+   "partie": "Classement et règles communes",
+   "titre": "Règle · Cession partielle : CMP ou PEPS, permanence",
+   "lignes": [],
+   "justification": "Titres acquis à des dates et prix différents : valeur des titres sortis au coût moyen pondéré (CUMP) ou premier entré, premier sorti (PEPS / FIFO), au choix. Une fois choisie, la méthode est conservée chaque année pour tous les titres (permanence des méthodes) et indiquée dans l'annexe. Plus-values latentes jamais comptabilisées ; évaluation ligne par ligne.",
+   "source": "p. 3, 5-8",
+   "tombe": [
+    "cp-2022-d4-q2"
+   ],
+   "sous": "cp-12a"
+  },
+  {
+   "partie": "Classement et règles communes",
+   "titre": "Règle · Droits de souscription (DS)",
+   "lignes": [],
+   "justification": "Valeur de l'action après augmentation = (valeur avant × nombre ancien + prix d'émission × nombre nouveau) ÷ nombre total. DS = valeur avant − valeur après. Parité = actions anciennes ÷ actions nouvelles. Valeur comptable d'un DS (formule fiscale, donnée à l'examen) = valeur d'origine de l'action × DS ÷ valeur avant augmentation. La cession des DS suit le régime des titres auxquels ils sont attachés.",
+   "source": "p. 21-24",
+   "sous": "cp-12a"
+  },
+  {
+   "partie": "I. Titres de participation",
+   "titre": "Achat de TP, frais incorporés (option d'activation)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "261",
+     "intitule": "Titres de participation",
+     "montant": "prix + frais HT"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "État – TVA déductible",
+     "montant": "TVA sur les frais"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "total"
+    }
+   ],
+   "justification": "Coût d'acquisition = prix d'achat + frais d'acquisition : honoraires d'avocat (actes, garantie de passif, pacte), d'experts-comptables ou CAC (due diligence), de banques d'affaires, conseils, courtiers, de notaires ; commissions et frais bancaires ; droits d'enregistrement (mutation). Le choix (incorporation ou charges) est indiqué dans l'annexe.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2024-d1-q5",
+    "cp-nc24-d2-q7"
+   ],
+   "sous": "cp-12b"
+  },
+  {
+   "partie": "I. Titres de participation",
+   "titre": "Achat de TP, frais en charges",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "261",
+     "intitule": "Titres de participation",
+     "montant": "prix d'achat"
+    },
+    {
+     "sens": "D",
+     "compte": "6271",
+     "intitule": "Frais sur titres",
+     "montant": "commissions"
+    },
+    {
+     "sens": "D",
+     "compte": "622",
+     "intitule": "Rémunérations d'intermédiaires et honoraires",
+     "montant": "honoraires"
+    },
+    {
+     "sens": "D",
+     "compte": "63541",
+     "intitule": "Droits de mutation",
+     "montant": "droits"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "État – TVA déductible",
+     "montant": "TVA sur les frais"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "total"
+    }
+   ],
+   "justification": "Option pour les charges. Fiscalement, à l'IS, les frais sont déduits par amortissement sur 5 ans (CGI art. 209-VII) : en charges, on réintègre puis on déduit extra-comptablement chaque année pendant 5 ans (sans amortissement dérogatoire).",
+   "source": "p. 2",
+   "sous": "cp-12b"
+  },
+  {
+   "partie": "I. Titres de participation",
+   "titre": "Frais incorporés : amortissement dérogatoire sur 5 ans",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "68725",
+     "intitule": "Dotations aux amortissements dérogatoires",
+     "montant": "frais ÷ 5 × prorata"
+    },
+    {
+     "sens": "C",
+     "compte": "145",
+     "intitule": "Amortissements dérogatoires",
+     "montant": "frais ÷ 5 × prorata"
+    }
+   ],
+   "justification": "Fiscalement, les frais font partie du coût d'acquisition et sont amortis sur 5 ans ; les TP ne sont pas amortissables en comptabilité : amortissement dérogatoire. ALTO : 18 000 ÷ 5 × 9/12 = 2 700 (2025), 3 600 de 2026 à 2029, 900 en 2030. Mécanisme réservé au compte 261 (aucun pour les TIAP).",
+   "source": "p. 3 ; ALTO",
+   "sous": "cp-12b"
+  },
+  {
+   "partie": "I. Titres de participation",
+   "titre": "Inventaire des TP : dépréciation ou reprise",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "68662",
+     "intitule": "Dotations aux dépréciations des immobilisations financières",
+     "montant": "valeur d'entrée − valeur d'utilité"
+    },
+    {
+     "sens": "C",
+     "compte": "2961",
+     "intitule": "Dépréciation des titres de participation",
+     "montant": "valeur d'entrée − valeur d'utilité"
+    },
+    {
+     "sens": "D",
+     "compte": "2961",
+     "intitule": "Dépréciation des titres de participation",
+     "montant": "reprise"
+    },
+    {
+     "sens": "C",
+     "compte": "78662",
+     "intitule": "Reprises sur dépréciations des immobilisations financières",
+     "montant": "reprise"
+    }
+   ],
+   "justification": "Valeur d'utilité (valeur actuelle) : ce que l'entité accepterait de décaisser pour obtenir la participation si elle devait l'acquérir ; estimée avec la rentabilité, les capitaux propres, la conjoncture, le cours moyen de bourse (pas seulement le cours, trop volatil). Dépréciation si elle est inférieure à la valeur d'entrée ; reprise dans le cas contraire.",
+   "source": "p. 3",
+   "sous": "cp-12b"
+  },
+  {
+   "partie": "I. Titres de participation",
+   "titre": "Cession de TP (au brut)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque (ou 462 Créances sur cessions)",
+     "montant": "prix de cession"
+    },
+    {
+     "sens": "C",
+     "compte": "7671",
+     "intitule": "Produits des cessions d'immobilisations financières",
+     "montant": "prix de cession"
+    },
+    {
+     "sens": "D",
+     "compte": "6671",
+     "intitule": "Valeur comptable des immobilisations financières cédées",
+     "montant": "valeur d'entrée"
+    },
+    {
+     "sens": "C",
+     "compte": "261",
+     "intitule": "Titres de participation",
+     "montant": "valeur d'entrée"
+    },
+    {
+     "sens": "D",
+     "compte": "145",
+     "intitule": "Amortissements dérogatoires",
+     "montant": "cumul"
+    },
+    {
+     "sens": "C",
+     "compte": "78725",
+     "intitule": "Reprises sur amortissements dérogatoires",
+     "montant": "cumul"
+    }
+   ],
+   "justification": "Résultat de cession = prix de cession − valeur comptable (CMP ou PEPS). Reprendre les amortissements dérogatoires l'année de la cession.",
+   "source": "p. 3-4 ; ALTO",
+   "tombe": [
+    "cp-2022-d4-q2"
+   ],
+   "sous": "cp-12b"
+  },
+  {
+   "partie": "I. Titres de participation",
+   "titre": "Dividendes des TP",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "dividende"
+    },
+    {
+     "sens": "C",
+     "compte": "7611",
+     "intitule": "Revenus des titres de participation",
+     "montant": "dividende"
+    }
+   ],
+   "justification": "Produit financier.",
+   "source": "p. 4",
+   "sous": "cp-12b"
+  },
+  {
+   "partie": "I. Titres de participation",
+   "titre": "Souscription de titres non entièrement libérés",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "261",
+     "intitule": "Titres de participation",
+     "montant": "nombre × prix d'émission"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "versé"
+    },
+    {
+     "sens": "C",
+     "compte": "2691",
+     "intitule": "Versements restant à effectuer sur titres de participation non libérés",
+     "montant": "non appelé"
+    }
+   ],
+   "justification": "MAHUX : libération minimale (25 % du nominal + totalité de la prime) : 3 000 × 45 = 135 000 versés, 225 000 restant dû dans 5 ans. Pour des VMP : 503 / 512 / 509 (AUXBOIS).",
+   "source": "p. 22",
+   "tombe": [
+    "cp-2024-d1-q5",
+    "cp-nc24-d2-q7"
+   ],
+   "sous": "cp-12b"
+  },
+  {
+   "partie": "II-III. TIAP et autres titres immobilisés",
+   "titre": "Règle · TIAP : entrée, inventaire, annexe",
+   "lignes": [],
+   "justification": "Coût d'acquisition ; frais : méthode de référence = incorporation au 273 ; option : charges (62 ou 6354). Piège : aucun amortissement dérogatoire pour les frais de TIAP ; la déduction fiscale des frais activés est différée jusqu'à la revente. Inventaire titre par titre à une valeur tenant compte des perspectives d'évolution de l'émetteur, fondée notamment sur la valeur de marché ; dépréciation 68662 / 2973 ; plus-values latentes jamais comptabilisées. Annexe (art. 832-6 PCG) : valeur estimative globale du portefeuille et ses variations.",
+   "source": "p. 4-5",
+   "tombe": [
+    "cp-2022-d4-q3"
+   ],
+   "sous": "cp-12c"
+  },
+  {
+   "partie": "II-III. TIAP et autres titres immobilisés",
+   "titre": "Cession de TIAP au net (art. 221-6 PCG)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque (ou 462)",
+     "montant": "prix de vente"
+    },
+    {
+     "sens": "C",
+     "compte": "273",
+     "intitule": "Titres immobilisés de l'activité de portefeuille",
+     "montant": "valeur d'entrée"
+    },
+    {
+     "sens": "C",
+     "compte": "7672",
+     "intitule": "Produits nets sur cessions de TIAP",
+     "montant": "plus-value"
+    },
+    {
+     "sens": "D",
+     "compte": "6672",
+     "intitule": "Charges nettes sur cessions de TIAP",
+     "montant": "moins-value (si perte)"
+    }
+   ],
+   "justification": "Par dérogation aux autres immobilisations (brut 7671 / 6671), la cession de TIAP s'enregistre obligatoirement au net, comme une VMP. Cession partielle : CUMP ou PEPS. Dividendes : 512 / 7621.",
+   "source": "p. 5",
+   "tombe": [
+    "cp-2022-d4-q2"
+   ],
+   "sous": "cp-12c"
+  },
+  {
+   "partie": "II-III. TIAP et autres titres immobilisés",
+   "titre": "Autres titres immobilisés : achat (méthode de référence)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "271",
+     "intitule": "Titres immobilisés – droit de propriété (ou 272)",
+     "montant": "prix + frais"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "État – TVA déductible",
+     "montant": "TVA sur les frais"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "total"
+    }
+   ],
+   "justification": "Méthode de référence : frais (droits de mutation, honoraires, commissions, frais d'acte) incorporés ; option : charges (62 ou 6354). L'option est globale et permanente : elle s'applique à tous les titres. VALEXA invoque les art. 221-1 et 213-8 du PCG.",
+   "source": "p. 6 ; VALEXA",
+   "sous": "cp-12c"
+  },
+  {
+   "partie": "II-III. TIAP et autres titres immobilisés",
+   "titre": "Obligations 272 achetées entre deux coupons",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "272",
+     "intitule": "Titres immobilisés – droit de créance",
+     "montant": "prix ex-coupon"
+    },
+    {
+     "sens": "D",
+     "compte": "7621",
+     "intitule": "Revenus des titres immobilisés",
+     "montant": "coupon couru payé"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "prix total"
+    }
+   ],
+   "justification": "Le prix décaissé comprend le prix ex-coupon (272) et le coupon couru que l'acheteur rembourse au vendeur (7621).",
+   "source": "p. 6",
+   "sous": "cp-12c"
+  },
+  {
+   "partie": "II-III. TIAP et autres titres immobilisés",
+   "titre": "Autres titres immobilisés : inventaire",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "68662",
+     "intitule": "Dotations aux dépréciations des immobilisations financières",
+     "montant": "moins-value latente"
+    },
+    {
+     "sens": "C",
+     "compte": "2971",
+     "intitule": "Dépréciations des titres immobilisés (ou 2972)",
+     "montant": "moins-value latente"
+    },
+    {
+     "sens": "D",
+     "compte": "27682",
+     "intitule": "Intérêts courus sur titres immobilisés",
+     "montant": "ICNE"
+    },
+    {
+     "sens": "C",
+     "compte": "7621",
+     "intitule": "Revenus des titres immobilisés",
+     "montant": "ICNE"
+    }
+   ],
+   "justification": "Valeur actuelle : titres cotés au cours moyen du dernier mois ; non cotés à la valeur probable de négociation (valeur vénale). Ligne par ligne ; plus-value latente jamais comptabilisée. Obligations : rattacher les intérêts courus depuis le dernier coupon.",
+   "source": "p. 6",
+   "sous": "cp-12c"
+  },
+  {
+   "partie": "II-III. TIAP et autres titres immobilisés",
+   "titre": "Autres titres immobilisés : cession au brut",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque (ou 462)",
+     "montant": "prix + coupon couru"
+    },
+    {
+     "sens": "C",
+     "compte": "7671",
+     "intitule": "Produits des cessions d'immobilisations financières",
+     "montant": "prix ex-coupon"
+    },
+    {
+     "sens": "C",
+     "compte": "7621",
+     "intitule": "Revenus des titres immobilisés",
+     "montant": "coupon couru"
+    },
+    {
+     "sens": "D",
+     "compte": "6671",
+     "intitule": "Valeur comptable des immobilisations financières cédées",
+     "montant": "valeur d'entrée"
+    },
+    {
+     "sens": "C",
+     "compte": "271",
+     "intitule": "Titres immobilisés (ou 272)",
+     "montant": "valeur d'entrée"
+    }
+   ],
+   "justification": "Brut, contrairement aux VMP et TIAP. Cession partielle : CUMP ou PEPS. Obligation vendue entre deux échéances : le coupon couru va en 7621.",
+   "source": "p. 7",
+   "sous": "cp-12c"
+  },
+  {
+   "partie": "IV. VMP",
+   "titre": "Achat de VMP",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "503",
+     "intitule": "Actions (ou 506 Obligations)",
+     "montant": "prix d'achat"
+    },
+    {
+     "sens": "D",
+     "compte": "6271",
+     "intitule": "Frais sur titres",
+     "montant": "frais HT"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "État – TVA déductible",
+     "montant": "TVA"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "total"
+    }
+   ],
+   "justification": "Prix d'achat hors frais ; frais obligatoirement en charges (62…) : incorporation interdite en classe 5.",
+   "source": "p. 7 ; FINEXA",
+   "tombe": [
+    "cp-2025-d2-q5"
+   ],
+   "sous": "cp-12d"
+  },
+  {
+   "partie": "IV. VMP",
+   "titre": "Obligations VMP achetées coupon attaché",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "506",
+     "intitule": "Obligations",
+     "montant": "prix − coupon couru"
+    },
+    {
+     "sens": "D",
+     "compte": "764",
+     "intitule": "Revenus des VMP (ou 5088)",
+     "montant": "coupon couru"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "prix coupon attaché"
+    }
+   ],
+   "justification": "Le coupon couru versé au vendeur est un produit négatif (764), compensé à l'encaissement du coupon. Une cotation en % s'entend coupon détaché. MARABOU utilise 5088 (« on utilise aussi, le plus souvent, 764 »).",
+   "source": "p. 7 ; p. 20, 23",
+   "tombe": [
+    "cp-2025-d2-q5"
+   ],
+   "sous": "cp-12d"
+  },
+  {
+   "partie": "IV. VMP",
+   "titre": "Revenus et intérêts courus des VMP",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "dividende ou coupon"
+    },
+    {
+     "sens": "C",
+     "compte": "764",
+     "intitule": "Revenus des VMP",
+     "montant": "dividende ou coupon"
+    },
+    {
+     "sens": "D",
+     "compte": "5088",
+     "intitule": "Intérêts courus sur obligations",
+     "montant": "ICNE"
+    },
+    {
+     "sens": "C",
+     "compte": "764",
+     "intitule": "Revenus des VMP",
+     "montant": "ICNE"
+    }
+   ],
+   "justification": "Dividendes (503) et coupons (506) en 764 ; ICNE au 31/12.",
+   "source": "p. 8",
+   "tombe": [
+    "cp-2025-d2-q5",
+    "cp-2022-d4-q3"
+   ],
+   "sous": "cp-12d"
+  },
+  {
+   "partie": "IV. VMP",
+   "titre": "Inventaire des VMP",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "68665",
+     "intitule": "Dotations aux dépréciations des éléments financiers",
+     "montant": "moins-value latente"
+    },
+    {
+     "sens": "C",
+     "compte": "5903",
+     "intitule": "Dépréciations des actions VMP (5906 obligations)",
+     "montant": "moins-value latente"
+    }
+   ],
+   "justification": "Titres cotés au cours moyen du dernier mois ; non cotés à la valeur probable de négociation ; ligne par ligne ; plus-value latente interdite. Reprise 5903 / 78665.",
+   "source": "p. 8",
+   "tombe": [
+    "cp-2022-d4-q3"
+   ],
+   "sous": "cp-12d"
+  },
+  {
+   "partie": "IV. VMP",
+   "titre": "Cession de VMP au net",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque (ou 465 Créances sur cessions de VMP)",
+     "montant": "prix de vente"
+    },
+    {
+     "sens": "C",
+     "compte": "503",
+     "intitule": "Actions (ou 506)",
+     "montant": "coût d'entrée"
+    },
+    {
+     "sens": "C",
+     "compte": "7673",
+     "intitule": "Produits nets sur cessions de VMP",
+     "montant": "plus-value"
+    },
+    {
+     "sens": "D",
+     "compte": "6673",
+     "intitule": "Charges nettes sur cessions de VMP",
+     "montant": "moins-value (si perte)"
+    }
+   ],
+   "justification": "Résultat de cession enregistré directement. Cession partielle : CUMP ou PEPS.",
+   "source": "p. 8",
+   "tombe": [
+    "cp-2022-d4-q2"
+   ],
+   "sous": "cp-12d"
+  },
+  {
+   "partie": "TOP exercices",
+   "titre": "ALTO SA · Titres de participation",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "261",
+     "intitule": "Titres de participation",
+     "montant": "498 000"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "État – TVA déductible",
+     "montant": "3 600"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "501 600"
+    },
+    {
+     "sens": "D",
+     "compte": "68725",
+     "intitule": "Dotations aux amortissements dérogatoires",
+     "montant": "2 700"
+    },
+    {
+     "sens": "C",
+     "compte": "145",
+     "intitule": "Amortissements dérogatoires",
+     "montant": "2 700"
+    },
+    {
+     "sens": "D",
+     "compte": "68662",
+     "intitule": "Dotations aux dépréciations des immobilisations financières",
+     "montant": "38 000"
+    },
+    {
+     "sens": "C",
+     "compte": "2961",
+     "intitule": "Dépréciation des titres de participation",
+     "montant": "38 000"
+    }
+   ],
+   "justification": "01/04/2025 : 4 000 actions BÊTA (35 %, objectif de contrôle : TP) à 120 € + due diligence 18 000 € HT incorporée : 498 000 €. 31/12/2025 : dérogatoire 2 700 ; valeur d'utilité 460 000 : dépréciation 38 000. 2026 : dividende 15 000 (512 / 7611, le 05/06) ; dérogatoire 3 600 ; valeur d'utilité 510 000 : reprise 38 000 (2961 / 78662). 01/04/2030 : dotation dérogatoire 2030 de 900 € (18 000 ÷ 5 × 3/12) ; cession à 145 € : 512 / 7671 580 000 ; 6671 / 261 498 000 ; plus-value 82 000 ; reprise de tout le dérogatoire 145 / 78725 18 000 (2 700 + 4 × 3 600 + 900). Le corrigé reprenait 18 000 sans passer la dotation de 2030.",
+   "source": "p. 10-11",
+   "sous": "cp-12b"
+  },
+  {
+   "partie": "TOP exercices",
+   "titre": "VALEXA · Titres 271 (OMEGA non cotés, ALPHA cotés)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "2711",
+     "intitule": "Titres immobilisés – OMEGA",
+     "montant": "30 800"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "État – TVA déductible",
+     "montant": "100"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "30 900"
+    },
+    {
+     "sens": "D",
+     "compte": "2711",
+     "intitule": "Titres immobilisés – ALPHA",
+     "montant": "30 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6271",
+     "intitule": "Frais sur titres",
+     "montant": "200"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "État – TVA déductible",
+     "montant": "40"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "30 240"
+    },
+    {
+     "sens": "D",
+     "compte": "68662",
+     "intitule": "Dotations aux dépréciations",
+     "montant": "5 300"
+    },
+    {
+     "sens": "C",
+     "compte": "2971",
+     "intitule": "Dépréciations OMEGA et ALPHA",
+     "montant": "5 300"
+    }
+   ],
+   "justification": "OMEGA : 200 × 150 + 300 + 500 = 30 800 (154 €) ; valeur probable 140 € : dépréciation 2 800. ALPHA : 500 × 60, frais en charges ; cours moyen 55 € : dépréciation 2 500. N+1 : dividende OMEGA 1 000 (512 / 7621) ; cession de 200 ALPHA à 58 € : 512 / 7671 11 600 ; 6671 / 2711 12 000 ; au 31/12/N+1 : OMEGA 152 € → dépréciation 400, reprise 2 400 ; ALPHA 62 € → reprise 2 500 ; total 4 900 (2971 / 78662).",
+   "source": "p. 12-14",
+   "sous": "cp-12c"
+  },
+  {
+   "partie": "TOP exercices",
+   "titre": "VALEXA · Obligations 272",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "2721",
+     "intitule": "Titres immobilisés – obligations",
+     "montant": "101 000"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "État – TVA déductible",
+     "montant": "200"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "101 200"
+    },
+    {
+     "sens": "D",
+     "compte": "27682",
+     "intitule": "Intérêts courus sur titres immobilisés",
+     "montant": "3 000"
+    },
+    {
+     "sens": "C",
+     "compte": "7621",
+     "intitule": "Revenus des titres immobilisés",
+     "montant": "3 000"
+    },
+    {
+     "sens": "D",
+     "compte": "68662",
+     "intitule": "Dotations aux dépréciations",
+     "montant": "4 000"
+    },
+    {
+     "sens": "C",
+     "compte": "29721",
+     "intitule": "Dépréciation des obligations",
+     "montant": "4 000"
+    }
+   ],
+   "justification": "01/04/N : 100 obligations au pair (1 000 €), 4 %, coupon le 31/03, frais 1 000 € HT incorporés. ICNE 4 000 × 9/12 = 3 000. Cours moyen 970 € < 1 010 € : dépréciation 4 000. 31/03/N+1 : 512 4 000 / 27682 3 000 / 7621 1 000. 01/11/N+1 : vente à 990 € ex-coupon : 512 101 333 / 7671 99 000 / 7621 2 333 (7 mois) ; 6671 / 2721 101 000 ; 31/12/N+1 : reprise 4 000.",
+   "source": "p. 14-15",
+   "sous": "cp-12c"
+  },
+  {
+   "partie": "TOP exercices",
+   "titre": "FINANCIÈRE SEYNE · TIAP",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "2731",
+     "intitule": "TIAP – SOLARIS",
+     "montant": "103 000"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "État – TVA déductible",
+     "montant": "600"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "103 600"
+    },
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "69 000"
+    },
+    {
+     "sens": "C",
+     "compte": "2731",
+     "intitule": "TIAP – SOLARIS",
+     "montant": "63 800"
+    },
+    {
+     "sens": "C",
+     "compte": "7672",
+     "intitule": "Produits nets sur cessions de TIAP",
+     "montant": "5 200"
+    },
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "95 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6672",
+     "intitule": "Charges nettes sur cessions de TIAP",
+     "montant": "5 000"
+    },
+    {
+     "sens": "C",
+     "compte": "2732",
+     "intitule": "TIAP – VOLTA",
+     "montant": "100 000"
+    }
+   ],
+   "justification": "SOLARIS : 1 000 à 100 € + 3 000 frais activés (103 €). VOLTA : 500 à 200 €, frais 2 000 en charges (6271). Dividendes 4 500 (512 / 7621). 31/12/N : SOLARIS 98 € → dépréciation 5 000 (68662 / 2973) ; VOLTA 210 € → rien (prudence). 01/04/N+1 : 500 SOLARIS à 110 € + 1 500 (113 €) : 56 500. CUMP 159 500 ÷ 1 500 = 106,33 ; cession de 600 à 115 € : +5 200 (PEPS : 61 800, +7 200). VOLTA vendus 190 € : −5 000. 31/12/N+1 : 900 SOLARIS, 95 700 contre 91 800 : dépréciation 3 900, reprise 1 100.",
+   "source": "p. 16-19",
+   "tombe": [
+    "cp-2022-d4-q1",
+    "cp-2022-d4-q2"
+   ],
+   "sous": "cp-12c"
+  },
+  {
+   "partie": "TOP exercices",
+   "titre": "FINEXA · Actions VMP",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "503",
+     "intitule": "Actions",
+     "montant": "8 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6271",
+     "intitule": "Frais sur titres",
+     "montant": "100"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "État – TVA déductible",
+     "montant": "20"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "8 120"
+    },
+    {
+     "sens": "D",
+     "compte": "68665",
+     "intitule": "Dotations aux dépréciations des VMP",
+     "montant": "600"
+    },
+    {
+     "sens": "C",
+     "compte": "5903",
+     "intitule": "Dépréciations des VMP",
+     "montant": "600"
+    },
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "8 500"
+    },
+    {
+     "sens": "C",
+     "compte": "503",
+     "intitule": "Actions",
+     "montant": "8 000"
+    },
+    {
+     "sens": "C",
+     "compte": "7673",
+     "intitule": "Produits nets sur cessions de VMP",
+     "montant": "500"
+    }
+   ],
+   "justification": "15/09/N : 100 actions à 80 €. 31/12/N : cours moyen 74 € : dépréciation (80 − 74) × 100 = 600 € (montant corrigé par le prof). 10/05/N+1 : dividende 300 (512 / 764). 20/09/N+1 : vente à 85 € : plus-value 500. 31/12/N+1 : reprise 5903 / 78665 600.",
+   "source": "p. 19-20 ; capture du 05/12/2026",
+   "sous": "cp-12d"
+  },
+  {
+   "partie": "TOP exercices",
+   "titre": "WARIOR II · Obligations VMP coupon attaché",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "506",
+     "intitule": "Obligations",
+     "montant": "8 826,40"
+    },
+    {
+     "sens": "D",
+     "compte": "764",
+     "intitule": "Revenus des VMP",
+     "montant": "133,60"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "8 960"
+    },
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "9 200"
+    },
+    {
+     "sens": "C",
+     "compte": "506",
+     "intitule": "Obligations",
+     "montant": "8 826,40"
+    },
+    {
+     "sens": "C",
+     "compte": "764",
+     "intitule": "Revenus des VMP",
+     "montant": "293,60"
+    },
+    {
+     "sens": "C",
+     "compte": "7673",
+     "intitule": "Produits nets sur cessions de VMP",
+     "montant": "80"
+    }
+   ],
+   "justification": "01/06/2012 : 80 obligations (VN 100, 4 %, échéance 31/12) à 112 € coupon attaché ; coupon couru 5 mois : 1,67 € ; valeur 110,33 €. 01/12/2012 : vente à 115 € ; coupon 11 mois : 3,67 € ; valeur 111,33 € ; plus-value 80 €. Impact sur le résultat : 80 + (293,60 − 133,60) = 240 € (coupon de 6 mois de détention : 2 € × 80).",
+   "source": "p. 20-21",
+   "sous": "cp-12d"
+  },
+  {
+   "partie": "TOP exercices",
+   "titre": "MARABOU · Obligations VMP achetées avant l'échéance",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "506",
+     "intitule": "Obligations",
+     "montant": "66 750"
+    },
+    {
+     "sens": "D",
+     "compte": "5088",
+     "intitule": "Intérêts courus sur obligations",
+     "montant": "1 250"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "68 000"
+    },
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "69 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6673",
+     "intitule": "Charges nettes sur cessions de VMP",
+     "montant": "40"
+    },
+    {
+     "sens": "C",
+     "compte": "506",
+     "intitule": "Obligations",
+     "montant": "66 750"
+    },
+    {
+     "sens": "C",
+     "compte": "5088",
+     "intitule": "Intérêts courus sur obligations",
+     "montant": "1 250"
+    },
+    {
+     "sens": "C",
+     "compte": "764",
+     "intitule": "Revenus des VMP",
+     "montant": "1 040"
+    }
+   ],
+   "justification": "01/07/2012 : 500 obligations (VN 100, 5 %, échéance 31/12) à 136 € coupon attaché ; coupon couru 6 mois 2,50 € (1 250) ; obligation 133,50 € (66 750). 01/12/2012 : vente à 138 € (69 000) ; coupon 11 mois 4,58 € (2 290, dont 1 250 déjà payés à l'achat et 1 040 de revenu pour MARABOU) ; obligation seule 133,42 € (66 710) ; moins-value 66 710 − 66 750 = −40 €. Le corrigé écrivait 133,60 € (66 800) et 90 € de moins-value : son écriture d'achat n'était pas équilibrée. Avec 764 à l'achat, la cession crédite 764 de 2 290 €.",
+   "source": "p. 23",
+   "sous": "cp-12d"
+  },
+  {
+   "partie": "TOP exercices",
+   "titre": "MAHUX / JSOUSCRIS · DS et souscription (TP)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "261",
+     "intitule": "Titres de participation",
+     "montant": "360 000"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "135 000"
+    },
+    {
+     "sens": "C",
+     "compte": "2691",
+     "intitule": "Versements restant à effectuer sur TP non libérés",
+     "montant": "225 000"
+    },
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "120 000"
+    },
+    {
+     "sens": "C",
+     "compte": "7671",
+     "intitule": "Produits des cessions d'immobilisations financières",
+     "montant": "120 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6671",
+     "intitule": "Valeur comptable des immobilisations financières cédées",
+     "montant": "78 660"
+    },
+    {
+     "sens": "C",
+     "compte": "261",
+     "intitule": "Titres de participation",
+     "montant": "78 660"
+    }
+   ],
+   "justification": "MAHUX : 60 000 actions ; augmentation de 30 000 à 120 € ; valeur 180 €. Après : 14 400 000 ÷ 90 000 = 160 € ; DS = 20 € ; parité 2. JSOUSCRIS (12 000 actions à 118 €) vend 6 000 DS et souscrit 3 000 actions. Valeur d'un DS : 118 × 20 ÷ 180 = 13,11 € ; plus-value 6,89 € par DS. Libération : 25 € + prime 20 € = 45 € par action. Après : 15 000 actions sur 90 000 (16,67 %) : TP.",
+   "source": "p. 21-22",
+   "tombe": [
+    "cp-2024-d1-q5",
+    "cp-nc24-d2-q7"
+   ],
+   "sous": "cp-12b"
+  },
+  {
+   "partie": "TOP exercices",
+   "titre": "AUXBOIS / FREUDON · DS et souscription (VMP)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "503",
+     "intitule": "Actions",
+     "montant": "2 400"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "1 800"
+    },
+    {
+     "sens": "C",
+     "compte": "509",
+     "intitule": "Versements restant à effectuer sur VMP non libérées",
+     "montant": "600"
+    },
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "668"
+    },
+    {
+     "sens": "C",
+     "compte": "503",
+     "intitule": "Actions",
+     "montant": "268"
+    },
+    {
+     "sens": "C",
+     "compte": "7673",
+     "intitule": "Produits nets sur cessions de VMP",
+     "montant": "400"
+    }
+   ],
+   "justification": "AUXBOIS : 100 000 actions de 10 € ; augmentation de 20 000 à 20 € ; valeur 30 €. Après : 3 400 000 ÷ 120 000 = 28,33 € ; DS 1,67 € ; parité 5. FREUDON (1 000 actions à 12 €) vend 400 DS, souscrit 600 ÷ 5 = 120 actions libérées de moitié (600 de nominal + 1 200 de prime). Valeur d'un DS : 12 × 1,67 ÷ 30 = 0,67 €. Classement en VMP choisi par le prof (non précisé).",
+   "source": "p. 24",
+   "sous": "cp-12d"
+  }
+ ],
+ "cartes": [
+  {
+   "id": "cp-12-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Titres de participation : définition ?",
+   "verso": "Possession durable utile à l'activité : influence ou contrôle (261).",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2022-d4-q1"
+   ],
+   "sous": "cp-12a"
+  },
+  {
+   "id": "cp-12-c02",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Présomption de TP ?",
+   "verso": "Plus de 10 % du capital, ou titres acquis par OPA ou OPE.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2024-d1-q5",
+    "cp-nc24-d2-q7"
+   ],
+   "sous": "cp-12a"
+  },
+  {
+   "id": "cp-12-c03",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "TIAP : définition ?",
+   "verso": "Activité de portefeuille pour une rentabilité à terme, sans intervention dans la gestion (273).",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2022-d4-q1"
+   ],
+   "sous": "cp-12a"
+  },
+  {
+   "id": "cp-12-c04",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Comptes 271 et 272 ?",
+   "verso": "271 : actions conservées durablement ; 272 : obligations conservées durablement.",
+   "source": "p. 1",
+   "sous": "cp-12a"
+  },
+  {
+   "id": "cp-12-c05",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "VMP : définition et comptes ?",
+   "verso": "Gain à court terme ou placement de trésorerie : 503 actions, 506 obligations.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2022-d4-q1"
+   ],
+   "sous": "cp-12a"
+  },
+  {
+   "id": "cp-12-c06",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Cession au brut ou au net ?",
+   "verso": "Brut : 261, 271, 272 (7671 / 6671) ; net : 273 et VMP (7672/6672, 7673/6673).",
+   "source": "p. 9",
+   "tombe": [
+    "cp-2022-d4-q2"
+   ],
+   "sous": "cp-12a"
+  },
+  {
+   "id": "cp-12-c07",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Méthodes pour les titres cédés d'une même ligne ?",
+   "verso": "CUMP ou PEPS, au choix, puis permanence et annexe.",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2022-d4-q2"
+   ],
+   "sous": "cp-12a"
+  },
+  {
+   "id": "cp-12-c08",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Valeur comptable d'un DS ?",
+   "verso": "Valeur d'origine de l'action × DS ÷ valeur avant augmentation.",
+   "source": "p. 21",
+   "sous": "cp-12a"
+  },
+  {
+   "id": "cp-12-c09",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Frais d'acquisition de TP ?",
+   "verso": "Incorporés au coût ou en charges, au choix, indiqué dans l'annexe.",
+   "source": "p. 2",
+   "sous": "cp-12b"
+  },
+  {
+   "id": "cp-12-c10",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Fiscalité des frais de TP incorporés ?",
+   "verso": "Amortissement dérogatoire sur 5 ans (68725 / 145), art. 209-VII CGI.",
+   "source": "p. 2-3",
+   "sous": "cp-12b"
+  },
+  {
+   "id": "cp-12-c11",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Valeur d'inventaire des TP ?",
+   "verso": "Valeur d'utilité : ce que l'entité paierait pour acquérir la participation.",
+   "source": "p. 3",
+   "sous": "cp-12b"
+  },
+  {
+   "id": "cp-12-c12",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Dépréciation des TP : comptes ?",
+   "verso": "68662 / 2961 ; reprise 2961 / 78662.",
+   "source": "p. 3",
+   "sous": "cp-12b"
+  },
+  {
+   "id": "cp-12-c13",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Dividendes de TP ?",
+   "verso": "512 / 7611.",
+   "source": "p. 4",
+   "sous": "cp-12b"
+  },
+  {
+   "id": "cp-12-c14",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Amortissement dérogatoire des frais de TIAP ?",
+   "verso": "Aucun : réservé au 261 ; déduction différée à la revente.",
+   "source": "p. 4",
+   "sous": "cp-12c"
+  },
+  {
+   "id": "cp-12-c15",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Information en annexe sur les TIAP ?",
+   "verso": "Valeur estimative globale du portefeuille et ses variations (art. 832-6 PCG).",
+   "source": "p. 5",
+   "sous": "cp-12c"
+  },
+  {
+   "id": "cp-12-c16",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Valeur d'inventaire des titres cotés (271/272, VMP) ?",
+   "verso": "Cours moyen du dernier mois ; non cotés : valeur probable de négociation.",
+   "source": "p. 6, 8",
+   "tombe": [
+    "cp-2022-d4-q3"
+   ],
+   "sous": "cp-12c"
+  },
+  {
+   "id": "cp-12-c17",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "ICNE sur obligations immobilisées ?",
+   "verso": "27682 / 7621.",
+   "source": "p. 6",
+   "sous": "cp-12c"
+  },
+  {
+   "id": "cp-12-c18",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Dividendes et coupons de 271, 272, 273 ?",
+   "verso": "512 / 7621.",
+   "source": "p. 5-6",
+   "sous": "cp-12c"
+  },
+  {
+   "id": "cp-12-c19",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Frais d'achat de VMP ?",
+   "verso": "Obligatoirement en charges.",
+   "source": "p. 7",
+   "tombe": [
+    "cp-2025-d2-q5"
+   ],
+   "sous": "cp-12d"
+  },
+  {
+   "id": "cp-12-c20",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Coupon couru payé à l'achat d'une obligation VMP ?",
+   "verso": "Débit 764 (produit négatif), ou 5088.",
+   "source": "p. 7, 23",
+   "tombe": [
+    "cp-2025-d2-q5"
+   ],
+   "sous": "cp-12d"
+  },
+  {
+   "id": "cp-12-c21",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Dépréciation des VMP : comptes ?",
+   "verso": "68665 / 5903 (5906) ; reprise 78665.",
+   "source": "p. 8",
+   "tombe": [
+    "cp-2022-d4-q3"
+   ],
+   "sous": "cp-12d"
+  },
+  {
+   "id": "cp-12-c22",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "ICNE sur obligations VMP ?",
+   "verso": "5088 / 764.",
+   "source": "p. 8",
+   "tombe": [
+    "cp-2025-d2-q5",
+    "cp-2022-d4-q3"
+   ],
+   "sous": "cp-12d"
+  },
+  {
+   "id": "cp-12-c23",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Cotation d'une obligation en % ?",
+   "verso": "S'entend coupon détaché.",
+   "source": "p. 20",
+   "sous": "cp-12d"
+  },
+  {
+   "id": "cp-12-c24",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Cession de DS : régime ?",
+   "verso": "Celui des titres auxquels ils sont attachés.",
+   "source": "p. 22",
+   "sous": "cp-12a"
+  },
+  {
+   "id": "cp-12-c25",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Titres de participation non libérés ?",
+   "verso": "Le non-versé au crédit du 2691 (509 pour des VMP).",
+   "source": "p. 22",
+   "tombe": [
+    "cp-2024-d1-q5",
+    "cp-nc24-d2-q7"
+   ],
+   "sous": "cp-12b"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Classement : TP (participer à la gestion), TIAP (rentabilité sans gestion), VMP (gain à court terme)",
+   "question": "Justifier la classification à l'entrée des actions MADOC, VTT et VELEC.",
+   "annee": 2022,
+   "dossier": 4,
+   "numero": "4.1",
+   "ref": "cp-2022-d4-q1",
+   "fois": 1
+  },
+  {
+   "regle": "Cession de TP, de TIAP et de VMP (résultat de cession)",
+   "question": "Évaluer et comptabiliser les cessions de titres de 2022 (MADOC +300 000, VTT −1 000, VELEC +1 000).",
+   "annee": 2022,
+   "dossier": 4,
+   "numero": "4.2",
+   "ref": "cp-2022-d4-q2",
+   "fois": 1
+  },
+  {
+   "regle": "Inventaire : reprise de dépréciation des titres sortis, dépréciation des VMP, intérêts courus 5088 / 764",
+   "question": "Opérations d'inventaire du portefeuille au 31/12/2022.",
+   "annee": 2022,
+   "dossier": 4,
+   "numero": "4.3",
+   "ref": "cp-2022-d4-q3",
+   "fois": 1
+  },
+  {
+   "regle": "Titres reçus en rémunération d'un apport : titres de participation chez l'apporteur ; non-libéré en 269",
+   "question": "Écritures de l'apport chez la société apporteuse et classement des titres reçus (2024 et Nouvelle-Calédonie 2024).",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "cp-2024-d1-q5",
+   "fois": 2
+  },
+  {
+   "regle": "Obligations acquises dans une stratégie de court terme : VMP (506), intérêts courus",
+   "question": "Écritures chez un souscripteur de BSO puis d'obligations, en 2023 et 2024.",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.5",
+   "ref": "cp-2025-d2-q5",
+   "fois": 1
+  }
+ ],
+ "points_cles": [
+  {
+   "sous": "cp-12a",
+   "texte": "TP (> 10 %, influence) 261 ; TIAP 273 ; autres titres immobilisés 271/272 ; VMP 503/506."
+  },
+  {
+   "sous": "cp-12a",
+   "texte": "Brut (7671/6671) pour 261, 271, 272 ; net pour 273 (7672/6672) et VMP (7673/6673)."
+  },
+  {
+   "sous": "cp-12a",
+   "texte": "CUMP ou PEPS, permanence ; plus-values latentes jamais comptabilisées ; ligne par ligne."
+  },
+  {
+   "sous": "cp-12b",
+   "texte": "TP : frais incorporés ou en charges ; fiscalement amortis sur 5 ans (68725 / 145)."
+  },
+  {
+   "sous": "cp-12b",
+   "texte": "TP : valeur d'utilité ; 68662 / 2961 ; dividendes 7611 ; reprise du dérogatoire à la cession."
+  },
+  {
+   "sous": "cp-12c",
+   "texte": "TIAP et 271/272 : frais incorporés (référence) ou charges ; pas de dérogatoire pour les TIAP ; annexe TIAP (832-6)."
+  },
+  {
+   "sous": "cp-12c",
+   "texte": "271/272 : cours moyen du dernier mois ; 27682 / 7621 pour les ICNE ; coupon couru à la vente en 7621."
+  },
+  {
+   "sous": "cp-12d",
+   "texte": "VMP : frais en charges ; coupon couru à l'achat au débit du 764 ; 68665 / 5903 ; cession au net."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Classement, tableau comparatif, DS",
+   "sous": "cp-12a",
+   "parties": "p. 1, 9, 21-24"
+  },
+  {
+   "titre": "Titres de participation et ALTO",
+   "sous": "cp-12b",
+   "parties": "p. 2-4, 10-11"
+  },
+  {
+   "titre": "TIAP, 271/272, VALEXA, SEYNE",
+   "sous": "cp-12c",
+   "parties": "p. 4-7, 12-19"
+  },
+  {
+   "titre": "VMP, FINEXA, WARIOR, MARABOU",
+   "sous": "cp-12d",
+   "parties": "p. 7-8, 19-24"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "cp-12-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Le portefeuille de la SA Kestrel",
+   "duree": 180,
+   "documents": "Liste des comptes du plan comptable général, à l'exclusion de toute autre information. Calculatrice autorisée (session 2027).",
+   "consignes": "Le sujet comporte des dossiers indépendants. Toute information calculée doit être justifiée. Les écritures comptables doivent comporter les numéros et les noms des comptes et un libellé. Si le sujet vous conduit à formuler une hypothèse, mentionnez-la explicitement.",
+   "chapitres": [
+    "cp-12"
+   ],
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Classer les titres",
+     "points": 4,
+     "contexte": "La SA Kestrel (clôture au 31/12) détient : a) 30 % du capital de la SAS Brume, dont elle siège au conseil ; b) 2 % de la coopérative agricole Terroir, actions obligatoires pour en être adhérente ; c) des obligations d'État conservées jusqu'à l'échéance pour leurs coupons ; d) des actions de start-up acquises par son service d'investissement pour les revendre dans 5 à 8 ans, sans intervenir dans leur gestion ; e) des actions cotées achetées en décembre pour être revendues en janvier.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 2.5,
+       "texte": "Classer chacun des titres a à e en justifiant."
+      },
+      {
+       "num": "1.2",
+       "points": 1.5,
+       "texte": "Pour chaque catégorie, indiquer le traitement des frais d'acquisition et la méthode d'enregistrement des cessions."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Les titres Brume",
+     "points": 6,
+     "contexte": "Le 01/03/N, Kestrel acquiert 3 000 actions de la SAS Brume (30 %) à 80 € ; elle paie 12 000 € HT d'honoraires d'audit (TVA 20 %) et 1 200 € de droits de mutation. Elle incorpore les frais au coût des titres. Valeur d'utilité du lot : 230 000 € au 31/12/N ; 260 000 € au 31/12/N+1. Dividende de 9 000 € encaissé le 15/06/N+1. Le 01/07/N+3, Kestrel cède 1 000 actions à 95 €.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 1.5,
+       "texte": "Calculer le coût d'entrée et comptabiliser l'acquisition."
+      },
+      {
+       "num": "2.2",
+       "points": 1,
+       "texte": "Justifier et comptabiliser l'amortissement dérogatoire de N."
+      },
+      {
+       "num": "2.3",
+       "points": 1.5,
+       "texte": "Comptabiliser les écritures d'inventaire de N et de N+1 relatives à la valeur des titres."
+      },
+      {
+       "num": "2.4",
+       "points": 0.5,
+       "texte": "Comptabiliser le dividende."
+      },
+      {
+       "num": "2.5",
+       "points": 1.5,
+       "texte": "Comptabiliser la cession du 01/07/N+3 et indiquer le sort des amortissements dérogatoires."
+      }
+     ]
+    },
+    {
+     "num": 3,
+     "titre": "TIAP et obligations immobilisées",
+     "points": 5,
+     "contexte": "TIAP : 2 000 actions Nova achetées 50 € (frais 2 000 € activés) en N ; 1 000 actions Nova achetées 56 € (frais 1 000 € activés) en N+1 ; le 15/09/N+1, cession de 1 500 actions à 60 € ; méthode du CUMP. Obligations 272 : le 01/07/N, achat au pair de 200 obligations de 1 000 €, taux 3 %, coupon annuel le 30/06 ; frais 800 € HT activés ; cours moyen de décembre N : 990 €.",
+     "questions": [
+      {
+       "num": "3.1",
+       "points": 2,
+       "texte": "Calculer le résultat de cession des actions Nova selon le CUMP, puis selon le PEPS, et comptabiliser la cession (CUMP)."
+      },
+      {
+       "num": "3.2",
+       "points": 0.5,
+       "texte": "Quelle information l'annexe doit-elle donner sur les TIAP ?"
+      },
+      {
+       "num": "3.3",
+       "points": 2.5,
+       "texte": "Comptabiliser l'achat des obligations et les écritures d'inventaire au 31/12/N."
+      }
+     ]
+    },
+    {
+     "num": 4,
+     "titre": "Les VMP",
+     "points": 5,
+     "contexte": "a) Le 01/10/N, Kestrel achète 400 actions cotées à 25 € comme placement de trésorerie ; frais 60 € HT. Cours moyen de décembre N : 22 €. Vente le 15/03/N+1 à 27 €. b) Le 01/04/N, elle achète 100 obligations (VN 500 €, 6 %, coupon le 31/12) à 515 € coupon attaché. c) Kestrel détient en VMP 200 actions Arpège achetées 30 €. Arpège augmente son capital (1 action nouvelle pour 4 anciennes) à 40 € alors que l'action vaut 50 € : la valeur après augmentation est de 48 €. Kestrel vend ses 200 DS au prix de 2 €.",
+     "questions": [
+      {
+       "num": "4.1",
+       "points": 2,
+       "texte": "Situation a : comptabiliser l'achat, l'inventaire de N et la cession."
+      },
+      {
+       "num": "4.2",
+       "points": 1.5,
+       "texte": "Situation b : comptabiliser l'achat en distinguant le coupon couru."
+      },
+      {
+       "num": "4.3",
+       "points": 1.5,
+       "texte": "Situation c : vérifier la valeur du DS, calculer sa valeur comptable et comptabiliser la cession."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "a) 30 % (plus de 10 %) et présence au conseil : influence durable : titres de participation (261).",
+      "b) Actions obligatoires pour être adhérent : autres titres immobilisés, droit de propriété (271).",
+      "c) Obligations conservées pour leurs coupons : autres titres immobilisés, droit de créance (272).",
+      "d) Activité de portefeuille, rentabilité à terme, sans intervention dans la gestion : TIAP (273).",
+      "e) Gain à très court terme : VMP (503)."
+     ],
+     "bareme": "0,5 × 5"
+    },
+    "1.2": {
+     "texte": [
+      "TP : frais incorporés ou en charges au choix ; cession au brut (7671 / 6671).",
+      "271/272 et TIAP : méthode de référence = incorporation, option charges ; cession au brut pour 271/272, au net pour les TIAP (7672 / 6672).",
+      "VMP : frais obligatoirement en charges ; cession au net (7673 / 6673)."
+     ],
+     "bareme": "0,5 × 3"
+    },
+    "2.1": {
+     "texte": [
+      "Coût d'entrée = 3 000 × 80 + 12 000 + 1 200 = 253 200 € (84,40 € par action).",
+      "01/03/N : 261 253 200 et 44566 2 400 au débit ; 512 255 600 au crédit."
+     ],
+     "bareme": "0,75 + 0,75"
+    },
+    "2.2": {
+     "texte": [
+      "Fiscalement (art. 209-VII CGI), les frais d'acquisition des TP sont amortis sur 5 ans ; comptablement, les TP ne s'amortissent pas : amortissement dérogatoire.",
+      "N : 13 200 ÷ 5 × 10/12 = 2 200 € : 68725 / 145."
+     ],
+     "bareme": "0,5 + 0,5"
+    },
+    "2.3": {
+     "texte": [
+      "31/12/N : valeur d'utilité 230 000 < 253 200 : dépréciation 23 200 € : 68662 / 2961 (prudence).",
+      "31/12/N+1 : valeur d'utilité 260 000 > 253 200 : la dépréciation devient sans objet : reprise 2961 / 78662, 23 200 € ; la plus-value latente n'est pas comptabilisée. Dérogatoire N+1 : 2 640 €."
+     ],
+     "bareme": "0,75 + 0,75"
+    },
+    "2.4": {
+     "texte": [
+      "15/06/N+1 : 512 / 7611, 9 000 €."
+     ],
+     "bareme": "0,5"
+    },
+    "2.5": {
+     "texte": [
+      "Prix : 1 000 × 95 = 95 000 € : 512 / 7671. Valeur d'entrée : 1 000 × 84,40 = 84 400 € : 6671 / 261. Plus-value 10 600 €.",
+      "Les amortissements dérogatoires des titres cédés sont repris l'année de la cession (145 / 78725). Cumul au 01/07/N+3 : 2 200 + 2 640 + 2 640 + 1 320 = 8 800 € ; quote-part des titres cédés (1/3) : 2 933 €."
+     ],
+     "bareme": "1 + 0,5"
+    },
+    "3.1": {
+     "texte": [
+      "Lot 1 : 102 000 € (51 €) ; lot 2 : 57 000 € (57 €) ; CUMP = 159 000 ÷ 3 000 = 53 €.",
+      "CUMP : prix 1 500 × 60 = 90 000 ; valeur 79 500 ; plus-value 10 500 €. PEPS : 1 500 titres du lot 1 à 51 € = 76 500 ; plus-value 13 500 €.",
+      "Cession au net : 512 90 000 / 273 79 500 / 7672 10 500."
+     ],
+     "bareme": "0,5 + 0,75 + 0,75"
+    },
+    "3.2": {
+     "texte": [
+      "Art. 832-6 du PCG : valeur estimative globale du portefeuille de TIAP et ses variations au cours de l'exercice."
+     ],
+     "bareme": "0,5"
+    },
+    "3.3": {
+     "texte": [
+      "01/07/N : 272 200 800 et 44566 160 / 512 200 960 (méthode de référence : frais incorporés).",
+      "31/12/N : ICNE = 200 000 × 3 % × 6/12 = 3 000 € : 27682 / 7621.",
+      "Valeur actuelle = 200 × 990 = 198 000 < 200 800 : dépréciation 2 800 € : 68662 / 2972."
+     ],
+     "bareme": "0,75 + 0,75 + 1"
+    },
+    "4.1": {
+     "texte": [
+      "01/10/N : 503 10 000 ; 6271 60 ; 44566 12 / 512 10 072 (frais obligatoirement en charges).",
+      "31/12/N : (25 − 22) × 400 = 1 200 € : 68665 / 5903.",
+      "15/03/N+1 : 512 10 800 / 503 10 000 / 7673 800 ; reprise 5903 / 78665 1 200."
+     ],
+     "bareme": "0,5 + 0,75 + 0,75"
+    },
+    "4.2": {
+     "texte": [
+      "Coupon couru du 01/01 au 01/04 : 500 × 6 % × 3/12 = 7,50 € ; valeur de l'obligation : 515 − 7,50 = 507,50 €.",
+      "01/04/N : 506 50 750 et 764 750 au débit ; 512 51 500 au crédit (le coupon couru est un produit négatif, compensé à l'encaissement du coupon du 31/12)."
+     ],
+     "bareme": "0,75 + 0,75"
+    },
+    "4.3": {
+     "texte": [
+      "Valeur après = (4 × 50 + 40) ÷ 5 = 48 € ; DS = 50 − 48 = 2 €.",
+      "Valeur comptable d'un DS = 30 × 2 ÷ 50 = 1,20 €.",
+      "Cession (régime des VMP) : 512 400 / 503 240 / 7673 160."
+     ],
+     "bareme": "0,5 × 3"
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "FINEXA (TOP EXO 4) : dépréciation de 480 € calculée « (74 − 80) × 80 ».",
+   "raison": "Corrigé par le prof (capture du 05/12/2026) : (80 − 74) × 100 = 600 € ; la reprise de N+1 est donc de 600 €. Les fiches retiennent 600."
+  },
+  {
+   "texte": "Cours p. 4 : écriture de sortie des TP avec « 7671 Valeur comptable des immobilisations financières cédées ».",
+   "raison": "Le compte de la valeur comptable est le 6671 (tableau p. 9 et ALTO)."
+  },
+  {
+   "texte": "MARABOU : valeur de l'obligation « 136 − 2,5 = 133,6 € » ; moins-value 90 € ; libellé « Cession de 500 actions ».",
+   "raison": "136 − 2,50 = 133,50 € : 506 = 66 750 € ; moins-value (133,42 − 133,50) × 500 = 40 € (41,67 € sans arrondi par titre). Ce sont des obligations. Corrigé dans Verdict."
+  },
+  {
+   "texte": "FINANCIÈRE SEYNE 9) : « 500 × 90 = 95 000 » et date 5/10/N+1.",
+   "raison": "Prix de 190 € et cession le 15/10/N+1 : 500 × 190 = 95 000 €."
+  },
+  {
+   "texte": "ALTO : reprise de 18 000 € d'amortissements dérogatoires à la cession du 01/04/2030 sans dotation 2030 ; ligne TVA libellée « Rémunérations d'intermédiaires ».",
+   "raison": "Corrigé dans Verdict : le plan prévoit 900 € en 2030, la dotation doit être passée avant de tout reprendre. Coquille de libellé pour 44566."
+  },
+  {
+   "texte": "VALEXA 3) et 6) (dossier 2) : libellé « Rattachement des ICNE » sous la dépréciation et la reprise ; « Achat de 1000 obligations ».",
+   "raison": "Coquilles (100 obligations)."
+  },
+  {
+   "texte": "WARIOR II, MARABOU : dates de 2012 et « échéance 31/12/n ».",
+   "raison": "Exercices anciens repris par le prof ; sans effet sur les calculs."
+  },
+  {
+   "texte": "Annale 2022 (corrigé officiel) : cessions de TP et de TIAP en 775 / 675.",
+   "raison": "Comptes de l'ancien PCG. Le cours suit le PCG modifié par le règlement ANC 2022-06 : 7671 / 6671, TIAP au net (7672 / 6672)."
+  },
+  {
+   "texte": "Fiscalité : amortissement des frais de TP sur 5 ans (art. 209-VII CGI) et taux d'IS.",
+   "raison": "Règles fiscales susceptibles d'évoluer avec la loi de finances : à revérifier pour 2027."
+  },
+  {
+   "texte": "Annale 2025 (BREZA) : bons de souscription d'obligations chez le souscripteur (5082) et compte 65088 pour les intérêts courus.",
+   "raison": "Notions et compte absents du cours (le cours utilise 5088)."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/cp-12-fiche.pdf",
+  "tombe": "docs/cp-12-tombe.pdf",
+  "sujet": "docs/cp-12-sujet.pdf",
+  "corrige": "docs/cp-12-corrige.pdf"
+ }
+}

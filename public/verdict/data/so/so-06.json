@@ -1,0 +1,615 @@
+{
+ "id": "so-06",
+ "matiere": "so",
+ "num": "6",
+ "titre": "L'EURL",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 6 : l'EURL (partie théorique et application corrigée)"
+ },
+ "inventaire": {
+  "regles": [
+   "Origines, associé unique [b1,b2]",
+   "Capital, apports, Sapin II [b3,b4]",
+   "Forme, BODACC [b5]",
+   "Gérant, cumul, pouvoirs [b6,b7,b8]",
+   "CAC [b9]",
+   "Décisions, comptes [b10,b11]",
+   "Conventions [b12]",
+   "Cession, transmission, attribution [b13,b14]",
+   "Dissolution, liquidation [b16,b17]"
+  ],
+  "exemples": [
+   "Sébastien et Marc [b15]"
+  ],
+  "pieges": [
+   "Pas d'agrément [b18]"
+  ],
+  "definitions": [],
+  "articles": [],
+  "chiffres": [],
+  "formules": []
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "I. La constitution de l'EURL",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "regle",
+      "titre": "Origines de l'EURL",
+      "texte": "Création directe, transformation, réunion de toutes les parts d'une SARL pluripersonnelle dans une même main, ou mise en société d'une entreprise individuelle existante. Les règles de fond sont celles de la SARL pluripersonnelle (chapitre 5), avec des particularités.",
+      "source": "I",
+      "tombe": [
+       "so-2022-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b2",
+      "type": "regle",
+      "titre": "L'associé unique",
+      "texte": "Personne physique ou morale ; une EURL peut avoir pour associée unique une autre EURL. Il doit veiller aux intérêts propres de l'EURL et éviter toute confusion entre son patrimoine personnel et celui de la société.",
+      "source": "I.A.1",
+      "tombe": [
+       "so-2022-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b3",
+      "type": "regle",
+      "titre": "Capital et apports",
+      "texte": "Pas de capital minimum ; montant fixé par les statuts ; parts sociales égales de nominal libre. Apports en numéraire, en nature et en industrie, aux mêmes règles qu'en SARL.",
+      "source": "I.A.2"
+     },
+     {
+      "id": "b4",
+      "type": "regle",
+      "titre": "Dispense de commissaire aux apports (loi Sapin II)",
+      "texte": "Depuis la loi du 9 décembre 2016, pas de commissaire aux apports quand l'associé unique, personne physique, qui exerçait comme entrepreneur individuel avant la constitution, apporte des éléments figurant à son dernier bilan.",
+      "source": "I.A.2"
+     },
+     {
+      "id": "b5",
+      "type": "regle",
+      "titre": "Conditions de forme",
+      "texte": "Acte unilatéral de volonté, mais statuts obligatoires (contenu simplifié). Pas d'avis au BODACC quand l'associé unique, personne physique, est aussi gérant.",
+      "source": "I.B"
+     }
+    ]
+   },
+   {
+    "titre": "II. Le fonctionnement de l'EURL",
+    "blocs": [
+     {
+      "id": "b6",
+      "type": "regle",
+      "titre": "Le gérant",
+      "texte": "L'associé unique ou un tiers ; forcément un tiers si l'associé unique est une personne morale. Nommé par les statuts ou par un acte postérieur. Capacité de la SARL ; depuis la loi du 15 juin 2010, un mineur émancipé peut être gérant d'EURL.",
+      "source": "II.A.1"
+     },
+     {
+      "id": "b7",
+      "type": "conditions",
+      "titre": "Cumul mandat et contrat de travail",
+      "items": [
+       "Seul le gérant non associé",
+       "Emploi effectif",
+       "Fonctions techniques distinctes de la gérance",
+       "Lien de subordination"
+      ],
+      "source": "II.A.1"
+     },
+     {
+      "id": "b8",
+      "type": "regle",
+      "titre": "Pouvoirs et responsabilité du gérant",
+      "texte": "Pouvoirs les plus étendus pour agir en toutes circonstances au nom de la société. Gérant non associé : pouvoirs fixés par les statuts, sinon tous actes de gestion dans l'intérêt de la société. Envers les tiers : société engagée même hors objet social, sauf tiers de mauvaise foi ; clauses limitatives inopposables. Responsabilité civile et pénale comme en SARL.",
+      "source": "II.A.2 et 3"
+     },
+     {
+      "id": "b9",
+      "type": "regle",
+      "titre": "Commissaire aux comptes",
+      "texte": "Obligatoire au-delà des seuils (chapitre 3) ou si les statuts l'exigent.",
+      "source": "II.B"
+     },
+     {
+      "id": "b10",
+      "type": "regle",
+      "titre": "Les décisions de l'associé unique",
+      "texte": "Il décide seul de tout ce qui relève des associés de SARL : approbation des comptes et affectation du résultat, nomination et révocation du gérant et du CAC, modification des statuts (avec la publicité habituelle).",
+      "source": "II.C.1"
+     },
+     {
+      "id": "b11",
+      "type": "tableau",
+      "titre": "L'approbation des comptes",
+      "colonnes": [
+       "Situation",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Associé unique gérant",
+        "Le dépôt au RCS, dans les 6 mois de la clôture, de l'inventaire et des comptes annuels signés vaut approbation, sans reporter le récépissé au registre. Pas de rapport de gestion si 2 des 3 seuils ne sont pas dépassés (bilan 7,5 M€, CA 15 M€, 50 salariés, décret du 28 février 2024 ; le cours donnait 4 M€ et 8 M€) ; au-delà, le rapport n'a pas à être déposé au greffe"
+       ],
+       [
+        "Associé unique non gérant",
+        "Mêmes droits de communication que l'associé de SARL pluripersonnelle"
+       ]
+      ],
+      "source": "II.C.1.a"
+     },
+     {
+      "id": "b12",
+      "type": "regle",
+      "titre": "Les conventions",
+      "texte": "Régime de la SARL (libres, réglementées, interdites) ; pour les conventions réglementées, seule obligation : les mentionner dans le registre des décisions.",
+      "source": "II.C.1.c"
+     },
+     {
+      "id": "b13",
+      "type": "regle",
+      "titre": "Cession et transmission des parts",
+      "texte": "Cession libre à un tiers, sans agrément, par acte sous signature privée ou notarié. Décès de l'associé unique : pas de dissolution (sauf clause contraire) ; la société continue de plein droit avec les héritiers ; s'ils sont plusieurs, ils sont indivisaires et la société devient une SARL pluripersonnelle.",
+      "source": "II.C.2"
+     },
+     {
+      "id": "b14",
+      "type": "regle",
+      "titre": "L'attribution préférentielle",
+      "texte": "L'héritier qui a participé à la mise en valeur de la société peut demander l'attribution préférentielle des parts, à l'amiable ou, à défaut d'accord, en justice : le juge l'accorde si le demandeur s'est impliqué et est apte à poursuivre l'activité ; il indemnise les autres héritiers.",
+      "source": "II.C.2 et III.A"
+     },
+     {
+      "id": "b15",
+      "type": "exemple",
+      "titre": "Application corrigée",
+      "texte": "Sébastien, électricien en EURL, veuf, trois enfants, décède ; son fils Marc, salarié de l'entreprise, la gère depuis et demande l'attribution préférentielle, refusée par ses frères. Il peut saisir le juge et devrait l'obtenir (expérience de salarié, gestion depuis le décès).",
+      "source": "application"
+     }
+    ]
+   },
+   {
+    "titre": "III. Dissolution et liquidation",
+    "blocs": [
+     {
+      "id": "b16",
+      "type": "regle",
+      "titre": "Dissolution",
+      "texte": "Causes communes à toutes les sociétés ; pas de dissolution pour un événement de la vie de l'associé unique (interdiction de gérer, incapacité…) ni, sauf clause contraire, pour son décès.",
+      "source": "III.A"
+     },
+     {
+      "id": "b17",
+      "type": "tableau",
+      "titre": "Liquidation",
+      "colonnes": [
+       "Associé unique",
+       "Conséquence"
+      ],
+      "lignes": [
+       [
+        "Personne physique",
+        "Règles de la liquidation"
+       ],
+       [
+        "Personne morale",
+        "Pas de liquidation : transmission universelle du patrimoine à l'associé unique, en l'absence d'opposition des créanciers dans les 30 jours de la publication de la dissolution"
+       ]
+      ],
+      "source": "III.B"
+     },
+     {
+      "id": "b18",
+      "type": "piege",
+      "texte": "Ne pas appliquer à l'EURL la procédure d'agrément de la SARL : l'associé unique cède librement ses parts.",
+      "source": "II.C.2"
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Associé",
+    "valeur": "1, personne physique ou morale",
+    "source": "I.A"
+   },
+   {
+    "libelle": "Loi Sapin II (commissaire aux apports)",
+    "valeur": "9 décembre 2016",
+    "source": "I.A"
+   },
+   {
+    "libelle": "Mineur émancipé gérant",
+    "valeur": "loi du 15 juin 2010",
+    "source": "II.A"
+   },
+   {
+    "libelle": "Approbation par dépôt",
+    "valeur": "6 mois après la clôture",
+    "source": "II.C"
+   },
+   {
+    "libelle": "Dispense de rapport de gestion",
+    "valeur": "2 des 3 non dépassés : 7,5 M€, 15 M€, 50 salariés (décret 2024)",
+    "source": "II.C"
+   },
+   {
+    "libelle": "Opposition des créanciers (associé personne morale)",
+    "valeur": "30 jours",
+    "source": "III.B"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-06-c01",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Comment une EURL peut-elle naître ?",
+   "verso": "Création, transformation, réunion des parts d'une SARL, mise en société d'une entreprise individuelle.",
+   "source": "I",
+   "tombe": [
+    "so-2022-d1-q1-1"
+   ]
+  },
+  {
+   "id": "so-06-c02",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Une EURL peut-elle être associée unique d'une autre EURL ?",
+   "verso": "Oui.",
+   "source": "I.A"
+  },
+  {
+   "id": "so-06-c03",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Quand l'EURL se passe-t-elle de commissaire aux apports (Sapin II) ?",
+   "verso": "Associé unique personne physique, ex-entrepreneur individuel, qui apporte des éléments de son dernier bilan.",
+   "source": "I.A"
+  },
+  {
+   "id": "so-06-c04",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Avis au BODACC dans quel cas non requis ?",
+   "verso": "Associé unique personne physique qui est aussi gérant.",
+   "source": "I.B"
+  },
+  {
+   "id": "so-06-c05",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Gérant d'EURL dont l'associé est une personne morale ?",
+   "verso": "Forcément un tiers (personne physique).",
+   "source": "II.A"
+  },
+  {
+   "id": "so-06-c06",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Un mineur émancipé peut-il gérer une EURL ?",
+   "verso": "Oui, depuis la loi du 15 juin 2010.",
+   "source": "II.A"
+  },
+  {
+   "id": "so-06-c07",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Qui peut cumuler gérance d'EURL et contrat de travail ?",
+   "verso": "Seul le gérant non associé : emploi effectif, fonctions distinctes, subordination.",
+   "source": "II.A"
+  },
+  {
+   "id": "so-06-c08",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Approbation des comptes par l'associé unique gérant ?",
+   "verso": "Le dépôt des comptes signés au RCS dans les 6 mois vaut approbation.",
+   "source": "II.C"
+  },
+  {
+   "id": "so-06-c09",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Convention réglementée en EURL : formalité ?",
+   "verso": "La mentionner dans le registre des décisions.",
+   "source": "II.C"
+  },
+  {
+   "id": "so-06-c10",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Cession des parts d'EURL à un tiers ?",
+   "verso": "Libre, sans agrément, par acte écrit.",
+   "source": "II.C"
+  },
+  {
+   "id": "so-06-c11",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Décès de l'associé unique ?",
+   "verso": "La société continue avec les héritiers (SARL s'ils sont plusieurs), sauf clause contraire.",
+   "source": "II.C"
+  },
+  {
+   "id": "so-06-c12",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Attribution préférentielle des parts : conditions ?",
+   "verso": "Héritier impliqué dans l'entreprise et apte à la poursuivre ; à l'amiable ou en justice ; indemniser les autres.",
+   "source": "application"
+  },
+  {
+   "id": "so-06-c13",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Dissolution d'une EURL dont l'associé est une personne morale ?",
+   "verso": "Transmission universelle du patrimoine, sans liquidation, opposition des créanciers 30 jours.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-06-c14",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "L'interdiction de gérer de l'associé unique dissout-elle l'EURL ?",
+   "verso": "Non.",
+   "source": "III.A"
+  },
+  {
+   "id": "so-06-c15",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Seuils de dispense du rapport de gestion ?",
+   "verso": "2 des 3 non dépassés : 7,5 M€ de bilan, 15 M€ de CA, 50 salariés.",
+   "source": "II.C"
+  },
+  {
+   "id": "so-06-c16",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Capital minimum de l'EURL ?",
+   "verso": "Aucun, montant libre fixé par les statuts.",
+   "source": "I.A"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Choisir entre entreprise individuelle, EURL et SASU pour entreprendre seul",
+   "question": "Formes possibles pour entreprendre seule et forme la plus adaptée.",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "so-2022-d1-q1-1",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "EURL = SARL à associé unique (personne physique ou morale), mêmes règles sauf particularités."
+  },
+  {
+   "texte": "Sapin II : pas de commissaire aux apports pour l'entrepreneur individuel qui apporte des éléments de son dernier bilan."
+  },
+  {
+   "texte": "Gérant : associé ou tiers (tiers obligatoire si associé PM) ; cumul de contrat de travail réservé au gérant non associé."
+  },
+  {
+   "texte": "Associé unique gérant : dépôt des comptes au RCS en 6 mois = approbation ; conventions mentionnées au registre."
+  },
+  {
+   "texte": "Cession libre ; décès : continuation avec les héritiers, attribution préférentielle possible."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Constitution et fonctionnement de l'EURL",
+   "parties": "I et II"
+  },
+  {
+   "titre": "Associé unique, transmission, dissolution",
+   "parties": "II.C et III"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-06-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 6 · L'EURL",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Créer l'EURL Graine de Lin",
+     "points": 10,
+     "contexte": "Margaux tient depuis 2018, en entreprise individuelle, une boutique de vêtements en lin à Coulommiers. Elle veut créer l'EURL Graine de Lin en y apportant son stock et son agencement, inscrits à son dernier bilan pour 32 000 €, et 3 000 € en numéraire. Elle sera gérante. Sa banque lui suggère que la société cautionne l'emprunt personnel qu'elle a souscrit pour sa résidence principale.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Un commissaire aux apports doit-il intervenir ?"
+      },
+      {
+       "num": "1.2",
+       "points": 2,
+       "texte": "Quelles formalités de publicité sont allégées dans sa situation ?"
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Le cautionnement suggéré par la banque est-il possible ?"
+      },
+      {
+       "num": "1.4",
+       "points": 2,
+       "texte": "Comment Margaux approuvera-t-elle chaque année les comptes ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Projet d'apport de Margaux",
+       "lignes": [
+        [
+         "Stock et agencement (valeur au dernier bilan)",
+         "32 000 €"
+        ],
+        [
+         "Numéraire",
+         "3 000 €"
+        ],
+        [
+         "Capital envisagé",
+         "35 000 €"
+        ]
+       ],
+       "colonnes": [
+        "Apport",
+        "Montant"
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "La transmission de l'EURL",
+     "points": 10,
+     "contexte": "Dix ans plus tard, Margaux a confié la gérance à Romain, salarié de la boutique depuis 2020, et reste associée unique. Elle décède brutalement, laissant deux fils : Théo, qui travaille avec Romain, et Jules, qui vit à l'étranger. Les statuts ne disent rien sur le décès de l'associé. Jules veut vendre ses droits à un concurrent.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 3,
+       "texte": "Romain pouvait-il cumuler la gérance avec son contrat de travail ?"
+      },
+      {
+       "num": "2.2",
+       "points": 4,
+       "texte": "Quelles sont les conséquences du décès de Margaux sur la société ?"
+      },
+      {
+       "num": "2.3",
+       "points": 3,
+       "texte": "Théo peut-il devenir seul associé ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 2 · Situation à la date du décès",
+       "lignes": [
+        [
+         "Associée unique",
+         "Margaux"
+        ],
+        [
+         "Gérant",
+         "Romain, salarié de la boutique depuis 2020"
+        ],
+        [
+         "Héritiers",
+         "Théo (travaille avec Romain) et Jules (vit à l'étranger)"
+        ],
+        [
+         "Clause des statuts sur le décès",
+         "Aucune"
+        ]
+       ],
+       "colonnes": [
+        "Élément",
+        "Situation"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Problème : l'apport en nature d'une ancienne entrepreneuse individuelle à son EURL doit-il être évalué par un commissaire aux apports ?",
+      "Règle : en principe, un commissaire aux apports évalue les apports en nature, sauf si aucun ne dépasse 30 000 € et si leur total ne dépasse pas la moitié du capital. Depuis la loi Sapin II, il n'est pas nécessaire quand l'associé unique, personne physique, entrepreneur individuel avant la constitution, apporte des éléments de son dernier bilan.",
+      "Application : 32 000 € dépasse 30 000 €, mais les biens figurent au dernier bilan de l'entreprise individuelle de Margaux.",
+      "Conclusion : pas de commissaire aux apports obligatoire."
+     ],
+     "bareme": "1 pt règle générale, 1 pt Sapin II, 1 pt application."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : l'EURL rédige des statuts simplifiés ; l'avis au BODACC n'est pas requis quand l'associé unique, personne physique, est gérant. La loi Sapin II supprime aussi la publicité au BODACC et dans un JAL quand l'entrepreneur individuel apporte son fonds à une EURL dont il est l'associé unique (chapitre 3).",
+      "Conclusion : Margaux, associée unique et gérante, bénéficie de ces allègements."
+     ],
+     "bareme": "1 pt BODACC, 1 pt Sapin II."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : le régime des conventions de la SARL s'applique à l'EURL ; il est interdit aux gérants et associés personnes physiques de se faire cautionner par la société leurs engagements envers les tiers, à peine de nullité absolue.",
+      "Application : Margaux est associée unique et gérante, personne physique ; le prêt est personnel.",
+      "Conclusion : le cautionnement est interdit ; il serait nul."
+     ],
+     "bareme": "1 pt règle, 1 pt application, 1 pt conclusion."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : quand l'associé unique est gérant, le dépôt au RCS, dans les 6 mois de la clôture, de l'inventaire et des comptes annuels signés vaut approbation ; pas de rapport de gestion si deux des trois seuils ne sont pas dépassés.",
+      "Conclusion : Margaux déposera ses comptes signés au greffe dans les 6 mois."
+     ],
+     "bareme": "1 pt règle, 1 pt conclusion."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : seul le gérant non associé d'EURL peut cumuler son mandat avec un contrat de travail : emploi effectif, fonctions techniques distinctes de la gérance, lien de subordination.",
+      "Application : Romain n'est pas associé, il est salarié depuis 2020 ; il faut que ses fonctions de vendeur restent effectives et distinctes de la gérance.",
+      "Conclusion : le cumul est possible à ces conditions."
+     ],
+     "bareme": "1 pt règle, 1 pt application, 1 pt conclusion."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : le décès de l'associé unique ne dissout pas l'EURL, sauf clause contraire ; la société continue de plein droit avec les héritiers ; s'ils sont plusieurs, ils deviennent indivisaires des parts et la société devient une SARL pluripersonnelle, soumise à ses règles (notamment l'agrément des cessions à des tiers).",
+      "Application : les statuts sont muets ; Théo et Jules héritent.",
+      "Conclusion : la société continue avec eux, sous forme de SARL ; Jules ne pourra céder à un concurrent qu'avec l'agrément prévu par la loi."
+     ],
+     "bareme": "1 pt continuation, 1 pt indivision, 1 pt SARL, 1 pt cession."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : l'héritier qui a participé à la mise en valeur de la société peut demander l'attribution préférentielle des parts, à l'amiable ou en justice ; le juge l'accorde s'il s'est impliqué et peut poursuivre l'activité ; il indemnise les autres héritiers.",
+      "Application : Théo travaille dans la boutique avec le gérant.",
+      "Conclusion : il peut demander l'attribution préférentielle, au besoin au juge, en indemnisant Jules ; la société redeviendra une EURL."
+     ],
+     "bareme": "1 pt règle, 1 pt application, 1 pt conclusion."
+    }
+   },
+   "chapitres": [
+    "so-06"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Seuils mis à jour : CAC obligatoire au-delà de 2 des 3 seuils (5 M€ de bilan, 10 M€ de CA HT, 50 salariés) ; dispense de rapport de gestion pour les petites entreprises (2 des 3 seuils non dépassés : 7,5 M€ de bilan, 15 M€ de CA, 50 salariés).",
+   "raison": "Le cours donnait 4 M€ / 8 M€ / 50 salariés. Seuils relevés par le décret n° 2024-152 du 28 février 2024 (exercices ouverts depuis le 1er janvier 2024), retenus aussi par le corrigé officiel 2025."
+  },
+  {
+   "texte": "La dernière phrase du III.A sur l'attribution préférentielle est incomplète dans le cours (« celui qui souhaite l'attribution préférentielle s'il considère… »).",
+   "raison": "Complétée avec la correction de l'application : le demandeur saisit le juge, qui accorde l'attribution s'il s'est impliqué et peut poursuivre l'activité."
+  },
+  {
+   "texte": "Le cours ne traite pas l'EIRL ni le nouveau statut de l'entrepreneur individuel (loi du 14 février 2022).",
+   "raison": "L'annale 2022 (dossier 1, question 1) compare entreprise individuelle, EURL et SASU : voir aussi le chapitre 1."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-06-fiche.pdf",
+  "tombe": "docs/so-06-tombe.pdf",
+  "sujet": "docs/so-06-sujet.pdf",
+  "corrige": "docs/so-06-corrige.pdf"
+ }
+}

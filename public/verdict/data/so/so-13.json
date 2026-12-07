@@ -1,0 +1,463 @@
+{
+ "id": "so-13",
+ "matiere": "so",
+ "num": "13",
+ "titre": "L'économie sociale et solidaire",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitres 13-14-15 (document commun), partie 1 : l'ESS ; partie pratique, application 2 (et application 4, question 2)"
+ },
+ "inventaire": {
+  "definitions": [
+   "ESS [b1]"
+  ],
+  "regles": [
+   "Histoire [b2,b3]",
+   "Structures, sociétés ESS [b4,b5]",
+   "ESUS [b6]",
+   "Principes [b7]"
+  ],
+  "exemples": [
+   "Note ESS [b8]",
+   "Éthiquable [b9]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": [],
+  "pieges": []
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "I. Histoire de l'ESS",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "Économie sociale et solidaire",
+      "texte": "Ensemble des groupements dont les activités et le fonctionnement répondent au principe de solidarité et d'utilité sociale ; elle concilie activité économique et utilité sociale (emplois, cohésion et lien social) pour une économie durable et responsable.",
+      "source": "intro et I",
+      "tombe": [
+       "so-2022-d4-q4-1"
+      ]
+     },
+     {
+      "id": "b2",
+      "type": "etapes",
+      "titre": "Les étapes",
+      "etapes": [
+       "Avant et surtout pendant la révolution industrielle du XIXe siècle : organisations mutualistes face aux risques des travailleurs (accident, maladie, infirmité, vieillesse), en réaction au capitalisme",
+       "Années 1970 : chômage, structures d'insertion et d'aide aux personnes",
+       "Années 1980 : préservation de l'environnement",
+       "Années 2000 : finalités élargies (emplois pérennes, besoins des territoires) ; l'homme avant le partage du profit",
+       "Loi du 31 juillet 2014 relative à l'ESS : cadre juridique"
+      ],
+      "source": "I"
+     },
+     {
+      "id": "b3",
+      "type": "retenir",
+      "titre": "L'ESS en chiffres",
+      "texte": "Chiffres du cours : 2,4 millions de salariés (10,5 % des salariés, 14 % de l'emploi privé), 15 millions de bénévoles. Document de l'application 2 : plus de 45 millions de bénéficiaires, 10 % de l'emploi salarié.",
+      "source": "I et application 2"
+     }
+    ]
+   },
+   {
+    "titre": "II. Les groupements de l'ESS",
+    "blocs": [
+     {
+      "id": "b4",
+      "type": "regle",
+      "titre": "Les structures",
+      "texte": "Associations, coopératives, mutuelles, fondations et entreprises commerciales d'utilité sociale. La loi de 2014 offre un cadre juridique, des outils de financement et un droit d'information des salariés en cas de cession de leur entreprise (pour la reprendre).",
+      "source": "II",
+      "tombe": [
+       "so-2022-d4-q4-1"
+      ]
+     },
+     {
+      "id": "b5",
+      "type": "conditions",
+      "titre": "Société commerciale de l'ESS (loi de 2014)",
+      "items": [
+       "Fonctionnement démocratique (un homme = une voix) et participatif (associés et salariés)",
+       "But autre que le seul partage des bénéfices",
+       "Réserve statutaire non distribuable obligatoire pour le développement de la structure"
+      ],
+      "source": "II",
+      "tombe": [
+       "so-2022-d4-q4-1"
+      ]
+     },
+     {
+      "id": "b6",
+      "type": "regle",
+      "titre": "Agrément ESUS (entreprise solidaire d'utilité sociale)",
+      "texte": "Label qui attire l'épargne solidaire et des aides. Délivré par la DREETS du siège. Conditions : objectif principal d'utilité sociale ayant un impact significatif sur le modèle économique ; pas de titres admis sur un marché réglementé. Loi PACTE (22 mai 2019) : utilité sociale élargie (personnes fragiles, exclusion, cohésion sociale et territoriale, éducation à la citoyenneté, inégalités, développement durable, transition écologique, culture, solidarité internationale), appréciation de l'impact simplifiée, suppression de l'obligation d'inscrire l'encadrement des écarts de salaires dans les statuts.",
+      "source": "II"
+     },
+     {
+      "id": "b7",
+      "type": "liste",
+      "titre": "Principes de l'ESS (application 2)",
+      "items": [
+       "But autre que le partage des bénéfices : utilité sociale (soutien aux personnes en difficulté, lutte contre les inégalités et exclusions, développement durable, transition énergétique, solidarité internationale)",
+       "Gouvernance démocratique : information et participation des associés, salariés et parties prenantes",
+       "Gestion privilégiant le maintien et le développement de l'entreprise : bénéfices majoritairement réinvestis, réserves obligatoires impartageables"
+      ],
+      "source": "application 2",
+      "tombe": [
+       "so-2022-d4-q4-1"
+      ]
+     },
+     {
+      "id": "b8",
+      "type": "exemple",
+      "titre": "Application 2 · note sur l'ESS",
+      "texte": "Document « l'ESS au cœur de l'histoire » : racines dans les communautés anciennes (« liberté, égalité, fraternité », « un pour tous, tous pour un »), mouvements mutualistes, coopératifs, syndicalistes et associatifs du XIXe siècle ; elles expliquent les principes (autre but que le profit, gouvernance démocratique). Rôle : économique et social, croissance et emplois, économie durable autour des territoires. Trois modèles cohabitent : entreprises classiques (gouvernance actionnariale, lucrative), entreprises de l'ESS (démocratique, lucrativité limitée), modèle hybride (ex. : groupes d'insertion par l'activité économique). La loi de 2014 a défini le principe et le champ de l'ESS, son organisation, l'utilité et l'innovation sociales.",
+      "source": "application 2"
+     },
+     {
+      "id": "b9",
+      "type": "exemple",
+      "titre": "Application 4 · Éthiquable",
+      "texte": "La Scop Éthiquable (commerce équitable bio) relève de l'ESS : but autre que le partage des bénéfices (commerce équitable), gouvernance démocratique (une personne, une voix), réserves impartageables ; elle est agréée ESUS (utilité sociale statutaire, capital non coté, charges d'utilité sociale ≥ 66 % des charges sur 3 exercices, échelle des salaires de 1 à 4).",
+      "source": "application 4",
+      "tombe": [
+       "so-2022-d4-q4-1"
+      ]
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Loi sur l'ESS",
+    "valeur": "31 juillet 2014",
+    "source": "I"
+   },
+   {
+    "libelle": "Salariés de l'ESS",
+    "valeur": "2,4 millions (10,5 %, 14 % du privé)",
+    "source": "I"
+   },
+   {
+    "libelle": "Bénévoles",
+    "valeur": "15 millions",
+    "source": "I"
+   },
+   {
+    "libelle": "Loi PACTE (ESUS)",
+    "valeur": "22 mai 2019",
+    "source": "II"
+   },
+   {
+    "libelle": "ESUS : charges d'utilité sociale",
+    "valeur": "≥ 66 % sur 3 exercices (document Éthiquable)",
+    "source": "application 4"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-13-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "ESS ?",
+   "verso": "Groupements fondés sur la solidarité et l'utilité sociale.",
+   "source": "intro",
+   "tombe": [
+    "so-2022-d4-q4-1"
+   ]
+  },
+  {
+   "id": "so-13-c02",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Loi qui encadre l'ESS ?",
+   "verso": "Loi du 31 juillet 2014.",
+   "source": "I"
+  },
+  {
+   "id": "so-13-c03",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Structures de l'ESS ?",
+   "verso": "Associations, coopératives, mutuelles, fondations, sociétés commerciales d'utilité sociale.",
+   "source": "II",
+   "tombe": [
+    "so-2022-d4-q4-1"
+   ]
+  },
+  {
+   "id": "so-13-c04",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Société commerciale de l'ESS : conditions ?",
+   "verso": "Démocratique et participative, but autre que le partage des bénéfices, réserve non distribuable.",
+   "source": "II",
+   "tombe": [
+    "so-2022-d4-q4-1"
+   ]
+  },
+  {
+   "id": "so-13-c05",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Qui délivre l'agrément ESUS ?",
+   "verso": "La DREETS du siège.",
+   "source": "II"
+  },
+  {
+   "id": "so-13-c06",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Conditions de l'agrément ESUS ?",
+   "verso": "Utilité sociale principale à impact significatif ; titres non cotés.",
+   "source": "II"
+  },
+  {
+   "id": "so-13-c07",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Intérêt de l'agrément ESUS ?",
+   "verso": "Attirer l'épargne solidaire, obtenir des aides.",
+   "source": "II"
+  },
+  {
+   "id": "so-13-c08",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Apports de la loi PACTE à l'ESUS ?",
+   "verso": "Utilité sociale élargie, impact simplifié, fin de l'encadrement statutaire des écarts de salaires.",
+   "source": "II"
+  },
+  {
+   "id": "so-13-c09",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Trois principes de l'ESS ?",
+   "verso": "Utilité sociale, gouvernance démocratique, réinvestissement et réserves impartageables.",
+   "source": "application 2",
+   "tombe": [
+    "so-2022-d4-q4-1"
+   ]
+  },
+  {
+   "id": "so-13-c10",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Droit nouveau des salariés (loi 2014) ?",
+   "verso": "Être informés de la cession de leur entreprise pour la reprendre.",
+   "source": "II"
+  },
+  {
+   "id": "so-13-c11",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Étape des années 1970 ?",
+   "verso": "Chômage : structures d'insertion et d'aide aux personnes.",
+   "source": "I"
+  },
+  {
+   "id": "so-13-c12",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Étape des années 1980 ?",
+   "verso": "Préservation de l'environnement.",
+   "source": "I"
+  },
+  {
+   "id": "so-13-c13",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Racines de l'ESS au XIXe siècle ?",
+   "verso": "Mouvements mutualistes, coopératifs, syndicalistes, associatifs face à la révolution industrielle.",
+   "source": "I"
+  },
+  {
+   "id": "so-13-c14",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Poids de l'ESS ?",
+   "verso": "2,4 millions de salariés (10,5 %), 15 millions de bénévoles.",
+   "source": "I"
+  },
+  {
+   "id": "so-13-c15",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Modèle hybride ?",
+   "verso": "Combine gouvernance et lucrativité des deux modèles (ex. : insertion par l'activité économique).",
+   "source": "application 2"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Justifier l'appartenance d'une coopérative à l'ESS",
+   "question": "Justifier l'appartenance d'une société coopérative à l'ESS.",
+   "annee": 2022,
+   "dossier": 4,
+   "numero": "4.1",
+   "ref": "so-2022-d4-q4-1",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "ESS : solidarité et utilité sociale, cadre posé par la loi du 31 juillet 2014."
+  },
+  {
+   "texte": "Sociétés commerciales de l'ESS : démocratie, autre but que le partage des bénéfices, réserve impartageable."
+  },
+  {
+   "texte": "Agrément ESUS (DREETS) : utilité sociale, titres non cotés ; élargi par la loi PACTE."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "L'ESS : histoire, structures, ESUS",
+   "parties": "I et II"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-13-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 13 · L'ESS",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "La SAS Recyclo",
+     "points": 20,
+     "contexte": "La SAS Recyclo, à Meaux, répare et revend des appareils électroménagers en employant des personnes éloignées de l'emploi. Ses fondateurs veulent qu'elle soit reconnue comme entreprise de l'ESS et obtenir l'agrément ESUS pour attirer l'épargne solidaire. Les statuts actuels prévoient : vote proportionnel au capital ; distribution de la totalité des bénéfices aux associés ; possibilité de coter les actions plus tard.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 4,
+       "texte": "Présenter l'ESS, ses origines et la loi qui l'encadre."
+      },
+      {
+       "num": "1.2",
+       "points": 6,
+       "texte": "Quelles conditions la SAS Recyclo doit-elle remplir pour être une société commerciale de l'ESS ? Quelles clauses modifier ?"
+      },
+      {
+       "num": "1.3",
+       "points": 6,
+       "texte": "Quelles sont les conditions et l'intérêt de l'agrément ESUS ? Qui le délivre ?"
+      },
+      {
+       "num": "1.4",
+       "points": 4,
+       "texte": "Montrer en quoi l'activité de Recyclo relève de l'utilité sociale au sens de la loi PACTE."
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Extrait des statuts actuels de la SAS Recyclo",
+       "lignes": [
+        [
+         "Vote",
+         "Proportionnel au capital"
+        ],
+        [
+         "Bénéfices",
+         "Distribués en totalité aux associés"
+        ],
+        [
+         "Actions",
+         "Pourront être admises à la cote"
+        ]
+       ],
+       "colonnes": [
+        "Clause",
+        "Contenu"
+       ]
+      },
+      {
+       "titre": "Document 2 · Présentation de l'activité",
+       "lignes": [
+        [
+         "Activité",
+         "Réparation et revente d'appareils électroménagers"
+        ],
+        [
+         "Salariés",
+         "Personnes éloignées de l'emploi"
+        ],
+        [
+         "Objectif",
+         "Attirer l'épargne solidaire"
+        ]
+       ],
+       "colonnes": [
+        "Rubrique",
+        "Contenu"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "L'ESS regroupe les groupements dont l'activité et le fonctionnement répondent aux principes de solidarité et d'utilité sociale ; née des mouvements mutualistes de la révolution industrielle, enrichie par l'insertion (années 1970), l'environnement (années 1980) et les besoins des territoires (années 2000), elle est encadrée par la loi du 31 juillet 2014 (associations, coopératives, mutuelles, fondations, sociétés commerciales d'utilité sociale)."
+     ],
+     "bareme": "2 pts définition et histoire, 2 pts loi."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : une société commerciale relève de l'ESS si elle a un fonctionnement démocratique (un homme = une voix) et participatif (associés et salariés), un but autre que le seul partage des bénéfices et une réserve statutaire non distribuable obligatoire.",
+      "Application : le vote proportionnel au capital et la distribution de tous les bénéfices sont contraires à ces conditions.",
+      "Conclusion : modifier les statuts pour instaurer un vote démocratique associant les salariés, affirmer le but d'utilité sociale et créer une réserve non distribuable."
+     ],
+     "bareme": "2 pts conditions, 2 pts application, 2 pts conclusion."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : l'agrément ESUS, délivré par la DREETS du siège, suppose que l'utilité sociale soit l'objectif principal, avec un impact significatif sur le modèle économique, et que les titres ne soient pas admis sur un marché réglementé. Il permet d'attirer l'épargne solidaire et de bénéficier d'aides.",
+      "Application : la clause prévoyant une cotation future y fait obstacle.",
+      "Conclusion : supprimer cette clause, inscrire l'utilité sociale comme objectif principal et demander l'agrément à la DREETS de Seine-et-Marne."
+     ],
+     "bareme": "2 pts conditions, 2 pts intérêt, 2 pts application."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : depuis la loi PACTE (22 mai 2019), l'utilité sociale couvre le soutien aux personnes fragiles, la lutte contre l'exclusion, la cohésion sociale et territoriale, le développement durable et la transition écologique notamment.",
+      "Conclusion : l'insertion de personnes éloignées de l'emploi (lutte contre l'exclusion) et la réparation d'appareils (développement durable) relèvent de l'utilité sociale."
+     ],
+     "bareme": "2 pts règle, 2 pts application."
+    }
+   },
+   "chapitres": [
+    "so-13"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Agrément ESUS délivré par les « DREETS » : nom actuel des anciennes DIRECCTE.",
+   "raison": "À jour."
+  },
+  {
+   "texte": "Le seuil de 66 % des charges et l'échelle de salaires viennent d'un document de l'application (site d'Éthiquable), pas du cours.",
+   "raison": "Repris comme exemple seulement."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-13-fiche.pdf",
+  "tombe": "docs/so-13-tombe.pdf",
+  "sujet": "docs/so-13-sujet.pdf",
+  "corrige": "docs/so-13-corrige.pdf"
+ }
+}

@@ -1,0 +1,1655 @@
+{
+ "id": "fs-06",
+ "matiere": "fs",
+ "num": "24 et 25",
+ "titre": "Droits d'enregistrement et IFI",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitres 24 et 25 du cours (fichiers du prof numérotés 25 et 26) + parties pratiques corrigées",
+  "pages": null
+ },
+ "inventaire": {
+  "definitions": [
+   "enregistrement",
+   "droits proportionnels, progressifs, fixes",
+   "fonds de commerce",
+   "apport PS, TO, mixte",
+   "universalité",
+   "IFI",
+   "foyer IFI",
+   "ratio immobilier",
+   "biens professionnels",
+   "passif déductible",
+   "décote",
+   "plafonnement"
+  ],
+  "regles": [
+   "champ de l'enregistrement",
+   "délais, lieu, débiteur",
+   "immeubles et TVA",
+   "fonds de commerce",
+   "titres",
+   "brevets",
+   "apports soumis à la TVA",
+   "apports PS",
+   "apports TO",
+   "apport d'entreprise individuelle",
+   "apports mixtes",
+   "redevables IFI",
+   "territorialité",
+   "assiette",
+   "exclusions",
+   "exonérations",
+   "dettes",
+   "barème",
+   "réductions et plafonnement",
+   "déclaration"
+  ],
+  "articles": [],
+  "chiffres": [
+   "1 mois / 2 mois",
+   "5,09 / 5,80 / 0,715 %",
+   "3,80 / 4,50 / 1,20 / 2,37 / 0,70 / 2,14 %",
+   "23 000 / 107 000 / 200 000 € ; 0 / 3 / 5 %",
+   "0,1 % ; 3 % ; 23 000 € ; 5 %",
+   "125 €",
+   "3 ans",
+   "1 300 000 €",
+   "30 %",
+   "10 % ; 25 % ; 50 %",
+   "5 M€ ; 60 % ; 50 %",
+   "barème IFI",
+   "17 500 − 1,25 %",
+   "75 % ; 50 000 € ; 75 %"
+  ],
+  "formules": [
+   "droits sur immeuble",
+   "barème fonds",
+   "abattement parts sociales",
+   "apports",
+   "valeur imposable des titres",
+   "plafond des dettes",
+   "IFI, décote"
+  ],
+  "exemples": [
+   "immeuble 200 000 €",
+   "Couli / Framboise",
+   "fonds 581 000 €",
+   "Gourmet",
+   "Deschamp",
+   "3 apporteurs",
+   "Thibault",
+   "Zen",
+   "SARL Famille",
+   "Delors",
+   "Gentil",
+   "société A",
+   "de Pise",
+   "Dugommier",
+   "Alpha",
+   "Joliet"
+  ],
+  "pieges": [
+   "reprise du passif ne réduit pas l'assiette du fonds",
+   "marchandises et créances hors fonds",
+   "immeuble isolé taxé même avec engagement",
+   "enfants majeurs hors foyer IFI",
+   "immeubles loués par une société opérationnelle non exclus",
+   "dettes sur biens exonérés non déductibles"
+  ]
+ },
+ "sous_chapitres": [
+  {
+   "id": "fs-06a",
+   "num": "6a",
+   "titre": "Droits d'enregistrement",
+   "parties": [
+    "Ch. 24"
+   ]
+  },
+  {
+   "id": "fs-06b",
+   "num": "6b",
+   "titre": "Impôt sur la fortune immobilière (IFI)",
+   "parties": [
+    "Ch. 25"
+   ]
+  }
+ ],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "Ch. 24 · I. Principes de l'enregistrement",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "sous": "fs-06a",
+      "titre": "Enregistrement",
+      "texte": "À la fois une formalité (trace écrite sur un registre : contrôle de régularité, date certaine aux actes sous seing privé, présomption de preuve ou commencement de preuve par écrit) et un impôt sur les mouvements de patrimoine : mutations à titre onéreux (ventes, apports) et à titre gratuit (donations, successions), recouvré avec la taxe de publicité foncière par le service des impôts.",
+      "source": "Ch. 24, intro"
+     },
+     {
+      "id": "b2",
+      "type": "regle",
+      "sous": "fs-06a",
+      "titre": "Champ",
+      "texte": "S'applique à certaines mutations de propriété ou d'usufruit (à titre onéreux ou gratuit) et à certains actes écrits (authentiques ou sous seing privé), en raison de leur rédacteur (notaire) ou de leur nature (immeubles, fonds de commerce, vie des sociétés), et aux actes présentés volontairement. Depuis 2021, plus obligatoire pour certains actes (augmentation de capital en numéraire ou par incorporation de réserves, amortissement ou réduction de capital, formation d'un GIE).",
+      "source": "Ch. 24, I.1"
+     },
+     {
+      "id": "b3",
+      "type": "tableau",
+      "sous": "fs-06a",
+      "titre": "Nature des droits",
+      "colonnes": [
+       "Droit",
+       "Application"
+      ],
+      "lignes": [
+       [
+        "Proportionnels",
+        "Mutations à titre onéreux d'immeubles, opérations sur les sociétés"
+       ],
+       [
+        "Progressifs",
+        "Successions principalement"
+       ],
+       [
+        "Fixes",
+        "Actes non soumis aux autres droits, actes présentés volontairement"
+       ],
+       [
+        "Cumul",
+        "Seul le droit le plus élevé est perçu"
+       ]
+      ],
+      "source": "Ch. 24, I.1"
+     },
+     {
+      "id": "b4",
+      "type": "regle",
+      "sous": "fs-06a",
+      "titre": "Formalités",
+      "texte": "Délai : 1 mois après l'opération ; 2 mois pour les opérations immobilières. Déclaration et paiement à la recette des impôts lors de la formalité (fractionnement possible moyennant intérêt). Droits à la charge de l'acquéreur (cessionnaire), le cédant étant solidaire en cas d'insolvabilité. Effets juridiques (propriété) et fiscaux.",
+      "source": "Ch. 24, I.2"
+     }
+    ],
+    "source": "Ch. 24 (fichier prof : ch. 25), I"
+   },
+   {
+    "titre": "Ch. 24 · II. Droits de mutation à titre onéreux",
+    "blocs": [
+     {
+      "id": "b5",
+      "type": "tableau",
+      "sous": "fs-06a",
+      "titre": "Cession d'immeuble : taux",
+      "colonnes": [
+       "Taux normal",
+       "Taux réduit (mutation soumise à la TVA)"
+      ],
+      "lignes": [
+       [
+        "Droit départemental 3,80 % (4 départements) ou 4,50 %",
+        "Droit départemental 0,70 %"
+       ],
+       [
+        "Taxe communale 1,20 %",
+        "—"
+       ],
+       [
+        "Frais d'assiette 2,37 % du droit départemental (0,09 % ou 0,10 %)",
+        "Frais d'assiette 2,14 % du droit départemental (0,015 %)"
+       ],
+       [
+        "Total 5,09 % ou 5,80 % (le plus fréquent)",
+        "Total 0,715 %"
+       ]
+      ],
+      "texte": "Les taux sont donnés à l'examen.",
+      "source": "Ch. 24, II.1",
+      "tombe": [
+       "fs-2020-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b6",
+      "type": "tableau",
+      "sous": "fs-06a",
+      "titre": "Articulation TVA / droits sur les immeubles",
+      "colonnes": [
+       "Opération",
+       "TVA (vendeur)",
+       "Droits (acquéreur, sur la valeur vénale)"
+      ],
+      "lignes": [
+       [
+        "Achat auprès d'un assujetti d'un terrain à bâtir ou d'un immeuble achevé depuis moins de 5 ans",
+        "TVA de plein droit",
+        "Taux réduit"
+       ],
+       [
+        "Achat auprès d'un assujetti d'un autre terrain ou d'un immeuble achevé depuis plus de 5 ans",
+        "Exonéré, option possible (mention expresse dans l'acte)",
+        "Sans TVA : taux normal ; avec TVA : taux réduit si engagement de construire ou revendre dans les 5 ans"
+       ],
+       [
+        "Autre mutation (dont ventes entre particuliers)",
+        "—",
+        "Taux normal"
+       ]
+      ],
+      "source": "Ch. 24, II.1",
+      "tombe": [
+       "fs-2020-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b7",
+      "type": "exemple",
+      "sous": "fs-06a",
+      "titre": "Exemple 1",
+      "texte": "Particulier vendant en février N un immeuble d'habitation de 200 000 € achevé depuis plus de 5 ans, taux départemental 3,80 % : 7 600 + 2 400 + 180 (ou 7 600 × 2,37 %) = 10 180 € (5,09 %).",
+      "source": "Ch. 24, II.1"
+     },
+     {
+      "id": "b8",
+      "type": "exemple",
+      "sous": "fs-06a",
+      "titre": "Exemple Couli",
+      "texte": "M. Couli a acheté neuf à un promoteur, le 15/02/N-6, un immeuble professionnel (180 000 € HT, TVA 19,6 %), revendu 540 000 € le 15/02/N à la SNC Framboise sans option. Couli : régularisation sur N+1 à N+13 = 13/20 ; 180 000 × 19,6 % = 35 280 € × 13/20 = 22 932 € à reverser. Framboise : droits au taux normal 20 520 + 6 480 + 486 = 27 486 €. Avec option pour la TVA : pas de reversement et droits à 0,715 %.",
+      "source": "Ch. 24, II.1"
+     },
+     {
+      "id": "b9",
+      "type": "regle",
+      "sous": "fs-06a",
+      "titre": "Cession de fonds de commerce",
+      "texte": "Assiette : éléments incorporels (clientèle, droit au bail, nom commercial) et corporels (matériel, mobilier), hors marchandises neuves (soumises à la TVA). Créances et dettes exclues ; la reprise du passif par l'acquéreur ne diminue pas l'assiette (valeur brute). Cession séparée d'un élément possible (sauf la clientèle), taxée selon sa nature, sauf cession déguisée du fonds.",
+      "source": "Ch. 24, II.2"
+     },
+     {
+      "id": "b10",
+      "type": "tableau",
+      "sous": "fs-06a",
+      "titre": "Barème du fonds de commerce",
+      "colonnes": [
+       "Fraction de la valeur",
+       "État",
+       "Département",
+       "Commune",
+       "Total"
+      ],
+      "lignes": [
+       [
+        "≤ 23 000 €",
+        "0 %",
+        "0 %",
+        "0 %",
+        "0 %"
+       ],
+       [
+        "23 000 à 107 000 €",
+        "2 %",
+        "0,60 %",
+        "0,40 %",
+        "3 %"
+       ],
+       [
+        "107 000 à 200 000 €",
+        "0,60 %",
+        "1,40 %",
+        "1 %",
+        "3 %"
+       ],
+       [
+        "> 200 000 €",
+        "2,60 %",
+        "1,40 %",
+        "1 %",
+        "5 %"
+       ]
+      ],
+      "source": "Ch. 24, II.2"
+     },
+     {
+      "id": "b11",
+      "type": "exemple",
+      "sous": "fs-06a",
+      "titre": "Exemple : vente d'un fonds",
+      "texte": "Bilan : clientèle 456 000, mobilier 125 000, stocks 120 000, créances 45 000 ; capital 400 000, emprunt 252 000, fournisseurs 94 000. Assiette : 456 000 + 125 000 = 581 000 € (créances exclues, marchandises à la TVA). Droits : 0 + 177 000 × 3 % = 5 310 + 381 000 × 5 % = 19 050 ; total 24 360 €. Même résultat si l'acquéreur reprend le passif.",
+      "source": "Ch. 24, II.2"
+     },
+     {
+      "id": "b12",
+      "type": "exemple",
+      "sous": "fs-06a",
+      "titre": "Application 1 (partie pratique) : Zen",
+      "texte": "M. Zen : fonds = clientèle 300 000 + matériel 200 000 + mobilier 50 000 = 550 000 € (immeuble, marchandises, créances, dettes exclus) : 5 310 + 350 000 × 5 % = 17 500 → 22 810 €. Immeubles à 5,8 % : immeuble 29 000 ; appartements 10 440, 10 440, 11 020 ; maisons 13 050 et 11 600 ; total 85 550 €. Régularisation de TVA (cours) : maison 1 (2005) 30 000 × 4/20 = 6 000 € ; maison 2 (2014) 35 000 × 13/20 = 22 750 €.",
+      "source": "Ch. 24, pratique"
+     },
+     {
+      "id": "b13",
+      "type": "tableau",
+      "sous": "fs-06a",
+      "titre": "Cession de titres (droits à la charge de l'acquéreur)",
+      "colonnes": [
+       "Titres",
+       "Droit"
+      ],
+      "lignes": [
+       [
+        "Actions",
+        "0,1 % ; sociétés cotées : seulement si la cession est constatée par un acte ; non cotées : toujours dû"
+       ],
+       [
+        "Parts sociales (SARL, EURL, sociétés civiles, SNC)",
+        "3 % après un abattement de 23 000 € proratisé (titres cédés / titres composant le capital)"
+       ],
+       [
+        "Sociétés à prépondérance immobilière",
+        "5 % de la valeur des immeubles"
+       ]
+      ],
+      "texte": "Il existe des cas d'exonération.",
+      "source": "Ch. 24, II.3",
+      "tombe": [
+       "fs-2026-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b14",
+      "type": "regle",
+      "sous": "fs-06a",
+      "titre": "Cession de brevets",
+      "texte": "Droit fixe de 125 €, non perçu si l'acte génère des droits plus élevés.",
+      "source": "Ch. 24, II.4"
+     }
+    ],
+    "source": "Ch. 24, II"
+   },
+   {
+    "titre": "Ch. 24 · III. Apports en société",
+    "blocs": [
+     {
+      "id": "b15",
+      "type": "tableau",
+      "sous": "fs-06a",
+      "titre": "Apports soumis à la TVA (la TVA remplace tout ou partie des droits)",
+      "colonnes": [
+       "Bien",
+       "Observations"
+      ],
+      "lignes": [
+       [
+        "Terrains à bâtir et immeubles",
+        "Mêmes règles que pour les cessions ; pas de taxe de publicité foncière"
+       ],
+       [
+        "Marchandises neuves (avec un fonds)",
+        "Dans le champ, mais dispense si la société les destine à la revente"
+       ],
+       [
+        "Biens mobiliers d'investissement",
+        "Biens isolés dont l'apporteur avait récupéré la TVA"
+       ]
+      ],
+      "source": "Ch. 24, III.1"
+     },
+     {
+      "id": "b16",
+      "type": "regle",
+      "sous": "fs-06a",
+      "titre": "Universalité et modalités",
+      "texte": "Apport de l'ensemble d'une entreprise ou d'une branche exonéré de TVA si l'apporteur et le bénéficiaire sont assujettis et si le bénéficiaire s'engage à soumettre à la TVA les cessions ultérieures et à pratiquer les régularisations. TVA en principe collectée par l'apporteur : l'apport vaut TTC (HT + créance de TVA déductible) ; si la société paie la TVA à sa place, l'apport est limité au HT.",
+      "source": "Ch. 24, III.1"
+     },
+     {
+      "id": "b17",
+      "type": "exemple",
+      "sous": "fs-06a",
+      "titre": "Exemple Gourmet",
+      "texte": "SA Gourmet (TVA 20 %) : M. Vurmet apporte un matériel de 70 000 € HT et paie la TVA : apport 84 000 €, la société déduit 14 000 €. M. Burier apporte 50 000 € HT, la société paie la TVA : apport 50 000 €, TVA collectée 10 000 € et déduite 10 000 €. La SARL Hubert apporte son fonds (100 000 + 150 000 + 60 000 = 310 000 €) avec engagement : universalité, pas de TVA.",
+      "source": "Ch. 24, III.1"
+     },
+     {
+      "id": "b18",
+      "type": "tableau",
+      "sous": "fs-06a",
+      "titre": "Types d'apports",
+      "colonnes": [
+       "Type",
+       "Définition"
+      ],
+      "lignes": [
+       [
+        "Pur et simple (PS)",
+        "Rémunéré par des droits sociaux soumis à l'aléa social"
+       ],
+       [
+        "À titre onéreux (TO)",
+        "Sans droits sociaux en contrepartie : prise en charge d'un passif ou rachat, assimilé à une vente"
+       ],
+       [
+        "Mixte",
+        "En partie PS, en partie TO"
+       ]
+      ],
+      "source": "Ch. 24, III.2"
+     },
+     {
+      "id": "b19",
+      "type": "exemple",
+      "sous": "fs-06a",
+      "titre": "Exemple Deschamp",
+      "texte": "M. Deschamp apporte son entreprise (actif 1 361 000 € ; emprunt 222 000 € ; fournisseurs 139 000 €) : PS 1 000 000 € ; TO 361 000 €.",
+      "source": "Ch. 24, III.2"
+     },
+     {
+      "id": "b20",
+      "type": "regle",
+      "sous": "fs-06a",
+      "titre": "Apports purs et simples",
+      "texte": "En principe exonérés, sauf : apport d'immeubles isolés en cas de changement de régime fiscal ; apports à une société à l'IS par une personne non soumise à l'IS qui ne s'engage pas à conserver 3 ans les titres. Ces droits sont remplacés par les droits à titre onéreux s'ils sont plus favorables.",
+      "source": "Ch. 24, III.2"
+     },
+     {
+      "id": "b21",
+      "type": "tableau",
+      "sous": "fs-06a",
+      "titre": "Droits sur les apports purs et simples",
+      "colonnes": [
+       "Bien",
+       "Société IS, apporteur non IS sans engagement 3 ans",
+       "Société IS, apporteur non IS avec engagement",
+       "Société IS, apporteur IS",
+       "Société non IS"
+      ],
+      "lignes": [
+       [
+        "Fonds de commerce",
+        "0 % ≤ 23 000 ; 3 % jusqu'à 200 000 ; 5 % au-delà",
+        "Exonéré",
+        "Exonéré",
+        "Exonéré"
+       ],
+       [
+        "Immeubles affectés à l'exploitation apportés avec elle",
+        "5 % (sauf TVA)",
+        "Exonéré",
+        "Exonéré",
+        "Exonéré"
+       ],
+       [
+        "Brevets",
+        "125 €",
+        "Exonéré",
+        "Exonéré",
+        "Exonéré"
+       ],
+       [
+        "Autres biens (dont numéraire)",
+        "Exonéré",
+        "Exonéré",
+        "Exonéré",
+        "Exonéré"
+       ],
+       [
+        "Immeubles isolés",
+        "5 % (sauf TVA)",
+        "5 %",
+        "Exonéré",
+        "Exonéré"
+       ]
+      ],
+      "source": "Ch. 24, III.2"
+     },
+     {
+      "id": "b22",
+      "type": "exemple",
+      "sous": "fs-06a",
+      "titre": "Exemple : 3 apporteurs",
+      "texte": "Société IS, trois apporteurs personnes physiques sans engagement : immeuble achevé depuis 2 ans 240 000 € (TVA, pas de droits) et numéraire 50 000 € (exonéré) ; fonds 73 000 € : 50 000 × 3 % = 1 500 € ; immeuble d'habitation de plus de 5 ans 300 000 × 5 % = 15 000 € ; total 16 500 €. Avec engagement de 3 ans : aucun droit (selon le cours).",
+      "source": "Ch. 24, III.2"
+     },
+     {
+      "id": "b23",
+      "type": "tableau",
+      "sous": "fs-06a",
+      "titre": "Apports à titre onéreux (taxés comme des ventes, quels que soient l'apporteur et la société)",
+      "colonnes": [
+       "Bien",
+       "Taux"
+      ],
+      "lignes": [
+       [
+        "Immeubles professionnels ou d'habitation",
+        "5 %"
+       ],
+       [
+        "Fonds de commerce",
+        "0 % / 3 % / 5 %"
+       ],
+       [
+        "Autres biens (dont espèces)",
+        "Aucun droit, sauf enregistrement volontaire : 125 €"
+       ]
+      ],
+      "source": "Ch. 24, III.2"
+     },
+     {
+      "id": "b24",
+      "type": "regle",
+      "sous": "fs-06a",
+      "titre": "Apport d'une entreprise individuelle",
+      "texte": "Si la société reprend tout l'actif professionnel d'une entreprise individuelle et prend en charge le passif, aucun droit n'est perçu si l'apporteur s'engage à conserver les titres 3 ans.",
+      "source": "Ch. 24, III.2"
+     },
+     {
+      "id": "b25",
+      "type": "regle",
+      "sous": "fs-06a",
+      "titre": "Apports mixtes",
+      "texte": "Pour un apport mixte, la société peut désigner dans les statuts les biens apportés à titre onéreux (portée fiscale) : on impute le passif d'abord sur les biens les moins taxés (créances et autres biens, puis fonds de commerce avec sa franchise, puis immeubles). À défaut, l'administration répartit chaque bien au prorata PS / TO.",
+      "source": "Ch. 24, III.2"
+     },
+     {
+      "id": "b26",
+      "type": "exemple",
+      "sous": "fs-06a",
+      "titre": "Exemple Thibault",
+      "texte": "SA Thibault (engagement 3 ans pour tous) : M. Luiller (immeuble 580 000, matériel 220 000, dettes 400 000 : PS 400 000, TO 400 000) ; SA PAN (immeuble 1 600 000 hypothéqué 400 000) ; SARL Manon (fonds 22 000) ; numéraire 500 000. Imputation favorable : TO de Luiller sur le matériel (220 000, non taxé) puis 180 000 sur l'immeuble × 5 % = 9 000 ; PAN 400 000 × 5 % = 20 000 ; total 29 000 €. Sans imputation : prorata 50 % → 290 000 × 5 % = 14 500 + 20 000 = 34 500 €.",
+      "source": "Ch. 24, III.2"
+     },
+     {
+      "id": "b27",
+      "type": "exemple",
+      "sous": "fs-06a",
+      "titre": "Application 2 (partie pratique) : SARL Famille",
+      "texte": "SARL Famille (sœur : local 150 000 € ; frère : fonds 160 000 € + dettes 10 000 € (TO) ; numéraire 50 000 €). IR : aucun droit. IS avec engagement : immeuble isolé 150 000 × 5 % = 7 500 €. IS sans engagement : 7 500 + fonds PS (cours : (150 000 − 23 000) × 3 % = 3 810 €) + TO 10 000 < 23 000 → 0 ; total 11 310 €.",
+      "source": "Ch. 24, pratique"
+     },
+     {
+      "id": "b28",
+      "type": "exemple",
+      "sous": "fs-06a",
+      "titre": "Applications 3 et 4 (partie pratique) : Delors, Gentil",
+      "texte": "SARL Delors : M. Oméga (immeuble 200 000, dette 50 000) PS 150 000 / TO 50 000 ; Mme Alpha 100 000 PS ; Mme Beta 20 000 PS ; M. Gamma (stock 40 000, dette 10 000) PS 30 000 / TO 10 000 ; capital = 300 000 €. SARL Gentil : Genson (immeuble 200 000, dette 30 000) : immeuble isolé 200 000 × 5 % = 10 000 € avec ou sans engagement ; Tillard (entreprise individuelle, passif 15 000) : avec engagement 0 ; sans engagement fonds (70 000 + 90 000 − 23 000) × 3 % = 4 110 € (marchandises non taxées) ; capital 340 000 €.",
+      "source": "Ch. 24, pratique"
+     }
+    ],
+    "source": "Ch. 24, III"
+   },
+   {
+    "titre": "Ch. 25 · I. Principe et champ de l'IFI",
+    "blocs": [
+     {
+      "id": "b29",
+      "type": "definition",
+      "sous": "fs-06b",
+      "titre": "Impôt sur la fortune immobilière (IFI)",
+      "texte": "Impôt annuel sur le patrimoine immobilier des personnes physiques, déterminé au niveau du foyer, d'après la situation au 1er janvier. Il remplace l'ISF depuis le 1er janvier 2018 (mêmes redevables, fait générateur, seuil et barème ; assiette limitée à l'immobilier). Sociétés et groupements n'y sont pas soumis, mais la fraction immobilière des titres est imposable chez les associés personnes physiques.",
+      "source": "Ch. 25, I.1",
+      "tombe": [
+       "fs-2020-d3-q3.1",
+       "fs-2023-d3-q3.3"
+      ]
+     },
+     {
+      "id": "b30",
+      "type": "regle",
+      "sous": "fs-06b",
+      "titre": "Redevables et territorialité",
+      "texte": "Personnes physiques possédant au 1er janvier, seules ou avec leur conjoint (époux, partenaire de pacs, concubin notoire) et leurs enfants mineurs, un patrimoine immobilier d'au moins 1 300 000 €. Enfants majeurs jamais rattachés ; époux séparés de biens et ne vivant pas ensemble ou autorisés à résider séparément : imposés séparément. Domicile fiscal comme à l'IR. Domiciliés en France (métropole et DOM) : tous leurs immeubles, en France ou ailleurs ; non-résidents : immeubles situés en France (sous réserve des conventions).",
+      "source": "Ch. 25, I.2",
+      "tombe": [
+       "fs-2020-d3-q3.1",
+       "fs-2023-d3-q3.3"
+      ]
+     }
+    ],
+    "source": "Ch. 25 (fichier prof : ch. 26), I"
+   },
+   {
+    "titre": "Ch. 25 · II. Assiette",
+    "blocs": [
+     {
+      "id": "b31",
+      "type": "liste",
+      "sous": "fs-06b",
+      "titre": "Biens imposables (valeur vénale au 1er janvier)",
+      "items": [
+       "Immeubles non bâtis (terres, terrains à bâtir, bois, landes…)",
+       "Immeubles bâtis, quelle que soit leur affectation, et en construction",
+       "Droits réels immobiliers (usufruit, droit d'usage, bail à construction…) : l'usufruitier déclare la pleine propriété, le nu-propriétaire rien",
+       "Crédit-bail : chez le preneur, valeur diminuée des loyers restant dus",
+       "Titres de toutes sociétés (cotées ou non, toutes formes, IR ou IS, France ou étranger) pour la fraction représentative d'immeubles, hors immobilier professionnel"
+      ],
+      "source": "Ch. 25, II.1",
+      "tombe": [
+       "fs-2020-d3-q3.1",
+       "fs-2023-d3-q3.3"
+      ]
+     },
+     {
+      "id": "b32",
+      "type": "regle",
+      "sous": "fs-06b",
+      "titre": "Résidence principale",
+      "texte": "Abattement de 30 % sur la valeur vénale de la résidence principale.",
+      "source": "Ch. 25, II.1",
+      "tombe": [
+       "fs-2020-d3-q3.1",
+       "fs-2023-d3-q3.3"
+      ]
+     },
+     {
+      "id": "b33",
+      "type": "tableau",
+      "sous": "fs-06b",
+      "titre": "Immobilier exclu dans les titres",
+      "colonnes": [
+       "Exclusion",
+       "Commentaire"
+      ],
+      "lignes": [
+       [
+        "Participations de moins de 10 % dans des sociétés opérationnelles",
+        "Seuil en capital ou droits de vote avec le groupe familial ; activité industrielle, commerciale, artisanale, agricole ou libérale (holdings animatrices, mais pas sociétés civiles, SCPI, FCPI) ; placements boursiers en pratique exclus"
+       ],
+       [
+        "Immobilier affecté à l'activité opérationnelle",
+        "Directement détenu par une société opérationnelle, ou fraction des titres d'une société opérationnelle ; ne couvre pas les immeubles loués ou mis à disposition"
+       ]
+      ],
+      "source": "Ch. 25, II.2"
+     },
+     {
+      "id": "b34",
+      "type": "formule",
+      "sous": "fs-06b",
+      "titre": "Valeur imposable des titres",
+      "formule": "Valeur des titres détenus × ratio immobilier",
+      "termes": [
+       [
+        "Valeur des titres",
+        "(actif − dettes) × pourcentage détenu"
+       ],
+       [
+        "Ratio immobilier",
+        "valeur de l'immobilier / valeur de l'actif"
+       ]
+      ],
+      "exemple": "50 % de A (actif 10 M€ dont 6 M€ d'immobilier, dettes 3 M€) : 50 % × 7 = 3,5 M€ × 60 % = 2,1 M€ (contre 3 M€ en détention directe).",
+      "source": "Ch. 25, II.2"
+     },
+     {
+      "id": "b35",
+      "type": "regle",
+      "sous": "fs-06b",
+      "titre": "Exonérations",
+      "texte": "Biens professionnels du redevable ; certains biens ruraux (bois et forêts, parts de groupements forestiers, biens ruraux loués par bail à long terme). Exploitants individuels et associés de sociétés de personnes à l'IR : biens utilisés et nécessaires à une activité industrielle, commerciale, artisanale, agricole ou libérale exercée à titre principal par le propriétaire ou son conjoint. Dirigeants de sociétés à l'IS : 3 conditions : activité opérationnelle ; fonction de direction effective et rémunérée, exercée à titre principal, la rémunération représentant au moins 50 % de ses revenus professionnels ; au moins 25 % des droits de vote (ou, pour gérants minoritaires et dirigeants de SA, participation > 50 % de la valeur brute de son patrimoine), avec le groupe familial, au 1er janvier.",
+      "source": "Ch. 25, II.3",
+      "tombe": [
+       "fs-2020-d3-q3.1",
+       "fs-2023-d3-q3.3"
+      ]
+     },
+     {
+      "id": "b36",
+      "type": "regle",
+      "sous": "fs-06b",
+      "titre": "Passif déductible",
+      "texte": "Dettes existant au 1er janvier, justifiées, afférentes à des actifs imposables, contractées et supportées par le foyer, et relatives à : l'acquisition des biens ou titres imposables (au prorata), les travaux (réparation, entretien, amélioration, construction, agrandissement), les impositions des immeubles (taxes foncières, IFI lui-même) ; pas la taxe d'habitation ni les impôts sur les revenus des biens. Plafond : si le patrimoine taxable dépasse 5 M€ et les dettes 60 % de sa valeur, l'excédent n'est déductible qu'à 50 %.",
+      "source": "Ch. 25, II.4",
+      "tombe": [
+       "fs-2020-d3-q3.1",
+       "fs-2023-d3-q3.3"
+      ]
+     },
+     {
+      "id": "b37",
+      "type": "exemple",
+      "sous": "fs-06b",
+      "titre": "Exemple de Pise",
+      "texte": "Époux de Pise (2 enfants mineurs ; la mère, non à charge, n'est pas du foyer : ses biens sont exclus). Maison 850 000 − 30 % = 595 000 ; appartements loués 6 230 000 ; véhicules, valeurs mobilières, livrets exclus ; parts de SARL (gérant, 50 %) : biens professionnels exonérés ; 12 % d'une société à l'IS : pas de bien professionnel (moins de 25 %) : 12 % × 6 000 000 = 720 000 × 20 % = 144 000. Actif 6 969 000 €. Dettes 4 500 000 > 60 % × 6 969 000 = 4 181 400 → déductible 4 181 400 + 50 % × 318 600 = 4 340 700 €. Patrimoine net 2 628 300 €.",
+      "source": "Ch. 25, II"
+     }
+    ],
+    "source": "Ch. 25, II"
+   },
+   {
+    "titre": "Ch. 25 · III. Calcul, atténuation, déclaration",
+    "blocs": [
+     {
+      "id": "b38",
+      "type": "tableau",
+      "sous": "fs-06b",
+      "titre": "Barème de l'IFI (patrimoine net taxable > 1 300 000 €)",
+      "colonnes": [
+       "Fraction",
+       "Taux"
+      ],
+      "lignes": [
+       [
+        "≤ 800 000 €",
+        "0 %"
+       ],
+       [
+        "800 000 à 1 300 000 €",
+        "0,50 %"
+       ],
+       [
+        "1 300 000 à 2 570 000 €",
+        "0,70 %"
+       ],
+       [
+        "2 570 000 à 5 000 000 €",
+        "1 %"
+       ],
+       [
+        "5 000 000 à 10 000 000 €",
+        "1,25 %"
+       ],
+       [
+        "> 10 000 000 €",
+        "1,50 %"
+       ]
+      ],
+      "source": "Ch. 25, III.1",
+      "tombe": [
+       "fs-2020-d3-q3.1",
+       "fs-2023-d3-q3.3"
+      ]
+     },
+     {
+      "id": "b39",
+      "type": "formule",
+      "sous": "fs-06b",
+      "titre": "Décote",
+      "formule": "Réduction = 17 500 − 1,25 % × P",
+      "termes": [
+       [
+        "P",
+        "patrimoine net taxable, entre 1 300 000 € et 1 400 000 €"
+       ]
+      ],
+      "exemple": "Joliet : 17 500 − 1,25 % × 1 386 870 = 164 €",
+      "source": "Ch. 25, III.1"
+     },
+     {
+      "id": "b40",
+      "type": "etapes",
+      "sous": "fs-06b",
+      "titre": "Méthode du cours",
+      "etapes": [
+       "1. Actif imposable (abattement 30 % sur la résidence principale, titres au ratio immobilier, exonérations)",
+       "2. − dettes déductibles (plafond au-delà de 5 M€)",
+       "3. IFI théorique au barème",
+       "4. Le cours déduit l'IFI théorique du patrimoine et recalcule l'IFI",
+       "5. − décote éventuelle, − réduction pour dons, − plafonnement"
+      ],
+      "source": "Ch. 25, III"
+     },
+     {
+      "id": "b41",
+      "type": "exemple",
+      "sous": "fs-06b",
+      "titre": "Exemple Dugommier",
+      "texte": "M. et Mme Dugommier : patrimoine immobilier 2 910 000 € ; emprunt de 300 000 € pour l'entreprise individuelle (sans immobilier) : non déductible. IFI théorique : 2 500 + 1 270 000 × 0,70 % = 8 890 + 340 000 × 1 % = 3 400 → 14 790 €. Base 2 910 000 − 14 790 = 2 895 210 € ; IFI 2 500 + 8 890 + 325 210 × 1 % = 3 252 → 14 642 €.",
+      "source": "Ch. 25, III.1"
+     },
+     {
+      "id": "b42",
+      "type": "exemple",
+      "sous": "fs-06b",
+      "titre": "Application 3 (partie pratique) : Alpha",
+      "texte": "Mme Alpha : immeuble professionnel exclu (et son emprunt) ; résidence principale 1 500 000 − 450 000 = 1 050 000 ; villa 750 000 ; − emprunt privé 50 000 → 1 750 000 € ; IFI théorique 2 500 + 450 000 × 0,70 % = 3 150 → 5 650 € ; base 1 744 350 € ; IFI 2 500 + 3 110 = 5 610 €.",
+      "source": "Ch. 25, pratique"
+     },
+     {
+      "id": "b43",
+      "type": "exemple",
+      "sous": "fs-06b",
+      "titre": "Applications 1 et 5 (partie pratique) : Zen, Joliet",
+      "texte": "Époux Joliet : immeubles de la SNC exclus (et leur emprunt) ; maison 800 000 − 240 000 = 560 000 ; villa 650 000 ; chalet 300 000 − 120 000 → 1 390 000 € ; IFI théorique 2 500 + 630 = 3 130 € ; base 1 386 870 € ; IFI 2 500 + 608 = 3 108 € ; décote 164 € ; IFI 2 944 €. M. Zen : 1 155 000 € → non imposable.",
+      "source": "Ch. 25, pratique"
+     },
+     {
+      "id": "b44",
+      "type": "regle",
+      "sous": "fs-06b",
+      "titre": "Atténuations",
+      "texte": "Réduction de 75 % des dons à certains organismes, dans la limite de 50 000 €. Plafonnement (résidents) : IFI de N + IR sur les revenus N-1 + prélèvements sociaux sur ces revenus ne peuvent dépasser 75 % des revenus nets N-1 (y compris exonérés) ; l'excédent réduit l'IFI.",
+      "source": "Ch. 25, III.2"
+     },
+     {
+      "id": "b45",
+      "type": "regle",
+      "sous": "fs-06b",
+      "titre": "Déclaration et paiement",
+      "texte": "Valeur brute et nette du patrimoine portée sur la déclaration d'IR, détail sur une annexe ; recouvrement par voie de rôle distinct (avis séparé).",
+      "source": "Ch. 25, III.3",
+      "tombe": [
+       "fs-2020-d3-q3.1",
+       "fs-2023-d3-q3.3"
+      ]
+     }
+    ],
+    "source": "Ch. 25, III"
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Délai d'enregistrement",
+    "valeur": "1 mois ; 2 mois (immeubles)",
+    "source": "Ch. 24"
+   },
+   {
+    "libelle": "Immeubles",
+    "valeur": "5,09 % ou 5,80 % ; réduit 0,715 %",
+    "source": "Ch. 24"
+   },
+   {
+    "libelle": "Fonds de commerce",
+    "valeur": "0 % jusqu'à 23 000 € ; 3 % jusqu'à 200 000 € ; 5 % au-delà",
+    "source": "Ch. 24"
+   },
+   {
+    "libelle": "Actions",
+    "valeur": "0,1 %",
+    "source": "Ch. 24"
+   },
+   {
+    "libelle": "Parts sociales",
+    "valeur": "3 % après 23 000 € × % cédé",
+    "source": "Ch. 24"
+   },
+   {
+    "libelle": "Prépondérance immobilière",
+    "valeur": "5 %",
+    "source": "Ch. 24"
+   },
+   {
+    "libelle": "Droit fixe",
+    "valeur": "125 €",
+    "source": "Ch. 24"
+   },
+   {
+    "libelle": "Apports",
+    "valeur": "immeubles 5 % ; engagement 3 ans",
+    "source": "Ch. 24"
+   },
+   {
+    "libelle": "Seuil",
+    "valeur": "1 300 000 € au 1er janvier",
+    "source": "Ch. 25"
+   },
+   {
+    "libelle": "Résidence principale",
+    "valeur": "abattement 30 %",
+    "source": "Ch. 25"
+   },
+   {
+    "libelle": "Participation opérationnelle exclue",
+    "valeur": "< 10 %",
+    "source": "Ch. 25"
+   },
+   {
+    "libelle": "Bien professionnel (dirigeant IS)",
+    "valeur": "25 % des droits ; rémunération ≥ 50 %",
+    "source": "Ch. 25"
+   },
+   {
+    "libelle": "Plafond des dettes",
+    "valeur": "patrimoine > 5 M€ et dettes > 60 % : 50 % de l'excédent",
+    "source": "Ch. 25"
+   },
+   {
+    "libelle": "Barème",
+    "valeur": "0 / 0,50 / 0,70 / 1 / 1,25 / 1,50 % ; 800 000 / 1 300 000 / 2 570 000 / 5 M / 10 M",
+    "source": "Ch. 25"
+   },
+   {
+    "libelle": "Décote",
+    "valeur": "17 500 − 1,25 % P (1,3 à 1,4 M€)",
+    "source": "Ch. 25"
+   },
+   {
+    "libelle": "Dons",
+    "valeur": "75 %, 50 000 €",
+    "source": "Ch. 25"
+   },
+   {
+    "libelle": "Plafonnement",
+    "valeur": "75 % des revenus",
+    "source": "Ch. 25"
+   }
+  ]
+ },
+ "formules": [],
+ "cartes": [
+  {
+   "id": "fs-06-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qui paie les droits de mutation ?",
+   "verso": "L'acquéreur ; le cédant est solidaire.",
+   "source": "Ch. 24, I.2",
+   "sous": "fs-06a"
+  },
+  {
+   "id": "fs-06-c02",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Délai d'enregistrement d'une vente d'immeuble ?",
+   "verso": "2 mois (1 mois en général).",
+   "source": "Ch. 24, I.2",
+   "sous": "fs-06a",
+   "tombe": [
+    "fs-2020-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-06-c03",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Droits sur une vente d'immeuble hors TVA ?",
+   "verso": "5,80 % (ou 5,09 %).",
+   "source": "Ch. 24, II.1",
+   "sous": "fs-06a",
+   "tombe": [
+    "fs-2020-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-06-c04",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Droits si la vente est soumise à la TVA ?",
+   "verso": "Taux réduit de 0,715 %.",
+   "source": "Ch. 24, II.1",
+   "sous": "fs-06a",
+   "tombe": [
+    "fs-2020-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-06-c05",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Immeuble de plus de 5 ans vendu par un assujetti sans option ?",
+   "verso": "Exonéré de TVA, régularisation, droits au taux normal.",
+   "source": "Ch. 24, II.1",
+   "sous": "fs-06a",
+   "tombe": [
+    "fs-2020-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-06-c06",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Barème du fonds de commerce ?",
+   "verso": "0 % jusqu'à 23 000 €, 3 % jusqu'à 200 000 €, 5 % au-delà.",
+   "source": "Ch. 24, II.2",
+   "sous": "fs-06a"
+  },
+  {
+   "id": "fs-06-c07",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Éléments exclus de l'assiette du fonds ?",
+   "verso": "Marchandises neuves (TVA), créances, dettes.",
+   "source": "Ch. 24, II.2",
+   "sous": "fs-06a"
+  },
+  {
+   "id": "fs-06-c08",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Reprise du passif par l'acquéreur du fonds ?",
+   "verso": "Ne réduit pas l'assiette.",
+   "source": "Ch. 24, II.2",
+   "sous": "fs-06a"
+  },
+  {
+   "id": "fs-06-c09",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Cession d'actions ?",
+   "verso": "0,1 %.",
+   "source": "Ch. 24, II.3",
+   "sous": "fs-06a"
+  },
+  {
+   "id": "fs-06-c10",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Cession de parts sociales ?",
+   "verso": "3 % après abattement de 23 000 € proratisé.",
+   "source": "Ch. 24, II.3",
+   "sous": "fs-06a",
+   "tombe": [
+    "fs-2026-d2-q2.4"
+   ]
+  },
+  {
+   "id": "fs-06-c11",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Cession de brevet ?",
+   "verso": "Droit fixe de 125 €.",
+   "source": "Ch. 24, II.4",
+   "sous": "fs-06a"
+  },
+  {
+   "id": "fs-06-c12",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Apport pur et simple / à titre onéreux ?",
+   "verso": "PS : rémunéré par des titres ; TO : contre prise en charge d'un passif.",
+   "source": "Ch. 24, III.2",
+   "sous": "fs-06a"
+  },
+  {
+   "id": "fs-06-c13",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Quand un apport PS à une société IS est-il taxé ?",
+   "verso": "Apporteur non IS sans engagement de conserver les titres 3 ans (et immeubles isolés).",
+   "source": "Ch. 24, III.2",
+   "sous": "fs-06a"
+  },
+  {
+   "id": "fs-06-c14",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Apport à titre onéreux d'un immeuble ?",
+   "verso": "5 %.",
+   "source": "Ch. 24, III.2",
+   "sous": "fs-06a"
+  },
+  {
+   "id": "fs-06-c15",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Apport d'une entreprise individuelle avec passif ?",
+   "verso": "Aucun droit si engagement de conserver les titres 3 ans.",
+   "source": "Ch. 24, III.2",
+   "sous": "fs-06a"
+  },
+  {
+   "id": "fs-06-c16",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Intérêt d'imputer le passif dans les statuts ?",
+   "verso": "L'affecter aux biens les moins taxés.",
+   "source": "Ch. 24, III.2",
+   "sous": "fs-06a"
+  },
+  {
+   "id": "fs-06-c17",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Apport d'une universalité : TVA ?",
+   "verso": "Exonéré si les deux sont assujettis et engagement du bénéficiaire.",
+   "source": "Ch. 24, III.1",
+   "sous": "fs-06a"
+  },
+  {
+   "id": "fs-06-c18",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Seuil d'imposition à l'IFI ?",
+   "verso": "1 300 000 € de patrimoine immobilier net au 1er janvier.",
+   "source": "Ch. 25, I.2",
+   "sous": "fs-06b",
+   "tombe": [
+    "fs-2020-d3-q3.1",
+    "fs-2023-d3-q3.3"
+   ]
+  },
+  {
+   "id": "fs-06-c19",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Foyer IFI : enfants majeurs ?",
+   "verso": "Jamais rattachés ; concubins notoires imposés ensemble.",
+   "source": "Ch. 25, I.2",
+   "sous": "fs-06b",
+   "tombe": [
+    "fs-2020-d3-q3.1",
+    "fs-2023-d3-q3.3"
+   ]
+  },
+  {
+   "id": "fs-06-c20",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Assiette de l'IFI ?",
+   "verso": "Immeubles et droits immobiliers + fraction immobilière des titres.",
+   "source": "Ch. 25, II",
+   "sous": "fs-06b",
+   "tombe": [
+    "fs-2020-d3-q3.1",
+    "fs-2023-d3-q3.3"
+   ]
+  },
+  {
+   "id": "fs-06-c21",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Abattement sur la résidence principale ?",
+   "verso": "30 %.",
+   "source": "Ch. 25, II.1",
+   "sous": "fs-06b",
+   "tombe": [
+    "fs-2020-d3-q3.1",
+    "fs-2023-d3-q3.3"
+   ]
+  },
+  {
+   "id": "fs-06-c22",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Usufruit : qui déclare ?",
+   "verso": "L'usufruitier, pour la pleine propriété.",
+   "source": "Ch. 25, II.1",
+   "sous": "fs-06b"
+  },
+  {
+   "id": "fs-06-c23",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Valeur imposable de titres ?",
+   "verso": "Valeur des titres détenus × ratio immobilier (immobilier / actif).",
+   "source": "Ch. 25, II.2",
+   "sous": "fs-06b"
+  },
+  {
+   "id": "fs-06-c24",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Participation exclue dans une société opérationnelle ?",
+   "verso": "Moins de 10 %.",
+   "source": "Ch. 25, II.2",
+   "sous": "fs-06b"
+  },
+  {
+   "id": "fs-06-c25",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Immeuble professionnel ?",
+   "verso": "Exonéré (conditions pour le dirigeant à l'IS : direction, rémunération ≥ 50 %, 25 % des droits).",
+   "source": "Ch. 25, II.3",
+   "sous": "fs-06b",
+   "tombe": [
+    "fs-2020-d3-q3.1",
+    "fs-2023-d3-q3.3"
+   ]
+  },
+  {
+   "id": "fs-06-c26",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Dettes déductibles ?",
+   "verso": "Au 1er janvier, sur actifs imposables : acquisition, travaux, impôts fonciers.",
+   "source": "Ch. 25, II.4",
+   "sous": "fs-06b",
+   "tombe": [
+    "fs-2023-d3-q3.3"
+   ]
+  },
+  {
+   "id": "fs-06-c27",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Plafond des dettes ?",
+   "verso": "Au-delà de 5 M€ et 60 % de dettes, excédent déductible à 50 %.",
+   "source": "Ch. 25, II.4",
+   "sous": "fs-06b"
+  },
+  {
+   "id": "fs-06-c28",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Barème de l'IFI ?",
+   "verso": "0 % jusqu'à 800 000, 0,50 %, 0,70 % (2,57 M), 1 % (5 M), 1,25 % (10 M), 1,50 %.",
+   "source": "Ch. 25, III.1",
+   "sous": "fs-06b",
+   "tombe": [
+    "fs-2020-d3-q3.1",
+    "fs-2023-d3-q3.3"
+   ]
+  },
+  {
+   "id": "fs-06-c29",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Décote IFI ?",
+   "verso": "17 500 − 1,25 % × P, entre 1,3 et 1,4 M€.",
+   "source": "Ch. 25, III.1",
+   "sous": "fs-06b",
+   "tombe": [
+    "fs-2020-d3-q3.1",
+    "fs-2023-d3-q3.3"
+   ]
+  },
+  {
+   "id": "fs-06-c30",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Réduction pour dons ?",
+   "verso": "75 %, plafond 50 000 €.",
+   "source": "Ch. 25, III.2",
+   "sous": "fs-06b"
+  },
+  {
+   "id": "fs-06-c31",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Plafonnement de l'IFI ?",
+   "verso": "IFI + IR + PS ≤ 75 % des revenus de N-1.",
+   "source": "Ch. 25, III.2",
+   "sous": "fs-06b",
+   "tombe": [
+    "fs-2020-d3-q3.1",
+    "fs-2023-d3-q3.3"
+   ]
+  },
+  {
+   "id": "fs-06-c32",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Déclaration de l'IFI ?",
+   "verso": "Sur la déclaration d'IR + annexe ; rôle distinct.",
+   "source": "Ch. 25, III.3",
+   "sous": "fs-06b",
+   "tombe": [
+    "fs-2020-d3-q3.1",
+    "fs-2023-d3-q3.3"
+   ]
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "IFI : redevables, assiette (biens professionnels, résidence principale, dettes), barème",
+   "question": "Déterminer si les époux sont redevables de l'IFI. Aussi tombé : 2020, dossier 3, question 3.1.",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.3",
+   "ref": "fs-2023-d3-q3.3",
+   "refs": [
+    "fs-2023-d3-q3.3",
+    "fs-2020-d3-q3.1"
+   ],
+   "fois": 2,
+   "sous": "fs-06b"
+  },
+  {
+   "regle": "Cession de parts sociales : 3 % après abattement de 23 000 €",
+   "question": "Conséquences d'une cession de parts de SARL de famille à un tiers : droits d'enregistrement pour l'acheteur, plus-value du vendeur, sort de l'option pour l'IR de la SARL.",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.4",
+   "ref": "fs-2026-d2-q2.4",
+   "refs": [
+    "fs-2026-d2-q2.4"
+   ],
+   "fois": 1,
+   "sous": "fs-06a"
+  },
+  {
+   "regle": "Droits d'enregistrement sur la cession d'un immeuble selon le régime de TVA",
+   "question": "Analyser la cession d'un local commercial acquis neuf en 2012 : TVA, régularisation et droits d'enregistrement selon le régime choisi.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fs-2020-d1-q1.3",
+   "refs": [
+    "fs-2020-d1-q1.3"
+   ],
+   "fois": 1,
+   "sous": "fs-06a"
+  }
+ ],
+ "deja_tombe_statut": "Peu tombé. Programme 2027 : droits limités à la cession d'immeuble hors TVA et au fonds de commerce. 4 questions d'annales portent sur ce bloc. Le plus tombé : IFI (2 fois) ; Cession de parts sociales (1 fois) ; Droits d'enregistrement sur la cession d'un immeuble selon le régime de TVA (1 fois). Parties jamais interrogées dans ce bloc : Principes de l'enregistrement, Apports en société.",
+ "points_cles": [
+  {
+   "sous": "fs-06a",
+   "texte": "Immeubles : taux normal ou réduit selon la TVA (Couli)."
+  },
+  {
+   "sous": "fs-06a",
+   "texte": "Fonds de commerce : assiette et barème 0 / 3 / 5 %."
+  },
+  {
+   "sous": "fs-06a",
+   "texte": "Titres : 0,1 % et 3 % avec abattement proratisé."
+  },
+  {
+   "sous": "fs-06a",
+   "texte": "Apports PS, TO, mixtes ; engagement de 3 ans."
+  },
+  {
+   "sous": "fs-06b",
+   "texte": "Redevables : 1,3 M€, foyer IFI, territorialité."
+  },
+  {
+   "sous": "fs-06b",
+   "texte": "Assiette : immeubles, 30 % résidence principale, titres au ratio, biens professionnels exclus."
+  },
+  {
+   "sous": "fs-06b",
+   "texte": "Dettes déductibles et plafond ; barème, décote, dons, plafonnement (de Pise, Joliet)."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Ch. 24 : principes et mutations à titre onéreux",
+   "sous": "fs-06a",
+   "parties": "I et II"
+  },
+  {
+   "titre": "Ch. 24 : apports en société",
+   "sous": "fs-06a",
+   "parties": "III"
+  },
+  {
+   "titre": "Ch. 25 : IFI",
+   "sous": "fs-06b",
+   "parties": "I à III"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "fs-06a-s1",
+   "invente": true,
+   "titre": "Application · Droits d'enregistrement",
+   "duree": 40,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite. Annexe : immeuble 5,80 % (taux réduit 0,715 %) ; fonds de commerce 0 % jusqu'à 23 000 €, 3 % jusqu'à 200 000 €, 5 % au-delà ; actions 0,1 % ; parts sociales 3 % après abattement de 23 000 € proratisé ; apports d'immeubles 5 %.",
+   "consignes": "Sujet inventé d'application du chapitre 24. Énoncez la règle avant tout calcul.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "M. Perrin",
+     "points": 20,
+     "contexte": "M. Perrin, commerçant, cède son affaire : clientèle 250 000 €, matériel 50 000 €, stock de marchandises 20 000 €, créances clients 15 000 € ; l'acquéreur reprend 40 000 € de dettes. Il vend aussi le local commercial, achevé depuis 12 ans, 300 000 € sans option pour la TVA. Il cède 500 des 1 000 parts de la SARL Bati (activité de négoce) pour 200 000 € et 1 000 actions d'une SAS non cotée pour 100 000 €. Avec son frère, il crée enfin la SAS Duo (IS) : il apporte un entrepôt (immeuble isolé) de 400 000 € grevé d'un emprunt de 100 000 € pris en charge par la SAS ; son frère apporte son fonds de commerce de 123 000 € et 30 000 € en numéraire.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 5,
+       "texte": "Calculez les droits sur la cession du fonds de commerce."
+      },
+      {
+       "num": "1.2",
+       "points": 3,
+       "texte": "Calculez les droits sur la vente du local. Que se passerait-il si M. Perrin optait pour la TVA ?"
+      },
+      {
+       "num": "1.3",
+       "points": 4,
+       "texte": "Calculez les droits sur les cessions de titres. Qui les paie ?"
+      },
+      {
+       "num": "1.4",
+       "points": 8,
+       "texte": "Qualifiez les apports à la SAS Duo et calculez les droits avec, puis sans engagement de conservation des titres pendant 3 ans."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : l'assiette comprend les éléments incorporels et corporels du fonds, hors marchandises neuves (TVA), créances et dettes ; la reprise du passif ne diminue pas l'assiette ; barème 0 % jusqu'à 23 000 €, 3 % jusqu'à 200 000 €, 5 % au-delà.",
+      "Assiette : 250 000 + 50 000 = 300 000 €.",
+      "Droits : 0 + (200 000 − 23 000) × 3 % = 5 310 € ; (300 000 − 200 000) × 5 % = 5 000 € ; total 10 310 € à la charge de l'acquéreur."
+     ],
+     "bareme": "2 pts assiette, 3 pts calcul."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : cession par un assujetti d'un immeuble achevé depuis plus de 5 ans : exonérée de TVA sauf option ; droits au taux normal (5,80 %) ; avec TVA, taux réduit de 0,715 %.",
+      "Droits : 300 000 × 5,80 % = 17 400 €.",
+      "Avec option : TVA collectée par M. Perrin (pas de régularisation de sa TVA déduite) et droits ramenés à 300 000 × 0,715 % = 2 145 €."
+     ],
+     "bareme": "1 pt règle, 1 pt droits, 1 pt option."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : parts sociales 3 % après abattement de 23 000 € proratisé ; actions 0,1 % (non cotées : toujours dû) ; à la charge de l'acquéreur, le cédant étant solidaire.",
+      "Parts : 23 000 × 500 / 1 000 = 11 500 € ; (200 000 − 11 500) × 3 % = 188 500 × 3 % = 5 655 €.",
+      "Actions : 100 000 × 0,1 % = 100 €."
+     ],
+     "bareme": "1 pt règle, 2 pts parts, 1 pt actions."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : apport pur et simple contre des titres, à titre onéreux contre prise en charge d'un passif (taxé comme une vente : immeuble 5 %). Apport PS à une société IS par une personne non IS : exonéré si engagement de conserver les titres 3 ans, sauf immeubles isolés (5 % dans tous les cas) ; sans engagement : fonds 0 / 3 / 5 %, immeubles 5 %, numéraire exonéré.",
+      "M. Perrin : PS 300 000 € ; TO 100 000 €. Frère : PS 123 000 + 30 000 = 153 000 €.",
+      "Avec engagement : entrepôt isolé 300 000 × 5 % = 15 000 € + TO 100 000 × 5 % = 5 000 € ; fonds et numéraire exonérés ; total 20 000 €.",
+      "Sans engagement : 20 000 € + fonds (123 000 − 23 000) × 3 % = 3 000 € ; numéraire exonéré ; total 23 000 €.",
+      "Conseil : l'engagement de 3 ans économise 3 000 €."
+     ],
+     "bareme": "2 pts qualification, 1 pt règle, 2,5 pts avec engagement, 2,5 pts sans."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-06a-sujet.pdf",
+    "corrige": "docs/fs-06a-corrige.pdf"
+   }
+  },
+  {
+   "id": "fs-06b-s1",
+   "invente": true,
+   "titre": "Application · IFI",
+   "duree": 35,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite. Annexe : barème de l'IFI du cours ; décote 17 500 − 1,25 % P.",
+   "consignes": "Sujet inventé d'application du chapitre 25. Énoncez la règle avant tout calcul ; appliquez la méthode du cours.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Époux Roussel",
+     "points": 20,
+     "contexte": "Au 1er janvier N, M. et Mme Roussel, mariés, un fils majeur, possèdent : résidence principale 1 000 000 € ; appartement loué 900 000 € (emprunt restant dû 200 000 €) ; 30 % d'une SCI (actif 2 000 000 € dont 1 000 000 € d'immeubles loués, dettes 500 000 €) ; 5 % des actions d'une SA industrielle cotée (immeubles d'usine compris) ; un portefeuille d'obligations de 400 000 €. Mme Roussel est gérante majoritaire (60 %) d'une SARL à l'IS dont elle tire l'essentiel de ses revenus ; ses parts valent 800 000 € et la SARL est propriétaire des murs de son magasin (500 000 €). Leur fils possède un studio de 200 000 €.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 4,
+       "texte": "Qui compose le foyer IFI ? Quels biens sont exclus de l'assiette ?"
+      },
+      {
+       "num": "1.2",
+       "points": 4,
+       "texte": "Calculez la valeur imposable des parts de SCI."
+      },
+      {
+       "num": "1.3",
+       "points": 8,
+       "texte": "Calculez le patrimoine net taxable puis l'IFI selon la méthode du cours (déduction de l'IFI théorique)."
+      },
+      {
+       "num": "1.4",
+       "points": 4,
+       "texte": "La sœur de Mme Roussel a un patrimoine net taxable de 1 360 000 €. Calculez son IFI, décote comprise."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : foyer IFI = époux et enfants mineurs ; les enfants majeurs ne sont jamais rattachés. Assiette : immeubles et fraction immobilière des titres ; exclus : biens non immobiliers, participations de moins de 10 % dans des sociétés opérationnelles, biens professionnels.",
+      "Foyer : M. et Mme Roussel ; le studio du fils majeur est exclu.",
+      "Exclus : obligations (non immobilières) ; actions de la SA (moins de 10 %, société opérationnelle) ; parts de SARL : Mme Roussel dirige à titre principal une société opérationnelle, avec une fonction rémunérée qui fournit l'essentiel de ses revenus et 60 % des droits (≥ 25 %) : biens professionnels exonérés, y compris la fraction représentant les murs."
+     ],
+     "bareme": "1 pt foyer, 3 pts exclusions."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : valeur imposable = valeur nette des titres détenus × ratio immobilier ; une SCI n'est pas opérationnelle.",
+      "Valeur des titres : (2 000 000 − 500 000) × 30 % = 450 000 €.",
+      "Ratio : 1 000 000 / 2 000 000 = 50 %.",
+      "Valeur imposable : 225 000 €."
+     ],
+     "bareme": "1 pt règle, 3 pts calcul."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : abattement de 30 % sur la résidence principale ; dettes afférentes aux actifs imposables déductibles ; barème progressif ; le cours déduit l'IFI théorique avant de recalculer.",
+      "Actif : 700 000 (1 000 000 − 30 %) + 900 000 + 225 000 = 1 825 000 € ; − emprunt 200 000 = 1 625 000 €. (Patrimoine > 1 300 000 € : imposable.)",
+      "IFI théorique : 500 000 × 0,50 % = 2 500 € + 325 000 × 0,70 % = 2 275 € ; total 4 775 €.",
+      "Base : 1 625 000 − 4 775 = 1 620 225 €.",
+      "IFI : 2 500 + 320 225 × 0,70 % = 2 500 + 2 241,58 = 4 741,58 € ≈ 4 742 €."
+     ],
+     "bareme": "1 pt règle, 3 pts patrimoine, 2 pts IFI théorique, 2 pts IFI."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : décote pour un patrimoine entre 1 300 000 € et 1 400 000 € : 17 500 − 1,25 % × P.",
+      "IFI : 2 500 + 60 000 × 0,70 % = 2 500 + 420 = 2 920 €.",
+      "Décote : 17 500 − 1,25 % × 1 360 000 = 17 500 − 17 000 = 500 €.",
+      "IFI : 2 420 €."
+     ],
+     "bareme": "1 pt règle, 1,5 pt IFI, 1,5 pt décote."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-06b-sujet.pdf",
+    "corrige": "docs/fs-06b-corrige.pdf"
+   }
+  }
+ ],
+ "calculs": [],
+ "modeles_calcul": [
+  {
+   "sous": "fs-06a",
+   "cle": "droits-enregistrement",
+   "titre": "Droits sur un fonds de commerce",
+   "enonce": "Fonds de commerce vendu {V} € (clientèle et matériel, hors stock). Droits ?",
+   "methode": "(200 000 − 23 000) × 3 % = 5 310 € + (V − 200 000) × 5 %.",
+   "resultat": "5 310 + 5 % (V − 200 000)",
+   "exemple": {
+    "valeurs": {
+     "V": "300 000"
+    },
+    "resultat": "5 310 + 5 000 = 10 310 €"
+   }
+  },
+  {
+   "sous": "fs-06a",
+   "cle": "droits-enregistrement",
+   "titre": "Droits sur une cession de parts sociales",
+   "enonce": "Cession de {p} % des parts d'une SARL pour {V} €. Droits ?",
+   "methode": "(V − 23 000 × p %) × 3 %.",
+   "resultat": "3 % × (V − 23 000 × p)",
+   "exemple": {
+    "valeurs": {
+     "p": "50",
+     "V": "200 000"
+    },
+    "resultat": "(200 000 − 11 500) × 3 % = 5 655 €"
+   }
+  },
+  {
+   "sous": "fs-06a",
+   "cle": "droits-enregistrement",
+   "titre": "Droits sur un immeuble",
+   "enonce": "Immeuble de plus de 5 ans vendu {V} € sans TVA, taux global 5,80 %. Droits ?",
+   "methode": "V × 5,80 %.",
+   "resultat": "0,058 V",
+   "exemple": {
+    "valeurs": {
+     "V": "300 000"
+    },
+    "resultat": "17 400 €"
+   }
+  },
+  {
+   "sous": "fs-06b",
+   "cle": "ifi",
+   "titre": "IFI au barème",
+   "enonce": "Patrimoine net taxable {P} € (entre 1,4 et 2,57 M€). IFI (sans déduction de l'IFI théorique) ?",
+   "methode": "2 500 + (P − 1 300 000) × 0,70 %.",
+   "resultat": "2 500 + 0,7 % (P − 1 300 000)",
+   "exemple": {
+    "valeurs": {
+     "P": "1 800 000"
+    },
+    "resultat": "2 500 + 3 500 = 6 000 €"
+   }
+  },
+  {
+   "sous": "fs-06b",
+   "cle": "ifi",
+   "titre": "Décote IFI",
+   "enonce": "Patrimoine net taxable {P} € (entre 1,3 et 1,4 M€). IFI après décote ?",
+   "methode": "IFI = 2 500 + 0,7 % (P − 1 300 000) ; décote 17 500 − 1,25 % P.",
+   "resultat": "IFI − décote",
+   "exemple": {
+    "valeurs": {
+     "P": "1 360 000"
+    },
+    "resultat": "2 920 − 500 = 2 420 €"
+   }
+  },
+  {
+   "sous": "fs-06b",
+   "cle": "ifi",
+   "titre": "Titres de société",
+   "enonce": "Détention de {p} % d'une société (actif {A} €, dont immobilier {I} €, dettes {D} €). Valeur imposable ?",
+   "methode": "(A − D) × p × I / A.",
+   "resultat": "(A − D) × p × I/A",
+   "exemple": {
+    "valeurs": {
+     "p": "30",
+     "A": "2 000 000",
+     "I": "1 000 000",
+     "D": "500 000"
+    },
+    "resultat": "1 500 000 × 30 % × 50 % = 225 000 €"
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "Programme 2027 (guide pédagogique)",
+   "raison": "Les droits d'enregistrement sont réduits à la cession d'immeuble hors TVA et à la cession de fonds de commerce : titres, brevets et apports ne sont plus au programme. L'IFI n'est pas cité dans la liste des retraits mais à vérifier dans le guide."
+  },
+  {
+   "texte": "Ch. 24 : exemple « 3 apporteurs » : « immeuble achevé depuis moins de deux ans »",
+   "raison": "Coquille : la TVA immobilière vise les immeubles achevés depuis moins de 5 ans. Le tableau du cours taxe aussi les immeubles isolés à 5 % même avec engagement, alors que la conclusion dit « aucun droit »."
+  },
+  {
+   "texte": "Ch. 24 : exemple Thibault",
+   "raison": "Nommée « SA Touati » plus loin ; dans l'hypothèse 1 le matériel est classé PS alors que le raisonnement lui affecte le passif (TO)."
+  },
+  {
+   "texte": "Application SARL Famille, question 3",
+   "raison": "Le fonds vaut 160 000 € : (160 000 − 23 000) × 3 % = 4 110 € (le cours calcule sur 150 000 €, soit 3 810 €)."
+  },
+  {
+   "texte": "Application Zen : TVA et IFI",
+   "raison": "Régularisation de TVA appliquée à des logements loués par un particulier (location nue exonérée, TVA en principe non déduite) ; l'IFI annonce la prise en compte des biens cédés en 2020 mais ne les inclut pas dans la base (1 155 000 €)."
+  },
+  {
+   "texte": "Ch. 25 : déduction de l'IFI théorique du patrimoine (Dugommier, Alpha, Joliet)",
+   "raison": "Méthode du cours reproduite ; elle n'apparaît pas dans les règles d'assiette du chapitre (qui citent « l'IFI lui-même » parmi les impositions déductibles) : à vérifier avec le prof avant l'examen."
+  },
+  {
+   "texte": "Ch. 25 : Dugommier « 500 000 × 0,05 % »",
+   "raison": "Coquille : 0,50 % (le résultat de 2 500 € est juste)."
+  },
+  {
+   "texte": "Taux départementaux, barème de l'IFI, seuils",
+   "raison": "Plusieurs départements ont relevé leur taux depuis 2025 ; taux et seuils à vérifier au 1er janvier 2027 (ils sont fournis à l'examen)."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/fs-06-fiche.pdf",
+  "tombe": "docs/fs-06-tombe.pdf"
+ }
+}

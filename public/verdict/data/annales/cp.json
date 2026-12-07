@@ -1,0 +1,2539 @@
+{
+ "matiere": "cp",
+ "maj": "2026-12-05",
+ "sessions": [
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "autres": [
+  "Nouvelle-Calédonie 2024",
+  "Sujet zéro (réforme 2019)",
+  "Sujet zéro 2027 (nouveau programme)"
+ ],
+ "manquantes": [],
+ "ecartees": [
+  "2019 : avant la réforme, écartée à la demande de Tony"
+ ],
+ "note_2026": "Sujet 2026 : calculatrice interdite ; corrigé Compta Online (non officiel).",
+ "note": "Sujets officiels du Projet. Les questions hors programme du cours de M. Bordjah (immobilisations, stocks, associations…) sont gardées avec chapitres vides.",
+ "questions": [
+  {
+   "id": "cp-2026-d1-q1",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Différence de traitement entre un entrepôt acheté et un chariot en crédit-bail.",
+   "regles": [
+    "Crédit-bail : pas d'actif, redevances en charges (612)"
+   ],
+   "chapitres": [
+    "cp-10"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d1-q2",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Traiter les coûts de remise en état du site (40 000 €).",
+   "regles": [
+    "Coût de démantèlement/remise en état : dans le coût de l'immobilisation, contrepartie provision ; notion absente du cours"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d1-q3",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Évaluer et comptabiliser l'entrée de l'entrepôt (340 000 €).",
+   "regles": [
+    "Coût d'entrée = prix + remise en état"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d1-q4",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Écritures du chariot en crédit-bail au 01/08/2025 (dépôt 5 000, loyer 3 600 HT).",
+   "regles": [
+    "Dépôt de garantie (275), redevance (612)"
+   ],
+   "chapitres": [
+    "cp-10"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d1-q5",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Justifier le traitement de clôture des deux biens par les principes comptables.",
+   "regles": [
+    "Indépendance des exercices (charge constatée d'avance)"
+   ],
+   "chapitres": [
+    "cp-10"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d1-q6",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.6",
+   "question": "Opérations d'inventaire 2025 (dotation entrepôt 8 500, CCA crédit-bail 1 200).",
+   "regles": [
+    "Amortissement par composants, charge constatée d'avance (486)"
+   ],
+   "chapitres": [
+    "cp-10"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d1-q7",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.7",
+   "question": "Compléter le tableau d'annexe des engagements de crédit-bail.",
+   "regles": [
+    "Annexe crédit-bail : valeur d'origine, amortissements théoriques, redevances payées et restant à payer"
+   ],
+   "chapitres": [
+    "cp-08",
+    "cp-10"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d2-q1",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Qualifier une subvention de 20 000 € reçue pour une centrale.",
+   "regles": [
+    "Subvention d'investissement (131)"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d2-q2",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Raison d'opter pour l'étalement de la subvention.",
+   "regles": [
+    "Étalement au rythme de l'amortissement"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d2-q3",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Écritures 2025 de la subvention (reprise 3 500).",
+   "regles": [
+    "Reprise 139/777"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d2-q4",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Positionnement en capitaux propres et montant au 31/12/2025.",
+   "regles": [
+    "Subventions d'investissement en capitaux propres"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d2-q5",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.5",
+   "question": "Nature et intérêt d'une augmentation de capital par compensation de créance.",
+   "regles": [
+    "Augmentation par conversion de dettes : pas de flux de trésorerie, désendettement"
+   ],
+   "chapitres": [
+    "cp-02"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d2-q6",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.6",
+   "question": "Évaluer et comptabiliser l'augmentation par compensation (2 000 actions à 300 €, nominal 100).",
+   "regles": [
+    "401/4563 puis 4563/1013 + 1041"
+   ],
+   "chapitres": [
+    "cp-02"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d3-q1",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Inventaire physique tous les deux ans : possible ?",
+   "regles": [
+    "Inventaire annuel obligatoire ; inventaire tournant"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d3-q2",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Écritures de stocks au 31/12/2025, dont provision pour hausse des prix.",
+   "regles": [
+    "Variation de stocks ; PHP (6873/143) et reprise à la 6e année"
+   ],
+   "chapitres": [
+    "cp-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d3-q3",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Qualifier le passage du PEPS au CUMP et le principe en jeu.",
+   "regles": [
+    "Changement de méthode, permanence des méthodes"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d3-q4",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.4",
+   "question": "Écriture du changement de méthode au 01/01/2026.",
+   "regles": [
+    "Changement de méthode par le résultat (déductibilité)"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d4-q1",
+   "annee": 2026,
+   "dossier": 4,
+   "numero": "4.1",
+   "question": "Objectif de la comptabilité d'une association.",
+   "regles": [
+    "Associations"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d4-q2",
+   "annee": 2026,
+   "dossier": 4,
+   "numero": "4.2",
+   "question": "Apports avec ou sans droit de reprise ; qualifier l'opération.",
+   "regles": [
+    "Associations"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2026-d4-q3",
+   "annee": 2026,
+   "dossier": 4,
+   "numero": "4.3",
+   "question": "Écritures de l'association (apport, mécénat, fonds dédiés).",
+   "regles": [
+    "Associations"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d1-q1",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Identifier le référentiel comptable applicable et son normalisateur.",
+   "regles": [
+    "PCG (règlement ANC 2014-03), ANC"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d1-q2",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Dire si un véhicule en crédit-bail remplit les conditions d'activation du PCG.",
+   "regles": [
+    "Définition et activation d'un actif (contrôle, propriété)"
+   ],
+   "chapitres": [
+    "cp-10"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d1-q3",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Informations à donner dans les comptes sociaux pour un bien en crédit-bail.",
+   "regles": [
+    "Crédit-bail : redevances en charges, information en annexe (engagement)"
+   ],
+   "chapitres": [
+    "cp-08",
+    "cp-10"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d1-q4",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Principe IFRS imposant l'inscription au bilan d'un bien en crédit-bail.",
+   "regles": [
+    "Prééminence de la substance sur l'apparence"
+   ],
+   "chapitres": [
+    "cp-10"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d1-q5",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Conditions de prise en compte d'une valeur résiduelle et calcul.",
+   "regles": [
+    "Base amortissable = coût − valeur résiduelle"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d1-q6",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.6",
+   "question": "Comptabiliser les opérations sur véhicules (cession, crédit-bail) en 2019.",
+   "regles": [
+    "Cession d'immobilisation, redevances de crédit-bail"
+   ],
+   "chapitres": [
+    "cp-10"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d1-q7",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.7",
+   "question": "Justifier et reconstituer le test de dépréciation d'un four.",
+   "regles": [
+    "Valeur actuelle = max(valeur vénale, valeur d'usage)"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d1-q8",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.8",
+   "question": "Conséquences sur amortissement et dépréciation 2019 (note à la dirigeante).",
+   "regles": [
+    "Révision du plan d'amortissement après dépréciation"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d2-q1",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Comptabiliser les opérations d'un emprunt participatif en 2019.",
+   "regles": [
+    "Emprunt, frais d'émission, intérêts courus"
+   ],
+   "chapitres": [
+    "cp-11"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d2-q2",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Rôle de l'annexe et informations sur l'emprunt.",
+   "regles": [
+    "Annexe : information significative"
+   ],
+   "chapitres": [
+    "cp-11"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d2-q3",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Présenter l'extrait de bilan au 31/12/2019.",
+   "regles": [
+    "Présentation du bilan"
+   ],
+   "chapitres": [
+    "cp-11"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d2-q4",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Expliquer l'abonnement trimestriel des charges.",
+   "regles": [
+    "Comptes intermédiaires, abonnement"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d2-q5",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.5",
+   "question": "Justifier l'abonnement des intérêts et des charges à répartir.",
+   "regles": [
+    "Abonnement des charges"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d2-q6",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.6",
+   "question": "Comptabiliser l'abonnement des intérêts et dotations 2020.",
+   "regles": [
+    "Abonnement des charges"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d3-q1",
+   "annee": 2020,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Règles de comptabilisation des frais d'augmentation de capital ; conséquences du choix.",
+   "regles": [
+    "Frais d'augmentation de capital : actif (2013), imputation sur la prime d'émission ou charges ; aucune méthode de référence (art. 212-9 PCG)",
+    "Permanence des méthodes ; un changement doit fournir une meilleure information"
+   ],
+   "chapitres": [
+    "cp-02"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d3-q2",
+   "annee": 2020,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Comptabiliser l'augmentation de capital de 2019.",
+   "regles": [
+    "Souscription, appel, libération, prime d'émission, imputation des frais"
+   ],
+   "chapitres": [
+    "cp-02"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d4-q1",
+   "annee": 2020,
+   "dossier": 4,
+   "numero": "4.1",
+   "question": "Justifier l'écriture d'inventaire de réserve spéciale de participation.",
+   "regles": [
+    "Participation des salariés"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d4-q2",
+   "annee": 2020,
+   "dossier": 4,
+   "numero": "4.2",
+   "question": "Comptabiliser la réserve spéciale de participation 2019.",
+   "regles": [
+    "Participation des salariés"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2020-d4-q3",
+   "annee": 2020,
+   "dossier": 4,
+   "numero": "4.3",
+   "question": "Comptabiliser la participation en 2020.",
+   "regles": [
+    "Participation des salariés"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d1-q1",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Sortie du patrimoine de biens détruits par un sinistre.",
+   "regles": [
+    "Sortie d'immobilisations"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d1-q2",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Justifier le traitement préconisé pour l'indemnité d'assurance.",
+   "regles": [
+    "Indemnité d'assurance"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d1-q3",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Principe justifiant une écriture d'inventaire pour une indemnité non définitive.",
+   "regles": [
+    "Indépendance des exercices"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d1-q4",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Estimer et comptabiliser l'indemnité d'assurance à l'inventaire.",
+   "regles": [
+    "Produit à recevoir"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d1-q5",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Compléter l'annexe et analyser l'effet du sinistre.",
+   "regles": [
+    "Analyse des comptes"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d1-q6",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.6",
+   "question": "Site internet 2015 : caractériser et justifier les charges.",
+   "regles": [
+    "Coûts de site internet"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d1-q7",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.7",
+   "question": "Règles applicables au nouveau site internet.",
+   "regles": [
+    "Immobilisation incorporelle produite"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d1-q8",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.8",
+   "question": "Traitement du nom de domaine.",
+   "regles": [
+    "Immobilisation incorporelle"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d1-q9",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.9",
+   "question": "Coût de production du site internet et écritures 2020.",
+   "regles": [
+    "Coût de production"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d1-q10",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.10",
+   "question": "Informations en annexe sur le site.",
+   "regles": [
+    "Annexe"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d2-q1",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Déterminer le bénéfice distribuable (dotation à la réserve légale, report à nouveau).",
+   "regles": [
+    "Réserve légale 5 % jusqu'à 10 % du capital",
+    "Bénéfice distribuable"
+   ],
+   "chapitres": [
+    "cp-04"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d2-q2",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Vérifier que les frais d'établissement non amortis ne bloquent pas la distribution.",
+   "regles": [
+    "Frais d'établissement non amortis : pas de distribution sauf réserves libres suffisantes"
+   ],
+   "chapitres": [
+    "cp-04",
+    "cp-01"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d2-q3",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Tableau d'affectation du résultat 2020 et écriture.",
+   "regles": [
+    "Tableau d'affectation, superdividende, écriture d'affectation"
+   ],
+   "chapitres": [
+    "cp-04"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d2-q4",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Capitaux propres après affectation.",
+   "regles": [
+    "Présentation des capitaux propres après répartition"
+   ],
+   "chapitres": [
+    "cp-04"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d3-q1",
+   "annee": 2021,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Obligation d'une association d'établir des comptes annuels.",
+   "regles": [
+    "Comptabilité des associations"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d3-q2",
+   "annee": 2021,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Référentiels comptables d'une association.",
+   "regles": [
+    "Règlement ANC 2018-06"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d3-q3",
+   "annee": 2021,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Rôle du commissaire aux comptes de l'association.",
+   "regles": [
+    "Mission du CAC"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d3-q4",
+   "annee": 2021,
+   "dossier": 3,
+   "numero": "3.4",
+   "question": "Comptabiliser les opérations de l'association.",
+   "regles": [
+    "Dons, legs, fonds dédiés"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d4-q1",
+   "annee": 2021,
+   "dossier": 4,
+   "numero": "4.1",
+   "question": "Les stocks respectent-ils la définition d'un actif ?",
+   "regles": [
+    "Définition d'un stock"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d4-q2",
+   "annee": 2021,
+   "dossier": 4,
+   "numero": "4.2",
+   "question": "Biens interchangeables et problème d'évaluation.",
+   "regles": [
+    "Évaluation des stocks"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d4-q3",
+   "annee": 2021,
+   "dossier": 4,
+   "numero": "4.3",
+   "question": "Méthode d'évaluation retenue et autres méthodes.",
+   "regles": [
+    "CMP, PEPS"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d4-q4",
+   "annee": 2021,
+   "dossier": 4,
+   "numero": "4.4",
+   "question": "Écritures d'inventaire des stocks et impact.",
+   "regles": [
+    "Variation de stocks, dépréciation"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d4-q5",
+   "annee": 2021,
+   "dossier": 4,
+   "numero": "4.5",
+   "question": "Informations en annexe sur les stocks.",
+   "regles": [
+    "Annexe"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d5-q1",
+   "annee": 2021,
+   "dossier": 5,
+   "numero": "5.1",
+   "question": "Les engagements de retraite sont-ils un passif ? Caractériser.",
+   "regles": [
+    "Définition d'un passif (obligation, sortie de ressources, sans contrepartie)",
+    "Provision pour retraite"
+   ],
+   "chapitres": [
+    "cp-06",
+    "cp-08"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d5-q2",
+   "annee": 2021,
+   "dossier": 5,
+   "numero": "5.2",
+   "question": "Qualifier le changement comptable (provision des retraites).",
+   "regles": [
+    "Changement de méthode vers la méthode de référence"
+   ],
+   "chapitres": [
+    "cp-06",
+    "cp-08"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d5-q3",
+   "annee": 2021,
+   "dossier": 5,
+   "numero": "5.3",
+   "question": "Effets du changement sur les capitaux propres.",
+   "regles": [
+    "Impact du changement de méthode sur le report à nouveau"
+   ],
+   "chapitres": [
+    "cp-06",
+    "cp-08"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d5-q4",
+   "annee": 2021,
+   "dossier": 5,
+   "numero": "5.4",
+   "question": "Écritures de l'adoption du changement en 2020.",
+   "regles": [
+    "Provision pour pensions et obligations similaires (1531)"
+   ],
+   "chapitres": [
+    "cp-06",
+    "cp-08"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2021-d5-q5",
+   "annee": 2021,
+   "dossier": 5,
+   "numero": "5.5",
+   "question": "Informations en annexe sur le changement.",
+   "regles": [
+    "Annexe"
+   ],
+   "chapitres": [
+    "cp-06",
+    "cp-08"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d1-q1",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "La société doit-elle nommer un commissaire aux comptes ?",
+   "regles": [
+    "Seuils de nomination du CAC"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d1-q2",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Évaluer et comptabiliser une réduction de capital.",
+   "regles": [
+    "Réduction de capital motivée par des pertes"
+   ],
+   "chapitres": [
+    "cp-03"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d1-q3",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Conséquences de la réduction de capital sur les capitaux propres.",
+   "regles": [
+    "Capitaux propres inchangés en réduction par pertes"
+   ],
+   "chapitres": [
+    "cp-03"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d1-q4",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Rôle et nombre des droits d'attribution.",
+   "regles": [
+    "Droit d'attribution (augmentation par incorporation de réserves)"
+   ],
+   "chapitres": [
+    "cp-02"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d1-q5",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Nombre d'actions reçues par une actionnaire et conséquences sur son portefeuille.",
+   "regles": [
+    "Exercice des droits d'attribution"
+   ],
+   "chapitres": [
+    "cp-02"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d2-q1",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Nature de la mission de l'expert-comptable.",
+   "regles": [
+    "Missions de l'expert-comptable"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d2-q2",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Méthodes pour les coûts de formation externes.",
+   "regles": [
+    "Coût d'acquisition"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d2-q3",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Méthodes pour les frais d'acquisition et changement de méthode.",
+   "regles": [
+    "Frais d'acquisition d'immobilisations"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d2-q4",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Valeur d'entrée des extrudeuses.",
+   "regles": [
+    "Coût d'acquisition"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d2-q5",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.5",
+   "question": "Opérations sur les extrudeuses en 2022.",
+   "regles": [
+    "Amortissements"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d2-q6",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.6",
+   "question": "Informations en annexe sur les extrudeuses.",
+   "regles": [
+    "Annexe"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d2-q7",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.7",
+   "question": "Méthodes de comptabilisation des subventions d'investissement.",
+   "regles": [
+    "Subvention d'investissement : produit immédiat ou étalement (131/139)"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d2-q8",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.8",
+   "question": "Opérations de la subvention d'investissement en 2022.",
+   "regles": [
+    "Reprise de subvention (777)"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d3-q1",
+   "annee": 2022,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Justifier la provision pour pertes de change au passif.",
+   "regles": [
+    "Provision pour risques : perte de change latente (1515)"
+   ],
+   "chapitres": [
+    "cp-06"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d3-q2",
+   "annee": 2022,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Dettes en devises à la clôture.",
+   "regles": [
+    "Écarts de conversion, provision pour perte de change"
+   ],
+   "chapitres": [
+    "cp-06"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d3-q3",
+   "annee": 2022,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Principes auxquels déroge la limitation de la provision.",
+   "regles": [
+    "Non-compensation, prudence"
+   ],
+   "chapitres": [
+    "cp-06"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d4-q1",
+   "annee": 2022,
+   "dossier": 4,
+   "numero": "4.1",
+   "question": "Classification comptable des titres cédés à leur entrée.",
+   "regles": [
+    "Titres de participation, TIAP, autres titres immobilisés, VMP"
+   ],
+   "chapitres": [
+    "cp-12"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d4-q2",
+   "annee": 2022,
+   "dossier": 4,
+   "numero": "4.2",
+   "question": "Cessions de titres en 2022.",
+   "regles": [
+    "Cession de titres, prix de revient (CMP, PEPS)"
+   ],
+   "chapitres": [
+    "cp-12"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2022-d4-q3",
+   "annee": 2022,
+   "dossier": 4,
+   "numero": "4.3",
+   "question": "Inventaire des titres restants.",
+   "regles": [
+    "Dépréciation des titres à l'inventaire"
+   ],
+   "chapitres": [
+    "cp-12"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2023-d1-q1",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Écritures 2022 concernant un camion.",
+   "regles": [
+    "Immobilisations"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2023-d1-q2",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Évolution de durée d'utilisation : changement comptable ?",
+   "regles": [
+    "Changement d'estimation"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2023-d1-q3",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Traitement de la pelle mécanique en 2022.",
+   "regles": [
+    "Changement d'estimation, prospectif"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2023-d1-q4",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Dotation aux amortissements 2022 de la pelle.",
+   "regles": [
+    "Amortissements"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2023-d2-q1",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Justifier les soldes des comptes de capital (nombre d'actions, valeur unitaire).",
+   "regles": [
+    "Comptes 1011, 1012, 1013, 1041…"
+   ],
+   "chapitres": [
+    "cp-02"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2023-d2-q2",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Reconstituer les écritures de deux augmentations de capital.",
+   "regles": [
+    "Augmentation en numéraire avec prime, augmentation par incorporation de réserves"
+   ],
+   "chapitres": [
+    "cp-02"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2023-d2-q3",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Conséquences du choix de comptabilisation des frais d'augmentation de capital.",
+   "regles": [
+    "Frais d'augmentation de capital : pas de méthode de référence ; activation = étalement sur 5 ans max"
+   ],
+   "chapitres": [
+    "cp-02"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2023-d2-q4",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Deux objectifs du droit préférentiel de souscription.",
+   "regles": [
+    "DPS : préférence et compensation de la dilution"
+   ],
+   "chapitres": [
+    "cp-02"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2023-d3-q1",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Pourquoi la méthode à l'achèvement minimiserait le résultat 2022.",
+   "regles": [
+    "Méthode à l'achèvement : résultat constaté à la fin du contrat"
+   ],
+   "chapitres": [
+    "cp-09"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2023-d3-q2",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Peut-on retenir l'achèvement pour minimiser le résultat ?",
+   "regles": [
+    "Permanence des méthodes, choix d'une méthode pour tous les contrats"
+   ],
+   "chapitres": [
+    "cp-09"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2023-d3-q3",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Écriture au 31/12/2022 selon la méthode à l'avancement.",
+   "regles": [
+    "Méthode à l'avancement, produits à recevoir / produits constatés d'avance"
+   ],
+   "chapitres": [
+    "cp-09"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2023-d3-q4",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.4",
+   "question": "Informations à donner en annexe sur le contrat à long terme.",
+   "regles": [
+    "Annexe des contrats à long terme"
+   ],
+   "chapitres": [
+    "cp-09"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2023-d4-q1",
+   "annee": 2023,
+   "dossier": 4,
+   "numero": "4.1",
+   "question": "Principe sous-jacent à la provision pour litige.",
+   "regles": [
+    "Prudence"
+   ],
+   "chapitres": [
+    "cp-06"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2023-d4-q2",
+   "annee": 2023,
+   "dossier": 4,
+   "numero": "4.2",
+   "question": "Classement de la provision pour litige au bilan.",
+   "regles": [
+    "Provision pour risques (1511)"
+   ],
+   "chapitres": [
+    "cp-06"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2023-d4-q3",
+   "annee": 2023,
+   "dossier": 4,
+   "numero": "4.3",
+   "question": "Dossier de travail sur les événements postérieurs à la clôture (sinistre, condamnation).",
+   "regles": [
+    "EPC : lien avec une situation existant à la clôture → ajustement ; sinon information en annexe"
+   ],
+   "chapitres": [
+    "cp-07",
+    "cp-06"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2024-d1-q1",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Évaluer et comptabiliser la constitution (apports, souscription) du 10 janvier 2023.",
+   "regles": [
+    "Apports en nature et en numéraire, libération minimale"
+   ],
+   "chapitres": [
+    "cp-01"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2024-d1-q2",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Présenter un extrait du bilan de la société nouvelle.",
+   "regles": [
+    "Capital souscrit non appelé à l'actif"
+   ],
+   "chapitres": [
+    "cp-01"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2024-d1-q3",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Traitements comptables des frais de constitution (facture du notaire) et méthode retenue.",
+   "regles": [
+    "Frais de constitution : charges (méthode de référence) ou frais d'établissement"
+   ],
+   "chapitres": [
+    "cp-01"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2024-d1-q4",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Comptabiliser les opérations de libération (appels, versements).",
+   "regles": [
+    "Appel et libération du capital"
+   ],
+   "chapitres": [
+    "cp-01"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2024-d1-q5",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Constitution chez la société apporteuse et classement des titres.",
+   "regles": [
+    "Titres de participation chez l'apporteur"
+   ],
+   "chapitres": [
+    "cp-01",
+    "cp-12"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2024-d2-q1",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Traitement d'un projet de développement.",
+   "regles": [
+    "Frais de développement"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2024-d2-q2",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Incorporation des coûts d'emprunt.",
+   "regles": [
+    "Coûts d'emprunt"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2024-d2-q3",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Évaluer et comptabiliser le projet en 2023.",
+   "regles": [
+    "Immobilisation produite"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2024-d2-q4",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Le projet doit-il être amorti au 31/12/2023 ?",
+   "regles": [
+    "Amortissement"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2024-d2-q5",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.5",
+   "question": "Échange d'immobilisations.",
+   "regles": [
+    "Échange"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2024-d2-q6",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.6",
+   "question": "Inventaire 2023 du gerbeur.",
+   "regles": [
+    "Dépréciation"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2024-d2-q7",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.7",
+   "question": "Dotation 2024 du gerbeur.",
+   "regles": [
+    "Révision du plan"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2024-d3-q1",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Caractériser et comptabiliser un abandon de créance.",
+   "regles": [
+    "Abandon de créance"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2024-d3-q2",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Opérations d'un prêt en devises.",
+   "regles": [
+    "Devises"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2024-d3-q3",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Opérations du prêt en 2023.",
+   "regles": [
+    "Prêt"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2024-d3-q4",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.4",
+   "question": "Un principe comptable mis en œuvre.",
+   "regles": [
+    "Principes"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2024-d3-q5",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.5",
+   "question": "Expert-comptable et commissaire aux comptes.",
+   "regles": [
+    "Missions"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2024-d3-q6",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.6",
+   "question": "Recours obligatoire au CAC et durée du mandat.",
+   "regles": [
+    "CAC"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d1-q1",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Critères de définition et d'activation d'un actif.",
+   "regles": [
+    "Immobilisations"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d1-q2",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Catégorie d'actif de la machine.",
+   "regles": [
+    "Immobilisations"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d1-q3",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Justifier le montant d'une immobilisation en cours.",
+   "regles": [
+    "Immobilisations"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d1-q4",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Approche par composants.",
+   "regles": [
+    "Immobilisations"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d1-q5",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Écritures 2024 de la machine-outil.",
+   "regles": [
+    "Immobilisations"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d1-q6",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.6",
+   "question": "Technique comptable appliquée (réévaluation).",
+   "regles": [
+    "Immobilisations"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d1-q7",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.7",
+   "question": "Actifs pouvant être réévalués.",
+   "regles": [
+    "Immobilisations"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d1-q8",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.8",
+   "question": "Principe en contradiction avec la réévaluation.",
+   "regles": [
+    "Immobilisations"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d1-q9",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.9",
+   "question": "Écriture de réévaluation au 31/12/2024.",
+   "regles": [
+    "Immobilisations"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d1-q10",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.10",
+   "question": "Écritures 2025 après réévaluation.",
+   "regles": [
+    "Immobilisations"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d2-q1",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Règles de comptabilisation des BSO (souscription, émission, inventaire).",
+   "regles": [
+    "Bons de souscription d'obligations"
+   ],
+   "chapitres": [
+    "cp-11"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d2-q2",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Souscription des BSO chez l'émetteur.",
+   "regles": [
+    "BSO"
+   ],
+   "chapitres": [
+    "cp-11"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d2-q3",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Traitements des frais d'émission d'emprunt et méthode retenue.",
+   "regles": [
+    "Frais d'émission : charges ou étalement (4816)"
+   ],
+   "chapitres": [
+    "cp-11"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d2-q4",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Écritures 2024 de l'emprunt obligataire et des BSO.",
+   "regles": [
+    "Émission, prime de remboursement, intérêts courus, amortissement de la prime"
+   ],
+   "chapitres": [
+    "cp-11"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d2-q5",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.5",
+   "question": "Écritures chez un souscripteur (2023 et 2024).",
+   "regles": [
+    "Obligations chez le souscripteur : titres immobilisés ou VMP, intérêts courus"
+   ],
+   "chapitres": [
+    "cp-11",
+    "cp-12"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d3-q1",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Écritures relatives à l'impôt sur les sociétés entre la clôture et le solde.",
+   "regles": [
+    "IS : acomptes et liquidation"
+   ],
+   "chapitres": [],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d3-q2",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Tableau d'affectation du résultat 2023 et écriture.",
+   "regles": [
+    "Réserve légale, dividende statutaire, superdividende, report à nouveau"
+   ],
+   "chapitres": [
+    "cp-04"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d3-q3",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Paiement des dividendes.",
+   "regles": [
+    "Dividendes à payer (457), prélèvement à la source"
+   ],
+   "chapitres": [
+    "cp-04"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-2025-d3-q4",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.4",
+   "question": "Capitaux propres après paiement des dividendes.",
+   "regles": [
+    "Capitaux propres après affectation"
+   ],
+   "chapitres": [
+    "cp-04"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "cp-nc24-d1-q1",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Note sur les responsabilités de l'expert-comptable.",
+   "regles": [
+    "Responsabilités de l'expert-comptable"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-nc24-d2-q1",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Nature et montant des apports d'un associé.",
+   "regles": [
+    "Apports en nature / numéraire"
+   ],
+   "chapitres": [
+    "cp-01"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-nc24-d2-q2",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Capital social et apports en numéraire par associé.",
+   "regles": [
+    "Capital social"
+   ],
+   "chapitres": [
+    "cp-01"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-nc24-d2-q3",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Fraction appelée, nombre d'actions, intérêt d'un versement anticipé.",
+   "regles": [
+    "Versements anticipés (4564)"
+   ],
+   "chapitres": [
+    "cp-01"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-nc24-d2-q4",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Reconstituer les écritures d'appel et de libération de juin.",
+   "regles": [
+    "Appel et libération"
+   ],
+   "chapitres": [
+    "cp-01"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-nc24-d2-q5",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.5",
+   "question": "La société a-t-elle opté pour la méthode de référence (frais de constitution) ?",
+   "regles": [
+    "Frais de constitution : méthode de référence = charges"
+   ],
+   "chapitres": [
+    "cp-01"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-nc24-d2-q6",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.6",
+   "question": "Inventaire des frais de constitution et comparaison des deux méthodes.",
+   "regles": [
+    "Amortissement des frais d'établissement"
+   ],
+   "chapitres": [
+    "cp-01"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-nc24-d2-q7",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.7",
+   "question": "Apport chez la société apporteuse et libération de l'appel ; classement.",
+   "regles": [
+    "Titres de participation, versements restant à effectuer (269)"
+   ],
+   "chapitres": [
+    "cp-01",
+    "cp-12"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-nc24-d3-q1",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Incorporation des coûts d'emprunt.",
+   "regles": [
+    "Coûts d'emprunt"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-nc24-d3-q2",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Coût d'entrée d'une machine.",
+   "regles": [
+    "Coût d'acquisition"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-nc24-d3-q3",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Classement différencié amortissement économique / dérogatoire.",
+   "regles": [
+    "Amortissements dérogatoires en provisions réglementées (145)"
+   ],
+   "chapitres": [
+    "cp-05"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-nc24-d3-q4",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.4",
+   "question": "Écritures 2023 de la machine, dont inventaire.",
+   "regles": [
+    "Amortissement dérogatoire"
+   ],
+   "chapitres": [
+    "cp-05"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-nc24-d3-q5",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.5",
+   "question": "Le contrat de brevet est-il un actif incorporel ?",
+   "regles": [
+    "Définition d'un actif"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-nc24-d3-q6",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.6",
+   "question": "Problème d'évaluation de l'acquisition.",
+   "regles": [
+    "Prix variable"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-nc24-d3-q7",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.7",
+   "question": "Écritures 2023 du brevet.",
+   "regles": [
+    "Immobilisation incorporelle"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-nc24-d4-q1",
+   "annee": 2024,
+   "dossier": 4,
+   "numero": "4.1",
+   "question": "Principe imposant la sous-activité dans le coût des stocks.",
+   "regles": [
+    "Coût de production"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-nc24-d4-q2",
+   "annee": 2024,
+   "dossier": 4,
+   "numero": "4.2",
+   "question": "Coût de production des produits finis invendus.",
+   "regles": [
+    "Imputation rationnelle"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-nc24-d4-q3",
+   "annee": 2024,
+   "dossier": 4,
+   "numero": "4.3",
+   "question": "Écritures d'inventaire des stocks.",
+   "regles": [
+    "Stocks"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-nc24-d4-q4",
+   "annee": 2024,
+   "dossier": 4,
+   "numero": "4.4",
+   "question": "Changement de méthode de valorisation des stocks.",
+   "regles": [
+    "Changement de méthode"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie"
+  },
+  {
+   "id": "cp-sz-d1-q1",
+   "annee": 2019,
+   "dossier": 1,
+   "numero": "1",
+   "question": "Acquisition d'un four en 2019.",
+   "regles": [
+    "Immobilisations"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro"
+  },
+  {
+   "id": "cp-sz-d1-q2",
+   "annee": 2019,
+   "dossier": 1,
+   "numero": "2",
+   "question": "Informations en annexe.",
+   "regles": [
+    "Annexe"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro"
+  },
+  {
+   "id": "cp-sz-d1-q3",
+   "annee": 2019,
+   "dossier": 1,
+   "numero": "3",
+   "question": "Comparer les traitements de la révision.",
+   "regles": [
+    "Composants / provision pour gros entretien"
+   ],
+   "chapitres": [
+    "cp-06"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro"
+  },
+  {
+   "id": "cp-sz-d1-q4",
+   "annee": 2019,
+   "dossier": 1,
+   "numero": "4",
+   "question": "Déontologie de l'expert-comptable.",
+   "regles": [
+    "Déontologie"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro"
+  },
+  {
+   "id": "cp-sz-d2-q1",
+   "annee": 2019,
+   "dossier": 2,
+   "numero": "1",
+   "question": "Amortissement du fonds commercial.",
+   "regles": [
+    "Fonds commercial"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro"
+  },
+  {
+   "id": "cp-sz-d2-q2",
+   "annee": 2019,
+   "dossier": 2,
+   "numero": "2",
+   "question": "Règles de comptabilisation des frais de constitution et conséquences du choix.",
+   "regles": [
+    "Frais de constitution"
+   ],
+   "chapitres": [
+    "cp-01"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro"
+  },
+  {
+   "id": "cp-sz-d2-q3",
+   "annee": 2019,
+   "dossier": 2,
+   "numero": "3",
+   "question": "Classement au bilan des amortissements dérogatoires et des avoirs clients.",
+   "regles": [
+    "Amortissements dérogatoires = provisions réglementées (capitaux propres)"
+   ],
+   "chapitres": [
+    "cp-05"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro"
+  },
+  {
+   "id": "cp-sz-d2-q4",
+   "annee": 2019,
+   "dossier": 2,
+   "numero": "4",
+   "question": "Extrait du bilan à partir de la balance.",
+   "regles": [
+    "Présentation du bilan, capital souscrit non appelé"
+   ],
+   "chapitres": [
+    "cp-01"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro"
+  },
+  {
+   "id": "cp-sz-d2-q5",
+   "annee": 2019,
+   "dossier": 2,
+   "numero": "5",
+   "question": "Retrouver le nombre d'actions libérées par anticipation.",
+   "regles": [
+    "Versements anticipés"
+   ],
+   "chapitres": [
+    "cp-01"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro"
+  },
+  {
+   "id": "cp-sz-d2-q6",
+   "annee": 2019,
+   "dossier": 2,
+   "numero": "6",
+   "question": "Appel du dernier quart en janvier 2020.",
+   "regles": [
+    "Appel et libération"
+   ],
+   "chapitres": [
+    "cp-01"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro"
+  },
+  {
+   "id": "cp-sz-d3-q1",
+   "annee": 2019,
+   "dossier": 3,
+   "numero": "1",
+   "question": "Note sur la comptabilité d'une commune.",
+   "regles": [
+    "Comptabilité publique"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro"
+  },
+  {
+   "id": "cp-sz-d3-q2",
+   "annee": 2019,
+   "dossier": 3,
+   "numero": "2",
+   "question": "Opérations d'une commune.",
+   "regles": [
+    "Comptabilité publique"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro"
+  },
+  {
+   "id": "cp-sz-d4-q1",
+   "annee": 2019,
+   "dossier": 4,
+   "numero": "1",
+   "question": "Classement des aides Pôle emploi et AGEFIPH.",
+   "regles": [
+    "Aides aux entreprises"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro"
+  },
+  {
+   "id": "cp-sz-d4-q2",
+   "annee": 2019,
+   "dossier": 4,
+   "numero": "2",
+   "question": "Comptabiliser les aides.",
+   "regles": [
+    "Aides aux entreprises"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro"
+  },
+  {
+   "id": "cp-sz-d4-q3",
+   "annee": 2019,
+   "dossier": 4,
+   "numero": "3",
+   "question": "Écriture du crédit d'impôt famille.",
+   "regles": [
+    "Aides aux entreprises"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro"
+  },
+  {
+   "id": "cp-sz-d4-q4",
+   "annee": 2019,
+   "dossier": 4,
+   "numero": "4",
+   "question": "Qualifier l'opération VERNAY.",
+   "regles": [
+    "Aides aux entreprises"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro"
+  },
+  {
+   "id": "cp-sz-d4-q5",
+   "annee": 2019,
+   "dossier": 4,
+   "numero": "5",
+   "question": "Comptabiliser l'opération.",
+   "regles": [
+    "Aides aux entreprises"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro"
+  },
+  {
+   "id": "cp-sz27-d1-q1",
+   "annee": 2027,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Coût d'entrée d'un véhicule de tourisme.",
+   "regles": [
+    "Coût d'acquisition"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro 2027"
+  },
+  {
+   "id": "cp-sz27-d1-q2",
+   "annee": 2027,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Écritures 2025 du véhicule.",
+   "regles": [
+    "Amortissements"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro 2027"
+  },
+  {
+   "id": "cp-sz27-d1-q3",
+   "annee": 2027,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Traitement d'une machine à la clôture.",
+   "regles": [
+    "Dépréciation"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro 2027"
+  },
+  {
+   "id": "cp-sz27-d1-q4",
+   "annee": 2027,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Écritures au 31/12/2025.",
+   "regles": [
+    "Dépréciation"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro 2027"
+  },
+  {
+   "id": "cp-sz27-d1-q5",
+   "annee": 2027,
+   "dossier": 1,
+   "numero": "1.5 à 1.7",
+   "question": "Stocks : méthodes, contrôle des écritures, incidence.",
+   "regles": [
+    "Stocks"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro 2027"
+  },
+  {
+   "id": "cp-sz27-d2-q1",
+   "annee": 2027,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Tableau d'affectation du résultat 2024 en justifiant chaque montant.",
+   "regles": [
+    "Bénéfice distribuable, réserve légale, dividendes"
+   ],
+   "chapitres": [
+    "cp-04"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro 2027"
+  },
+  {
+   "id": "cp-sz27-d2-q2",
+   "annee": 2027,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Écriture d'affectation et date d'enregistrement.",
+   "regles": [
+    "Affectation à la date de l'AGO"
+   ],
+   "chapitres": [
+    "cp-04"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro 2027"
+  },
+  {
+   "id": "cp-sz27-d2-q3",
+   "annee": 2027,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Tableau de variation des capitaux propres avec l'affectation.",
+   "regles": [
+    "Variation des capitaux propres"
+   ],
+   "chapitres": [
+    "cp-04"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro 2027"
+  },
+  {
+   "id": "cp-sz27-d2-q4",
+   "annee": 2027,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Qualifier une restructuration, justifier et évaluer la provision.",
+   "regles": [
+    "Provision pour restructuration : décision et annonce avant la clôture"
+   ],
+   "chapitres": [
+    "cp-06"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro 2027"
+  },
+  {
+   "id": "cp-sz27-d2-q5",
+   "annee": 2027,
+   "dossier": 2,
+   "numero": "2.5",
+   "question": "Classement de l'opération au compte de résultat.",
+   "regles": [
+    "Charges exceptionnelles / d'exploitation"
+   ],
+   "chapitres": [
+    "cp-06"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro 2027"
+  },
+  {
+   "id": "cp-sz27-d2-q6",
+   "annee": 2027,
+   "dossier": 2,
+   "numero": "2.6",
+   "question": "Écritures au 31/12/2025 (restructuration).",
+   "regles": [
+    "Dotation aux provisions"
+   ],
+   "chapitres": [
+    "cp-06"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro 2027"
+  },
+  {
+   "id": "cp-sz27-d2-q7",
+   "annee": 2027,
+   "dossier": 2,
+   "numero": "2.7",
+   "question": "Écritures d'une facture en devises en 2025.",
+   "regles": [
+    "Écarts de conversion, provision pour perte de change"
+   ],
+   "chapitres": [
+    "cp-06"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro 2027"
+  },
+  {
+   "id": "cp-sz27-d2-q8",
+   "annee": 2027,
+   "dossier": 2,
+   "numero": "2.8",
+   "question": "Une commande reçue le 29 décembre est-elle un engagement hors bilan ?",
+   "regles": [
+    "Engagements réciproques, principes"
+   ],
+   "chapitres": [
+    "cp-08"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro 2027"
+  },
+  {
+   "id": "cp-sz27-d3-q1",
+   "annee": 2027,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Référentiels applicables à une association.",
+   "regles": [
+    "Associations"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro 2027"
+  },
+  {
+   "id": "cp-sz27-d3-q2",
+   "annee": 2027,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Traitement des dons reçus.",
+   "regles": [
+    "Associations"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro 2027"
+  },
+  {
+   "id": "cp-sz27-d3-q3",
+   "annee": 2027,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Écritures de l'association.",
+   "regles": [
+    "Associations"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "Sujet zéro 2027"
+  }
+ ]
+}

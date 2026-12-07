@@ -1,0 +1,875 @@
+{
+ "id": "so-12",
+ "matiere": "so",
+ "num": "12",
+ "titre": "Les valeurs mobilières",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 12 : les valeurs mobilières (partie théorique et applications corrigées Essentials et Lisa)"
+ },
+ "inventaire": {
+  "definitions": [
+   "Valeur mobilière, nominatif [b1,b2]",
+   "Action, obligation [b3,b10]"
+  ],
+  "regles": [
+   "Droits [b4,b5]",
+   "Catégories, préférence, gratuites [b6,b7,b9]",
+   "Émission d'obligations [b11,b12]",
+   "Catégories d'obligations [b13]",
+   "Masse [b14,b15,b16,b17]",
+   "Composées [b19,b20]"
+  ],
+  "exemples": [
+   "Essentials [b8]",
+   "Lisa [b18]"
+  ],
+  "pieges": [
+   "AGE / CA [b21]",
+   "Actions sans vote [b22]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": []
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "Présentation",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "Valeur mobilière",
+      "texte": "Catégorie d'instruments financiers émis par les sociétés de capitaux : titres négociables donnant un droit à une quotité du capital (action) ou un droit de créance sur l'émetteur (obligation). Actions et obligations sont en principe réservées aux sociétés par actions ; admises ou non aux négociations sur un marché, réglementé ou non.",
+      "source": "intro"
+     },
+     {
+      "id": "b2",
+      "type": "definition",
+      "titre": "Nominatif ou au porteur",
+      "texte": "Titre nominatif : la société connaît le nom du propriétaire, inscrit sur ses registres. Titre au porteur : le propriétaire n'est pas connu de l'émetteur.",
+      "source": "intro"
+     }
+    ]
+   },
+   {
+    "titre": "I. Les actions",
+    "blocs": [
+     {
+      "id": "b3",
+      "type": "definition",
+      "titre": "Action",
+      "texte": "Contrepartie de l'apport souscrit ; quote-part du capital ; titre conférant des droits. En principe librement négociable, cédée par simple virement de compte à compte ; les statuts peuvent restreindre cette liberté par une clause d'agrément ou de préemption.",
+      "source": "I.A.1"
+     },
+     {
+      "id": "b4",
+      "type": "tableau",
+      "titre": "Droits pécuniaires",
+      "colonnes": [
+       "Droit",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Dividende",
+        "Part des bénéfices distribuables, selon les statuts, sinon au prorata des apports ; premier dividende (si les statuts le prévoient), superdividende (bénéfices exceptionnels), dividende majoré"
+       ],
+       [
+        "Réserves",
+        "L'AG peut distribuer des sommes prélevées sur les réserves (hors réserve légale)"
+       ],
+       [
+        "DPS",
+        "Droit irréductible de souscrire les actions nouvelles d'une augmentation de capital au prorata des actions détenues : l'actionnaire conserve sa quote-part du capital"
+       ],
+       [
+        "Remboursement des apports",
+        "À la liquidation, ou par anticipation lors d'un amortissement du capital"
+       ],
+       [
+        "Boni de liquidation",
+        "Partage des sommes restantes après réalisation des actifs, paiement des créanciers et reprise des apports"
+       ]
+      ],
+      "source": "I.A.2.a",
+      "tombe": [
+       "so-2020-d3-q3-2",
+       "so-nc24-d2-q2-2",
+       "so-z27-d1-q1-5",
+       "so-2024-d2-q2-2"
+      ]
+     },
+     {
+      "id": "b5",
+      "type": "liste",
+      "titre": "Droits politiques",
+      "items": [
+       "Participer aux décisions collectives (les statuts ne peuvent l'écarter)",
+       "Droit de vote, temporairement écartable (ex. : vote d'une convention réglementée) ; « à valeur nominale égale, droit de vote égal », atténué par certaines catégories (droit de vote double)",
+       "Droit à l'information"
+      ],
+      "source": "I.A.2.b"
+     },
+     {
+      "id": "b6",
+      "type": "regle",
+      "titre": "Égalité et catégories d'actions",
+      "texte": "Principe d'égalité entre actionnaires ; des actions à avantages particuliers peuvent être émises à la constitution ou en cours de vie par l'AGE. Actions de capital (quote-part du capital) et de jouissance (amorties, remboursées) ; actions ordinaires (aucun avantage) et de préférence.",
+      "source": "I.B.1 et 2"
+     },
+     {
+      "id": "b7",
+      "type": "tableau",
+      "titre": "Actions de préférence",
+      "texte": "Émission, rachat et conversion : AGE uniquement. Loi PACTE (22 mai 2019) : actions de préférence à droit de vote multiple autorisées, droit de vote double assoupli. Les dirigeants de SA (président, administrateurs, DG, membres du directoire et du conseil de surveillance) et les gérants de SCA qui détiennent des actions à dividende prioritaire sans droit de vote de leur société encourent 150 000 €.",
+      "colonnes": [
+       "Avantage",
+       "Exemples"
+      ],
+      "lignes": [
+       [
+        "Financier",
+        "Dividende fixe ou majoré, dividende préciputaire (payé avant toute autre distribution), dividende cumulatif"
+       ],
+       [
+        "Non financier",
+        "Sièges dans les organes d'administration ou de contrôle, droit de vote double, actions sans droit de vote"
+       ]
+      ],
+      "article": "L. 228-11 C. com.",
+      "source": "I.B.2",
+      "tombe": [
+       "so-2020-d3-q3-1"
+      ]
+     },
+     {
+      "id": "b8",
+      "type": "exemple",
+      "titre": "Application 1 · Essentials (d'après sujet d'examen)",
+      "texte": "SA Essentials (directoire ; cosmétiques aux huiles essentielles, virage bio) : pour une augmentation de capital en numéraire avec des actionnaires investis sur le long terme, les actions de préférence (avantages financiers ou politiques) sont judicieuses ; création décidée par l'AGE ; au directoire d'estimer les attentes des futurs actionnaires.",
+      "source": "application 1",
+      "tombe": [
+       "so-2020-d3-q3-1"
+      ]
+     },
+     {
+      "id": "b9",
+      "type": "conditions",
+      "titre": "Actions gratuites (AGE, sur rapport des dirigeants et du CAC s'il existe)",
+      "items": [
+       "Bénéficiaires : tout ou partie des salariés ; président du CA, président et membres du directoire",
+       "Total attribué ≤ 10 % ou 15 % du capital selon la taille, 30 % si tous les salariés en bénéficient",
+       "Délai d'utilisation de l'autorisation par le CA ou le directoire : 38 mois au plus",
+       "Période d'acquisition d'au moins 1 an, fixée par l'AGE ; conservation possible",
+       "Acquisition + conservation ≥ 2 ans",
+       "Sociétés cotées : art. L. 225-197-1 s. et L. 225-197-6"
+      ],
+      "source": "I.B.3"
+     }
+    ]
+   },
+   {
+    "titre": "II. Les obligations",
+    "blocs": [
+     {
+      "id": "b10",
+      "type": "definition",
+      "titre": "Obligation",
+      "texte": "Titre négociable constatant une créance sur la société ; finance son activité ; donne droit à un intérêt annuel (coupon fixé à l'émission) et au remboursement.",
+      "source": "II",
+      "tombe": [
+       "so-2020-d3-q3-3"
+      ]
+     },
+     {
+      "id": "b11",
+      "type": "conditions",
+      "titre": "Conditions d'émission",
+      "items": [
+       "Capital entièrement libéré (sauf actions non libérées réservées aux salariés, ou obligations attribuées aux salariés au titre de la participation)",
+       "Deux bilans régulièrement approuvés ; à défaut, vérification préalable de l'actif et du passif par un ou plusieurs CAC désignés par l'organe compétent pour l'émission"
+      ],
+      "source": "II.A et application 2",
+      "tombe": [
+       "so-2020-d3-q3-3"
+      ]
+     },
+     {
+      "id": "b12",
+      "type": "regle",
+      "titre": "Organe compétent",
+      "texte": "Obligations ordinaires : conseil d'administration ou directoire, sauf si les statuts réservent la décision à l'AGO ou si celle-ci décide de l'exercer. Le CA peut déléguer à un ou plusieurs membres, au DG ou, avec son accord, à des DGD, le pouvoir de réaliser l'émission dans un délai d'1 an ; ils rendent compte au CA. Obligations composées (accès au capital) : AGE.",
+      "source": "II.A et application 2",
+      "tombe": [
+       "so-2020-d3-q3-3"
+      ]
+     },
+     {
+      "id": "b13",
+      "type": "tableau",
+      "titre": "Catégories d'obligations",
+      "colonnes": [
+       "Obligation",
+       "Particularité"
+      ],
+      "lignes": [
+       [
+        "Indexée",
+        "Remboursement ou intérêts suivant un indice lié à l'objet du contrat ou à l'activité (ex. : volume de production)"
+       ],
+       [
+        "Participante",
+        "Intérêt fixe + intérêt supplémentaire et prime de remboursement variables selon des éléments déterminés"
+       ],
+       [
+        "Variable",
+        "Intérêt variable (ex. : selon les bénéfices)"
+       ],
+       [
+        "À fenêtres",
+        "Amortissement sur une longue période ; remboursement anticipé possible à certaines périodes"
+       ]
+      ],
+      "source": "II.B"
+     },
+     {
+      "id": "b14",
+      "type": "regle",
+      "titre": "Assemblée des obligataires",
+      "texte": "Les obligataires ont un droit d'information et forment une masse. Assemblée convoquée par le CA, le directoire ou le représentant légal, par les représentants de la masse ou les liquidateurs ; un ou plusieurs obligataires détenant au moins 1/30 des titres peuvent la demander. Elle délibère sur la défense des intérêts communs et toute modification du contrat (objet, forme, fusion, scission, abandon de garanties). Quorum et majorité de la SA/SARL. Consultation écrite, même électronique, si le contrat d'émission le prévoit.",
+      "source": "II.C.1",
+      "tombe": [
+       "so-2020-d3-q3-3"
+      ]
+     },
+     {
+      "id": "b15",
+      "type": "regle",
+      "titre": "Représentant de la masse",
+      "texte": "1 à 3, personnes physiques ou morales, nommés par le contrat d'émission ou l'assemblée des obligataires, qui fixent durée et rémunération. Nationalité française ou d'un État de l'UE, domicile en France (ou associations et sociétés y ayant leur siège).",
+      "article": "L. 228-49 C. com.",
+      "source": "II.C.2.a",
+      "tombe": [
+       "so-2020-d3-q3-3"
+      ]
+     },
+     {
+      "id": "b16",
+      "type": "liste",
+      "titre": "Ne peuvent pas être représentants de la masse",
+      "items": [
+       "La société débitrice",
+       "Les sociétés détenant au moins 1/10 de son capital ou dont elle détient au moins 1/10",
+       "Les sociétés garantes de ses engagements",
+       "Les administrateurs, DG, CAC ou employés de ces sociétés, leurs ascendants, descendants et conjoint"
+      ],
+      "source": "II.C.2.a"
+     },
+     {
+      "id": "b17",
+      "type": "regle",
+      "titre": "Pouvoirs du représentant",
+      "texte": "Tous actes de gestion pour la défense des intérêts communs (sauf restriction de l'assemblée) ; convoque et préside l'assemblée des obligataires ; représente la masse en justice, seul compétent pour les actions en nullité et la défense des intérêts communs. Ne s'immisce pas dans la gestion ; assiste aux AG d'actionnaires sans voix délibérative ; reçoit les documents communiqués aux actionnaires.",
+      "source": "II.C.2.b et application 2",
+      "tombe": [
+       "so-2020-d3-q3-3"
+      ]
+     },
+     {
+      "id": "b18",
+      "type": "exemple",
+      "titre": "Application 2 · SA Lisa",
+      "texte": "SA Lisa (camping-cars, 5 ans ; DG M. Danielo, PCA Mme Valeriane ; actions libérées, comptes approuvés) : émission possible ; M. Danielo ne peut pas décider seul : le CA décide et peut lui déléguer la réalisation ; M. Simon peut être représentant de la masse, pas Mme Duqueux, administratrice de la SA débitrice.",
+      "source": "application 2",
+      "tombe": [
+       "so-2020-d3-q3-3"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "III. Valeurs mobilières composées",
+    "blocs": [
+     {
+      "id": "b19",
+      "type": "regle",
+      "titre": "Émission",
+      "texte": "Valeurs mobilières donnant accès au capital ou à des titres de créance : autorisation de l'AGE sur rapport du CA ou du directoire et rapport spécial du CAC.",
+      "source": "III"
+     },
+     {
+      "id": "b20",
+      "type": "tableau",
+      "titre": "Les principales",
+      "colonnes": [
+       "Titre",
+       "Mécanisme"
+      ],
+      "lignes": [
+       [
+        "Obligation convertible en actions",
+        "Droit de demander la conversion, à une époque précise ou à tout moment (non obligatoire) ; augmentation de capital constatée une fois par an"
+       ],
+       [
+        "Obligation échangeable",
+        "Droit de demander l'échange contre des actions ; augmentation de capital sauf actions existantes"
+       ],
+       [
+        "Obligation remboursable en actions",
+        "Remboursement obligatoirement en actions"
+       ],
+       [
+        "Obligation avec BSA",
+        "Droit de souscrire des actions à émettre, aux prix, conditions et délais du contrat ; bons en principe cessibles séparément"
+       ]
+      ],
+      "source": "III"
+     },
+     {
+      "id": "b21",
+      "type": "piege",
+      "texte": "Supprimer le DPS ou émettre des actions de préférence relève de l'AGE ; les obligations ordinaires, elles, sont décidées par le CA ou le directoire.",
+      "source": "I.B et II.A"
+     },
+     {
+      "id": "b22",
+      "type": "piege",
+      "texte": "L'actionnaire qui ne veut pas perdre le pouvoir peut faire émettre des actions de préférence SANS droit de vote au profit des nouveaux entrants.",
+      "source": "I.B.2",
+      "tombe": [
+       "so-2020-d3-q3-1"
+      ]
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Actions gratuites",
+    "valeur": "≤ 10 % ou 15 % (30 % si tous les salariés)",
+    "source": "I.B.3"
+   },
+   {
+    "libelle": "Délai d'utilisation de l'autorisation",
+    "valeur": "38 mois",
+    "source": "I.B.3"
+   },
+   {
+    "libelle": "Période d'acquisition",
+    "valeur": "≥ 1 an",
+    "source": "I.B.3"
+   },
+   {
+    "libelle": "Acquisition + conservation",
+    "valeur": "≥ 2 ans",
+    "source": "I.B.3"
+   },
+   {
+    "libelle": "Sanction dirigeants détenant des actions à dividende prioritaire sans vote",
+    "valeur": "150 000 €",
+    "source": "I.B.2"
+   },
+   {
+    "libelle": "Loi PACTE",
+    "valeur": "22 mai 2019",
+    "source": "I.B.2"
+   },
+   {
+    "libelle": "Émission d'obligations",
+    "valeur": "2 bilans approuvés, capital libéré",
+    "source": "II.A"
+   },
+   {
+    "libelle": "Délégation d'émission",
+    "valeur": "1 an",
+    "source": "application 2"
+   },
+   {
+    "libelle": "Convocation par des obligataires",
+    "valeur": "≥ 1/30 des titres",
+    "source": "II.C.1"
+   },
+   {
+    "libelle": "Représentants de la masse",
+    "valeur": "3 maximum",
+    "source": "II.C.2"
+   },
+   {
+    "libelle": "Sociétés exclues",
+    "valeur": "≥ 1/10 du capital",
+    "source": "II.C.2"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-12-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Valeur mobilière ?",
+   "verso": "Titre négociable : quotité du capital (action) ou créance (obligation).",
+   "source": "intro"
+  },
+  {
+   "id": "so-12-c02",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Titre nominatif ?",
+   "verso": "Propriétaire connu de la société (registres).",
+   "source": "intro"
+  },
+  {
+   "id": "so-12-c03",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Cession d'une action ?",
+   "verso": "Libre, par virement de compte à compte ; agrément ou préemption possibles.",
+   "source": "I.A"
+  },
+  {
+   "id": "so-12-c04",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "DPS ?",
+   "verso": "Droit irréductible de souscrire les actions nouvelles au prorata : maintien de la quote-part.",
+   "source": "I.A",
+   "tombe": [
+    "so-2020-d3-q3-2",
+    "so-nc24-d2-q2-2",
+    "so-z27-d1-q1-5",
+    "so-2024-d2-q2-2"
+   ]
+  },
+  {
+   "id": "so-12-c05",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Qui supprime le DPS ?",
+   "verso": "L'AGE qui décide l'augmentation, au profit de personnes désignées.",
+   "source": "I.B",
+   "tombe": [
+    "so-2020-d3-q3-2",
+    "so-nc24-d2-q2-2",
+    "so-z27-d1-q1-5",
+    "so-2024-d2-q2-2"
+   ]
+  },
+  {
+   "id": "so-12-c06",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Dividende préciputaire ?",
+   "verso": "Payé avant toute autre distribution.",
+   "source": "I.B",
+   "tombe": [
+    "so-2020-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-12-c07",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Qui décide l'émission d'actions de préférence ?",
+   "verso": "L'AGE (émission, rachat, conversion).",
+   "source": "I.B",
+   "tombe": [
+    "so-2020-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-12-c08",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Avantages non financiers des actions de préférence ?",
+   "verso": "Sièges, vote double ou multiple, actions sans droit de vote.",
+   "source": "I.B",
+   "tombe": [
+    "so-2020-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-12-c09",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Action de jouissance ?",
+   "verso": "Action amortie (remboursée).",
+   "source": "I.B"
+  },
+  {
+   "id": "so-12-c10",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Actions gratuites : durées ?",
+   "verso": "Acquisition ≥ 1 an ; acquisition + conservation ≥ 2 ans ; autorisation 38 mois.",
+   "source": "I.B.3"
+  },
+  {
+   "id": "so-12-c11",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Conditions d'émission d'obligations ?",
+   "verso": "Capital libéré ; 2 bilans approuvés (sinon vérification par CAC).",
+   "source": "II.A",
+   "tombe": [
+    "so-2020-d3-q3-3"
+   ]
+  },
+  {
+   "id": "so-12-c12",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Qui décide d'émettre des obligations ordinaires ?",
+   "verso": "CA ou directoire (sauf AGO selon statuts) ; délégation 1 an.",
+   "source": "II.A",
+   "tombe": [
+    "so-2020-d3-q3-3"
+   ]
+  },
+  {
+   "id": "so-12-c13",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Obligations composées : qui décide ?",
+   "verso": "L'AGE (rapport du CA/directoire et du CAC).",
+   "source": "III"
+  },
+  {
+   "id": "so-12-c14",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Qui peut demander la convocation de l'assemblée des obligataires ?",
+   "verso": "Obligataires ≥ 1/30 des titres.",
+   "source": "II.C",
+   "tombe": [
+    "so-2020-d3-q3-3"
+   ]
+  },
+  {
+   "id": "so-12-c15",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Le représentant de la masse vote-t-il aux AG d'actionnaires ?",
+   "verso": "Non, il y assiste sans voix délibérative.",
+   "source": "II.C",
+   "tombe": [
+    "so-2020-d3-q3-3"
+   ]
+  },
+  {
+   "id": "so-12-c16",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Un administrateur de la débitrice peut-il représenter la masse ?",
+   "verso": "Non.",
+   "source": "application 2",
+   "tombe": [
+    "so-2020-d3-q3-3"
+   ]
+  },
+  {
+   "id": "so-12-c17",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Nombre de représentants de la masse ?",
+   "verso": "3 maximum.",
+   "source": "II.C"
+  },
+  {
+   "id": "so-12-c18",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Obligation remboursable en actions ?",
+   "verso": "Remboursement obligatoirement en actions.",
+   "source": "III"
+  },
+  {
+   "id": "so-12-c19",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Obligation convertible ?",
+   "verso": "Conversion facultative ; augmentation constatée 1 fois par an.",
+   "source": "III"
+  },
+  {
+   "id": "so-12-c20",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Obligation à fenêtres ?",
+   "verso": "Amortie sur longue période, remboursement anticipé à certaines dates.",
+   "source": "II.B"
+  },
+  {
+   "id": "so-12-c21",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Obligation participante ?",
+   "verso": "Intérêt fixe + complément et prime variables.",
+   "source": "II.B"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Suppression du DPS : pourquoi, quand",
+   "question": "Pertinence du maintien du DPS lors d'une augmentation de capital réservée à un investisseur.",
+   "annee": 2020,
+   "dossier": 3,
+   "numero": "3.2",
+   "ref": "so-2020-d3-q3-2",
+   "fois": 4
+  },
+  {
+   "regle": "Suppression du DPS : pourquoi, quand",
+   "question": "Pourquoi le DPS a été supprimé.",
+   "annee": "2024 (Nouvelle-Calédonie)",
+   "dossier": 2,
+   "numero": "2.2",
+   "ref": "so-nc24-d2-q2-2",
+   "fois": 4
+  },
+  {
+   "regle": "Suppression du DPS : pourquoi, quand",
+   "question": "Pourquoi supprimer le DPS malgré son importance.",
+   "annee": "2027 (sujet zéro)",
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "so-z27-d1-q1-5",
+   "fois": 4
+  },
+  {
+   "regle": "Suppression du DPS : pourquoi, quand",
+   "question": "Conditions d'une augmentation de capital en numéraire dans une SAS.",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.2",
+   "ref": "so-2024-d2-q2-2",
+   "fois": 4
+  },
+  {
+   "regle": "Actions de préférence sans droit de vote pour garder le pouvoir",
+   "question": "Type d'actions de préférence à émettre pour que les associés en place gardent le pouvoir de décision.",
+   "annee": 2020,
+   "dossier": 3,
+   "numero": "3.1",
+   "ref": "so-2020-d3-q3-1",
+   "fois": 1
+  },
+  {
+   "regle": "Emprunt obligataire : droits des obligataires, masse, représentant",
+   "question": "Impacts financiers et organisationnels d'un emprunt obligataire pour une SAS.",
+   "annee": 2020,
+   "dossier": 3,
+   "numero": "3.3",
+   "ref": "so-2020-d3-q3-3",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "Action : capital, droits pécuniaires (dividende, DPS, boni) et politiques (vote, information)."
+  },
+  {
+   "texte": "Actions de préférence : avantages financiers ou politiques, AGE ; sans droit de vote pour garder le contrôle."
+  },
+  {
+   "texte": "DPS : préserve la quote-part ; supprimable par l'AGE au profit de personnes désignées."
+  },
+  {
+   "texte": "Obligations : capital libéré, 2 bilans ; CA/directoire ; masse et représentant (sans vote en AG)."
+  },
+  {
+   "texte": "Valeurs composées (convertibles, remboursables, BSA) : AGE."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Les actions et leurs catégories",
+   "parties": "I"
+  },
+  {
+   "titre": "Obligations, masse, valeurs composées",
+   "parties": "II et III"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-12-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 12 · Les valeurs mobilières",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "La SA Lumi Brie",
+     "points": 11,
+     "contexte": "La SA Lumi Brie (conseil d'administration ; fabricant d'éclairage LED, créée en 2015, capital entièrement libéré, comptes régulièrement approuvés) veut lever 2 M€. Les fondateurs, qui détiennent 70 % du capital, veulent faire entrer le fonds Horizon sans perdre le pouvoir. Le DG propose de réserver l'augmentation de capital à Horizon.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 4,
+       "texte": "Quelle catégorie d'actions proposer à Horizon pour que les fondateurs gardent le pouvoir ? Qui décide ?"
+      },
+      {
+       "num": "1.2",
+       "points": 4,
+       "texte": "Pourquoi et comment supprimer le DPS des actionnaires actuels ?"
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "La société pourrait-elle attribuer des actions gratuites à ses salariés ? À quelles conditions de durée ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Actionnariat de la SA Lumi Brie",
+       "lignes": [
+        [
+         "Fondateurs",
+         "70 %"
+        ],
+        [
+         "Autres actionnaires",
+         "30 %"
+        ],
+        [
+         "Levée de fonds visée",
+         "2 M€"
+        ]
+       ],
+       "colonnes": [
+        "Actionnaires",
+        "Part"
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "L'emprunt obligataire",
+     "points": 9,
+     "contexte": "Finalement, la SA préfère émettre un emprunt obligataire de 1,5 M€. Le DG veut le décider seul. Le contrat d'émission désigne comme représentants de la masse Mme Fabre, expert indépendant, et la société Garantia, qui garantit l'emprunt.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 3,
+       "texte": "La SA remplit-elle les conditions pour émettre des obligations ? Qui décide ?"
+      },
+      {
+       "num": "2.2",
+       "points": 3,
+       "texte": "Les représentants de la masse sont-ils valablement désignés ?"
+      },
+      {
+       "num": "2.3",
+       "points": 3,
+       "texte": "Quels seront les pouvoirs du représentant de la masse ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 2 · Extrait du contrat d'émission",
+       "lignes": [
+        [
+         "Montant",
+         "1,5 M€"
+        ],
+        [
+         "Représentants de la masse",
+         "Mme Fabre, expert indépendant ; la société Garantia, garante de l'emprunt"
+        ]
+       ],
+       "colonnes": [
+        "Rubrique",
+        "Contenu"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : les actions de préférence, émises par l'AGE, confèrent des avantages financiers (dividende majoré, préciputaire, cumulatif) ou non financiers, dont des actions sans droit de vote (art. L. 228-11 C. com.).",
+      "Application : Horizon apporte des fonds ; les fondateurs veulent garder la majorité des voix.",
+      "Conclusion : proposer à Horizon des actions de préférence sans droit de vote, compensées par un avantage financier (dividende majoré ou préciputaire) ; décision de l'AGE."
+     ],
+     "bareme": "2 pts règle, 1 pt application, 1 pt organe."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : le DPS permet à chaque actionnaire de souscrire les actions nouvelles au prorata de ses actions et de conserver sa quote-part ; l'AGE qui décide l'augmentation peut le supprimer au profit de personnes désignées.",
+      "Application : l'augmentation est réservée à Horizon ; maintenir le DPS permettrait aux actionnaires actuels de souscrire à sa place.",
+      "Conclusion : l'AGE doit supprimer le DPS au profit d'Horizon, sur rapport du CA et du CAC."
+     ],
+     "bareme": "2 pts règle, 1 pt raison, 1 pt conclusion."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : l'AGE, sur rapport du CA et du CAC, peut attribuer des actions gratuites à tout ou partie des salariés, dans la limite de 10 % ou 15 % du capital (30 % si tous en bénéficient) ; autorisation utilisable 38 mois au plus ; acquisition d'au moins 1 an ; acquisition et conservation au moins 2 ans.",
+      "Conclusion : oui, par décision de l'AGE, dans ces limites."
+     ],
+     "bareme": "2 pts règle, 1 pt conclusion."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : capital entièrement libéré et deux bilans régulièrement approuvés (sinon vérification de l'actif et du passif par un CAC). En SA classique, le CA décide (sauf AGO selon les statuts) et peut déléguer au DG la réalisation dans un délai d'1 an.",
+      "Application : capital libéré, comptes approuvés depuis 2015.",
+      "Conclusion : l'émission est possible, mais décidée par le CA ; le DG ne peut que la réaliser sur délégation."
+     ],
+     "bareme": "1 pt conditions, 1 pt organe, 1 pt conclusion."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : 1 à 3 représentants, de nationalité française ou d'un État de l'UE, domiciliés en France ; sont exclus la société débitrice, les sociétés détenant 1/10 de son capital ou détenues à 1/10, les sociétés garantes et leurs dirigeants, CAC, employés et proches (art. L. 228-49 C. com.).",
+      "Application : Mme Fabre est indépendante ; Garantia garantit l'emprunt.",
+      "Conclusion : Mme Fabre est valablement désignée, pas Garantia."
+     ],
+     "bareme": "1 pt règle, 1 pt Fabre, 1 pt Garantia."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : le représentant accomplit tous actes de gestion pour la défense des intérêts communs, convoque et préside l'assemblée des obligataires, représente la masse en justice ; il ne s'immisce pas dans la gestion ; il assiste aux AG d'actionnaires sans voix délibérative et reçoit les mêmes documents que les actionnaires.",
+      "Conclusion : Mme Fabre défendra les obligataires sans pouvoir voter ni gérer."
+     ],
+     "bareme": "2 pts règle, 1 pt conclusion."
+    }
+   },
+   "chapitres": [
+    "so-12"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Émission d'obligations sans deux bilans : la théorie confie la vérification à des commissaires aux comptes, le corrigé Lisa à « un commissaire aux apports ».",
+   "raison": "Contradiction interne ; la fiche suit la théorie."
+  },
+  {
+   "texte": "Sanction de 150 000 € pour les dirigeants détenant des « actions à dividende prioritaire sans droit de vote ».",
+   "raison": "Catégorie remplacée par les actions de préférence (2004) : règle possiblement dépassée, à vérifier."
+  },
+  {
+   "texte": "Représentant de la masse : « ressortissant d'un État membre de la Communauté européenne ».",
+   "raison": "Terminologie ancienne (Union européenne)."
+  },
+  {
+   "texte": "Seuils des actions gratuites (10 %, 15 %, 30 %) et durées (38 mois, 1 an, 2 ans).",
+   "raison": "Seuils régulièrement modifiés par les lois de finances et PACTE : à vérifier."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-12-fiche.pdf",
+  "tombe": "docs/so-12-tombe.pdf",
+  "sujet": "docs/so-12-sujet.pdf",
+  "corrige": "docs/so-12-corrige.pdf"
+ }
+}

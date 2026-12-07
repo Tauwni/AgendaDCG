@@ -1,0 +1,1143 @@
+{
+ "id": "fs-01",
+ "matiere": "fs",
+ "num": "1",
+ "titre": "Introduction générale à la fiscalité",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 1 introduction à la fiscalité cours.docx + partie pratique corrigée",
+  "pages": null
+ },
+ "inventaire": {
+  "definitions": [
+   "impôt",
+   "taxe / redevance",
+   "cotisation",
+   "impôt direct / indirect",
+   "impôt réel / personnel",
+   "contribuable",
+   "assujetti",
+   "redevable",
+   "assiette",
+   "matière imposable",
+   "fait générateur",
+   "exigibilité",
+   "liquidation",
+   "recouvrement",
+   "rôle",
+   "droit fiscal (droit public)",
+   "jurisprudence"
+  ],
+  "regles": [
+   "caractéristiques de l'impôt",
+   "classification administrative, économique, réel/personnel, services fiscaux",
+   "champ : qui, quoi, où",
+   "évaluation réelle, approchée, indiciaire",
+   "liquidation par le contribuable ou l'administration",
+   "3 modes de recouvrement",
+   "hiérarchie des textes",
+   "rôle des services centraux et déconcentrés"
+  ],
+  "articles": [
+   "Constitution, art. 34"
+  ],
+  "chiffres": [
+   "répartition des recettes fiscales PLF 2021 (graphique)"
+  ],
+  "formules": [],
+  "exemples": [
+   "redevance audiovisuelle",
+   "cotisations de retraite",
+   "médecin exonéré de TVA",
+   "prestation du 01/01/N sans option débits",
+   "micro-entreprise BIC",
+   "valeurs locatives"
+  ],
+  "pieges": [
+   "PAS = impôt indirect",
+   "réel ≠ direct",
+   "assujetti sans être redevable",
+   "liquidation ≠ recouvrement",
+   "droit fiscal = droit public"
+  ]
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "I. L'impôt : définition, caractéristiques, classifications",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "Impôt",
+      "texte": "Prestation à la charge des personnes physiques et morales, en fonction de leur capacité contributive et sans contrepartie déterminée, pour couvrir les dépenses publiques et réaliser les objectifs économiques et sociaux fixés par la puissance publique. Repose sur la solidarité et l'égalité devant les charges publiques (contre la théorie de l'impôt-contrepartie).",
+      "source": "1.1"
+     },
+     {
+      "id": "b2",
+      "type": "liste",
+      "titre": "Les 3 caractéristiques de l'impôt",
+      "items": [
+       "Un prélèvement : pécuniaire, défini sur le plan économique ; il agit sur le revenu disponible des ménages et des entreprises et sur le budget de l'État.",
+       "Obligatoire : lié à la légitimité de la puissance publique et au consentement à l'impôt ; sanctions en cas de retard, dissimulation ou fraude.",
+       "Sans contrepartie ni affectation : il se distingue des taxes ou redevances (contrepartie d'un service rendu, ex. redevance audiovisuelle) et des cotisations (affectées à des dépenses précises, ex. cotisations de retraite)."
+      ],
+      "source": "1.1"
+     },
+     {
+      "id": "b3",
+      "type": "tableau",
+      "titre": "Classification administrative (mode de perception)",
+      "colonnes": [
+       "Type",
+       "Définition",
+       "Pour l'État",
+       "Exemples"
+      ],
+      "lignes": [
+       [
+        "Direct",
+        "Versé directement à l'administration par le contribuable, sans intermédiaire.",
+        "Perception simple, à date fixe, rentrées prévisibles ; charge visible (impact psychologique fort).",
+        "IR (hors PAS), IS"
+       ],
+       [
+        "Indirect",
+        "Collecté par un intermédiaire à l'occasion d'une opération économique, puis reversé à l'État.",
+        "Action rapide sur l'économie ; perception continue qui dépend de l'activité et demande un contrôle ; charge peu visible.",
+        "TVA, TICPE, IR prélevé à la source (PAS), CSG et CRDS prélevées à la source"
+       ]
+      ],
+      "source": "1.2"
+     },
+     {
+      "id": "b4",
+      "type": "tableau",
+      "titre": "Classification économique (selon l'assiette)",
+      "colonnes": [
+       "Ce qui est imposé",
+       "Exemples"
+      ],
+      "lignes": [
+       [
+        "Le revenu",
+        "IR, IS"
+       ],
+       [
+        "La dépense",
+        "TVA, droits indirects (tabacs, alcools, produits pétroliers)"
+       ],
+       [
+        "Le capital",
+        "Impôt permanent (taxes foncières) ou impôt lors de certaines opérations (droits de succession)"
+       ]
+      ],
+      "source": "1.2"
+     },
+     {
+      "id": "b5",
+      "type": "definition",
+      "titre": "Impôt réel / impôt personnel",
+      "texte": "Impôt réel : atteint un bien ou une opération sans tenir compte de la situation de la personne (TVA, droits indirects). Impôt personnel : tient compte de toute la situation économique, financière et sociale du contribuable (IR).",
+      "source": "1.2"
+     },
+     {
+      "id": "b6",
+      "type": "liste",
+      "titre": "Classification des services fiscaux français",
+      "items": [
+       "Fiscalité personnelle : les catégories de l'IR, sauf les BIC.",
+       "Fiscalité des entreprises : BIC et IS.",
+       "Taxes sur le chiffre d'affaires : TVA et droits indirects.",
+       "Fiscalité immobilière.",
+       "Droits d'enregistrement.",
+       "Impôts directs locaux."
+      ],
+      "source": "1.2"
+     },
+     {
+      "id": "b7",
+      "type": "retenir",
+      "titre": "1.3",
+      "texte": "Les recettes fiscales de l'État ont une répartition assez stable dans le temps. La TVA est l'impôt qui rapporte le plus, devant l'IR (graphique PLF 2021 du cours, en milliards d'euros)."
+     },
+     {
+      "id": "b8",
+      "type": "piege",
+      "titre": "Pratique, assertion 2",
+      "texte": "L'IR prélevé à la source est classé parmi les impôts indirects : il est collecté par un intermédiaire (l'employeur). Le solde d'IR payé par le contribuable reste un impôt direct."
+     },
+     {
+      "id": "b9",
+      "type": "piege",
+      "titre": "Pratique, assertion 3",
+      "texte": "Un impôt réel n'est pas forcément direct : la TVA est à la fois réelle et indirecte."
+     }
+    ],
+    "source": "Partie 1"
+   },
+   {
+    "titre": "II. Les éléments de technique fiscale",
+    "blocs": [
+     {
+      "id": "b10",
+      "type": "liste",
+      "titre": "Champ d'application d'un impôt",
+      "items": [
+       "Qui : les personnes imposables.",
+       "Quoi : les opérations imposables (par nature, par la loi ou sur option) et les exonérations.",
+       "Où : les règles de territorialité."
+      ],
+      "source": "2.1"
+     },
+     {
+      "id": "b11",
+      "type": "tableau",
+      "titre": "Contribuable, assujetti, redevable",
+      "colonnes": [
+       "Notion",
+       "Définition",
+       "En TVA"
+      ],
+      "lignes": [
+       [
+        "Contribuable",
+        "Celui qui supporte la charge de l'impôt.",
+        "Le consommateur final."
+       ],
+       [
+        "Assujetti",
+        "Celui qui entre dans le champ d'application de l'impôt.",
+        "L'entreprise (société ou individuelle) soumise à la TVA."
+       ],
+       [
+        "Redevable",
+        "Celui qui doit verser l'impôt car il réalise des opérations soumises.",
+        "L'entreprise qui réalise des opérations non exonérées : elle déclare et paie la TVA."
+       ],
+       [
+        "Non redevable",
+        "Assujetti qui ne paie pas.",
+        "Entreprise en franchise en base, ou opérations exonérées (exportations, enseignement)."
+       ]
+      ],
+      "source": "2.1"
+     },
+     {
+      "id": "b12",
+      "type": "piege",
+      "titre": "2.1 et pratique, assertion 6",
+      "texte": "On peut être assujetti sans être redevable (le médecin exonéré de TVA), mais jamais redevable sans être assujetti."
+     },
+     {
+      "id": "b13",
+      "type": "definition",
+      "titre": "Assiette",
+      "texte": "La base de calcul d'un impôt : on cerne la matière imposable (l'élément économique à la source de l'impôt) puis on l'évalue pour obtenir la base imposable, sur laquelle s'applique le tarif. Exemple : le revenu net professionnel de l'entrepreneur individuel à l'IR.",
+      "source": "2.2"
+     },
+     {
+      "id": "b14",
+      "type": "tableau",
+      "titre": "Les 3 modes d'évaluation de la base",
+      "colonnes": [
+       "Mode",
+       "Principe",
+       "Exemple du cours"
+      ],
+      "lignes": [
+       [
+        "Réelle",
+        "Montant réel, suppose une comptabilité détaillée ; l'administration se fie à la déclaration mais garde un droit de contrôle.",
+        "Entreprises BIC au réel simplifié ou normal."
+       ],
+       [
+        "Approchée",
+        "Base approximative, à partir d'éléments significatifs de l'activité, quand le réel serait trop lourd.",
+        "Micro-entreprises BIC, imposées à partir de leur chiffre d'affaires."
+       ],
+       [
+        "Indiciaire",
+        "Encore plus approximative, fondée sur des critères extérieurs à la base.",
+        "Valeurs locatives des impôts locaux (catégories de confort)."
+       ]
+      ],
+      "source": "2.2"
+     },
+     {
+      "id": "b15",
+      "type": "definition",
+      "titre": "Fait générateur et exigibilité",
+      "texte": "Fait générateur : l'événement qui réunit les conditions légales de l'imposition et fait naître l'obligation fiscale. Exigibilité : le moment où l'administration peut réclamer l'impôt, qui rend la personne redevable de la dette.",
+      "source": "2.3"
+     },
+     {
+      "id": "b16",
+      "type": "exemple",
+      "titre": "Exemple du cours",
+      "texte": "Prestation de services facturée et réalisée le 01/01/N, sans option pour les débits : le fait générateur est l'exécution de la prestation, mais la TVA n'est exigible qu'au moment du règlement.",
+      "source": "2.3"
+     },
+     {
+      "id": "b17",
+      "type": "definition",
+      "titre": "Liquidation",
+      "texte": "Calcul du montant de l'impôt une fois la base définie et évaluée. Faite par le contribuable (TVA, IS) ou par l'administration (IR, impôts locaux).",
+      "source": "2.4"
+     },
+     {
+      "id": "b18",
+      "type": "tableau",
+      "titre": "Recouvrement (paiement)",
+      "colonnes": [
+       "Mode",
+       "Principe",
+       "Exemples"
+      ],
+      "lignes": [
+       [
+        "Par voie de rôle",
+        "Le contribuable reçoit un extrait de rôle ou un avis à payer.",
+        "IR hors PAS, impôts locaux"
+       ],
+       [
+        "Spontané",
+        "Le contribuable paie sans demande de l'administration.",
+        "IS, TVA"
+       ],
+       [
+        "Retenue à la source",
+        "Un tiers prélève l'impôt sur le revenu versé.",
+        "PAS de l'IR, CSG, CRDS, prélèvements sociaux, PFU"
+       ]
+      ],
+      "source": "2.5"
+     },
+     {
+      "id": "b19",
+      "type": "piege",
+      "titre": "Pratique, assertion 9",
+      "texte": "Liquider, c'est calculer l'impôt ; le paiement s'appelle le recouvrement."
+     }
+    ],
+    "source": "Partie 2"
+   },
+   {
+    "titre": "III. Les sources du droit fiscal",
+    "blocs": [
+     {
+      "id": "b20",
+      "type": "definition",
+      "titre": "Droit fiscal",
+      "texte": "Branche du droit public : fixation et mode de perception des impôts et autres prélèvements obligatoires. Le droit public régit l'administration et les rapports avec une personne publique (constitutionnel, administratif, fiscal) ; le droit privé régit les rapports entre particuliers (civil, commercial, travail).",
+      "source": "3"
+     },
+     {
+      "id": "b21",
+      "type": "regle",
+      "titre": "La loi, source principale",
+      "texte": "La loi fixe les règles concernant l'assiette, le taux et les modalités de recouvrement des impositions de toute nature. Chaque année, avant la fin de l'année, le Parlement vote la loi de finances.",
+      "article": "Constitution, art. 34",
+      "source": "3.1"
+     },
+     {
+      "id": "b22",
+      "type": "liste",
+      "titre": "Sources conventionnelles (pas de conventions internes)",
+      "items": [
+       "Conventions de non double imposition entre deux États.",
+       "Conventions de lutte contre la fraude fiscale.",
+       "Droit de l'Union : directives à transposer et règlements."
+      ],
+      "source": "3.2"
+     },
+     {
+      "id": "b23",
+      "type": "tableau",
+      "titre": "Les textes",
+      "colonnes": [
+       "Texte",
+       "Auteur"
+      ],
+      "lignes": [
+       [
+        "Loi",
+        "Le Parlement"
+       ],
+       [
+        "Règlement",
+        "Le Gouvernement"
+       ],
+       [
+        "Ordonnance",
+        "Le Gouvernement, autorisé par le Parlement"
+       ],
+       [
+        "Décret",
+        "Le Président de la République ou le Premier ministre"
+       ],
+       [
+        "Arrêté",
+        "Un ou plusieurs ministres, ou une autorité inférieure (préfet, maire)"
+       ]
+      ],
+      "source": "3.3"
+     },
+     {
+      "id": "b24",
+      "type": "definition",
+      "titre": "Jurisprudence",
+      "texte": "Décisions des juridictions en matière fiscale, le plus souvent sur la contestation par un contribuable de l'interprétation de la loi par la doctrine administrative (instructions, circulaires). L'administration peut faire voter une loi pour annuler une jurisprudence contraire. La jurisprudence de la CJUE compte aussi (primauté du droit européen).",
+      "source": "3.4"
+     },
+     {
+      "id": "b25",
+      "type": "piege",
+      "titre": "Pratique, assertion 10",
+      "texte": "Le droit fiscal relève du droit public, pas du droit privé, même s'il touche les particuliers."
+     }
+    ],
+    "source": "Partie 3"
+   },
+   {
+    "titre": "IV. L'organisation de l'administration fiscale",
+    "blocs": [
+     {
+      "id": "b26",
+      "type": "liste",
+      "titre": "Services centraux (ministère de l'Économie et des Finances)",
+      "items": [
+       "DGFiP (direction générale des finances publiques) : regroupe fiscalité et gestion publique ; contrôle la production et la qualité des comptes de l'État.",
+       "Direction de la législation fiscale : conçoit les textes fiscaux, négocie à l'international.",
+       "DGE (direction des grandes entreprises) : gère les très grandes entreprises."
+      ],
+      "source": "4.1"
+     },
+     {
+      "id": "b27",
+      "type": "tableau",
+      "titre": "Services déconcentrés",
+      "colonnes": [
+       "Service",
+       "Rôle"
+      ],
+      "lignes": [
+       [
+        "SIP (impôts des particuliers)",
+        "Interlocuteur unique des particuliers : déclarations, calculs, exonérations, réclamations, paiements et délais de paiement (IR, impôts locaux)."
+       ],
+       [
+        "SIE (impôts des entreprises)",
+        "Interlocuteur unique des PME, commerçants, artisans, agriculteurs, professions libérales : déclarations professionnelles (résultats, TVA, CFE, CVAE) et paiement (IS, TVA, taxe sur les salaires)."
+       ],
+       [
+        "Trésoreries",
+        "Gestion budgétaire et comptable des collectivités et établissements publics ; parfois recouvrement et accueil fiscal ; recouvrement des amendes."
+       ],
+       [
+        "Services des impôts fonciers (cadastre)",
+        "Plan cadastral, valeurs locatives des taxes foncières et d'habitation, contrôle des opérations immobilières publiques."
+       ],
+       [
+        "Services de la publicité foncière",
+        "Renseignements sur la propriété immobilière ; recouvrent la taxe de publicité foncière."
+       ]
+      ],
+      "source": "4.2",
+      "tombe": [
+       "fs-sz27-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b28",
+      "type": "retenir",
+      "titre": "Pratique, assertion 12",
+      "texte": "L'expert-comptable traite surtout avec le SIE (fiscalité des entreprises), mais aussi avec le SIP et les centres des impôts fonciers.",
+      "tombe": [
+       "fs-sz27-d1-q1.1"
+      ]
+     }
+    ],
+    "source": "Partie 4"
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Constitution",
+    "valeur": "article 34 : la loi fixe assiette, taux et recouvrement",
+    "source": "3.1"
+   },
+   {
+    "libelle": "Recettes fiscales",
+    "valeur": "source du cours : projet de loi de finances pour 2021",
+    "source": "1.3"
+   }
+  ]
+ },
+ "formules": [],
+ "cartes": [
+  {
+   "id": "fs-01-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Définis l'impôt en une phrase.",
+   "verso": "Prestation obligatoire, sans contrepartie, selon la capacité contributive, pour couvrir les dépenses publiques et les objectifs fixés par la puissance publique.",
+   "source": "1.1"
+  },
+  {
+   "id": "fs-01-c02",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qu'est-ce qui distingue une taxe ou redevance d'un impôt ?",
+   "verso": "Elle est réclamée en contrepartie d'un service public rendu (ex. redevance audiovisuelle).",
+   "source": "1.1"
+  },
+  {
+   "id": "fs-01-c03",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qu'est-ce qui distingue une cotisation d'un impôt ?",
+   "verso": "Elle est affectée à une dépense précise (ex. cotisations de retraite).",
+   "source": "1.1"
+  },
+  {
+   "id": "fs-01-c04",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Impôt direct : définition et exemples ?",
+   "verso": "Versé directement à l'administration, sans intermédiaire : IR (hors PAS), IS.",
+   "source": "1.2"
+  },
+  {
+   "id": "fs-01-c05",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Impôt indirect : définition et exemples ?",
+   "verso": "Collecté par un intermédiaire puis reversé : TVA, TICPE, PAS, CSG-CRDS à la source.",
+   "source": "1.2"
+  },
+  {
+   "id": "fs-01-c06",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : l'IR prélevé à la source est un impôt direct.",
+   "verso": "Faux : il est collecté par l'employeur, donc indirect.",
+   "source": "Pratique, assertion 2"
+  },
+  {
+   "id": "fs-01-c07",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Impôt réel ou personnel : la TVA ?",
+   "verso": "Réel : elle frappe l'opération sans tenir compte de la situation de la personne.",
+   "source": "1.2"
+  },
+  {
+   "id": "fs-01-c08",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Contribuable, assujetti, redevable : qui supporte la TVA ?",
+   "verso": "Le contribuable : le consommateur final.",
+   "source": "2.1"
+  },
+  {
+   "id": "fs-01-c09",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : on peut être redevable sans être assujetti.",
+   "verso": "Faux. L'inverse est possible (médecin assujetti mais exonéré).",
+   "source": "2.1"
+  },
+  {
+   "id": "fs-01-c10",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Les 3 questions du champ d'application ?",
+   "verso": "Qui (personnes), quoi (opérations), où (territorialité).",
+   "source": "2.1"
+  },
+  {
+   "id": "fs-01-c11",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qu'est-ce que l'assiette ?",
+   "verso": "La base de calcul de l'impôt : la matière imposable cernée puis évaluée.",
+   "source": "2.2"
+  },
+  {
+   "id": "fs-01-c12",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Évaluation approchée : exemple du cours ?",
+   "verso": "La micro-entreprise BIC, imposée à partir de son chiffre d'affaires.",
+   "source": "2.2"
+  },
+  {
+   "id": "fs-01-c13",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Évaluation indiciaire : exemple du cours ?",
+   "verso": "Les valeurs locatives des impôts locaux.",
+   "source": "2.2"
+  },
+  {
+   "id": "fs-01-c14",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Fait générateur ou exigibilité : lequel permet à l'administration de réclamer l'impôt ?",
+   "verso": "L'exigibilité. Le fait générateur fait naître l'obligation.",
+   "source": "2.3"
+  },
+  {
+   "id": "fs-01-c15",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : liquider l'impôt, c'est le payer.",
+   "verso": "Faux : liquider = calculer ; payer = recouvrement.",
+   "source": "2.4"
+  },
+  {
+   "id": "fs-01-c16",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Les 3 modes de recouvrement ?",
+   "verso": "Par rôle (IR hors PAS, impôts locaux), spontané (IS, TVA), retenue à la source (PAS, CSG, PFU).",
+   "source": "2.5"
+  },
+  {
+   "id": "fs-01-c17",
+   "niveau": "noyau",
+   "type": "article",
+   "recto": "Quel article réserve à la loi l'assiette, le taux et le recouvrement des impôts ?",
+   "verso": "L'article 34 de la Constitution.",
+   "source": "3.1"
+  },
+  {
+   "id": "fs-01-c18",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Qui prend un décret ? un arrêté ?",
+   "verso": "Décret : Président ou Premier ministre. Arrêté : un ou des ministres, préfet, maire.",
+   "source": "3.3"
+  },
+  {
+   "id": "fs-01-c19",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : le droit fiscal est une branche du droit privé.",
+   "verso": "Faux : c'est du droit public (rapports avec une personne publique).",
+   "source": "3"
+  },
+  {
+   "id": "fs-01-c20",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Interlocuteur unique des PME pour la TVA, l'IS, la CFE ?",
+   "verso": "Le SIE (service des impôts des entreprises).",
+   "source": "4.2",
+   "tombe": [
+    "fs-sz27-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-01-c21",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Interlocuteur unique des particuliers pour l'IR et les impôts locaux ?",
+   "verso": "Le SIP (service des impôts des particuliers).",
+   "source": "4.2",
+   "tombe": [
+    "fs-sz27-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-01-c22",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Quel impôt rapporte le plus à l'État ?",
+   "verso": "La TVA, devant l'IR.",
+   "source": "1.3"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Services fiscaux compétents : SIE pour les entreprises, SIP pour les particuliers",
+   "question": "Finaliser l'agenda fiscal du semestre (TVA, IS) OU note sur les retards, la remise gracieuse et les services compétents.",
+   "annee": "sujet zéro 2027",
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "fs-sz27-d1-q1.1",
+   "refs": [
+    "fs-sz27-d1-q1.1"
+   ],
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "Ce chapitre est rarement interrogé seul : seul le sujet zéro 2027 demande les services compétents (SIE). Le rescrit (2020) est rangé avec le contrôle fiscal. 1 question d'annales porte sur ce bloc. Le plus tombé : Services fiscaux compétents (1 fois). Parties jamais interrogées dans ce bloc : L'impôt : définition, caractéristiques, classifications, Les éléments de technique fiscale, Les sources du droit fiscal.",
+ "points_cles": [
+  {
+   "texte": "Les 3 caractéristiques de l'impôt et ses différences avec la taxe et la cotisation."
+  },
+  {
+   "texte": "Direct / indirect, réel / personnel, avec un exemple pour chacun (piège : le PAS est indirect)."
+  },
+  {
+   "texte": "Contribuable, assujetti, redevable appliqués à la TVA."
+  },
+  {
+   "texte": "Assiette, fait générateur, exigibilité, liquidation, recouvrement : définir chacun."
+  },
+  {
+   "texte": "Article 34 de la Constitution et hiérarchie loi, ordonnance, décret, arrêté."
+  },
+  {
+   "texte": "Rôle du SIE et du SIP."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "L'impôt et ses classifications",
+   "parties": "1"
+  },
+  {
+   "titre": "Technique fiscale : champ, assiette, exigibilité, liquidation, recouvrement",
+   "parties": "2"
+  },
+  {
+   "titre": "Sources du droit fiscal et administration fiscale",
+   "parties": "3 et 4"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "fs-01-s1",
+   "invente": true,
+   "titre": "Application · Introduction à la fiscalité",
+   "duree": 45,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite.",
+   "consignes": "Sujet inventé d'application du chapitre 1. Répondez en rédigeant : la règle, puis l'application au cas, puis une conclusion.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Premier rendez-vous au cabinet",
+     "points": 20,
+     "contexte": "Vous accueillez Léa Martin, qui vient de créer une SARL de vente de matériel de cuisine. Elle vous pose plusieurs questions avant son premier rendez-vous avec l'administration fiscale.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 4,
+       "texte": "Léa paie la TVA sur ses achats et la facture à ses clients. Expliquez qui est le contribuable, l'assujetti et le redevable de cette TVA."
+      },
+      {
+       "num": "1.2",
+       "points": 3,
+       "texte": "Classez la TVA et l'impôt sur les sociétés selon le mode de perception et selon le critère réel ou personnel, en justifiant."
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Une cliente de Léa, médecin, lui dit qu'elle est « assujettie à la TVA mais ne la reverse pas ». Est-ce possible ? Justifiez."
+      },
+      {
+       "num": "1.4",
+       "points": 4,
+       "texte": "Léa réalise une prestation d'installation le 3 mars, payée le 10 avril, sans option pour les débits. Indiquez le fait générateur et l'exigibilité de la TVA, puis distinguez liquidation et recouvrement."
+      },
+      {
+       "num": "1.5",
+       "points": 3,
+       "texte": "Léa a lu qu'un décret allait augmenter le taux de l'IS. Est-ce juridiquement possible ? Justifiez à l'aide de la règle."
+      },
+      {
+       "num": "1.6",
+       "points": 3,
+       "texte": "Auprès de quel service Léa dépose-t-elle ses déclarations de TVA ? Et pour son impôt sur le revenu personnel ?"
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : le contribuable supporte la charge de l'impôt, l'assujetti entre dans son champ d'application, le redevable doit le verser parce qu'il réalise des opérations soumises.",
+      "Application : les clients de Léa, consommateurs finals, supportent la TVA : ce sont les contribuables. La SARL entre dans le champ de la TVA : elle est assujettie. Comme ses ventes sont imposables, elle déclare et paie la TVA : elle est redevable.",
+      "Conclusion : la SARL est assujettie et redevable, le client final est le contribuable."
+     ],
+     "bareme": "1 pt par notion définie et appliquée, 1 pt pour la conclusion."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : l'impôt direct est versé par le contribuable sans intermédiaire, l'impôt indirect est collecté par un intermédiaire. L'impôt réel frappe une opération sans tenir compte de la personne, l'impôt personnel tient compte de sa situation.",
+      "Application : la TVA est collectée par l'entreprise à l'occasion de ses ventes puis reversée : impôt indirect ; elle frappe l'opération quel que soit l'acheteur : impôt réel. L'IS est versé directement par la société : impôt direct.",
+      "Conclusion : TVA = indirect et réel ; IS = direct."
+     ],
+     "bareme": "1,5 pt TVA, 1,5 pt IS."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : on peut être assujetti sans être redevable, lorsque les opérations sont exonérées ; l'inverse est impossible.",
+      "Application : l'activité médicale entre dans le champ de la TVA mais elle est exonérée : la médecin est assujettie sans être redevable.",
+      "Conclusion : c'est possible."
+     ],
+     "bareme": "2 pts règle, 1 pt application."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : le fait générateur réunit les conditions légales de l'imposition ; l'exigibilité est le moment où l'administration peut réclamer l'impôt. Pour une prestation sans option pour les débits, la TVA est exigible à l'encaissement.",
+      "Application : fait générateur le 3 mars (exécution de la prestation), exigibilité le 10 avril (paiement).",
+      "La liquidation est le calcul de l'impôt (fait ici par l'entreprise elle-même) ; le recouvrement est son paiement (spontané pour la TVA)."
+     ],
+     "bareme": "1 pt fait générateur, 1 pt exigibilité, 2 pts liquidation/recouvrement."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : selon l'article 34 de la Constitution, la loi fixe l'assiette, le taux et les modalités de recouvrement des impositions de toute nature ; le taux est voté chaque année en loi de finances par le Parlement.",
+      "Application : un décret émane du Président ou du Premier ministre, pas du Parlement.",
+      "Conclusion : un décret ne peut pas modifier le taux de l'IS ; il faut une loi."
+     ],
+     "bareme": "2 pts règle, 1 pt conclusion."
+    },
+    "1.6": {
+     "texte": [
+      "Le service des impôts des entreprises (SIE) est l'interlocuteur unique des PME pour leurs déclarations professionnelles (TVA, résultats) et le paiement de l'IS et de la TVA.",
+      "Le service des impôts des particuliers (SIP) est l'interlocuteur unique des particuliers pour l'IR et les impôts locaux."
+     ],
+     "bareme": "1,5 pt par service."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-01-sujet.pdf",
+    "corrige": "docs/fs-01-corrige.pdf"
+   }
+  },
+  {
+   "id": "fs-examen-1",
+   "invente": true,
+   "titre": "Examen blanc n° 1 · Programme complet (sujet inventé)",
+   "duree": 180,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite. Les annexes font partie du sujet.",
+   "consignes": "Sujet inventé au format de l'épreuve UE4 2027 (sujet zéro) : deux dossiers indépendants, un client entreprise et un client particulier, avec deux questions au choix (« OU » : traitez une seule des deux branches). Énoncez la règle avant chaque calcul, détaillez les étapes et concluez par un conseil au client. Les taux et seuils fournis sont ceux du cours, retenus comme hypothèses.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Client entreprise : SAS Lumen",
+     "points": 12,
+     "contexte": "La SAS Lumen fabrique des luminaires à Meaux. Exercice civil ; CA 2 000 000 € ; capital entièrement libéré, détenu à 100 % par trois personnes physiques. TVA au réel normal (CA3 mensuelle), sans option pour les débits. Sa présidente, Mme Arnaud, vous confie plusieurs travaux en avril 2027.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 2,
+       "texte": "Présentez à Mme Arnaud l'agenda fiscal du premier semestre 2027 pour la TVA et l'IS (déclarations, acomptes, solde) OU rédigez une note sur l'examen de comptabilité qui vient de lui être annoncé (lieu, document à transmettre et délai, durée, garanties)."
+      },
+      {
+       "num": "1.2",
+       "points": 4,
+       "texte": "Liquidez la TVA due au titre de mars 2027 (annexe 1), en justifiant le traitement de chaque opération."
+      },
+      {
+       "num": "1.3",
+       "points": 4,
+       "texte": "Déterminez le résultat fiscal 2026 (annexe 2) puis calculez l'IS 2026 et le montant de chaque acompte d'IS 2027, avec leurs dates."
+      },
+      {
+       "num": "1.4",
+       "points": 2,
+       "texte": "Lumen reçoit une proposition de rectification : une charge de 8 000 € de l'exercice 2024 est jugée non déductible, sans manquement délibéré ; le retard retenu est de 20 mois (IS au taux de 25 %). Calculez le coût du rappel et l'économie permise par le droit à l'erreur, en rappelant ses conditions."
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Annexe 1 · Opérations de mars 2027 (montants HT, TVA 20 %)",
+       "colonnes": [
+        "Opération",
+        "Montant"
+       ],
+       "lignes": [
+        [
+         "Ventes de luminaires à des clients français (livrés en mars)",
+         "100 000 €"
+        ],
+        [
+         "Livraison à un client belge assujetti (transport vers la Belgique)",
+         "30 000 €"
+        ],
+        [
+         "Vente à un client suisse (exportation)",
+         "10 000 €"
+        ],
+        [
+         "Acquisition de composants auprès d'un fournisseur italien (livrés en mars)",
+         "20 000 €"
+        ],
+        [
+         "Installation de luminaires réalisée en mars, payée le 5 avril",
+         "5 000 €"
+        ],
+        [
+         "Acompte encaissé le 20 mars sur une commande livrable en mai (montant TTC)",
+         "12 000 €"
+        ],
+        [
+         "Achats de matières auprès de fournisseurs français (factures de mars)",
+         "40 000 €"
+        ],
+        [
+         "Honoraires de l'expert-comptable payés en mars",
+         "3 000 €"
+        ],
+        [
+         "Location d'une voiture particulière pour le commercial",
+         "1 000 €"
+        ],
+        [
+         "Achat d'une machine (immobilisation), livrée en mars",
+         "50 000 €"
+        ],
+        [
+         "Crédit de TVA de février",
+         "1 400 €"
+        ]
+       ],
+       "note": "Toutes les factures sont régulières."
+      },
+      {
+       "titre": "Annexe 2 · Éléments de l'exercice 2026",
+       "colonnes": [
+        "Élément",
+        "Montant"
+       ],
+       "lignes": [
+        [
+         "Résultat comptable (bénéfice)",
+         "197 160 €"
+        ],
+        [
+         "Amende pour infraction routière comptabilisée en charge",
+         "1 000 €"
+        ],
+        [
+         "Voiture particulière acquise le 01/01/2026, 30 000 € TTC, amortie sur 5 ans (plafond fiscal 18 300 €)",
+         "Dotation 6 000 €"
+        ],
+        [
+         "Dividendes reçus d'une filiale détenue à 10 % depuis 2020 (titres nominatifs)",
+         "40 000 €"
+        ],
+        [
+         "Plus-value de cession de titres de participation détenus depuis 2022",
+         "50 000 €"
+        ]
+       ],
+       "note": "IS : 15 % jusqu'à 42 500 € de bénéfice pour les PME, 25 % au-delà. Quote-part de frais et charges : 5 % (régime mère-fille), 12 % (plus-values à long terme sur titres de participation)."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Client particulier : M. et Mme Ravel",
+     "points": 8,
+     "contexte": "M. et Mme Ravel, mariés, ont deux enfants mineurs. Ils vous transmettent leurs revenus 2026 et un projet de vente. Ils n'ont aucune charge déductible ni réduction d'impôt.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 1.5,
+       "texte": "Déterminez le revenu net catégoriel des traitements et salaires du foyer."
+      },
+      {
+       "num": "2.2",
+       "points": 1,
+       "texte": "Déterminez le revenu foncier imposable."
+      },
+      {
+       "num": "2.3",
+       "points": 1.5,
+       "texte": "Les dividendes doivent-ils être soumis au prélèvement forfaitaire unique ou au barème ? Chiffrez les deux options en retenant un taux marginal de 30 %."
+      },
+      {
+       "num": "2.4",
+       "points": 2.5,
+       "texte": "Calculez l'impôt sur le revenu 2026 du foyer, en appliquant le plafonnement du quotient familial."
+      },
+      {
+       "num": "2.5",
+       "points": 1.5,
+       "texte": "Calculez la plus-value et l'impôt dû sur la vente de l'appartement de Mme Ravel (annexe 3) OU expliquez aux époux ce qu'est une demande de justifications, son délai de réponse et le risque en l'absence de réponse."
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Annexe 3 · Revenus 2026 et projet de vente",
+       "colonnes": [
+        "Élément",
+        "Montant"
+       ],
+       "lignes": [
+        [
+         "Salaire net imposable de M. Ravel (pas de frais réels)",
+         "40 000 €"
+        ],
+        [
+         "Salaire net imposable de Mme Ravel (pas de frais réels)",
+         "30 000 €"
+        ],
+        [
+         "Loyers bruts d'un studio loué nu (aucune option)",
+         "9 000 €"
+        ],
+        [
+         "Dividendes d'une SA française",
+         "5 000 €"
+        ],
+        [
+         "Appartement (résidence secondaire de Mme) acheté 100 000 € en juin 2014, vendu 202 500 € en septembre 2026 ; frais et travaux réels non justifiés",
+         "—"
+        ]
+       ],
+       "note": "Barème (hypothèse du cours) : jusqu'à 11 294 € : 0 % ; de 11 294 à 28 797 € : 11 % ; de 28 797 à 82 341 € : 30 % ; de 82 341 à 177 106 € : 41 % ; au-delà : 45 %. Plafond de l'avantage par demi-part : 1 570 €. Abattement de 10 % sur les salaires (minimum 472 €, plafond 13 522 €)."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Branche A · Agenda fiscal.",
+      "Règle : au réel normal, la TVA est déclarée chaque mois sur une CA3 (TVA due = exigible − déductible). Pour une clôture au 31/12, les acomptes d'IS sont versés les 15 mars, 15 juin, 15 septembre et 15 décembre ; le solde de l'exercice 2026 est versé le 15 mai 2027 ; pas d'acompte si l'IS de référence est inférieur ou égal à 3 000 €.",
+      "Application : chaque mois de janvier à juin 2027, dépôt et paiement de la CA3 du mois précédent (TVA de mars déclarée en avril) ; 15 mars 2027 : 1er acompte d'IS 2027 ; 15 mai 2027 : solde de l'IS 2026 avec le relevé de solde ; 15 juin 2027 : 2e acompte.",
+      "Conseil : anticiper la trésorerie de mars, mai et juin (acompte de 6 343,75 € et solde, voir 1.3).",
+      "Branche B · Examen de comptabilité.",
+      "Règle : contrôle à distance, depuis le bureau de l'administration, à partir des FEC ; copie conforme des FEC sous 15 jours (sinon amende de 5 000 € par exercice et vérification sur place possible) ; résultats sous 6 mois au plus tard ; avis mentionnant la période, le droit à un conseil et la Charte du contribuable vérifié ; dialogue et recours au supérieur hiérarchique ; régularisation de bonne foi possible ; plus de vérification sur place pour la même période ensuite.",
+      "Conseil : préparer l'export des FEC dès réception de l'avis et nous désigner comme conseil."
+     ],
+     "bareme": "Branche A : 1 pt règles, 1 pt calendrier. Branche B : 0,5 pt lieu, 0,5 pt FEC et sanction, 0,5 pt durée, 0,5 pt garanties."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : TVA due = TVA exigible − TVA déductible (biens et services, immobilisations, crédit antérieur). Les livraisons de biens sont exigibles à la livraison et dès l'encaissement d'un acompte ; les prestations de services à l'encaissement (sans option pour les débits). Les livraisons intracommunautaires à un assujetti et les exportations sont exonérées. L'acquisition intracommunautaire est autoliquidée : TVA collectée et déduite. La TVA sur les voitures particulières (et leur location) n'est pas déductible ; celle des services est déductible au paiement.",
+      "TVA exigible :",
+      "• Ventes France : 100 000 × 20 % = 20 000 €.",
+      "• Livraison à la Belgique et export suisse : exonérés, 0 €.",
+      "• AIC italienne : 20 000 × 20 % = 4 000 €.",
+      "• Installation : prestation payée en avril, rien en mars.",
+      "• Acompte de 12 000 € TTC : TVA = 12 000 × 20 / 120 = 2 000 €.",
+      "Total exigible : 20 000 + 4 000 + 2 000 = 26 000 €.",
+      "TVA déductible sur biens et services : AIC 4 000 € + achats 40 000 × 20 % = 8 000 € + honoraires payés 3 000 × 20 % = 600 € (location de la voiture particulière exclue) = 12 600 €.",
+      "TVA déductible sur immobilisations : 50 000 × 20 % = 10 000 €.",
+      "Crédit de février : 1 400 €.",
+      "Total déductible : 12 600 + 10 000 + 1 400 = 24 000 €.",
+      "TVA due pour mars : 26 000 − 24 000 = 2 000 €, à déclarer et payer en avril sur la CA3."
+     ],
+     "bareme": "1 pt règles, 1,5 pt exigible, 1 pt déductible, 0,5 pt TVA due."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : résultat fiscal = résultat comptable + réintégrations − déductions. Les amendes ne sont jamais déductibles. L'amortissement d'une voiture particulière n'est déductible que sur 18 300 €. Les dividendes du régime mère-fille (≥ 5 % du capital, 2 ans, nominatif) sont déduits, sauf une quote-part de 5 %. La plus-value à long terme sur titres de participation (détention ≥ 2 ans) est exonérée, sauf une quote-part de 12 %.",
+      "Réintégrations :",
+      "• Amende : 1 000 €.",
+      "• Amortissement non déductible : déductible 18 300 / 5 = 3 660 € ; réintégration 6 000 − 3 660 = 2 340 €.",
+      "• Quote-part sur dividendes : 40 000 × 5 % = 2 000 €.",
+      "• Quote-part sur plus-value : 50 000 × 12 % = 6 000 €.",
+      "Total réintégré : 1 000 + 2 340 + 2 000 + 6 000 = 11 340 €.",
+      "Déductions : dividendes 40 000 € + plus-value 50 000 € = 90 000 €.",
+      "Résultat fiscal : 197 160 + 11 340 − 90 000 = 118 500 €.",
+      "Règle : taux réduit de 15 % jusqu'à 42 500 € pour une PME (CA < 10 M€, capital libéré, détenu à 75 % au moins par des personnes physiques), 25 % au-delà. Lumen remplit les trois conditions.",
+      "IS : 42 500 × 15 % = 6 375 € ; (118 500 − 42 500) × 25 % = 76 000 × 25 % = 19 000 € ; IS 2026 = 25 375 €.",
+      "Acomptes 2027 : 1/4 × 25 375 = 6 343,75 € (le 1er, au 15 mars, est calculé sur l'IS 2025 si celui de 2026 n'est pas encore connu, puis régularisé au 2e), aux 15 mars, 15 juin, 15 septembre et 15 décembre 2027."
+     ],
+     "bareme": "1,5 pt réintégrations, 1 pt déductions et résultat, 1 pt IS, 0,5 pt acomptes."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : intérêt de retard de 0,20 % par mois ; pas de majoration en l'absence de manquement délibéré. Droit à l'erreur : entreprise de bonne foi, déclaration d'origine déposée dans les délais, demande dans les 30 jours de la proposition et paiement des droits : intérêt réduit de moitié (0,10 % par mois).",
+      "Droits : 8 000 × 25 % = 2 000 €.",
+      "Intérêt de retard : 2 000 × 0,20 % × 20 = 2 000 × 4 % = 80 € ; coût total 2 080 €.",
+      "Avec le droit à l'erreur : 2 000 × 0,10 % × 20 = 40 € ; économie 40 €.",
+      "Conseil : demander la régularisation dans les 30 jours et payer les droits."
+     ],
+     "bareme": "0,5 pt règle, 0,5 pt droits, 0,5 pt intérêt, 0,5 pt droit à l'erreur."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : les salaires nets imposables sont diminués, pour chaque conjoint, d'un abattement de 10 % pour frais professionnels (minimum 472 €, plafond 13 522 €), sauf option pour les frais réels.",
+      "M. Ravel : 40 000 − 4 000 = 36 000 €.",
+      "Mme Ravel : 30 000 − 3 000 = 27 000 €.",
+      "Total : 63 000 €."
+     ],
+     "bareme": "0,5 pt règle, 0,5 pt par conjoint."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : loyers bruts d'une location nue ≤ 15 000 € : régime micro-foncier, abattement de 30 %.",
+      "Application : 9 000 − 30 % = 9 000 × 70 % = 6 300 €."
+     ],
+     "bareme": "0,5 pt règle, 0,5 pt calcul."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : les dividendes sont soumis par défaut au PFU de 12,8 % d'IR + 17,2 % de prélèvements sociaux. Sur option globale pour le barème, ils bénéficient d'un abattement de 40 % et ouvrent droit à 6,8 % de CSG déductible.",
+      "PFU : IR 5 000 × 12,8 % = 640 €.",
+      "Barème : base 5 000 × 60 % = 3 000 € ; CSG déductible 5 000 × 6,8 % = 340 € ; revenu imposable supplémentaire 3 000 − 340 = 2 660 € ; IR 2 660 × 30 % = 798 €.",
+      "Les prélèvements sociaux (5 000 × 17,2 % = 860 €) sont dus dans les deux cas.",
+      "Conclusion : le PFU coûte 158 € de moins ; les époux ne doivent pas opter pour le barème. Les dividendes restent hors du revenu global."
+     ],
+     "bareme": "0,5 pt règle, 0,5 pt calculs, 0,5 pt conclusion."
+    },
+    "2.4": {
+     "texte": [
+      "Règle : revenu net global divisé par le nombre de parts ; couple marié + 2 enfants = 2 + 0,5 + 0,5 = 3 parts ; barème appliqué au quotient puis multiplié par le nombre de parts. L'avantage des demi-parts des enfants est plafonné à 1 570 € par demi-part.",
+      "Revenu net global : 63 000 + 6 300 = 69 300 €.",
+      "IR avec 3 parts : quotient 69 300 / 3 = 23 100 € ; (23 100 − 11 294) × 11 % = 11 806 × 11 % = 1 298,66 € ; × 3 = 3 895,98 €.",
+      "IR avec 2 parts : quotient 34 650 € ; (28 797 − 11 294) × 11 % = 17 503 × 11 % = 1 925,33 € ; (34 650 − 28 797) × 30 % = 5 853 × 30 % = 1 755,90 € ; total 3 681,23 € × 2 = 7 362,46 €.",
+      "Avantage : 7 362,46 − 3 895,98 = 3 466,48 € > plafond 2 × 1 570 = 3 140 €.",
+      "IR 2026 : 7 362,46 − 3 140 = 4 222,46 € (avant prise en compte des prélèvements à la source déjà versés), plus 640 € de PFU sur les dividendes.",
+      "Remarque : le plafonnement explique le taux marginal de 30 % retenu en 2.3."
+     ],
+     "bareme": "0,5 pt règle, 0,5 pt RNG, 0,5 pt IR 3 parts, 0,5 pt IR 2 parts, 0,5 pt plafonnement."
+    },
+    "2.5": {
+     "texte": [
+      "Branche A · Plus-value immobilière.",
+      "Règle : prix d'acquisition majoré forfaitairement de 7,5 % (frais) et de 15 % (travaux, détention d'au moins 5 ans). Abattement pour durée de détention : IR 6 % par an de la 6e à la 21e année ; PS 1,65 % par an de la 6e à la 21e année. Taux 19 % + 17,2 %. Surtaxe si la plus-value imposable dépasse 50 000 €.",
+      "Prix d'acquisition majoré : 100 000 + 7 500 + 15 000 = 122 500 €.",
+      "Plus-value brute : 202 500 − 122 500 = 80 000 €.",
+      "Détention : juin 2014 à septembre 2026 = 12 ans révolus, soit 7 années au-delà de la 5e.",
+      "IR : abattement 7 × 6 % = 42 % ; base 80 000 × 58 % = 46 400 € (< 50 000 €, pas de surtaxe) ; impôt 46 400 × 19 % = 8 816 €.",
+      "PS : abattement 7 × 1,65 % = 11,55 % ; base 80 000 − 9 240 = 70 760 € ; impôt 70 760 × 17,2 % = 12 170,72 €.",
+      "Total : 20 986,72 €, payé lors de la vente (hors revenu global).",
+      "Branche B · Demande de justifications.",
+      "Règle : lors du contrôle sur pièces de la déclaration d'ensemble des revenus, l'administration peut demander des justifications sur des éléments limitativement prévus (situation et charges de famille, charges déduites, revenus fonciers, plus-values…) ; délai d'au moins 2 mois, puis 30 jours pour compléter ; à défaut, taxation d'office possible.",
+      "Conseil : répondre dans le délai avec les pièces (baux pour les loyers, livret de famille pour les parts)."
+     ],
+     "bareme": "Branche A : 0,5 pt prix majoré et PV brute, 0,5 pt IR, 0,5 pt PS. Branche B : 1 pt règle, 0,5 pt conseil."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-examen-1-sujet.pdf",
+    "corrige": "docs/fs-examen-1-corrige.pdf"
+   }
+  }
+ ],
+ "calculs": [],
+ "modeles_calcul": [],
+ "signalements": [
+  {
+   "texte": "Graphique « Répartition des recettes fiscales (PLF 2021) »",
+   "raison": "C'est une image dans le cours : les montants ne sont pas lisibles dans le fichier, seule la conclusion (TVA en tête) est reprise. Les chiffres datent de 2021."
+  },
+  {
+   "texte": "Taxe d'habitation « en voie de suppression » et CVAE",
+   "raison": "Mention du cours à vérifier au 1er janvier 2027 (la CVAE est en cours de suppression progressive)."
+  },
+  {
+   "texte": "Programme 2027",
+   "raison": "Le guide pédagogique 2027 ajoute l'éthique fiscale, l'agenda fiscal et la veille fiscale, absents du cours."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/fs-01-fiche.pdf",
+  "tombe": "docs/fs-01-tombe.pdf",
+  "sujet": "docs/fs-01-sujet.pdf",
+  "corrige": "docs/fs-01-corrige.pdf"
+ }
+}

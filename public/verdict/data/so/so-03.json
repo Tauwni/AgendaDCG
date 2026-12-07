@@ -1,0 +1,1829 @@
+{
+ "id": "so-03",
+ "matiere": "so",
+ "num": "3",
+ "titre": "La société, personne juridique",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 3 : la société, personne juridique (partie théorique, 4 parties) et applications corrigées 1 à 10 de la partie pratique ch. 3 et 4"
+ },
+ "inventaire": {
+  "definitions": [
+   "Statuts [b1]",
+   "Représentation, spécialité [b14,b15]",
+   "Société créée de fait, SEP [b23,b24]",
+   "Dirigeant de fait [b25]",
+   "Quorum, majorités [b40]",
+   "Liquidation [b62]"
+  ],
+  "regles": [
+   "Mentions, prorogation, enregistrement [b2,b3,b5]",
+   "Processus de constitution [b6]",
+   "Sapin II, défaut de publicité [b7]",
+   "Dénomination, siège, nationalité [b9,b11,b13]",
+   "Société en formation, reprise [b16,b17,b18,b21]",
+   "Dirigeants par forme, PP obligatoires, capacité [b26,b27,b28]",
+   "Interdictions, incompatibilités, étrangers [b29]",
+   "Nomination, pouvoirs [b30,b31]",
+   "Responsabilités [b33,b34]",
+   "Cessation, cumul [b35,b36]",
+   "Droits des associés, assemblées [b37,b38,b39,b41]",
+   "Contrôle interne et rapports [b43,b44,b45,b46,b47]",
+   "CAC [b48,b49,b50,b51,b52,b53]",
+   "AMF [b55]",
+   "Dissolution [b56,b57,b58,b59,b61]",
+   "Liquidation [b63,b64]"
+  ],
+  "exemples": [
+   "LEMBDA [b8]",
+   "Abribus, Orange, Papet'rit [b4,b10,b12]",
+   "Empanadas, JTHD, Bernard, Fuber [b20,b22]",
+   "Galicier, application 10 [b32]",
+   "Polimair [b42]",
+   "GERVAS [b54]",
+   "Challenger, Guik [b60,b65]"
+  ],
+  "pieges": [
+   "Coop Atlantique [b19]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": []
+ },
+ "sous_chapitres": [
+  {
+   "id": "so-03a",
+   "num": "3a",
+   "titre": "La naissance de la société",
+   "parties": "Partie 1"
+  },
+  {
+   "id": "so-03b",
+   "num": "3b",
+   "titre": "Le fonctionnement : dirigeants et associés",
+   "parties": "Partie 2"
+  },
+  {
+   "id": "so-03c",
+   "num": "3c",
+   "titre": "Les contrôles de la société",
+   "parties": "Partie 3"
+  },
+  {
+   "id": "so-03d",
+   "num": "3d",
+   "titre": "La disparition de la société",
+   "parties": "Partie 4"
+  }
+ ],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "3a · I. Les formalités de constitution",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "sous": "so-03a",
+      "titre": "Les statuts",
+      "texte": "Document écrit qui matérialise le contrat de société : caractéristiques de la société et modalités de fonctionnement. Sous signature privée ou par acte notarié, obligatoire en cas d'apport d'un immeuble ou d'un droit au bail de plus de 12 ans. Sans statuts, la société est une société créée de fait.",
+      "source": "P1 I.A",
+      "tombe": [
+       "so-2023-d3-q3-5"
+      ]
+     },
+     {
+      "id": "b2",
+      "type": "liste",
+      "sous": "so-03a",
+      "titre": "Mentions obligatoires des statuts",
+      "items": [
+       "Forme",
+       "Dénomination",
+       "Durée : 99 ans maximum",
+       "Siège social",
+       "Objet social",
+       "Montant du capital et répartition entre associés"
+      ],
+      "source": "P1 I.A"
+     },
+     {
+      "id": "b3",
+      "type": "regle",
+      "sous": "so-03a",
+      "titre": "La prorogation (art. 1844-6 C. civ.)",
+      "texte": "Décidée à l'unanimité des associés, ou à la majorité statutaire. Les associés doivent être consultés 1 an au moins avant l'expiration. À défaut, tout associé peut demander au président du tribunal, sur requête, dans l'année qui suit l'expiration, de constater l'intention de proroger et d'autoriser une consultation de régularisation dans les 3 mois, au besoin par un mandataire de justice. Si la société est prorogée, les actes antérieurs conformes sont réputés accomplis par la société prorogée.",
+      "article": "Art. 1844-6 C. civ.",
+      "source": "P1 I.A"
+     },
+     {
+      "id": "b4",
+      "type": "exemple",
+      "sous": "so-03a",
+      "texte": "SARL Abribus, immatriculée le 14 novembre 1924 : le terme de 99 ans arrive. Le dirigeant devait consulter les associés 1 an avant (décision extraordinaire de prorogation) ; à défaut, tout intéressé peut faire désigner un mandataire de justice par le président du tribunal de commerce ; sans prorogation, la société qui continue devient une société de fait.",
+      "source": "pratique, application 5"
+     },
+     {
+      "id": "b5",
+      "type": "regle",
+      "sous": "so-03a",
+      "titre": "Enregistrement fiscal",
+      "texte": "Les statuts sont enregistrés au service des impôts dans le mois de leur signature quand il y a apport d'un fonds de commerce ou d'un immeuble, ou quand ils sont rédigés par acte notarié.",
+      "source": "P1 I.A"
+     },
+     {
+      "id": "b6",
+      "type": "etapes",
+      "sous": "so-03a",
+      "titre": "Le processus de constitution (vers la personnalité morale)",
+      "texte": "La personnalité morale naît à l'immatriculation au RCS.",
+      "etapes": [
+       "Rédaction et signature des statuts (dépôt des fonds en numéraire, rapport du commissaire aux apports si nécessaire)",
+       "Avis de constitution dans un journal d'annonces légales (JAL) du département du siège : identification de la société, identité des associés indéfiniment responsables et des dirigeants",
+       "Demande d'immatriculation (CFE ou greffe du tribunal du siège ; guichet unique électronique depuis 2021, loi PACTE) : statuts, attestation de parution JAL, actes de nomination des dirigeants, rapport du commissaire aux apports, attestation de dépôt des fonds, déclaration des personnes physiques détenant plus de 25 % du capital ou des droits de vote ou contrôlant les organes, imprimé",
+       "Le greffe vérifie le dossier, délivre un récépissé, immatricule au RCS et transmet les statuts au service des impôts",
+       "Dans les 8 jours de l'immatriculation, le greffier fait insérer un avis au BODACC"
+      ],
+      "source": "P1 I.B",
+      "tombe": [
+       "so-2023-d3-q3-5"
+      ]
+     },
+     {
+      "id": "b7",
+      "type": "regle",
+      "sous": "so-03a",
+      "titre": "Publicité allégée et défaut de publicité",
+      "texte": "La loi Sapin II supprime la publicité obligatoire (BODACC et JAL) quand l'entrepreneur individuel apporte son fonds de commerce à une EURL ou une SASU dont il est l'associé unique. Le défaut ou l'irrégularité des formalités de publicité n'est pas une cause de nullité, sauf pour les SNC et SCS (régularisation possible).",
+      "source": "P1 I.B.3 et 4"
+     },
+     {
+      "id": "b8",
+      "type": "exemple",
+      "sous": "so-03a",
+      "texte": "Avis de constitution LEMBDA : SARL au capital de 7 000 €, siège à Dijon ; capital divisé en 350 parts de 20 € ; durée 99 ans ; objet ; gérant M. Depret ; immatriculation au RCS de Dijon. On y retrouve forme, capital, siège, durée, objet, dirigeant, RCS.",
+      "source": "P1 I.B, application corrigée",
+      "tombe": [
+       "so-2022-d1-q1-2"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "3a · II. Les attributs de la personnalité morale",
+    "blocs": [
+     {
+      "id": "b9",
+      "type": "regle",
+      "sous": "so-03a",
+      "titre": "La dénomination sociale",
+      "texte": "Nom de la société : tiré de l'activité, du nom d'un ou plusieurs associés, de fantaisie, ou d'une combinaison. Elle est toujours suivie de la forme sociale et ne doit pas déjà être utilisée (vérifier sa disponibilité).",
+      "source": "P1 II.A"
+     },
+     {
+      "id": "b10",
+      "type": "exemple",
+      "sous": "so-03a",
+      "texte": "Olivier Orange veut donner son nom à sa société de téléphonie mobile : le choix est libre sous réserve des droits des tiers ; il ne peut pas utiliser une dénomination déjà utilisée par une marque de renom dans le même domaine. Énergix : M. Kubrik, associé majoritaire mais plus gérant, ne peut pas agir au nom de la SARL (seul le gérant la représente).",
+      "source": "pratique, application 5"
+     },
+     {
+      "id": "b11",
+      "type": "regle",
+      "sous": "so-03a",
+      "titre": "Le siège social",
+      "texte": "Lieu de la direction administrative effective. Il détermine la nationalité de la société, le lieu des formalités et le tribunal compétent. Domiciliation possible dans des locaux occupés en commun, par contrat écrit. Il peut être fixé au domicile du représentant légal, de façon permanente si la loi le prévoit, ou temporairement pendant 5 ans au plus à compter de l'immatriculation.",
+      "source": "P1 II.B"
+     },
+     {
+      "id": "b12",
+      "type": "exemple",
+      "sous": "so-03a",
+      "texte": "Papet'rit : le siège ne peut pas être fixé chez un simple associé (seulement chez le représentant légal), et une clause du règlement de copropriété peut l'interdire. Les 700 € de fournitures achetés avant l'immatriculation suivent les règles de reprise.",
+      "source": "pratique, application Papet'rit"
+     },
+     {
+      "id": "b13",
+      "type": "regle",
+      "sous": "so-03a",
+      "titre": "La nationalité",
+      "texte": "La société a la nationalité du pays de son siège social réel.",
+      "source": "P1 II.C"
+     }
+    ]
+   },
+   {
+    "titre": "3a · III. La représentation et la capacité de la société",
+    "blocs": [
+     {
+      "id": "b14",
+      "type": "regle",
+      "sous": "so-03a",
+      "titre": "Représentation",
+      "texte": "Personne morale, la société agit par ses représentants légaux (mandataires sociaux), désignés par la loi ou les statuts.",
+      "source": "P1 III"
+     },
+     {
+      "id": "b15",
+      "type": "regle",
+      "sous": "so-03a",
+      "titre": "Principe de spécialité",
+      "texte": "La capacité de la société est limitée par la loi (spécialité légale : certaines activités interdites à certaines formes) et par son objet social (spécialité statutaire).",
+      "source": "P1 III"
+     }
+    ]
+   },
+   {
+    "titre": "3a · IV. Les actes de la société en formation",
+    "blocs": [
+     {
+      "id": "b16",
+      "type": "regle",
+      "sous": "so-03a",
+      "titre": "Engagement des personnes qui agissent",
+      "texte": "Avant l'immatriculation, la société n'a pas la personnalité morale. Les personnes qui ont agi en son nom sont tenues solidairement et indéfiniment des actes accomplis, sauf si la société, une fois immatriculée, reprend les engagements : ils sont alors réputés souscrits dès l'origine par la société.",
+      "article": "Art. L. 210-6 C. com.",
+      "source": "P1 IV",
+      "tombe": [
+       "so-2023-d3-q3-3"
+      ]
+     },
+     {
+      "id": "b17",
+      "type": "conditions",
+      "sous": "so-03a",
+      "titre": "Conditions de la reprise",
+      "items": [
+       "L'acte a été passé au nom et pour le compte de la société en formation",
+       "La société est clairement identifiée",
+       "L'une des 3 modalités de reprise est respectée"
+      ],
+      "source": "P1 IV",
+      "tombe": [
+       "so-2023-d3-q3-3"
+      ]
+     },
+     {
+      "id": "b18",
+      "type": "tableau",
+      "sous": "so-03a",
+      "titre": "Les 3 modalités de reprise",
+      "colonnes": [
+       "Modalité",
+       "Moment",
+       "Effet"
+      ],
+      "lignes": [
+       [
+        "État des actes annexé aux statuts",
+        "Signature des statuts",
+        "Reprise automatique à l'immatriculation"
+       ],
+       [
+        "Mandat donné à un associé (ou au futur dirigeant) pour des engagements déterminés, non général",
+        "Avant l'immatriculation",
+        "Reprise automatique à l'immatriculation"
+       ],
+       [
+        "Décision des associés à la majorité",
+        "Après l'immatriculation",
+        "Reprise des actes visés"
+       ]
+      ],
+      "source": "P1 IV",
+      "tombe": [
+       "so-2023-d3-q3-3"
+      ]
+     },
+     {
+      "id": "b19",
+      "type": "piege",
+      "sous": "so-03a",
+      "texte": "Un acte conclu au nom de la société elle-même, présentée comme existante alors qu'elle n'est pas immatriculée (et non « en formation »), ne peut pas être repris : il est nul et le signataire n'est pas tenu (Cass. com., 10 févr. 2021, Coop Atlantique).",
+      "source": "pratique, application 8"
+     },
+     {
+      "id": "b20",
+      "type": "exemple",
+      "sous": "so-03a",
+      "texte": "Empanadas : Alain achète seul le matériel ; Thierry et Laurence signent le bail. Sans reprise, Alain est tenu seul du matériel, Thierry et Laurence solidairement et indéfiniment du bail. Mélanie, Dimitri, Clément : bail non annexé aux statuts, il peut être repris par décision majoritaire après l'immatriculation. Juliette (JTHD) : fonds bloqués jusqu'à l'immatriculation ; bail repris via l'état annexé, autres contrats via un mandat précis. SA Bernard : le futur DG achète seul 200 € de livres deux jours avant l'immatriculation ; si l'acte a été fait au nom et pour le compte de la société, les associés peuvent le reprendre par décision expresse et la société paie, sinon M. Bernard paie.",
+      "source": "pratique, applications 6 et 7",
+      "tombe": [
+       "so-2023-d3-q3-3"
+      ]
+     },
+     {
+      "id": "b21",
+      "type": "regle",
+      "sous": "so-03a",
+      "titre": "Activité avant immatriculation",
+      "texte": "Une société qui commence son activité sans être immatriculée n'a pas la personnalité morale : les associés qui agissent sont tenus solidairement et indéfiniment (en principe ; le corrigé distingue : solidarité si la société est commerciale, pas de solidarité si elle est civile). Si les associés se comportent comme tels sans immatriculation, c'est une société créée de fait.",
+      "source": "P1 IV et application 6",
+      "tombe": [
+       "so-2023-d3-q3-4"
+      ]
+     },
+     {
+      "id": "b22",
+      "type": "exemple",
+      "sous": "so-03a",
+      "texte": "SAS Fuber : dossier déposé au CFE la veille ; tant que la société n'est pas immatriculée, elle n'a pas la personnalité juridique et ne peut pas agir : pas de démarrage d'activité (sinon reprise des actes ou requalification en société de fait).",
+      "source": "pratique, application 5",
+      "tombe": [
+       "so-2023-d3-q3-4"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "3a · V. Les sociétés sans personnalité morale (rappel du cours)",
+    "blocs": [
+     {
+      "id": "b23",
+      "type": "regle",
+      "sous": "so-03a",
+      "titre": "Société créée de fait",
+      "texte": "Associés qui se comportent comme tels sans avoir immatriculé de société. Il faut prouver, séparément et cumulativement, les éléments constitutifs du contrat de société : apports, intention de partager bénéfices et pertes, affectio societatis (exemple des concubins).",
+      "source": "P1 et pratique ch. 3-4",
+      "tombe": [
+       "so-2023-d3-q3-4"
+      ]
+     },
+     {
+      "id": "b24",
+      "type": "regle",
+      "sous": "so-03a",
+      "titre": "Société en participation (SEP)",
+      "texte": "Société que les associés ont convenu de ne pas immatriculer : pas de personnalité morale. Elle peut rester occulte (art. 1871 C. civ.) : chaque associé contracte en son nom personnel à l'égard des tiers (modèle Dupuis, Dumont, EXTRA).",
+      "article": "Art. 1871 C. civ.",
+      "source": "pratique ch. 3-4"
+     }
+    ]
+   },
+   {
+    "titre": "3b · I. Les dirigeants",
+    "blocs": [
+     {
+      "id": "b25",
+      "type": "definition",
+      "sous": "so-03b",
+      "titre": "Représentant légal et dirigeant de fait",
+      "texte": "Le représentant légal agit au nom de la société. Le dirigeant de fait exerce en toute indépendance une activité positive de direction sans avoir été régulièrement nommé ; il encourt les mêmes responsabilités que le dirigeant de droit.",
+      "source": "P2 I.A"
+     },
+     {
+      "id": "b26",
+      "type": "tableau",
+      "sous": "so-03b",
+      "titre": "Les dirigeants selon la forme",
+      "colonnes": [
+       "Forme",
+       "Dirigeants",
+       "Autres organes"
+      ],
+      "lignes": [
+       [
+        "SARL, SNC, société civile, SCA",
+        "Gérant(s)",
+        "SCA : conseil de surveillance"
+       ],
+       [
+        "SA classique",
+        "Directeur général (et DG délégués), PCA s'il cumule",
+        "Conseil d'administration, PCA"
+       ],
+       [
+        "SA moderne",
+        "Directoire (président et membres)",
+        "Conseil de surveillance"
+       ],
+       [
+        "SAS",
+        "Président (et DG si statuts)",
+        "Organes prévus par les statuts"
+       ]
+      ],
+      "source": "P2 I.A"
+     },
+     {
+      "id": "b27",
+      "type": "liste",
+      "sous": "so-03b",
+      "titre": "Doivent être des personnes physiques",
+      "texte": "Ailleurs, le dirigeant peut être une personne morale, représentée en principe par un représentant permanent, personne physique.",
+      "items": [
+       "Gérant de SARL",
+       "PCA, DG et DGD de SA classique",
+       "Président et membres du directoire de SA moderne"
+      ],
+      "source": "P2 I.B.1"
+     },
+     {
+      "id": "b28",
+      "type": "tableau",
+      "sous": "so-03b",
+      "titre": "Capacité des dirigeants : mineurs et majeurs protégés",
+      "texte": "(1) Loi du 15 juin 2010 : le mineur autorisé par ses représentants légaux (acte sous signature privée ou notarié) accomplit les actes d'administration d'une EURL ou SASU à objet non commercial ; les actes de disposition restent aux représentants légaux. (2) Loi du 15 juin 2010 : s'il a reçu la capacité commerciale du juge des tutelles. Principe : toute personne de plus de 18 ans non protégée peut diriger.",
+      "colonnes": [
+       "Organe",
+       "Mineur non émancipé",
+       "Mineur émancipé",
+       "Tutelle",
+       "Curatelle",
+       "Sauvegarde"
+      ],
+      "lignes": [
+       [
+        "Gérant SARL, société civile",
+        "Non",
+        "Oui",
+        "Non",
+        "Non",
+        "Oui"
+       ],
+       [
+        "Gérant EURL",
+        "Oui (1)",
+        "Oui",
+        "Non",
+        "Non",
+        "Oui"
+       ],
+       [
+        "Gérant associé SNC",
+        "Non",
+        "Oui (2)",
+        "Non",
+        "Non",
+        "Non"
+       ],
+       [
+        "Gérant non associé SNC",
+        "Non",
+        "Oui",
+        "Non",
+        "Non",
+        "Non"
+       ],
+       [
+        "Gérant associé (commandité) SCS, SCA",
+        "Non",
+        "Oui (2)",
+        "Non",
+        "Non",
+        "Non"
+       ],
+       [
+        "Gérant non associé SCS, SCA",
+        "Non",
+        "Oui",
+        "Non",
+        "Non",
+        "Oui"
+       ],
+       [
+        "SA : DG, DGD",
+        "Non",
+        "Oui",
+        "Non",
+        "Non",
+        "Oui"
+       ],
+       [
+        "Président de SAS",
+        "Non",
+        "Oui",
+        "Non",
+        "Non",
+        "Oui"
+       ],
+       [
+        "Président de SASU",
+        "Oui (1)",
+        "Oui",
+        "Non",
+        "Non",
+        "Oui"
+       ]
+      ],
+      "source": "P2 I.B.2"
+     },
+     {
+      "id": "b29",
+      "type": "regle",
+      "sous": "so-03b",
+      "titre": "Interdictions, incompatibilités, étrangers",
+      "texte": "Interdiction de diriger (peine complémentaire après condamnation définitive pour crime ou délit, définitive ou temporaire) ; faillite personnelle. Professions incompatibles avec un mandat social en société commerciale : avocats, fonctionnaires, notaires (plus l'expert-comptable depuis 2010). Certaines activités réglementées imposent des dirigeants de la profession. Étrangers hors UE : carte de séjour temporaire ou de résident (EEE : aucune formalité ; non-résident : inscription directe au RCS selon le tableau de synthèse).",
+      "source": "P2 I.B.3 et 4"
+     },
+     {
+      "id": "b30",
+      "type": "regle",
+      "sous": "so-03b",
+      "titre": "Nomination et publicité",
+      "texte": "Premiers dirigeants nommés à la constitution (dans les statuts ou non), puis par acte séparé, par les associés ou par un organe intermédiaire (ex. : DG nommé par le conseil d'administration). Publicité obligatoire : avis dans un JAL, dépôt de l'acte au greffe pour mention au RCS, insertion au BODACC.",
+      "source": "P2 I.C"
+     },
+     {
+      "id": "b31",
+      "type": "tableau",
+      "sous": "so-03b",
+      "titre": "Les pouvoirs des dirigeants",
+      "texte": "Les dirigeants ne peuvent pas prendre les décisions réservées aux assemblées ou à d'autres organes.",
+      "colonnes": [
+       "Sociétés",
+       "Rapports avec les tiers",
+       "Rapports avec les associés"
+      ],
+      "lignes": [
+       [
+        "De personnes",
+        "Pouvoirs les plus étendus dans la limite de l'objet social ; clauses limitatives inopposables aux tiers",
+        "Tous actes de gestion dans l'intérêt de la société ; respect des clauses limitatives"
+       ],
+       [
+        "De capitaux (SARL comprise)",
+        "Pouvoirs les plus étendus ; société engagée même hors objet social, sauf tiers de mauvaise foi (la seule publication des statuts ne suffit pas à le prouver) ; clauses limitatives inopposables",
+        "Respect des clauses limitatives, sinon révocation"
+       ]
+      ],
+      "source": "P2 I.D"
+     },
+     {
+      "id": "b32",
+      "type": "exemple",
+      "sous": "so-03b",
+      "texte": "Galicier, gérante de SARL : clause limitant les achats à 10 000 € sans autorisation ; commande de 11 000 € hors objet social. La société est engagée (clause inopposable, tiers de bonne foi) ; Mme Galicier peut être révoquée pour violation des statuts. Application 10 : Hervé, simple administrateur, n'engage pas la SA ; Laure, gérante de SNC, n'engage pas la société hors objet social ; la prime de 5 000 € qu'Hélène s'est accordée est nulle ; le devis de 16 500 € signé par le gérant de SCI malgré une clause à 15 000 € reste valable à l'égard du tiers.",
+      "source": "P2 I.D et application 10"
+     },
+     {
+      "id": "b33",
+      "type": "conditions",
+      "sous": "so-03b",
+      "titre": "Responsabilité civile du dirigeant",
+      "texte": "Envers les tiers, il faut une faute séparable des fonctions : faute intentionnelle, d'une particulière gravité, incompatible avec l'exercice normal des fonctions sociales (Cass. com., 20 mai 2003 : gérante qui trompe un fournisseur sur la solvabilité de sa SARL). Elle peut exister même si le dirigeant a agi dans l'intérêt de la société.",
+      "items": [
+       "Une faute : faute de gestion, violation des statuts, infraction à la loi ou aux règlements",
+       "Un préjudice subi par la société, les associés ou les tiers",
+       "Un lien de causalité"
+      ],
+      "source": "P2 I.E.1",
+      "tombe": [
+       "so-2020-d1-q1-3",
+       "so-2021-d5-q5-2"
+      ]
+     },
+     {
+      "id": "b34",
+      "type": "regle",
+      "sous": "so-03b",
+      "titre": "Responsabilité pénale et fiscale",
+      "texte": "Pénale : infractions commises pour son propre compte (ex. : abus de biens sociaux) ou pour le compte de la société (ex. : escroquerie). Fiscale : le dirigeant de droit ou de fait qui, par des manœuvres frauduleuses ou l'inobservation grave et répétée des obligations fiscales, a rendu impossible le recouvrement des impôts de la société peut être condamné à les payer personnellement.",
+      "source": "P2 I.E.2",
+      "tombe": [
+       "so-2020-d1-q1-3",
+       "so-2021-d5-q5-2"
+      ]
+     },
+     {
+      "id": "b35",
+      "type": "regle",
+      "sous": "so-03b",
+      "titre": "Cessation des fonctions",
+      "texte": "Terme du mandat ; événement personnel (décès, limite d'âge, perte d'une qualité exigée) ; démission ; révocation. Une clause par laquelle la société renonce à révoquer est réputée non écrite. Publicité identique à la nomination.",
+      "source": "P2 I.F et pratique"
+     },
+     {
+      "id": "b36",
+      "type": "conditions",
+      "sous": "so-03b",
+      "titre": "Cumul mandat social et contrat de travail",
+      "texte": "À défaut, le contrat de travail est nul. Application 9 : Hélène, associée majoritaire (52 %), ne peut pas être subordonnée : cumul impossible.",
+      "items": [
+       "Activité effective distincte des fonctions du mandat social",
+       "Rémunération pour les fonctions techniques distincte de celle du mandat",
+       "Lien de subordination envers la société (elle peut ordonner, contrôler, sanctionner) : en pratique absent si le dirigeant est associé majoritaire"
+      ],
+      "source": "pratique, application 9",
+      "tombe": [
+       "so-2024-d2-q2-3"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "3b · II. Les associés",
+    "blocs": [
+     {
+      "id": "b37",
+      "type": "tableau",
+      "sous": "so-03b",
+      "titre": "Les droits politiques",
+      "colonnes": [
+       "Droit",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Information",
+        "Communication de documents (bilan, compte de résultat, rapport de gestion), en permanence ou avant les assemblées ; questions écrites au dirigeant, qui doit répondre"
+       ],
+       [
+        "Vote",
+        "En assemblée, en général proportionnel aux apports ; les statuts peuvent déroger sans priver un associé de participer"
+       ],
+       [
+        "Mandataire en justice",
+        "Nomination d'un mandataire si le dirigeant ne convoque pas les assemblées"
+       ],
+       [
+        "Expertise de gestion",
+        "Expert chargé d'examiner une opération du dirigeant (certaines sociétés)"
+       ],
+       [
+        "Alerte",
+        "Interpeller le dirigeant sur des faits menaçant la continuité de l'exploitation"
+       ]
+      ],
+      "source": "P2 II.A.1"
+     },
+     {
+      "id": "b38",
+      "type": "tableau",
+      "sous": "so-03b",
+      "titre": "Les droits financiers",
+      "colonnes": [
+       "Droit",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Dividende",
+        "Distribution des sommes distribuables décidée à l'approbation des comptes"
+       ],
+       [
+        "Réserves",
+        "L'assemblée peut prélever et distribuer des réserves"
+       ],
+       [
+        "Remboursement de l'apport",
+        "Amortissement du capital : remboursement du nominal avant liquidation (effet entre société et associés)"
+       ],
+       [
+        "Cession des titres",
+        "Libre (SA) ou soumise à agrément (SARL)"
+       ]
+      ],
+      "source": "P2 II.A.2"
+     },
+     {
+      "id": "b39",
+      "type": "regle",
+      "sous": "so-03b",
+      "titre": "Participation aux assemblées",
+      "texte": "Droit de tout associé, sans seuil de capital. Titre démembré : l'usufruitier vote au moins l'affectation des résultats. Titre indivis : l'indivisaire le plus diligent participe.",
+      "source": "P2 II.B.1"
+     },
+     {
+      "id": "b40",
+      "type": "definition",
+      "sous": "so-03b",
+      "titre": "Quorum et majorités",
+      "texte": "Quorum : part du capital détenue par les présents ou représentés pour délibérer (non requis dans les sociétés de personnes). Majorité ordinaire : celle de l'AGO ; absolue : moitié des voix plus une ; qualifiée : supérieure (2/3, 3/4) ; relative : majorité des voix émises.",
+      "source": "P2 II.B.2"
+     },
+     {
+      "id": "b41",
+      "type": "regle",
+      "sous": "so-03b",
+      "titre": "AGO et AGE",
+      "texte": "AGO : toutes les décisions autres que les modifications statutaires et les pouvoirs des organes de gestion ; l'AGO annuelle d'approbation des comptes est obligatoire dans toutes les sociétés. AGE : toute modification des statuts (ex. : dénomination), avec quorum et majorité plus exigeants.",
+      "source": "P2 II.B.3 et 4"
+     },
+     {
+      "id": "b42",
+      "type": "exemple",
+      "sous": "so-03b",
+      "texte": "Polimair (SARL, 2 000 parts : Séverine 700, Christophe 500, Robin 500, Émilie 300). 1re consultation, majorité absolue : 1 001 parts ; Séverine + Christophe = 1 200 : gérant nommé. 2e consultation, majorité relative, Robin absent : 1 500 votes émis, il faut 751 ; Séverine seule pour (700) : pas de nomination.",
+      "source": "P2 II.B, application corrigée"
+     }
+    ]
+   },
+   {
+    "titre": "3c · I. Le contrôle interne",
+    "blocs": [
+     {
+      "id": "b43",
+      "type": "regle",
+      "sous": "so-03c",
+      "titre": "Organes de contrôle interne",
+      "texte": "Surtout dans les sociétés par actions : obligatoires en SA, au-delà de seuils en SCA, statutaires en SAS. Conseil d'administration (SA classique) ou conseil de surveillance (SA moderne, SAS, SCA) : vérifications jugées opportunes ; seul le conseil de surveillance contrôle la gestion en permanence.",
+      "source": "P3 I.A"
+     },
+     {
+      "id": "b44",
+      "type": "regle",
+      "sous": "so-03c",
+      "titre": "Le rapport de gestion",
+      "texte": "Établi chaque année par les organes de gestion : situation de l'exercice, évolution prévisible, événements postérieurs à la clôture, recherche et développement. Les petites entreprises (2 des 3 seuils non dépassés : bilan 7,5 M€, CA 15 M€, 50 salariés, depuis le décret du 28 février 2024 ; le cours donnait 4 M€ et 8 M€) sont dispensées des informations sur la R&D. Pour le gérant de SARL, le CA ou le directoire (ord. 12 juill. 2017) : analyse objective des affaires et de l'endettement, indicateurs clés financiers et non financiers (environnement, personnel), principaux risques et incertitudes, risques financiers liés au changement climatique et stratégie bas-carbone, contrôle interne de l'information comptable, politique de couverture et exposition aux risques de prix, crédit, liquidité, trésorerie.",
+      "source": "P3 I.B.1"
+     },
+     {
+      "id": "b45",
+      "type": "liste",
+      "sous": "so-03c",
+      "titre": "Rapport sur le gouvernement d'entreprise (art. L. 225-37-4)",
+      "texte": "Présenté par le CA (SA) ou le conseil de surveillance (SA, SCA) depuis le 1er janvier 2017, joint au rapport de gestion.",
+      "items": [
+       "Mandats et fonctions de chaque mandataire social",
+       "Conventions entre un mandataire ou un actionnaire à plus de 10 % des droits de vote et une filiale à plus de 50 % (hors opérations courantes à conditions normales)",
+       "Délégations en cours en matière d'augmentation de capital et leur utilisation",
+       "Choix de la modalité de direction générale (premier rapport ou modification)",
+       "Composition et travaux du conseil",
+       "Politique de diversité du conseil au-delà de seuils (bilan 20 M€, CA 40 M€, 250 salariés), ou explication",
+       "Limitations aux pouvoirs du DG",
+       "Modalités de participation des actionnaires à l'AG"
+      ],
+      "article": "Art. L. 225-37-4 C. com.",
+      "source": "P3 I.B.2"
+     },
+     {
+      "id": "b46",
+      "type": "regle",
+      "sous": "so-03c",
+      "titre": "Déclaration de performance extra-financière (art. L. 225-102-1)",
+      "texte": "Sociétés cotées : plus de 500 salariés et bilan > 20 M€ ou CA > 40 M€ ; non cotées : plus de 500 salariés et bilan ou CA > 100 M€ (coopératives comprises) ; certaines SNC. Contenu : conséquences sociales et environnementales de l'activité. Vérifiée par un organisme tiers indépendant (OTI) au-delà de 500 salariés et 100 M€ ; publiée sur le site internet 5 ans.",
+      "article": "Art. L. 225-102-1 C. com.",
+      "source": "P3 I.B.3"
+     },
+     {
+      "id": "b47",
+      "type": "regle",
+      "sous": "so-03c",
+      "titre": "Plan de vigilance (art. L. 225-102-3)",
+      "texte": "Sociétés employant, à la clôture de 2 exercices consécutifs, au moins 5 000 salariés (filiales comprises) avec siège en France, ou 10 000 salariés avec siège en France ou à l'étranger.",
+      "article": "Art. L. 225-102-3 C. com.",
+      "source": "P3 I.B.4"
+     }
+    ]
+   },
+   {
+    "titre": "3c · II. Le commissaire aux comptes",
+    "blocs": [
+     {
+      "id": "b48",
+      "type": "regle",
+      "sous": "so-03c",
+      "titre": "Désignation obligatoire (loi PACTE)",
+      "texte": "Le CAC est obligatoire quand la société dépasse 2 des 3 seuils : bilan 5 M€, CA HT 10 M€, 50 salariés (décret n° 2024-152 du 28 février 2024, exercices ouverts depuis le 1er janvier 2024 ; le cours donnait 4 M€ et 8 M€). Société contrôlée par une entité tenue de nommer un CAC : seuils de 2,5 M€ de bilan, 5 M€ de CA, 25 salariés.",
+      "source": "P3 II.A",
+      "tombe": [
+       "so-2020-d1-q1-6",
+       "so-2025-d1-q1-2"
+      ]
+     },
+     {
+      "id": "b49",
+      "type": "tableau",
+      "sous": "so-03c",
+      "titre": "Les incompatibilités du CAC",
+      "texte": "Un dirigeant ne peut pas devenir CAC de la société qu'il a dirigée ; on ne peut pas être à la fois expert-comptable et CAC d'une même société. Sanction : 6 mois d'emprisonnement et 7 500 € d'amende (délit intentionnel). Usage du titre ou exercice sans inscription sur la liste de la commission régionale (ou sans serment, ou malgré interdiction) : 1 an et 15 000 €.",
+      "colonnes": [
+       "Type",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Générales",
+        "Ne peut être ni salarié (sauf chez un CAC ou un expert-comptable) ni commerçant"
+       ],
+       [
+        "Spéciales",
+        "Lien familial avec une personne occupant une fonction sensible dans la société (ascendants, descendants, conjoint, pacsé, concubin, et ascendants ou descendants de ceux-ci) ; liens personnels étroits nuisant à l'indépendance"
+       ],
+       [
+        "Temporaires",
+        "Pendant 5 ans, pas de fonctions de direction dans les sociétés contrôlées ou liées"
+       ]
+      ],
+      "source": "P3 II.B"
+     },
+     {
+      "id": "b50",
+      "type": "regle",
+      "sous": "so-03c",
+      "titre": "Nomination et mandat",
+      "texte": "Nommé par l'assemblée générale pour 6 exercices, mandat renouvelable (sauf SA ayant fait une offre au public de titres financiers) ; nomination publiée ; convoqué aux réunions qui arrêtent les comptes et aux assemblées. Un suppléant n'est obligatoire que si le titulaire est une personne physique ou une société unipersonnelle (Sapin II). Les délibérations prises sans CAC régulièrement désigné sont nulles.",
+      "source": "P3 II.C",
+      "tombe": [
+       "so-nc24-d1-q1-5"
+      ]
+     },
+     {
+      "id": "b51",
+      "type": "liste",
+      "sous": "so-03c",
+      "titre": "Les missions du CAC",
+      "texte": "Secret professionnel : violation punie de 1 an et 15 000 €. Entrave aux vérifications par un dirigeant (art. L. 820-4) : 5 ans et 75 000 €. Non-révélation de faits délictueux ou informations mensongères : 5 ans et 75 000 €.",
+      "items": [
+       "Certifier la régularité, la sincérité et l'image fidèle des comptes : certification sans réserve, avec réserves, ou refus",
+       "Vérifier les documents adressés aux associés, l'égalité entre associés, les acomptes sur dividendes",
+       "Établir le rapport spécial sur les conventions réglementées",
+       "Signaler à l'AG les irrégularités ; révéler les faits délictueux au procureur de la République",
+       "Déclencher la procédure d'alerte"
+      ],
+      "source": "P3 II.D"
+     },
+     {
+      "id": "b52",
+      "type": "regle",
+      "sous": "so-03c",
+      "titre": "Fin des fonctions",
+      "texte": "Terme du mandat ; fin de l'obligation d'en nommer un ; récusation ou relèvement demandés en justice par les organes, des associés détenant au moins 5 % du capital, le CSE, le ministère public ou l'AMF ; démission motivée ; empêchement.",
+      "source": "P3 II.E",
+      "tombe": [
+       "so-nc24-d1-q1-5"
+      ]
+     },
+     {
+      "id": "b53",
+      "type": "regle",
+      "sous": "so-03c",
+      "titre": "Responsabilités du CAC",
+      "texte": "Civile (faute, préjudice, lien de causalité), pénale (délits ci-dessus) et disciplinaire : avertissement, suspension de moins de 5 ans, radiation.",
+      "source": "P3 II.F"
+     },
+     {
+      "id": "b54",
+      "type": "exemple",
+      "sous": "so-03c",
+      "texte": "GERVAS : le beau-frère du PCA ne peut pas être CAC (incompatibilité spéciale) ; le dirigeant qui refuse l'accès aux documents commet un délit d'entrave ; le CAC qui découvre un abus de biens sociaux (travaux après un dégât des eaux réglés par la société) doit le révéler au procureur, sinon non-révélation.",
+      "source": "P3, application corrigée"
+     }
+    ]
+   },
+   {
+    "titre": "3c · III. L'Autorité des marchés financiers",
+    "blocs": [
+     {
+      "id": "b55",
+      "type": "regle",
+      "sous": "so-03c",
+      "titre": "L'AMF",
+      "texte": "Autorité administrative indépendante créée en 2003 : contrôle des sociétés cotées (infractions boursières, informations financières, opérations comme fusions, OPA). Pouvoir réglementaire, de contrôle et de sanction. Entrave à ses agents ou informations inexactes : 2 ans et 300 000 €. Recours dans les 2 mois devant la cour d'appel de Paris ou le Conseil d'État.",
+      "source": "P3 III"
+     }
+    ]
+   },
+   {
+    "titre": "3d · I. Les causes de dissolution",
+    "blocs": [
+     {
+      "id": "b56",
+      "type": "tableau",
+      "sous": "so-03d",
+      "titre": "Dissolution de plein droit",
+      "colonnes": [
+       "Cause",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Arrivée du terme",
+        "Durée statutaire (99 ans maximum) ; prorogation à l'unanimité (ou majorité statutaire), consultation 1 an avant ; sinon mandataire de justice à la demande de tout intéressé. Poursuite sans prorogation : société de fait"
+       ],
+       [
+        "Réalisation ou extinction de l'objet",
+        "Mise en sommeil possible (inscription modificative au RCS) ; le greffier constate l'absence de reprise après 2 ans"
+       ],
+       [
+        "Annulation du contrat",
+        "Sans effet rétroactif"
+       ]
+      ],
+      "source": "P4 I.A"
+     },
+     {
+      "id": "b57",
+      "type": "regle",
+      "sous": "so-03d",
+      "titre": "Dissolution volontaire",
+      "texte": "Cause prévue par les statuts, décision anticipée des associés (conditions d'une modification statutaire), fusion.",
+      "source": "P4 I.B"
+     },
+     {
+      "id": "b58",
+      "type": "regle",
+      "sous": "so-03d",
+      "titre": "Réunion des parts en une seule main",
+      "texte": "Pas de dissolution immédiate : 1 an pour régulariser ; ensuite dissolution judiciaire à la demande de tout intéressé, le tribunal pouvant accorder 6 mois au plus. SARL, SAS, SEL : transformation automatique en société unipersonnelle. Associé unique personne morale : transmission universelle du patrimoine (TUP) ; personne physique : dissolution-liquidation.",
+      "source": "P4 I.C"
+     },
+     {
+      "id": "b59",
+      "type": "conditions",
+      "sous": "so-03d",
+      "titre": "Dissolution pour justes motifs (art. 1844-7, 5° C. civ.)",
+      "items": [
+       "Inexécution de ses obligations par un associé, ou mésentente entre associés",
+       "Qui paralyse le fonctionnement de la société",
+       "Demandeur qui n'est pas à l'origine de la mésentente",
+       "Appréciation souveraine du juge ; mesure subsidiaire (en dernier recours)"
+      ],
+      "article": "Art. 1844-7, 5° C. civ.",
+      "source": "P4 I.C",
+      "tombe": [
+       "so-2021-d4-q4-1",
+       "so-2026-d2-q2-3"
+      ]
+     },
+     {
+      "id": "b60",
+      "type": "exemple",
+      "sous": "so-03d",
+      "texte": "Challenger : mésentente qui bloque les assemblées (aucun compte approuvé, aucune décision) : juste motif. Les exercices du cours retiennent les justes motifs pour les situations 1, 2 et 4, où la mésentente paralyse la société. Autres dissolutions judiciaires : liquidation judiciaire, sanction pénale.",
+      "source": "P4, applications",
+      "tombe": [
+       "so-2021-d4-q4-1",
+       "so-2026-d2-q2-3"
+      ]
+     },
+     {
+      "id": "b61",
+      "type": "regle",
+      "sous": "so-03d",
+      "titre": "Publicité de la dissolution",
+      "texte": "Avis dans un JAL, dépôt au greffe dans le mois, mention au RCS, avis au BODACC ; la dénomination est suivie de « société en liquidation ». La disparition de la personnalité morale n'est opposable aux tiers qu'à compter de la publication au RCS (Cass. com., 20 sept. 2011, FC Control) ; en cas de TUP, les créanciers ont 30 jours pour faire opposition.",
+      "source": "P4 I.D"
+     }
+    ]
+   },
+   {
+    "titre": "3d · II. La liquidation",
+    "blocs": [
+     {
+      "id": "b62",
+      "type": "definition",
+      "sous": "so-03d",
+      "titre": "Liquidation",
+      "texte": "Ensemble des opérations qui suivent la dissolution : réaliser l'actif, payer le passif, partager le solde. Légale (Code de commerce) ou conventionnelle (amiable, organisée par les statuts). La personnalité morale subsiste pour les besoins de la liquidation.",
+      "source": "P4 II"
+     },
+     {
+      "id": "b63",
+      "type": "liste",
+      "sous": "so-03d",
+      "titre": "Règles impératives",
+      "items": [
+       "Liquidateur non frappé d'interdiction ; nomination publiée",
+       "Interdiction de céder l'actif au liquidateur, à ses employés ou proches",
+       "Comptes définitifs établis ; clôture publiée",
+       "Responsabilité civile et pénale du liquidateur"
+      ],
+      "source": "P4 II.A",
+      "tombe": [
+       "so-2021-d4-q4-2"
+      ]
+     },
+     {
+      "id": "b64",
+      "type": "etapes",
+      "sous": "so-03d",
+      "titre": "La liquidation légale",
+      "texte": "Les créanciers ont une action contre les associés pendant 5 ans à compter de la publication de la dissolution.",
+      "etapes": [
+       "Nomination du liquidateur (statuts, associés, ou justice / président du TC), seul représentant de la société, pour 3 ans",
+       "Inventaire, conservation de l'actif, recouvrement des créances",
+       "Réalisation de l'actif (cession à un associé en nom, un dirigeant ou le CAC : unanimité ou autorisation du TC)",
+       "Paiement du passif, reprise des apports, partage du boni selon la répartition des bénéfices",
+       "AG dans les 6 mois (12 sur autorisation) ; à chaque clôture d'exercice : comptes et rapport en 3 mois, AG en 6 mois",
+       "Clôture : approbation des comptes définitifs (conditions d'AGO ; sinon président du TC), publication JAL, radiation du RCS dans le mois"
+      ],
+      "source": "P4 II.B",
+      "tombe": [
+       "so-2021-d4-q4-2"
+      ]
+     },
+     {
+      "id": "b65",
+      "type": "exemple",
+      "sous": "so-03d",
+      "texte": "Guik : le liquidateur ne peut pas racheter lui-même un élément de l'actif de la société qu'il liquide.",
+      "source": "pratique, application liquidation"
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Durée maximale de la société",
+    "valeur": "99 ans",
+    "source": "P1"
+   },
+   {
+    "libelle": "Acte notarié obligatoire",
+    "valeur": "apport d'immeuble ou de droit au bail > 12 ans",
+    "source": "P1"
+   },
+   {
+    "libelle": "Consultation pour prorogation",
+    "valeur": "1 an au moins avant le terme ; régularisation : requête dans l'année, consultation sous 3 mois",
+    "source": "P1"
+   },
+   {
+    "libelle": "Enregistrement fiscal des statuts",
+    "valeur": "dans le mois",
+    "source": "P1"
+   },
+   {
+    "libelle": "Bénéficiaires effectifs déclarés",
+    "valeur": "plus de 25 % du capital ou des droits de vote",
+    "source": "P1"
+   },
+   {
+    "libelle": "Avis au BODACC",
+    "valeur": "8 jours après l'immatriculation",
+    "source": "P1"
+   },
+   {
+    "libelle": "Siège au domicile du représentant légal",
+    "valeur": "5 ans au plus (temporaire)",
+    "source": "P1"
+   },
+   {
+    "libelle": "Seuils CAC (décret 2024)",
+    "valeur": "2 des 3 : bilan 5 M€, CA 10 M€, 50 salariés ; contrôlées : 2,5 M€, 5 M€, 25",
+    "source": "P3"
+   },
+   {
+    "libelle": "Petites entreprises (rapport de gestion)",
+    "valeur": "2 des 3 non dépassés : bilan 7,5 M€, CA 15 M€, 50 salariés",
+    "source": "P3"
+   },
+   {
+    "libelle": "Rapport sur le gouvernement d'entreprise : diversité",
+    "valeur": "bilan 20 M€, CA 40 M€, 250 salariés",
+    "source": "P3"
+   },
+   {
+    "libelle": "DPEF cotées / non cotées",
+    "valeur": "> 500 salariés et 20 M€ bilan ou 40 M€ CA / > 500 salariés et 100 M€",
+    "source": "P3"
+   },
+   {
+    "libelle": "Plan de vigilance",
+    "valeur": "5 000 salariés (siège en France) ou 10 000 (France ou étranger), 2 exercices",
+    "source": "P3"
+   },
+   {
+    "libelle": "Mandat du CAC",
+    "valeur": "6 exercices",
+    "source": "P3"
+   },
+   {
+    "libelle": "Incompatibilité temporaire du CAC",
+    "valeur": "5 ans",
+    "source": "P3"
+   },
+   {
+    "libelle": "Incompatibilité CAC / usage du titre / secret",
+    "valeur": "6 mois + 7 500 € / 1 an + 15 000 € / 1 an + 15 000 €",
+    "source": "P3"
+   },
+   {
+    "libelle": "Entrave, non-révélation, informations mensongères",
+    "valeur": "5 ans + 75 000 €",
+    "source": "P3"
+   },
+   {
+    "libelle": "Récusation du CAC",
+    "valeur": "associés détenant 5 % du capital",
+    "source": "P3"
+   },
+   {
+    "libelle": "Entrave à l'AMF ; recours",
+    "valeur": "2 ans + 300 000 € ; 2 mois",
+    "source": "P3"
+   },
+   {
+    "libelle": "Réunion des parts en une main",
+    "valeur": "1 an pour régulariser ; délai judiciaire max. 6 mois",
+    "source": "P4"
+   },
+   {
+    "libelle": "Mise en sommeil",
+    "valeur": "constat du greffier après 2 ans",
+    "source": "P4"
+   },
+   {
+    "libelle": "Opposition des créanciers en cas de TUP",
+    "valeur": "30 jours",
+    "source": "P4"
+   },
+   {
+    "libelle": "Mandat du liquidateur",
+    "valeur": "3 ans",
+    "source": "P4"
+   },
+   {
+    "libelle": "AG de liquidation",
+    "valeur": "6 mois (12 sur autorisation) ; comptes 3 mois, AG 6 mois",
+    "source": "P4"
+   },
+   {
+    "libelle": "Action des créanciers contre les associés",
+    "valeur": "5 ans après publication de la dissolution",
+    "source": "P4"
+   },
+   {
+    "libelle": "Polimair",
+    "valeur": "1 001 parts sur 2 000 ; 751 sur 1 500 votes",
+    "source": "P2"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-03-c01",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Quand naît la personnalité morale ?",
+   "verso": "À l'immatriculation au RCS.",
+   "source": "P1",
+   "sous": "so-03a",
+   "tombe": [
+    "so-2023-d3-q3-5"
+   ]
+  },
+  {
+   "id": "so-03-c02",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Délai de l'avis BODACC ?",
+   "verso": "8 jours après l'immatriculation, à la diligence du greffier.",
+   "source": "P1",
+   "sous": "so-03a"
+  },
+  {
+   "id": "so-03-c03",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Quand les statuts doivent-ils être notariés ?",
+   "verso": "Apport d'un immeuble ou d'un droit au bail de plus de 12 ans.",
+   "source": "P1",
+   "sous": "so-03a"
+  },
+  {
+   "id": "so-03-c04",
+   "niveau": "noyau",
+   "type": "article",
+   "recto": "Qui répond des actes de la société en formation non repris ?",
+   "verso": "Les personnes qui ont agi, solidairement et indéfiniment (art. L. 210-6 C. com.).",
+   "source": "P1 IV",
+   "sous": "so-03a",
+   "tombe": [
+    "so-2023-d3-q3-3"
+   ]
+  },
+  {
+   "id": "so-03-c05",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Les 3 modalités de reprise des actes ?",
+   "verso": "État annexé aux statuts, mandat précis, décision des associés après l'immatriculation.",
+   "source": "P1 IV",
+   "sous": "so-03a",
+   "tombe": [
+    "so-2023-d3-q3-3"
+   ]
+  },
+  {
+   "id": "so-03-c06",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Un contrat signé au nom de la société « existante » non immatriculée peut-il être repris ?",
+   "verso": "Non : il est nul (Cass. com., 10 févr. 2021).",
+   "source": "application 8",
+   "sous": "so-03a"
+  },
+  {
+   "id": "so-03-c07",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Prorogation : quand consulter les associés ?",
+   "verso": "1 an au moins avant le terme ; à défaut, requête dans l'année qui suit l'expiration.",
+   "source": "P1",
+   "sous": "so-03a"
+  },
+  {
+   "id": "so-03-c08",
+   "niveau": "bonus",
+   "type": "condition",
+   "recto": "Société créée de fait : que prouver ?",
+   "verso": "Apports, partage des bénéfices et des pertes, affectio societatis, séparément.",
+   "source": "pratique",
+   "sous": "so-03a",
+   "tombe": [
+    "so-2023-d3-q3-4"
+   ]
+  },
+  {
+   "id": "so-03-c09",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Qui doit être une personne physique ?",
+   "verso": "Gérant de SARL, PCA, DG, DGD, président et membres du directoire.",
+   "source": "P2",
+   "sous": "so-03b"
+  },
+  {
+   "id": "so-03-c10",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "SARL : acte hors objet social, la société est-elle engagée ?",
+   "verso": "Oui, sauf tiers de mauvaise foi (la publication des statuts ne suffit pas).",
+   "source": "P2 I.D",
+   "sous": "so-03b"
+  },
+  {
+   "id": "so-03-c11",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Clause limitative de pouvoirs : effet envers les tiers ?",
+   "verso": "Inopposable ; elle permet seulement la révocation du dirigeant.",
+   "source": "P2 I.D",
+   "sous": "so-03b"
+  },
+  {
+   "id": "so-03-c12",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Faute séparable des fonctions ?",
+   "verso": "Intentionnelle, d'une particulière gravité, incompatible avec l'exercice normal des fonctions.",
+   "source": "P2 I.E",
+   "sous": "so-03b",
+   "tombe": [
+    "so-2020-d1-q1-3",
+    "so-2021-d5-q5-2"
+   ]
+  },
+  {
+   "id": "so-03-c13",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Conditions du cumul mandat social / contrat de travail ?",
+   "verso": "Emploi effectif, fonctions techniques distinctes, lien de subordination.",
+   "source": "application 9",
+   "sous": "so-03b",
+   "tombe": [
+    "so-2024-d2-q2-3"
+   ]
+  },
+  {
+   "id": "so-03-c14",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Majorité absolue / relative ?",
+   "verso": "Absolue : moitié des voix plus une ; relative : majorité des voix émises.",
+   "source": "P2 II.B",
+   "sous": "so-03b"
+  },
+  {
+   "id": "so-03-c15",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Titre démembré : que vote l'usufruitier au minimum ?",
+   "verso": "L'affectation des résultats.",
+   "source": "P2 II.B",
+   "sous": "so-03b"
+  },
+  {
+   "id": "so-03-c16",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Polimair : majorité absolue sur 2 000 parts ?",
+   "verso": "1 001 parts.",
+   "source": "P2",
+   "sous": "so-03b"
+  },
+  {
+   "id": "so-03-c17",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Seuils de désignation du CAC ?",
+   "verso": "2 des 3 : bilan 5 M€, CA HT 10 M€, 50 salariés (décret 2024).",
+   "source": "P3",
+   "sous": "so-03c",
+   "tombe": [
+    "so-2020-d1-q1-6",
+    "so-2025-d1-q1-2"
+   ]
+  },
+  {
+   "id": "so-03-c18",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Durée du mandat du CAC et qui le nomme ?",
+   "verso": "6 exercices, par l'AGO.",
+   "source": "P3",
+   "sous": "so-03c",
+   "tombe": [
+    "so-nc24-d1-q1-5"
+   ]
+  },
+  {
+   "id": "so-03-c19",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Quand un CAC suppléant est-il obligatoire ?",
+   "verso": "Si le titulaire est une personne physique ou une société unipersonnelle.",
+   "source": "P3",
+   "sous": "so-03c",
+   "tombe": [
+    "so-nc24-d1-q1-5"
+   ]
+  },
+  {
+   "id": "so-03-c20",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Les 3 issues de la certification ?",
+   "verso": "Sans réserve, avec réserves, refus.",
+   "source": "P3",
+   "sous": "so-03c"
+  },
+  {
+   "id": "so-03-c21",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Peine de non-révélation de faits délictueux ?",
+   "verso": "5 ans et 75 000 € (comme l'entrave au CAC).",
+   "source": "P3",
+   "sous": "so-03c"
+  },
+  {
+   "id": "so-03-c22",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Quel organe contrôle la gestion en permanence ?",
+   "verso": "Le conseil de surveillance.",
+   "source": "P3 I.A",
+   "sous": "so-03c"
+  },
+  {
+   "id": "so-03-c23",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Plan de vigilance : seuils ?",
+   "verso": "5 000 salariés (siège en France) ou 10 000 (France ou étranger), 2 exercices.",
+   "source": "P3",
+   "sous": "so-03c"
+  },
+  {
+   "id": "so-03-c24",
+   "niveau": "noyau",
+   "type": "article",
+   "recto": "Article de la dissolution pour justes motifs ?",
+   "verso": "Art. 1844-7, 5° C. civ.",
+   "source": "P4",
+   "sous": "so-03d",
+   "tombe": [
+    "so-2021-d4-q4-1",
+    "so-2026-d2-q2-3"
+   ]
+  },
+  {
+   "id": "so-03-c25",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Conditions des justes motifs pour mésentente ?",
+   "verso": "Mésentente qui paralyse la société, demandeur non responsable, appréciation souveraine du juge.",
+   "source": "P4",
+   "sous": "so-03d",
+   "tombe": [
+    "so-2021-d4-q4-1",
+    "so-2026-d2-q2-3"
+   ]
+  },
+  {
+   "id": "so-03-c26",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Réunion des parts en une main : délai ?",
+   "verso": "1 an pour régulariser ; puis jusqu'à 6 mois accordés par le tribunal.",
+   "source": "P4",
+   "sous": "so-03d"
+  },
+  {
+   "id": "so-03-c27",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Qui représente la société en liquidation ?",
+   "verso": "Le liquidateur, seul, pour 3 ans.",
+   "source": "P4",
+   "sous": "so-03d",
+   "tombe": [
+    "so-2021-d4-q4-2"
+   ]
+  },
+  {
+   "id": "so-03-c28",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Le liquidateur peut-il acheter un bien de la société ?",
+   "verso": "Non (ni ses employés ou proches).",
+   "source": "P4",
+   "sous": "so-03d"
+  },
+  {
+   "id": "so-03-c29",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Délai de l'action des créanciers contre les associés après liquidation ?",
+   "verso": "5 ans à compter de la publication de la dissolution.",
+   "source": "P4",
+   "sous": "so-03d"
+  },
+  {
+   "id": "so-03-c30",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Quand la disparition de la personnalité est-elle opposable ?",
+   "verso": "À sa publication au RCS (FC Control, 2011).",
+   "source": "P4",
+   "sous": "so-03d"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Responsabilité civile du dirigeant (faute, préjudice, causalité ; faute séparable envers les tiers)",
+   "question": "Conditions de réparation du préjudice subi par la SAS du fait de son ancien DG.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "so-2020-d1-q1-3",
+   "fois": 2
+  },
+  {
+   "regle": "Responsabilité civile du dirigeant (faute, préjudice, causalité ; faute séparable envers les tiers)",
+   "question": "La responsabilité civile du DG peut-elle être engagée par les actionnaires ?",
+   "annee": 2021,
+   "dossier": 5,
+   "numero": "5.2",
+   "ref": "so-2021-d5-q5-2",
+   "fois": 2
+  },
+  {
+   "regle": "Seuils de désignation du commissaire aux comptes",
+   "question": "La SAS doit-elle désigner un commissaire aux comptes ?",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.6",
+   "ref": "so-2020-d1-q1-6",
+   "fois": 2
+  },
+  {
+   "regle": "Seuils de désignation du commissaire aux comptes",
+   "question": "Le recours au CAC est-il obligatoire pour la SA ?",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "so-2025-d1-q1-2",
+   "fois": 2
+  },
+  {
+   "regle": "Dissolution pour justes motifs (mésentente paralysant la société)",
+   "question": "Les associés minoritaires peuvent-ils obtenir la dissolution judiciaire pour justes motifs ?",
+   "annee": 2021,
+   "dossier": 4,
+   "numero": "4.1",
+   "ref": "so-2021-d4-q4-1",
+   "fois": 2
+  },
+  {
+   "regle": "Dissolution pour justes motifs (mésentente paralysant la société)",
+   "question": "Issue prévisible pour la SNC si la révocation est impossible.",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.3",
+   "ref": "so-2026-d2-q2-3",
+   "fois": 2
+  },
+  {
+   "regle": "Reprise des actes accomplis pendant la période de formation (état annexé, mandat, décision après immatriculation)",
+   "question": "L'achat de serveurs avant immatriculation peut-il être mis à la charge de la société ?",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.3",
+   "ref": "so-2023-d3-q3-3",
+   "fois": 1
+  },
+  {
+   "regle": "Activité sans immatriculation : pas de personnalité morale, responsabilité des associés",
+   "question": "Conséquences d'un démarrage d'activité sans immatriculation.",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.4",
+   "ref": "so-2023-d3-q3-4",
+   "fois": 1
+  },
+  {
+   "regle": "Étapes de la constitution jusqu'à la personnalité morale",
+   "question": "Schématiser le processus menant à la personnalité morale.",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.5",
+   "ref": "so-2023-d3-q3-5",
+   "fois": 1
+  },
+  {
+   "regle": "Mentions de l'avis de constitution",
+   "question": "Rédiger l'avis de constitution d'une SARL (annonce légale).",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "so-2022-d1-q1-2",
+   "fois": 1
+  },
+  {
+   "regle": "Nomination et remplacement du commissaire aux comptes",
+   "question": "Remplacement du commissaire aux comptes.",
+   "annee": "2024 (Nouvelle-Calédonie)",
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "so-nc24-d1-q1-5",
+   "fois": 1
+  },
+  {
+   "regle": "Cumul mandat social et contrat de travail",
+   "question": "Cumul d'un mandat social et d'un contrat de travail dans une SAS.",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.3",
+   "ref": "so-2024-d2-q2-3",
+   "fois": 1
+  },
+  {
+   "regle": "Étapes de la liquidation et rôle du liquidateur",
+   "question": "Schématiser les étapes après la décision de dissolution d'une SARL ; qui représente la société.",
+   "annee": 2021,
+   "dossier": 4,
+   "numero": "4.2",
+   "ref": "so-2021-d4-q4-2",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "Statuts, JAL, immatriculation au RCS, BODACC en 8 jours : la personnalité naît à l'immatriculation.",
+   "sous": "so-03a"
+  },
+  {
+   "texte": "Société en formation : personnes qui agissent tenues solidairement et indéfiniment, sauf reprise (état annexé, mandat, décision).",
+   "sous": "so-03a"
+  },
+  {
+   "texte": "Pouvoirs : société de capitaux engagée même hors objet ; clauses limitatives inopposables.",
+   "sous": "so-03b"
+  },
+  {
+   "texte": "Responsabilité civile du dirigeant : faute, préjudice, lien ; faute séparable envers les tiers.",
+   "sous": "so-03b"
+  },
+  {
+   "texte": "Cumul mandat/contrat de travail : emploi effectif, fonctions distinctes, subordination.",
+   "sous": "so-03b"
+  },
+  {
+   "texte": "CAC : seuils 2/3, AGO, 6 exercices, certification, révélation des faits délictueux.",
+   "sous": "so-03c"
+  },
+  {
+   "texte": "Dissolution : terme, objet, réunion en une main (1 an), justes motifs (1844-7, 5°).",
+   "sous": "so-03d"
+  },
+  {
+   "texte": "Liquidation : liquidateur 3 ans, AG 6 mois, clôture, créanciers 5 ans.",
+   "sous": "so-03d"
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Constitution et attributs de la personnalité",
+   "parties": "P1 I à III",
+   "sous": "so-03a"
+  },
+  {
+   "titre": "Société en formation et sociétés sans personnalité",
+   "parties": "P1 IV-V",
+   "sous": "so-03a"
+  },
+  {
+   "titre": "Dirigeants : statut, pouvoirs, responsabilités",
+   "parties": "P2 I",
+   "sous": "so-03b"
+  },
+  {
+   "titre": "Associés : droits et assemblées",
+   "parties": "P2 II",
+   "sous": "so-03b"
+  },
+  {
+   "titre": "Contrôles internes, CAC et AMF",
+   "parties": "P3",
+   "sous": "so-03c"
+  },
+  {
+   "titre": "Dissolution et liquidation",
+   "parties": "P4",
+   "sous": "so-03d"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-03-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 3 · La société, personne juridique",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "La naissance de la SAS Vertilis",
+     "points": 10,
+     "contexte": "Nora et Bastien créent la SAS Vertilis, qui vendra des plantes d'intérieur à Meaux. Le 2 mars, Bastien signe, « pour le compte de la SAS Vertilis en formation », le bail d'une boutique ; ce bail est mentionné dans un état annexé aux statuts signés le 10 mars. Le 5 mars, Nora commande seule, au nom de la future société, une chambre de culture de 9 000 € ; cet achat n'apparaît dans aucun document. Les associés pensent pouvoir ouvrir la boutique dès le 15 mars, avant d'avoir reçu l'extrait Kbis. Les statuts nomment Nora présidente et prévoient qu'elle ne peut engager une dépense supérieure à 5 000 € sans l'accord de Bastien.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 2,
+       "texte": "Présenter les étapes à accomplir pour que Vertilis obtienne la personnalité morale."
+      },
+      {
+       "num": "1.2",
+       "points": 3,
+       "texte": "Déterminer qui supportera le loyer et le prix de la chambre de culture, et comment éviter que Nora reste tenue de cette dernière."
+      },
+      {
+       "num": "1.3",
+       "points": 2,
+       "texte": "Indiquer les risques d'une ouverture de la boutique avant l'immatriculation."
+      },
+      {
+       "num": "1.4",
+       "points": 3,
+       "texte": "Après l'immatriculation, Nora commande un véhicule de 12 000 € sans l'accord de Bastien. La société est-elle engagée ? Quelle conséquence pour Nora ?"
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Le contrôle et la fin de la SARL Brie-Métal",
+     "points": 10,
+     "contexte": "La SARL Brie-Métal, détenue à parts égales par Hugo et Inès, a clôturé son dernier exercice avec les données du document 1. Elle n'a jamais désigné de commissaire aux comptes. Depuis deux ans, Hugo et Inès ne se parlent plus : aucune assemblée n'a pu approuver les comptes et les fournisseurs menacent d'arrêter les livraisons. Inès souhaite mettre fin à la société.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 3,
+       "texte": "La SARL doit-elle désigner un commissaire aux comptes ? Par qui et pour combien de temps ?"
+      },
+      {
+       "num": "2.2",
+       "points": 4,
+       "texte": "Inès peut-elle obtenir la dissolution judiciaire de la société ?"
+      },
+      {
+       "num": "2.3",
+       "points": 3,
+       "texte": "Présenter les principales étapes de la liquidation qui suivra et indiquer qui représentera la société."
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Données du dernier exercice",
+       "lignes": [
+        [
+         "Total du bilan",
+         "3 200 000 €"
+        ],
+        [
+         "Chiffre d'affaires hors taxes",
+         "12 500 000 €"
+        ],
+        [
+         "Nombre moyen de salariés",
+         "62"
+        ]
+       ],
+       "colonnes": [
+        "Critère",
+        "Valeur"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : la personnalité morale naît à l'immatriculation au RCS. Il faut rédiger et signer les statuts, déposer les fonds, publier un avis de constitution dans un JAL du département du siège, déposer la demande d'immatriculation (statuts, attestation JAL, nominations, attestation de dépôt des fonds, déclaration des bénéficiaires détenant plus de 25 %) ; le greffier publie un avis au BODACC dans les 8 jours.",
+      "Conclusion : Vertilis aura la personnalité morale une fois immatriculée au RCS."
+     ],
+     "bareme": "1 pt étapes, 1 pt moment de la personnalité."
+    },
+    "1.2": {
+     "texte": [
+      "Problème : qui est tenu des actes passés pour une société en formation ?",
+      "Règle : les personnes qui ont agi au nom d'une société en formation sont tenues solidairement et indéfiniment, sauf si la société immatriculée reprend les engagements, qui sont alors réputés souscrits par elle dès l'origine (art. L. 210-6 C. com.). Reprise : acte passé au nom et pour le compte de la société en formation, puis état annexé aux statuts, mandat précis, ou décision des associés à la majorité après l'immatriculation.",
+      "Application : le bail, signé pour le compte de la société en formation et repris dans l'état annexé, sera repris automatiquement à l'immatriculation : la SAS paiera les loyers. La chambre de culture ne figure ni dans l'état ni dans un mandat.",
+      "Conclusion : Nora reste tenue de son prix, sauf si les associés décident, après l'immatriculation, de reprendre cet engagement."
+     ],
+     "bareme": "1 pt règle, 1 pt bail, 1 pt chambre de culture."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : avant l'immatriculation la société n'a pas la personnalité morale ; ceux qui agissent en son nom sont personnellement tenus, et des associés qui exploitent ensemble sans immatriculation forment une société créée de fait.",
+      "Application et conclusion : en ouvrant le 15 mars, Nora et Bastien s'engageraient personnellement envers les fournisseurs et clients ; il faut attendre l'immatriculation."
+     ],
+     "bareme": "1 pt règle, 1 pt conclusion."
+    },
+    "1.4": {
+     "texte": [
+      "Problème : une clause statutaire limitant les pouvoirs du président est-elle opposable aux tiers ?",
+      "Règle : dans les sociétés de capitaux, le dirigeant a les pouvoirs les plus étendus ; la société est engagée même hors objet social (sauf tiers de mauvaise foi) et les clauses limitatives de pouvoirs sont inopposables aux tiers. Leur violation peut justifier la révocation.",
+      "Application : le vendeur ignore la clause des 5 000 € ; l'achat de 12 000 € engage la SAS.",
+      "Conclusion : la société doit payer ; Nora, qui a violé les statuts, peut être révoquée et voir sa responsabilité engagée envers la société."
+     ],
+     "bareme": "1 pt règle, 1 pt engagement, 1 pt sanction."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : le CAC est obligatoire quand la société dépasse 2 des 3 seuils : bilan 5 M€, CA HT 10 M€, 50 salariés (décret du 28 février 2024). Il est nommé par l'assemblée ordinaire pour 6 exercices ; un suppléant n'est requis que si le titulaire est une personne physique ou une société unipersonnelle.",
+      "Application : bilan 3,2 M€ (< 5 M€, non dépassé), CA 12,5 M€ (> 10 M€) et 62 salariés (> 50) : 2 seuils sur 3 sont dépassés.",
+      "Conclusion : Brie-Métal doit nommer un CAC par décision ordinaire des associés pour 6 exercices."
+     ],
+     "bareme": "1 pt seuils, 1 pt application, 1 pt nomination."
+    },
+    "2.2": {
+     "texte": [
+      "Problème : une mésentente entre deux associés égalitaires permet-elle la dissolution judiciaire ?",
+      "Règle : le tribunal peut prononcer la dissolution anticipée pour justes motifs, notamment la mésentente entre associés qui paralyse le fonctionnement de la société (art. 1844-7, 5° C. civ.), à condition que le demandeur n'en soit pas à l'origine ; le juge apprécie souverainement et la mesure est un dernier recours.",
+      "Application : depuis deux ans aucune assemblée ne peut approuver les comptes, et l'activité est menacée : la paralysie est établie ; il faudra vérifier qu'Inès n'est pas seule responsable de la mésentente.",
+      "Conclusion : Inès peut demander la dissolution pour justes motifs."
+     ],
+     "bareme": "1 pt problème, 1 pt règle, 1 pt application, 1 pt conclusion."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : après la dissolution, publiée (JAL, greffe dans le mois, RCS, BODACC, « société en liquidation »), un liquidateur, nommé par les associés ou par la justice, représente seul la société pendant 3 ans. Il fait l'inventaire, recouvre les créances, réalise l'actif (sans pouvoir l'acheter lui-même), paie le passif, rembourse les apports et partage le boni ; il réunit l'assemblée dans les 6 mois. À la clôture, les comptes définitifs sont approuvés, la clôture publiée et la société radiée du RCS.",
+      "Conclusion : la société, représentée par le liquidateur, conserve sa personnalité jusqu'à la clôture ; les créanciers garderont 5 ans d'action contre les associés."
+     ],
+     "bareme": "1 pt liquidateur, 1 pt opérations, 1 pt clôture."
+    }
+   },
+   "chapitres": [
+    "so-03"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Seuils mis à jour : CAC obligatoire au-delà de 2 des 3 seuils (5 M€ de bilan, 10 M€ de CA HT, 50 salariés) ; dispense de rapport de gestion pour les petites entreprises (2 des 3 seuils non dépassés : 7,5 M€ de bilan, 15 M€ de CA, 50 salariés).",
+   "raison": "Le cours donnait 4 M€ / 8 M€ / 50 salariés. Seuils relevés par le décret n° 2024-152 du 28 février 2024 (exercices ouverts depuis le 1er janvier 2024), retenus aussi par le corrigé officiel 2025."
+  },
+  {
+   "texte": "Le cours parle du CFE et du « journal d'annonces légales ».",
+   "raison": "Depuis 2023 le guichet unique électronique a remplacé les CFE, et l'on parle de support habilité à recevoir des annonces légales."
+  },
+  {
+   "texte": "Application 8 : le corrigé cite une SCI Capimmo et une SARL Cime alors que l'arrêt étudié est Coop Atlantique (Cass. com., 10 févr. 2021).",
+   "raison": "Erreur probable de copier-coller dans le corrigé ; la fiche retient la solution de l'arrêt."
+  },
+  {
+   "texte": "Application 1 : l'arrêt est daté du 20 octobre 2010 dans le corrigé et du 20 janvier 2010 dans l'énoncé.",
+   "raison": "Date à vérifier."
+  },
+  {
+   "texte": "Domiciliation au domicile du représentant légal : le cours dit « temporairement, 5 ans » ; un corrigé parle d'une domiciliation sans limitation de durée.",
+   "raison": "La durée dépend de la forme et de la clause du bail ; la fiche suit la partie théorique."
+  },
+  {
+   "texte": "Expert-comptable : le ch. 3 dit que l'incompatibilité avec un mandat social n'existe plus depuis 2010, alors que le ch. 2 le range parmi les professions incompatibles avec la qualité de commerçant.",
+   "raison": "Les deux règles ne visent pas la même chose (mandat social / associé en nom) ; à faire confirmer."
+  },
+  {
+   "texte": "Application 6 : le corrigé écrit que les fondateurs sont tenus solidairement si la société est commerciale et sans solidarité si elle est civile.",
+   "raison": "L'art. L. 210-6 vise les sociétés commerciales ; la fiche reprend la nuance du corrigé sans la généraliser."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-03-fiche.pdf",
+  "tombe": "docs/so-03-tombe.pdf",
+  "sujet": "docs/so-03-sujet.pdf",
+  "corrige": "docs/so-03-corrige.pdf"
+ }
+}

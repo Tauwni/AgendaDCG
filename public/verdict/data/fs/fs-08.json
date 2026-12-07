@@ -1,0 +1,2120 @@
+{
+ "id": "fs-08",
+ "matiere": "fs",
+ "num": "28",
+ "titre": "Le contrôle fiscal",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 28 du cours (fichier du prof numéroté 29), avec le sujet 2020 corrigé (rescrit)",
+  "pages": null
+ },
+ "inventaire": {
+  "definitions": [
+   "délai de reprise",
+   "demande d'éclaircissements, de justifications",
+   "droit de communication",
+   "droit de visite et de saisie, droit d'enquête",
+   "flagrance fiscale",
+   "rescrit",
+   "droit de contrôle",
+   "contrôle sur pièces, contrôle sur demande",
+   "vérification de comptabilité (générale, simple)",
+   "FEC",
+   "corrections symétriques, intangibilité",
+   "acte anormal de gestion",
+   "rejet de comptabilité",
+   "cascade simple et complète",
+   "examen de comptabilité",
+   "ESFP",
+   "rectification contradictoire",
+   "taxation d'office",
+   "abus de droit, mini-abus de droit",
+   "droit à l'erreur",
+   "intérêt de retard, majorations, amendes",
+   "mesures de tempérament",
+   "recours contentieux, gracieux",
+   "fraude fiscale, délits",
+   "CIF"
+  ],
+  "regles": [
+   "délais de reprise par impôt",
+   "moyens d'information",
+   "garanties (doctrine, avis, charte, conclusions, nullité)",
+   "conditions et déroulement de la vérification",
+   "garanties de la vérification (3 mois, non-renouvellement)",
+   "examen de comptabilité",
+   "ESFP",
+   "étapes de la rectification",
+   "cas de taxation d'office",
+   "sanctions administratives",
+   "recouvrement forcé",
+   "contentieux",
+   "procédure pénale",
+   "peines"
+  ],
+  "articles": [
+   "art. L. 80 B LPF (rescrit, sujet 2020)",
+   "art. 278-0 bis, A-1°-b CGI (sujet 2020)"
+  ],
+  "chiffres": [
+   "3 ans + année en cours ; 3 / 6 ans ; 10 ans",
+   "2 mois ; 30 jours",
+   "6 ans ; 10 000 €",
+   "5 000 à 30 000 €",
+   "2 mois",
+   "50 000 €",
+   "5 000 € ; 10 %",
+   "3 mois",
+   "30 jours",
+   "15 jours ; 5 000 € ; 6 mois",
+   "1 an ; 2 ans",
+   "30 jours (×4)",
+   "40 / 80 %",
+   "0,10 % ; 0,20 % ; 2,40 %",
+   "0 / 40 / 80 %",
+   "10 (20) / 40 / 80 %",
+   "10 % ; 5 %",
+   "150 € ; 1 500 € ; 50 000 € ; 10 000 € ; 15 € ; 60 à 10 000 € ; 100 %",
+   "0,2 % ; 60 €",
+   "10 % ; 5 %",
+   "6 mois",
+   "6 ans ; 3 ans",
+   "5 ans / 500 000 € ; 750 000 € ; 7 ans / 1 M€ ; 3 M€ ; × 5 ; sursis 5 ans"
+  ],
+  "formules": [
+   "fin du délai de reprise",
+   "correction symétrique",
+   "cascade complète",
+   "intérêt de retard",
+   "coût d'un redressement"
+  ],
+  "exemples": [
+   "IR 2021 / ventes janvier 2021",
+   "commissions 30 000 / 45 000 / 50 000 €",
+   "TVA 19 600 €",
+   "M. C 2 400 €",
+   "sujet 2020 Lauster (titres de participation et rescrit)"
+  ],
+  "pieges": [
+   "exercice prescrit vérifiable s'il pèse sur un exercice non prescrit",
+   "intervention inopinée limitée aux constatations",
+   "bilan d'ouverture intangible",
+   "preuve inversée en taxation d'office",
+   "bonne foi présumée",
+   "10 % sans intérêt (IR, IFI) / 5 % + intérêt (IS, TVA)",
+   "remise gracieuse : impôts directs seulement"
+  ]
+ },
+ "sous_chapitres": [
+  {
+   "id": "fs-08a",
+   "num": "8a",
+   "titre": "Les procédures de contrôle",
+   "parties": [
+    "Ch. 28, I et II"
+   ]
+  },
+  {
+   "id": "fs-08b",
+   "num": "8b",
+   "titre": "Rectification, sanctions et recours",
+   "parties": [
+    "Ch. 28, III et IV"
+   ]
+  }
+ ],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "Ch. 28 · I. Principes : délai de reprise et moyens d'information",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "retenir",
+      "sous": "fs-08a",
+      "titre": "Principe du contrôle",
+      "texte": "Les obligations fiscales reposent sur des déclarations présumées exactes et sincères : l'administration les vérifie a posteriori et, en cas d'erreur, d'omission ou d'insuffisance, en tire les conséquences en respectant des garanties. La lutte contre la fraude s'appuie aussi sur l'échange automatique d'informations entre autorités fiscales. Répression administrative (pécuniaire) et, en cas de fraude, pénale.",
+      "source": "Ch. 28 (fichier prof : ch. 29), intro"
+     },
+     {
+      "id": "b2",
+      "type": "definition",
+      "sous": "fs-08a",
+      "titre": "Délai de reprise",
+      "texte": "Délai pendant lequel l'administration peut émettre les avis de recouvrement des impositions complémentaires (amendes et majorations comprises) ; au-delà, les exercices sont prescrits. Les opérations antérieures qui ont une incidence sur un exercice non prescrit (déficit reportable, provisions…) restent vérifiables.",
+      "source": "Ch. 28 (fichier prof : ch. 29), I.A",
+      "tombe": [
+       "fs-2026-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b3",
+      "type": "tableau",
+      "sous": "fs-08a",
+      "titre": "Délais de reprise",
+      "colonnes": [
+       "Impôt",
+       "Expiration du délai"
+      ],
+      "lignes": [
+       [
+        "IR, IS, taxes sur les salaires, retenues à la source, prélèvements sur revenus mobiliers",
+        "Fin de la 3e année suivant celle au titre de laquelle l'impôt est dû (3 ans + l'année en cours). Ex. : IR sur les revenus 2021 (déclarés en 2022) vérifiable jusqu'au 31/12/2024"
+       ],
+       [
+        "Taxes foncières et taxe d'habitation",
+        "Fin de l'année suivant celle de l'imposition"
+       ],
+       [
+        "CFE",
+        "Fin de la 3e année suivant celle où la taxe est devenue exigible"
+       ],
+       [
+        "TVA et taxes assimilées (dont taxe sur les voitures de sociétés)",
+        "Fin de la 3e année suivant celle de l'exigibilité. Ex. : ventes de janvier 2021 vérifiables jusqu'au 31/12/2024"
+       ],
+       [
+        "Droits d'enregistrement, IFI",
+        "3 ans si l'opération est déclarée ; 6 ans à compter du fait générateur en l'absence de déclaration ou si un bien a été omis"
+       ]
+      ],
+      "texte": "Prolongation jusqu'à la fin de la 10e année, quel que soit l'impôt : flagrance fiscale, activités occultes, structures dans un pays à régime fiscal privilégié, comptes étrangers non déclarés.",
+      "source": "Ch. 28 (fichier prof : ch. 29), I.A",
+      "tombe": [
+       "fs-2026-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b4",
+      "type": "etapes",
+      "sous": "fs-08a",
+      "titre": "Calculer la fin du délai de reprise (IR, IS, TVA)",
+      "etapes": [
+       "Repérer l'année au titre de laquelle l'impôt est dû (IR, IS) ou l'année d'exigibilité (TVA).",
+       "Ajouter 3 ans.",
+       "Le délai expire le 31 décembre de cette année."
+      ],
+      "source": "Ch. 28 (fichier prof : ch. 29), I.A",
+      "tombe": [
+       "fs-2026-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b5",
+      "type": "regle",
+      "sous": "fs-08a",
+      "titre": "Moyens d'information",
+      "texte": "L'administration complète les informations qui lui sont légalement fournies spontanément (déclarations des salaires et honoraires, des paiements de revenus mobiliers…) ou sur demande particulière (ex. : relevés des ventes autres qu'au détail). Dans les cas graves, procédures très encadrées d'accès aux locaux.",
+      "source": "Ch. 28 (fichier prof : ch. 29), I.B"
+     },
+     {
+      "id": "b6",
+      "type": "tableau",
+      "sous": "fs-08a",
+      "titre": "Demandes adressées au contribuable (contrôle de la déclaration d'ensemble des revenus)",
+      "colonnes": [
+       "Demande d'éclaircissements",
+       "Demande de justifications"
+      ],
+      "lignes": [
+       [
+        "Commentaires ou informations sur les mentions portées sur les déclarations",
+        "Production de documents sur des éléments limitativement prévus : situation ou charges de famille, charges déduites du revenu global ou ouvrant droit à réduction ou crédit d'impôt, avoirs ou revenus à l'étranger, détail des revenus fonciers ou des plus et moins-values…"
+       ]
+      ],
+      "texte": "Délai de réponse d'au moins 2 mois ; si la réponse est insuffisante, mise en demeure de compléter dans un nouveau délai de 30 jours. Le défaut ou l'insuffisance de réponse peut entraîner la taxation d'office.",
+      "source": "Ch. 28 (fichier prof : ch. 29), I.B.1",
+      "tombe": [
+       "fs-2024-d3-q3.4"
+      ]
+     },
+     {
+      "id": "b7",
+      "type": "regle",
+      "sous": "fs-08a",
+      "titre": "Droit de communication",
+      "texte": "Les agents se font communiquer librement, sans formalisme mais sous conditions précises, des renseignements auprès de tiers (liste exhaustive) : commerçants, artisans, professions non commerciales non soumises au secret professionnel, professions agricoles ; tribunaux (autorité judiciaire, ministère public) ; organismes de sécurité sociale, administrations ; banques et émetteurs de valeurs mobilières, sociétés civiles, institutions non commerçantes qui paient des salaires ou gèrent des fonds pour leurs adhérents (coopératives, associations), établissements de jeu ; assureurs, professionnels de l'immobilier gérant des locaux commerciaux, opérateurs de communications électroniques, fournisseurs d'accès internet, éditeurs de logiciels de comptabilité ou de caisse, personnes soumises à la vigilance anti-blanchiment. Documents de moins de 6 ans (livres, factures, correspondances), sur place, par correspondance ou par voie électronique, avec prise de copie.",
+      "source": "Ch. 28 (fichier prof : ch. 29), I.B.2"
+     },
+     {
+      "id": "b8",
+      "type": "piege",
+      "sous": "fs-08a",
+      "texte": "Refus de communiquer dans le cadre du droit de communication : amende de 10 000 €.",
+      "source": "Ch. 28 (fichier prof : ch. 29), I.B.2"
+     },
+     {
+      "id": "b9",
+      "type": "regle",
+      "sous": "fs-08a",
+      "titre": "Droit de visite et de saisie",
+      "texte": "Sous le contrôle de l'autorité judiciaire, pour rechercher la preuve d'agissements frauduleux présumés en matière d'impôts directs et de TVA : visites en tous lieux, même privés (horaires réglementés), sans l'accord du contribuable, par des agents habilités, en présence d'un officier de police judiciaire et de l'occupant (ou de son représentant, ou de deux témoins) ; saisie de tout document probant.",
+      "source": "Ch. 28 (fichier prof : ch. 29), I.B.3"
+     },
+     {
+      "id": "b10",
+      "type": "regle",
+      "sous": "fs-08a",
+      "titre": "Droit d'enquête en matière de TVA",
+      "texte": "Procédure administrative inopinée chez un assujetti pour constater des manquements en matière de facturation : pas d'accès au domicile privé, horaires réglementés ; présentation et copie des factures, livres, registres et documents professionnels ; constatations matérielles et inventaire des actifs.",
+      "source": "Ch. 28 (fichier prof : ch. 29), I.B.3"
+     },
+     {
+      "id": "b11",
+      "type": "regle",
+      "sous": "fs-08a",
+      "titre": "Flagrance fiscale",
+      "texte": "Faits limitativement énumérés (activités occultes, irrégularités de facturation, travail dissimulé, activités illicites), sur une période en cours ou achevée non encore déclarée, quand le recouvrement semble menacé : saisies conservatoires sous le contrôle d'un juge, sûretés judiciaires sans accord préalable du juge, amende de 5 000 € à 30 000 €.",
+      "source": "Ch. 28 (fichier prof : ch. 29), I.B.4"
+     }
+    ],
+    "source": "Ch. 28 (fichier prof : ch. 29), I"
+   },
+   {
+    "titre": "Ch. 28 · II. Droits et garanties du contribuable",
+    "blocs": [
+     {
+      "id": "b12",
+      "type": "retenir",
+      "sous": "fs-08a",
+      "titre": "Sanction du non-respect des garanties",
+      "texte": "La violation des garanties prévues par la loi entraîne la nullité de la procédure.",
+      "source": "Ch. 28 (fichier prof : ch. 29), I.C"
+     },
+     {
+      "id": "b13",
+      "type": "definition",
+      "sous": "fs-08a",
+      "titre": "Rescrit fiscal",
+      "texte": "Réponse de l'administration à une demande d'interprétation des textes ou d'appréciation d'une situation particulière. Un « rescrit contrôle » peut être demandé au cours d'un examen ou d'une vérification de comptabilité. La position prise est opposable à l'administration sous conditions ; selon les textes, son silence dans certains délais vaut accord tacite.",
+      "source": "Ch. 28 (fichier prof : ch. 29), I.C.1",
+      "tombe": [
+       "fs-2020-d2-q2.5"
+      ]
+     },
+     {
+      "id": "b14",
+      "type": "exemple",
+      "sous": "fs-08a",
+      "titre": "Sujet 2020 reproduit par le prof",
+      "texte": "SA Lauster (sujet 2020) : avant de vendre des ballottins de chocolats (blanc, lait, praliné, noir), qui peuvent relever du taux normal ou du taux réduit (art. 278-0 bis, A-1°-b CGI), la société demande un rescrit. Intérêt : la réponse engage l'administration, qui ne pourra pas rehausser l'imposition si la société applique le taux indiqué (sécurisation). Situation de fait : activité de boulangerie-pâtisserie-chocolaterie, production de tablettes de chocolat noir, projet de ballottins assortis. Question posée : « Quel est le taux de TVA à appliquer à la vente des ballottins de chocolat ? »",
+      "source": "Ch. 28 (fichier prof : ch. 29), sujet 2020",
+      "tombe": [
+       "fs-2020-d2-q2.5"
+      ]
+     },
+     {
+      "id": "b15",
+      "type": "regle",
+      "sous": "fs-08a",
+      "titre": "Garanties liées aux changements de doctrine",
+      "texte": "Aucun rehaussement contraire à la doctrine administrative en vigueur lors de la mise en recouvrement ou du paiement ; tout intéressé peut se prévaloir des instructions, circulaires et directives publiées non contraires aux lois ; l'administration ne peut revenir sur ses prises de position sur la situation de fait d'un contribuable.",
+      "source": "Ch. 28 (fichier prof : ch. 29), I.C.2"
+     },
+     {
+      "id": "b16",
+      "type": "regle",
+      "sous": "fs-08a",
+      "titre": "Garanties liées au déroulement et aux conclusions",
+      "texte": "Avant le début des opérations (« en temps utile »), avis de vérification précisant les années, les impôts contrôlés et la faculté de se faire assister d'un conseil, et indiquant que la Charte du contribuable vérifié est en ligne ou remise sur demande. À la fin, l'administration communique toujours ses conclusions et le montant des rectifications (droits et pénalités) ; le contribuable peut se faire communiquer le rapport ; rectifications en principe contradictoires.",
+      "source": "Ch. 28 (fichier prof : ch. 29), I.C.3-4"
+     }
+    ],
+    "source": "Ch. 28 (fichier prof : ch. 29), I.C"
+   },
+   {
+    "titre": "Ch. 28 · III. Formes de contrôle",
+    "blocs": [
+     {
+      "id": "b17",
+      "type": "definition",
+      "sous": "fs-08a",
+      "titre": "Droit de contrôle",
+      "texte": "Droit général d'investigation de l'administration, corollaire de l'impôt déclaratif.",
+      "source": "Ch. 28 (fichier prof : ch. 29), II"
+     },
+     {
+      "id": "b18",
+      "type": "definition",
+      "sous": "fs-08a",
+      "titre": "Contrôle sur pièces",
+      "texte": "Examen critique des déclarations, quasi systématique, par l'agent, depuis le bureau, à l'aide des renseignements et documents du dossier ; il porte sur toutes les déclarations, personnelles ou professionnelles. Issue : classement sans suite le plus souvent, ou vérification / examen de comptabilité (professionnels), ou ESFP (particuliers).",
+      "source": "Ch. 28 (fichier prof : ch. 29), II.A",
+      "tombe": [
+       "fs-2024-d3-q3.4"
+      ]
+     },
+     {
+      "id": "b19",
+      "type": "regle",
+      "sous": "fs-08a",
+      "titre": "Focus : contrôle sur demande du contribuable",
+      "texte": "Les petites entreprises demandent par écrit le contrôle de quelques points précis (application ou interprétation de règles fiscales) pour la période en cours. Silence de 2 mois = rejet (pas de motivation). Si accord : contrôle allégé dans les locaux (ou réponse écrite), puis prise de position écrite sur chaque point : si elle confirme, aucune rectification ultérieure sur ces points ; sinon, l'entreprise en tient compte, régularise ce qui est déjà déclaré avec un intérêt de retard réduit, faute de quoi procédure de rectification de droit commun. Ce n'est pas un vrai contrôle : pas de garanties correspondantes.",
+      "source": "Ch. 28 (fichier prof : ch. 29), II.A"
+     },
+     {
+      "id": "b20",
+      "type": "definition",
+      "sous": "fs-08a",
+      "titre": "Vérification de comptabilité",
+      "texte": "Examen approfondi sur place de la comptabilité (individuelle ou société) et confrontation avec des données matérielles ou de fait, pour s'assurer de l'exactitude des déclarations.",
+      "source": "Ch. 28 (fichier prof : ch. 29), II.B"
+     },
+     {
+      "id": "b21",
+      "type": "regle",
+      "sous": "fs-08a",
+      "titre": "Conditions de la vérification",
+      "texte": "Possible quand la base est déterminée par des documents comptables : BIC et BNC (même micro), BA réels, IS, taxes sur le chiffre d'affaires ; vise l'exploitant. Programmes annuels selon les anomalies des contrôles sur pièces, des situations particulières (cessation, infractions douanières) ou des variations d'activité ou de résultat. Générale (tous les impôts déclarés) ou simple. Inspecteurs différents selon la taille.",
+      "source": "Ch. 28 (fichier prof : ch. 29), II.B.1"
+     },
+     {
+      "id": "b22",
+      "type": "regle",
+      "sous": "fs-08a",
+      "titre": "Déroulement",
+      "texte": "Avis de vérification : date et heure de la première intervention, droit à un conseil, impôts et période, coordonnées du supérieur hiérarchique (voies de recours) ; aucun délai légal précis d'envoi. Intervention inopinée possible seulement pour des constatations matérielles (inventaire des moyens de production, des stocks, des valeurs en caisse, relevé des prix, existence et état des documents comptables) et la copie de fichiers : la Charte est alors remise en main propre. Lieu : siège, ou locaux où se trouvent les documents (cabinet comptable) si les deux parties sont d'accord. Copie des documents sans opposition possible (amende jusqu'à 50 000 €) ; comptes consolidés et, pour les plus grandes, comptabilité analytique.",
+      "source": "Ch. 28 (fichier prof : ch. 29), II.B.2"
+     },
+     {
+      "id": "b23",
+      "type": "regle",
+      "sous": "fs-08a",
+      "titre": "Focus : comptabilités informatisées (FEC)",
+      "texte": "Comptabilité informatisée (BIC, BNC, BA, IS) : remise d'une copie des fichiers des écritures comptables (FEC) dématérialisée dès le début du contrôle. Défaut : amende de 5 000 € ou majoration de 10 % de la rectification. Traitements informatiques : sur le matériel du contribuable ou par les vérificateurs (son matériel ou celui de l'administration), avec des délais précis ; fichiers saisissables même lors d'un contrôle inopiné.",
+      "source": "Ch. 28 (fichier prof : ch. 29), II.B.2"
+     },
+     {
+      "id": "b24",
+      "type": "regle",
+      "sous": "fs-08a",
+      "titre": "Corrections symétriques et intangibilité du bilan d'ouverture",
+      "texte": "Un rehaussement pour sous-estimation de l'actif net de clôture oblige l'administration à corriger symétriquement le bilan d'ouverture si la même erreur s'y trouve (favorable au contribuable). Limite : le bilan d'ouverture du plus ancien exercice non prescrit est intangible ; l'administration ne rectifie alors que le bilan de clôture de cet exercice.",
+      "source": "Ch. 28 (fichier prof : ch. 29), II.B.2"
+     },
+     {
+      "id": "b25",
+      "type": "tableau",
+      "sous": "fs-08a",
+      "titre": "Exemple du cours : commissions déduites un an trop tôt (passif majoré de 30 000 € en N-1, 45 000 € en N, 50 000 € en N+1 ; vérification des exercices N et N+1)",
+      "colonnes": [
+       "",
+       "N-1",
+       "N",
+       "N+1"
+      ],
+      "lignes": [
+       [
+        "Correction symétrique seule : réintégration à la clôture",
+        "30 000",
+        "45 000",
+        "50 000"
+       ],
+       [
+        "Correction symétrique",
+        "—",
+        "− 30 000",
+        "− 45 000"
+       ],
+       [
+        "Majoration",
+        "0 (prescrit)",
+        "15 000",
+        "5 000"
+       ],
+       [
+        "Avec intangibilité : réintégration",
+        "—",
+        "45 000",
+        "50 000"
+       ],
+       [
+        "Correction symétrique",
+        "—",
+        "aucune (bilan d'ouverture intangible)",
+        "− 45 000"
+       ],
+       [
+        "Majoration retenue",
+        "—",
+        "45 000",
+        "5 000"
+       ]
+      ],
+      "source": "Ch. 28 (fichier prof : ch. 29), II.B.2"
+     },
+     {
+      "id": "b26",
+      "type": "etapes",
+      "sous": "fs-08a",
+      "titre": "Méthode : correction symétrique avec intangibilité",
+      "etapes": [
+       "Pour chaque exercice vérifié, réintégrer l'erreur constatée au bilan de clôture.",
+       "Déduire la même erreur du bilan d'ouverture (clôture précédente), sauf pour le premier exercice non prescrit, dont le bilan d'ouverture est intangible.",
+       "Majoration = réintégration de clôture − correction d'ouverture."
+      ],
+      "source": "Ch. 28 (fichier prof : ch. 29), II.B.2"
+     },
+     {
+      "id": "b27",
+      "type": "definition",
+      "sous": "fs-08a",
+      "titre": "Acte anormal de gestion",
+      "texte": "Opération qui fait supporter à l'entreprise une dépense ou une perte, ou la prive d'une recette, sans être justifiée par l'intérêt de l'exploitation. Il se distingue de l'erreur de gestion par la mauvaise foi du dirigeant. Le vérificateur ne juge pas l'opportunité des décisions de gestion mais peut rectifier sur ce fondement, à charge pour lui d'en apporter la preuve.",
+      "source": "Ch. 28 (fichier prof : ch. 29), II.B.2"
+     },
+     {
+      "id": "b28",
+      "type": "regle",
+      "sous": "fs-08a",
+      "titre": "Rejet de la comptabilité",
+      "texte": "Rejet si la comptabilité est irrégulière (erreurs, omissions ou inexactitudes graves et répétées, absence de pièces, non-présentation de livres obligatoires) ou, même régulière, non sincère : le vérificateur substitue de nouvelles bases d'imposition.",
+      "source": "Ch. 28 (fichier prof : ch. 29), II.B.2"
+     },
+     {
+      "id": "b29",
+      "type": "regle",
+      "sous": "fs-08a",
+      "titre": "Garanties propres à la vérification",
+      "texte": "Durée non limitée, sauf petites entreprises : 3 mois au plus (inopposable notamment en cas d'activité occulte ; suspendu jusqu'à la remise du FEC). Pas de nouvelle vérification pour la même période et le même impôt (sinon irrégulière), sauf exceptions (agissements frauduleux, enquête pour fraude fiscale).",
+      "source": "Ch. 28 (fichier prof : ch. 29), II.B.3"
+     },
+     {
+      "id": "b30",
+      "type": "regle",
+      "sous": "fs-08a",
+      "titre": "Déduction en cascade",
+      "texte": "Simple : quand plusieurs impôts sont vérifiés (ex. TVA et IS), le rappel de TVA est déduit du résultat de l'exercice auquel la taxe se rattache (de droit, l'entreprise peut y renoncer). Complète : quand des charges sont réintégrées comme bénéfices réputés distribués, si les bénéficiaires reversent à la société l'IS correspondant, ils ne sont imposés que sur la distribution nette ; demande dans les 30 jours suivant la réponse aux observations du contribuable.",
+      "source": "Ch. 28 (fichier prof : ch. 29), II.B.3"
+     },
+     {
+      "id": "b31",
+      "type": "exemple",
+      "sous": "fs-08a",
+      "titre": "Exemples du cours",
+      "texte": "Cascade simple : contrôle en N, rappel de TVA de 19 600 € sur une opération de N-3 : le résultat N-3 est diminué de 19 600 € (sans cascade, la charge irait en N). Cascade complète : M. C, gérant, utilise gratuitement un véhicule de la SARL ; avantage réintégré 2 400 € ; IS 15 %, IR 41 %. Sans cascade : IS 360 € + IR 984 € = 1 344 €. Avec cascade : M. C reverse 360 € ; IR sur 2 040 € = 836,40 € ; total 1 196,40 €.",
+      "source": "Ch. 28 (fichier prof : ch. 29), II.B.3"
+     },
+     {
+      "id": "b32",
+      "type": "formule",
+      "sous": "fs-08a",
+      "titre": "Cascade complète",
+      "formule": "Total = B × t(IS) + B × (1 − t(IS)) × t(IR)",
+      "termes": [
+       [
+        "B",
+        "Bénéfice réputé distribué"
+       ],
+       [
+        "t(IS), t(IR)",
+        "Taux d'IS et taux marginal d'IR"
+       ]
+      ],
+      "exemple": "2 400 × 15 % + 2 040 × 41 % = 360 + 836,40 = 1 196,40 €",
+      "source": "Ch. 28 (fichier prof : ch. 29), II.B.3"
+     },
+     {
+      "id": "b33",
+      "type": "definition",
+      "sous": "fs-08a",
+      "titre": "Examen de comptabilité",
+      "texte": "Procédure intermédiaire entre le contrôle sur pièces et la vérification : contrôle de la comptabilité à distance, depuis le bureau (même si le contribuable demande une visite), après transfert des FEC.",
+      "source": "Ch. 28 (fichier prof : ch. 29), II.C",
+      "tombe": [
+       "fs-2023-d2-q2.3"
+      ]
+     },
+     {
+      "id": "b34",
+      "type": "regle",
+      "sous": "fs-08a",
+      "titre": "Déroulement et garanties de l'examen",
+      "texte": "Avis d'examen de comptabilité : période, droit à un conseil, Charte en ligne. Le contribuable envoie une copie conforme des FEC sous 15 jours (à défaut : amende de 5 000 € par exercice et fin de la procédure, avec possibilité d'une vérification sur place pour la même période). Résultats et fin de la procédure notifiés dans les 6 mois au plus tard, même sans rectification. Régularisation possible des erreurs de bonne foi. Procédure achevée : plus de vérification sur place pour la même période. Dialogue écrit ou oral préservé ; recours au supérieur hiérarchique.",
+      "source": "Ch. 28 (fichier prof : ch. 29), II.C",
+      "tombe": [
+       "fs-2023-d2-q2.3"
+      ]
+     },
+     {
+      "id": "b35",
+      "type": "definition",
+      "sous": "fs-08a",
+      "titre": "ESFP (examen contradictoire de la situation fiscale personnelle)",
+      "texte": "Vérification de la sincérité et de l'exactitude de la déclaration d'ensemble des revenus d'un particulier : cohérence des revenus avec le patrimoine, les disponibilités et le train de vie ; vise ceux dont le revenu déclaré semble différent du revenu réel ; complète parfois la vérification de l'entreprise du dirigeant.",
+      "source": "Ch. 28 (fichier prof : ch. 29), II.D"
+     },
+     {
+      "id": "b36",
+      "type": "regle",
+      "sous": "fs-08a",
+      "titre": "Garanties de l'ESFP",
+      "texte": "En principe dans les locaux de l'administration (chez le conseil, au domicile ou dans l'entreprise sur demande). Durée : 1 an à compter de la réception de l'avis, prorogeable à 2 ans (activités occultes, renseignements demandés à l'étranger). Secret professionnel du vérificateur sur la vie privée.",
+      "source": "Ch. 28 (fichier prof : ch. 29), II.D"
+     },
+     {
+      "id": "b37",
+      "type": "tableau",
+      "sous": "fs-08a",
+      "titre": "Comparer les contrôles",
+      "colonnes": [
+       "Contrôle",
+       "Où",
+       "Qui",
+       "Points clés"
+      ],
+      "lignes": [
+       [
+        "Contrôle sur pièces",
+        "Bureau de l'agent",
+        "Tous les contribuables",
+        "Quasi systématique ; demandes d'éclaircissements ou de justifications (2 mois + 30 jours)"
+       ],
+       [
+        "Examen de comptabilité",
+        "À distance",
+        "Entreprises",
+        "FEC sous 15 jours ; résultat sous 6 mois ; amende 5 000 € par exercice"
+       ],
+       [
+        "Vérification de comptabilité",
+        "Sur place (siège)",
+        "Entreprises",
+        "Avis en temps utile ; FEC dès le début ; 3 mois pour les petites entreprises ; pas de renouvellement"
+       ],
+       [
+        "ESFP",
+        "Locaux de l'administration",
+        "Particuliers",
+        "1 an (2 ans) ; cohérence revenus / patrimoine / train de vie"
+       ]
+      ],
+      "source": "Ch. 28 (fichier prof : ch. 29), II"
+     }
+    ],
+    "source": "Ch. 28 (fichier prof : ch. 29), II"
+   },
+   {
+    "titre": "Ch. 28 · IV. Procédures de rectification",
+    "blocs": [
+     {
+      "id": "b38",
+      "type": "regle",
+      "sous": "fs-08b",
+      "titre": "Procédure de rectification contradictoire",
+      "texte": "Modalité normale de rectification (pas en cas de taxation d'office ni pour certains impôts : contributions indirectes, certains impôts locaux). Étapes : (1) par lettre recommandée, avis d'absence de rectification ou proposition de rectification détaillée et motivée (anomalies, actes anormaux de gestion, impositions et pénalités) ; (2) 30 jours (prolongeables une fois) pour accepter ou ne pas répondre (mise en recouvrement) ou refuser tout ou partie avec arguments ; l'administration accepte ou rejette en motivant ; en cas d'accord, mise en recouvrement dans les 30 jours ; (3) en cas de désaccord, saisine par l'une des parties, dans les 30 jours, de la commission des impôts directs ou de la commission départementale de conciliation ; recouvrement différé ; avis notifié avec la base retenue (non interruptif de prescription) ; puis recouvrement et recours contentieux possible.",
+      "source": "Ch. 28 (fichier prof : ch. 29), III.A"
+     },
+     {
+      "id": "b39",
+      "type": "etapes",
+      "sous": "fs-08b",
+      "titre": "Les étapes de la rectification contradictoire",
+      "etapes": [
+       "Proposition de rectification motivée (lettre recommandée).",
+       "Réponse du contribuable sous 30 jours (prolongeable une fois).",
+       "Réponse motivée de l'administration ; si accord, recouvrement sous 30 jours.",
+       "Désaccord : commission saisie sous 30 jours, recouvrement différé.",
+       "Avis de la commission, mise en recouvrement, recours contentieux éventuel."
+      ],
+      "source": "Ch. 28 (fichier prof : ch. 29), III.A"
+     },
+     {
+      "id": "b40",
+      "type": "regle",
+      "sous": "fs-08b",
+      "titre": "Imposition (taxation) d'office",
+      "texte": "Non contradictoire, notamment en cas de : défaut ou retard de déclaration (revenus, CA, bénéfices, taxes sur les salaires, droits d'enregistrement) non régularisé dans les 30 jours d'une mise en demeure ; défaut de réponse aux demandes d'éclaircissements ou de justifications ; opposition au contrôle (dont obstacle à l'accès, la lecture ou la saisie des fichiers). L'administration évalue elle-même les bases, sans échange ni commission ; le contribuable peut connaître la méthode et les conséquences financières et former un recours, mais la preuve du caractère erroné ou excessif lui incombe.",
+      "source": "Ch. 28 (fichier prof : ch. 29), III.B"
+     },
+     {
+      "id": "b41",
+      "type": "piege",
+      "sous": "fs-08b",
+      "texte": "En taxation d'office, la charge de la preuve est inversée : c'est au contribuable de prouver que la méthode est erronée ou les résultats excessifs.",
+      "source": "Ch. 28 (fichier prof : ch. 29), III.B"
+     },
+     {
+      "id": "b42",
+      "type": "tableau",
+      "sous": "fs-08b",
+      "titre": "Abus de droit et mini-abus de droit",
+      "colonnes": [
+       "",
+       "Abus de droit",
+       "Mini-abus de droit (actes réalisés à compter de 2020)"
+      ],
+      "lignes": [
+       [
+        "Actes visés",
+        "Actes fictifs (abus par dissimulation) ou accomplis dans le seul but d'atténuer l'impôt, en appliquant des textes contre leurs objectifs (fraude à la loi)",
+        "Application littérale de la loi contraire à l'intention du législateur, dans un but principalement fiscal"
+       ],
+       [
+        "Garanties",
+        "Avis possible du comité de l'abus de droit fiscal",
+        "Mêmes garanties"
+       ],
+       [
+        "Sanctions",
+        "Majoration automatique de 40 % ou 80 %",
+        "Taxation sans majoration automatique"
+       ]
+      ],
+      "source": "Ch. 28 (fichier prof : ch. 29), III.B"
+     },
+     {
+      "id": "b43",
+      "type": "regle",
+      "sous": "fs-08b",
+      "titre": "Droit à l'erreur (régularisation en cours de contrôle)",
+      "texte": "En cours de contrôle (contrôle sur pièces, vérification ou examen de comptabilité, ESFP), une entreprise de bonne foi peut régulariser : intérêt de retard réduit de moitié (0,10 % par mois) si l'erreur est de bonne foi, la déclaration d'origine déposée dans les délais, la demande faite dans les 30 jours de la proposition de rectification et les droits et intérêts payés. Le vérificateur rejette par décision motivée ou liquide les droits sur une déclaration complémentaire signée par le contribuable.",
+      "source": "Ch. 28 (fichier prof : ch. 29), III.C"
+     }
+    ],
+    "source": "Ch. 28 (fichier prof : ch. 29), III"
+   },
+   {
+    "titre": "Ch. 28 · V. Sanctions administratives",
+    "blocs": [
+     {
+      "id": "b44",
+      "type": "retenir",
+      "sous": "fs-08b",
+      "titre": "Nature des sanctions",
+      "texte": "Sanctions administratives (pécuniaires, par l'administration) et pénales (peines correctionnelles, par les tribunaux), cumulables. L'intérêt de retard compense le retard de paiement ; les majorations et amendes sanctionnent l'infraction. Recouvrement sur avis ; après mise en demeure : commandement (sommation de payer), saisie, contrainte par corps. Garanties du Trésor : privilège, hypothèque, responsabilité solidaire des dirigeants.",
+      "source": "Ch. 28 (fichier prof : ch. 29), IV.A"
+     },
+     {
+      "id": "b45",
+      "type": "regle",
+      "sous": "fs-08b",
+      "titre": "Intérêt de retard",
+      "texte": "Unique pour tous les impôts, dû presque toujours (sauf certains cas de majoration pour paiement tardif) : 0,20 % par mois, soit 2,40 % par an ; 0,10 % par mois en cas de droit à l'erreur.",
+      "source": "Ch. 28 (fichier prof : ch. 29), IV.A",
+      "tombe": [
+       "fs-2021-d1-q1.3",
+       "fs-2026-d1-q1.3",
+       "fs-sz27-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b46",
+      "type": "formule",
+      "sous": "fs-08b",
+      "titre": "Intérêt de retard",
+      "formule": "Intérêt = droits rappelés × 0,20 % × nombre de mois de retard",
+      "termes": [
+       [
+        "0,20 %",
+        "Par mois (2,40 % par an)"
+       ],
+       [
+        "0,10 %",
+        "Droit à l'erreur"
+       ]
+      ],
+      "exemple": "10 000 € × 0,20 % × 24 mois = 10 000 × 4,8 % = 480 €",
+      "source": "Ch. 28 (fichier prof : ch. 29), IV.A",
+      "tombe": [
+       "fs-2021-d1-q1.3",
+       "fs-2026-d1-q1.3",
+       "fs-sz27-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b47",
+      "type": "tableau",
+      "sous": "fs-08b",
+      "titre": "Insuffisance de déclaration (bonne foi présumée, la mauvaise foi est à prouver par l'administration)",
+      "colonnes": [
+       "Situation",
+       "Majoration"
+      ],
+      "lignes": [
+       [
+        "Pas de manquement délibéré (bonne foi)",
+        "0 %"
+       ],
+       [
+        "Manquement délibéré (mauvaise foi)",
+        "40 %"
+       ],
+       [
+        "Manœuvres frauduleuses (activité occulte, avoirs étrangers non déclarés, opérations fictives, manipulations…) ou abus de droit",
+        "80 %"
+       ]
+      ],
+      "source": "Ch. 28 (fichier prof : ch. 29), IV.A.1",
+      "tombe": [
+       "fs-2026-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b48",
+      "type": "tableau",
+      "sous": "fs-08b",
+      "titre": "Retard ou absence de déclaration",
+      "colonnes": [
+       "Situation",
+       "Majoration"
+      ],
+      "lignes": [
+       [
+        "Dépôt dans les 30 jours de la première mise en demeure",
+        "10 % (20 % en matière d'IS)"
+       ],
+       [
+        "Non-dépôt dans les 30 jours suivant la mise en demeure",
+        "40 %"
+       ],
+       [
+        "Découverte d'une activité occulte",
+        "80 %"
+       ]
+      ],
+      "source": "Ch. 28 (fichier prof : ch. 29), IV.A.1",
+      "tombe": [
+       "fs-2021-d1-q1.3",
+       "fs-2026-d1-q1.3",
+       "fs-sz27-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b49",
+      "type": "tableau",
+      "sous": "fs-08b",
+      "titre": "Retard ou défaut de paiement",
+      "colonnes": [
+       "Impôt",
+       "Majoration"
+      ],
+      "lignes": [
+       [
+        "IR et contributions sociales recouvrées de même, prélèvements sur les revenus du patrimoine, IFI",
+        "10 % des sommes non réglées ; pas d'intérêt de retard"
+       ],
+       [
+        "Autres impôts (IS, CVAE, TVA, droits d'enregistrement, taxes sur les salaires…)",
+        "5 %, qui s'ajoute à l'intérêt de retard"
+       ]
+      ],
+      "source": "Ch. 28 (fichier prof : ch. 29), IV.A.1",
+      "tombe": [
+       "fs-2021-d1-q1.3",
+       "fs-2026-d1-q1.3",
+       "fs-sz27-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b50",
+      "type": "piege",
+      "sous": "fs-08b",
+      "texte": "Paiement tardif : 10 % sans intérêt de retard pour l'IR et l'IFI, mais 5 % plus l'intérêt de retard pour l'IS et la TVA.",
+      "source": "Ch. 28 (fichier prof : ch. 29), IV.A.1",
+      "tombe": [
+       "fs-2021-d1-q1.3",
+       "fs-2026-d1-q1.3",
+       "fs-sz27-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b51",
+      "type": "tableau",
+      "sous": "fs-08b",
+      "titre": "Entraves au contrôle (pas de pénalité pour une première infraction)",
+      "colonnes": [
+       "Situation",
+       "Pénalité"
+      ],
+      "lignes": [
+       [
+        "Défaut ou retard de production de documents",
+        "150 € par document ; 1 500 € par document en cas d'opposition à la prise de copie (plafond 50 000 €) ; 10 000 € en cas de refus de communication (droit de communication)"
+       ],
+       [
+        "Omissions ou inexactitudes dans les documents produits",
+        "15 € par omission, total entre 60 € et 10 000 €"
+       ],
+       [
+        "Opposition au contrôle (obstacle physique ou matériel, absence pendant la vérification)",
+        "Évaluation d'office et majoration de 100 %"
+       ]
+      ],
+      "source": "Ch. 28 (fichier prof : ch. 29), IV.A.1"
+     },
+     {
+      "id": "b52",
+      "type": "regle",
+      "sous": "fs-08b",
+      "titre": "Télédéclaration, obligations spécifiques",
+      "texte": "Non-respect de la télédéclaration ou du télépaiement : majoration de 0,2 % des droits, minimum 60 €. Autres obligations formelles (défaut de facturation, registres, logiciels de caisse…) : amendes spécifiques.",
+      "source": "Ch. 28 (fichier prof : ch. 29), IV.A.1"
+     },
+     {
+      "id": "b53",
+      "type": "tableau",
+      "sous": "fs-08b",
+      "titre": "Mesures de tempérament (seuils de tolérance, bonne foi)",
+      "colonnes": [
+       "Impôt",
+       "Seuil"
+      ],
+      "lignes": [
+       [
+        "Droits d'enregistrement",
+        "10 %"
+       ],
+       [
+        "IR, IS, prélèvements sociaux sur les revenus du patrimoine",
+        "5 %"
+       ]
+      ],
+      "texte": "La bonne foi peut être prise en compte (force majeure, justification valable) ; la volonté de réparer peut alléger les sanctions, jamais l'impôt rectifié.",
+      "source": "Ch. 28 (fichier prof : ch. 29), IV.A.1"
+     },
+     {
+      "id": "b54",
+      "type": "etapes",
+      "sous": "fs-08b",
+      "titre": "Chiffrer un redressement",
+      "etapes": [
+       "Calculer les droits rappelés (base rectifiée × taux).",
+       "Intérêt de retard : droits × 0,20 % × mois (0,10 % en cas de droit à l'erreur).",
+       "Majoration selon l'infraction : 0 %, 40 % ou 80 % des droits (insuffisance) ; 10 %, 40 %, 80 % (retard de déclaration) ; 5 % ou 10 % (paiement tardif).",
+       "Total = droits + intérêt + majoration."
+      ],
+      "source": "Ch. 28 (fichier prof : ch. 29), IV.A"
+     }
+    ],
+    "source": "Ch. 28 (fichier prof : ch. 29), IV.A"
+   },
+   {
+    "titre": "Ch. 28 · VI. Contentieux et recours gracieux",
+    "blocs": [
+     {
+      "id": "b55",
+      "type": "regle",
+      "sous": "fs-08b",
+      "titre": "Recours contentieux",
+      "texte": "Litige entre le contribuable et l'administration. Phase de réclamation : écrite ; l'administration a 6 mois pour notifier sa décision. Phase juridictionnelle en cas de désaccord : tribunal administratif (impôts directs, taxes sur le chiffre d'affaires) ou tribunal judiciaire (droits d'enregistrement, IFI) ; appel devant la cour administrative d'appel.",
+      "source": "Ch. 28 (fichier prof : ch. 29), IV.A.2"
+     },
+     {
+      "id": "b56",
+      "type": "regle",
+      "sous": "fs-08b",
+      "titre": "Recours gracieux",
+      "texte": "Diminution d'une imposition régulièrement établie par bienveillance : demande écrite au service local des impôts pour une remise totale ou partielle (impôts directs seulement) ou des délais de paiement ; transaction possible pour toutes les impositions non définitives.",
+      "source": "Ch. 28 (fichier prof : ch. 29), IV.A.2",
+      "tombe": [
+       "fs-sz27-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b57",
+      "type": "piege",
+      "sous": "fs-08b",
+      "texte": "La remise gracieuse de l'impôt lui-même n'est possible que pour les impôts directs (pas pour la TVA, seulement des délais ou une transaction sur les pénalités).",
+      "source": "Ch. 28 (fichier prof : ch. 29), IV.A.2",
+      "tombe": [
+       "fs-sz27-d1-q1.1"
+      ]
+     }
+    ],
+    "source": "Ch. 28 (fichier prof : ch. 29), IV.A.2"
+   },
+   {
+    "titre": "Ch. 28 · VII. Répression pénale",
+    "blocs": [
+     {
+      "id": "b58",
+      "type": "definition",
+      "sous": "fs-08b",
+      "titre": "Délit général de fraude fiscale",
+      "texte": "Fait de se soustraire ou tenter de se soustraire frauduleusement au paiement de l'impôt. Élément matériel : omission ou action (omission volontaire de déclarer, dissimulation de sommes, organisation de l'insolvabilité, autres moyens). Élément moral : l'administration prouve que le contribuable savait contrevenir à la loi et voulait se soustraire à l'impôt ; preuve inutile en cas de non-déclaration ou de manœuvres frauduleuses.",
+      "source": "Ch. 28 (fichier prof : ch. 29), IV.B.1"
+     },
+     {
+      "id": "b59",
+      "type": "liste",
+      "sous": "fs-08b",
+      "titre": "Autres délits",
+      "items": [
+       "Délits annexes : omission d'écritures ou écritures inexactes ou fictives, comptabilité inexacte, faux bilans, dissimulation de revenus encaissés à l'étranger, fausses pièces pour obtenir des dégrèvements",
+       "Délits propres à un impôt : IR (défaut de déclaration, usage de fausses pièces), TVA (escroquerie à la TVA)",
+       "Délits généraux : résistance à l'impôt, opposition collective à l'assiette, incitation à refuser ou retarder le paiement, grève de l'impôt"
+      ],
+      "source": "Ch. 28 (fichier prof : ch. 29), IV.B.1"
+     },
+     {
+      "id": "b60",
+      "type": "regle",
+      "sous": "fs-08b",
+      "titre": "Procédure pénale",
+      "texte": "Pas de poursuite d'office : plainte préalable de l'administration, après avis conforme (non motivé) de la Commission des infractions fiscales (nationale) ; les fraudes graves sont dénoncées directement au parquet. Avis positif : plainte au procureur, maître de l'opportunité des poursuites ; avis négatif : plus de plainte possible. Prescription : 6 ans pour la fraude fiscale, 3 ans pour les autres délits. Auteurs : signataires des déclarations (dirigeants) ; complices punis des mêmes peines. Tribunal correctionnel du lieu où l'impôt aurait dû être perçu ; présomption d'innocence ; preuve par tout moyen ; administration partie civile ; opposition, appel, cassation (chambre criminelle). Poursuite pénale indépendante de la procédure administrative.",
+      "source": "Ch. 28 (fichier prof : ch. 29), IV.B.2"
+     },
+     {
+      "id": "b61",
+      "type": "tableau",
+      "sous": "fs-08b",
+      "titre": "Peines",
+      "colonnes": [
+       "Catégorie",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Principales",
+        "5 ans et 500 000 € ; 5 ans et 750 000 € ; 7 ans et 1 M€ (paradis fiscaux) ; 7 ans et 3 M€ (circonstances aggravantes) ; amendes × 5 pour les personnes morales, amendes proportionnelles possibles ; sursis avec mise à l'épreuve de 5 ans"
+       ],
+       [
+        "Accessoire automatique",
+        "Interdiction de participer à certaines commissions administratives des impôts"
+       ],
+       [
+        "Complémentaires",
+        "Publication et affichage du jugement, interdiction professionnelle, suspension du permis, exclusion des marchés publics, solidarité de paiement, privation des droits civiques, civils et de famille"
+       ]
+      ],
+      "source": "Ch. 28 (fichier prof : ch. 29), IV.B.3"
+     }
+    ],
+    "source": "Ch. 28 (fichier prof : ch. 29), IV.B"
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Délai de reprise IR, IS, TVA, taxes sur salaires, CFE",
+    "valeur": "fin de la 3e année suivante",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Délai de reprise taxes foncières",
+    "valeur": "fin de l'année suivante",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Délai de reprise DE / IFI",
+    "valeur": "3 ans si déclaré ; 6 ans sinon",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Délai de reprise prolongé",
+    "valeur": "fin de la 10e année",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Réponse aux demandes d'éclaircissements ou de justifications",
+    "valeur": "2 mois au moins, puis 30 jours",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Droit de communication",
+    "valeur": "documents de moins de 6 ans ; refus : 10 000 €",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Flagrance fiscale",
+    "valeur": "amende de 5 000 € à 30 000 €",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Contrôle sur demande",
+    "valeur": "silence de 2 mois = rejet",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Opposition à la copie (vérification)",
+    "valeur": "amende jusqu'à 50 000 €",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "FEC non présenté (vérification)",
+    "valeur": "5 000 € ou 10 % de la rectification",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Vérification des petites entreprises",
+    "valeur": "3 mois maximum",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Cascade complète",
+    "valeur": "demande dans les 30 jours",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Examen de comptabilité",
+    "valeur": "FEC sous 15 jours ; amende 5 000 € par exercice ; fin sous 6 mois",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "ESFP",
+    "valeur": "1 an, 2 ans par prorogation",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Réponse à la proposition de rectification",
+    "valeur": "30 jours, prolongeable une fois",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Mise en recouvrement après accord",
+    "valeur": "30 jours",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Saisine de la commission",
+    "valeur": "30 jours",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Taxation d'office après mise en demeure",
+    "valeur": "30 jours",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Abus de droit",
+    "valeur": "40 % ou 80 %",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Droit à l'erreur",
+    "valeur": "0,10 % par mois ; demande sous 30 jours",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Intérêt de retard",
+    "valeur": "0,20 % par mois (2,40 % par an)",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Insuffisance de déclaration",
+    "valeur": "0 / 40 / 80 %",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Retard de déclaration",
+    "valeur": "10 % (20 % IS) / 40 % / 80 %",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Paiement tardif",
+    "valeur": "10 % (IR, IFI) ; 5 % + intérêt (IS, TVA…)",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Entrave",
+    "valeur": "150 € ; 1 500 € (max 50 000 €) ; 10 000 € ; 15 € (60 à 10 000 €) ; 100 %",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Télédéclaration",
+    "valeur": "0,2 %, minimum 60 €",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Tolérance",
+    "valeur": "10 % (DE) ; 5 % (IR, IS)",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Réclamation",
+    "valeur": "réponse sous 6 mois",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Prescription pénale",
+    "valeur": "6 ans (fraude) ; 3 ans (autres)",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   },
+   {
+    "libelle": "Peines",
+    "valeur": "5 ans / 500 000 € à 7 ans / 3 M€ ; × 5 personnes morales",
+    "source": "Ch. 28 (fichier prof : ch. 29)"
+   }
+  ]
+ },
+ "formules": [],
+ "cartes": [
+  {
+   "id": "fs-08-c01",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Délai de reprise de l'IS et de la TVA ?",
+   "verso": "Fin de la 3e année suivant celle au titre de laquelle l'impôt est dû (TVA : exigibilité).",
+   "source": "Ch. 28 (fichier prof : ch. 29), I.A",
+   "sous": "fs-08a",
+   "tombe": [
+    "fs-2026-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-08-c02",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "IR sur les revenus 2021 vérifiable jusqu'à quand ?",
+   "verso": "Jusqu'au 31/12/2024.",
+   "source": "Ch. 28 (fichier prof : ch. 29), I.A",
+   "sous": "fs-08a",
+   "tombe": [
+    "fs-2026-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-08-c03",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Délai de reprise des droits d'enregistrement et de l'IFI ?",
+   "verso": "3 ans si déclaré ; 6 ans en l'absence de déclaration ou d'omission.",
+   "source": "Ch. 28 (fichier prof : ch. 29), I.A",
+   "sous": "fs-08a",
+   "tombe": [
+    "fs-2026-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-08-c04",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Délai de reprise exceptionnel ?",
+   "verso": "Fin de la 10e année (flagrance, activité occulte, paradis fiscal, comptes étrangers non déclarés).",
+   "source": "Ch. 28 (fichier prof : ch. 29), I.A",
+   "sous": "fs-08a",
+   "tombe": [
+    "fs-2026-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-08-c05",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Un exercice prescrit peut-il être examiné ?",
+   "verso": "Oui, s'il a une incidence sur un exercice non prescrit (déficit reportable, provisions).",
+   "source": "Ch. 28 (fichier prof : ch. 29), I.A",
+   "sous": "fs-08a",
+   "tombe": [
+    "fs-2020-d2-q2.5",
+    "fs-2026-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-08-c06",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Délai de réponse à une demande d'éclaircissements ou de justifications ?",
+   "verso": "Au moins 2 mois, puis 30 jours pour compléter ; sinon taxation d'office possible.",
+   "source": "Ch. 28 (fichier prof : ch. 29), I.B.1",
+   "sous": "fs-08a",
+   "tombe": [
+    "fs-2024-d3-q3.4"
+   ]
+  },
+  {
+   "id": "fs-08-c07",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Droit de communication : ancienneté des documents et sanction du refus ?",
+   "verso": "Moins de 6 ans ; refus : 10 000 €.",
+   "source": "Ch. 28 (fichier prof : ch. 29), I.B.2",
+   "sous": "fs-08a"
+  },
+  {
+   "id": "fs-08-c08",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Droit de visite et de saisie : sous quel contrôle ?",
+   "verso": "Autorité judiciaire, en présence d'un officier de police judiciaire.",
+   "source": "Ch. 28 (fichier prof : ch. 29), I.B.3",
+   "sous": "fs-08a"
+  },
+  {
+   "id": "fs-08-c09",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Rescrit fiscal ?",
+   "verso": "Prise de position de l'administration sur l'interprétation d'un texte ou une situation de fait, qui lui est opposable.",
+   "source": "Ch. 28 (fichier prof : ch. 29), I.C.1",
+   "sous": "fs-08a",
+   "tombe": [
+    "fs-2020-d2-q2.5"
+   ]
+  },
+  {
+   "id": "fs-08-c10",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Sanction du non-respect des garanties du contribuable ?",
+   "verso": "Nullité de la procédure.",
+   "source": "Ch. 28 (fichier prof : ch. 29), I.C",
+   "sous": "fs-08a"
+  },
+  {
+   "id": "fs-08-c11",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Contrôle sur pièces ?",
+   "verso": "Examen critique des déclarations depuis le bureau, à partir du dossier ; quasi systématique.",
+   "source": "Ch. 28 (fichier prof : ch. 29), II.A",
+   "sous": "fs-08a",
+   "tombe": [
+    "fs-2024-d3-q3.4"
+   ]
+  },
+  {
+   "id": "fs-08-c12",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Vérification de comptabilité ?",
+   "verso": "Examen approfondi sur place de la comptabilité confrontée aux données matérielles.",
+   "source": "Ch. 28 (fichier prof : ch. 29), II.B",
+   "sous": "fs-08a"
+  },
+  {
+   "id": "fs-08-c13",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Que doit indiquer l'avis de vérification ?",
+   "verso": "Date de la 1re intervention, impôts et période, droit à un conseil, Charte, supérieur hiérarchique.",
+   "source": "Ch. 28 (fichier prof : ch. 29), II.B.2",
+   "sous": "fs-08a"
+  },
+  {
+   "id": "fs-08-c14",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Que peut faire le vérificateur lors d'une intervention inopinée ?",
+   "verso": "Seulement des constatations matérielles et la copie de fichiers ; Charte remise en main propre.",
+   "source": "Ch. 28 (fichier prof : ch. 29), II.B.2",
+   "sous": "fs-08a"
+  },
+  {
+   "id": "fs-08-c15",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Sanction du défaut de présentation du FEC en vérification ?",
+   "verso": "Amende de 5 000 € ou majoration de 10 % de la rectification.",
+   "source": "Ch. 28 (fichier prof : ch. 29), II.B.2",
+   "sous": "fs-08a"
+  },
+  {
+   "id": "fs-08-c16",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Durée maximale de la vérification d'une petite entreprise ?",
+   "verso": "3 mois (suspendue jusqu'à la remise du FEC).",
+   "source": "Ch. 28 (fichier prof : ch. 29), II.B.3",
+   "sous": "fs-08a"
+  },
+  {
+   "id": "fs-08-c17",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Intangibilité du bilan d'ouverture ?",
+   "verso": "Le bilan d'ouverture du plus ancien exercice non prescrit ne peut pas être corrigé.",
+   "source": "Ch. 28 (fichier prof : ch. 29), II.B.2",
+   "sous": "fs-08a"
+  },
+  {
+   "id": "fs-08-c18",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Acte anormal de gestion ?",
+   "verso": "Dépense, perte ou renonciation à une recette sans intérêt pour l'exploitation ; preuve à la charge de l'administration.",
+   "source": "Ch. 28 (fichier prof : ch. 29), II.B.2",
+   "sous": "fs-08a"
+  },
+  {
+   "id": "fs-08-c19",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Cascade simple ?",
+   "verso": "Le rappel de TVA est déduit du résultat de l'exercice auquel il se rattache.",
+   "source": "Ch. 28 (fichier prof : ch. 29), II.B.3",
+   "sous": "fs-08a"
+  },
+  {
+   "id": "fs-08-c20",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Cascade complète : délai de demande ?",
+   "verso": "30 jours après la réponse aux observations du contribuable.",
+   "source": "Ch. 28 (fichier prof : ch. 29), II.B.3",
+   "sous": "fs-08a"
+  },
+  {
+   "id": "fs-08-c21",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Examen de comptabilité ?",
+   "verso": "Contrôle de la comptabilité à distance, depuis le bureau, à partir des FEC.",
+   "source": "Ch. 28 (fichier prof : ch. 29), II.C",
+   "sous": "fs-08a",
+   "tombe": [
+    "fs-2023-d2-q2.3"
+   ]
+  },
+  {
+   "id": "fs-08-c22",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Examen de comptabilité : délai d'envoi du FEC et durée ?",
+   "verso": "15 jours ; résultats dans les 6 mois au plus tard.",
+   "source": "Ch. 28 (fichier prof : ch. 29), II.C",
+   "sous": "fs-08a",
+   "tombe": [
+    "fs-2023-d2-q2.3"
+   ]
+  },
+  {
+   "id": "fs-08-c23",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Sanction du FEC non envoyé en examen de comptabilité ?",
+   "verso": "5 000 € par exercice ; vérification sur place possible.",
+   "source": "Ch. 28 (fichier prof : ch. 29), II.C",
+   "sous": "fs-08a",
+   "tombe": [
+    "fs-2023-d2-q2.3"
+   ]
+  },
+  {
+   "id": "fs-08-c24",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Durée de l'ESFP ?",
+   "verso": "1 an à compter de l'avis, 2 ans par prorogation.",
+   "source": "Ch. 28 (fichier prof : ch. 29), II.D",
+   "sous": "fs-08a"
+  },
+  {
+   "id": "fs-08-c25",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Délai de réponse à une proposition de rectification ?",
+   "verso": "30 jours, prolongeable une fois.",
+   "source": "Ch. 28 (fichier prof : ch. 29), III.A",
+   "sous": "fs-08b"
+  },
+  {
+   "id": "fs-08-c26",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Que se passe-t-il si le contribuable ne répond pas à la proposition ?",
+   "verso": "Les impositions sont mises en recouvrement (silence = acceptation).",
+   "source": "Ch. 28 (fichier prof : ch. 29), III.A",
+   "sous": "fs-08b"
+  },
+  {
+   "id": "fs-08-c27",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Commissions saisies en cas de désaccord ?",
+   "verso": "Commission des impôts directs ou commission départementale de conciliation, sous 30 jours.",
+   "source": "Ch. 28 (fichier prof : ch. 29), III.A",
+   "sous": "fs-08b"
+  },
+  {
+   "id": "fs-08-c28",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "3 cas de taxation d'office ?",
+   "verso": "Déclaration non déposée 30 jours après mise en demeure, défaut de réponse aux demandes, opposition au contrôle.",
+   "source": "Ch. 28 (fichier prof : ch. 29), III.B",
+   "sous": "fs-08b"
+  },
+  {
+   "id": "fs-08-c29",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Charge de la preuve en taxation d'office ?",
+   "verso": "Au contribuable.",
+   "source": "Ch. 28 (fichier prof : ch. 29), III.B",
+   "sous": "fs-08b"
+  },
+  {
+   "id": "fs-08-c30",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Mini-abus de droit ?",
+   "verso": "Application littérale contraire à l'intention du législateur, but principalement fiscal ; pas de majoration automatique.",
+   "source": "Ch. 28 (fichier prof : ch. 29), III.B",
+   "sous": "fs-08b"
+  },
+  {
+   "id": "fs-08-c31",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Droit à l'erreur en cours de contrôle ?",
+   "verso": "Intérêt réduit à 0,10 % par mois ; demande sous 30 jours ; bonne foi et déclaration dans les délais.",
+   "source": "Ch. 28 (fichier prof : ch. 29), III.C",
+   "sous": "fs-08b"
+  },
+  {
+   "id": "fs-08-c32",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Taux de l'intérêt de retard ?",
+   "verso": "0,20 % par mois (2,40 % par an).",
+   "source": "Ch. 28 (fichier prof : ch. 29), IV.A",
+   "sous": "fs-08b",
+   "tombe": [
+    "fs-2021-d1-q1.3",
+    "fs-2026-d1-q1.3",
+    "fs-sz27-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-08-c33",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Majorations pour insuffisance de déclaration ?",
+   "verso": "0 % (bonne foi), 40 % (manquement délibéré), 80 % (manœuvres frauduleuses, abus de droit).",
+   "source": "Ch. 28 (fichier prof : ch. 29), IV.A.1",
+   "sous": "fs-08b",
+   "tombe": [
+    "fs-2026-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-08-c34",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qui prouve la mauvaise foi ?",
+   "verso": "L'administration (la bonne foi est présumée).",
+   "source": "Ch. 28 (fichier prof : ch. 29), IV.A.1",
+   "sous": "fs-08b",
+   "tombe": [
+    "fs-2026-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-08-c35",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Majorations pour déclaration tardive ?",
+   "verso": "10 % (20 % IS) dans les 30 jours de la mise en demeure ; 40 % au-delà ; 80 % activité occulte.",
+   "source": "Ch. 28 (fichier prof : ch. 29), IV.A.1",
+   "sous": "fs-08b"
+  },
+  {
+   "id": "fs-08-c36",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Paiement tardif de l'IS ou de la TVA ?",
+   "verso": "Majoration de 5 % + intérêt de retard.",
+   "source": "Ch. 28 (fichier prof : ch. 29), IV.A.1",
+   "sous": "fs-08b",
+   "tombe": [
+    "fs-2021-d1-q1.3",
+    "fs-2026-d1-q1.3",
+    "fs-sz27-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-08-c37",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Paiement tardif de l'IR ou de l'IFI ?",
+   "verso": "Majoration de 10 %, sans intérêt de retard.",
+   "source": "Ch. 28 (fichier prof : ch. 29), IV.A.1",
+   "sous": "fs-08b",
+   "tombe": [
+    "fs-2021-d1-q1.3",
+    "fs-2026-d1-q1.3",
+    "fs-sz27-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-08-c38",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Opposition au contrôle fiscal ?",
+   "verso": "Évaluation d'office et majoration de 100 %.",
+   "source": "Ch. 28 (fichier prof : ch. 29), IV.A.1",
+   "sous": "fs-08b"
+  },
+  {
+   "id": "fs-08-c39",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Non-respect du télépaiement ?",
+   "verso": "0,2 % des droits, minimum 60 €.",
+   "source": "Ch. 28 (fichier prof : ch. 29), IV.A.1",
+   "sous": "fs-08b"
+  },
+  {
+   "id": "fs-08-c40",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Seuils de tolérance ?",
+   "verso": "10 % (droits d'enregistrement) ; 5 % (IR, IS).",
+   "source": "Ch. 28 (fichier prof : ch. 29), IV.A.1",
+   "sous": "fs-08b"
+  },
+  {
+   "id": "fs-08-c41",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Délai de l'administration sur une réclamation ?",
+   "verso": "6 mois.",
+   "source": "Ch. 28 (fichier prof : ch. 29), IV.A.2",
+   "sous": "fs-08b"
+  },
+  {
+   "id": "fs-08-c42",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Tribunal compétent pour la TVA ? pour l'IFI ?",
+   "verso": "Tribunal administratif ; tribunal judiciaire.",
+   "source": "Ch. 28 (fichier prof : ch. 29), IV.A.2",
+   "sous": "fs-08b"
+  },
+  {
+   "id": "fs-08-c43",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Recours gracieux ?",
+   "verso": "Demande écrite de remise (impôts directs) ou de délais de paiement, par bienveillance.",
+   "source": "Ch. 28 (fichier prof : ch. 29), IV.A.2",
+   "sous": "fs-08b",
+   "tombe": [
+    "fs-sz27-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-08-c44",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Préalable à une plainte pour fraude fiscale ?",
+   "verso": "Avis conforme de la Commission des infractions fiscales.",
+   "source": "Ch. 28 (fichier prof : ch. 29), IV.B.2",
+   "sous": "fs-08b"
+  },
+  {
+   "id": "fs-08-c45",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Prescription du délit de fraude fiscale ?",
+   "verso": "6 ans (3 ans pour les autres délits).",
+   "source": "Ch. 28 (fichier prof : ch. 29), IV.B.2",
+   "sous": "fs-08b"
+  },
+  {
+   "id": "fs-08-c46",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Peine de base pour fraude fiscale ?",
+   "verso": "5 ans d'emprisonnement et 500 000 € d'amende.",
+   "source": "Ch. 28 (fichier prof : ch. 29), IV.B.3",
+   "sous": "fs-08b"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Sanctions des retards : intérêt de retard, majorations de 5 % et de 10 %",
+   "question": "Finaliser l'agenda fiscal du semestre (TVA, IS) OU note sur les retards, la remise gracieuse et les services compétents. Aussi tombé : 2026, dossier 1, question 1.3 ; 2021, dossier 1, question 1.3.",
+   "annee": "sujet zéro 2027",
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "fs-sz27-d1-q1.1",
+   "refs": [
+    "fs-sz27-d1-q1.1",
+    "fs-2026-d1-q1.3",
+    "fs-2021-d1-q1.3"
+   ],
+   "fois": 3,
+   "sous": "fs-08b"
+  },
+  {
+   "regle": "Recours gracieux (remise, délais de paiement)",
+   "question": "Finaliser l'agenda fiscal du semestre (TVA, IS) OU note sur les retards, la remise gracieuse et les services compétents.",
+   "annee": "sujet zéro 2027",
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "fs-sz27-d1-q1.1",
+   "refs": [
+    "fs-sz27-d1-q1.1"
+   ],
+   "fois": 1,
+   "sous": "fs-08b"
+  },
+  {
+   "regle": "Délai de reprise de la TVA, fin de la 3e année suivant l'exigibilité",
+   "question": "Note sur un contrôle de TVA : livraisons à soi-même (adaptation d'une machine pour démonstrations, entretien gratuit du tracteur d'une commune), délai de reprise et sanctions d'un contribuable de bonne foi.",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fs-2026-d1-q1.3",
+   "refs": [
+    "fs-2026-d1-q1.3"
+   ],
+   "fois": 1,
+   "sous": "fs-08a"
+  },
+  {
+   "regle": "Insuffisance de déclaration de bonne foi : pas de majoration",
+   "question": "Note sur un contrôle de TVA : livraisons à soi-même (adaptation d'une machine pour démonstrations, entretien gratuit du tracteur d'une commune), délai de reprise et sanctions d'un contribuable de bonne foi.",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fs-2026-d1-q1.3",
+   "refs": [
+    "fs-2026-d1-q1.3"
+   ],
+   "fois": 1,
+   "sous": "fs-08b"
+  },
+  {
+   "regle": "Contrôle sur pièces et demande de justifications",
+   "question": "Qualifier une demande de justificatifs de l'administration et rassurer.",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.4",
+   "ref": "fs-2024-d3-q3.4",
+   "refs": [
+    "fs-2024-d3-q3.4"
+   ],
+   "fois": 1,
+   "sous": "fs-08a"
+  },
+  {
+   "regle": "Examen de comptabilité : lieu, FEC sous 15 jours, garanties",
+   "question": "Note sur un examen de comptabilité : lieu, document à transmettre et délai, garanties.",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.3",
+   "ref": "fs-2023-d2-q2.3",
+   "refs": [
+    "fs-2023-d2-q2.3"
+   ],
+   "fois": 1,
+   "sous": "fs-08a"
+  },
+  {
+   "regle": "Rescrit fiscal",
+   "question": "Justifier le recours au rescrit fiscal et rédiger la situation de fait et la question posée.",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.5 à 2.7",
+   "ref": "fs-2020-d2-q2.5",
+   "refs": [
+    "fs-2020-d2-q2.5"
+   ],
+   "fois": 1,
+   "sous": "fs-08a"
+  }
+ ],
+ "deja_tombe_statut": "Toujours en question rédactionnelle. La vérification de comptabilité n'a été qu'évoquée (2026, visite de l'inspecteur) ; corrections symétriques et cascade ne sont jamais tombées. Programme 2027 : contrôle limité au contrôle sur pièces, à l'examen et à la vérification de comptabilité. 6 questions d'annales portent sur ce bloc. Le plus tombé : Sanctions des retards (3 fois) ; Recours gracieux (remise, délais de paiement) (1 fois) ; Délai de reprise de la TVA, fin de la 3e année suivant l'exigibilité (1 fois) ; Insuffisance de déclaration de bonne foi (1 fois). Parties jamais interrogées dans ce bloc : Procédures de rectification, Répression pénale.",
+ "points_cles": [
+  {
+   "sous": "fs-08a",
+   "texte": "Délais de reprise : fin de la 3e année suivante (IR, IS, TVA) ; 3 / 6 ans (DE, IFI) ; 10 ans par exception."
+  },
+  {
+   "sous": "fs-08a",
+   "texte": "Rescrit : opposable à l'administration (sujet 2020)."
+  },
+  {
+   "sous": "fs-08a",
+   "texte": "Contrôle sur pièces : demandes d'éclaircissements ou de justifications, 2 mois puis 30 jours."
+  },
+  {
+   "sous": "fs-08a",
+   "texte": "Examen de comptabilité : à distance, FEC sous 15 jours, fin sous 6 mois (sujet 2023)."
+  },
+  {
+   "sous": "fs-08a",
+   "texte": "Vérification : avis, Charte, FEC, 3 mois pour les petites entreprises, pas de renouvellement."
+  },
+  {
+   "sous": "fs-08a",
+   "texte": "Corrections symétriques, intangibilité, acte anormal de gestion, cascade."
+  },
+  {
+   "sous": "fs-08b",
+   "texte": "Rectification contradictoire : 30 jours, puis commission ; taxation d'office."
+  },
+  {
+   "sous": "fs-08b",
+   "texte": "Intérêt de retard 0,20 % par mois ; droit à l'erreur 0,10 %."
+  },
+  {
+   "sous": "fs-08b",
+   "texte": "Majorations : 0 / 40 / 80 % ; 10 / 40 / 80 % ; 5 % ou 10 % (sujets 2021 et zéro 2027)."
+  },
+  {
+   "sous": "fs-08b",
+   "texte": "Réclamation, tribunaux compétents, recours gracieux."
+  },
+  {
+   "sous": "fs-08b",
+   "texte": "Fraude fiscale : éléments, CIF, prescription, peines."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Ch. 28 : délais de reprise et moyens d'information",
+   "sous": "fs-08a",
+   "parties": "I"
+  },
+  {
+   "titre": "Ch. 28 : garanties et rescrit",
+   "sous": "fs-08a",
+   "parties": "II"
+  },
+  {
+   "titre": "Ch. 28 : contrôle sur pièces, examen, vérification, ESFP",
+   "sous": "fs-08a",
+   "parties": "III"
+  },
+  {
+   "titre": "Ch. 28 : procédures de rectification",
+   "sous": "fs-08b",
+   "parties": "IV"
+  },
+  {
+   "titre": "Ch. 28 : sanctions et chiffrage d'un redressement",
+   "sous": "fs-08b",
+   "parties": "V"
+  },
+  {
+   "titre": "Ch. 28 : contentieux et pénal",
+   "sous": "fs-08b",
+   "parties": "VI et VII"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "fs-08a-s1",
+   "invente": true,
+   "titre": "Application · Les procédures de contrôle",
+   "duree": 45,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite.",
+   "consignes": "Sujet inventé d'application du chapitre 28 (contrôle sur pièces, examen et vérification de comptabilité, garanties). Énoncez la règle avant chaque application et rédigez vos réponses.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "SARL Bocage",
+     "points": 20,
+     "contexte": "La SARL Bocage (négoce de plantes, IS, exercice civil, comptabilité informatisée) reçoit le 2 mars 2027 un « avis d'examen de comptabilité » portant sur les exercices 2024 et 2025. Sa gérante, Mme Lenoir, vous interroge. Elle a aussi reçu, pour sa déclaration de revenus 2025, un courrier lui demandant de produire les justificatifs d'une réduction d'impôt pour don. Lors d'un contrôle précédent (vérification de comptabilité achevée en 2024, TVA 2022), aucune rectification n'avait été notifiée. Elle précise enfin que, par erreur, des loyers ont été comptabilisés un an trop tôt : charges à payer surévaluées de 20 000 € au 31/12/2023, 30 000 € au 31/12/2024 et 36 000 € au 31/12/2025.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Jusqu'à quelle date l'administration peut-elle rectifier l'IS de l'exercice 2024 ? L'exercice 2023 peut-il être examiné ?"
+      },
+      {
+       "num": "1.2",
+       "points": 5,
+       "texte": "Rédigez une note à Mme Lenoir présentant l'examen de comptabilité : lieu, document à transmettre et délai, sanction, durée et garanties."
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Qualifiez le courrier reçu à titre personnel et indiquez le délai de réponse et le risque en l'absence de réponse."
+      },
+      {
+       "num": "1.4",
+       "points": 3,
+       "texte": "L'administration pourrait-elle ouvrir une vérification de comptabilité sur place pour 2024 après cet examen ? Et une nouvelle vérification de la TVA 2022 ?"
+      },
+      {
+       "num": "1.5",
+       "points": 6,
+       "texte": "Calculez les majorations des bénéfices 2024 et 2025 résultant de l'erreur sur les loyers, en supposant que 2024 est le premier exercice non prescrit."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : pour l'IS, le délai de reprise expire à la fin de la 3e année suivant celle au titre de laquelle l'impôt est dû ; les opérations d'exercices prescrits qui pèsent sur un exercice non prescrit (déficit, provisions) restent vérifiables.",
+      "Application : IS dû au titre de 2024 : 2024 + 3 = 2027.",
+      "Conclusion : l'administration peut rectifier l'IS 2024 jusqu'au 31/12/2027. L'IS 2023 est prescrit depuis le 31/12/2026 (2023 + 3) et n'est pas visé par l'avis ; seuls ses éléments ayant une incidence sur 2024 (déficit reportable, provisions) restent vérifiables, et son bilan de clôture devient le bilan d'ouverture intangible de 2024."
+     ],
+     "bareme": "1 pt règle, 1 pt date, 1 pt 2023."
+    },
+    "1.2": {
+     "texte": [
+      "Madame,",
+      "L'examen de comptabilité est un contrôle de votre comptabilité réalisé à distance, depuis le bureau du vérificateur, à partir de vos fichiers des écritures comptables (FEC) : aucun agent ne viendra dans vos locaux, même si vous le demandez.",
+      "Vous devez envoyer une copie conforme des FEC de 2024 et 2025 dans les 15 jours suivant la réception de l'avis. À défaut, une amende de 5 000 € par exercice s'applique, la procédure s'arrête et l'administration peut engager une vérification sur place pour la même période.",
+      "Les résultats vous seront notifiés dans les 6 mois au plus tard, même en l'absence de rectification.",
+      "Garanties : l'avis mentionne la période, votre droit d'être assistée d'un conseil (notre cabinet) et la Charte du contribuable vérifié disponible en ligne ; le dialogue écrit ou oral est maintenu ; vous pouvez saisir le supérieur hiérarchique ; vous pouvez régulariser les erreurs commises de bonne foi ; une fois l'examen achevé, plus de vérification sur place pour la même période. Le non-respect de ces garanties entraînerait la nullité de la procédure.",
+      "Conseil : préparez dès maintenant l'export des FEC et notez l'erreur sur les loyers, que nous pourrons régulariser."
+     ],
+     "bareme": "1 pt lieu, 1,5 pt FEC et sanction, 0,5 pt durée, 1,5 pt garanties, 0,5 pt conseil."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : lors du contrôle sur pièces de la déclaration d'ensemble des revenus, l'administration peut demander des éclaircissements ou, pour des éléments limitativement prévus (dont les charges ouvrant droit à réduction d'impôt), des justifications ; délai d'au moins 2 mois, puis 30 jours pour compléter ; à défaut, taxation d'office possible.",
+      "Application : il s'agit d'une demande de justifications sur une réduction d'impôt, dans le cadre d'un contrôle sur pièces, qui reste un examen de routine.",
+      "Conclusion : Mme Lenoir dispose d'au moins 2 mois pour produire le reçu fiscal du don ; sans réponse, la réduction pourrait être remise en cause d'office."
+     ],
+     "bareme": "1,5 pt règle, 1 pt qualification, 0,5 pt conclusion."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : une fois l'examen de comptabilité achevé, l'administration ne peut plus vérifier sur place la même période ; une vérification achevée pour une période et un impôt ne peut être renouvelée, sauf exceptions (agissements frauduleux, enquête pour fraude).",
+      "Application : 2024 a fait l'objet de l'examen ; la TVA 2022 a déjà été vérifiée.",
+      "Conclusion : ni vérification sur place de 2024 après l'examen, ni nouvelle vérification de la TVA 2022, sauf fraude."
+     ],
+     "bareme": "1,5 pt règles, 1,5 pt application."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : une sous-estimation de l'actif net de clôture est rectifiée, avec correction symétrique du bilan d'ouverture, sauf pour le premier exercice non prescrit dont le bilan d'ouverture est intangible.",
+      "2024 (premier exercice non prescrit) : réintégration des charges surévaluées à la clôture 30 000 € ; pas de correction de l'ouverture (20 000 € de 2023 non déduits) ; majoration 30 000 €.",
+      "2025 : réintégration à la clôture 36 000 € − correction symétrique de l'ouverture 30 000 € = 6 000 €.",
+      "Conclusion : bénéfice 2024 majoré de 30 000 € et bénéfice 2025 de 6 000 €, soit 36 000 € au total."
+     ],
+     "bareme": "1,5 pt règle, 2 pts 2024, 2 pts 2025, 0,5 pt conclusion."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-08a-sujet.pdf",
+    "corrige": "docs/fs-08a-corrige.pdf"
+   }
+  },
+  {
+   "id": "fs-08b-s1",
+   "invente": true,
+   "titre": "Application · Rectification, sanctions et recours",
+   "duree": 45,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite.",
+   "consignes": "Sujet inventé d'application du chapitre 28 (rectification, sanctions, contentieux). Énoncez la règle avant chaque calcul ; tous les calculs se font de tête.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "SAS Orvane",
+     "points": 20,
+     "contexte": "À l'issue d'une vérification de comptabilité, la SAS Orvane (IS au taux de 25 %) reçoit le 15 avril 2027 une proposition de rectification portant sur l'exercice 2024 : (a) une charge de 40 000 € jugée non déductible, sans manquement délibéré ; (b) un rappel de TVA de 6 000 € sur une facture de 2024 omise volontairement (manquement délibéré). Le vérificateur retient 25 mois de retard pour l'IS et 30 mois pour la TVA. Par ailleurs, la société a payé avec deux semaines de retard son solde d'IS 2025 de 12 000 €. Le président, M. Varenne, envisage de ne pas répondre à la proposition et de demander une remise de la TVA.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Rappelez le délai et les options de réponse de la société à la proposition de rectification ; quelles sont les conséquences d'une absence de réponse ?"
+      },
+      {
+       "num": "1.2",
+       "points": 6,
+       "texte": "Calculez le coût total de la rectification d'IS (droits, intérêt de retard, majoration éventuelle)."
+      },
+      {
+       "num": "1.3",
+       "points": 4,
+       "texte": "Calculez le coût total de la rectification de TVA. La cascade simple a-t-elle un effet ?"
+      },
+      {
+       "num": "1.4",
+       "points": 3,
+       "texte": "La société peut-elle bénéficier du droit à l'erreur pour la charge non déductible ? Chiffrez l'économie."
+      },
+      {
+       "num": "1.5",
+       "points": 2,
+       "texte": "Quelle est la sanction du paiement tardif du solde d'IS 2025 ?"
+      },
+      {
+       "num": "1.6",
+       "points": 2,
+       "texte": "M. Varenne peut-il obtenir une remise gracieuse de la TVA ? Quel recours en cas de désaccord sur le fond, et devant quel tribunal ?"
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : le contribuable dispose de 30 jours (prolongeables une fois) pour accepter, ne pas répondre ou refuser tout ou partie en argumentant ; en cas de désaccord persistant, commission saisie sous 30 jours.",
+      "Application : réponse au plus tard le 15 mai 2027 (prolongeable).",
+      "Conclusion : l'absence de réponse vaut acceptation : les impositions sont mises en recouvrement. Nous déconseillons de ne pas répondre : la réponse permet de contester la charge (a) ou de demander le droit à l'erreur."
+     ],
+     "bareme": "1 pt règle, 1 pt délai, 1 pt conséquence."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : droits = base rectifiée × taux ; intérêt de retard 0,20 % par mois ; insuffisance de bonne foi : pas de majoration.",
+      "Droits : 40 000 × 25 % = 10 000 €.",
+      "Intérêt : 10 000 × 0,20 % × 25 = 10 000 × 5 % = 500 €.",
+      "Majoration : 0 % (pas de manquement délibéré).",
+      "Total : 10 500 €."
+     ],
+     "bareme": "1 pt règle, 2 pts droits, 2 pts intérêt, 1 pt majoration et total."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : intérêt 0,20 % par mois ; manquement délibéré : 40 %. Cascade simple : le rappel de TVA est déduit du résultat de l'exercice de rattachement.",
+      "Intérêt : 6 000 × 0,20 % × 30 = 6 000 × 6 % = 360 €.",
+      "Majoration : 6 000 × 40 % = 2 400 €.",
+      "Total : 6 000 + 360 + 2 400 = 8 760 €.",
+      "Cascade : le rappel de 6 000 € est déduit du résultat 2024, ce qui réduit le rappel d'IS de 6 000 × 25 % = 1 500 € (rappel d'IS ramené à 8 500 €)."
+     ],
+     "bareme": "1 pt règle, 1 pt intérêt, 1 pt majoration et total, 1 pt cascade."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : droit à l'erreur pour une entreprise de bonne foi, déclaration d'origine déposée dans les délais, demande sous 30 jours de la proposition, paiement des droits : intérêt réduit à 0,10 % par mois.",
+      "Application : la charge (a) relève de la bonne foi ; si la déclaration de 2024 a été déposée à temps, la demande est possible avant le 15 mai 2027 (pas pour la TVA, omise volontairement).",
+      "Intérêt réduit : 10 000 × 0,10 % × 25 = 250 € ; économie 250 €."
+     ],
+     "bareme": "1,5 pt règle, 0,5 pt application, 1 pt chiffrage."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : paiement tardif d'un impôt autre que l'IR ou l'IFI : majoration de 5 % qui s'ajoute à l'intérêt de retard.",
+      "Application : 12 000 × 5 % = 600 €, à laquelle s'ajoute l'intérêt de retard de 0,20 % par mois de retard (le cours ne précise pas le décompte d'un retard inférieur à un mois)."
+     ],
+     "bareme": "1 pt règle, 1 pt calcul."
+    },
+    "1.6": {
+     "texte": [
+      "Règle : la remise gracieuse (bienveillance) de l'impôt n'est possible que pour les impôts directs ; sinon délais de paiement ou transaction sur les pénalités. Recours contentieux : réclamation écrite (réponse sous 6 mois), puis tribunal administratif pour les impôts directs et les taxes sur le chiffre d'affaires.",
+      "Conclusion : pas de remise de la TVA (impôt indirect), mais des délais de paiement ou une transaction sur la majoration de 2 400 € ; en cas de désaccord sur le fond, réclamation puis tribunal administratif."
+     ],
+     "bareme": "1 pt gracieux, 1 pt contentieux."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-08b-sujet.pdf",
+    "corrige": "docs/fs-08b-corrige.pdf"
+   }
+  }
+ ],
+ "calculs": [],
+ "modeles_calcul": [
+  {
+   "sous": "fs-08a",
+   "cle": "controle-fiscal",
+   "titre": "Fin du délai de reprise",
+   "enonce": "Résultat de l'exercice clos le 31/12/{A}, soumis à l'IS. Jusqu'à quand l'administration peut-elle le rectifier ?",
+   "methode": "Fin de la 3e année suivant celle au titre de laquelle l'impôt est dû : 31/12 de (A + 3).",
+   "resultat": "31/12/(A + 3)",
+   "exemple": {
+    "valeurs": {
+     "A": "2026"
+    },
+    "resultat": "31/12/2029"
+   }
+  },
+  {
+   "sous": "fs-08a",
+   "cle": "controle-fiscal",
+   "titre": "Cascade complète",
+   "enonce": "Avantage réintégré {B} €, IS {s} %, TMI {t} %. Imposition totale sans et avec cascade ?",
+   "methode": "Sans : B × s + B × t. Avec : B × s + (B − B × s) × t.",
+   "resultat": "Économie = B × s × t",
+   "exemple": {
+    "valeurs": {
+     "B": "10 000",
+     "s": "15",
+     "t": "30"
+    },
+    "resultat": "Sans : 1 500 + 3 000 = 4 500 € ; avec : 1 500 + 8 500 × 30 % = 1 500 + 2 550 = 4 050 €"
+   }
+  },
+  {
+   "sous": "fs-08a",
+   "cle": "controle-fiscal",
+   "titre": "Correction symétrique avec intangibilité",
+   "enonce": "Passif surévalué de {a} € fin N-1, {b} € fin N, {d} € fin N+1 ; N est le premier exercice non prescrit. Majorations de N et N+1 ?",
+   "methode": "N : bilan d'ouverture intangible, majoration = b. N+1 : d − b.",
+   "resultat": "N : b ; N+1 : d − b",
+   "exemple": {
+    "valeurs": {
+     "a": "30 000",
+     "b": "45 000",
+     "d": "50 000"
+    },
+    "resultat": "N : 45 000 € ; N+1 : 5 000 €"
+   }
+  },
+  {
+   "sous": "fs-08b",
+   "cle": "controle-fiscal",
+   "titre": "Intérêt de retard",
+   "enonce": "Rappel de droits {D} € pour {m} mois de retard. Intérêt de retard ?",
+   "methode": "D × 0,20 % × m.",
+   "resultat": "D × 0,002 × m",
+   "exemple": {
+    "valeurs": {
+     "D": "10 000",
+     "m": "24"
+    },
+    "resultat": "10 000 × 4,8 % = 480 €"
+   }
+  },
+  {
+   "sous": "fs-08b",
+   "cle": "controle-fiscal",
+   "titre": "Coût total d'un redressement",
+   "enonce": "Rappel d'IS {D} €, {m} mois de retard, manquement délibéré. Coût total ?",
+   "methode": "D + D × 0,20 % × m + 40 % × D.",
+   "resultat": "D × (1 + 0,002 m + 0,40)",
+   "exemple": {
+    "valeurs": {
+     "D": "20 000",
+     "m": "30"
+    },
+    "resultat": "20 000 + 1 200 + 8 000 = 29 200 €"
+   }
+  },
+  {
+   "sous": "fs-08b",
+   "cle": "controle-fiscal",
+   "titre": "Droit à l'erreur",
+   "enonce": "Rappel {D} €, {m} mois, régularisation de bonne foi. Intérêt dû et économie ?",
+   "methode": "Intérêt réduit D × 0,10 % × m ; économie = même montant.",
+   "resultat": "D × 0,001 × m",
+   "exemple": {
+    "valeurs": {
+     "D": "8 000",
+     "m": "25"
+    },
+    "resultat": "8 000 × 2,5 % = 200 € (au lieu de 400 €)"
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "Programme 2027 (guide pédagogique)",
+   "raison": "Le contrôle fiscal est limité au contrôle sur pièces, à l'examen de comptabilité et à la vérification de comptabilité ; l'ESFP, la répression pénale et les procédures d'enquête sont à travailler seulement si ton prof les garde."
+  },
+  {
+   "texte": "Exemple des commissions (correction symétrique)",
+   "raison": "Le cours place la vérification en N+4 puis raisonne « en N+3 » ; le résultat (45 000 € et 5 000 €) suppose que N est le premier exercice non prescrit."
+  },
+  {
+   "texte": "Tableau « retard de déclaration » : « non-dépôt dans les 30 ans »",
+   "raison": "Coquille : 30 jours."
+  },
+  {
+   "texte": "Examen de comptabilité : « sois d'une amende » et « vérification … que place »",
+   "raison": "Coquilles : « sous peine d'une amende » et « sur place »."
+  },
+  {
+   "texte": "Abus de droit : majoration « de 40 % ou 80 % »",
+   "raison": "Le tableau des insuffisances classe l'abus de droit à 80 % ; le cours ne dit pas quand 40 % s'applique : à vérifier avec le prof."
+  },
+  {
+   "texte": "Peines principales : deux lignes « 5 ans » (500 000 € et 750 000 €)",
+   "raison": "Le cours ne précise pas ce qui distingue les deux montants : à vérifier."
+  },
+  {
+   "texte": "Appel « devant la cour administrative d'appel » pour tous les litiges",
+   "raison": "Le cours cite aussi le tribunal judiciaire (DE, IFI) ; il ne précise pas la juridiction d'appel dans ce cas : à vérifier."
+  },
+  {
+   "texte": "Intérêt de retard 0,20 % par mois, amendes et seuils",
+   "raison": "Taux fixé par la loi et révisable : à vérifier au 1er janvier 2027."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/fs-08-fiche.pdf",
+  "tombe": "docs/fs-08-tombe.pdf"
+ }
+}

@@ -1,0 +1,1371 @@
+{
+ "id": "fi-01",
+ "matiere": "fi",
+ "num": "1",
+ "titre": "La démarche de diagnostic financier et extra-financier",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 1 La démarche du diagnostic.pdf",
+  "pages": 19,
+  "auteur": "M. Perrin"
+ },
+ "inventaire": {
+  "definitions": [
+   "Diagnostic financier (p. 2)",
+   "Diagnostic extra-financier, critères ESG (p. 2)",
+   "Rentabilité / profitabilité (p. 4)",
+   "Bilan (p. 4)",
+   "Compte de résultat (p. 6)",
+   "Annexe (p. 8)",
+   "VNC, plus-value, moins-value (p. 8)",
+   "Production immobilisée (p. 8)",
+   "Concours bancaire courant (p. 12)",
+   "Réserves (p. 12)"
+  ],
+  "regles": [
+   "4 objectifs du diagnostic financier (p. 2)",
+   "Diagnostic dans le temps et dans l'espace (p. 2)",
+   "Acteurs : dirigeants, actionnaires, prêteurs, administration fiscale et pouvoirs publics, autres tiers (p. 3)",
+   "6 travaux à effectuer (p. 4)",
+   "Coût historique, dépréciations constatées, pas de réévaluation (p. 4-5)",
+   "Bilan financier à privilégier (p. 5)",
+   "3 cycles du bilan fonctionnel (p. 5-6)",
+   "3 présentations du compte de résultat (p. 6)",
+   "Niveaux de résultat par nature (p. 7)",
+   "Dotations en charges, reprises en produits ; 757 en autres produits d'exploitation ; 747 en subventions d'exploitation (p. 7)",
+   "Variation de stocks achetés SI − SF ; production stockée SF − SI (p. 8)",
+   "4 rubriques de l'annexe et 4 tableaux 2054 à 2057 (p. 8-10)",
+   "Documents déposés au greffe (p. 19)",
+   "Méthodes de valorisation des stocks CMP, LIFO, FIFO (p. 18)",
+   "Approche par composants (p. 18)",
+   "Retraitement du crédit-bail d'après l'annexe (p. 19)",
+   "CR par destination : interne, non normé, non publié (p. 15)"
+  ],
+  "articles": [
+   "Décret du 29 novembre 1983 (annexe, p. 8)",
+   "Art. L. 132-28 du Code du travail (rémunération des dirigeants, p. 18)",
+   "Comptes 757, 747, 657 (p. 7-8)",
+   "Tableaux 2054, 2055, 2056, 2057 (p. 8)"
+  ],
+  "chiffres": [
+   "Exemples Marie, Maris, crédit-bail 50 000 € (p. 11-19)",
+   "Taux d'amortissement : 5 %, 16,67 %, 25 %, 16,67 %, 33,33 % (p. 18)",
+   "Approche par composants : 1er janvier 2005 (p. 18)",
+   "CA international 60 % (58 % N-1) (p. 18)"
+  ],
+  "formules": [
+   "Rentabilité = résultat / capitaux investis ; profitabilité = résultat / CA (p. 4)",
+   "Consommation = achats + (SI − SF) (p. 8)",
+   "Production réelle = ventes de produits finis + (SF − SI) (p. 8)",
+   "VB fin = VB début + acquisitions − cessions (p. 9)",
+   "Amortissements fin = début + dotations − diminutions (p. 9)",
+   "Provisions fin = début + dotations − reprises (p. 10)",
+   "Dotation crédit-bail = (valeur d'origine − valeur résiduelle) / durée ; intérêts = redevance − dotation (p. 19)"
+  ],
+  "exemples": [
+   "Tableaux types de l'annexe (p. 9-10)",
+   "Marie : bilan (p. 11-12)",
+   "Marie : compte de résultat (p. 13-14)",
+   "Maris : CR par destination (p. 15)",
+   "Marie : tableaux annexes (p. 16-17)",
+   "Marie : lecture de l'annexe (p. 18-19)"
+  ],
+  "pieges": [
+   "Variation de stocks inversée côté produits (p. 8)",
+   "Charge = consommation, pas les achats (p. 8)",
+   "Emprunts à terme = emprunts − CBC (p. 12)",
+   "CA net = addition de postes, pas une donnée comptable (p. 14)",
+   "Intérim en autres achats et charges externes (p. 14)",
+   "Résultat opérationnel ≠ résultat d'exploitation (p. 15)"
+  ]
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "I. Le diagnostic financier et extra-financier",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "Diagnostic financier",
+      "texte": "Étude des données comptables qui met en évidence les forces et faiblesses de l'entreprise pour porter un jugement ponctuel sur une situation et suggérer des décisions opérationnelles et stratégiques.",
+      "source": "p. 2"
+     },
+     {
+      "id": "b2",
+      "type": "liste",
+      "titre": "Il doit permettre (4 objectifs)",
+      "items": [
+       "d'apprécier la situation financière ;",
+       "de mesurer les performances et les risques financiers ;",
+       "de prendre des décisions de financement et d'investissement ;",
+       "de proposer des mesures pour corriger ou améliorer une situation."
+      ],
+      "source": "p. 2"
+     },
+     {
+      "id": "b3",
+      "type": "retenir",
+      "titre": "Dans le temps et dans l'espace",
+      "texte": "Il s'effectue dans le temps (analyse pluriannuelle) et dans l'espace (par rapport au secteur d'activité). Il s'appuie sur le bilan, le compte de résultat et les annexes.",
+      "source": "p. 2"
+     },
+     {
+      "id": "b4",
+      "type": "definition",
+      "titre": "Diagnostic extra-financier",
+      "texte": "Évaluation de la performance globale d'une entreprise en matière de durabilité et d'éthique, au travers de critères environnementaux, sociaux et de gouvernance (ESG). Les résultats peuvent l'inciter à faire évoluer sa stratégie ESG et orienter ses décisions d'investissement.",
+      "source": "p. 2"
+     },
+     {
+      "id": "b5",
+      "type": "tableau",
+      "titre": "Les critères ESG",
+      "colonnes": [
+       "Critère",
+       "Indicateurs cités"
+      ],
+      "lignes": [
+       [
+        "Environnementaux",
+        "Émissions de gaz à effet de serre, consommation d'énergie, gestion des déchets, investissements durables, impact sur la biodiversité"
+       ],
+       [
+        "Sociaux (impact sur les parties prenantes : salariés, clients, fournisseurs, pouvoirs publics)",
+        "Taux d'accidents du travail, santé et sécurité, taux de formation, taux d'absentéisme, égalité des genres, qualité du dialogue social"
+       ],
+       [
+        "Gouvernance",
+        "Organisation interne, contrôle, transparence"
+       ]
+      ],
+      "source": "p. 2"
+     },
+     {
+      "id": "b6",
+      "type": "tableau",
+      "titre": "Les acteurs concernés",
+      "colonnes": [
+       "Acteur",
+       "Ce qui l'intéresse"
+      ],
+      "lignes": [
+       [
+        "Chef d'entreprise et dirigeants",
+        "Repérer ce qui peut être amélioré ; informations pour décider (investissement, financement) en engageant l'avenir"
+       ],
+       [
+        "Actionnaire et associé",
+        "Rentabilité immédiate de l'apport (dividende) et future à long terme (plus-value, droits financiers)"
+       ],
+       [
+        "Prêteur (banque, établissement de crédit, obligataire)",
+        "Long terme : intérêts et remboursement à l'échéance ; solvabilité, taux d'endettement, CAF, rentabilité, risques (couverts par des garanties réelles ou personnelles). Court terme : solvabilité, fonds de roulement, BFR, trésorerie"
+       ],
+       [
+        "Administration fiscale et pouvoirs publics",
+        "Respect des textes fiscaux (TVA, amortissements, déductibilité des charges), paiement des impôts dans les délais, contrôle des résultats fiscaux ; obligations sociétales et environnementales ; subventions éventuelles"
+       ],
+       [
+        "Autres tiers",
+        "Fournisseurs et créanciers, clients, sociétés de recouvrement, de crédit-bail, d'affacturage, personnel, analyste financier, auditeurs, expert-comptable, CCI, collectivités territoriales, ONG et agences de notation ESG"
+       ]
+      ],
+      "source": "p. 3"
+     },
+     {
+      "id": "b7",
+      "type": "definition",
+      "titre": "Solvabilité",
+      "texte": "Capacité à rembourser ses dettes.",
+      "source": "p. 3"
+     },
+     {
+      "id": "b8",
+      "type": "liste",
+      "titre": "Les travaux à effectuer",
+      "items": [
+       "Étude de la croissance : CA, valeur ajoutée, personnel…",
+       "Analyse de la profitabilité : SIG, analyse des charges avec le seuil de rentabilité.",
+       "Analyse de la rentabilité : retour sur investissement.",
+       "Analyse de la variation de la trésorerie d'exploitation : ETE (excédent) ou ITE (insuffisance de trésorerie d'exploitation), qui tient compte des décalages entre flux réels (achats, ventes) et flux financiers (encaissements, décaissements).",
+       "Analyse statique de la structure du bilan : bilan financier, bilan fonctionnel.",
+       "Analyse dynamique : tableau des emplois et ressources (ancien tableau de financement), tableau des flux de trésorerie."
+      ],
+      "source": "p. 4"
+     },
+     {
+      "id": "b9",
+      "type": "formule",
+      "titre": "Rentabilité",
+      "formule": "Résultat obtenu / capitaux investis (actif économique)",
+      "termes": "Rapport entre ce qui a été obtenu et ce qui a été investi.",
+      "source": "p. 4"
+     },
+     {
+      "id": "b10",
+      "type": "formule",
+      "titre": "Profitabilité",
+      "formule": "Résultat / chiffre d'affaires",
+      "termes": "Revenu que peut rapporter une ressource.",
+      "source": "p. 4"
+     },
+     {
+      "id": "b11",
+      "type": "piege",
+      "texte": "Rentabilité et profitabilité ne diffèrent que par le dénominateur (actif économique contre chiffre d'affaires), mais leur interprétation est totalement différente.",
+      "source": "p. 4"
+     }
+    ],
+    "source": "p. 2-4"
+   },
+   {
+    "titre": "II. Le bilan",
+    "blocs": [
+     {
+      "id": "b12",
+      "type": "definition",
+      "titre": "Bilan",
+      "texte": "Répertorie le patrimoine : ce que l'entreprise possède et ce qu'elle doit. Il donne une valeur financière à la structure et une image de l'évolution du patrimoine en respectant le principe du coût historique. C'est une photographie à un moment donné (état statique).",
+      "source": "p. 4 et 11"
+     },
+     {
+      "id": "b13",
+      "type": "regle",
+      "texte": "Coût historique : une dépréciation d'actif est constatée (provisions), mais une appréciation n'est jamais traduite : le bilan comptable ne donne pas la valeur de marché des biens ni des actifs immatériels créés par l'entreprise.",
+      "source": "p. 4-5"
+     },
+     {
+      "id": "b14",
+      "type": "tableau",
+      "titre": "Structure du bilan",
+      "colonnes": [
+       "Actif",
+       "Passif"
+      ],
+      "lignes": [
+       [
+        "Actif immobilisé : immobilisations incorporelles, corporelles, financières",
+        "Capitaux propres : capital, réserves, résultat de l'exercice"
+       ],
+       [
+        "Actif circulant : stocks, créances clients, créances diverses, VMP, disponibilités",
+        "Provisions pour risques"
+       ],
+       [
+        "Comptes de régularisation",
+        "Dettes financières, dettes d'exploitation, dettes diverses ; comptes de régularisation"
+       ]
+      ],
+      "source": "p. 5"
+     },
+     {
+      "id": "b15",
+      "type": "retenir",
+      "titre": "Bilan financier",
+      "texte": "Le bilan financier (en valeur de marché) est à privilégier en analyse financière ; les retraitements pour une lecture financière sont vus avec le bilan fonctionnel.",
+      "source": "p. 5",
+      "tombe": [
+       "fi-2020-d1-q1-5",
+       "fi-2020-d1-q1-6"
+      ]
+     },
+     {
+      "id": "b16",
+      "type": "tableau",
+      "titre": "Lecture fonctionnelle du bilan des comptes sociaux : 3 cycles",
+      "colonnes": [
+       "Cycle",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Investissement (actif, classe 2)",
+        "Ensemble des biens immobilisés"
+       ],
+       [
+        "Financement (passif, classe 1)",
+        "Capitaux propres et emprunts, hors concours bancaires courants"
+       ],
+       [
+        "Exploitation (classes 3, 4 et 5)",
+        "Actif et passif circulants"
+       ]
+      ],
+      "source": "p. 5-6"
+     },
+     {
+      "id": "b17",
+      "type": "definition",
+      "titre": "Réserves",
+      "texte": "Résultats antérieurs non distribués.",
+      "source": "p. 12"
+     },
+     {
+      "id": "b18",
+      "type": "definition",
+      "titre": "Concours bancaire courant (CBC)",
+      "texte": "Découvert bancaire (solde créditeur de banque).",
+      "source": "p. 12"
+     },
+     {
+      "id": "b19",
+      "type": "exemple",
+      "titre": "Marie (bilan, k€)",
+      "texte": "Cycle d'investissement net N = 28 500 + 8 000 + 14 000 = 50 500. Cycle de financement N = 39 800 + 16 500 − 1 200 = 55 100. Valeur brute des immobilisations N = 65 000 (40 000 + 10 000 + 15 000) ; pour N-1 seul le net figure au bilan : voir le tableau des immobilisations. CBC : 1 200 en N, 400 en N-1. Emprunts à terme = emprunts − CBC : N = 16 500 − 1 200 = 15 300 ; N-1 = 18 000 − 400 = 17 600.",
+      "source": "p. 11-12"
+     },
+     {
+      "id": "b20",
+      "type": "piege",
+      "texte": "Les emprunts et dettes financières du bilan incluent les concours bancaires courants : pour les emprunts à terme, retirer le découvert.",
+      "source": "p. 12"
+     },
+     {
+      "id": "b21",
+      "type": "piege",
+      "texte": "Les biens de l'actif ne sont pas à leur valeur de marché (valeur historique) : ils sont dépréciés en cas de risque, jamais réévalués.",
+      "source": "p. 12"
+     }
+    ],
+    "source": "p. 4-6"
+   },
+   {
+    "titre": "III. Le compte de résultat",
+    "blocs": [
+     {
+      "id": "b22",
+      "type": "definition",
+      "titre": "Compte de résultat",
+      "texte": "Document obligatoire qui présente l'ensemble des produits et des charges d'une période et détermine le résultat de l'exercice (produits − charges ; positif = bénéfice, négatif = perte).",
+      "source": "p. 6-7"
+     },
+     {
+      "id": "b23",
+      "type": "tableau",
+      "titre": "Trois présentations",
+      "colonnes": [
+       "Présentation",
+       "Principe"
+      ],
+      "lignes": [
+       [
+        "Par destination",
+        "Chiffre d'affaires / coûts"
+       ],
+       [
+        "Par nature",
+        "Opérations classées par nature : méthode adoptée par la France, base de l'analyse traditionnelle à l'épreuve de finance"
+       ],
+       [
+        "Différentiel",
+        "Charges selon leur variabilité (fixes et variables)"
+       ]
+      ],
+      "source": "p. 6"
+     },
+     {
+      "id": "b24",
+      "type": "etapes",
+      "titre": "Niveaux de résultat (par nature)",
+      "etapes": [
+       "Produits d'exploitation − charges d'exploitation = résultat d'exploitation",
+       "± Quotes-parts de résultat sur opérations faites en commun (rare : GIE par exemple)",
+       "Produits financiers − charges financières = résultat financier",
+       "Résultat d'exploitation + résultat financier = résultat courant avant impôts",
+       "Produits exceptionnels − charges exceptionnelles = résultat exceptionnel",
+       "− Participation des salariés − impôts sur les bénéfices = résultat de l'exercice"
+      ],
+      "source": "p. 7"
+     },
+     {
+      "id": "b25",
+      "type": "liste",
+      "titre": "Points à connaître",
+      "items": [
+       "Trois grands niveaux : exploitation, financier, exceptionnel.",
+       "Dotations (amortissements, dépréciations, provisions) en charges ; reprises en produits.",
+       "Produits de cession d'immobilisations (757, réforme du PCG 2025) : autres produits d'exploitation.",
+       "Quote-part des subventions d'investissement virée au résultat (747) : dans le poste subventions d'exploitation.",
+       "VNC des immobilisations cédées (657) = valeur d'origine − amortissements cumulés. Prix de cession > VNC : plus-value ; < VNC : moins-value.",
+       "Production immobilisée : biens fabriqués par l'entreprise pour elle-même."
+      ],
+      "source": "p. 7-8"
+     },
+     {
+      "id": "b26",
+      "type": "formule",
+      "titre": "Consommation (stocks achetés)",
+      "formule": "Consommation = SI + achats − SF = achats + (SI − SF)",
+      "termes": "Variation de stocks = SI − SF. Positive : déstockage, inscrite en charge avec le signe + ; négative : stockage, signe −.",
+      "source": "p. 8"
+     },
+     {
+      "id": "b27",
+      "type": "formule",
+      "titre": "Production réelle (stocks produits)",
+      "formule": "Production réelle = ventes de produits finis + (SF − SI)",
+      "termes": "Vient de SI + production réelle − ventes = SF.",
+      "source": "p. 8"
+     },
+     {
+      "id": "b28",
+      "type": "piege",
+      "texte": "La charge, c'est la consommation et pas seulement les achats ; le produit, c'est la production réelle et pas seulement la production vendue. Côté produits, la variation se calcule SF − SI.",
+      "source": "p. 8"
+     },
+     {
+      "id": "b29",
+      "type": "exemple",
+      "titre": "Marie (CR par nature, k€)",
+      "texte": "Négoce (ventes de marchandises) et services (réparations). CA net 70 100 : addition des CA négoce, biens et services, ce n'est pas un poste comptable ; le CA à l'international n'est pas disponible dans cette présentation. Résultats N / N-1 : exploitation 6 350 / 5 250 ; financier −2 350 / −300 ; courant avant impôt 4 000 / 4 950 ; exceptionnel −300 / −200 ; net 2 470 / 3 170. Charges et produits calculés N / N-1 : reprises sur provisions d'exploitation 200 / – ; variation de stocks de marchandises −500 / −2 500 ; DA d'exploitation 7 500 / 6 000 ; dotations aux provisions d'exploitation 350 / 300 ; reprises sur provisions financières 20 ; dotation financière aux provisions 1 000. Produits de participation 100 (N) et 900 (N-1). Le résultat 2 470 se retrouve en solde du CR et dans les capitaux propres.",
+      "source": "p. 13-14"
+     },
+     {
+      "id": "b30",
+      "type": "liste",
+      "titre": "Classements à connaître (Marie)",
+      "items": [
+       "Salaires et traitements = salaires bruts ; charges sociales = charges patronales.",
+       "Charges d'intérim : autres achats et charges externes.",
+       "Revenus des participations : produits financiers de participation."
+      ],
+      "source": "p. 14"
+     },
+     {
+      "id": "b31",
+      "type": "definition",
+      "titre": "Compte de résultat par destination",
+      "texte": "Document interne issu de la comptabilité analytique, sans obligation de publication, destiné aux dirigeants. Structure : coût de production des ventes, coût de distribution, coût administratif.",
+      "source": "p. 15"
+     },
+     {
+      "id": "b32",
+      "type": "exemple",
+      "titre": "Maris (CR par destination, k€)",
+      "texte": "CA 70 100 (N) et 61 300 (N-1) ; coût des biens vendus 44 630 et 37 590 ; frais commerciaux 13 320 et 12 260 ; frais administratifs 5 600 et 6 100 ; résultat opérationnel 6 550 et 5 350. La marge opérationnelle est une marge sur coût de production : son taux baisse de 38,7 % à 36,3 % (≈ (70 100 − 44 630) / 70 100).",
+      "source": "p. 15"
+     },
+     {
+      "id": "b33",
+      "type": "piege",
+      "texte": "Le résultat opérationnel (comptabilité analytique, liberté dans les coûts et marges) peut différer du résultat d'exploitation par nature. Limite : comptabilité analytique non normée, comparaisons entre entreprises faussées.",
+      "source": "p. 15"
+     }
+    ],
+    "source": "p. 6-8"
+   },
+   {
+    "titre": "IV. L'annexe",
+    "blocs": [
+     {
+      "id": "b34",
+      "type": "definition",
+      "titre": "Annexe",
+      "texte": "Forme avec le bilan et le compte de résultat un tout indissociable (décret du 29 novembre 1983) ; comporte « toutes les informations d'importance significative destinées à compléter et à commenter celles données par le bilan et le compte de résultat ». Elle fournit des informations absentes des états financiers qui aident à leur compréhension.",
+      "source": "p. 8 et 16"
+     },
+     {
+      "id": "b35",
+      "type": "liste",
+      "titre": "Les 4 rubriques",
+      "items": [
+       "Faits caractéristiques de l'exercice : CA, effectifs…",
+       "Règles et méthodes comptables : valorisation des stocks et des immobilisations, changements de méthode.",
+       "Compléments d'information sur le bilan et le CR : composition des immobilisations, des créances, sous-traitants…",
+       "Engagements hors bilan : crédit-bail, effets escomptés non échus, cautions données ou reçues, engagements de retraite ; recours à l'intérim."
+      ],
+      "source": "p. 8 et 10"
+     },
+     {
+      "id": "b36",
+      "type": "formule",
+      "titre": "Tableau des immobilisations (2054)",
+      "formule": "VB fin = VB début + acquisitions (valeur brute) − cessions (valeur d'origine)",
+      "exemple": "Total 1 190 000 + 300 000 − 40 000 = 1 450 000 (constructions 1 000 000 + 200 000 ; matériel 150 000 + 100 000 ; agencement 40 000 cédé).",
+      "source": "p. 9"
+     },
+     {
+      "id": "b37",
+      "type": "formule",
+      "titre": "Tableau des amortissements (2055)",
+      "formule": "Amortissements fin = début + dotations (681) − diminutions (amortissements soldés lors des cessions)",
+      "exemple": "Dotation 65 k€, diminutions 20 k€ : les amortissements progressent de 45 k€.",
+      "source": "p. 9"
+     },
+     {
+      "id": "b38",
+      "type": "formule",
+      "titre": "Tableau des provisions (2056)",
+      "formule": "Provisions fin = début + dotations (681) − reprises (781)",
+      "exemple": "Créances clients 25 000 + 14 000 − 2 000 = 37 000 ; stocks 100 000 + 50 000 − 100 000 = 50 000 : dotations 64 k€, reprises 102 k€, baisse de 38 k€.",
+      "source": "p. 10"
+     },
+     {
+      "id": "b39",
+      "type": "retenir",
+      "titre": "Tableau des échéances des créances et dettes (2057)",
+      "texte": "Établi pour la seule année N : échéances à 1 an au plus, à plus d'1 an (et 5 ans au plus), à plus de 5 ans. Les lignes « emprunts souscrits » (150 000) et « remboursés » (40 000) expliquent la variation du compte Emprunts. Utile pour construire le bilan financier.",
+      "source": "p. 10"
+     },
+     {
+      "id": "b40",
+      "type": "exemple",
+      "titre": "Marie (tableaux annexes N, k€)",
+      "texte": "Immobilisations 64 600 → 65 000 : acquisition de matériel de bureau 400, aucune cession. Amortissements 6 000 (début) → 13 500 (fin), dotation 7 500. Provisions : dotations d'exploitation 350 (créances 50 + stocks 300), financières 1 000 (participations) ; reprises d'exploitation 200 (créances), financières 20 (VMP). Emprunts : nouvel emprunt 200, remboursement 2 500, soit −2 300 en tenant compte des CBC (15 300 contre 17 600). Créances clients brutes N-1 = 6 700 + 300 = 7 000. VMP brutes N-1 = 150 + 20 = 170. Stock de marchandises 2 500 → 3 000 : variation SI − SF = −500, le stock a augmenté.",
+      "source": "p. 16-17"
+     },
+     {
+      "id": "b41",
+      "type": "liste",
+      "titre": "Lecture de l'annexe (Marie)",
+      "items": [
+       "Informations réglementaires : durées d'amortissement, valorisation des stocks (prix d'achat moyen), rémunération des dirigeants (non fournie : elle révélerait une rémunération individuelle, art. L. 132-28 du Code du travail cité).",
+       "Informations utiles à l'analyse : information sectorielle (CA à l'international 60 %, contre 58 % en N-1), engagements hors bilan."
+      ],
+      "source": "p. 18-19"
+     },
+     {
+      "id": "b42",
+      "type": "tableau",
+      "titre": "Taux d'amortissement de Marie",
+      "colonnes": [
+       "Bien",
+       "Taux"
+      ],
+      "lignes": [
+       [
+        "Bâtiments industriels, commerciaux, administratifs",
+        "5 % (20 ans)"
+       ],
+       [
+        "Matériels industriels",
+        "16,67 %"
+       ],
+       [
+        "Matériel de transport",
+        "25 %"
+       ],
+       [
+        "Matériel de bureau",
+        "16,67 %"
+       ],
+       [
+        "Matériel informatique",
+        "33,33 %"
+       ]
+      ],
+      "source": "p. 18"
+     },
+     {
+      "id": "b43",
+      "type": "retenir",
+      "titre": "Durées d'amortissement",
+      "texte": "Les taux relèvent des usages de la profession et surtout d'indications fiscales. Bâtiments sur 20 ans : durée traditionnelle, alors que leur vie est souvent plus longue. L'approche par composants (1er janvier 2005) pose la question de la durée économique, c'est-à-dire la durée réelle d'exploitation.",
+      "source": "p. 18"
+     },
+     {
+      "id": "b44",
+      "type": "liste",
+      "titre": "Méthodes de valorisation des stocks",
+      "items": [
+       "Coût moyen pondéré",
+       "LIFO",
+       "FIFO",
+       "Chaque méthode a un impact différent sur le résultat."
+      ],
+      "source": "p. 18"
+     },
+     {
+      "id": "b45",
+      "type": "liste",
+      "titre": "Dépôt au greffe du tribunal de commerce",
+      "items": [
+       "Concerne SARL, EURL, sociétés de personnes (SNC, SCS ; les SNC sous certaines conditions), sociétés par actions (SA, SAS, SCA).",
+       "Documents : bilan, compte de résultat, annexes, rapport de gestion, PV de l'assemblée d'approbation (ou extrait avec l'affectation votée), le cas échéant rapport du commissaire aux comptes."
+      ],
+      "source": "p. 19"
+     },
+     {
+      "id": "b46",
+      "type": "formule",
+      "titre": "Crédit-bail lu dans l'annexe (comme si l'entreprise était propriétaire)",
+      "formule": "Dotation = (valeur d'origine − valeur résiduelle) / durée ; charges financières = redevance − dotation",
+      "termes": "Le bien serait à l'actif pour sa valeur d'origine et les dettes financières majorées du même montant ; chaque année, amortissement du bien et de l'emprunt d'un montant équivalent (hypothèse : durée du contrat = durée d'amortissement).",
+      "exemple": "Bien 50 000 €, valeur de fin de contrat 5 000 €, 6 ans, redevance 8 916,30 € payable d'avance : dotation = (50 000 − 5 000) / 6 = 7 500 € ; charges financières = 8 916,30 − 7 500 = 1 416,30 €.",
+      "source": "p. 18-19"
+     }
+    ],
+    "source": "p. 8-10 et 16-19"
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Approche par composants",
+    "valeur": "1er janvier 2005",
+    "source": "p. 18"
+   },
+   {
+    "libelle": "Durée traditionnelle des bâtiments",
+    "valeur": "20 ans (5 %)",
+    "source": "p. 18"
+   },
+   {
+    "libelle": "Matériels industriels / bureau",
+    "valeur": "16,67 %",
+    "source": "p. 18"
+   },
+   {
+    "libelle": "Matériel de transport",
+    "valeur": "25 %",
+    "source": "p. 18"
+   },
+   {
+    "libelle": "Matériel informatique",
+    "valeur": "33,33 %",
+    "source": "p. 18"
+   },
+   {
+    "libelle": "Décret sur l'annexe",
+    "valeur": "29 novembre 1983",
+    "source": "p. 8"
+   },
+   {
+    "libelle": "Tableaux de la liasse",
+    "valeur": "2054 immobilisations, 2055 amortissements, 2056 provisions, 2057 échéances",
+    "source": "p. 8"
+   },
+   {
+    "libelle": "Comptes à connaître",
+    "valeur": "757 produits de cession, 657 VNC des éléments cédés, 747 quote-part de subvention, 681 dotations, 781 reprises",
+    "source": "p. 7-10"
+   }
+  ]
+ },
+ "formules": [
+  {
+   "nom": "Rentabilité",
+   "formule": "Résultat obtenu / capitaux investis (actif économique)",
+   "termes": "Rapport entre ce qui a été obtenu et ce qui a été investi."
+  },
+  {
+   "nom": "Profitabilité",
+   "formule": "Résultat / chiffre d'affaires",
+   "termes": "Revenu que peut rapporter une ressource."
+  },
+  {
+   "nom": "Consommation (stocks achetés)",
+   "formule": "Consommation = SI + achats − SF = achats + (SI − SF)",
+   "termes": "Variation de stocks = SI − SF. Positive : déstockage, inscrite en charge avec le signe + ; négative : stockage, signe −."
+  },
+  {
+   "nom": "Production réelle (stocks produits)",
+   "formule": "Production réelle = ventes de produits finis + (SF − SI)",
+   "termes": "Vient de SI + production réelle − ventes = SF."
+  },
+  {
+   "nom": "Tableau des immobilisations (2054)",
+   "formule": "VB fin = VB début + acquisitions (valeur brute) − cessions (valeur d'origine)"
+  },
+  {
+   "nom": "Tableau des amortissements (2055)",
+   "formule": "Amortissements fin = début + dotations (681) − diminutions (amortissements soldés lors des cessions)"
+  },
+  {
+   "nom": "Tableau des provisions (2056)",
+   "formule": "Provisions fin = début + dotations (681) − reprises (781)"
+  },
+  {
+   "nom": "Crédit-bail lu dans l'annexe (comme si l'entreprise était propriétaire)",
+   "formule": "Dotation = (valeur d'origine − valeur résiduelle) / durée ; charges financières = redevance − dotation",
+   "termes": "Le bien serait à l'actif pour sa valeur d'origine et les dettes financières majorées du même montant ; chaque année, amortissement du bien et de l'emprunt d'un montant équivalent (hypothèse : durée du contrat = durée d'amortissement)."
+  }
+ ],
+ "cartes": [
+  {
+   "id": "fi-01-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qu'est-ce que le diagnostic financier ?",
+   "verso": "L'étude des données comptables qui met en évidence forces et faiblesses pour juger une situation et suggérer des décisions opérationnelles et stratégiques.",
+   "source": "I.A, p. 2"
+  },
+  {
+   "id": "fi-01-c02",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Les 4 objectifs du diagnostic financier ?",
+   "verso": "Apprécier la situation financière ; mesurer performances et risques ; décider financement et investissement ; proposer des mesures correctrices.",
+   "source": "I.A, p. 2"
+  },
+  {
+   "id": "fi-01-c03",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Diagnostic extra-financier : sur quoi repose-t-il ?",
+   "verso": "Sur l'évaluation de la performance globale en durabilité et éthique, par des critères ESG.",
+   "source": "I.B, p. 2"
+  },
+  {
+   "id": "fi-01-c04",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Deux indicateurs sociaux ESG cités par le cours ?",
+   "verso": "Par exemple : taux d'accidents du travail, taux de formation, taux d'absentéisme, égalité des genres, dialogue social.",
+   "source": "I.B, p. 2"
+  },
+  {
+   "id": "fi-01-c05",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Qu'apprécie le banquier à court terme ?",
+   "verso": "La solvabilité, le fonds de roulement, le BFR et la trésorerie.",
+   "source": "I.C, p. 3"
+  },
+  {
+   "id": "fi-01-c06",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Rentabilité contre profitabilité ?",
+   "verso": "Rentabilité = résultat / capitaux investis (actif économique) ; profitabilité = résultat / CA.",
+   "source": "I.E, p. 4"
+  },
+  {
+   "id": "fi-01-c07",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "ETE et ITE ?",
+   "verso": "Excédent ou insuffisance de trésorerie d'exploitation : tient compte des décalages entre flux réels et encaissements/décaissements.",
+   "source": "I.D, p. 4"
+  },
+  {
+   "id": "fi-01-c08",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : le bilan comptable réévalue un terrain qui a pris de la valeur.",
+   "verso": "Faux : coût historique ; on déprécie en cas de baisse, jamais on ne réévalue.",
+   "source": "II.A, p. 4-5",
+   "tombe": [
+    "fi-2020-d1-q1-6"
+   ]
+  },
+  {
+   "id": "fi-01-c09",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Que contient le cycle de financement ?",
+   "verso": "Capitaux propres et emprunts, hors concours bancaires courants (classe 1).",
+   "source": "II.A, p. 5"
+  },
+  {
+   "id": "fi-01-c10",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Consommation de marchandises ?",
+   "verso": "Achats + (SI − SF). Variation positive = déstockage.",
+   "source": "II.B, p. 8"
+  },
+  {
+   "id": "fi-01-c11",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Production réelle ?",
+   "verso": "Ventes de produits finis + (SF − SI).",
+   "source": "II.B, p. 8"
+  },
+  {
+   "id": "fi-01-c12",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Où vont les comptes 757 et 747 ?",
+   "verso": "757 (prix de cession) : autres produits d'exploitation ; 747 (quote-part de subvention d'investissement) : subventions d'exploitation.",
+   "source": "II.B, p. 7"
+  },
+  {
+   "id": "fi-01-c13",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Les 4 rubriques de l'annexe ?",
+   "verso": "Faits caractéristiques ; règles et méthodes comptables ; compléments sur bilan et CR ; engagements hors bilan.",
+   "source": "II.C, p. 8"
+  },
+  {
+   "id": "fi-01-c14",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Tableau des immobilisations : formule ?",
+   "verso": "VB fin = VB début + acquisitions − cessions (valeur d'origine).",
+   "source": "II.C, p. 9"
+  },
+  {
+   "id": "fi-01-c15",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Tableau des amortissements : formule ?",
+   "verso": "Amortissements fin = début + dotations − amortissements soldés lors des cessions.",
+   "source": "II.C, p. 9"
+  },
+  {
+   "id": "fi-01-c16",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : le CA net du compte de résultat est un poste comptable.",
+   "verso": "Faux : c'est l'addition des CA (négoce, biens, services).",
+   "source": "Appl. II, p. 14"
+  },
+  {
+   "id": "fi-01-c17",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Où sont enregistrées les charges d'intérim ?",
+   "verso": "En autres achats et charges externes.",
+   "source": "Appl. II, p. 14"
+  },
+  {
+   "id": "fi-01-c18",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Crédit-bail : dotation et intérêts ?",
+   "verso": "Dotation = (valeur d'origine − valeur résiduelle) / durée ; intérêts = redevance − dotation.",
+   "source": "Appl. V, p. 19"
+  },
+  {
+   "id": "fi-01-c19",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Crédit-bail Marie : 50 000 €, VR 5 000, 6 ans, redevance 8 916,30 €. Dotation et intérêts ?",
+   "verso": "7 500 € ; 8 916,30 − 7 500 = 1 416,30 €.",
+   "source": "Appl. V, p. 19"
+  },
+  {
+   "id": "fi-01-c20",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Le CR par destination est-il publié ?",
+   "verso": "Non : document interne (comptabilité analytique), destiné aux dirigeants, non normé.",
+   "source": "Appl. III, p. 15"
+  },
+  {
+   "id": "fi-01-c21",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Approche par composants : depuis quand ?",
+   "verso": "1er janvier 2005 : elle pose la question de la durée économique.",
+   "source": "Appl. V, p. 18"
+  },
+  {
+   "id": "fi-01-c22",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Que déposer au greffe ?",
+   "verso": "Bilan, CR, annexes, rapport de gestion, PV d'approbation (ou extrait d'affectation), rapport du CAC le cas échéant.",
+   "source": "Appl. V, p. 19"
+  },
+  {
+   "id": "fi-01-c23",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Marie : emprunts à terme en N ?",
+   "verso": "16 500 − 1 200 de CBC = 15 300 k€.",
+   "source": "Appl. I, p. 12"
+  },
+  {
+   "id": "fi-01-c24",
+   "niveau": "bonus",
+   "type": "retenir",
+   "recto": "Méthodes de valorisation des stocks citées ?",
+   "verso": "CMP, LIFO, FIFO : chacune a un impact sur le résultat.",
+   "source": "Appl. V, p. 18"
+  },
+  {
+   "id": "fi-01-c25",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Quel bilan privilégier en analyse financière ?",
+   "verso": "Le bilan financier, en valeur de marché.",
+   "source": "II.A, p. 5",
+   "tombe": [
+    "fi-2020-d1-q1-5"
+   ]
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Intérêt et composition du bilan financier (le cours le présente comme le bilan à privilégier, en valeur de marché)",
+   "question": "Expliquer l'intérêt du bilan financier et présenter ses éléments.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "fi-2020-d1-q1-5",
+   "fois": 1,
+   "note": "Le cours n'en détaille pas la construction."
+  },
+  {
+   "regle": "Construire un bilan financier (valeur de marché, échéances)",
+   "question": "Construire le bilan financier 2019.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.6",
+   "ref": "fi-2020-d1-q1-6",
+   "fois": 1,
+   "note": "Construction non détaillée dans ce chapitre : voir la remarque du professeur (retraitements)."
+  }
+ ],
+ "deja_tombe_statut": "Ce chapitre sert de base à tous les sujets ; seul le bilan financier y a été directement interrogé (2020).",
+ "points_cles": [
+  {
+   "texte": "Définition et 4 objectifs du diagnostic financier ; temps et espace."
+  },
+  {
+   "texte": "Diagnostic extra-financier : critères ESG avec deux indicateurs par critère."
+  },
+  {
+   "texte": "Les acteurs et ce qui intéresse chacun (banquier court terme / long terme)."
+  },
+  {
+   "texte": "Les 6 travaux : croissance, profitabilité, rentabilité, trésorerie d'exploitation, analyse statique, analyse dynamique."
+  },
+  {
+   "texte": "Rentabilité ≠ profitabilité (dénominateur)."
+  },
+  {
+   "texte": "Coût historique ; bilan financier à privilégier ; 3 cycles."
+  },
+  {
+   "texte": "3 présentations du CR et niveaux de résultat ; 757, 747, 657."
+  },
+  {
+   "texte": "Consommation = achats + SI − SF ; production réelle = ventes + SF − SI."
+  },
+  {
+   "texte": "4 rubriques de l'annexe et formules des tableaux 2054, 2055, 2056 ; tableau des échéances."
+  },
+  {
+   "texte": "Crédit-bail : dotation et intérêts (exemple 50 000 €)."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Diagnostic financier, extra-financier, acteurs, travaux",
+   "parties": "I (p. 2-4)"
+  },
+  {
+   "titre": "Bilan, compte de résultat, annexe",
+   "parties": "II (p. 4-10)"
+  },
+  {
+   "titre": "Applications Marie et Maris : refaire les questions",
+   "parties": "III à VII (p. 11-19)"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "fi-01-s1",
+   "invente": true,
+   "matiere": "fi",
+   "chapitres": [
+    "fi-01"
+   ],
+   "titre": "Lire les comptes de la SAS Brévan",
+   "duree": 180,
+   "documents": "Aucun document autorisé. Calculatrice en mode examen (ou type « collège »).",
+   "consignes": "Sujet inventé à partir du cours du chapitre 1 (ce n'est pas un sujet officiel). 3 dossiers indépendants, une copie par dossier. Les calculs doivent apparaître ; arrondir à l'euro ou au dixième de point.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "La démarche de diagnostic",
+     "points": 6,
+     "contexte": "La SAS Brévan fabrique et répare des vélos à assistance électrique. Sa présidente veut ouvrir son capital à un fonds d'investissement et négocier un emprunt. Elle souhaite aussi répondre aux questions de son principal client, une enseigne de sport, sur sa politique environnementale et sociale.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 1.5,
+       "texte": "Définissez le diagnostic financier et présentez ses objectifs. Précisez comment le situer dans le temps et dans l'espace."
+      },
+      {
+       "num": "1.2",
+       "points": 1.5,
+       "texte": "Présentez le diagnostic extra-financier et proposez un indicateur pertinent pour Brévan pour chaque critère ESG."
+      },
+      {
+       "num": "1.3",
+       "points": 1.5,
+       "texte": "Le fonds d'investissement et la banque n'attendent pas les mêmes informations : précisez ce qui intéresse chacun."
+      },
+      {
+       "num": "1.4",
+       "points": 1.5,
+       "texte": "La présidente confond rentabilité et profitabilité. Expliquez la différence."
+      }
+     ],
+     "annexes": []
+    },
+    {
+     "num": 2,
+     "titre": "Le bilan et le compte de résultat",
+     "points": 8,
+     "contexte": "Vous disposez d'extraits des comptes de Brévan (en k€).",
+     "annexes": [
+      {
+       "titre": "Annexe 1 · Extrait du bilan au 31/12/N (k€)",
+       "colonnes": [
+        "",
+        "Brut",
+        "Amort./dépr.",
+        "Net N",
+        "Net N-1"
+       ],
+       "lignes": [
+        [
+         "Constructions",
+         "2 400",
+         "900",
+         "1 500",
+         "1 620"
+        ],
+        [
+         "Installations techniques",
+         "1 800",
+         "1 050",
+         "750",
+         "690"
+        ],
+        [
+         "Participations",
+         "300",
+         "",
+         "300",
+         "300"
+        ],
+        [
+         "Stocks de matières",
+         "420",
+         "20",
+         "400",
+         "350"
+        ],
+        [
+         "Stocks de produits finis",
+         "610",
+         "",
+         "610",
+         "520"
+        ],
+        [
+         "Clients",
+         "1 150",
+         "50",
+         "1 100",
+         "980"
+        ],
+        [
+         "Disponibilités",
+         "90",
+         "",
+         "90",
+         "140"
+        ],
+        [
+         "Capitaux propres (dont résultat 310)",
+         "",
+         "",
+         "2 100",
+         "1 870"
+        ],
+        [
+         "Emprunts et dettes financières (dont CBC 180 en N, 60 en N-1)",
+         "",
+         "",
+         "1 580",
+         "1 680"
+        ],
+        [
+         "Fournisseurs",
+         "",
+         "",
+         "620",
+         "590"
+        ],
+        [
+         "Dettes fiscales et sociales",
+         "",
+         "",
+         "450",
+         "440"
+        ]
+       ]
+      },
+      {
+       "titre": "Annexe 2 · Extrait du compte de résultat N (k€)",
+       "colonnes": [
+        "Charges",
+        "N",
+        "Produits",
+        "N"
+       ],
+       "lignes": [
+        [
+         "Achats de matières",
+         "2 100",
+         "Ventes de produits finis",
+         "5 200"
+        ],
+        [
+         "Variation de stocks de matières",
+         "?",
+         "Production stockée",
+         "?"
+        ],
+        [
+         "Autres achats et charges externes (dont intérim 140)",
+         "980",
+         "Production immobilisée",
+         "60"
+        ],
+        [
+         "Salaires et traitements",
+         "1 150",
+         "Produits de cessions d'immobilisations (757)",
+         "45"
+        ],
+        [
+         "Charges sociales",
+         "460",
+         "Quote-part de subvention virée au résultat (747)",
+         "12"
+        ],
+        [
+         "Dotations aux amortissements",
+         "240",
+         "",
+         ""
+        ],
+        [
+         "VNC des immobilisations cédées (657)",
+         "30",
+         "",
+         ""
+        ]
+       ],
+       "note": "Stock initial de matières 370 (brut), stock final 420 (brut). Stock de produits finis : 520 au début, 610 à la fin."
+      }
+     ],
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 1.5,
+       "texte": "Calculez le montant net du cycle d'investissement et du cycle de financement en N."
+      },
+      {
+       "num": "2.2",
+       "points": 1,
+       "texte": "Calculez les emprunts à terme en N et N-1 et commentez."
+      },
+      {
+       "num": "2.3",
+       "points": 2,
+       "texte": "Calculez la variation de stocks de matières, la consommation de matières et la production de l'exercice."
+      },
+      {
+       "num": "2.4",
+       "points": 1.5,
+       "texte": "Calculez la plus ou moins-value sur cession et indiquez où sont classés les comptes 757, 657 et 747."
+      },
+      {
+       "num": "2.5",
+       "points": 2,
+       "texte": "La présidente propose de présenter aux investisseurs son compte de résultat par destination. Donnez votre avis."
+      }
+     ]
+    },
+    {
+     "num": 3,
+     "titre": "Exploiter l'annexe",
+     "points": 6,
+     "contexte": "L'annexe de Brévan fournit les informations suivantes.",
+     "annexes": [
+      {
+       "titre": "Annexe 3 · Extraits de l'annexe",
+       "colonnes": [
+        "Information",
+        "Détail"
+       ],
+       "lignes": [
+        [
+         "Tableau des immobilisations (corporelles, k€)",
+         "Début 4 000 ; acquisitions 320 ; cessions à la valeur d'origine 120"
+        ],
+        [
+         "Tableau des amortissements (k€)",
+         "Début 1 800 ; dotations 240 ; amortissements soldés 90"
+        ],
+        [
+         "Tableau des provisions clients (k€)",
+         "Début 40 ; dotations 25 ; reprises 15"
+        ],
+        [
+         "Emprunts",
+         "Souscrits 150 ; remboursés 370"
+        ],
+        [
+         "Crédit-bail",
+         "Machine de 90 000 €, prise le 02/01/N, 5 ans, valeur de fin de contrat 10 000 €, redevance annuelle payable d'avance 19 850 €"
+        ]
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "num": "3.1",
+       "points": 1,
+       "texte": "Rappelez l'utilité de l'annexe et ses quatre rubriques."
+      },
+      {
+       "num": "3.2",
+       "points": 2,
+       "texte": "Calculez la valeur brute de fin d'exercice des immobilisations corporelles, les amortissements et la provision clients de fin d'exercice. Vérifiez la cohérence avec le bilan."
+      },
+      {
+       "num": "3.3",
+       "points": 1,
+       "texte": "Expliquez la variation des emprunts à terme à partir de l'annexe."
+      },
+      {
+       "num": "3.4",
+       "points": 2,
+       "texte": "Présentez le crédit-bail comme si Brévan était propriétaire : montants à l'actif et au passif, dotation annuelle, charges financières de N."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Le diagnostic financier étudie les données comptables pour mettre en évidence les forces et faiblesses de Brévan, porter un jugement sur sa situation et suggérer des décisions opérationnelles et stratégiques.",
+      "Objectifs : apprécier la situation financière ; mesurer performances et risques financiers ; éclairer les décisions de financement (ici l'emprunt et l'ouverture du capital) et d'investissement ; proposer des mesures correctrices.",
+      "Dans le temps : comparaison sur plusieurs exercices (N-2 à N). Dans l'espace : comparaison avec le secteur (fabricants de cycles)."
+     ],
+     "bareme": "0,5 définition ; 0,5 objectifs ; 0,5 temps et espace."
+    },
+    "1.2": {
+     "texte": [
+      "Le diagnostic extra-financier évalue la performance globale en durabilité et éthique au travers des critères ESG ; il peut faire évoluer la stratégie et orienter les investissements, et répond ici aux attentes du client.",
+      "Environnement : consommation d'énergie de l'atelier, gestion et recyclage des déchets (batteries).",
+      "Social : taux d'accidents du travail, taux de formation, taux d'absentéisme.",
+      "Gouvernance : organisation interne, contrôle, transparence (par exemple publication d'indicateurs)."
+     ],
+     "bareme": "0,5 définition ; 1 pour un indicateur pertinent par critère."
+    },
+    "1.3": {
+     "texte": [
+      "Le fonds (actionnaire) : rentabilité immédiate de l'apport (dividendes) et rentabilité future (plus-value, droits financiers).",
+      "La banque : à long terme, perception des intérêts et remboursement à l'échéance ; elle regarde la solvabilité, le taux d'endettement, la CAF, la rentabilité et les risques, couverts par des garanties. À court terme : solvabilité, fonds de roulement, BFR et trésorerie."
+     ],
+     "bareme": "0,5 actionnaire ; 1 banque (long et court terme)."
+    },
+    "1.4": {
+     "texte": [
+      "La rentabilité rapporte le résultat aux capitaux investis (actif économique) ; la profitabilité rapporte le résultat au chiffre d'affaires.",
+      "Seul le dénominateur change, mais l'interprétation est totalement différente : une entreprise peut être profitable (bonne marge sur ses ventes) et peu rentable si elle immobilise beaucoup de capitaux."
+     ],
+     "bareme": "1 pour les deux définitions ; 0,5 pour l'interprétation."
+    },
+    "2.1": {
+     "texte": [
+      "Cycle d'investissement (actif immobilisé net) = 1 500 + 750 + 300 = 2 550 k€.",
+      "Cycle de financement = capitaux propres + emprunts hors CBC = 2 100 + (1 580 − 180) = 3 500 k€."
+     ],
+     "bareme": "0,75 par cycle."
+    },
+    "2.2": {
+     "texte": [
+      "N : 1 580 − 180 = 1 400 k€ ; N-1 : 1 680 − 60 = 1 620 k€.",
+      "Les emprunts à terme baissent de 220 k€ alors que le découvert triple : Brévan rembourse ses emprunts mais recourt davantage au découvert, ce qui fragilise sa trésorerie."
+     ],
+     "bareme": "0,5 calculs ; 0,5 commentaire."
+    },
+    "2.3": {
+     "texte": [
+      "Variation de stocks de matières = SI − SF = 370 − 420 = −50 k€ (stockage, inscrite en charge avec le signe −).",
+      "Consommation de matières = 2 100 − 50 = 2 050 k€.",
+      "Production stockée = SF − SI = 610 − 520 = +90 k€.",
+      "Production de l'exercice = 5 200 + 90 + 60 = 5 350 k€."
+     ],
+     "bareme": "0,5 par résultat."
+    },
+    "2.4": {
+     "texte": [
+      "Résultat de cession = prix de cession − VNC = 45 − 30 = +15 k€ : plus-value.",
+      "757 : autres produits d'exploitation (réforme du PCG 2025) ; 657 : VNC des immobilisations cédées, en charges ; 747 : quote-part des subventions d'investissement, dans le poste subventions d'exploitation."
+     ],
+     "bareme": "0,5 calcul ; 1 classements."
+    },
+    "2.5": {
+     "texte": [
+      "Le compte de résultat par destination est un document interne issu de la comptabilité analytique, sans obligation de publication, destiné aux dirigeants.",
+      "La comptabilité analytique n'étant pas normée, les coûts et marges sont construits librement : le résultat opérationnel peut différer du résultat d'exploitation par nature et les comparaisons entre entreprises sont faussées.",
+      "Conseil : présenter le compte de résultat par nature (base de l'analyse financière) et, en complément seulement, l'analyse par destination."
+     ],
+     "bareme": "0,5 nature du document ; 1 limites ; 0,5 conseil."
+    },
+    "3.1": {
+     "texte": [
+      "L'annexe forme avec le bilan et le compte de résultat un tout indissociable (décret du 29 novembre 1983) : elle donne les informations significatives qui complètent et commentent ces documents.",
+      "Quatre rubriques : faits caractéristiques ; règles et méthodes comptables ; compléments sur le bilan et le CR ; engagements hors bilan."
+     ],
+     "bareme": "0,5 + 0,5."
+    },
+    "3.2": {
+     "texte": [
+      "Immobilisations corporelles brutes fin = 4 000 + 320 − 120 = 4 200 k€ = 2 400 + 1 800 du bilan : cohérent.",
+      "Amortissements fin = 1 800 + 240 − 90 = 1 950 k€ = 900 + 1 050 : cohérent.",
+      "Provision clients fin = 40 + 25 − 15 = 50 k€ : cohérent avec le bilan (1 150 − 1 100)."
+     ],
+     "bareme": "0,5 par tableau ; 0,5 pour la vérification."
+    },
+    "3.3": {
+     "texte": [
+      "Emprunts souscrits 150 − remboursés 370 = −220 k€, ce qui correspond à la baisse des emprunts à terme (1 620 → 1 400). La hausse des CBC (+120) n'est pas un emprunt : elle relève de la trésorerie."
+     ],
+     "bareme": "1."
+    },
+    "3.4": {
+     "texte": [
+      "Actif : machine pour sa valeur d'origine, 90 000 € ; passif : dettes financières majorées du même montant.",
+      "Dotation annuelle = (90 000 − 10 000) / 5 = 16 000 €.",
+      "Charges financières N = redevance − dotation = 19 850 − 16 000 = 3 850 €.",
+      "Chaque année, le bien est amorti et l'emprunt remboursé d'un montant équivalent."
+     ],
+     "bareme": "0,5 actif/passif ; 0,75 dotation ; 0,75 intérêts."
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "« (757 réforme PCG 2025) » : produits de cession en autres produits d'exploitation.",
+   "raison": "À vérifier avec le professeur selon la présentation du compte de résultat retenue à l'examen (dans le PCG 2025, 757 relève du résultat d'exploitation, alors que les annales antérieures le placent en exceptionnel)."
+  },
+  {
+   "texte": "Rémunération des dirigeants non fournie « conformément à l'article L. 132-28 du Code du travail ».",
+   "raison": "Référence reprise telle quelle du cours ; elle paraît douteuse (cette règle relève du Code de commerce). Non corrigée."
+  },
+  {
+   "texte": "Méthode LIFO citée parmi les méthodes de valorisation des stocks.",
+   "raison": "Elle n'est pas admise dans les comptes individuels en France : à confirmer avec le professeur."
+  },
+  {
+   "texte": "« Ce tableau sera particulièrement utile pour construire le bilan financier dans le chapitre 13 ».",
+   "raison": "Renvoi qui ne correspond pas au plan du cours (le bilan financier n'a pas de chapitre 13)."
+  },
+  {
+   "texte": "Application IV, tableau des emprunts : évolution notée « 1 500 », « − 800 », « 2 300 ».",
+   "raison": "Signes incohérents : emprunts −1 500, CBC +800, emprunts à terme −2 300."
+  },
+  {
+   "texte": "Pages 11, 13 et 16 (tableaux en image) en partie illisibles.",
+   "raison": "Les chiffres retenus viennent des réponses rédigées du cours."
+  }
+ ]
+}

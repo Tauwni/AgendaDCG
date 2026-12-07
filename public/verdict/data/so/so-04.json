@@ -1,0 +1,778 @@
+{
+ "id": "so-04",
+ "matiere": "so",
+ "num": "4",
+ "titre": "La société sans personnalité juridique",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 4 : la société sans personnalité juridique (partie théorique) et applications 1 et 4 corrigées de la partie pratique ch. 3 et 4"
+ },
+ "inventaire": {
+  "definitions": [
+   "SEP, occulte/ostensible [b2,b3]",
+   "Société de fait / créée de fait [b12,b19]"
+  ],
+  "regles": [
+   "Constitution SEP, information fiscale [b4]",
+   "Gérant, pouvoirs [b5,b6]",
+   "Participants [b7]",
+   "Dissolution, liquidation SEP [b8,b9]",
+   "Qualification société créée de fait [b13]",
+   "Conséquences, intérêts [b16,b17]",
+   "Dissolution société créée de fait [b18]",
+   "3 hypothèses de société de fait [b20]"
+  ],
+  "articles": [
+   "Art. 1871, 1872-2, 1873, 1832 [b2,b8,b18,b13]"
+  ],
+  "exemples": [
+   "Statuts Dupuis/Dumont/EXTRA [b10]",
+   "Époux [b14]",
+   "Concubins 2010 [b15]"
+  ],
+  "pieges": [
+   "Participant qui se révèle [b11]",
+   "Société de fait ≠ créée de fait [b21]"
+  ],
+  "chiffres": [],
+  "formules": []
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "Introduction",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "retenir",
+      "texte": "Une société peut être privée de personnalité juridique par négligence des associés (société créée de fait, société de fait) ou volontairement (société en participation). L'absence de personnalité pèse surtout sur la responsabilité des associés.",
+      "source": "intro"
+     }
+    ]
+   },
+   {
+    "titre": "I. La société en participation (SEP)",
+    "blocs": [
+     {
+      "id": "b2",
+      "type": "definition",
+      "titre": "Société en participation",
+      "texte": "Les participants veulent constituer entre eux une société, à durée déterminée ou non, sans l'immatriculer. Sans personnalité morale, la SEP n'a pas de patrimoine, ne peut pas être poursuivie par les créanciers et ne peut pas ester en justice.",
+      "article": "Art. 1871 C. civ.",
+      "source": "I.A.1"
+     },
+     {
+      "id": "b3",
+      "type": "tableau",
+      "titre": "SEP occulte ou ostensible",
+      "texte": "Si chaque associé contracte en son nom personnel, il est seul engagé envers les tiers.",
+      "colonnes": [
+       "",
+       "Occulte",
+       "Ostensible"
+      ],
+      "lignes": [
+       [
+        "Définition",
+        "Inconnue des tiers",
+        "Connue des tiers : les associés agissent au vu et au su des tiers"
+       ],
+       [
+        "Qui agit",
+        "Le gérant, pour le compte des participants, en son nom personnel",
+        "Les associés"
+       ],
+       [
+        "Qui répond des dettes",
+        "Le gérant seul, en principe ; les tiers n'ont pas d'action contre les participants",
+        "Tous les participants : solidairement si la société est commerciale, conjointement si elle est civile"
+       ],
+       [
+        "Capacité commerciale (objet commercial)",
+        "Seul le gérant",
+        "Tous les associés"
+       ]
+      ],
+      "source": "I.A.2, I.B, I.C.2"
+     },
+     {
+      "id": "b4",
+      "type": "conditions",
+      "titre": "Conditions de constitution",
+      "texte": "Statuts facultatifs mais préférables pour régler les rapports entre participants. L'administration fiscale doit toujours être informée de l'existence de la SEP.",
+      "items": [
+       "Conditions communes à tous les contrats (consentement, capacité, contenu licite et certain)",
+       "Au moins 2 associés, personnes physiques ou morales",
+       "Des apports : numéraire, nature ou industrie",
+       "Partage des bénéfices et contribution aux pertes",
+       "Volonté de collaborer ensemble"
+      ],
+      "source": "I.B"
+     },
+     {
+      "id": "b5",
+      "type": "regle",
+      "titre": "Le gérant : statut",
+      "texte": "Un ou plusieurs gérants, personnes physiques ou morales, associés ou tiers, selon les statuts ; à défaut, tous les associés sont gérants. Les participants fixent nomination, fin de mandat et rémunération. Statuts muets : règles de la SNC si l'objet est commercial, de la société civile s'il est civil.",
+      "source": "I.C.1.a"
+     },
+     {
+      "id": "b6",
+      "type": "tableau",
+      "titre": "Les pouvoirs du gérant",
+      "colonnes": [
+       "Rapports",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Avec les tiers",
+        "Il traite en son nom personnel et est seul responsable des actes qu'il passe ; les participants n'ont pas d'action contre les tiers qui ont contracté avec lui ; clauses limitatives inopposables aux tiers"
+       ],
+       [
+        "Avec les participants",
+        "Agir dans l'intérêt de la société, rendre compte de sa gestion, respecter les clauses limitatives ; responsabilité civile et pénale"
+       ]
+      ],
+      "source": "I.C.1.b"
+     },
+     {
+      "id": "b7",
+      "type": "liste",
+      "titre": "Les participants : obligations et droits",
+      "items": [
+       "Obligations : réaliser leurs apports, contribuer aux pertes",
+       "Contrôle de la gestion : statuer sur les comptes présentés par le gérant ; information, consultation et vote selon les statuts, sinon règles de la SNC",
+       "Bénéfices : selon le pacte social, à défaut proportionnellement aux apports",
+       "Cession des titres : à l'unanimité ou selon les statuts, par acte sous seing privé ou notarié, notifiée aux autres associés"
+      ],
+      "source": "I.C.2"
+     },
+     {
+      "id": "b8",
+      "type": "regle",
+      "titre": "Dissolution de la SEP",
+      "texte": "Causes communes à toutes les sociétés. SEP commerciale : règles de la SNC, sauf clause contraire (décès d'un associé, révocation du gérant statutaire, associé sous tutelle ou curatelle ou frappé d'interdiction de gérer). SEP civile : règles de la société civile. SEP à durée indéterminée : dissolution à tout moment par notification d'un associé à tous les autres, de bonne foi et non à contretemps (art. 1872-2). Aucune publicité, faute de personnalité morale.",
+      "article": "Art. 1872-2 C. civ. (dossier documentaire)",
+      "source": "I.D.1"
+     },
+     {
+      "id": "b9",
+      "type": "regle",
+      "titre": "Liquidation de la SEP",
+      "texte": "Chaque associé reprend son apport en nature et reçoit sa part du boni éventuel. Les biens indivis sont partagés, en principe, par tête. Sauf convention contraire, aucun associé ne peut demander le partage des biens indivis tant que la société n'est pas dissoute (art. 1872-2, al. 2).",
+      "source": "I.D.2"
+     },
+     {
+      "id": "b10",
+      "type": "exemple",
+      "titre": "Application 4 corrigée",
+      "texte": "Modèle de statuts de SEP occulte Dupuis (agent commercial), Dumont (agent commerciale) et société EXTRA (1er novembre 2012, durée indéterminée) : pas d'immatriculation ni de personnalité morale, révélée seulement à l'administration fiscale et aux organismes sociaux ; pas de dénomination sociale (nom commercial suivi du nom du gérant Dupuis) ; pas de siège, simple domiciliation ; apports mis à disposition, chaque participant restant propriétaire, biens acquis en commun indivis ; bénéfices et pertes selon les apports ; le décès d'un associé ne dissout pas la société ; le gérant Dupuis traite en son nom et est réputé propriétaire, à l'égard des tiers, des biens qu'il acquiert ; à la liquidation, chacun reprend ses apports.",
+      "source": "application 4"
+     },
+     {
+      "id": "b11",
+      "type": "piege",
+      "texte": "SEP occulte : les tiers ne connaissent que le gérant. Si un participant se révèle aux tiers comme associé (la SEP devient ostensible à son égard), il peut être tenu des engagements.",
+      "source": "I.A.2 et I.C.2"
+     }
+    ]
+   },
+   {
+    "titre": "II. La société créée de fait",
+    "blocs": [
+     {
+      "id": "b12",
+      "type": "tableau",
+      "titre": "Société de fait ≠ société créée de fait",
+      "colonnes": [
+       "",
+       "Société de fait",
+       "Société créée de fait"
+      ],
+      "lignes": [
+       [
+        "Origine",
+        "Volonté des associés de créer une société, atteinte par une irrégularité",
+        "Comportement de personnes qui agissent comme associés sans en avoir conscience"
+       ],
+       [
+        "Constat",
+        "Société constituée puis annulée, radiée, non immatriculée ou dissoute sans publicité, qui poursuit son activité",
+        "Le juge la constate à l'occasion d'un litige"
+       ]
+      ],
+      "source": "II.A"
+     },
+     {
+      "id": "b13",
+      "type": "conditions",
+      "titre": "Qualification de société créée de fait",
+      "texte": "Ces éléments sont cumulatifs, doivent être prouvés séparément et ne se déduisent pas les uns des autres (Cass. civ. 1re, 20 janv. 2010).",
+      "items": [
+       "Au moins deux personnes (physiques ou morales) qui agissent entre elles et envers les tiers comme de véritables associés",
+       "Des apports",
+       "L'intention de participer aux bénéfices ou aux économies et aux pertes",
+       "L'affectio societatis (collaborer sur un pied d'égalité à un projet commun)"
+      ],
+      "article": "Art. 1832 C. civ.",
+      "source": "II.B.1 et application 1",
+      "tombe": [
+       "so-2023-d3-q3-4"
+      ]
+     },
+     {
+      "id": "b14",
+      "type": "exemple",
+      "texte": "Deux époux séparés de biens qui achètent et exploitent ensemble un fonds de commerce, empruntent pour son agencement et commandent du matériel.",
+      "source": "II.B.1"
+     },
+     {
+      "id": "b15",
+      "type": "exemple",
+      "titre": "Application 1 corrigée (commentaire d'arrêt)",
+      "texte": "Concubins (Cass. civ. 1re, 20 janvier 2010) : M. X achète un terrain en 1990, les concubins empruntent ensemble pour y construire une maison, M. X vend en 1999. La cour d'appel de Fort-de-France avait déduit l'affectio societatis de l'apport en numéraire et de la participation aux charges de Mme Y. Cassation : l'affectio societatis doit être prouvée comme les autres éléments, et la vie commune ne suffit pas à l'établir.",
+      "source": "application 1"
+     },
+     {
+      "id": "b16",
+      "type": "regle",
+      "titre": "Conséquences de l'absence de personnalité",
+      "texte": "La société créée de fait n'est titulaire d'aucun droit ni obligation, n'a pas de patrimoine, ne peut pas ester en justice et ne peut pas être poursuivie en responsabilité civile ou pénale.",
+      "source": "II.B.1",
+      "tombe": [
+       "so-2023-d3-q3-4"
+      ]
+     },
+     {
+      "id": "b17",
+      "type": "tableau",
+      "titre": "Intérêts de la qualification",
+      "texte": "Les associés recherchent souvent cette qualification pour partager le boni de liquidation.",
+      "colonnes": [
+       "Rapports",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Associés / créanciers",
+        "Activité commerciale : responsabilité indéfinie et solidaire ; activité civile : indéfinie et conjointe"
+       ],
+       [
+        "Associés entre eux",
+        "Bénéfices et pertes selon ce qui a été prévu, sinon proportionnellement aux apports ; à parts égales si les apports ne peuvent être déterminés"
+       ],
+       [
+        "Biens apportés",
+        "Restent la propriété des associés, qui les récupèrent à la fin"
+       ],
+       [
+        "Biens acquis pendant l'activité",
+        "Indivis, partagés selon ce qui a été prévu ou à parts égales"
+       ]
+      ],
+      "source": "II.B.2",
+      "tombe": [
+       "so-2023-d3-q3-4"
+      ]
+     },
+     {
+      "id": "b18",
+      "type": "regle",
+      "titre": "Dissolution de la société créée de fait",
+      "texte": "Les règles de la SEP lui sont applicables (art. 1873 C. civ.) : elle peut être dissoute à tout moment par la notification d'un associé à tous les autres, de bonne foi et non à contretemps (Cass. com., 10 avril 2019, officine de pharmacie : la cour d'appel ne pouvait pas rejeter la demande sans caractériser la mauvaise foi ou le contretemps).",
+      "article": "Art. 1872-2 et 1873 C. civ.",
+      "source": "dossier documentaire (application L'antre du Hobbit)"
+     }
+    ]
+   },
+   {
+    "titre": "III. La société de fait",
+    "blocs": [
+     {
+      "id": "b19",
+      "type": "definition",
+      "titre": "Société de fait",
+      "texte": "Société créée par la volonté des associés, qui exerce une activité durable et importante, mais sans existence juridique parce qu'elle est atteinte d'une irrégularité.",
+      "source": "II.C"
+     },
+     {
+      "id": "b20",
+      "type": "tableau",
+      "titre": "Les 3 hypothèses de société de fait",
+      "colonnes": [
+       "Hypothèse",
+       "Conséquence"
+      ],
+      "lignes": [
+       [
+        "Société immatriculée dont le juge prononce la nullité",
+        "La nullité n'étant pas rétroactive, les engagements conclus sont respectés : ils sont réputés passés au titre d'une société de fait"
+       ],
+       [
+        "Société en formation qui commence son activité sans être finalement immatriculée",
+        "Seuls certains actes préparatoires sont permis pendant la formation ; si l'activité commence sans immatriculation, la qualification de société de fait peut être retenue"
+       ],
+       [
+        "Société dissoute sans publication au RCS et au RNE",
+        "Seuls les actes nécessaires à la liquidation sont permis ; si les associés poursuivent l'activité, ils agissent au titre d'une société de fait"
+       ]
+      ],
+      "source": "II.C",
+      "tombe": [
+       "so-2023-d3-q3-4"
+      ]
+     },
+     {
+      "id": "b21",
+      "type": "piege",
+      "texte": "Ne pas confondre : la société créée de fait naît d'un comportement sans volonté de créer une société ; la société de fait naît d'une vraie volonté de s'associer, mais d'une société irrégulière.",
+      "source": "II.A et II.C"
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Nombre minimum d'associés d'une SEP",
+    "valeur": "2",
+    "source": "I.B"
+   },
+   {
+    "libelle": "Répartition à défaut de clause (SEP, société créée de fait)",
+    "valeur": "proportionnelle aux apports ; à parts égales si apports indéterminables",
+    "source": "I.C.2, II.B.2"
+   },
+   {
+    "libelle": "Partage des biens indivis à la liquidation de la SEP",
+    "valeur": "par tête, en principe",
+    "source": "I.D.2"
+   },
+   {
+    "libelle": "Concubins",
+    "valeur": "Cass. civ. 1re, 20 janvier 2010",
+    "source": "application 1"
+   },
+   {
+    "libelle": "Dissolution par notification",
+    "valeur": "Cass. com., 10 avril 2019 ; art. 1872-2 et 1873 C. civ.",
+    "source": "dossier documentaire"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-04-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qu'est-ce qu'une SEP ?",
+   "verso": "Une société que les associés conviennent de ne pas immatriculer : pas de personnalité morale.",
+   "source": "I.A"
+  },
+  {
+   "id": "so-04-c02",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Conséquences de l'absence de personnalité d'une SEP ?",
+   "verso": "Pas de patrimoine, pas de poursuite par les créanciers, pas d'action en justice.",
+   "source": "I.A"
+  },
+  {
+   "id": "so-04-c03",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "SEP occulte / ostensible ?",
+   "verso": "Occulte : inconnue des tiers ; ostensible : les associés agissent au vu et au su des tiers.",
+   "source": "I.A.2"
+  },
+  {
+   "id": "so-04-c04",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "SEP occulte : qui répond des dettes envers les tiers ?",
+   "verso": "Le gérant seul, qui traite en son nom personnel.",
+   "source": "I.C"
+  },
+  {
+   "id": "so-04-c05",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "SEP ostensible commerciale : obligation des participants ?",
+   "verso": "Tous tenus des dettes, solidairement (conjointement si civile).",
+   "source": "I.C.2"
+  },
+  {
+   "id": "so-04-c06",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Capacité commerciale dans une SEP à objet commercial ?",
+   "verso": "Occulte : le gérant seul ; ostensible : tous les associés.",
+   "source": "I.B"
+  },
+  {
+   "id": "so-04-c07",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Qui doit toujours être informé de l'existence d'une SEP ?",
+   "verso": "L'administration fiscale.",
+   "source": "I.B"
+  },
+  {
+   "id": "so-04-c08",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "SEP sans gérant désigné ?",
+   "verso": "Tous les associés sont gérants.",
+   "source": "I.C.1"
+  },
+  {
+   "id": "so-04-c09",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Statuts muets d'une SEP commerciale : quelles règles ?",
+   "verso": "Celles de la SNC (société civile si l'objet est civil).",
+   "source": "I.C.1"
+  },
+  {
+   "id": "so-04-c10",
+   "niveau": "noyau",
+   "type": "article",
+   "recto": "Comment dissoudre une SEP à durée indéterminée ?",
+   "verso": "Par notification à tous les associés, de bonne foi et non à contretemps (art. 1872-2).",
+   "source": "dossier documentaire"
+  },
+  {
+   "id": "so-04-c11",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "La dissolution d'une SEP est-elle publiée ?",
+   "verso": "Non : la SEP n'a pas la personnalité morale.",
+   "source": "I.D.1"
+  },
+  {
+   "id": "so-04-c12",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Liquidation d'une SEP : sort des apports et des biens indivis ?",
+   "verso": "Chacun reprend son apport en nature ; biens indivis partagés par tête en principe.",
+   "source": "I.D.2"
+  },
+  {
+   "id": "so-04-c13",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Éléments à prouver pour une société créée de fait ?",
+   "verso": "Apports, participation aux bénéfices et aux pertes, affectio societatis : séparément.",
+   "source": "II.B",
+   "tombe": [
+    "so-2023-d3-q3-4"
+   ]
+  },
+  {
+   "id": "so-04-c14",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "La vie commune de concubins prouve-t-elle l'affectio societatis ?",
+   "verso": "Non (Cass. civ. 1re, 20 janv. 2010).",
+   "source": "application 1"
+  },
+  {
+   "id": "so-04-c15",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Société créée de fait commerciale : responsabilité des associés ?",
+   "verso": "Indéfinie et solidaire (civile : indéfinie et conjointe).",
+   "source": "II.B.2",
+   "tombe": [
+    "so-2023-d3-q3-4"
+   ]
+  },
+  {
+   "id": "so-04-c16",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Société créée de fait : sort des biens acquis pendant l'activité ?",
+   "verso": "Indivis, partagés selon l'accord ou à parts égales.",
+   "source": "II.B.2"
+  },
+  {
+   "id": "so-04-c17",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Société de fait ?",
+   "verso": "Société voulue par les associés, active durablement, mais privée d'existence juridique par une irrégularité.",
+   "source": "II.C"
+  },
+  {
+   "id": "so-04-c18",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Les 3 hypothèses de société de fait ?",
+   "verso": "Nullité prononcée, activité sans immatriculation, dissolution non publiée.",
+   "source": "II.C",
+   "tombe": [
+    "so-2023-d3-q3-4"
+   ]
+  },
+  {
+   "id": "so-04-c19",
+   "niveau": "bonus",
+   "type": "article",
+   "recto": "Quel article applique les règles de la SEP à la société créée de fait ?",
+   "verso": "L'article 1873 du Code civil.",
+   "source": "dossier documentaire"
+  },
+  {
+   "id": "so-04-c20",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Répartition des bénéfices d'une société créée de fait sans accord ?",
+   "verso": "Selon les apports ; à parts égales si on ne peut pas les déterminer.",
+   "source": "II.B.2"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Activité sans immatriculation : société de fait ou créée de fait, pas de personnalité morale, responsabilité des associés",
+   "question": "Conséquences d'un démarrage d'activité sans immatriculation.",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.4",
+   "ref": "so-2023-d3-q3-4",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "SEP : volontairement non immatriculée, sans personnalité ni patrimoine ; occulte ou ostensible."
+  },
+  {
+   "texte": "SEP occulte : le gérant traite en son nom et répond seul ; ostensible : participants tenus (solidairement si commerciale)."
+  },
+  {
+   "texte": "Statuts muets : règles de la SNC (objet commercial) ou de la société civile (objet civil)."
+  },
+  {
+   "texte": "Société créée de fait : constatée par le juge, éléments du contrat prouvés séparément (concubins, 2010)."
+  },
+  {
+   "texte": "Société de fait : société voulue mais irrégulière (nullité, défaut d'immatriculation, dissolution non publiée)."
+  },
+  {
+   "texte": "Dissolution par notification de bonne foi et non à contretemps (art. 1872-2 et 1873)."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "La société en participation",
+   "parties": "I"
+  },
+  {
+   "titre": "Société créée de fait et société de fait",
+   "parties": "II et III"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-04-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 4 · La société sans personnalité juridique",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Un partenariat discret",
+     "points": 10,
+     "contexte": "Les sociétés Solaris et Toitech, installateurs de panneaux photovoltaïques, s'associent pour réaliser ensemble la toiture solaire d'un entrepôt. Elles ne veulent ni immatriculer de structure, ni dévoiler leur accord à leurs concurrents. Toitech est désignée gérante. Pour le chantier, elle achète 60 000 € de panneaux au fournisseur Lumex, en son nom. Quelques semaines plus tôt, le dirigeant de Solaris avait écrit à Lumex que Solaris était « associée au projet de Toitech ».",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Qualifier la structure choisie par Solaris et Toitech et préciser ses conséquences."
+      },
+      {
+       "num": "1.2",
+       "points": 4,
+       "texte": "Indiquer auprès de qui Lumex peut réclamer le paiement des 60 000 €, en tenant compte du courriel de Solaris."
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Le chantier terminé, Solaris veut mettre fin à la collaboration, conclue sans durée. Comment procéder et comment seront répartis les biens ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Courriel du dirigeant de Solaris à Lumex",
+       "lignes": [
+        [
+         "Objet",
+         "Toiture de l'entrepôt"
+        ],
+        [
+         "Texte",
+         "« Bonjour, je vous confirme que Solaris est associée au projet de Toitech pour la toiture solaire de l'entrepôt. Bien cordialement. »"
+        ]
+       ]
+      },
+      {
+       "titre": "Document 2 · Bon de commande Lumex",
+       "lignes": [
+        [
+         "Acheteur",
+         "Toitech (en son nom)"
+        ],
+        [
+         "Objet",
+         "Panneaux photovoltaïques pour le chantier de l'entrepôt"
+        ],
+        [
+         "Montant",
+         "60 000 €"
+        ]
+       ],
+       "colonnes": [
+        "Rubrique",
+        "Contenu"
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Une collaboration de fait",
+     "points": 10,
+     "contexte": "Paul et Léa, en couple, ont exploité ensemble pendant six ans un food-truck acheté par Paul ; Léa a versé 8 000 € pour l'aménager et travaille au service tous les week-ends ; ils partagent les recettes. Ils se séparent. Léa veut obtenir la moitié de la valeur du food-truck et du matériel acheté pendant la collaboration. Un fournisseur de Paul, impayé, veut aussi agir contre Léa.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 5,
+       "texte": "À quelles conditions Léa peut-elle faire reconnaître une société créée de fait ? Appréciez ses chances."
+      },
+      {
+       "num": "2.2",
+       "points": 3,
+       "texte": "Si la société créée de fait est reconnue, comment seront partagés les biens ?"
+      },
+      {
+       "num": "2.3",
+       "points": 2,
+       "texte": "Le fournisseur peut-il agir contre Léa ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 3 · Ce que Léa peut prouver",
+       "lignes": [
+        [
+         "Apport",
+         "Virement de 8 000 € pour l'aménagement du food-truck"
+        ],
+        [
+         "Travail",
+         "Service tous les week-ends pendant six ans"
+        ],
+        [
+         "Résultats",
+         "Recettes partagées entre Paul et Léa"
+        ],
+        [
+         "Propriété",
+         "Food-truck acheté et immatriculé au nom de Paul"
+        ]
+       ],
+       "colonnes": [
+        "Élément",
+        "Preuve"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : la société en participation est une société que les associés conviennent de ne pas immatriculer (art. 1871 C. civ.) ; elle n'a ni personnalité morale ni patrimoine et ne peut ni agir ni être poursuivie en justice. Elle est occulte quand elle n'est pas révélée aux tiers.",
+      "Application : Solaris et Toitech veulent une collaboration secrète, sans immatriculation.",
+      "Conclusion : c'est une SEP occulte, gérée par Toitech qui traite avec les tiers en son nom personnel."
+     ],
+     "bareme": "1 pt qualification, 1 pt occulte, 1 pt conséquences."
+    },
+    "1.2": {
+     "texte": [
+      "Problème : le créancier d'une SEP occulte peut-il agir contre un participant qui s'est révélé ?",
+      "Règle : dans une SEP occulte, le gérant traite en son nom et répond seul des actes ; les tiers n'ont pas d'action contre les participants. Si la société est ostensible, tous les participants sont tenus, solidairement si elle est commerciale.",
+      "Application : Toitech a acheté en son nom : elle doit payer. Mais Solaris s'est présentée à Lumex comme associée : à l'égard de Lumex, la société est révélée (ostensible) ; l'objet est commercial.",
+      "Conclusion : Lumex peut agir contre Toitech et, en invoquant le courriel, contre Solaris, solidairement."
+     ],
+     "bareme": "1 pt problème, 1 pt règle occulte, 1 pt ostensible, 1 pt conclusion."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : une SEP à durée indéterminée peut être dissoute à tout moment par la notification d'un associé à tous les autres, de bonne foi et non à contretemps (art. 1872-2 C. civ.) ; la dissolution n'est pas publiée. À la liquidation, chacun reprend son apport en nature, le boni est partagé et les biens indivis sont partagés en principe par tête.",
+      "Application : le chantier terminé, la notification n'est pas à contretemps.",
+      "Conclusion : Solaris notifie sa décision à Toitech ; chacun reprend ses apports et les biens acquis ensemble sont partagés."
+     ],
+     "bareme": "1 pt notification, 1 pt bonne foi, 1 pt liquidation."
+    },
+    "2.1": {
+     "texte": [
+      "Problème : des concubins qui exploitent ensemble une activité forment-ils une société créée de fait ?",
+      "Règle : il y a société créée de fait quand des personnes se comportent comme de véritables associés sans en avoir conscience ; le juge doit relever tous les éléments du contrat de société (art. 1832 C. civ.) : apports, intention de participer aux bénéfices et aux pertes, affectio societatis. Ces éléments sont cumulatifs, prouvés séparément et ne se déduisent pas les uns des autres ; la vie commune ne suffit pas (Cass. civ. 1re, 20 janv. 2010).",
+      "Application : Léa a apporté 8 000 € et son travail ; ils partagent les recettes ; elle doit encore prouver une collaboration sur un pied d'égalité et une volonté de contribuer aux pertes, indépendamment de leur couple.",
+      "Conclusion : ses chances sont réelles si elle prouve séparément chaque élément, notamment l'affectio societatis."
+     ],
+     "bareme": "1 pt problème, 2 pts règle, 1 pt application, 1 pt conclusion."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : les biens apportés restent la propriété de l'associé qui les a apportés et qu'il récupère ; les biens acquis pendant l'activité sont indivis et partagés selon l'accord ou à parts égales ; bénéfices et pertes selon l'accord, sinon selon les apports (à parts égales si on ne peut pas les déterminer).",
+      "Conclusion : le food-truck, acheté par Paul avant la collaboration, lui revient ; Léa peut obtenir la moitié du matériel acheté pendant la collaboration, et sa part du boni."
+     ],
+     "bareme": "1 pt règle, 1 pt food-truck, 1 pt matériel."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : dans une société créée de fait à activité commerciale, les associés répondent des dettes indéfiniment et solidairement.",
+      "Conclusion : si la société créée de fait est reconnue, le fournisseur peut demander à Léa le paiement de toute la dette ; sinon, seul Paul, qui a contracté, est tenu."
+     ],
+     "bareme": "1 pt règle, 1 pt conclusion."
+    }
+   },
+   "chapitres": [
+    "so-04"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Le corrigé de l'application 1 date la décision de la Cour de cassation du 20 octobre 2010, alors que l'énoncé indique 20 janvier 2010.",
+   "raison": "La fiche retient 20 janvier 2010 (date de l'énoncé) ; à vérifier."
+  },
+  {
+   "texte": "Le tableau de la société de fait parle de publication « au RCS et au RNE ».",
+   "raison": "Depuis 2023, le RNE (registre national des entreprises) centralise les formalités ; mention correcte mais récente."
+  },
+  {
+   "texte": "Les exercices « Arch et I-Bat » et « L'antre du Hobbit » ne sont pas corrigés dans le cours.",
+   "raison": "Seuls les textes de leur dossier documentaire (art. 1872-2, 1873, arrêt du 10 avril 2019) sont repris dans la fiche."
+  },
+  {
+   "texte": "Le piège sur le participant qui se révèle aux tiers est déduit de la distinction occulte / ostensible du cours.",
+   "raison": "Le cours ne formule pas cette règle en une phrase ; à confirmer avec le professeur (l'exercice Arch et I-Bat pose la question)."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-04-fiche.pdf",
+  "tombe": "docs/so-04-tombe.pdf",
+  "sujet": "docs/so-04-sujet.pdf",
+  "corrige": "docs/so-04-corrige.pdf"
+ }
+}

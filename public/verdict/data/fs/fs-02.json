@@ -1,0 +1,5061 @@
+{
+ "id": "fs-02",
+ "matiere": "fs",
+ "num": "2 à 6",
+ "titre": "La TVA",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitres 2 à 6 du cours de TVA (docx) + exercices corrigés",
+  "pages": null
+ },
+ "inventaire": {
+  "definitions": [
+   "TVA",
+   "assujetti",
+   "activité économique",
+   "titre onéreux",
+   "LASM",
+   "opérations exonérées",
+   "biens d'occasion",
+   "exportation",
+   "LIC",
+   "AIC",
+   "importation",
+   "autoliquidation",
+   "base d'imposition",
+   "débours",
+   "fait générateur",
+   "exigibilité",
+   "option pour les débits",
+   "coefficient de déduction (assujettissement, taxation, admission)",
+   "régularisation",
+   "crédit de TVA",
+   "franchise en base",
+   "réel normal, réel simplifié"
+  ],
+  "regles": [
+   "art. 256-1 : 3 critères",
+   "opérations imposables par nature, par la loi, sur option",
+   "exonérations et options (locations, immeubles)",
+   "territorialité des biens et des services (règle générale B2B/B2C, exceptions)",
+   "ventes à distance et seuil de 10 000 €",
+   "assiette et taux",
+   "exigibilité livraisons / prestations / acomptes",
+   "créances irrécouvrables (art. 272)",
+   "conditions de forme et de fond de la déduction",
+   "exclusions du droit à déduction (VP, cadeaux, carburants)",
+   "régularisations (immobilisations 5/20 ans, biens et services)",
+   "remboursement des crédits",
+   "régimes d'imposition et seuils",
+   "acomptes du réel simplifié et modulation",
+   "CA3 et CA12, télédéclaration"
+  ],
+  "articles": [
+   "CGI art. 256-1",
+   "CGI art. 256 A",
+   "CGI art. 257",
+   "CGI art. 261 D",
+   "CGI art. 272",
+   "CGI art. 293 B"
+  ],
+  "chiffres": [
+   "taux 20 %, 10 %, 5,5 %, 2,1 %",
+   "seuil ventes à distance 10 000 €",
+   "délai 30 jours (location courte durée)",
+   "immeuble neuf : 5 ans",
+   "régularisation 5 ans (meubles) / 20 ans (immeubles)",
+   "seuils des régimes 2020-2022 et seuils majorés",
+   "TVA > 15 000 €",
+   "acomptes 55 % / 40 %",
+   "crédit : 760 € / 150 €",
+   "cadeaux ≤ 73 € TTC"
+  ],
+  "formules": [
+   "TVA due = collectée − déductible − crédit antérieur",
+   "coefficient de déduction = assujettissement × taxation × admission",
+   "régularisation = TVA initiale × (coef. de l'année − coef. initial) / 5 ou /20",
+   "reversement = TVA déduite × années restant à courir / 20"
+  ],
+  "exemples": [
+   "vin",
+   "Damien",
+   "Dumas",
+   "Perrot",
+   "Kalfon",
+   "serveur (0,68)",
+   "Protix",
+   "Antonella",
+   "Vernier",
+   "Flora",
+   "Dimet",
+   "Dupuis",
+   "Pilar"
+  ],
+  "pieges": [
+   "dividendes et subventions sans contrepartie hors champ",
+   "encaissement = encaissement effectif",
+   "acomptes sur livraisons non exigibles",
+   "essence VP",
+   "franchise : pas de déduction"
+  ]
+ },
+ "sous_chapitres": [
+  {
+   "id": "fs-02a",
+   "num": "2a",
+   "titre": "Principes et champ d'application",
+   "parties": [
+    "Ch. 2"
+   ]
+  },
+  {
+   "id": "fs-02b",
+   "num": "2b",
+   "titre": "Territorialité",
+   "parties": [
+    "Ch. 3"
+   ]
+  },
+  {
+   "id": "fs-02c",
+   "num": "2c",
+   "titre": "TVA exigible",
+   "parties": [
+    "Ch. 4"
+   ]
+  },
+  {
+   "id": "fs-02d",
+   "num": "2d",
+   "titre": "TVA déductible",
+   "parties": [
+    "Ch. 5"
+   ]
+  },
+  {
+   "id": "fs-02e",
+   "num": "2e",
+   "titre": "Déclaration et paiement",
+   "parties": [
+    "Ch. 6"
+   ]
+  }
+ ],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "Ch. 2 · I. Principe et mécanisme de la TVA",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "sous": "fs-02a",
+      "titre": "TVA",
+      "texte": "Impôt indirect sur la consommation, collecté par les entreprises qui interviennent dans la production et la circulation des biens et services. Invention française, principal impôt en France.",
+      "source": "Ch. 2, 1"
+     },
+     {
+      "id": "b2",
+      "type": "etapes",
+      "sous": "fs-02a",
+      "titre": "Le mécanisme pour le vendeur",
+      "etapes": [
+       "Il majore son prix HT de la TVA (taux de l'opération) et encaisse le prix TTC : TVA collectée.",
+       "Il déduit la TVA payée à ses fournisseurs sur ses coûts, immobilisations comprises : TVA déductible.",
+       "Il reverse au Trésor la différence : TVA collectée − TVA déductible."
+      ],
+      "source": "Ch. 2, 1"
+     },
+     {
+      "id": "b3",
+      "type": "exemple",
+      "sous": "fs-02a",
+      "titre": "Exemple du cours (vin)",
+      "texte": "Récoltant R vend du vin 100 HT à N (TVA 20). N paie un transporteur 10 HT et des bouteilles 20 HT, revend 300 HT à l'épicier E (TVA nette versée par N : 60 − 2 − 4 − 20 = 34). E paie de la publicité 50 HT et revend 600 HT à M. X (TVA nette : 120 − 60 − 10 = 50). Le Trésor reçoit 120 au total, soit 20 % × 600 : la taxe est supportée en entier par le consommateur final, qui paie 720 TTC. Chaque stade verse 20 % de la valeur ajoutée qu'il crée : 20 (VA 100), 40 (VA 200), 60 (VA 300).",
+      "source": "Ch. 2, 1"
+     },
+     {
+      "id": "b4",
+      "type": "formule",
+      "sous": "fs-02a",
+      "titre": "TVA nette due de la période",
+      "formule": "TVA nette due = TVA collectée (exigible) − TVA déductible",
+      "termes": "Déclaration globale, en principe mensuelle. Si la TVA déductible dépasse la collectée : crédit de TVA, imputé sur la période suivante ou remboursé sous conditions (ch. 5).",
+      "source": "Ch. 2, 1"
+     }
+    ],
+    "source": "Ch. 2, partie 1"
+   },
+   {
+    "titre": "Ch. 2 · II. Le champ d'application",
+    "blocs": [
+     {
+      "id": "b5",
+      "type": "tableau",
+      "sous": "fs-02a",
+      "titre": "Les 3 situations possibles",
+      "colonnes": [
+       "Situation",
+       "Conséquence"
+      ],
+      "lignes": [
+       [
+        "Dans le champ, imposable par nature et non exonérée",
+        "Imposée"
+       ],
+       [
+        "Dans le champ mais exonérée, sans option",
+        "Non imposée"
+       ],
+       [
+        "Dans le champ, exonérée, avec option exercée",
+        "Imposée"
+       ],
+       [
+        "Hors champ, imposable par disposition de la loi",
+        "Imposée"
+       ],
+       [
+        "Hors champ, non imposable",
+        "Non imposée"
+       ]
+      ],
+      "source": "Ch. 2, 2",
+      "tombe": [
+       "fs-2022-d1-q1.1",
+       "fs-2022-d1-q1.3",
+       "fs-2024nc-d1-q1.1",
+       "fs-2025-d1-q1.2",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.2"
+      ]
+     },
+     {
+      "id": "b6",
+      "type": "definition",
+      "sous": "fs-02a",
+      "titre": "Opération exonérée",
+      "texte": "Opération qui entre dans le champ de la TVA mais n'y est pas soumise par une disposition de la loi. À distinguer de l'opération hors champ (qui n'entre pas dans le champ).",
+      "source": "Ch. 2, 2",
+      "tombe": [
+       "fs-2022-d1-q1.1",
+       "fs-2022-d1-q1.3",
+       "fs-2024nc-d1-q1.1",
+       "fs-2025-d1-q1.2",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.2"
+      ]
+     },
+     {
+      "id": "b7",
+      "type": "regle",
+      "sous": "fs-02a",
+      "titre": "Opérations imposables par nature",
+      "texte": "Sont soumises à la TVA les livraisons de biens et les prestations de services effectuées à titre onéreux par un assujetti agissant en tant que tel. Trois critères cumulatifs : livraison de biens ou prestation de services ; à titre onéreux ; par un assujetti.",
+      "article": "CGI, art. 256-1",
+      "source": "Ch. 2, 2.1",
+      "tombe": [
+       "fs-2022-d1-q1.1",
+       "fs-2022-d1-q1.3",
+       "fs-2024nc-d1-q1.1",
+       "fs-2025-d1-q1.2",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.2"
+      ]
+     },
+     {
+      "id": "b8",
+      "type": "tableau",
+      "sous": "fs-02a",
+      "titre": "Les 3 critères",
+      "colonnes": [
+       "Critère",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Livraison de biens",
+        "Transfert du pouvoir de disposer d'un bien meuble corporel comme un propriétaire (livraison, remise, apport en société). Exclut immeubles et biens incorporels. La fourniture d'énergie (électricité, gaz, chaleur, froid) est une livraison de biens : pas d'option pour les débits."
+       ],
+       [
+        "Prestation de services",
+        "Toute opération autre qu'une livraison de biens meubles : location, travaux immobiliers, études, vente à consommer sur place, opérations incorporelles (droits d'auteur, brevets)."
+       ],
+       [
+        "Assujetti",
+        "Toute personne qui exerce de façon habituelle et indépendante une activité économique (industrielle, commerciale, libérale, agricole, civile), quel que soit son statut ; sauf franchise en base."
+       ],
+       [
+        "Titre onéreux",
+        "Contrepartie (en nature ou en argent, opération bénéficiaire ou non) et lien direct entre fournisseur et bénéficiaire : service individualisé et prix lié au service. Exclut abandons de créances, subventions qui ne rémunèrent pas un service individualisé, dividendes. Inclut les subventions complément de prix."
+       ]
+      ],
+      "source": "Ch. 2, 2.1",
+      "tombe": [
+       "fs-2022-d1-q1.1",
+       "fs-2022-d1-q1.3",
+       "fs-2024nc-d1-q1.1",
+       "fs-2025-d1-q1.2",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.2"
+      ]
+     },
+     {
+      "id": "b9",
+      "type": "tableau",
+      "sous": "fs-02a",
+      "titre": "Exemple du cours : entreprise Damien",
+      "colonnes": [
+       "Opération",
+       "Analyse"
+      ],
+      "lignes": [
+       [
+        "Location d'une camionnette à un confrère pour un an",
+        "Imposable : prestation de services à titre onéreux."
+       ],
+       [
+        "Montre de 500 € achetée pour un client",
+        "Achat imposable (TVA non déductible, ch. 5) ; le cadeau lui-même n'est pas imposable (pas à titre onéreux)."
+       ],
+       [
+        "Prêt d'emballages (120 €) lors d'une vente de 4 200 €",
+        "Prêt gratuit sans transfert de propriété : non imposable. La vente des produits est imposable."
+       ],
+       [
+        "2 450 € versés à une agence pour qu'elle ne fasse pas de publicité à un concurrent",
+        "Imposable : assimilée à une prestation de services."
+       ],
+       [
+        "Pourboire de 15 € reçu par le livreur",
+        "Non imposable : le livreur n'est pas assujetti."
+       ]
+      ],
+      "source": "Ch. 2, 2.1"
+     },
+     {
+      "id": "b10",
+      "type": "piege",
+      "sous": "fs-02a",
+      "titre": "Ch. 2, 2.1",
+      "texte": "Les dividendes ne sont pas la contrepartie d'un service : ils sont hors champ. Une entreprise qui encaisse des dividendes devient assujettie partielle (coefficient d'assujettissement inférieur à 1, ch. 5)."
+     },
+     {
+      "id": "b11",
+      "type": "liste",
+      "sous": "fs-02a",
+      "titre": "Opérations imposables par disposition de la loi",
+      "items": [
+       "Importations et acquisitions intracommunautaires (pour éviter les distorsions de concurrence).",
+       "Livraisons à soi-même de biens ou de services (LASM).",
+       "Certaines opérations immobilières.",
+       "Achats de certains produits à des non-assujettis (boissons alcoolisées, conserves)."
+      ],
+      "source": "Ch. 2, 2.2",
+      "tombe": [
+       "fs-2022-d1-q1.3",
+       "fs-2024-d1-q1.3",
+       "fs-2026-d1-q1.3",
+       "fs-sz-d1-q1"
+      ]
+     },
+     {
+      "id": "b12",
+      "type": "definition",
+      "sous": "fs-02a",
+      "titre": "Livraison à soi-même (LASM)",
+      "texte": "L'entreprise immobilise, consomme ou attribue à son personnel, ses dirigeants ou des tiers des biens ou services qu'elle a produits et qui auraient pu être vendus. But : neutralité de la TVA et contrôle. Ne concerne que les entreprises qui réalisent des opérations ouvrant droit à déduction.",
+      "source": "Ch. 2, 2.2",
+      "tombe": [
+       "fs-2022-d1-q1.3",
+       "fs-2024-d1-q1.3",
+       "fs-2026-d1-q1.3",
+       "fs-sz-d1-q1"
+      ]
+     },
+     {
+      "id": "b13",
+      "type": "tableau",
+      "sous": "fs-02a",
+      "titre": "LASM : quand collecter la TVA ?",
+      "colonnes": [
+       "Opération",
+       "TVA collectée ?"
+      ],
+      "lignes": [
+       [
+        "Auto-fabrication (pour les besoins de l'entreprise : immobilisation ou stock) d'un bien qui ouvrirait droit à déduction totale s'il était acheté",
+        "Non (comme un achat ordinaire)"
+       ],
+       [
+        "Auto-fabrication d'un bien qui n'ouvrirait pas droit à déduction totale",
+        "Oui"
+       ],
+       [
+        "Autoconsommation (besoins des dirigeants, du personnel, de tiers) si les éléments ont ouvert droit à déduction, même partielle",
+        "Oui (la déduction est remise en cause)"
+       ],
+       [
+        "Autoconsommation sans déduction initiale",
+        "Non"
+       ]
+      ],
+      "source": "Ch. 2, 2.2",
+      "tombe": [
+       "fs-2022-d1-q1.3",
+       "fs-2024-d1-q1.3",
+       "fs-2026-d1-q1.3",
+       "fs-sz-d1-q1"
+      ]
+     },
+     {
+      "id": "b14",
+      "type": "liste",
+      "sous": "fs-02a",
+      "titre": "Cas particuliers des LASM",
+      "items": [
+       "Prélèvements de l'exploitant individuel : pas une LASM, la TVA déduite est régularisée en fin d'année.",
+       "Services utilisés pour les besoins de l'entreprise (logiciel conçu par les salariés) : pas imposables comme LASM.",
+       "Services qui concourent à la fabrication d'un bien livré à soi-même : inclus dans son coût.",
+       "Services isolés (réparation d'une machine) : pas des LASM."
+      ],
+      "source": "Ch. 2, 2.2",
+      "tombe": [
+       "fs-2022-d1-q1.3",
+       "fs-2024-d1-q1.3",
+       "fs-2026-d1-q1.3",
+       "fs-sz-d1-q1"
+      ]
+     },
+     {
+      "id": "b15",
+      "type": "tableau",
+      "sous": "fs-02a",
+      "titre": "Exemple du cours : menuiserie Dumas",
+      "colonnes": [
+       "Opération",
+       "Régime"
+      ],
+      "lignes": [
+       [
+        "Entrepôt construit pour stocker les matières",
+        "Déduction totale si acheté : pas d'imposition"
+       ],
+       [
+        "Scie circulaire (coefficient de déduction de 0,5 si achetée)",
+        "Déduction partielle : LASM imposable"
+       ],
+       [
+        "Logiciel de facturation",
+        "Prestation de services : non imposable"
+       ],
+       [
+        "Bureau pour le service commercial",
+        "Déduction totale : pas d'imposition"
+       ],
+       [
+        "Bureau pour l'enfant de M. Dumas",
+        "Autoconsommation imposable si la TVA d'achat a été déduite"
+       ],
+       [
+        "Usage privé de la camionnette et de la voiture de tourisme le week-end",
+        "Camionnette : imposable (TVA déduite) ; voiture de tourisme : non imposable (TVA non déduite)"
+       ]
+      ],
+      "source": "Ch. 2, 2.2"
+     }
+    ],
+    "source": "Ch. 2, partie 2"
+   },
+   {
+    "titre": "Ch. 2 · III. Exonérations, options, biens d'occasion, locations, immobilier",
+    "blocs": [
+     {
+      "id": "b16",
+      "type": "liste",
+      "sous": "fs-02a",
+      "titre": "Conséquences d'une exonération",
+      "items": [
+       "Aucune TVA collectée.",
+       "En principe aucune déduction de la TVA d'amont (sauf exportations : « taux zéro »).",
+       "L'employeur exonéré devient redevable de la taxe sur les salaires.",
+       "Option possible pour certaines opérations : 5 ans (10 ans pour les locations d'immeubles), elle rend la déduction."
+      ],
+      "source": "Ch. 2, 2.3"
+     },
+     {
+      "id": "b17",
+      "type": "tableau",
+      "sous": "fs-02a",
+      "titre": "Principales exonérations",
+      "colonnes": [
+       "Exonération",
+       "Option"
+      ],
+      "lignes": [
+       [
+        "Exportations hors UE ; livraisons intracommunautaires",
+        "Non"
+       ],
+       [
+        "Activités médicales et paramédicales réglementées (et ostéopathes, psychologues), transport de malades, hospitalisation et soins (pas les ventes de médicaments)",
+        "Non"
+       ],
+       [
+        "Enseignement scolaire, supérieur, technique et professionnel ; enseignement artistique et sportif par des personnes physiques (ski, judo, tennis, pas le yoga)",
+        "Non"
+       ],
+       [
+        "Services sociaux, éducatifs, culturels, sportifs des associations à leurs membres et des organismes à gestion désintéressée",
+        "Non"
+       ],
+       [
+        "Services publics des collectivités (abattoirs, assainissement, ordures)",
+        "Oui, sous conditions"
+       ],
+       [
+        "Bourse, assurance ; réunions sportives ; ventes de fonds de commerce et d'immeubles anciens (droits d'enregistrement)",
+        "Non"
+       ],
+       [
+        "Activités bancaires (art. 261 CGI) : intérêts, agios, escompte, prêts, commissions",
+        "Non ; option possible pour les commissions (tenue de compte, effets, affacturage)"
+       ],
+       [
+        "Recettes financières accessoires (gestion de trésorerie)",
+        "Non"
+       ],
+       [
+        "Navires et avions des compagnies à 80 % de trafic hors de France",
+        "Non"
+       ]
+      ],
+      "source": "Ch. 2, 2.3",
+      "tombe": [
+       "fs-2024-d1-q1.4"
+      ]
+     },
+     {
+      "id": "b18",
+      "type": "tableau",
+      "sous": "fs-02a",
+      "titre": "Biens d'occasion",
+      "colonnes": [
+       "Opération",
+       "Régime"
+      ],
+      "lignes": [
+       [
+        "Revente occasionnelle par un professionnel d'un bien meuble d'investissement qui a ouvert droit à déduction (même partielle)",
+        "Imposable, quel que soit l'acheteur"
+       ],
+       [
+        "Biens utilisés pour une activité exonérée ou non soumise, exonérés à l'achat, exclus du droit à déduction ; certains immeubles",
+        "Cession exonérée"
+       ],
+       [
+        "Revente par un négociant",
+        "TVA toujours facturée ; sur le prix total ou sur la marge (de droit pour les biens acquis sans TVA)"
+       ]
+      ],
+      "source": "Ch. 2, 2.4",
+      "tombe": [
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b19",
+      "type": "piege",
+      "sous": "fs-02a",
+      "titre": "Ch. 2, 2.4",
+      "texte": "Une voiture de tourisme dont la TVA n'a pas été déduite (exclusion) est revendue sans TVA : la cession est exonérée.",
+      "tombe": [
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b20",
+      "type": "tableau",
+      "sous": "fs-02a",
+      "titre": "Locations",
+      "colonnes": [
+       "Régime",
+       "Opérations"
+      ],
+      "lignes": [
+       [
+        "TVA obligatoire",
+        "Locaux professionnels aménagés ou meublés ; terrains aménagés (camping) ; biens meubles corporels ; fonds de commerce (location-gérance), brevets ; garages et parkings (sauf accessoires à une location exonérée)"
+       ],
+       [
+        "TVA sur option (au moins 10 ans)",
+        "Locaux nus à usage professionnel. Locataire non assujetti : accord du locataire, mention dans le bail. Locataire assujetti : simple volonté du bailleur."
+       ],
+       [
+        "Exonérées sans option",
+        "Logements nus (sauf conditions de type hôtelier) ; terres et bâtiments agricoles"
+       ]
+      ],
+      "source": "Ch. 2, 2.5",
+      "tombe": [
+       "fs-2023-d1-q1.3",
+       "fs-2023-d1-q1.4",
+       "fs-2023-d1-q1.5"
+      ]
+     },
+     {
+      "id": "b21",
+      "type": "tableau",
+      "sous": "fs-02a",
+      "titre": "TVA immobilière",
+      "colonnes": [
+       "Cédant",
+       "Bien",
+       "Régime"
+      ],
+      "lignes": [
+       [
+        "Assujetti agissant en tant que tel",
+        "Immeuble neuf (achevé depuis moins de 5 ans), terrain à bâtir",
+        "Imposable de plein droit"
+       ],
+       [
+        "Assujetti",
+        "Immeuble achevé depuis plus de 5 ans, terrain non à bâtir",
+        "Exonéré, option possible"
+       ],
+       [
+        "Non-assujetti",
+        "Tout immeuble",
+        "Exonéré, sauf revente d'un immeuble acheté en état futur d'achèvement dans les 5 ans de l'achèvement"
+       ]
+      ],
+      "source": "Ch. 2, 2.6",
+      "tombe": [
+       "fs-2020-d1-q1.3",
+       "fs-2024-d1-q1.5",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b22",
+      "type": "exemple",
+      "sous": "fs-02a",
+      "titre": "Exemple du cours",
+      "texte": "Entreprise Perrot : immeuble acquis neuf en N-2 et cédé en N : TVA de plein droit. Immeuble acquis neuf en N-7 : exonéré, mais option possible. La TVA est due par la personne qui réalise l'opération.",
+      "source": "Ch. 2, 2.6",
+      "tombe": [
+       "fs-2020-d1-q1.3",
+       "fs-2024-d1-q1.5",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b23",
+      "type": "retenir",
+      "sous": "fs-02a",
+      "titre": "Ch. 2, 2.6",
+      "texte": "Une cession d'immeuble exonérée peut obliger à régulariser la TVA déduite à l'achat (ch. 5).",
+      "tombe": [
+       "fs-2020-d1-q1.3",
+       "fs-2024-d1-q1.5",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.3"
+      ]
+     }
+    ],
+    "source": "Ch. 2, parties 2.3 à 2.6"
+   },
+   {
+    "titre": "Ch. 3 · I. Les territoires",
+    "blocs": [
+     {
+      "id": "b24",
+      "type": "liste",
+      "sous": "fs-02b",
+      "titre": "Territoire français au sens de la TVA",
+      "items": [
+       "France continentale et Corse.",
+       "Principauté de Monaco.",
+       "Eaux territoriales.",
+       "Plateau continental (prolongement sous-marin jusqu'à 200 m de profondeur)."
+      ],
+      "source": "Ch. 3, 1.1"
+     },
+     {
+      "id": "b25",
+      "type": "retenir",
+      "sous": "fs-02b",
+      "titre": "DROM et COM",
+      "texte": "DROM (Guyane, Guadeloupe, Mayotte, Martinique, Réunion) : territoires d'exportation vis-à-vis de la métropole, des autres États de l'UE et entre eux (sauf Martinique-Guadeloupe, territoire unique). Pas de TVA en Guyane, à Mayotte, ni dans les COM (Polynésie, Nouvelle-Calédonie, Saint-Pierre-et-Miquelon, Wallis-et-Futuna, Saint-Martin, Saint-Barthélemy).",
+      "source": "Ch. 3, 1.1",
+      "tombe": [
+       "fs-sz-d1-q1"
+      ]
+     },
+     {
+      "id": "b26",
+      "type": "retenir",
+      "sous": "fs-02b",
+      "texte": "L'Union européenne compte 27 États membres depuis la sortie du Royaume-Uni le 31/12/2020 (le Royaume-Uni est un pays tiers).",
+      "source": "Ch. 3, 1.2"
+     }
+    ],
+    "source": "Ch. 3, partie 1"
+   },
+   {
+    "titre": "Ch. 3 · II. Les livraisons de biens meubles",
+    "blocs": [
+     {
+      "id": "b27",
+      "type": "regle",
+      "sous": "fs-02b",
+      "titre": "Principe",
+      "texte": "Une livraison de biens est imposée dans le pays où est transféré le droit de propriété. Les opérations internes à la France sont imposées.",
+      "source": "Ch. 3, 2"
+     },
+     {
+      "id": "b28",
+      "type": "definition",
+      "sous": "fs-02b",
+      "titre": "Exportation / importation",
+      "texte": "Exportation : bien expédié ou transporté par le vendeur (ou l'acheteur non établi en France) ou pour son compte hors de l'UE. Importation : l'opération inverse.",
+      "source": "Ch. 3, 2.1",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2023-d1-q1.5",
+       "fs-2024nc-d1-q1.3",
+       "fs-sz-d1-q1"
+      ]
+     },
+     {
+      "id": "b29",
+      "type": "regle",
+      "sous": "fs-02b",
+      "titre": "Régime externe (hors UE)",
+      "texte": "Exportations exonérées (comptabilité spéciale et preuve de l'exportation : déclaration d'exportation ou autre) ; seuls les assujettis en bénéficient. Importations taxées au taux du pays d'arrivée, quel que soit le vendeur. Exonération étendue aux services liés au trafic international de biens (transport, chargement, emballage, gardiennage, travail à façon). La taxe est localisée dans le pays de consommation : pas de concurrence fiscale entre États.",
+      "source": "Ch. 3, 2.1",
+      "tombe": [
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.3",
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.2"
+      ]
+     },
+     {
+      "id": "b30",
+      "type": "retenir",
+      "sous": "fs-02b",
+      "titre": "Conséquences pour l'exportateur",
+      "texte": "L'exportateur ne facture pas de TVA mais garde son droit à déduction (« taux zéro »). Risque de crédit de TVA : il peut acheter en franchise de TVA dans la limite d'un contingent annuel.",
+      "source": "Ch. 3, 2.1",
+      "tombe": [
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.3",
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.2"
+      ]
+     },
+     {
+      "id": "b31",
+      "type": "definition",
+      "sous": "fs-02b",
+      "titre": "LIC et AIC",
+      "texte": "Livraison intracommunautaire (LIC) : de la France vers un autre État de l'UE. Acquisition intracommunautaire (AIC) : d'un autre État de l'UE vers la France. La TVA est due dans le pays de destination ; les taux ne sont pas harmonisés.",
+      "source": "Ch. 3, 2.2",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.3",
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.2"
+      ]
+     },
+     {
+      "id": "b32",
+      "type": "regle",
+      "sous": "fs-02b",
+      "titre": "Régime des assujettis",
+      "texte": "Numéro d'identification intracommunautaire : 2 lettres du pays (FR), des chiffres de clé de vérification, puis le numéro SIREN (« onze chiffres » selon le cours ; 13 caractères au total selon le ch. 4). LIC à un client qui communique son numéro : exonérée en France, taxée à l'arrivée ; sans numéro : taxée en France comme une opération interne. AIC par une entreprise assujettie qui a donné son numéro : taxée en France, l'acquéreur autoliquide ; sans numéro : taxée dans le pays de départ.",
+      "source": "Ch. 3, 2.2",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.3",
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.2"
+      ]
+     },
+     {
+      "id": "b33",
+      "type": "definition",
+      "sous": "fs-02b",
+      "titre": "Autoliquidation",
+      "texte": "Le client (acquéreur ou preneur) collecte lui-même la TVA au lieu du vendeur : AIC de biens et de services, certaines LASM, sous-traitance de travaux de construction. Il la déduit ensuite selon les règles habituelles : opération souvent « blanche », sauf déduction partielle ou exclue.",
+      "source": "Ch. 3, 2.2",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.3",
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.1",
+       "fs-2025-d1-q1.4",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.2"
+      ]
+     },
+     {
+      "id": "b34",
+      "type": "regle",
+      "sous": "fs-02b",
+      "titre": "Obligation déclarative",
+      "texte": "Déclaration d'échanges de biens (DEB) : obligatoire au-delà de 460 000 € par an de livraisons ou d'acquisitions intracommunautaires, mensuelle, auprès des douanes. Déclaration simplifiée à l'expédition dès la première LIC, quel que soit le montant.",
+      "source": "Ch. 3, 2.2"
+     },
+     {
+      "id": "b35",
+      "type": "definition",
+      "sous": "fs-02b",
+      "titre": "PBRD (régime dérogatoire)",
+      "texte": "Personnes bénéficiant du régime dérogatoire : personnes morales non assujetties (administrations, hôpitaux, holdings financières), assujettis sans droit à déduction (professions médicales, franchise en base), exploitants agricoles au remboursement forfaitaire. Si leurs acquisitions (hors moyens de transport neufs et alcools) ne dépassent pas 10 000 € (seuil de la plupart des États) l'année précédente ou en cours, le vendeur facture la TVA de son pays ; au-delà ou sur option : régime normal (identification et déclarations).",
+      "source": "Ch. 3, 2.2"
+     },
+     {
+      "id": "b36",
+      "type": "definition",
+      "sous": "fs-02b",
+      "titre": "Vente à distance",
+      "texte": "Vente sans rencontre physique (téléphone, internet, catalogue, SMS), d'un bien expédié par le vendeur à un particulier ou une PBRD d'un autre État de l'UE.",
+      "source": "Ch. 3, 2.2",
+      "tombe": [
+       "fs-2024-d1-q1.2",
+       "fs-2024-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b37",
+      "type": "regle",
+      "sous": "fs-02b",
+      "titre": "Ventes à distance",
+      "texte": "Depuis le 1er juillet 2021 : lieu de livraison dans le pays de départ tant que le vendeur, établi dans un seul État, ne dépasse pas 10 000 € de ventes à distance ; au-delà, TVA du pays de destination (identification ou guichet unique). Option possible pour la destination, État par État. Avant juillet 2021 : seuil de 35 000 € (France) ou 100 000 €.",
+      "source": "Ch. 3, 2.2",
+      "tombe": [
+       "fs-2024-d1-q1.2",
+       "fs-2024-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b38",
+      "type": "exemple",
+      "sous": "fs-02b",
+      "titre": "Exemple du cours",
+      "texte": "Vendeur allemand, ventes à distance vers la France : 26 500 € HT en N-1, 5 000 € en N (taux allemand du cours : 16 %). Sans option : TVA allemande 800 €, l'acheteur paie 5 800 €. Avec option pour la France : identification en France, TVA française 1 000 €, l'acheteur paie 6 000 €.",
+      "source": "Ch. 3, 2.2",
+      "tombe": [
+       "fs-2024-d1-q1.2",
+       "fs-2024-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b39",
+      "type": "retenir",
+      "sous": "fs-02b",
+      "texte": "Moyens de transport neufs achetés par un particulier : TVA de l'État de destination, pour éviter tout avantage à acheter dans un pays au taux plus bas.",
+      "source": "Ch. 3, 2.2"
+     },
+     {
+      "id": "b40",
+      "type": "tableau",
+      "sous": "fs-02b",
+      "titre": "Synthèse : ventes au départ de la France",
+      "colonnes": [
+       "Destination",
+       "Nature",
+       "Régime"
+      ],
+      "lignes": [
+       [
+        "France",
+        "Opération interne",
+        "TVA française"
+       ],
+       [
+        "UE, client assujetti",
+        "LIC",
+        "Exonérée en France, taxée à l'arrivée"
+       ],
+       [
+        "UE, client non assujetti",
+        "LIC (vente à distance)",
+        "TVA française sous le seuil, sinon pays d'arrivée"
+       ],
+       [
+        "Hors UE",
+        "Exportation",
+        "Exonérée en France"
+       ]
+      ],
+      "source": "Ch. 3, 2.3",
+      "tombe": [
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.3",
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.2"
+      ]
+     },
+     {
+      "id": "b41",
+      "type": "tableau",
+      "sous": "fs-02b",
+      "titre": "Synthèse : achats à destination de la France",
+      "colonnes": [
+       "Départ",
+       "Nature",
+       "Régime"
+      ],
+      "lignes": [
+       [
+        "France",
+        "Opération interne",
+        "TVA française"
+       ],
+       [
+        "UE, acheteur assujetti",
+        "AIC",
+        "TVA française (autoliquidée)"
+       ],
+       [
+        "UE, acheteur non assujetti",
+        "AIC",
+        "Exonérée en France, TVA du pays de départ (sous le seuil)"
+       ],
+       [
+        "Hors UE",
+        "Importation",
+        "TVA française"
+       ]
+      ],
+      "source": "Ch. 3, 2.3",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.3",
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.2"
+      ]
+     }
+    ],
+    "source": "Ch. 3, partie 2"
+   },
+   {
+    "titre": "Ch. 3 · III. Les prestations de services",
+    "blocs": [
+     {
+      "id": "b42",
+      "type": "regle",
+      "sous": "fs-02b",
+      "titre": "Principe général",
+      "texte": "B to B : lieu d'établissement du preneur assujetti ; le preneur est redevable (autoliquidation). B to C : lieu d'établissement du prestataire ; le prestataire est redevable (identification, mandataire ou représentant fiscal si besoin).",
+      "source": "Ch. 3, 3.1",
+      "tombe": [
+       "fs-2025-d1-q1.4",
+       "fs-sz-d1-q1"
+      ]
+     },
+     {
+      "id": "b43",
+      "type": "tableau",
+      "sous": "fs-02b",
+      "titre": "Principe : lieu et redevable",
+      "colonnes": [
+       "Situation",
+       "Lieu",
+       "Redevable"
+      ],
+      "lignes": [
+       [
+        "Prestataire étranger, preneur assujetti en France",
+        "France",
+        "Le preneur (autoliquidation)"
+       ],
+       [
+        "Prestataire français, preneur assujetti étranger",
+        "Pays du preneur",
+        "Le preneur (autoliquidation)"
+       ],
+       [
+        "Prestataire étranger, preneur non assujetti en France",
+        "Pays du prestataire",
+        "Le prestataire"
+       ],
+       [
+        "Prestataire français, preneur non assujetti étranger",
+        "France",
+        "Le prestataire"
+       ]
+      ],
+      "source": "Ch. 3, 3.1",
+      "tombe": [
+       "fs-2025-d1-q1.4",
+       "fs-sz-d1-q1"
+      ]
+     },
+     {
+      "id": "b44",
+      "type": "regle",
+      "sous": "fs-02b",
+      "titre": "Obligation déclarative",
+      "texte": "Déclaration européenne des services (DES) : mensuelle, en ligne, pour les services rendus à un preneur assujetti d'un autre État de l'UE qui autoliquide.",
+      "source": "Ch. 3, 3.1"
+     },
+     {
+      "id": "b45",
+      "type": "tableau",
+      "sous": "fs-02b",
+      "titre": "Dérogations quel que soit le preneur",
+      "colonnes": [
+       "Service",
+       "Lieu d'imposition"
+      ],
+      "lignes": [
+       [
+        "Services se rattachant à un immeuble",
+        "Lieu de l'immeuble"
+       ],
+       [
+        "Location de moyen de transport de courte durée (moins de 30 jours, 90 jours en maritime)",
+        "Lieu de mise à disposition"
+       ],
+       [
+        "Transport de personnes",
+        "France pour la partie française du trajet (souvent exonéré)"
+       ],
+       [
+        "Ventes à consommer sur place",
+        "Lieu d'exécution"
+       ]
+      ],
+      "source": "Ch. 3, 3.2",
+      "tombe": [
+       "fs-2025-d1-q1.4",
+       "fs-sz-d1-q1"
+      ]
+     },
+     {
+      "id": "b46",
+      "type": "regle",
+      "sous": "fs-02b",
+      "titre": "Qui est redevable ?",
+      "texte": "Le lieu d'imposition désigne le redevable : prestataire établi dans le pays d'imposition = redevable ; sinon, le preneur assujetti dans ce pays autoliquide ; à défaut, le prestataire s'identifie.",
+      "source": "Ch. 3, 3.2",
+      "tombe": [
+       "fs-2025-d1-q1.4",
+       "fs-sz-d1-q1"
+      ]
+     },
+     {
+      "id": "b47",
+      "type": "retenir",
+      "sous": "fs-02b",
+      "titre": "Transport international de personnes",
+      "texte": "Transports de personnes exonérés : aériens et maritimes en provenance ou à destination de l'étranger (et aériens vers les DROM). Imposés : transports par fer ou par route vers ou depuis l'étranger, transports fluviaux.",
+      "source": "Ch. 3, 3.2"
+     },
+     {
+      "id": "b48",
+      "type": "tableau",
+      "sous": "fs-02b",
+      "titre": "Dérogations en B to C",
+      "colonnes": [
+       "Service",
+       "Lieu d'imposition"
+      ],
+      "lignes": [
+       [
+        "Location de moyen de transport de longue durée",
+        "État du preneur"
+       ],
+       [
+        "Prestations culturelles, artistiques, sportives, scientifiques, éducatives, de divertissement",
+        "Lieu d'exécution (aussi en B to B pour l'accès aux manifestations : seule dérogation B to B)"
+       ],
+       [
+        "Travaux et expertises sur biens meubles",
+        "Lieu d'exécution"
+       ],
+       [
+        "Transport intracommunautaire de biens",
+        "Lieu de départ (en B to B : pays du preneur)"
+       ],
+       [
+        "Autre transport de biens",
+        "États traversés, au prorata des distances"
+       ],
+       [
+        "Prestations accessoires au transport",
+        "Lieu d'exécution"
+       ],
+       [
+        "Télécommunications, radio, télévision, services électroniques",
+        "Lieu d'établissement ou de résidence du preneur"
+       ]
+      ],
+      "source": "Ch. 3, 3.2"
+     },
+     {
+      "id": "b49",
+      "type": "tableau",
+      "sous": "fs-02b",
+      "titre": "Exemples du cours",
+      "colonnes": [
+       "Situation",
+       "Lieu",
+       "Redevable"
+      ],
+      "lignes": [
+       [
+        "Architecte italien, immeuble commercial à Nice",
+        "France (immeuble)",
+        "Le client assujetti (autoliquidation) ; s'il n'est pas assujetti, l'architecte (identification en France)"
+       ],
+       [
+        "Camionnette louée 15 jours à Bordeaux à un particulier",
+        "France (mise à disposition)",
+        "Le loueur (le preneur s'il était assujetti)"
+       ],
+       [
+        "Camionnette louée 35 jours à une entreprise italienne",
+        "Italie (preneur)",
+        "Le preneur italien (autoliquidation)"
+       ],
+       [
+        "Cars allemands Rome-Bruxelles",
+        "Partie française imposable, mais transit de voyageurs étrangers exonéré",
+        "Le preneur assujetti, sinon le transporteur"
+       ],
+       [
+        "Traiteur français, réception à Paris pour une entreprise belge",
+        "France (lieu d'exécution)",
+        "Le traiteur"
+       ],
+       [
+        "Réparation en France de la camionnette d'un Espagnol",
+        "France (lieu d'exécution)",
+        "Le prestataire français"
+       ],
+       [
+        "Transport Suisse-Belgique pour un non-assujetti",
+        "Partie française seulement (pas intracommunautaire)",
+        "Le transporteur français"
+       ],
+       [
+        "Transport France-Allemagne pour un non-assujetti",
+        "France (départ)",
+        "Le transporteur français"
+       ],
+       [
+        "Chargement à Grenoble d'un camion vers la Russie, non-assujetti",
+        "France (exécution)",
+        "Le prestataire français"
+       ]
+      ],
+      "source": "Ch. 3, 3.2"
+     }
+    ],
+    "source": "Ch. 3, partie 3"
+   },
+   {
+    "titre": "Ch. 4 · I. L'assiette de la TVA",
+    "blocs": [
+     {
+      "id": "b50",
+      "type": "tableau",
+      "sous": "fs-02c",
+      "titre": "Éléments inclus dans la base",
+      "colonnes": [
+       "Élément",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Compléments de prix",
+        "Majorations pour délai rapide, intérêts de délai de paiement convenus d'avance : inclus."
+       ],
+       [
+        "Frais de transport",
+        "Imposés à part seulement si vente « départ » et facturation séparée ; sinon inclus."
+       ],
+       [
+        "Frais fiscaux liés à l'opération",
+        "Inclus (taxes parafiscales ou spéciales, taxe d'aménagement…)."
+       ],
+       [
+        "Pourboires",
+        "Exclus s'ils sont spontanés ; le « service » réclamé au client est imposable."
+       ],
+       [
+        "Frais payés par le client à un tiers (sous-traitant, commissions)",
+        "Inclus."
+       ]
+      ],
+      "source": "Ch. 4, 1.1",
+      "tombe": [
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b51",
+      "type": "tableau",
+      "sous": "fs-02c",
+      "titre": "Éléments exclus de la base",
+      "colonnes": [
+       "Élément",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "La TVA elle-même",
+        "Taxe perçue pour le compte d'autrui."
+       ],
+       [
+        "Débours",
+        "Frais avancés pour le client et refacturés à l'euro près."
+       ],
+       [
+        "Frais à la charge du client",
+        "Contrat indépendant réglé directement par le client (intérêts d'un organisme de crédit)."
+       ]
+      ],
+      "source": "Ch. 4, 1.1"
+     },
+     {
+      "id": "b52",
+      "type": "tableau",
+      "sous": "fs-02c",
+      "titre": "Règles d'assiette particulières",
+      "colonnes": [
+       "Opération",
+       "Base"
+      ],
+      "lignes": [
+       [
+        "Rabais, remises, ristournes, escomptes",
+        "Sur la facture : la TVA se calcule sur le HT net. Après facturation : facture d'avoir avec TVA négative."
+       ],
+       [
+        "Commissions d'un intermédiaire",
+        "Mandataire (agent commercial) : prestation de services, TVA sur la commission. Intermédiaire agissant en son nom : acheteur-revendeur, TVA sur la marchandise."
+       ],
+       [
+        "Importations",
+        "Valeur en douane + droits et taxes dus à l'importation (hors TVA) + frais accessoires (commission, emballage, transport, assurance) jusqu'au premier lieu de destination. Autoliquidée auprès de la DGFiP depuis 2022 (avant : douanes)."
+       ],
+       [
+        "LASM",
+        "Coût de revient des biens fabriqués ou coût d'achat des biens prélevés."
+       ],
+       [
+        "Biens d'occasion des négociants acquis sans TVA",
+        "Marge : prix de vente − prix d'achat (ramenés hors taxe)."
+       ]
+      ],
+      "source": "Ch. 4, 1.2",
+      "tombe": [
+       "fs-2024-d1-q1.3",
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b53",
+      "type": "liste",
+      "sous": "fs-02c",
+      "titre": "Emballages",
+      "items": [
+       "Perdus, vendus avec la marchandise : inclus dans le prix ; si taux différents, taux de l'élément de plus forte valeur.",
+       "Prêtés : pas de transfert de propriété, pas de TVA.",
+       "Consignés : en principe pas de TVA. Déconsignation à un prix inférieur : la différence est imposable. Non restitués dans les délais : cession imposable (si la TVA d'acquisition avait été déduite, pour les emballages identifiables). Option possible : TVA facturée dès la consignation."
+      ],
+      "source": "Ch. 4, 1.3"
+     }
+    ],
+    "source": "Ch. 4, partie 1"
+   },
+   {
+    "titre": "Ch. 4 · II. Les taux",
+    "blocs": [
+     {
+      "id": "b54",
+      "type": "tableau",
+      "sous": "fs-02c",
+      "titre": "Taux de TVA",
+      "colonnes": [
+       "Taux",
+       "Principales opérations"
+      ],
+      "lignes": [
+       [
+        "20 % (normal)",
+        "Tout ce qui ne relève pas d'un autre taux : produits manufacturés, services, travaux immobiliers, boissons alcoolisées."
+       ],
+       [
+        "10 % (intermédiaire)",
+        "Produits agricoles non alimentaires et alimentation animale ; médicaments non remboursés ; transport de voyageurs ; hôtels, meublés, campings classés ; restauration sur place et à emporter consommée immédiatement (sauf alcools) ; entrées expositions, sites culturels ou ludiques ; travaux d'amélioration et d'entretien des logements de plus de 2 ans ; collecte et tri des déchets ; aide à la personne agréée."
+       ],
+       [
+        "5,5 % (réduit)",
+        "Alimentation humaine (sauf alcools et ventes à emporter) ; cantines scolaires, eau, boissons non alcoolisées ; livres ; travaux de rénovation énergétique ; logement social, personnes handicapées ou âgées ; abonnements électricité, gaz, chaleur ; spectacles vivants (après 140 représentations), cinéma, zoos ; protections périodiques, autotests VIH."
+       ],
+       [
+        "2,1 % (particulier)",
+        "Certaines publications de presse ; médicaments remboursés ; contribution à l'audiovisuel public ; 140 premières représentations de spectacles vivants."
+       ]
+      ],
+      "source": "Ch. 4, 2",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2020-d2-q2.5",
+       "fs-2022-d1-q1.3"
+      ]
+     }
+    ],
+    "source": "Ch. 4, partie 2"
+   },
+   {
+    "titre": "Ch. 4 · III. Fait générateur et exigibilité",
+    "blocs": [
+     {
+      "id": "b55",
+      "type": "definition",
+      "sous": "fs-02c",
+      "titre": "Fait générateur / exigibilité (à savoir par cœur)",
+      "texte": "Fait générateur : fait par lequel sont réalisées les conditions légales nécessaires à l'exigibilité. Exigibilité : événement qui fixe la période au titre de laquelle l'opération doit être déclarée. Pour le Trésor, date à laquelle il peut exiger la taxe ; pour le client, date de naissance du droit à déduction.",
+      "source": "Ch. 4, 3.1",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.3",
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.2"
+      ]
+     },
+     {
+      "id": "b56",
+      "type": "tableau",
+      "sous": "fs-02c",
+      "titre": "Fait générateur et exigibilité par opération",
+      "colonnes": [
+       "Opération",
+       "Fait générateur",
+       "Exigibilité"
+      ],
+      "lignes": [
+       [
+        "Livraison de biens meubles",
+        "Délivrance (en général la facture)",
+        "Délivrance, et dès l'encaissement des acomptes"
+       ],
+       [
+        "Prestations de services, travaux immobiliers",
+        "Exécution",
+        "Encaissement, sauf option pour les débits"
+       ],
+       [
+        "Importations",
+        "Dédouanement / autoliquidation",
+        "Dédouanement / autoliquidation"
+       ],
+       [
+        "AIC de biens",
+        "Délivrance",
+        "Le 15 du mois suivant le fait générateur, ou date de la facture si elle est antérieure"
+       ],
+       [
+        "AIC de services",
+        "Réalisation",
+        "Réalisation, ou acomptes encaissés avant"
+       ],
+       [
+        "LASM",
+        "Première utilisation",
+        "Première utilisation"
+       ],
+       [
+        "Terrains à bâtir, immeubles neufs",
+        "Acte notarié ou livraison",
+        "Acte notarié ou livraison"
+       ],
+       [
+        "Indemnité d'assurance",
+        "Aucune TVA",
+        "Aucune TVA"
+       ]
+      ],
+      "source": "Ch. 4, 3.1",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.3",
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.2"
+      ]
+     },
+     {
+      "id": "b57",
+      "type": "piege",
+      "sous": "fs-02c",
+      "titre": "Ch. 4, 3.1",
+      "texte": "Depuis 2023, la TVA sur une livraison de biens est exigible dès l'encaissement d'un acompte (annales 2023, 2024, 2025).",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.3",
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.2"
+      ]
+     },
+     {
+      "id": "b58",
+      "type": "retenir",
+      "sous": "fs-02c",
+      "titre": "Logiciels",
+      "texte": "Logiciel standard = livraison de biens ; logiciel spécifique = prestation de services ; adaptation = prestation, sauf adaptation standard.",
+      "source": "Ch. 4, 3.1"
+     },
+     {
+      "id": "b59",
+      "type": "retenir",
+      "sous": "fs-02c",
+      "texte": "Vente de biens : la remise matérielle compte, quelles que soient les clauses (réserve de propriété, crédit).",
+      "source": "Ch. 4, 3.2",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.3",
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.2"
+      ]
+     },
+     {
+      "id": "b60",
+      "type": "tableau",
+      "sous": "fs-02c",
+      "titre": "Encaissement : date selon le mode de règlement",
+      "colonnes": [
+       "Mode",
+       "Date d'exigibilité"
+      ],
+      "lignes": [
+       [
+        "Chèque",
+        "Remise matérielle du chèque"
+       ],
+       [
+        "Espèces",
+        "Remise des espèces"
+       ],
+       [
+        "Lettre de change",
+        "Échéance de l'effet (l'escompte ne change rien)"
+       ],
+       [
+        "Virement",
+        "Inscription au compte du prestataire"
+       ],
+       [
+        "Affacturage",
+        "Paiement effectif du client au factor"
+       ]
+      ],
+      "source": "Ch. 4, 3.3",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.3",
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.2"
+      ]
+     },
+     {
+      "id": "b61",
+      "type": "retenir",
+      "sous": "fs-02c",
+      "texte": "L'encaissement couvre toutes les sommes perçues : acomptes, arrhes, avances, solde, quel que soit leur usage.",
+      "source": "Ch. 4, 3.3",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.3",
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1",
+       "fs-sz27-d1-q1.2"
+      ]
+     },
+     {
+      "id": "b62",
+      "type": "regle",
+      "sous": "fs-02c",
+      "titre": "Option pour les débits",
+      "texte": "L'option pour les débits rend la TVA des services exigible dès l'inscription au débit du compte client (la facture). Elle ne retarde jamais l'exigibilité : les acomptes encaissés avant la facture restent taxés à l'encaissement. Mention conseillée « TVA payée d'après les débits » pour que le client déduise tout de suite. Avantage : une seule date (la facture) pour biens et services. Limite : avance de trésorerie entre facture et encaissement.",
+      "source": "Ch. 4, 3.3",
+      "tombe": [
+       "fs-2020-d1-q1.2",
+       "fs-2024-d1-q1.3",
+       "fs-2024nc-d1-q1.4",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q4"
+      ]
+     },
+     {
+      "id": "b63",
+      "type": "exemple",
+      "sous": "fs-02c",
+      "titre": "Exemple du cours (Kalfon)",
+      "texte": "Kalfon, réfection de meubles 4 000 € HT (TVA 20 %) : acomptes 20 % à la commande (25/05), 30 % au début (15/06), 30 % à la fin (15/08, facture), 20 % un mois après (15/09). Sans option : TVA exigible à chaque encaissement : 160 € (25/05), 240 € (15/06), 240 € (15/08), 160 € (15/09). Avec option pour les débits : 160 € (25/05), 240 € (15/06), puis à la facture 800 − (160 + 240) = 400 € (15/08), rien le 15/09.",
+      "source": "Ch. 4, 3.3",
+      "tombe": [
+       "fs-2020-d1-q1.2",
+       "fs-2024-d1-q1.3",
+       "fs-2024nc-d1-q1.4",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q4"
+      ]
+     },
+     {
+      "id": "b64",
+      "type": "regle",
+      "sous": "fs-02c",
+      "titre": "Affaires impayées ou annulées",
+      "texte": "Créance irrécouvrable : la TVA déjà versée (vente de biens ou débits) peut être récupérée si la créance est irrécouvrable (toutes les mesures normales de recouvrement prises), au plus tard le 31 décembre de la 2e année suivant celle de l'impayé, en envoyant au client un duplicata avec la mention « facture demeurée impayée pour la somme de … € HT et … € de TVA qui ne peut faire l'objet d'une déduction (CGI, art. 272) ». La TVA est imputée sur la TVA collectée de la période. Les dépréciations clients se calculent donc sur le HT.",
+      "article": "CGI, art. 272",
+      "source": "Ch. 4, 3.4",
+      "tombe": [
+       "fs-2022-d1-q1.5"
+      ]
+     },
+     {
+      "id": "b65",
+      "type": "exemple",
+      "sous": "fs-02c",
+      "titre": "Exemple du cours",
+      "texte": "DCG vend 10 000 € HT (2 000 € de TVA) à BTS le 01/02/N ; le liquidateur annonce le 01/03/N que la dette ne sera pas payée. Duplicata avec la mention de l'art. 272, puis : 654 Pertes sur créances irrécouvrables 10 000 au débit, 44571 TVA collectée 2 000 au débit, 411 Clients 12 000 au crédit.",
+      "source": "Ch. 4, 3.4",
+      "tombe": [
+       "fs-2022-d1-q1.5"
+      ]
+     }
+    ],
+    "source": "Ch. 4, partie 3"
+   },
+   {
+    "titre": "Ch. 4 · IV. Les obligations des assujettis",
+    "blocs": [
+     {
+      "id": "b66",
+      "type": "liste",
+      "sous": "fs-02c",
+      "titre": "Obligations",
+      "items": [
+       "Identification : déclaration d'existence au centre de formalités des entreprises dans les 15 jours du début d'activité ; numéro intracommunautaire de 13 caractères (code pays 2, clé 2, SIREN) sur factures, documents et déclarations.",
+       "Facturation : toute opération doit donner lieu à facture ; en cas d'omission, vendeur et client sont solidaires de la TVA et des intérêts de retard.",
+       "Comptabilité : détail des opérations imposables et non imposables, HT et TVA ; à défaut (BNC), livre spécial à pages numérotées.",
+       "Déclaration et paiement : mensuel, trimestriel ou annuel selon le régime (ch. 6)."
+      ],
+      "source": "Ch. 4, 4"
+     },
+     {
+      "id": "b67",
+      "type": "liste",
+      "sous": "fs-02c",
+      "titre": "Lutte contre la fraude",
+      "items": [
+       "Logiciels et caisses : inaltérabilité, sécurisation, conservation, archivage ; certificat d'un organisme accrédité ou attestation de l'éditeur ; sinon amende de 7 500 € par logiciel, renouvelable sans mise en conformité sous 60 jours ; contrôle inopiné possible.",
+       "Piste d'audit fiable : lien factures / livraisons et suivi ; sinon remise en cause de la TVA déductible, pénalité jusqu'à 50 % du montant facturé, rejet de comptabilité possible.",
+       "Facturation électronique (e-invoicing) entre assujettis et transmission de données (e-reporting) : mise en œuvre progressive selon la taille (le cours indique « d'ici à 2025 »)."
+      ],
+      "source": "Ch. 4, 4"
+     }
+    ],
+    "source": "Ch. 4, partie 4"
+   },
+   {
+    "titre": "Ch. 5 · I. Les conditions de la déduction",
+    "blocs": [
+     {
+      "id": "b68",
+      "type": "regle",
+      "sous": "fs-02d",
+      "titre": "Règle de l'affectation",
+      "texte": "Chaque bien ou service acquis (acheté, importé, livré à soi-même) est « tracé » et reçoit son propre coefficient de déduction, selon son utilisation pour des opérations dans le champ et ouvrant droit à déduction, et selon les restrictions légales.",
+      "source": "Ch. 5, 1.1",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.3",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1"
+      ]
+     },
+     {
+      "id": "b69",
+      "type": "formule",
+      "sous": "fs-02d",
+      "titre": "Coefficient de déduction",
+      "formule": "Coefficient de déduction = coefficient d'assujettissement × coefficient de taxation × coefficient d'admission",
+      "termes": "Assujettissement : part d'utilisation pour des opérations dans le champ. Taxation : part d'utilisation pour des opérations ouvrant droit à déduction. Admission : restrictions légales propres à certaines dépenses. Les coefficients s'arrondissent au centième.",
+      "exemple": "Serveur 10 000 € HT (TVA 2 000 €), utilisé à 10 % pour des opérations financières hors champ, le reste à 75 % pour des opérations ouvrant droit à déduction : 0,90 × 0,75 × 1 = 0,675, arrondi à 0,68 ; TVA déductible = 2 000 × 0,68 = 1 360 €.",
+      "source": "Ch. 5, 1.1",
+      "tombe": [
+       "fs-2022-d1-q1.1",
+       "fs-2022-d1-q1.2",
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.4",
+       "fs-sz-d1-q5"
+      ]
+     },
+     {
+      "id": "b70",
+      "type": "retenir",
+      "sous": "fs-02d",
+      "titre": "Secteurs distincts",
+      "texte": "Activités soumises à des règles différentes : secteurs distincts avec comptes séparés, obligatoires notamment pour une activité exonérée exercée avec une activité imposable (pharmacie qui vend des médicaments et fait des analyses exonérées) et pour les locations de locaux nus imposées sur option.",
+      "source": "Ch. 5, 1.1"
+     },
+     {
+      "id": "b71",
+      "type": "liste",
+      "sous": "fs-02d",
+      "titre": "Conditions de fond",
+      "items": [
+       "La TVA porte sur des biens ou des services…",
+       "… utilisés pour des opérations imposables (même taxées hors de France : LIC, exportations) ;",
+       "… affectés à l'activité économique (pas de dépenses excessives ni dans l'intérêt personnel du dirigeant ou de sa famille) ;",
+       "… non exclus par la loi ;",
+       "… sans suspicion de fraude : pas de déduction si l'acquéreur savait ou ne pouvait ignorer qu'il participait à une fraude à la TVA."
+      ],
+      "source": "Ch. 5, 1.2",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.3",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1"
+      ]
+     },
+     {
+      "id": "b72",
+      "type": "liste",
+      "sous": "fs-02d",
+      "titre": "Conditions de forme : un justificatif",
+      "items": [
+       "Facture : achats de biens, de services et AIC.",
+       "Document douanier : importations.",
+       "Mention sur la déclaration : LASM.",
+       "Acte notarié : ventes d'immeubles."
+      ],
+      "source": "Ch. 5, 1.3",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.3",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1"
+      ]
+     },
+     {
+      "id": "b73",
+      "type": "regle",
+      "sous": "fs-02d",
+      "titre": "Délai de la déduction",
+      "texte": "Le droit à déduction naît quand la taxe devient exigible chez le fournisseur : à la livraison (avec facture) pour les biens, au paiement pour les services (sauf option du prestataire pour les débits). Une déduction oubliée peut être faite jusqu'au 31 décembre N+2.",
+      "source": "Ch. 5, 1.4",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.3",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1"
+      ]
+     },
+     {
+      "id": "b74",
+      "type": "piege",
+      "sous": "fs-02d",
+      "titre": "Ch. 4 et 5",
+      "texte": "Facture d'un prestataire qui a opté pour les débits (mention sur la facture) : TVA déductible dès la facture, même non payée. Sans mention : déductible seulement à hauteur des paiements.",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.3",
+       "fs-2025-d1-q1.1",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1"
+      ]
+     },
+     {
+      "id": "b75",
+      "type": "exemple",
+      "sous": "fs-02d",
+      "titre": "Exemple du cours (Suiso)",
+      "texte": "Entreprise Suiso, janvier (20 %, coefficient 1) : collectée = ventes 16 000 × 20 % = 3 200 + AIC Autriche 1 250 × 20 % = 250, soit 3 450. Déductible biens et services = achats 600 + services payés 50 + AIC 250 = 900 ; immobilisations 7 500 × 20 % = 1 500 ; total 2 400. TVA due = 3 450 − 2 400 = 1 050 €. L'outillage fabriqué par les salariés (1 750 €) n'est pas une LASM imposable (déduction totale s'il était acheté).",
+      "source": "Ch. 5, 2.1"
+     },
+     {
+      "id": "b76",
+      "type": "regle",
+      "sous": "fs-02d",
+      "titre": "Crédit de TVA",
+      "texte": "Crédit de TVA (déductible > collectée), fréquent au taux réduit, à l'export, pour les activités saisonnières ou lors d'investissements : report sans limite de durée sur les périodes suivantes, ou remboursement : après chaque déclaration mensuelle ou trimestrielle si le crédit atteint au moins 760 € ; en fin d'année si le crédit au 31/12 atteint au moins 150 €.",
+      "source": "Ch. 5, 2.2",
+      "tombe": [
+       "fs-sz-d1-q2",
+       "fs-sz27-d1-q1.2"
+      ]
+     }
+    ],
+    "source": "Ch. 5, partie 1"
+   },
+   {
+    "titre": "Ch. 5 · II. Les trois coefficients",
+    "blocs": [
+     {
+      "id": "b77",
+      "type": "retenir",
+      "sous": "fs-02d",
+      "texte": "Assujetti partiel : il réalise aussi des opérations hors champ (dividendes). Redevable partiel : il réalise aussi des opérations exonérées (activité médicale, produits financiers).",
+      "source": "Ch. 5, 3",
+      "tombe": [
+       "fs-2022-d1-q1.1",
+       "fs-2022-d1-q1.2",
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.4",
+       "fs-sz-d1-q5"
+      ]
+     },
+     {
+      "id": "b78",
+      "type": "tableau",
+      "sous": "fs-02d",
+      "titre": "Coefficient d'assujettissement",
+      "colonnes": [
+       "Utilisation",
+       "Coefficient",
+       "Déduction"
+      ],
+      "lignes": [
+       [
+        "Uniquement hors champ",
+        "0",
+        "Aucune"
+       ],
+       [
+        "Uniquement dans le champ",
+        "1",
+        "Totale (en principe)"
+       ],
+       [
+        "Mixte à x %",
+        "entre 0 et 1",
+        "x %"
+       ]
+      ],
+      "source": "Ch. 5, 3.1",
+      "tombe": [
+       "fs-2022-d1-q1.1",
+       "fs-2022-d1-q1.2",
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.4",
+       "fs-sz-d1-q5"
+      ]
+     },
+     {
+      "id": "b79",
+      "type": "retenir",
+      "sous": "fs-02d",
+      "texte": "Calculé par l'assujetti sous sa responsabilité, sur des critères physiques (surface, temps) ou financiers (CA, salaires). Un coefficient unique pour tous les biens mixtes est possible par année civile, sans formalité, s'il est justifié.",
+      "source": "Ch. 5, 3.1"
+     },
+     {
+      "id": "b80",
+      "type": "exemple",
+      "sous": "fs-02d",
+      "titre": "Exemple du cours",
+      "texte": "Locaux de 1 500 m² achetés 800 000 € HT ; l'activité financière hors champ occupe 25 % de la surface, la location d'immeubles le reste : coefficient d'assujettissement = (1 500 − 375) / 1 500 = 0,75. Les dépenses communes (chauffage, électricité) peuvent suivre le même coefficient.",
+      "source": "Ch. 5, 3.1"
+     },
+     {
+      "id": "b81",
+      "type": "formule",
+      "sous": "fs-02d",
+      "titre": "Coefficient de taxation forfaitaire unique",
+      "formule": "Coefficient de taxation = CA ouvrant droit à déduction / CA total des opérations dans le champ (par année civile)",
+      "termes": "Simplification admise pour tous les biens et services mixtes. Arrondi au centième supérieur dans l'exemple du cours.",
+      "exemple": "Location de logements (exonérée) 180 000 € et de locaux commerciaux aménagés (taxée) 260 000 € : 260 000 / 440 000 = 0,5909, arrondi à 0,60.",
+      "source": "Ch. 5, 3.2",
+      "tombe": [
+       "fs-2022-d1-q1.1",
+       "fs-2022-d1-q1.2",
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.4",
+       "fs-sz-d1-q5"
+      ]
+     },
+     {
+      "id": "b82",
+      "type": "tableau",
+      "sous": "fs-02d",
+      "titre": "Coefficient de taxation : que mettre où ?",
+      "colonnes": [
+       "Numérateur et dénominateur",
+       "Dénominateur seulement",
+       "Nulle part"
+      ],
+      "lignes": [
+       [
+        "CA taxé ; exportations, LIC, opérations en suspension ; subventions complément de prix ; LASM et prestations à soi-même taxables",
+        "Opérations exonérées : loyers de locaux nus, produits financiers et recettes immobilières non accessoires",
+        "Opérations hors champ (indemnités, dividendes) ; cessions d'immobilisations ; LASM non taxées ; produits financiers et immobiliers accessoires ; subventions d'équipement"
+       ]
+      ],
+      "source": "Ch. 5, 3.2",
+      "tombe": [
+       "fs-2022-d1-q1.1",
+       "fs-2022-d1-q1.2",
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.4",
+       "fs-sz-d1-q5"
+      ]
+     },
+     {
+      "id": "b83",
+      "type": "regle",
+      "sous": "fs-02d",
+      "titre": "Produits accessoires",
+      "texte": "Produits financiers et immobiliers exonérés exclus du dénominateur s'ils sont accessoires : pas dans le prolongement direct, permanent et nécessaire de l'activité taxable, et ne mobilisant pas plus de 10 % des biens et services grevés de TVA (en pratique : produits ≤ 5 % du CA total TTC).",
+      "source": "Ch. 5, 3.2"
+     },
+     {
+      "id": "b84",
+      "type": "exemple",
+      "sous": "fs-02d",
+      "titre": "Exemple du cours (Protix)",
+      "texte": "Protix (gestion administrative et financière > 10 % des moyens) : numérateur et dénominateur = ventes en France, réparations, ventes aux États-Unis et en Italie ; numérateur = subvention complément de prix sur LIC ; dénominateur seul = location occasionnelle d'un immeuble nu, intérêts des prêts aux filiales (exonérés, non accessoires) ; nulle part = dividendes, cession de matériel, indemnité d'assurance, subvention d'équipement, hangar construit par le personnel.",
+      "source": "Ch. 5, 3.2"
+     },
+     {
+      "id": "b85",
+      "type": "tableau",
+      "sous": "fs-02d",
+      "titre": "Exclusions (coefficient d'admission = 0) et exceptions (= 1)",
+      "colonnes": [
+       "Exclusion",
+       "Exceptions"
+      ],
+      "lignes": [
+       [
+        "Logement du personnel et des dirigeants",
+        "Logement gratuit du personnel de sécurité ou de gardiennage ; logement gratuit de tiers dans l'intérêt de l'entreprise"
+       ],
+       [
+        "Achat, entretien, location de véhicules de transport de personnes : tourisme, bateaux, motos, vélos, camping-cars (et services liés : réparation)",
+        "Transport permanent du personnel ; transport pour une entreprise de transport public ; véhicules revendus en l'état ou loués ; véhicules de plus de 9 places pour le personnel ; auto-écoles ; transport public de voyageurs, remontées mécaniques"
+       ],
+       [
+        "Biens cédés sans rémunération ou à prix très inférieur (cadeaux, gratifications)",
+        "Cadeaux de moins de 73 € TTC par an et par bénéficiaire ; présentoirs publicitaires gratuits sous conditions"
+       ],
+       [
+        "Biens ou services utilisés à plus de 90 % à des fins étrangères à l'entreprise",
+        "—"
+       ],
+       [
+        "Essence, super, lubrifiants des véhicules exclus",
+        "Coefficient 1 : gazole, superéthanol, GPL des véhicules ouvrant droit à déduction ; coefficient 0,80 : gazole et superéthanol des véhicules exclus (depuis 2022 : 0,80 pour les véhicules exclus, 1 pour les autres)"
+       ]
+      ],
+      "source": "Ch. 5, 3.3",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.3",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1"
+      ]
+     },
+     {
+      "id": "b86",
+      "type": "piege",
+      "sous": "fs-02d",
+      "titre": "Ch. 5, 3.3",
+      "texte": "Cadeaux : la limite de 73 € TTC s'apprécie par bénéficiaire et par an. Une montre de 100 € TTC offerte à un client : TVA non déductible.",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024nc-d1-q1.3",
+       "fs-2025-d1-q1.3",
+       "fs-2026-d1-q1.2",
+       "fs-sz-d1-q1"
+      ]
+     },
+     {
+      "id": "b87",
+      "type": "exemple",
+      "sous": "fs-02d",
+      "titre": "Exemple du cours (Protix)",
+      "texte": "Protix : locaux 800 000 € HT : 0,75 × 0,60 × 1 = 0,45, TVA déductible 800 000 × 20 % × 0,45 = 72 000 €. Voiture de tourisme diesel 20 000 € : 1 × 0,60 × 0 = 0, aucune déduction. Gazole 1 200 € HT : 1 × 0,60 × 0,80 = 0,48, TVA déductible 1 200 × 20 % × 0,48 = 115,20 €.",
+      "source": "Ch. 5, 3.4"
+     },
+     {
+      "id": "b88",
+      "type": "regle",
+      "sous": "fs-02d",
+      "titre": "Coefficients provisoires et définitifs",
+      "texte": "Pendant l'année, coefficients provisoires (données de N-1) ; avant le 25 avril N+1, calcul des coefficients définitifs et régularisation, quel que soit l'écart (déduction complémentaire ou reversement). En comptabilité : charge ou produit exceptionnel ; pour une immobilisation, correction du coût d'acquisition si l'écart dépasse 5 %.",
+      "source": "Ch. 5, 3.4",
+      "tombe": [
+       "fs-2022-d1-q1.1",
+       "fs-2022-d1-q1.2",
+       "fs-2022-d1-q1.3",
+       "fs-2023-d1-q1.5",
+       "fs-2024-d1-q1.4",
+       "fs-sz-d1-q5"
+      ]
+     },
+     {
+      "id": "b89",
+      "type": "exemple",
+      "sous": "fs-02d",
+      "titre": "Exemple du cours (suite)",
+      "texte": "Protix, taxation définitive 0,63 : locaux 800 000 × 20 % × 0,75 × 0,63 = 75 600 €, complément de 3 600 € ; gazole 1 200 × 20 % × 0,63 × 0,80 = 120,96 €, complément de 5,76 € ; voiture : toujours 0.",
+      "source": "Ch. 5, 3.4"
+     }
+    ],
+    "source": "Ch. 5, partie 3"
+   },
+   {
+    "titre": "Ch. 5 · III. Les régularisations",
+    "blocs": [
+     {
+      "id": "b90",
+      "type": "regle",
+      "sous": "fs-02d",
+      "titre": "Délais",
+      "texte": "Délai de régularisation : 20 ans pour les immeubles, 5 ans pour les meubles ; chaque année civile commencée compte (achat le 30/12/N, vente le 01/04/N+4 : 5 années).",
+      "source": "Ch. 5, 4.1",
+      "tombe": [
+       "fs-2020-d1-q1.3",
+       "fs-2022-d1-q1.4",
+       "fs-2024-d1-q1.5",
+       "fs-2025-d1-q1.2",
+       "fs-sz-d1-q5",
+       "fs-sz27-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b91",
+      "type": "formule",
+      "sous": "fs-02d",
+      "titre": "Régularisation annuelle (immobilisations)",
+      "formule": "Si |Ass N × Tax N − Ass N0 × Tax N0| > 0,10 : régularisation = TVA initiale × (coefficient N − coefficient de référence N0) / 5 (meubles) ou / 20 (immeubles)",
+      "termes": "Hausse : déduction complémentaire ; baisse : reversement. Le coefficient d'admission n'est pas pris en compte. Pas de régularisation si l'écart ne dépasse pas 0,10.",
+      "exemple": "Antonella, machine de mai N : 36 000 € HT, TVA 7 200 €, taxation 0,74 → déduction 5 328 €. N+1 : 0,84, écart 0,10 non supérieur : rien. N+2 : 0,90, écart 0,16 : complément 7 200 × 0,16 / 5 = 230,40 €. N+3 : 0,79, écart 0,05 : rien. N+4 : 0,60, écart 0,14 : reversement 7 200 × 0,14 / 5 = 201,60 €. N+5 : délai écoulé.",
+      "source": "Ch. 5, 4.1",
+      "tombe": [
+       "fs-2020-d1-q1.3",
+       "fs-2022-d1-q1.4",
+       "fs-2024-d1-q1.5",
+       "fs-2025-d1-q1.2",
+       "fs-sz-d1-q5",
+       "fs-sz27-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b92",
+      "type": "liste",
+      "sous": "fs-02d",
+      "titre": "Événements qui déclenchent une régularisation globale (dans le délai)",
+      "items": [
+       "Cession ou apport du bien, transfert entre secteurs (cas les plus fréquents).",
+       "Modification d'utilisation : arrêt ou début d'utilisation pour des opérations ouvrant droit à déduction.",
+       "Modification légale des règles d'exclusion."
+      ],
+      "source": "Ch. 5, 4.1",
+      "tombe": [
+       "fs-2020-d1-q1.3",
+       "fs-2022-d1-q1.4",
+       "fs-2024-d1-q1.5",
+       "fs-2025-d1-q1.2",
+       "fs-sz-d1-q5",
+       "fs-sz27-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b93",
+      "type": "formule",
+      "sous": "fs-02d",
+      "titre": "Cas 1 : cession exonérée d'un bien qui avait été déduit (immeuble de plus de 5 ans sans option, terrain non à bâtir)",
+      "formule": "Reversement = TVA initialement déduite × années restant à courir / 20 (immeubles) ou / 5 (meubles)",
+      "termes": "Le cédant reverse sur la déclaration du mois (la valeur comptable du bien cédé augmente) ; sa facture indique la date d'acquisition et la TVA déductible. L'acheteur assujetti déduit cette fraction (attestation du cédant), avec son propre coefficient ; une nouvelle période de régularisation s'ouvre.",
+      "exemple": "Vernier, immeuble acquis en N 360 000 € HT (TVA 72 000 €), cédé sans TVA en N+5 : 6 années écoulées (N à N+5), reste 14 : reversement 72 000 × 14/20 = 50 400 € ; l'acheteur assujetti peut récupérer 50 400 €.",
+      "source": "Ch. 5, 4.1",
+      "tombe": [
+       "fs-2020-d1-q1.3",
+       "fs-2022-d1-q1.4",
+       "fs-2024-d1-q1.5",
+       "fs-2025-d1-q1.2",
+       "fs-sz-d1-q5",
+       "fs-sz27-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b94",
+      "type": "formule",
+      "sous": "fs-02d",
+      "titre": "Cas 2 : cession taxée d'un bien qui n'avait pas été déduit en totalité",
+      "formule": "Complément de déduction = TVA non déduite à l'achat × années restant à courir / 20 ou / 5",
+      "termes": "Concerne la revente taxée dans les 5 ans d'un bien meuble exclu (véhicule de tourisme), et les biens des assujettis ou redevables partiels. Le cédant le porte sur sa déclaration (la valeur comptable baisse) ; l'acheteur assujetti déduit la TVA facturée selon son propre coefficient.",
+      "exemple": "Flora, immeuble acquis en N 300 000 € HT (TVA 60 000 €, coefficient 0,35 → déduit 21 000 €, non déduit 39 000 €), vendu 400 000 € HT en N+3 : reste 16 ans (N+4 à N+19), complément 39 000 × 16/20 = 31 200 €. Acheteur (coefficient 0,76) : 80 000 × 0,76 = 60 800 € déductibles.",
+      "source": "Ch. 5, 4.1",
+      "tombe": [
+       "fs-2020-d1-q1.3",
+       "fs-2022-d1-q1.4",
+       "fs-2024-d1-q1.5",
+       "fs-2025-d1-q1.2",
+       "fs-sz-d1-q5",
+       "fs-sz27-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b95",
+      "type": "tableau",
+      "sous": "fs-02d",
+      "titre": "Autres régularisations globales",
+      "colonnes": [
+       "Événement",
+       "Traitement"
+      ],
+      "lignes": [
+       [
+        "Transfert entre secteurs",
+        "Vers un secteur exonéré ou hors champ : reversement"
+       ],
+       [
+        "Changement des règles d'exclusion",
+        "Régularisation globale et annuelles, sans changer le délai"
+       ],
+       [
+        "Nouveau redevable (option, loi) ou bien affecté à des opérations ouvrant droit à déduction",
+        "« Crédit de départ » : complément sur les immobilisations en cours d'utilisation et les stocks"
+       ],
+       [
+        "Bien qui cesse de servir à des opérations ouvrant droit à déduction",
+        "Reversement, comme pour une cession non taxée"
+       ]
+      ],
+      "source": "Ch. 5, 4.1",
+      "tombe": [
+       "fs-2020-d1-q1.3",
+       "fs-2022-d1-q1.4",
+       "fs-2024-d1-q1.5",
+       "fs-2025-d1-q1.2",
+       "fs-sz-d1-q5",
+       "fs-sz27-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b96",
+      "type": "exemple",
+      "sous": "fs-02d",
+      "titre": "Exemples du cours",
+      "texte": "Ordinateur acquis le 05/11/N 10 000 € HT (TVA déduite 2 000 €), transféré le 06/12/N+3 vers un secteur non soumis : pas une LASM ; reversement pour l'année restante (N+4) = 2 000 × 1/5 = 400 €. Bien exclu acheté 1 000 € HT en N, déductible à 50 % à partir de N+3 : complément 200 × 0,5 × 1/5 = 20 €. Entreprise qui opte pour la TVA le 01/06/N : immeuble acquis en N-4 (TVA 46 397,15 €) : 15/20 récupérés selon le cours, soit 34 797,86 € ; matériel acquis en N-1 (TVA 2 000 €) : 3/5, soit 1 200 € ; voiture de tourisme : rien.",
+      "source": "Ch. 5, 4.1"
+     },
+     {
+      "id": "b97",
+      "type": "regle",
+      "sous": "fs-02d",
+      "titre": "Régularisation des biens et services",
+      "texte": "Biens et services non immobilisés détournés de leur usage taxable : reversement de la totalité de la TVA déduite. Cas : disparition de marchandises (sauf vol justifié par une plainte, destruction accidentelle, mise au rebut) ; utilisation pour une opération non taxée (livraison gratuite, prélèvement personnel non imposé), sauf exportation.",
+      "source": "Ch. 5, 4.2",
+      "tombe": [
+       "fs-2020-d1-q1.3",
+       "fs-2022-d1-q1.4",
+       "fs-2024-d1-q1.5",
+       "fs-2025-d1-q1.2",
+       "fs-sz-d1-q5",
+       "fs-sz27-d1-q1.3"
+      ]
+     }
+    ],
+    "source": "Ch. 5, partie 4"
+   },
+   {
+    "titre": "Ch. 6 · I. Les régimes et les règles communes",
+    "blocs": [
+     {
+      "id": "b98",
+      "type": "tableau",
+      "sous": "fs-02e",
+      "titre": "Seuils des régimes (CA HT de l'année précédente, seuils 2020-2022 du cours)",
+      "colonnes": [
+       "Régime de plein droit",
+       "Ventes, vente à consommer sur place, logement",
+       "Autres prestations de services"
+      ],
+      "lignes": [
+       [
+        "Franchise en base",
+        "< 85 800 €",
+        "< 34 400 €"
+       ],
+       [
+        "Réel simplifié",
+        "85 800 € à 818 000 € et TVA de N-1 < 15 000 €",
+        "34 400 € à 247 000 € et TVA de N-1 < 15 000 €"
+       ],
+       [
+        "Réel normal",
+        "> 818 000 € ou TVA de N-1 > 15 000 €",
+        "> 247 000 € ou TVA de N-1 > 15 000 €"
+       ]
+      ],
+      "source": "Ch. 6, 1.1",
+      "tombe": [
+       "fs-2023-d1-q1.2",
+       "fs-2024-d1-q1.1",
+       "fs-2024nc-d1-q1.2",
+       "fs-sz-d1-q3"
+      ]
+     },
+     {
+      "id": "b99",
+      "type": "retenir",
+      "sous": "fs-02e",
+      "titre": "Seuils donnés dans les sujets",
+      "texte": "Les annales 2023 à 2025 donnent dans les documents les seuils 2023-2025 : franchise 91 900 € / 36 800 € ; réel simplifié jusqu'à 840 000 € / 254 000 €. Le sujet fournit les seuils : il faut savoir les appliquer, y compris le critère de TVA > 15 000 €.",
+      "source": "Annales 2023, 2024, 2024 NC",
+      "tombe": [
+       "fs-2023-d1-q1.2",
+       "fs-2024-d1-q1.1",
+       "fs-2024nc-d1-q1.2",
+       "fs-sz-d1-q3"
+      ]
+     },
+     {
+      "id": "b100",
+      "type": "regle",
+      "sous": "fs-02e",
+      "titre": "Options et exclusions",
+      "texte": "Option toujours possible pour le régime supérieur : avant le 1er février, pour 2 ans, reconduite tacitement. Exclusions : réel simplifié interdit à certaines activités (construction notamment), franchise interdite à l'agriculture, aux opérations taxées sur option, aux opérations immobilières.",
+      "source": "Ch. 6, 1.1",
+      "tombe": [
+       "fs-2023-d1-q1.2",
+       "fs-2024-d1-q1.1",
+       "fs-2024nc-d1-q1.2",
+       "fs-sz-d1-q3"
+      ]
+     },
+     {
+      "id": "b101",
+      "type": "tableau",
+      "sous": "fs-02e",
+      "titre": "Seuils majorés (tolérance la 1re année de dépassement)",
+      "colonnes": [
+       "Régime",
+       "Ventes de biens",
+       "Services",
+       "Avocats, artistes"
+      ],
+      "lignes": [
+       [
+        "Franchise en base",
+        "94 300 €",
+        "36 500 €",
+        "54 700 €"
+       ],
+       [
+        "Réel simplifié",
+        "901 000 €",
+        "279 000 €",
+        "—"
+       ]
+      ],
+      "source": "Ch. 6, 1.1",
+      "tombe": [
+       "fs-2023-d1-q1.2",
+       "fs-2024-d1-q1.1",
+       "fs-2024nc-d1-q1.2",
+       "fs-sz-d1-q3"
+      ]
+     },
+     {
+      "id": "b102",
+      "type": "retenir",
+      "sous": "fs-02e",
+      "texte": "Activités mixtes : le dépassement d'un seul des deux seuils (ventes ou services) suffit à changer de régime.",
+      "source": "Ch. 6, 1.1",
+      "tombe": [
+       "fs-2023-d1-q1.2",
+       "fs-2024-d1-q1.1",
+       "fs-2024nc-d1-q1.2",
+       "fs-sz-d1-q3"
+      ]
+     },
+     {
+      "id": "b103",
+      "type": "regle",
+      "sous": "fs-02e",
+      "titre": "Télédéclaration et télépaiement",
+      "texte": "Au réel normal ou simplifié, déclarations et paiements obligatoirement en ligne (espace professionnel impots.gouv.fr ou EDI-TVA par un partenaire), quelle que soit la taille. Sanction : amende de 0,2 % par infraction, minimum 60 €. Un seul relevé pour tous les établissements. Dépôt entre le 15 et le 24 du mois selon un calendrier par département.",
+      "source": "Ch. 6, 1.2",
+      "tombe": [
+       "fs-sz27-d1-q1.1"
+      ]
+     }
+    ],
+    "source": "Ch. 6, partie 1"
+   },
+   {
+    "titre": "Ch. 6 · II. Le réel normal",
+    "blocs": [
+     {
+      "id": "b104",
+      "type": "regle",
+      "sous": "fs-02e",
+      "titre": "Réel normal",
+      "texte": "Déclaration CA3 chaque mois (option pour le trimestre si la TVA annuelle est inférieure à 4 000 €). TVA due (ou crédit) = TVA exigible − TVA déductible (dont crédit antérieur).",
+      "source": "Ch. 6, 2",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2022-d1-q1.3",
+       "fs-sz-d1-q2",
+       "fs-sz27-d1-q1.1",
+       "fs-sz27-d1-q1.2"
+      ]
+     },
+     {
+      "id": "b105",
+      "type": "etapes",
+      "sous": "fs-02e",
+      "titre": "Méthode de liquidation d'une CA3",
+      "etapes": [
+       "Qualifier chaque opération (champ, territorialité, exonération).",
+       "TVA exigible : ventes taxées au bon taux, acomptes encaissés, AIC et importations autoliquidées, LASM imposables.",
+       "TVA déductible sur biens et services (dont AIC, importations), sous réserve des exclusions et du paiement pour les services.",
+       "TVA déductible sur immobilisations (ligne à part).",
+       "Ajouter le crédit de la déclaration précédente.",
+       "TVA due = exigible − déductible totale ; si négatif : crédit à reporter ou à rembourser."
+      ],
+      "source": "Ch. 6, 2",
+      "tombe": [
+       "fs-2020-d1-q1.1",
+       "fs-2022-d1-q1.3",
+       "fs-sz-d1-q2",
+       "fs-sz27-d1-q1.1",
+       "fs-sz27-d1-q1.2"
+      ]
+     },
+     {
+      "id": "b106",
+      "type": "exemple",
+      "sous": "fs-02e",
+      "titre": "Exemple du cours (Dimet)",
+      "texte": "Dimet, novembre (20 %, livres 5,5 %) : exigible = AIC Allemagne 10 500 × 20 % = 2 100 + livres 24 000 × 5,5 % = 1 320 + jouets 13 100 × 20 % = 2 620 + disques 31 000 × 20 % = 6 200 = 12 240 € (export Russie et LIC Italie exonérés ; distributeur fabriqué en interne non taxé). Déductible biens et services = AIC 2 100 + jouets 1 700 + livres 26 000 × 5,5 % = 1 430 + disques 1 100 = 6 330 € (location d'une voiture de tourisme exclue) ; immobilisations : 22 000 × 20 % = 4 400 € ; crédit d'octobre 1 200 €. Total déductible 11 930 € ; TVA due = 12 240 − 11 930 = 310 €.",
+      "source": "Ch. 6, 2"
+     }
+    ],
+    "source": "Ch. 6, partie 2"
+   },
+   {
+    "titre": "Ch. 6 · III. Le réel simplifié",
+    "blocs": [
+     {
+      "id": "b107",
+      "type": "regle",
+      "sous": "fs-02e",
+      "titre": "Principe",
+      "texte": "Mêmes règles d'assiette, mais pas de déclaration en cours d'année : deux acomptes semestriels et une déclaration annuelle CA12 de régularisation.",
+      "source": "Ch. 6, 3",
+      "tombe": [
+       "fs-2021-d1-q1.1",
+       "fs-2021-d1-q1.2",
+       "fs-2021-d1-q1.3",
+       "fs-2023-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b108",
+      "type": "formule",
+      "sous": "fs-02e",
+      "titre": "Acomptes du réel simplifié",
+      "formule": "Acompte de juillet = 55 % et acompte de décembre = 40 % de la TVA due de l'année précédente avant déduction de la TVA sur immobilisations",
+      "termes": "Base = TVA collectée N-1 − TVA déductible sur autres biens et services N-1 (on ne retire pas la TVA sur immobilisations). La TVA sur cessions d'immobilisations, LASM et AIC d'immobilisations n'entre pas dans la base. Paiement entre le 15 et le 25 du mois. Pas d'acompte si la base est inférieure à 1 000 €.",
+      "exemple": "Dupuis : TVA N-1 : collectée 117 208, déductible ABS 30 910, immobilisations 1 400 → TVA due 84 898 €. Base des acomptes N = 117 208 − 30 910 = 86 298 € ; juillet 86 298 × 55 % = 47 464 € ; décembre 86 298 × 40 % = 34 519 €. TVA due N = 139 160 − 48 790 − 2 300 = 88 070 € ; solde en mai N+1 = 88 070 − 81 983 = 6 087 €.",
+      "source": "Ch. 6, 3.1",
+      "tombe": [
+       "fs-2021-d1-q1.1",
+       "fs-2021-d1-q1.2",
+       "fs-2021-d1-q1.3",
+       "fs-2023-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b109",
+      "type": "liste",
+      "sous": "fs-02e",
+      "titre": "Modulation des acomptes (sous la responsabilité de l'entreprise)",
+      "items": [
+       "Imputer le crédit ou l'excédent d'acomptes de la CA12 précédente non remboursé.",
+       "Diminuer ou suspendre le second acompte si les versements déjà faits couvrent la taxe qui sera due.",
+       "Diminuer un acompte si la TVA réelle du semestre (après TVA sur immobilisations, sauf demande de remboursement de celle-ci) est inférieure d'au moins 10 % à l'acompte ; pour décembre, calcul sur 5 mois (juillet à novembre).",
+       "À l'inverse, hausse possible si la taxe dépasse d'au moins 10 % (peu d'intérêt)."
+      ],
+      "source": "Ch. 6, 3.1",
+      "tombe": [
+       "fs-2021-d1-q1.1",
+       "fs-2021-d1-q1.2",
+       "fs-2021-d1-q1.3",
+       "fs-2023-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b110",
+      "type": "regle",
+      "sous": "fs-02e",
+      "titre": "Sanction de la modulation",
+      "texte": "Acompte indûment minoré ou payé en retard : majoration de 5 % et intérêts de retard sur la somme due.",
+      "source": "Ch. 6, 3.1",
+      "tombe": [
+       "fs-2021-d1-q1.1",
+       "fs-2021-d1-q1.2",
+       "fs-2021-d1-q1.3",
+       "fs-2023-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b111",
+      "type": "exemple",
+      "sous": "fs-02e",
+      "titre": "Exemple du cours",
+      "texte": "Acompte de juillet fixé à 640 € ; TVA réelle du 1er semestre 520 € : inférieure de plus de 10 % ; l'entreprise peut ne payer que 520 €.",
+      "source": "Ch. 6, 3.1"
+     },
+     {
+      "id": "b112",
+      "type": "formule",
+      "sous": "fs-02e",
+      "titre": "Déclaration annuelle CA12",
+      "formule": "TVA due N = TVA collectée N − TVA déductible sur ABS N − TVA sur immobilisations N ; solde = TVA due N − acomptes versés",
+      "termes": "Excédent d'acomptes : remboursé immédiatement, quel que soit le montant. Crédit de TVA : remboursable s'il dépasse 150 €, ou reporté sur les acomptes suivants. Dépôt début mai pour une clôture au 31/12 (sinon dans les 3 mois de la clôture). Sert de base aux acomptes suivants.",
+      "source": "Ch. 6, 3.2",
+      "tombe": [
+       "fs-2021-d1-q1.1",
+       "fs-2021-d1-q1.2",
+       "fs-2021-d1-q1.3",
+       "fs-2023-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b113",
+      "type": "tableau",
+      "sous": "fs-02e",
+      "titre": "Calendrier du réel simplifié",
+      "colonnes": [
+       "Date",
+       "Opération",
+       "Montant"
+      ],
+      "lignes": [
+       [
+        "Juillet N",
+        "1er acompte",
+        "55 % de la TVA N-1 hors immobilisations"
+       ],
+       [
+        "Décembre N",
+        "2e acompte",
+        "40 % de la TVA N-1 hors immobilisations"
+       ],
+       [
+        "Début mai N+1",
+        "CA12",
+        "Solde de N ; base des acomptes N+1"
+       ]
+      ],
+      "source": "Ch. 6, 3.3",
+      "tombe": [
+       "fs-2021-d1-q1.1",
+       "fs-2021-d1-q1.2",
+       "fs-2021-d1-q1.3",
+       "fs-2023-d1-q1.1",
+       "fs-sz27-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b114",
+      "type": "regle",
+      "sous": "fs-02e",
+      "titre": "Remboursement de la TVA sur immobilisations",
+      "texte": "Remboursement semestriel de la TVA sur immobilisations acquises de janvier à juin (y compris AIC et LASM), si elle atteint au moins 760 € : demande dans le mois qui suit le 1er semestre, avec les originaux. Provisionnel, régularisé sur la CA12 ; il ne s'impute pas sur les acomptes, qui restent dus. Les immobilisations du 2e semestre attendent la CA12.",
+      "source": "Ch. 6, 3.4"
+     },
+     {
+      "id": "b115",
+      "type": "exemple",
+      "sous": "fs-02e",
+      "titre": "Exemple du cours (Pilar)",
+      "texte": "Pilar : TVA N-1 avant immobilisations 5 488,16 € ; acomptes N : juillet 3 018 € (55 %), décembre 2 195 € (40 %) ; remboursement provisionnel en juillet de 2 820 € de TVA sur une immobilisation de mai. CA12 de N : collectée 31 271,42 − déductible ABS 18 953,54 − immobilisations 2 820 = 9 497,88 € ; solde à payer = 9 497,88 + 2 820 (remboursement à reprendre) − 5 213 (acomptes) = 7 103,88 €.",
+      "source": "Ch. 6, 3.4"
+     }
+    ],
+    "source": "Ch. 6, partie 3"
+   },
+   {
+    "titre": "Ch. 6 · IV. La franchise en base",
+    "blocs": [
+     {
+      "id": "b116",
+      "type": "regle",
+      "sous": "fs-02e",
+      "titre": "Franchise en base",
+      "texte": "Les entreprises en franchise : ne facturent pas de TVA (mention « TVA non applicable, article 293 B du CGI »), ne déduisent pas de TVA, n'ont aucune déclaration ni paiement. Option possible pour payer la TVA : pour 2 ans, reconduite de plein droit en cas de remboursement d'un crédit ; elle soumet à toutes les obligations et permet de récupérer la TVA sur les dépenses.",
+      "article": "CGI, art. 293 B",
+      "source": "Ch. 6, 4",
+      "tombe": [
+       "fs-2021-d1-q1.4",
+       "fs-2023-d1-q1.4"
+      ]
+     },
+     {
+      "id": "b117",
+      "type": "retenir",
+      "sous": "fs-02e",
+      "titre": "Conseil",
+      "texte": "Franchise ou option : la franchise allège les obligations et rend le prix moins cher pour les particuliers, mais interdit toute déduction : à éviter avant un gros investissement ou avec des clients professionnels qui récupèrent la TVA (annale 2021).",
+      "source": "Annale 2021, dossier 1",
+      "tombe": [
+       "fs-2021-d1-q1.4",
+       "fs-2023-d1-q1.4"
+      ]
+     }
+    ],
+    "source": "Ch. 6, partie 4"
+   }
+  ],
+  "chiffres": []
+ },
+ "formules": [],
+ "cartes": [
+  {
+   "id": "fs-02-c01",
+   "niveau": "noyau",
+   "type": "article",
+   "recto": "Quelles opérations sont soumises à la TVA par nature (art. 256-1 CGI) ?",
+   "verso": "Les livraisons de biens et prestations de services à titre onéreux par un assujetti agissant en tant que tel.",
+   "source": "Ch. 2, 2.1",
+   "sous": "fs-02a",
+   "tombe": [
+    "fs-2025-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c02",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Définis la livraison de biens.",
+   "verso": "Transfert du pouvoir de disposer d'un bien meuble corporel comme un propriétaire.",
+   "source": "Ch. 2, 2.1",
+   "sous": "fs-02a"
+  },
+  {
+   "id": "fs-02-c03",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : la fourniture d'électricité est une prestation de services.",
+   "verso": "Faux : c'est une livraison de biens (donc pas d'option pour les débits).",
+   "source": "Ch. 2, 2.1",
+   "sous": "fs-02a"
+  },
+  {
+   "id": "fs-02-c04",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qui est assujetti à la TVA ?",
+   "verso": "Toute personne qui exerce de façon habituelle et indépendante une activité économique, quel que soit son statut.",
+   "source": "Ch. 2, 2.1",
+   "sous": "fs-02a"
+  },
+  {
+   "id": "fs-02-c05",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Les 2 conditions du « titre onéreux » ?",
+   "verso": "Une contrepartie et un lien direct entre le service rendu et le prix.",
+   "source": "Ch. 2, 2.1",
+   "sous": "fs-02a"
+  },
+  {
+   "id": "fs-02-c06",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Des dividendes encaissés : imposables, exonérés ou hors champ ?",
+   "verso": "Hors champ (pas la contrepartie d'un service).",
+   "source": "Ch. 2, 2.1",
+   "sous": "fs-02a",
+   "tombe": [
+    "fs-2022-d1-q1.1",
+    "fs-2022-d1-q1.3",
+    "fs-2024nc-d1-q1.1",
+    "fs-2025-d1-q1.2",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1",
+    "fs-sz27-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c07",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Différence entre opération exonérée et hors champ ?",
+   "verso": "Exonérée : dans le champ mais dispensée par la loi. Hors champ : n'entre pas dans le champ.",
+   "source": "Ch. 2, 2",
+   "sous": "fs-02a",
+   "tombe": [
+    "fs-2022-d1-q1.1",
+    "fs-2022-d1-q1.3",
+    "fs-2024nc-d1-q1.1",
+    "fs-2025-d1-q1.2",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1",
+    "fs-sz27-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c08",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Quand une auto-fabrication (LASM) est-elle imposable ?",
+   "verso": "Quand le bien n'ouvrirait pas droit à déduction totale s'il était acheté.",
+   "source": "Ch. 2, 2.2",
+   "sous": "fs-02a",
+   "tombe": [
+    "fs-2022-d1-q1.3",
+    "fs-2024-d1-q1.3",
+    "fs-2026-d1-q1.3",
+    "fs-sz-d1-q1"
+   ]
+  },
+  {
+   "id": "fs-02-c09",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Quand une autoconsommation est-elle imposable ?",
+   "verso": "Quand les éléments ont ouvert droit à déduction, même partielle.",
+   "source": "Ch. 2, 2.2",
+   "sous": "fs-02a",
+   "tombe": [
+    "fs-2022-d1-q1.3",
+    "fs-2024-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-02-c10",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Vrai ou faux : un logiciel conçu par les salariés pour l'entreprise est une LASM imposable.",
+   "verso": "Faux : c'est une prestation de services, non imposable.",
+   "source": "Ch. 2, 2.2",
+   "sous": "fs-02a",
+   "tombe": [
+    "fs-2022-d1-q1.3",
+    "fs-2024-d1-q1.3",
+    "fs-2026-d1-q1.3",
+    "fs-sz-d1-q1"
+   ]
+  },
+  {
+   "id": "fs-02-c11",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Durée de l'option pour une opération exonérée ? pour les locations d'immeubles ?",
+   "verso": "5 ans ; 10 ans pour les locations d'immeubles.",
+   "source": "Ch. 2, 2.3",
+   "sous": "fs-02a",
+   "tombe": [
+    "fs-2020-d1-q1.3",
+    "fs-2022-d1-q1.1",
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.3",
+    "fs-2023-d1-q1.4",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.5",
+    "fs-2024nc-d1-q1.1",
+    "fs-2025-d1-q1.2",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1",
+    "fs-sz27-d1-q1.2",
+    "fs-sz27-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-02-c12",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : une entreprise exonérée ne peut jamais déduire de TVA.",
+   "verso": "Faux : les exportations ouvrent droit à déduction (« taux zéro »).",
+   "source": "Ch. 2, 2.3",
+   "sous": "fs-02a",
+   "tombe": [
+    "fs-2022-d1-q1.1",
+    "fs-2022-d1-q1.3",
+    "fs-2024nc-d1-q1.1",
+    "fs-2025-d1-q1.2",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1",
+    "fs-sz27-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c13",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Quelle taxe paie l'employeur exonéré de TVA ?",
+   "verso": "La taxe sur les salaires.",
+   "source": "Ch. 2, 2.3",
+   "sous": "fs-02a"
+  },
+  {
+   "id": "fs-02-c14",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Location de locaux nus professionnels : régime ?",
+   "verso": "Exonérée, option possible pour au moins 10 ans (accord du locataire s'il n'est pas assujetti).",
+   "source": "Ch. 2, 2.5",
+   "sous": "fs-02a",
+   "tombe": [
+    "fs-2023-d1-q1.3",
+    "fs-2023-d1-q1.4",
+    "fs-2023-d1-q1.5"
+   ]
+  },
+  {
+   "id": "fs-02-c15",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Location d'un logement nu : régime ?",
+   "verso": "Exonérée sans option possible.",
+   "source": "Ch. 2, 2.5",
+   "sous": "fs-02a",
+   "tombe": [
+    "fs-2023-d1-q1.3",
+    "fs-2023-d1-q1.4",
+    "fs-2023-d1-q1.5"
+   ]
+  },
+  {
+   "id": "fs-02-c16",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Cession par un assujetti d'un immeuble achevé depuis moins de 5 ans ?",
+   "verso": "TVA de plein droit (immeuble neuf).",
+   "source": "Ch. 2, 2.6",
+   "sous": "fs-02a",
+   "tombe": [
+    "fs-2020-d1-q1.3",
+    "fs-2024-d1-q1.5",
+    "fs-sz-d1-q1",
+    "fs-sz27-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-02-c17",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Cession par un assujetti d'un immeuble achevé depuis plus de 5 ans ?",
+   "verso": "Exonérée, option possible (régularisation de la TVA déduite sinon).",
+   "source": "Ch. 2, 2.6",
+   "sous": "fs-02a",
+   "tombe": [
+    "fs-2020-d1-q1.3",
+    "fs-2024-d1-q1.5",
+    "fs-sz-d1-q1",
+    "fs-sz27-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-02-c18",
+   "niveau": "bonus",
+   "type": "condition",
+   "recto": "Revente d'un bien meuble d'investissement par un professionnel : imposable ?",
+   "verso": "Oui s'il a ouvert droit à déduction, même partielle, quel que soit l'acheteur.",
+   "source": "Ch. 2, 2.4",
+   "sous": "fs-02a",
+   "tombe": [
+    "fs-2025-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-02-c19",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "La Corse et Monaco font-elles partie du territoire français pour la TVA ?",
+   "verso": "Oui, comme les eaux territoriales et le plateau continental.",
+   "source": "Ch. 3, 1.1",
+   "sous": "fs-02b"
+  },
+  {
+   "id": "fs-02-c20",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : une vente de la métropole vers la Guadeloupe est une opération interne.",
+   "verso": "Faux : les DROM sont des territoires d'exportation.",
+   "source": "Ch. 3, 1.1",
+   "sous": "fs-02b",
+   "tombe": [
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.3",
+    "fs-2024nc-d1-q1.3",
+    "fs-2025-d1-q1.1",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1",
+    "fs-sz27-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c21",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Exportation : régime et condition ?",
+   "verso": "Exonérée, si la réalité de l'export est justifiée ; le droit à déduction est conservé.",
+   "source": "Ch. 3, 2.1",
+   "sous": "fs-02b",
+   "tombe": [
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.3",
+    "fs-2024nc-d1-q1.3",
+    "fs-2025-d1-q1.1",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1",
+    "fs-sz27-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c22",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "LIC à un client qui a donné son numéro intracommunautaire ?",
+   "verso": "Exonérée en France, taxée dans le pays d'arrivée.",
+   "source": "Ch. 3, 2.2",
+   "sous": "fs-02b",
+   "tombe": [
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.3",
+    "fs-2024nc-d1-q1.3",
+    "fs-2025-d1-q1.1",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1",
+    "fs-sz27-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c23",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "AIC par une entreprise française assujettie : qui paie la TVA ?",
+   "verso": "L'acquéreur, en France, par autoliquidation (puis il la déduit).",
+   "source": "Ch. 3, 2.2",
+   "sous": "fs-02b",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2022-d1-q1.3",
+    "fs-2024-d1-q1.3",
+    "fs-2024nc-d1-q1.3",
+    "fs-2025-d1-q1.1",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1",
+    "fs-sz27-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c24",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qu'est-ce que l'autoliquidation ?",
+   "verso": "Le client collecte lui-même la TVA due sur son achat, puis la déduit.",
+   "source": "Ch. 3, 2.2",
+   "sous": "fs-02b",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2022-d1-q1.3",
+    "fs-2024-d1-q1.3",
+    "fs-2024nc-d1-q1.3",
+    "fs-2025-d1-q1.1",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1",
+    "fs-sz27-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c25",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Seuil annuel de la DEB ?",
+   "verso": "460 000 € de livraisons ou d'acquisitions intracommunautaires.",
+   "source": "Ch. 3, 2.2",
+   "sous": "fs-02b"
+  },
+  {
+   "id": "fs-02-c26",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Qui sont les PBRD ?",
+   "verso": "Personnes morales non assujetties, assujettis sans droit à déduction, agriculteurs au remboursement forfaitaire.",
+   "source": "Ch. 3, 2.2",
+   "sous": "fs-02b"
+  },
+  {
+   "id": "fs-02-c27",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Seuil des ventes à distance depuis le 1er juillet 2021 ?",
+   "verso": "10 000 € : au-delà, TVA du pays de destination.",
+   "source": "Ch. 3, 2.2",
+   "sous": "fs-02b",
+   "tombe": [
+    "fs-2024-d1-q1.2",
+    "fs-2024-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-02-c28",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Lieu d'imposition d'une prestation B to B (principe) ?",
+   "verso": "Le pays du preneur ; le preneur autoliquide.",
+   "source": "Ch. 3, 3.1",
+   "sous": "fs-02b",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2022-d1-q1.3",
+    "fs-2024-d1-q1.3",
+    "fs-2024nc-d1-q1.3",
+    "fs-2025-d1-q1.1",
+    "fs-2025-d1-q1.4",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1",
+    "fs-sz27-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c29",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Lieu d'imposition d'une prestation B to C (principe) ?",
+   "verso": "Le pays du prestataire ; le prestataire est redevable.",
+   "source": "Ch. 3, 3.1",
+   "sous": "fs-02b",
+   "tombe": [
+    "fs-2025-d1-q1.4",
+    "fs-sz-d1-q1"
+   ]
+  },
+  {
+   "id": "fs-02-c30",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Service se rattachant à un immeuble : lieu d'imposition ?",
+   "verso": "Le lieu de situation de l'immeuble, quel que soit le preneur.",
+   "source": "Ch. 3, 3.2",
+   "sous": "fs-02b",
+   "tombe": [
+    "fs-2025-d1-q1.4",
+    "fs-sz-d1-q1"
+   ]
+  },
+  {
+   "id": "fs-02-c31",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Location de courte durée d'un moyen de transport : définition et lieu ?",
+   "verso": "Moins de 30 jours (90 en maritime) : lieu de mise à disposition.",
+   "source": "Ch. 3, 3.2",
+   "sous": "fs-02b"
+  },
+  {
+   "id": "fs-02-c32",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Quelle est la seule dérogation spécifique B to B ?",
+   "verso": "L'accès aux manifestations culturelles, sportives, etc. : lieu où elles se déroulent.",
+   "source": "Ch. 3, 3.2",
+   "sous": "fs-02b"
+  },
+  {
+   "id": "fs-02-c33",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Vrai ou faux : un transport aérien de voyageurs vers l'étranger est taxé en France.",
+   "verso": "Faux : il est exonéré (comme le maritime).",
+   "source": "Ch. 3, 3.2",
+   "sous": "fs-02b"
+  },
+  {
+   "id": "fs-02-c34",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Quelle déclaration pour des services rendus à un assujetti de l'UE ?",
+   "verso": "La déclaration européenne des services (DES), mensuelle.",
+   "source": "Ch. 3, 3.1",
+   "sous": "fs-02b"
+  },
+  {
+   "id": "fs-02-c35",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Frais de transport facturés au client : dans la base de TVA ?",
+   "verso": "Oui, sauf vente « départ » avec facturation séparée.",
+   "source": "Ch. 4, 1.1",
+   "sous": "fs-02c",
+   "tombe": [
+    "fs-2024nc-d1-q1.3",
+    "fs-2025-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-02-c36",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Débours : dans la base de TVA ?",
+   "verso": "Non : frais avancés pour le client et refacturés au montant exact.",
+   "source": "Ch. 4, 1.1",
+   "sous": "fs-02c",
+   "tombe": [
+    "fs-2024nc-d1-q1.3",
+    "fs-2025-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-02-c37",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Remise accordée après la facture : traitement ?",
+   "verso": "Facture d'avoir avec TVA négative.",
+   "source": "Ch. 4, 1.2",
+   "sous": "fs-02c"
+  },
+  {
+   "id": "fs-02-c38",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Base de TVA d'une importation ?",
+   "verso": "Valeur en douane + droits et taxes d'importation (hors TVA) + frais accessoires jusqu'au 1er lieu de destination.",
+   "source": "Ch. 4, 1.2",
+   "sous": "fs-02c",
+   "tombe": [
+    "fs-2024nc-d1-q1.3",
+    "fs-2025-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-02-c39",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Base de TVA d'une LASM ?",
+   "verso": "Coût de revient (bien fabriqué) ou coût d'achat (bien prélevé).",
+   "source": "Ch. 4, 1.2",
+   "sous": "fs-02c",
+   "tombe": [
+    "fs-2024-d1-q1.3",
+    "fs-2024nc-d1-q1.3",
+    "fs-2025-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-02-c40",
+   "niveau": "bonus",
+   "type": "condition",
+   "recto": "Emballage consigné déconsigné à un prix inférieur ?",
+   "verso": "La différence est imposable.",
+   "source": "Ch. 4, 1.3",
+   "sous": "fs-02c"
+  },
+  {
+   "id": "fs-02-c41",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Taux de la restauration sur place (hors alcool) ?",
+   "verso": "10 %.",
+   "source": "Ch. 4, 2",
+   "sous": "fs-02c",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2020-d2-q2.5",
+    "fs-2022-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-02-c42",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Taux des produits alimentaires (hors alcool et vente à emporter) ?",
+   "verso": "5,5 %.",
+   "source": "Ch. 4, 2",
+   "sous": "fs-02c",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2020-d2-q2.5",
+    "fs-2022-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-02-c43",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Taux des médicaments remboursés ? non remboursés ?",
+   "verso": "2,1 % ; 10 %.",
+   "source": "Ch. 4, 2",
+   "sous": "fs-02c",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2020-d2-q2.5",
+    "fs-2022-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-02-c44",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Exigibilité d'une livraison de biens ?",
+   "verso": "À la délivrance, et dès l'encaissement des acomptes.",
+   "source": "Ch. 4, 3.1",
+   "sous": "fs-02c",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.3",
+    "fs-2024nc-d1-q1.3",
+    "fs-2025-d1-q1.1",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1",
+    "fs-sz27-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c45",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Exigibilité d'une prestation de services (sans option) ?",
+   "verso": "À l'encaissement du prix.",
+   "source": "Ch. 4, 3.1",
+   "sous": "fs-02c",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.3",
+    "fs-2024nc-d1-q1.3",
+    "fs-2025-d1-q1.1",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1",
+    "fs-sz27-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c46",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Exigibilité d'une AIC de biens ?",
+   "verso": "Le 15 du mois suivant la livraison, ou la date de facture si elle est antérieure.",
+   "source": "Ch. 4, 3.1",
+   "sous": "fs-02c",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.3",
+    "fs-2024nc-d1-q1.3",
+    "fs-2025-d1-q1.1",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1",
+    "fs-sz27-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c47",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Chèque reçu le 28, encaissé à la banque le 3 : date d'exigibilité ?",
+   "verso": "Le 28 : date de remise du chèque.",
+   "source": "Ch. 4, 3.3",
+   "sous": "fs-02c",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.3",
+    "fs-2024nc-d1-q1.3",
+    "fs-2025-d1-q1.1",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1",
+    "fs-sz27-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c48",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Effet de l'option pour les débits ?",
+   "verso": "TVA des services exigible à la facture (sans retarder les acomptes déjà encaissés).",
+   "source": "Ch. 4, 3.3",
+   "sous": "fs-02c",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2020-d1-q1.2",
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.3",
+    "fs-2024nc-d1-q1.3",
+    "fs-2024nc-d1-q1.4",
+    "fs-2025-d1-q1.1",
+    "fs-2026-d1-q1.1",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1",
+    "fs-sz-d1-q4",
+    "fs-sz27-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c49",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : l'option pour les débits améliore la trésorerie du prestataire.",
+   "verso": "Faux : il avance la TVA entre la facture et l'encaissement ; elle simplifie le suivi.",
+   "source": "Ch. 4, 3.3",
+   "sous": "fs-02c",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2020-d1-q1.2",
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.3",
+    "fs-2024nc-d1-q1.3",
+    "fs-2024nc-d1-q1.4",
+    "fs-2025-d1-q1.1",
+    "fs-2026-d1-q1.1",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1",
+    "fs-sz-d1-q4",
+    "fs-sz27-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c50",
+   "niveau": "noyau",
+   "type": "article",
+   "recto": "Quel article permet de récupérer la TVA d'une créance irrécouvrable ?",
+   "verso": "L'article 272 du CGI (duplicata avec mention « facture demeurée impayée »).",
+   "source": "Ch. 4, 3.4",
+   "sous": "fs-02c",
+   "tombe": [
+    "fs-2022-d1-q1.5"
+   ]
+  },
+  {
+   "id": "fs-02-c51",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Délai pour récupérer la TVA d'un impayé ?",
+   "verso": "Le 31 décembre de la 2e année suivant l'impayé.",
+   "source": "Ch. 4, 3.4",
+   "sous": "fs-02c",
+   "tombe": [
+    "fs-2022-d1-q1.5"
+   ]
+  },
+  {
+   "id": "fs-02-c52",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Amende pour logiciel de caisse non certifié ?",
+   "verso": "7 500 € par logiciel, renouvelable sans mise en conformité sous 60 jours.",
+   "source": "Ch. 4, 4",
+   "sous": "fs-02c"
+  },
+  {
+   "id": "fs-02-c53",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Formule du coefficient de déduction ?",
+   "verso": "Assujettissement × taxation × admission (arrondi au centième).",
+   "source": "Ch. 5, 1.1",
+   "sous": "fs-02d",
+   "tombe": [
+    "fs-2022-d1-q1.1",
+    "fs-2022-d1-q1.2",
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.4",
+    "fs-sz-d1-q5"
+   ]
+  },
+  {
+   "id": "fs-02-c54",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Que mesure le coefficient d'assujettissement ?",
+   "verso": "La part d'utilisation du bien pour des opérations dans le champ de la TVA.",
+   "source": "Ch. 5, 3.1",
+   "sous": "fs-02d",
+   "tombe": [
+    "fs-2022-d1-q1.1",
+    "fs-2022-d1-q1.2",
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.4",
+    "fs-sz-d1-q5"
+   ]
+  },
+  {
+   "id": "fs-02-c55",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Que mesure le coefficient de taxation ?",
+   "verso": "La part d'utilisation pour des opérations ouvrant droit à déduction.",
+   "source": "Ch. 5, 3.2",
+   "sous": "fs-02d",
+   "tombe": [
+    "fs-2022-d1-q1.1",
+    "fs-2022-d1-q1.2",
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.4",
+    "fs-sz-d1-q5"
+   ]
+  },
+  {
+   "id": "fs-02-c56",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Coefficient de taxation forfaitaire ?",
+   "verso": "CA ouvrant droit à déduction / CA total des opérations dans le champ.",
+   "source": "Ch. 5, 3.2",
+   "sous": "fs-02d",
+   "tombe": [
+    "fs-2022-d1-q1.1",
+    "fs-2022-d1-q1.2",
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.4",
+    "fs-sz-d1-q5"
+   ]
+  },
+  {
+   "id": "fs-02-c57",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Les cessions d'immobilisations entrent-elles dans le coefficient de taxation ?",
+   "verso": "Non : ni au numérateur ni au dénominateur.",
+   "source": "Ch. 5, 3.2",
+   "sous": "fs-02d",
+   "tombe": [
+    "fs-2022-d1-q1.1",
+    "fs-2022-d1-q1.2",
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.4",
+    "fs-sz-d1-q5"
+   ]
+  },
+  {
+   "id": "fs-02-c58",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Quand la TVA d'une prestation de services est-elle déductible ?",
+   "verso": "Au paiement, sauf facture avec option du prestataire pour les débits.",
+   "source": "Ch. 5, 1.4",
+   "sous": "fs-02d",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.3",
+    "fs-2025-d1-q1.1",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1"
+   ]
+  },
+  {
+   "id": "fs-02-c59",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Jusqu'à quand rattraper une déduction oubliée ?",
+   "verso": "Le 31 décembre N+2.",
+   "source": "Ch. 5, 1.4",
+   "sous": "fs-02d"
+  },
+  {
+   "id": "fs-02-c60",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Seuils de remboursement d'un crédit de TVA ?",
+   "verso": "760 € après chaque déclaration ; 150 € pour le crédit au 31/12.",
+   "source": "Ch. 5, 2.2",
+   "sous": "fs-02d",
+   "tombe": [
+    "fs-sz-d1-q2",
+    "fs-sz27-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c61",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : la TVA sur l'achat d'une voiture de tourisme est déductible si elle sert à l'activité.",
+   "verso": "Faux : exclusion (coefficient d'admission 0), réparations comprises.",
+   "source": "Ch. 5, 3.3",
+   "sous": "fs-02d",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2022-d1-q1.1",
+    "fs-2022-d1-q1.2",
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.4",
+    "fs-2024nc-d1-q1.3",
+    "fs-2025-d1-q1.3",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1",
+    "fs-sz-d1-q5"
+   ]
+  },
+  {
+   "id": "fs-02-c62",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Limite des cadeaux pour déduire la TVA ?",
+   "verso": "73 € TTC par bénéficiaire et par an.",
+   "source": "Ch. 5, 3.3",
+   "sous": "fs-02d",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024nc-d1-q1.3",
+    "fs-2025-d1-q1.3",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1"
+   ]
+  },
+  {
+   "id": "fs-02-c63",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Coefficient d'admission du gazole d'une voiture de tourisme ?",
+   "verso": "0,80.",
+   "source": "Ch. 5, 3.3",
+   "sous": "fs-02d",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2022-d1-q1.1",
+    "fs-2022-d1-q1.2",
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.4",
+    "fs-2024nc-d1-q1.3",
+    "fs-2025-d1-q1.3",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1",
+    "fs-sz-d1-q5"
+   ]
+  },
+  {
+   "id": "fs-02-c64",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Logement offert gratuitement au gardien : TVA déductible ?",
+   "verso": "Oui : exception à l'exclusion du logement du personnel.",
+   "source": "Ch. 5, 3.3",
+   "sous": "fs-02d",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024nc-d1-q1.3",
+    "fs-2025-d1-q1.3",
+    "fs-2026-d1-q1.2",
+    "fs-sz-d1-q1"
+   ]
+  },
+  {
+   "id": "fs-02-c65",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Date limite des coefficients définitifs ?",
+   "verso": "Avant le 25 avril N+1.",
+   "source": "Ch. 5, 3.4",
+   "sous": "fs-02d",
+   "tombe": [
+    "fs-2022-d1-q1.1",
+    "fs-2022-d1-q1.2",
+    "fs-2022-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2024-d1-q1.4",
+    "fs-sz-d1-q5"
+   ]
+  },
+  {
+   "id": "fs-02-c66",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Délais de régularisation ?",
+   "verso": "20 ans pour les immeubles, 5 ans pour les meubles (année commencée = année entière).",
+   "source": "Ch. 5, 4.1",
+   "sous": "fs-02d",
+   "tombe": [
+    "fs-2020-d1-q1.3",
+    "fs-2022-d1-q1.4",
+    "fs-2024-d1-q1.5",
+    "fs-2025-d1-q1.2",
+    "fs-sz-d1-q5",
+    "fs-sz27-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-02-c67",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Quand faut-il une régularisation annuelle ?",
+   "verso": "Si l'écart entre assujettissement × taxation de N et de l'année d'achat dépasse 0,10.",
+   "source": "Ch. 5, 4.1",
+   "sous": "fs-02d",
+   "tombe": [
+    "fs-2020-d1-q1.3",
+    "fs-2022-d1-q1.4",
+    "fs-2024-d1-q1.5",
+    "fs-2025-d1-q1.2",
+    "fs-sz-d1-q5",
+    "fs-sz27-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-02-c68",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Reversement sur cession exonérée d'un immeuble déduit ?",
+   "verso": "TVA déduite × années restant à courir / 20.",
+   "source": "Ch. 5, 4.1",
+   "sous": "fs-02d",
+   "tombe": [
+    "fs-2020-d1-q1.3",
+    "fs-2024-d1-q1.5"
+   ]
+  },
+  {
+   "id": "fs-02-c69",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vol de marchandises justifié par une plainte : faut-il reverser la TVA déduite ?",
+   "verso": "Non.",
+   "source": "Ch. 5, 4.2",
+   "sous": "fs-02d",
+   "tombe": [
+    "fs-2025-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c70",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Assujetti partiel ou redevable partiel : une société qui encaisse des dividendes ?",
+   "verso": "Assujettie partielle (opérations hors champ).",
+   "source": "Ch. 5, 3",
+   "sous": "fs-02d"
+  },
+  {
+   "id": "fs-02-c71",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Critère de TVA qui impose le réel normal ?",
+   "verso": "TVA exigible de N-1 supérieure à 15 000 €.",
+   "source": "Ch. 6, 1.1",
+   "sous": "fs-02e",
+   "tombe": [
+    "fs-2023-d1-q1.2",
+    "fs-2024-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-02-c72",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Option pour un régime supérieur : quand et pour combien de temps ?",
+   "verso": "Avant le 1er février, pour 2 ans, reconduite tacitement.",
+   "source": "Ch. 6, 1.1",
+   "sous": "fs-02e",
+   "tombe": [
+    "fs-2023-d1-q1.2",
+    "fs-2024-d1-q1.1",
+    "fs-2024nc-d1-q1.2",
+    "fs-sz-d1-q3"
+   ]
+  },
+  {
+   "id": "fs-02-c73",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Activité mixte : quel seuil fait changer de régime ?",
+   "verso": "Le dépassement d'un seul des deux seuils (ventes ou services).",
+   "source": "Ch. 6, 1.1",
+   "sous": "fs-02e",
+   "tombe": [
+    "fs-2023-d1-q1.2",
+    "fs-2024-d1-q1.1",
+    "fs-2024nc-d1-q1.2",
+    "fs-sz-d1-q3"
+   ]
+  },
+  {
+   "id": "fs-02-c74",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Sanction du défaut de télédéclaration ?",
+   "verso": "Amende de 0,2 % par infraction, minimum 60 €.",
+   "source": "Ch. 6, 1.2",
+   "sous": "fs-02e"
+  },
+  {
+   "id": "fs-02-c75",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Déclaration du réel normal et périodicité ?",
+   "verso": "CA3 mensuelle (trimestrielle sur option si TVA annuelle < 4 000 €).",
+   "source": "Ch. 6, 2",
+   "sous": "fs-02e",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2022-d1-q1.3",
+    "fs-sz-d1-q2",
+    "fs-sz27-d1-q1.1",
+    "fs-sz27-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c76",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "TVA due sur la CA3 ?",
+   "verso": "TVA exigible − TVA déductible (biens et services + immobilisations + crédit antérieur).",
+   "source": "Ch. 6, 2",
+   "sous": "fs-02e",
+   "tombe": [
+    "fs-2020-d1-q1.1",
+    "fs-2022-d1-q1.3",
+    "fs-sz-d1-q2",
+    "fs-sz27-d1-q1.1",
+    "fs-sz27-d1-q1.2"
+   ]
+  },
+  {
+   "id": "fs-02-c77",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Acomptes du réel simplifié : montants et mois ?",
+   "verso": "55 % en juillet, 40 % en décembre de la TVA N-1 avant TVA sur immobilisations.",
+   "source": "Ch. 6, 3.1",
+   "sous": "fs-02e",
+   "tombe": [
+    "fs-2021-d1-q1.1",
+    "fs-2021-d1-q1.2",
+    "fs-2021-d1-q1.3",
+    "fs-2023-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-02-c78",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Base des acomptes : retire-t-on la TVA sur immobilisations de N-1 ?",
+   "verso": "Non : base = collectée − déductible sur autres biens et services.",
+   "source": "Ch. 6, 3.1",
+   "sous": "fs-02e",
+   "tombe": [
+    "fs-2021-d1-q1.1",
+    "fs-2021-d1-q1.2",
+    "fs-2021-d1-q1.3",
+    "fs-2023-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-02-c79",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "En dessous de quel montant les acomptes ne sont-ils pas exigés ?",
+   "verso": "1 000 €.",
+   "source": "Ch. 6, 3.1",
+   "sous": "fs-02e",
+   "tombe": [
+    "fs-2021-d1-q1.1",
+    "fs-2021-d1-q1.2",
+    "fs-2021-d1-q1.3",
+    "fs-2023-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-02-c80",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Quand peut-on diminuer un acompte ?",
+   "verso": "Si la TVA réelle du semestre est inférieure d'au moins 10 % à l'acompte.",
+   "source": "Ch. 6, 3.1",
+   "sous": "fs-02e",
+   "tombe": [
+    "fs-2021-d1-q1.1",
+    "fs-2021-d1-q1.2",
+    "fs-2021-d1-q1.3",
+    "fs-2023-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-02-c81",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Sanction d'un acompte indûment minoré ?",
+   "verso": "Majoration de 5 % et intérêts de retard.",
+   "source": "Ch. 6, 3.1",
+   "sous": "fs-02e",
+   "tombe": [
+    "fs-2021-d1-q1.1",
+    "fs-2021-d1-q1.2",
+    "fs-2021-d1-q1.3",
+    "fs-2023-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-02-c82",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Déclaration annuelle du réel simplifié et date ?",
+   "verso": "CA12, début mai pour une clôture au 31/12.",
+   "source": "Ch. 6, 3.2",
+   "sous": "fs-02e",
+   "tombe": [
+    "fs-2021-d1-q1.1",
+    "fs-2021-d1-q1.2",
+    "fs-2021-d1-q1.3",
+    "fs-2023-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-02-c83",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Remboursement semestriel de la TVA sur immobilisations : seuil ?",
+   "verso": "760 €, demandé dans le mois qui suit le 1er semestre.",
+   "source": "Ch. 6, 3.4",
+   "sous": "fs-02e"
+  },
+  {
+   "id": "fs-02-c84",
+   "niveau": "noyau",
+   "type": "article",
+   "recto": "Mention sur la facture d'une entreprise en franchise ?",
+   "verso": "« TVA non applicable, article 293 B du CGI ».",
+   "source": "Ch. 6, 4",
+   "sous": "fs-02e",
+   "tombe": [
+    "fs-2021-d1-q1.4",
+    "fs-2023-d1-q1.4"
+   ]
+  },
+  {
+   "id": "fs-02-c85",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : une entreprise en franchise peut déduire la TVA de ses achats.",
+   "verso": "Faux, sauf si elle opte pour le paiement de la TVA (2 ans).",
+   "source": "Ch. 6, 4",
+   "sous": "fs-02e",
+   "tombe": [
+    "fs-2021-d1-q1.4",
+    "fs-2023-d1-q1.4"
+   ]
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Exigibilité : livraison pour les biens, encaissement pour les services, acomptes",
+   "question": "Liquider la TVA du mois en vue de la CA3 (entretien, AIC, vente avec installation, VMP, LIC, crédit antérieur). Aussi tombé : 2026, dossier 1, question 1.2 ; 2025, dossier 1, question 1.1 ; 2024 NC, dossier 1, question 1.3 ; 2024, dossier 1, question 1.3 ; 2023, dossier 1, question 1.5 ; 2022, dossier 1, question 1.3 ; 2020, dossier 1, question 1.1 ; sujet zéro, dossier 1, question 1.",
+   "annee": "sujet zéro 2027",
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fs-sz27-d1-q1.2",
+   "refs": [
+    "fs-sz27-d1-q1.2",
+    "fs-2026-d1-q1.2",
+    "fs-2025-d1-q1.1",
+    "fs-2024nc-d1-q1.3",
+    "fs-2024-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2022-d1-q1.3",
+    "fs-2020-d1-q1.1",
+    "fs-sz-d1-q1"
+   ],
+   "fois": 9,
+   "sous": "fs-02c"
+  },
+  {
+   "regle": "Exportations et livraisons intracommunautaires exonérées",
+   "question": "Liquider la TVA du mois en vue de la CA3 (entretien, AIC, vente avec installation, VMP, LIC, crédit antérieur). Aussi tombé : 2026, dossier 1, question 1.2 ; 2025, dossier 1, question 1.1 ; 2024 NC, dossier 1, question 1.3 ; 2024, dossier 1, question 1.3 ; 2023, dossier 1, question 1.5 ; 2022, dossier 1, question 1.3 ; sujet zéro, dossier 1, question 1.",
+   "annee": "sujet zéro 2027",
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fs-sz27-d1-q1.2",
+   "refs": [
+    "fs-sz27-d1-q1.2",
+    "fs-2026-d1-q1.2",
+    "fs-2025-d1-q1.1",
+    "fs-2024nc-d1-q1.3",
+    "fs-2024-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2022-d1-q1.3",
+    "fs-sz-d1-q1"
+   ],
+   "fois": 8,
+   "sous": "fs-02b"
+  },
+  {
+   "regle": "Acquisitions intracommunautaires : autoliquidation",
+   "question": "Liquider la TVA du mois en vue de la CA3 (entretien, AIC, vente avec installation, VMP, LIC, crédit antérieur). Aussi tombé : 2026, dossier 1, question 1.2 ; 2025, dossier 1, question 1.1 ; 2024 NC, dossier 1, question 1.3 ; 2024, dossier 1, question 1.3 ; 2022, dossier 1, question 1.3 ; 2020, dossier 1, question 1.1 ; sujet zéro, dossier 1, question 1.",
+   "annee": "sujet zéro 2027",
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fs-sz27-d1-q1.2",
+   "refs": [
+    "fs-sz27-d1-q1.2",
+    "fs-2026-d1-q1.2",
+    "fs-2025-d1-q1.1",
+    "fs-2024nc-d1-q1.3",
+    "fs-2024-d1-q1.3",
+    "fs-2022-d1-q1.3",
+    "fs-2020-d1-q1.1",
+    "fs-sz-d1-q1"
+   ],
+   "fois": 8,
+   "sous": "fs-02b"
+  },
+  {
+   "regle": "Qualifier une opération : imposable, exonérée ou hors champ (dividendes, produits financiers, indemnités, VMP)",
+   "question": "Liquider la TVA du mois en vue de la CA3 (entretien, AIC, vente avec installation, VMP, LIC, crédit antérieur). Aussi tombé : 2026, dossier 1, question 1.2 ; 2025, dossier 1, question 1.2 ; 2024 NC, dossier 1, question 1.1 ; 2022, dossier 1, question 1.3 ; 2022, dossier 1, question 1.1 ; sujet zéro, dossier 1, question 1.",
+   "annee": "sujet zéro 2027",
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fs-sz27-d1-q1.2",
+   "refs": [
+    "fs-sz27-d1-q1.2",
+    "fs-2026-d1-q1.2",
+    "fs-2025-d1-q1.2",
+    "fs-2024nc-d1-q1.1",
+    "fs-2022-d1-q1.3",
+    "fs-2022-d1-q1.1",
+    "fs-sz-d1-q1"
+   ],
+   "fois": 7,
+   "sous": "fs-02a"
+  },
+  {
+   "regle": "Option pour le paiement de la TVA d'après les débits",
+   "question": "Note sur les effets de l'option pour le paiement de la TVA d'après les débits, ses avantages et inconvénients pour la SARL et ses clients. Aussi tombé : 2026, dossier 1, question 1.2 ; 2025, dossier 1, question 1.1 ; 2024 NC, dossier 1, question 1.4 ; 2024, dossier 1, question 1.3 ; 2020, dossier 1, question 1.2 ; sujet zéro, dossier 1, question 4.",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "fs-2026-d1-q1.1",
+   "refs": [
+    "fs-2026-d1-q1.1",
+    "fs-2026-d1-q1.2",
+    "fs-2025-d1-q1.1",
+    "fs-2024nc-d1-q1.4",
+    "fs-2024-d1-q1.3",
+    "fs-2020-d1-q1.2",
+    "fs-sz-d1-q4"
+   ],
+   "fois": 7,
+   "sous": "fs-02c"
+  },
+  {
+   "regle": "Exclusions du droit à déduction : véhicules de tourisme, hébergement, cadeaux de plus de 73 €",
+   "question": "Analyser la TVA du mois (ventes France et Allemagne, prestations encaissées, dividendes, acomptes sur ventes, AIC espagnole, maintenance « débits », crédit-bail VP, cadeaux de pruneaux). Aussi tombé : 2025, dossier 1, question 1.3 ; 2024 NC, dossier 1, question 1.3 ; 2023, dossier 1, question 1.5 ; 2022, dossier 1, question 1.3 ; 2020, dossier 1, question 1.1 ; sujet zéro, dossier 1, question 1.",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fs-2026-d1-q1.2",
+   "refs": [
+    "fs-2026-d1-q1.2",
+    "fs-2025-d1-q1.3",
+    "fs-2024nc-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2022-d1-q1.3",
+    "fs-2020-d1-q1.1",
+    "fs-sz-d1-q1"
+   ],
+   "fois": 7,
+   "sous": "fs-02d"
+  },
+  {
+   "regle": "Régularisations : variation du coefficient, cession d'un immeuble, biens volés",
+   "question": "Analyser la cession d'un entrepôt neuf et de titres de participation (TVA et imposition des bénéfices) et conseiller. Aussi tombé : 2025, dossier 1, question 1.2 ; 2024, dossier 1, question 1.5 ; 2022, dossier 1, question 1.4 ; 2020, dossier 1, question 1.3 ; sujet zéro, dossier 1, question 5.",
+   "annee": "sujet zéro 2027",
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fs-sz27-d1-q1.3",
+   "refs": [
+    "fs-sz27-d1-q1.3",
+    "fs-2025-d1-q1.2",
+    "fs-2024-d1-q1.5",
+    "fs-2022-d1-q1.4",
+    "fs-2020-d1-q1.3",
+    "fs-sz-d1-q5"
+   ],
+   "fois": 6,
+   "sous": "fs-02d"
+  },
+  {
+   "regle": "Naissance et délai du droit à déduction (biens à la livraison, services au paiement)",
+   "question": "Analyser la TVA du mois (ventes France et Allemagne, prestations encaissées, dividendes, acomptes sur ventes, AIC espagnole, maintenance « débits », crédit-bail VP, cadeaux de pruneaux). Aussi tombé : 2025, dossier 1, question 1.1 ; 2024, dossier 1, question 1.3 ; 2023, dossier 1, question 1.5 ; 2020, dossier 1, question 1.1 ; sujet zéro, dossier 1, question 1.",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fs-2026-d1-q1.2",
+   "refs": [
+    "fs-2026-d1-q1.2",
+    "fs-2025-d1-q1.1",
+    "fs-2024-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2020-d1-q1.1",
+    "fs-sz-d1-q1"
+   ],
+   "fois": 6,
+   "sous": "fs-02d"
+  },
+  {
+   "regle": "Coefficient de déduction : assujettissement, taxation, admission",
+   "question": "Conséquences d'une activité exonérée de formation sur le droit à déduction. Aussi tombé : 2023, dossier 1, question 1.5 ; 2022, dossier 1, question 1.3 ; 2022, dossier 1, question 1.1 ; 2022, dossier 1, question 1.2 ; sujet zéro, dossier 1, question 5.",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "fs-2024-d1-q1.4",
+   "refs": [
+    "fs-2024-d1-q1.4",
+    "fs-2023-d1-q1.5",
+    "fs-2022-d1-q1.3",
+    "fs-2022-d1-q1.1",
+    "fs-2022-d1-q1.2",
+    "fs-sz-d1-q5"
+   ],
+   "fois": 6,
+   "sous": "fs-02d"
+  },
+  {
+   "regle": "Liquidation d'une CA3 mensuelle (TVA due ou crédit)",
+   "question": "Liquider la TVA du mois en vue de la CA3 (entretien, AIC, vente avec installation, VMP, LIC, crédit antérieur). Aussi tombé : sujet zéro 2027, dossier 1, question 1.1 ; 2022, dossier 1, question 1.3 ; 2020, dossier 1, question 1.1 ; sujet zéro, dossier 1, question 2.",
+   "annee": "sujet zéro 2027",
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fs-sz27-d1-q1.2",
+   "refs": [
+    "fs-sz27-d1-q1.2",
+    "fs-sz27-d1-q1.1",
+    "fs-2022-d1-q1.3",
+    "fs-2020-d1-q1.1",
+    "fs-sz-d1-q2"
+   ],
+   "fois": 5,
+   "sous": "fs-02e"
+  },
+  {
+   "regle": "TVA immobilière : cession d'un immeuble achevé depuis plus ou moins de 5 ans, option",
+   "question": "Analyser la cession d'un entrepôt neuf et de titres de participation (TVA et imposition des bénéfices) et conseiller. Aussi tombé : 2024, dossier 1, question 1.5 ; 2020, dossier 1, question 1.3 ; sujet zéro, dossier 1, question 1.",
+   "annee": "sujet zéro 2027",
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fs-sz27-d1-q1.3",
+   "refs": [
+    "fs-sz27-d1-q1.3",
+    "fs-2024-d1-q1.5",
+    "fs-2020-d1-q1.3",
+    "fs-sz-d1-q1"
+   ],
+   "fois": 4,
+   "sous": "fs-02a"
+  },
+  {
+   "regle": "Livraisons à soi-même et prélèvements pour usage privé (prélèvement en stock, usage privé d'un bien)",
+   "question": "Note sur un contrôle de TVA : livraisons à soi-même (adaptation d'une machine pour démonstrations, entretien gratuit du tracteur d'une commune), délai de reprise et sanctions d'un contribuable de bonne foi. Aussi tombé : 2024, dossier 1, question 1.3 ; 2022, dossier 1, question 1.3 ; sujet zéro, dossier 1, question 1.",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fs-2026-d1-q1.3",
+   "refs": [
+    "fs-2026-d1-q1.3",
+    "fs-2024-d1-q1.3",
+    "fs-2022-d1-q1.3",
+    "fs-sz-d1-q1"
+   ],
+   "fois": 4,
+   "sous": "fs-02a"
+  },
+  {
+   "regle": "Cession de biens d'investissement mobiliers et de véhicules d'occasion",
+   "question": "Cession d'un véhicule de tourisme et crédit-bail d'un véhicule électrique (redevances, électricité). Aussi tombé : 2024 NC, dossier 1, question 1.3 ; 2023, dossier 1, question 1.5 ; 2022, dossier 1, question 1.3.",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fs-2025-d1-q1.3",
+   "refs": [
+    "fs-2025-d1-q1.3",
+    "fs-2024nc-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2022-d1-q1.3"
+   ],
+   "fois": 4,
+   "sous": "fs-02a"
+  },
+  {
+   "regle": "Importations : TVA à l'importation et autoliquidation",
+   "question": "Liquider la TVA de décembre (livraisons, prestation avec acompte, LIC, export, importation avec frais de douane, AIC, objets publicitaires, restaurant et hôtel, revente d'une voiture). Aussi tombé : 2023, dossier 1, question 1.5 ; 2020, dossier 1, question 1.1 ; sujet zéro, dossier 1, question 1.",
+   "annee": "2024 NC",
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fs-2024nc-d1-q1.3",
+   "refs": [
+    "fs-2024nc-d1-q1.3",
+    "fs-2023-d1-q1.5",
+    "fs-2020-d1-q1.1",
+    "fs-sz-d1-q1"
+   ],
+   "fois": 4,
+   "sous": "fs-02b"
+  },
+  {
+   "regle": "Seuils des régimes (réel normal, réel simplifié, franchise) et options",
+   "question": "Déterminer le régime de TVA applicable. Aussi tombé : 2024, dossier 1, question 1.1 ; 2023, dossier 1, question 1.2 ; sujet zéro, dossier 1, question 3.",
+   "annee": "2024 NC",
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fs-2024nc-d1-q1.2",
+   "refs": [
+    "fs-2024nc-d1-q1.2",
+    "fs-2024-d1-q1.1",
+    "fs-2023-d1-q1.2",
+    "fs-sz-d1-q3"
+   ],
+   "fois": 4,
+   "sous": "fs-02e"
+  },
+  {
+   "regle": "Réel simplifié : acomptes (55 %, 40 %), modulation et sanction",
+   "question": "RSI : date et montant du second acompte de TVA, justifier sa limitation. Aussi tombé : 2021, dossier 1, question 1.1 ; 2021, dossier 1, question 1.3 ; 2021, dossier 1, question 1.2.",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "fs-2023-d1-q1.1",
+   "refs": [
+    "fs-2023-d1-q1.1",
+    "fs-2021-d1-q1.1",
+    "fs-2021-d1-q1.3",
+    "fs-2021-d1-q1.2"
+   ],
+   "fois": 4,
+   "sous": "fs-02e"
+  },
+  {
+   "regle": "Locations d'immeubles nus : exonération et option pour la TVA",
+   "question": "Liquider la TVA de février (acompte sur livraison, LIC, encaissement d'une réparation, loyers exonérés, importation, crédit-bail VP, bien affecté à l'activité exonérée, cession d'un photocopieur). Aussi tombé : 2023, dossier 1, question 1.4 ; 2023, dossier 1, question 1.3.",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "fs-2023-d1-q1.5",
+   "refs": [
+    "fs-2023-d1-q1.5",
+    "fs-2023-d1-q1.4",
+    "fs-2023-d1-q1.3"
+   ],
+   "fois": 3,
+   "sous": "fs-02a"
+  },
+  {
+   "regle": "Taux de TVA (5,5 %, 10 %, 20 %, 2,10 %)",
+   "question": "Liquider la TVA du mois (export, acompte sur prestation, cession de machine, usage privé d'un camion, livraisons intracommunautaires, dividendes, cadeaux, acquisition intracommunautaire, bien mixte). Aussi tombé : 2020, dossier 2, question 2.5 à 2.7 ; 2020, dossier 1, question 1.1.",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fs-2022-d1-q1.3",
+   "refs": [
+    "fs-2022-d1-q1.3",
+    "fs-2020-d2-q2.5",
+    "fs-2020-d1-q1.1"
+   ],
+   "fois": 3,
+   "sous": "fs-02c"
+  },
+  {
+   "regle": "Crédit de TVA : report sur la période suivante",
+   "question": "Liquider la TVA du mois en vue de la CA3 (entretien, AIC, vente avec installation, VMP, LIC, crédit antérieur). Aussi tombé : sujet zéro, dossier 1, question 2.",
+   "annee": "sujet zéro 2027",
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fs-sz27-d1-q1.2",
+   "refs": [
+    "fs-sz27-d1-q1.2",
+    "fs-sz-d1-q2"
+   ],
+   "fois": 2,
+   "sous": "fs-02d"
+  },
+  {
+   "regle": "Prestations de services : lieu du preneur, dérogations (immeuble), redevable",
+   "question": "Territorialité de travaux par un prestataire belge sur un immeuble en France et redevable. Aussi tombé : sujet zéro, dossier 1, question 1.",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "fs-2025-d1-q1.4",
+   "refs": [
+    "fs-2025-d1-q1.4",
+    "fs-sz-d1-q1"
+   ],
+   "fois": 2,
+   "sous": "fs-02b"
+  },
+  {
+   "regle": "Base d'imposition : éléments inclus (frais accessoires, majorations, droits de douane)",
+   "question": "Liquider la TVA de janvier (ventes France, LIC, export, acompte reçu, achat d'étain avec majoration, AIC, formation avec option débits). Aussi tombé : 2024 NC, dossier 1, question 1.3.",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "fs-2025-d1-q1.1",
+   "refs": [
+    "fs-2025-d1-q1.1",
+    "fs-2024nc-d1-q1.3"
+   ],
+   "fois": 2,
+   "sous": "fs-02c"
+  },
+  {
+   "regle": "Ventes à distance à des particuliers de l'UE",
+   "question": "Territorialité des ventes à distance à des particuliers italiens. Aussi tombé : 2024, dossier 1, question 1.3.",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fs-2024-d1-q1.2",
+   "refs": [
+    "fs-2024-d1-q1.2",
+    "fs-2024-d1-q1.3"
+   ],
+   "fois": 2,
+   "sous": "fs-02b"
+  },
+  {
+   "regle": "Franchise en base : intérêt et limites",
+   "question": "Note sur les conséquences de l'option pour la TVA sur les loyers (bailleur et locataires). Aussi tombé : 2021, dossier 1, question 1.4.",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "fs-2023-d1-q1.4",
+   "refs": [
+    "fs-2023-d1-q1.4",
+    "fs-2021-d1-q1.4"
+   ],
+   "fois": 2,
+   "sous": "fs-02e"
+  },
+  {
+   "regle": "Mentions de la facture : condition de forme de la déduction",
+   "question": "Liquider la TVA de février (acompte sur livraison, LIC, encaissement d'une réparation, loyers exonérés, importation, crédit-bail VP, bien affecté à l'activité exonérée, cession d'un photocopieur).",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "fs-2023-d1-q1.5",
+   "refs": [
+    "fs-2023-d1-q1.5"
+   ],
+   "fois": 1,
+   "sous": "fs-02d"
+  },
+  {
+   "regle": "Créances irrécouvrables et affaires impayées",
+   "question": "Créances irrécouvrables après liquidation judiciaire : problème de droit, règle, conséquences TVA.",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "fs-2022-d1-q1.5",
+   "refs": [
+    "fs-2022-d1-q1.5"
+   ],
+   "fois": 1,
+   "sous": "fs-02c"
+  },
+  {
+   "regle": "DROM et COM",
+   "question": "Qualifier les opérations d'une SAS et leur traitement TVA (export, DOM, acompte sur conseil avec option débits, LIC, prestation à un club italien, réparation VP, AIC sans facture, importation, honoraires, cession d'entrepôt).",
+   "annee": "sujet zéro",
+   "dossier": 1,
+   "numero": "1",
+   "ref": "fs-sz-d1-q1",
+   "refs": [
+    "fs-sz-d1-q1"
+   ],
+   "fois": 1,
+   "sous": "fs-02b"
+  }
+ ],
+ "deja_tombe_statut": "La TVA est le dossier 1 de chaque session : la liquidation de la TVA du mois tombe presque tous les ans (2020, 2022 à 2026, NC 2024, sujets zéro). 42 questions d'annales portent sur ce bloc. Le plus tombé : Exigibilité (9 fois) ; Exportations et livraisons intracommunautaires exonérées (8 fois) ; Acquisitions intracommunautaires (8 fois) ; Qualifier une opération (7 fois). Parties jamais interrogées dans ce bloc : Principe et mécanisme de la TVA ; Les obligations des assujettis.",
+ "points_cles": [
+  {
+   "sous": "fs-02a",
+   "texte": "Les 3 critères de l'art. 256-1 CGI et les exclusions du titre onéreux (dividendes, subventions)."
+  },
+  {
+   "sous": "fs-02a",
+   "texte": "LASM : auto-fabrication imposable si déduction partielle ; autoconsommation imposable si TVA déduite."
+  },
+  {
+   "sous": "fs-02a",
+   "texte": "Exonérations principales et options (5 ans, 10 ans pour les locations)."
+  },
+  {
+   "sous": "fs-02a",
+   "texte": "Locations : obligatoire, sur option, exonérées ; cessions d'immeubles (neuf < 5 ans)."
+  },
+  {
+   "sous": "fs-02b",
+   "texte": "Exportation, LIC, AIC, importation : régime et redevable ; rôle du numéro intracommunautaire."
+  },
+  {
+   "sous": "fs-02b",
+   "texte": "Autoliquidation : qui, pourquoi, opération blanche ou non."
+  },
+  {
+   "sous": "fs-02b",
+   "texte": "Ventes à distance : seuil de 10 000 € depuis juillet 2021."
+  },
+  {
+   "sous": "fs-02b",
+   "texte": "Services : B to B (preneur) / B to C (prestataire) et dérogation immeuble."
+  },
+  {
+   "sous": "fs-02c",
+   "texte": "Ce qui entre dans la base (compléments de prix, transport, frais fiscaux) et ce qui en sort (débours, TVA)."
+  },
+  {
+   "sous": "fs-02c",
+   "texte": "Les 4 taux et leurs principales opérations."
+  },
+  {
+   "sous": "fs-02c",
+   "texte": "Tableau fait générateur / exigibilité, acomptes sur biens depuis 2023, AIC le 15 du mois suivant."
+  },
+  {
+   "sous": "fs-02c",
+   "texte": "Option pour les débits (exemple Kalfon) et récupération de la TVA sur impayés (art. 272)."
+  },
+  {
+   "sous": "fs-02d",
+   "texte": "Coefficient de déduction : les 3 composantes, avec l'exemple du serveur (0,68)."
+  },
+  {
+   "sous": "fs-02d",
+   "texte": "Coefficient de taxation forfaitaire : numérateur, dénominateur, éléments exclus."
+  },
+  {
+   "sous": "fs-02d",
+   "texte": "Exclusions : logement, véhicules de tourisme, cadeaux > 73 € TTC, carburants."
+  },
+  {
+   "sous": "fs-02d",
+   "texte": "Régularisations : annuelle (écart > 0,10), cession exonérée (reversement), cession taxée (complément)."
+  },
+  {
+   "sous": "fs-02e",
+   "texte": "Choisir le régime : seuils fournis + critère TVA > 15 000 €, seuils majorés, options."
+  },
+  {
+   "sous": "fs-02e",
+   "texte": "Liquider une CA3 complète avec crédit antérieur (exemple Dimet)."
+  },
+  {
+   "sous": "fs-02e",
+   "texte": "Réel simplifié : acomptes 55 % / 40 %, base hors immobilisations, modulation 10 %, majoration 5 %, CA12 (exemple Dupuis)."
+  },
+  {
+   "sous": "fs-02e",
+   "texte": "Franchise en base : effets et option."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "TVA ch. 2 : mécanisme et critères d'imposition",
+   "sous": "fs-02a",
+   "parties": "1 et 2.1"
+  },
+  {
+   "titre": "TVA ch. 2 : LASM, exonérations, occasion, locations, immeubles",
+   "sous": "fs-02a",
+   "parties": "2.2 à 2.6"
+  },
+  {
+   "titre": "TVA ch. 3 : territoires et livraisons de biens",
+   "sous": "fs-02b",
+   "parties": "1 et 2"
+  },
+  {
+   "titre": "TVA ch. 3 : prestations de services et dérogations",
+   "sous": "fs-02b",
+   "parties": "3"
+  },
+  {
+   "titre": "TVA ch. 4 : assiette et taux",
+   "sous": "fs-02c",
+   "parties": "1 et 2"
+  },
+  {
+   "titre": "TVA ch. 4 : exigibilité, débits, impayés, obligations",
+   "sous": "fs-02c",
+   "parties": "3 et 4"
+  },
+  {
+   "titre": "TVA ch. 5 : conditions et modalités de la déduction",
+   "sous": "fs-02d",
+   "parties": "1 et 2"
+  },
+  {
+   "titre": "TVA ch. 5 : les trois coefficients",
+   "sous": "fs-02d",
+   "parties": "3"
+  },
+  {
+   "titre": "TVA ch. 5 : régularisations annuelles et globales",
+   "sous": "fs-02d",
+   "parties": "4"
+  },
+  {
+   "titre": "TVA ch. 6 : régimes, seuils et réel normal",
+   "sous": "fs-02e",
+   "parties": "1 et 2"
+  },
+  {
+   "titre": "TVA ch. 6 : réel simplifié et franchise",
+   "sous": "fs-02e",
+   "parties": "3 et 4"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "fs-02a-s1",
+   "invente": true,
+   "titre": "Application · Champ d'application de la TVA",
+   "duree": 45,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite.",
+   "consignes": "Sujet inventé d'application du chapitre 2. Pour chaque opération : la règle, puis l'application, puis la conclusion (imposable, exonérée ou hors champ).",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "SAS Bois & Co, fabricant de mobilier",
+     "points": 20,
+     "contexte": "La SAS Bois & Co, assujettie à la TVA, fabrique et vend des meubles de bureau. Elle détient des participations dans deux sociétés. Elle vous soumet les opérations du trimestre.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Rappelez les conditions dans lesquelles une opération est soumise à la TVA par nature."
+      },
+      {
+       "num": "1.2",
+       "points": 6,
+       "texte": "Qualifiez chacune des opérations suivantes : a) vente de 40 bureaux à une banque ; b) encaissement de 8 000 € de dividendes ; c) location d'une camionnette inutilisée à un artisan ; d) cadeau d'un fauteuil de la gamme à un client fidèle ; e) subvention d'équipement reçue de la région, sans contrepartie."
+      },
+      {
+       "num": "1.3",
+       "points": 4,
+       "texte": "Les salariés ont fabriqué : un bureau pour l'accueil de l'entreprise, puis un bureau pour la fille du dirigeant. Un logiciel de suivi des commandes a aussi été développé en interne. Indiquez, pour chacun, s'il y a lieu de collecter la TVA."
+      },
+      {
+       "num": "1.4",
+       "points": 4,
+       "texte": "La société loue un entrepôt nu à un artisan assujetti et un appartement nu à un salarié. Précisez le régime de TVA de chaque location et les conditions d'une éventuelle option."
+      },
+      {
+       "num": "1.5",
+       "points": 3,
+       "texte": "La société envisage de vendre un atelier achevé il y a 3 ans et un hangar achevé il y a 12 ans. Indiquez le régime de TVA de chaque cession."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Selon l'article 256-1 du CGI, sont soumises à la TVA les livraisons de biens et les prestations de services effectuées à titre onéreux par un assujetti agissant en tant que tel.",
+      "Les trois critères sont cumulatifs : une livraison de biens (transfert du pouvoir de disposer d'un bien meuble corporel comme un propriétaire) ou une prestation de services ; une contrepartie avec un lien direct entre le service et le prix ; un assujetti, c'est-à-dire une personne qui exerce une activité économique de façon habituelle et indépendante."
+     ],
+     "bareme": "1 pt par critère."
+    },
+    "1.2": {
+     "texte": [
+      "a) Vente de bureaux : livraison de biens à titre onéreux par un assujetti : imposable.",
+      "b) Dividendes : ils ne rémunèrent aucun service, ils sont hors champ. Conséquence : la société devient assujettie partielle (coefficient d'assujettissement inférieur à 1).",
+      "c) Location de la camionnette : prestation de services à titre onéreux : imposable.",
+      "d) Cadeau d'un fauteuil fabriqué : opération sans contrepartie, mais le fauteuil sort du stock pour les besoins de tiers : c'est une autoconsommation, imposable car les éléments ont ouvert droit à déduction.",
+      "e) Subvention sans contrepartie : elle ne rémunère pas un service individualisé et n'est pas un complément de prix : hors champ."
+     ],
+     "bareme": "1,2 pt par opération."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : l'auto-fabrication pour les besoins de l'entreprise n'est imposée que si le bien n'ouvrirait pas droit à déduction totale s'il était acheté ; l'autoconsommation est imposée si les éléments ont ouvert droit à déduction ; les services rendus à soi-même ne sont pas des LASM.",
+      "Bureau de l'accueil : un achat ouvrirait droit à déduction totale : pas de TVA à collecter.",
+      "Bureau de la fille du dirigeant : autoconsommation, les matières ont ouvert droit à déduction : TVA à collecter sur le coût de revient.",
+      "Logiciel : prestation de services pour l'entreprise : pas de LASM imposable."
+     ],
+     "bareme": "1 pt règle, 1 pt par cas."
+    },
+    "1.4": {
+     "texte": [
+      "Entrepôt nu professionnel : location exonérée, mais option possible pour au moins 10 ans. Le locataire étant assujetti, le bailleur peut opter seul.",
+      "Appartement nu à usage d'habitation : exonéré sans option possible."
+     ],
+     "bareme": "2 pts par location."
+    },
+    "1.5": {
+     "texte": [
+      "Un assujetti qui cède un immeuble neuf (achevé depuis moins de 5 ans) est imposé de plein droit : l'atelier (3 ans) est soumis à la TVA.",
+      "Un immeuble achevé depuis plus de 5 ans est exonéré, avec option possible : le hangar (12 ans) est exonéré sauf option ; sans option, la TVA déduite à l'achat pourra devoir être régularisée."
+     ],
+     "bareme": "1,5 pt par cession."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-02a-sujet.pdf",
+    "corrige": "docs/fs-02a-corrige.pdf"
+   }
+  },
+  {
+   "id": "fs-02b-s1",
+   "invente": true,
+   "titre": "Application · Territorialité de la TVA",
+   "duree": 45,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite.",
+   "consignes": "Sujet inventé d'application du chapitre 3. Pour chaque opération : qualification, lieu d'imposition, redevable, montant de TVA française éventuel (taux de 20 %).",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "SARL Vélocité, fabricant de vélos à Lyon",
+     "points": 20,
+     "contexte": "La SARL Vélocité, assujettie et identifiée à la TVA en France, vend des vélos et réalise des prestations d'entretien. Tous les clients professionnels ont communiqué leur numéro d'identification intracommunautaire.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Vente de 50 vélos à un magasin de Genève (Suisse) pour 30 000 € HT."
+      },
+      {
+       "num": "1.2",
+       "points": 3,
+       "texte": "Vente de 20 vélos à un magasin de Milan pour 12 000 € HT."
+      },
+      {
+       "num": "1.3",
+       "points": 4,
+       "texte": "Achat de 400 cadres à un fournisseur allemand pour 40 000 € HT. Expliquez le mécanisme de l'autoliquidation et son effet sur la TVA due."
+      },
+      {
+       "num": "1.4",
+       "points": 3,
+       "texte": "Ventes en ligne à des particuliers belges : 6 000 € HT sur l'année (c'est la seule activité de vente à distance de la société). Indiquez le lieu d'imposition et ce qui changerait au-delà de 10 000 €."
+      },
+      {
+       "num": "1.5",
+       "points": 3,
+       "texte": "Une agence de communication espagnole facture à Vélocité une campagne publicitaire de 5 000 € HT."
+      },
+      {
+       "num": "1.6",
+       "points": 4,
+       "texte": "Un architecte belge facture 8 000 € HT des plans pour l'agrandissement de l'atelier lyonnais. Vélocité loue par ailleurs 10 jours, à Lyon, un vélo cargo à un particulier italien."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : une livraison de biens expédiés hors de l'UE est une exportation, exonérée de TVA si sa réalité est justifiée ; l'exportateur garde son droit à déduction.",
+      "Application : la Suisse ne fait pas partie de l'UE : exportation exonérée, 0 € de TVA française, droit à déduction maintenu."
+     ],
+     "bareme": "Qualification 1 pt, règle 1 pt, conclusion 1 pt."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : la livraison intracommunautaire à un assujetti qui communique son numéro est exonérée en France et taxée dans le pays d'arrivée.",
+      "Application : client italien identifié : LIC exonérée en France, l'acquéreur italien autoliquide la TVA italienne."
+     ],
+     "bareme": "1,5 pt règle, 1,5 pt application."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : l'acquisition intracommunautaire réalisée par un assujetti qui a donné son numéro est taxée en France ; l'acquéreur autoliquide la TVA puis la déduit selon les règles habituelles.",
+      "Calcul : TVA autoliquidée = 40 000 × 20 % = 8 000 €, portée en TVA collectée ; Vélocité ayant un droit à déduction total, elle déduit 8 000 € sur la même déclaration.",
+      "Conclusion : opération « blanche » : aucune TVA à payer en plus, mais l'opération doit apparaître sur la déclaration."
+     ],
+     "bareme": "2 pts règle, 1 pt calcul, 1 pt conclusion."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : les ventes à distance à des particuliers d'un autre État de l'UE sont imposées dans le pays de départ tant que le vendeur, établi dans un seul État, ne dépasse pas 10 000 € par an ; au-delà, dans le pays de destination.",
+      "Application : 6 000 € < 10 000 € : TVA française, 6 000 × 20 % = 1 200 €, due par Vélocité. Au-delà de 10 000 € (ou sur option), la TVA belge s'appliquerait, déclarée par le guichet unique."
+     ],
+     "bareme": "1,5 pt règle, 1,5 pt application."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : une prestation B to B est imposable dans le pays du preneur assujetti, qui autoliquide la TVA.",
+      "Application : Vélocité, preneur assujetti établi en France, autoliquide 5 000 × 20 % = 1 000 € et la déduit."
+     ],
+     "bareme": "1,5 pt règle, 1,5 pt application."
+    },
+    "1.6": {
+     "texte": [
+      "Architecte : service se rattachant à un immeuble, imposable au lieu de l'immeuble, donc en France. Le prestataire n'est pas établi en France et le preneur est assujetti en France : Vélocité autoliquide 8 000 × 20 % = 1 600 € puis la déduit.",
+      "Vélo cargo : location de courte durée (moins de 30 jours) d'un moyen de transport, imposable au lieu de mise à disposition, Lyon : TVA française due par Vélocité, prestataire établi en France."
+     ],
+     "bareme": "2 pts par opération."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-02b-sujet.pdf",
+    "corrige": "docs/fs-02b-corrige.pdf"
+   }
+  },
+  {
+   "id": "fs-02c-s1",
+   "invente": true,
+   "titre": "Application · TVA exigible",
+   "duree": 60,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite.",
+   "consignes": "Sujet inventé d'application du chapitre 4. Énoncez la règle avant chaque calcul. Taux de 20 % sauf indication contraire.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "SAS Atelier Lumière (luminaires et installation)",
+     "points": 20,
+     "contexte": "La SAS Atelier Lumière fabrique des luminaires et réalise des prestations d'installation chez des professionnels en France. Elle n'a pas opté pour les débits. Opérations du mois de mars N :",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Vente de luminaires livrés le 5 mars : 12 000 € HT, frais de port refacturés 300 € HT (vente « franco »), escompte de 2 % accordé sur la facture pour paiement comptant. Déterminez la base et la TVA."
+      },
+      {
+       "num": "1.2",
+       "points": 3,
+       "texte": "Acompte reçu le 20 mars de 3 600 € TTC sur une commande de luminaires qui sera livrée en avril. Quelle TVA est exigible en mars ?"
+      },
+      {
+       "num": "1.3",
+       "points": 4,
+       "texte": "Installation terminée le 25 février, facturée 5 000 € HT, payée par chèque remis le 3 mars et encaissé en banque le 8 mars. Installation terminée le 28 mars, facturée 2 000 € HT, payable en avril. Indiquez la TVA exigible en mars."
+      },
+      {
+       "num": "1.4",
+       "points": 3,
+       "texte": "Importation de verre de Chine dédouanée le 12 mars : valeur 8 000 €, droits de douane 400 €, transport jusqu'à l'atelier 600 €. Calculez la TVA à autoliquider."
+      },
+      {
+       "num": "1.5",
+       "points": 4,
+       "texte": "Le dirigeant envisage d'opter pour les débits. Expliquez les effets de cette option (exigibilité, trésorerie, mention sur facture) et calculez la TVA exigible en mars sur les installations de la question 1.3 si l'option avait été exercée depuis janvier."
+      },
+      {
+       "num": "1.6",
+       "points": 3,
+       "texte": "Un client, livré en janvier pour 1 500 € HT, vient d'être placé en liquidation judiciaire et ne paiera pas. Comment récupérer la TVA ?"
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : les frais de transport sont inclus dans la base, sauf vente « départ » avec facturation séparée ; une réduction de prix accordée sur la facture diminue la base.",
+      "Base = 12 000 + 300 = 12 300 € ; escompte 2 % = 246 € ; base nette = 12 054 €.",
+      "Livraison de biens : TVA exigible à la livraison (mars) = 12 054 × 20 % = 2 410,80 €."
+     ],
+     "bareme": "1 pt transport, 1 pt escompte, 1 pt TVA."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : depuis 2023, la TVA sur une livraison de biens est exigible dès l'encaissement d'un acompte.",
+      "TVA = 3 600 × 20/120 = 600 €, exigible en mars."
+     ],
+     "bareme": "1,5 pt règle, 1,5 pt calcul."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : pour une prestation sans option, la TVA est exigible à l'encaissement ; pour un chèque, à la date de remise du chèque.",
+      "Première installation : chèque remis le 3 mars : TVA exigible en mars = 5 000 × 20 % = 1 000 €.",
+      "Seconde installation : pas encore payée : rien en mars (exigible en avril).",
+      "TVA exigible en mars sur les installations : 1 000 €."
+     ],
+     "bareme": "1 pt règle, 1,5 pt par installation."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : la base de l'importation comprend la valeur en douane, les droits dus à l'importation et les frais accessoires jusqu'au premier lieu de destination ; la TVA est autoliquidée sur la déclaration et déductible.",
+      "Base = 8 000 + 400 + 600 = 9 000 € ; TVA = 1 800 €, portée en TVA collectée et en TVA déductible."
+     ],
+     "bareme": "2 pts base, 1 pt TVA."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : avec l'option pour les débits, la TVA des services est exigible à la facture ; l'option ne retarde pas l'exigibilité des acomptes. Elle unifie les dates (simplicité) mais oblige à avancer la TVA avant l'encaissement ; la mention « TVA payée d'après les débits » permet au client de déduire dès la facture.",
+      "Calcul : première installation facturée en février : TVA exigible en février, rien en mars. Seconde facturée en mars : 2 000 × 20 % = 400 € exigibles en mars.",
+      "Conclusion : 400 € en mars avec l'option, au lieu de 1 000 € sans option."
+     ],
+     "bareme": "2 pts effets, 2 pts calcul."
+    },
+    "1.6": {
+     "texte": [
+      "Règle (CGI, art. 272) : la TVA d'une créance devenue définitivement irrécouvrable peut être imputée, dès le jugement de liquidation judiciaire, au plus tard le 31 décembre de la 2e année suivant l'impayé.",
+      "Application : envoyer au client un duplicata de la facture portant la mention « facture demeurée impayée pour la somme de 1 500 € HT et 300 € de TVA qui ne peut faire l'objet d'une déduction (CGI, art. 272) », puis imputer 300 € sur la TVA collectée de la période."
+     ],
+     "bareme": "2 pts règle, 1 pt application."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-02c-sujet.pdf",
+    "corrige": "docs/fs-02c-corrige.pdf"
+   }
+  },
+  {
+   "id": "fs-02d-s1",
+   "invente": true,
+   "titre": "Application · TVA déductible et régularisations",
+   "duree": 60,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite.",
+   "consignes": "Sujet inventé d'application du chapitre 5. Règle avant chaque calcul, arrondir les coefficients au centième. Taux de 20 %.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "SA Domus (location de locaux et gestion de participations)",
+     "points": 20,
+     "contexte": "La SA Domus loue des bureaux aménagés (activité taxée : 300 000 € HT en N) et des logements nus (exonérés : 200 000 € en N). Elle encaisse aussi des dividendes de ses filiales (100 000 € en N). Ses locaux administratifs servent à 80 % aux activités de location et à 20 % à la gestion des participations.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 4,
+       "texte": "Calculez le coefficient d'assujettissement et le coefficient de taxation forfaitaire de N pour les biens à usage mixte. Expliquez le sort des dividendes."
+      },
+      {
+       "num": "1.2",
+       "points": 4,
+       "texte": "En N, Domus achète un serveur informatique à usage mixte pour 10 000 € HT, une voiture de tourisme pour le directeur pour 30 000 € HT et 20 coffrets de vin à 60 € TTC pour 20 clients différents. Calculez la TVA déductible sur chaque achat."
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Une facture d'entretien des bureaux (1 000 € HT, sans mention particulière) a été payée à 40 % en N. Quelle TVA est déductible en N ?"
+      },
+      {
+       "num": "1.4",
+       "points": 4,
+       "texte": "En N+2, le coefficient de taxation passe à 0,80 (assujettissement inchangé). Le serveur doit-il faire l'objet d'une régularisation ? Calculez-la le cas échéant."
+      },
+      {
+       "num": "1.5",
+       "points": 5,
+       "texte": "Domus cède en N+6, sans option, un immeuble de bureaux acheté neuf en N-1 pour 1 000 000 € HT, dont la TVA avait été entièrement déduite. Analysez les conséquences en TVA pour Domus et pour l'acheteur, assujetti avec un coefficient de déduction de 1."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : le coefficient d'assujettissement mesure l'utilisation pour des opérations dans le champ ; le coefficient de taxation forfaitaire = CA ouvrant droit à déduction / CA des opérations dans le champ. Les opérations hors champ (dividendes) ne figurent ni au numérateur ni au dénominateur.",
+      "Coefficient d'assujettissement : 80 % d'utilisation pour la location (dans le champ) : 0,80.",
+      "Coefficient de taxation : 300 000 / (300 000 + 200 000) = 0,60.",
+      "Les dividendes rendent Domus assujettie partielle : ils jouent via le coefficient d'assujettissement, pas via le coefficient de taxation."
+     ],
+     "bareme": "1 pt règle, 1 pt assujettissement, 1 pt taxation, 1 pt dividendes."
+    },
+    "1.2": {
+     "texte": [
+      "Serveur : coefficient 0,80 × 0,60 × 1 = 0,48 ; TVA 2 000 × 0,48 = 960 € déductibles.",
+      "Voiture de tourisme : exclusion légale, coefficient d'admission 0 : TVA de 6 000 € non déductible.",
+      "Coffrets : cadeaux de 60 € TTC par bénéficiaire, sous la limite de 73 € TTC par an : admission 1. TVA totale 1 200 × 20/120 = 200 € ; déductible 200 × 0,48 = 96 € (biens à usage mixte, coefficient général)."
+     ],
+     "bareme": "1,5 pt serveur, 1 pt voiture, 1,5 pt cadeaux."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : la TVA sur une prestation est déductible au paiement, sauf facture portant l'option pour les débits.",
+      "Payé : 400 € HT, TVA 80 € ; déductible = 80 × 0,48 = 38,40 € en N (le solde sera déductible au paiement)."
+     ],
+     "bareme": "1,5 pt règle, 1,5 pt calcul."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : régularisation annuelle des immobilisations si l'écart entre (assujettissement × taxation) de l'année et de l'année d'achat dépasse 0,10 ; montant = TVA initiale × écart / 5 pour un meuble.",
+      "Coefficient N0 : 0,80 × 0,60 = 0,48 ; N+2 : 0,80 × 0,80 = 0,64 ; écart 0,16 > 0,10 : régularisation.",
+      "Complément de déduction = 2 000 × 0,16 / 5 = 64 € en N+2 (dans le délai de 5 ans)."
+     ],
+     "bareme": "1 pt règle, 1,5 pt écart, 1,5 pt montant."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : la cession par un assujetti d'un immeuble achevé depuis plus de 5 ans est exonérée sans option ; elle entraîne, dans le délai de 20 ans, un reversement = TVA déduite × années restant à courir / 20. L'acheteur assujetti déduit cette fraction au vu de l'attestation du cédant.",
+      "Immeuble achevé en N-1 : plus de 5 ans en N+6 : cession exonérée.",
+      "TVA déduite : 200 000 €. Années écoulées : N-1 à N+6 = 8 ; restant à courir : 12.",
+      "Reversement chez Domus : 200 000 × 12/20 = 120 000 €, qui augmente la valeur comptable du bien cédé.",
+      "Acheteur : peut déduire 120 000 € (coefficient 1), une nouvelle période de 20 ans s'ouvre.",
+      "Conseil : une option pour la TVA éviterait le reversement si l'acheteur peut récupérer la TVA."
+     ],
+     "bareme": "1 pt règle, 1 pt exonération, 1 pt années, 1 pt reversement, 1 pt acheteur et conseil."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-02d-sujet.pdf",
+    "corrige": "docs/fs-02d-corrige.pdf"
+   }
+  },
+  {
+   "id": "fs-02e-s1",
+   "invente": true,
+   "titre": "Application · Régimes, déclaration et paiement de la TVA",
+   "duree": 60,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite.",
+   "consignes": "Sujet inventé d'application du chapitre 6. Règle avant chaque calcul. Seuils fournis en annexe (seuils du cours).",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Deux clients du cabinet",
+     "points": 20,
+     "contexte": "Partie A : la SARL Papyrus, grossiste en fournitures de bureau, relève du réel simplifié (exercice civil). Partie B : la SAS Nordline, au réel normal, prépare sa CA3 d'avril N.",
+     "annexes": [
+      {
+       "titre": "Annexe 1 · Données de la SARL Papyrus",
+       "colonnes": [
+        "",
+        "N-1",
+        "N"
+       ],
+       "lignes": [
+        [
+         "Chiffre d'affaires HT (ventes, 20 %)",
+         "600 000",
+         "650 000"
+        ],
+        [
+         "TVA déductible sur autres biens et services",
+         "104 000",
+         "112 000"
+        ],
+        [
+         "TVA déductible sur immobilisations",
+         "3 000",
+         "5 000"
+        ]
+       ]
+      },
+      {
+       "titre": "Annexe 2 · Seuils du cours (ventes de biens)",
+       "colonnes": [
+        "Régime",
+        "CA HT de N-1"
+       ],
+       "lignes": [
+        [
+         "Franchise",
+         "< 85 800 €"
+        ],
+        [
+         "Réel simplifié",
+         "85 800 € à 818 000 € et TVA N-1 < 15 000 €"
+        ],
+        [
+         "Réel normal",
+         "> 818 000 € ou TVA N-1 > 15 000 €"
+        ]
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "La SARL Papyrus remplit-elle les conditions du réel simplifié en N ? Justifiez à l'aide de l'annexe 2."
+      },
+      {
+       "num": "1.2",
+       "points": 4,
+       "texte": "Calculez le montant et indiquez la date des acomptes de TVA versés en N."
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Calculez la TVA due au titre de N et le solde de la CA12. Précisez la date de dépôt."
+      },
+      {
+       "num": "1.4",
+       "points": 3,
+       "texte": "En décembre N, le gérant voulait réduire le second acompte. Dans quelles conditions était-ce possible et quel était le risque ?"
+      },
+      {
+       "num": "1.5",
+       "points": 7,
+       "texte": "Nordline (avril N, 20 %) : ventes en France 80 000 € HT ; livraison à un client belge identifié 20 000 € HT ; exportation au Canada 15 000 € HT ; achats de marchandises en France 30 000 € HT ; acquisition intracommunautaire de marchandises en Espagne 10 000 € HT ; achat d'une machine 25 000 € HT ; carburant essence d'une voiture de tourisme 500 € HT ; crédit de TVA de mars 2 000 €. Liquidez la TVA d'avril."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : le réel simplifié s'applique de plein droit si le CA HT de N-1 est compris entre 85 800 € et 818 000 € et si la TVA exigible de N-1 ne dépasse pas 15 000 €.",
+      "CA N-1 : 600 000 €, compris entre 85 800 € et 818 000 €.",
+      "TVA de N-1 = 600 000 × 20 % − 104 000 − 3 000 = 120 000 − 107 000 = 13 000 €, inférieure à 15 000 €.",
+      "Conclusion : Papyrus relève bien du réel simplifié en N."
+     ],
+     "bareme": "1 pt règle, 1 pt CA, 1 pt TVA et conclusion."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : acomptes de 55 % (juillet) et 40 % (décembre) de la TVA due en N-1 avant déduction de la TVA sur immobilisations.",
+      "Base = 120 000 − 104 000 = 16 000 € (la TVA sur immobilisations de 3 000 € n'est pas retirée).",
+      "Juillet N : 16 000 × 55 % = 8 800 € ; décembre N : 16 000 × 40 % = 6 400 €. Total versé : 15 200 €."
+     ],
+     "bareme": "1 pt règle, 1 pt base, 1 pt par acompte."
+    },
+    "1.3": {
+     "texte": [
+      "TVA due N = 650 000 × 20 % − 112 000 − 5 000 = 130 000 − 117 000 = 13 000 €.",
+      "Solde = 13 000 − 15 200 = − 2 200 € : les acomptes dépassent la taxe due ; l'excédent de 2 200 € est un crédit, imputable ou remboursable, porté sur la CA12 déposée début mai N+1 (clôture au 31/12)."
+     ],
+     "bareme": "1,5 pt TVA due, 1 pt solde, 0,5 pt date."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : l'entreprise peut diminuer un acompte si la TVA réellement due pour la période (juillet à novembre pour l'acompte de décembre) est inférieure d'au moins 10 % à l'acompte, ou le suspendre si les versements couvrent déjà la taxe de l'année.",
+      "Risque : si la modulation se révèle excessive (écart de plus de 10 %), majoration de 5 % et intérêts de retard sur l'insuffisance."
+     ],
+     "bareme": "2 pts conditions, 1 pt sanction."
+    },
+    "1.5": {
+     "calculs": [
+      {
+       "titre": "Liquidation d'avril N",
+       "colonnes": [
+        "Opération",
+        "Règle",
+        "TVA exigible",
+        "TVA déductible"
+       ],
+       "lignes": [
+        [
+         "Ventes France",
+         "Opération interne, exigible à la livraison",
+         "16 000",
+         ""
+        ],
+        [
+         "LIC Belgique",
+         "Client identifié : exonérée",
+         "0",
+         ""
+        ],
+        [
+         "Export Canada",
+         "Exonérée",
+         "0",
+         ""
+        ],
+        [
+         "Achats France",
+         "Déductibles",
+         "",
+         "6 000"
+        ],
+        [
+         "AIC Espagne",
+         "Autoliquidée puis déduite",
+         "2 000",
+         "2 000"
+        ],
+        [
+         "Machine",
+         "Immobilisation déductible",
+         "",
+         "5 000"
+        ],
+        [
+         "Essence VP",
+         "Véhicule exclu : essence non déductible",
+         "",
+         "0"
+        ],
+        [
+         "Crédit de mars",
+         "Reporté",
+         "",
+         "2 000"
+        ],
+        [
+         "Total",
+         "",
+         "18 000",
+         "15 000"
+        ]
+       ]
+      }
+     ],
+     "texte": [
+      "TVA due d'avril = 18 000 − 15 000 = 3 000 €, à télédéclarer et télépayer sur la CA3."
+     ],
+     "bareme": "0,5 pt par ligne correcte, 1,5 pt solde."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-02e-sujet.pdf",
+    "corrige": "docs/fs-02e-corrige.pdf"
+   }
+  }
+ ],
+ "calculs": [
+  "tva-liquidation",
+  "tva-exigibilite",
+  "tva-coef"
+ ],
+ "modeles_calcul": [
+  {
+   "sous": "fs-02c",
+   "cle": "tva-exigibilite",
+   "titre": "TVA exigible sur une prestation payée en plusieurs fois",
+   "enonce": "Prestation de {HT} € HT (TVA 20 %), acompte de {a} % à la commande, solde à la fin. Sans option pour les débits, quelle TVA est exigible le mois de l'acompte ?",
+   "methode": "Prestation : exigibilité à l'encaissement. TVA = HT × a % × 20 %.",
+   "resultat": "HT × a % × 0,2"
+  },
+  {
+   "sous": "fs-02c",
+   "cle": "tva-exigibilite",
+   "titre": "Option pour les débits",
+   "enonce": "Même prestation, option pour les débits, facture émise le mois suivant l'acompte. TVA exigible le mois de la facture ?",
+   "methode": "À la facture : TVA totale − TVA déjà payée sur l'acompte.",
+   "resultat": "HT × 0,2 × (1 − a %)"
+  },
+  {
+   "sous": "fs-02c",
+   "cle": "tva-exigibilite",
+   "titre": "Base d'une importation",
+   "enonce": "Marchandise importée : valeur {V} €, droits de douane {D} €, transport jusqu'au 1er lieu de destination {T} €. TVA à autoliquider (20 %) ?",
+   "methode": "Base = valeur en douane + droits + frais accessoires ; TVA = base × 20 %.",
+   "resultat": "(V + D + T) × 0,2"
+  },
+  {
+   "sous": "fs-02c",
+   "cle": "tva-exigibilite",
+   "titre": "TVA incluse dans un TTC",
+   "enonce": "Acompte encaissé de {TTC} € TTC sur une livraison (taux 20 %). TVA exigible ?",
+   "methode": "TVA = TTC × 20/120 = TTC / 6.",
+   "resultat": "TTC / 6"
+  },
+  {
+   "sous": "fs-02d",
+   "cle": "tva-coef",
+   "titre": "Coefficient de déduction",
+   "enonce": "Bien de {HT} € HT (TVA 20 %), utilisé à {a} % pour des opérations dans le champ, dont {t} % ouvrent droit à déduction. TVA déductible ?",
+   "methode": "Coefficient = a × t × 1 arrondi au centième ; TVA déductible = HT × 20 % × coefficient.",
+   "resultat": "HT × 0,2 × arrondi(a × t)"
+  },
+  {
+   "sous": "fs-02d",
+   "cle": "tva-coef",
+   "titre": "Coefficient de taxation forfaitaire",
+   "enonce": "CA taxé {T} €, exportations {E} €, loyers d'habitation exonérés {L} €, dividendes {D} €. Coefficient de taxation ?",
+   "methode": "(T + E) / (T + E + L) ; les dividendes (hors champ) sont exclus.",
+   "resultat": "(T + E) / (T + E + L)"
+  },
+  {
+   "sous": "fs-02d",
+   "cle": "tva-coef",
+   "titre": "Régularisation sur cession d'immeuble exonérée",
+   "enonce": "Immeuble acquis en N (TVA déduite {TVA} €), cédé sans TVA en N+{k}. Reversement ?",
+   "methode": "Années restant à courir = 20 − (k + 1) ; reversement = TVA × reste / 20.",
+   "resultat": "TVA × (19 − k) / 20"
+  },
+  {
+   "sous": "fs-02d",
+   "cle": "tva-coef",
+   "titre": "Régularisation annuelle",
+   "enonce": "Machine : TVA {TVA} €, taxation de référence {c0}, taxation de l'année {c1}. Régularisation ?",
+   "methode": "Si l'écart dépasse 0,10 : TVA × (c1 − c0) / 5 ; sinon rien.",
+   "resultat": "TVA × (c1 − c0) / 5 si |c1 − c0| > 0,1"
+  },
+  {
+   "sous": "fs-02e",
+   "cle": "tva-liquidation",
+   "titre": "TVA due du mois",
+   "enonce": "Collectée {C} €, déductible sur biens et services {B} €, sur immobilisations {I} €, crédit antérieur {K} €. TVA due ou crédit ?",
+   "methode": "TVA due = C − (B + I + K) ; négatif = crédit à reporter.",
+   "resultat": "C − B − I − K"
+  },
+  {
+   "sous": "fs-02e",
+   "cle": "tva-liquidation",
+   "titre": "Acomptes du réel simplifié",
+   "enonce": "TVA collectée N-1 {C} €, déductible sur ABS N-1 {B} €, sur immobilisations N-1 {I} €. Acompte de juillet N ?",
+   "methode": "Base = C − B (sans retirer I) ; juillet = 55 % de la base.",
+   "resultat": "(C − B) × 0,55"
+  },
+  {
+   "sous": "fs-02e",
+   "cle": "tva-liquidation",
+   "titre": "Solde de la CA12",
+   "enonce": "TVA due de l'année {T} €, acomptes versés {A1} € et {A2} €. Solde ?",
+   "methode": "Solde = TVA due − acomptes ; négatif = excédent remboursé.",
+   "resultat": "T − A1 − A2"
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "Ch. 3 : numéro d'identification intracommunautaire « FR + clé + onze chiffres »",
+   "raison": "Le ch. 4 parle de 13 caractères (FR + 2 chiffres de clé + SIREN à 9 chiffres). Reproduit tel quel dans la fiche, à vérifier."
+  },
+  {
+   "texte": "Ch. 3 : DEB (déclaration d'échanges de biens) et seuil de 460 000 €",
+   "raison": "Régime susceptible d'avoir changé (DEB remplacée côté fiscal par l'état récapitulatif) : à vérifier au 1er janvier 2027."
+  },
+  {
+   "texte": "Ch. 3 : taux allemand de 16 %",
+   "raison": "Taux temporaire de 2020 ; le taux normal allemand est revenu à 19 %. Sans incidence pour l'examen."
+  },
+  {
+   "texte": "Ch. 4 : calendrier de la facturation électronique (« d'ici 2025 »)",
+   "raison": "Calendrier repoussé (réception obligatoire à partir de septembre 2026) : à vérifier."
+  },
+  {
+   "texte": "Ch. 4 : TVA à l'importation",
+   "raison": "Autoliquidation obligatoire sur la CA3 depuis le 1er janvier 2022 ; le cours peut présenter un paiement en douane."
+  },
+  {
+   "texte": "Ch. 5 : exemple de reversement en N+4",
+   "raison": "Le cours ne chiffre pas le résultat ; la fiche donne 201,60 € calculé avec la méthode du cours."
+  },
+  {
+   "texte": "Ch. 5 : fraction « 15/20 » de l'exemple 3 et seuil « écart supérieur à 0,10 »",
+   "raison": "Fraction qui ne paraît pas cohérente avec les dates de l'exemple ; à vérifier avec le prof."
+  },
+  {
+   "texte": "Ch. 6 : seuils 2020-2022 (85 800 € / 34 400 € ; 818 000 € / 247 000 €)",
+   "raison": "Dépassés : les annales 2023-2025 donnent 91 900 € / 36 800 € et 840 000 € / 254 000 €. Seuils à vérifier au 1er janvier 2027 (loi de finances)."
+  },
+  {
+   "texte": "Ch. 6 : coquilles 6 300 / 6 330 (exemple Dimet) et 9 947,88 / 9 497,88 (exemple Pilar)",
+   "raison": "Les deux montants apparaissent dans le cours ; reproduits tels quels."
+  },
+  {
+   "texte": "Ch. 6 : amende de 0,2 % (minimum 60 €) pour défaut de télédéclaration",
+   "raison": "Montant à vérifier au 1er janvier 2027."
+  },
+  {
+   "texte": "Taux de TVA (20 %, 10 %, 5,5 %, 2,1 %)",
+   "raison": "Susceptibles de changer avec la loi de finances : à vérifier au 1er janvier 2027."
+  },
+  {
+   "texte": "Programme 2027",
+   "raison": "Le guide 2027 ajoute la CA3 en détail et l'agenda fiscal (tombés au sujet zéro 2027)."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/fs-02-fiche.pdf",
+  "tombe": "docs/fs-02-tombe.pdf"
+ }
+}

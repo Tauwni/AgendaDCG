@@ -1,0 +1,1022 @@
+{
+ "id": "cp-05",
+ "matiere": "cp",
+ "num": "5",
+ "titre": "Les provisions réglementées",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 5 - Compta appro (scan)",
+  "pages": 6
+ },
+ "inventaire": {
+  "definitions": [
+   "provisions réglementées",
+   "PHP",
+   "amortissement dérogatoire"
+  ],
+  "regles": [
+   "origine fiscale",
+   "capitaux propres",
+   "annexe : début, dotation, reprise, fin",
+   "participation sauf dérogatoires",
+   "PHP > 10 %",
+   "2 ans, prix le plus bas",
+   "déduction PHP N−1 si base N−2",
+   "reprise 6e année imposable",
+   "linéaire : mise en service",
+   "dégressif : 1er du mois d'acquisition",
+   "passage au linéaire"
+  ],
+  "articles": [],
+  "chiffres": [
+   "10 %",
+   "2 ans",
+   "6e année",
+   "1,1",
+   "coefficient 1,75",
+   "35 %",
+   "IS 25 % (exercice)"
+  ],
+  "formules": [
+   "PHP = Q × (PN − Pref × 1,1)",
+   "dérogatoire = fiscal − économique"
+  ],
+  "exemples": [
+   "SURLESABLE 2023-2024",
+   "TOP EXO 1",
+   "TOP EXO 2 BLAM",
+   "TOP EXO 3",
+   "TOP EXO 4 BERLIN"
+  ],
+  "pieges": [
+   "PHP négative = 0",
+   "pas de déduction si base N−1",
+   "reprise imposable"
+  ]
+ },
+ "ecritures": [
+  {
+   "partie": "I. Principes des provisions réglementées",
+   "titre": "Règle · Nature des provisions réglementées (compte 14)",
+   "lignes": [],
+   "justification": "Elles ne doivent pas être confondues avec les provisions classiques (pour dépréciation ou pour risques et charges) : elles ne répondent pas à l'objet normal d'une provision. Origine purement fiscale : accorder un avantage fiscal à l'entreprise, en général temporaire. Le législateur veut favoriser l'entreprise, simplifier son financement et permettre son développement.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-nc24-d3-q3",
+    "cp-sz-d2-q3"
+   ]
+  },
+  {
+   "partie": "I. Principes des provisions réglementées",
+   "titre": "Règle · Présentation : capitaux propres et annexe",
+   "lignes": [],
+   "justification": "Les provisions réglementées figurent dans les capitaux propres. Elles sont en principe prises en compte pour le calcul de la participation des salariés (sauf les amortissements dérogatoires). L'annexe présente un tableau : provision au 1/1, dotation de l'exercice, reprise de l'exercice, provision au 31/12.",
+   "source": "p. 1 et 6",
+   "tombe": [
+    "cp-nc24-d3-q3",
+    "cp-sz-d2-q3"
+   ]
+  },
+  {
+   "partie": "II. Provision pour hausse des prix (PHP)",
+   "titre": "Règle · Objet de la PHP",
+   "lignes": [],
+   "justification": "L'inflation désavantage l'entreprise : renouvellement du stock plus coûteux, hausse du BFRE, baisse de la trésorerie. La PHP minore le bénéfice, donc l'IS, et compense la perte due à la hausse des prix lors de la reconstitution du stock. Elle doit obligatoirement être reprise à la clôture de la sixième année suivant sa constitution ; la reprise est imposable : avantage temporaire.",
+   "source": "p. 1"
+  },
+  {
+   "partie": "II. Provision pour hausse des prix (PHP)",
+   "titre": "Règle · Calcul de la PHP",
+   "lignes": [],
+   "justification": "Constituée uniquement si la hausse des prix dépasse 10 %. Hausse calculée sur 2 ans au maximum, avec le prix de référence le plus bas (N−1 ou N−2). PHP = quantité en stock N × [prix N − (prix de référence × 1,1)]. Si la base est N−2, on déduit la provision de N−1 pour ne garder que celle de N. Résultat négatif : pas de provision (0).",
+   "source": "p. 1-2"
+  },
+  {
+   "partie": "II. Provision pour hausse des prix (PHP)",
+   "titre": "Dotation à la PHP",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6873",
+     "intitule": "Dotations aux provisions réglementées (stocks)",
+     "montant": "PHP de N"
+    },
+    {
+     "sens": "C",
+     "compte": "143",
+     "intitule": "Provisions réglementées relatives aux stocks (PHP)",
+     "montant": "PHP de N"
+    }
+   ],
+   "justification": "À la clôture. SURLESABLE 31/12/2024 : 103 200 €. TOP EXO 1 : 2 166 000 € (compte 1431). Charge exceptionnelle déductible : le bénéfice et l'IS baissent.",
+   "source": "p. 2-3"
+  },
+  {
+   "partie": "II. Provision pour hausse des prix (PHP)",
+   "titre": "Reprise de la PHP (6e année)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "143",
+     "intitule": "Provision pour hausse des prix",
+     "montant": "PHP reprise"
+    },
+    {
+     "sens": "C",
+     "compte": "7873",
+     "intitule": "Reprises sur provisions réglementées (stocks)",
+     "montant": "PHP reprise"
+    }
+   ],
+   "justification": "Obligatoire à la clôture de la sixième année suivant la constitution : PHP 2024 reprise au 31/12/2030 ; PHP 2021 au 31/12/2027. Produit imposable : l'IS économisé est payé plus tard.",
+   "source": "p. 2-3"
+  },
+  {
+   "partie": "III. Amortissements dérogatoires",
+   "titre": "Règle · Principe de l'amortissement dérogatoire",
+   "lignes": [],
+   "justification": "Ne correspond pas à l'objet normal d'un amortissement ; classé dans les provisions réglementées. Mis en place pour favoriser l'investissement : amortir plus vite que l'amortissement économiquement justifié (logiciel, matériel économe en énergie…). Le supplément = amortissement dérogatoire ; dotations plus fortes en début de période, d'où baisse du résultat et de l'IS ; reprises ensuite.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-nc24-d3-q3",
+    "cp-sz-d2-q3"
+   ]
+  },
+  {
+   "partie": "III. Amortissements dérogatoires",
+   "titre": "Règle · Plans et prorata",
+   "lignes": [],
+   "justification": "Économique (comptable) en linéaire : prorata à partir de la mise en service. Fiscal en dégressif : prorata à partir du 1er jour du mois d'acquisition ; taux = taux linéaire × coefficient (1,75 pour 5 ans, soit 35 %) ; on passe au linéaire quand le taux linéaire sur la durée restante dépasse le taux dégressif. Dérogatoire = fiscal − économique : dotation si positif, reprise si négatif. Total des dotations = total des reprises.",
+   "source": "p. 2-6",
+   "tombe": [
+    "cp-nc24-d3-q4"
+   ]
+  },
+  {
+   "partie": "III. Amortissements dérogatoires",
+   "titre": "Dotation de l'exercice (économique + dérogatoire)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "681",
+     "intitule": "Dotations aux amortissements (part économique)",
+     "montant": "amortissement économique"
+    },
+    {
+     "sens": "D",
+     "compte": "68725",
+     "intitule": "Dotations aux amortissements dérogatoires",
+     "montant": "fiscal − économique"
+    },
+    {
+     "sens": "C",
+     "compte": "2815",
+     "intitule": "Amortissements des installations et matériel",
+     "montant": "amortissement économique"
+    },
+    {
+     "sens": "C",
+     "compte": "145",
+     "intitule": "Amortissements dérogatoires",
+     "montant": "fiscal − économique"
+    }
+   ],
+   "justification": "BLAM N : 681 20 000 ; 68725 15 000 ; 145 15 000 ; 28154 20 000. Compte de résultat : charges + 35 000, bénéfice et IS en baisse. Bilan : actif net diminué de 20 000 seulement, capitaux propres augmentés de 15 000 (provision réglementée).",
+   "source": "p. 4",
+   "tombe": [
+    "cp-nc24-d3-q4"
+   ]
+  },
+  {
+   "partie": "III. Amortissements dérogatoires",
+   "titre": "Reprise d'amortissement dérogatoire",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "145",
+     "intitule": "Amortissements dérogatoires",
+     "montant": "économique − fiscal"
+    },
+    {
+     "sens": "C",
+     "compte": "78725",
+     "intitule": "Reprises sur amortissements dérogatoires",
+     "montant": "économique − fiscal"
+    }
+   ],
+   "justification": "Quand l'amortissement fiscal devient inférieur à l'économique. BLAM : 4 662,50 (N+2), 6 043,75 (N+3 et N+4), 4 000 (N+5). Produit imposable.",
+   "source": "p. 4",
+   "tombe": [
+    "cp-nc24-d3-q4"
+   ]
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "SURLESABLE · PHP 2023 et 2024",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6873",
+     "intitule": "Dotations aux provisions réglementées (stocks)",
+     "montant": "103 200"
+    },
+    {
+     "sens": "C",
+     "compte": "143",
+     "intitule": "Provision pour hausse des prix",
+     "montant": "103 200"
+    }
+   ],
+   "justification": "PHP 2023 : P001 11 000 × [124 − 112 × 1,1] = 8 800 ; P002 13 000 × [129 − 114 × 1,1] = 46 800 ; P003 144 < 132 × 1,1 = 145,2 : 0 ; P004 14 800 × [154 − 134 × 1,1] = 97 680 ; total 153 280. PHP 2024 (base 2022, on déduit 2023) : P1 8 000 × [134 − 119 × 1,1] − 8 800 = 16 000 ; P2 14 000 × [132 − 125,4] − 46 800 = 45 600 ; P3 16 000 × [150 − 147,4] − 0 = 41 600 ; P4 17 400 × [153 − 147,4] − 97 680 < 0 : 0 ; total 103 200. Reprise 31/12/2030.",
+   "source": "p. 1-2"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "TOP EXO 1 · PHP 2021",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6873",
+     "intitule": "Dotation exceptionnelle aux provisions réglementées",
+     "montant": "2 166 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1431",
+     "intitule": "Provision pour hausse des prix",
+     "montant": "2 166 000"
+    },
+    {
+     "sens": "D",
+     "compte": "1431",
+     "intitule": "Provision pour hausse des prix",
+     "montant": "2 166 000"
+    },
+    {
+     "sens": "C",
+     "compte": "7873",
+     "intitule": "Reprises sur provisions réglementées",
+     "montant": "2 166 000"
+    }
+   ],
+   "justification": "A : 115 000 × [250 − 200 × 1,1] = 3 450 000 − 1 500 000 (base 2019) = 1 950 000. B : 18 000 × [95 − 80 × 1,1] = 126 000 (base 2020, pas de déduction). C : 13 500 × [145 − 143] = 27 000 − 30 300 < 0 : 0. D : 9 000 × [230 − 220] = 90 000. Total 2 166 000 ; reprise au 31/12/2027.",
+   "source": "p. 3"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "TOP EXO 3 · PHP et capitaux propres",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6873",
+     "intitule": "Dotations aux provisions réglementées",
+     "montant": "107 600"
+    },
+    {
+     "sens": "C",
+     "compte": "143",
+     "intitule": "Provision pour hausse des prix",
+     "montant": "107 600"
+    },
+    {
+     "sens": "D",
+     "compte": "143",
+     "intitule": "Provision pour hausse des prix",
+     "montant": "107 600"
+    },
+    {
+     "sens": "C",
+     "compte": "7873",
+     "intitule": "Reprises sur provisions réglementées",
+     "montant": "107 600"
+    }
+   ],
+   "justification": "M1 5 000 × [105 − 90 × 1,1] = 30 000 ; M2 6 700 × [120 − 110] = 67 000 ; M3 5 600 × [125 − 115 × 1,1] < 0 : 0 ; P1 4 200 × [125 − 121] = 16 800 − 6 200 = 10 600 ; total 107 600. Avantage : réduire l'IS et compenser les pertes dues à l'inflation. Sans PHP : produits 900 000 − charges 500 000 = 400 000 ; IS 25 % 100 000 ; résultat 300 000 ; capitaux propres 750 000. Avec la PHP de 107 600 : résultat avant IS 292 400 ; IS 73 100 ; résultat 219 300 ; capitaux propres 750 000 − 300 000 + 219 300 + 107 600 = 776 900 (+ 26 900 = économie d'IS, 107 600 × 25 %). Avec une PHP de 100 000 (question du cours) : IS 75 000, résultat 225 000, provision 100 000, capitaux propres 775 000 (+ 25 000). Le corrigé manuscrit (300 000 + 107 600 = 407 600) était faux.",
+   "source": "p. 5"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "TOP EXO 2 BLAM · Linéaire 5 ans / dégressif 5 ans",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "681",
+     "intitule": "Dotations aux amortissements",
+     "montant": "20 000"
+    },
+    {
+     "sens": "D",
+     "compte": "68725",
+     "intitule": "Dotations aux amortissements dérogatoires",
+     "montant": "15 000"
+    },
+    {
+     "sens": "C",
+     "compte": "145",
+     "intitule": "Amortissements dérogatoires",
+     "montant": "15 000"
+    },
+    {
+     "sens": "C",
+     "compte": "28154",
+     "intitule": "Amortissements du matériel industriel",
+     "montant": "20 000"
+    }
+   ],
+   "justification": "120 000 € acquis le 1/03/N. Linéaire 20 % : N 120 000 × 20 % × 10/12 = 20 000 ; puis 24 000 ; N+5 4 000. Dégressif 35 % : N 35 000 ; N+1 29 750 ; N+2 19 337,50 ; N+3 et N+4 17 956,25 (passage au linéaire 50 %). Dérogatoire : dotations 15 000 et 5 750 ; reprises 4 662,50, 6 043,75, 6 043,75, 4 000 ; total 20 750 de chaque côté.",
+   "source": "p. 3-4",
+   "tombe": [
+    "cp-nc24-d3-q4"
+   ]
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "TOP EXO 4 BERLIN · Tableau de l'annexe",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "68725",
+     "intitule": "Dotations aux amortissements dérogatoires",
+     "montant": "3 695,63"
+    },
+    {
+     "sens": "C",
+     "compte": "145",
+     "intitule": "Amortissements dérogatoires",
+     "montant": "3 695,63"
+    }
+   ],
+   "justification": "120 000 € acheté le 15/04/N, mis en service le 1/05/N ; dégressif 5 ans (35 %), économique linéaire 8 ans. Fiscal : 120 000 × 35 % × 9/12 = 31 500 ; 30 975 ; 20 133,75 ; 18 695,63. Économique : 120 000 × 1/8 × 8/12 = 10 000 ; puis 15 000. Dérogatoire : 21 500 ; 15 975 ; 5 133,75. N+3 : 18 695,63 − 15 000 = 3 695,63. Annexe : au 01/01/N+3 42 608,75 € ; dotation N+3 3 695,63 ; reprise 0 ; solde au 31/12/N+3 46 304,38 €. Le corrigé imprimé (économique 5 000, dotation 3 965,63, solde 46 574,38) était faux.",
+   "source": "p. 6"
+  }
+ ],
+ "cartes": [
+  {
+   "id": "cp-05-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Origine des provisions réglementées ?",
+   "verso": "Purement fiscale : un avantage fiscal, en général temporaire.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-05-c02",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Où figurent les provisions réglementées au bilan ?",
+   "verso": "Dans les capitaux propres (compte 14).",
+   "source": "p. 1",
+   "tombe": [
+    "cp-nc24-d3-q3",
+    "cp-sz-d2-q3"
+   ]
+  },
+  {
+   "id": "cp-05-c03",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Que présente l'annexe pour les provisions réglementées ?",
+   "verso": "Provision au 1/1, dotation, reprise, provision au 31/12.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-05-c04",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Provisions réglementées et participation des salariés ?",
+   "verso": "Prises en compte, sauf les amortissements dérogatoires.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-05-c05",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Seuil de hausse des prix pour la PHP ?",
+   "verso": "Plus de 10 %.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-05-c06",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Période de comparaison de la PHP ?",
+   "verso": "2 ans maximum, prix de référence le plus bas (N−1 ou N−2).",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-05-c07",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Formule de la PHP ?",
+   "verso": "Quantité N × [prix N − prix de référence × 1,1].",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-05-c08",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Base N−2 : que faire de la PHP de N−1 ?",
+   "verso": "La déduire, pour ne garder que la provision de N.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-05-c09",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Quand reprendre la PHP ?",
+   "verso": "À la clôture de la 6e année suivant sa constitution (2024 → 2030).",
+   "source": "p. 1-2",
+   "tombe": [
+    "cp-2026-d3-q2"
+   ]
+  },
+  {
+   "id": "cp-05-c10",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Comptes de la PHP ?",
+   "verso": "6873 / 143 à la dotation ; 143 / 7873 à la reprise.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2026-d3-q2"
+   ]
+  },
+  {
+   "id": "cp-05-c11",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Amortissement dérogatoire ?",
+   "verso": "Supplément de l'amortissement fiscal sur l'amortissement économique.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-nc24-d3-q3",
+    "cp-sz-d2-q3"
+   ]
+  },
+  {
+   "id": "cp-05-c12",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Comptes de l'amortissement dérogatoire ?",
+   "verso": "68725 / 145 à la dotation ; 145 / 78725 à la reprise.",
+   "source": "p. 4",
+   "tombe": [
+    "cp-nc24-d3-q4"
+   ]
+  },
+  {
+   "id": "cp-05-c13",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Point de départ du prorata, linéaire et dégressif ?",
+   "verso": "Linéaire : mise en service ; dégressif : 1er du mois d'acquisition.",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-05-c14",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Taux dégressif sur 5 ans ?",
+   "verso": "20 % × 1,75 = 35 %.",
+   "source": "p. 3-4"
+  },
+  {
+   "id": "cp-05-c15",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Quand passer du dégressif au linéaire ?",
+   "verso": "Quand le taux linéaire sur la durée restante dépasse le taux dégressif.",
+   "source": "p. 4"
+  },
+  {
+   "id": "cp-05-c16",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Effet d'une dotation dérogatoire sur le bilan ?",
+   "verso": "Actif net diminué de l'économique seulement ; capitaux propres augmentés du dérogatoire.",
+   "source": "p. 4",
+   "tombe": [
+    "cp-nc24-d3-q3",
+    "cp-sz-d2-q3"
+   ]
+  },
+  {
+   "id": "cp-05-c17",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Vrai ou faux : la reprise de PHP n'est pas imposable.",
+   "verso": "Faux : elle est imposable, l'avantage est temporaire.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-05-c18",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Pourquoi l'inflation pénalise l'entreprise ?",
+   "verso": "Stock plus cher à renouveler, BFRE en hausse, trésorerie en baisse.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-05-c19",
+   "niveau": "bonus",
+   "type": "formule",
+   "recto": "Total des dotations et reprises dérogatoires ?",
+   "verso": "Égaux sur la durée du bien (BLAM : 20 750 €).",
+   "source": "p. 4"
+  },
+  {
+   "id": "cp-05-c20",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Effet d'une PHP sur les capitaux propres ?",
+   "verso": "Ils augmentent de l'IS économisé (la provision entre en capitaux propres, le résultat baisse après IS).",
+   "source": "p. 5"
+  },
+  {
+   "id": "cp-05-c21",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "PHP calculée négative pour un article ?",
+   "verso": "Pas de provision : 0.",
+   "source": "p. 2"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Amortissements dérogatoires classés en provisions réglementées (capitaux propres, compte 145)",
+   "question": "Classement différencié de l'amortissement économique et de l'amortissement dérogatoire.",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.3 (Nouvelle-Calédonie 2024)",
+   "ref": "cp-nc24-d3-q3",
+   "fois": 2
+  },
+  {
+   "regle": "Amortissements dérogatoires = provisions réglementées dans les capitaux propres",
+   "question": "Classement au bilan des amortissements dérogatoires.",
+   "annee": 2019,
+   "dossier": 2,
+   "numero": "3 (sujet zéro)",
+   "ref": "cp-sz-d2-q3",
+   "fois": 2
+  },
+  {
+   "regle": "Dotation à l'amortissement économique et dérogatoire",
+   "question": "Écritures de l'exercice de la machine, dont inventaire.",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.4 (Nouvelle-Calédonie 2024)",
+   "ref": "cp-nc24-d3-q4",
+   "fois": 1
+  },
+  {
+   "regle": "PHP : dotation 6873/143, reprise obligatoire à la 6e année (143/7873)",
+   "question": "Écritures de stocks au 31/12/2025 avec dotation de 2 500 000 € à la provision pour hausse des prix.",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.2",
+   "ref": "cp-2026-d3-q2",
+   "fois": 1
+  }
+ ],
+ "points_cles": [
+  {
+   "texte": "Provisions réglementées : origine fiscale, capitaux propres, tableau en annexe, participation sauf dérogatoires."
+  },
+  {
+   "texte": "PHP si hausse > 10 % ; sur 2 ans au plus avec le prix le plus bas ; Q × [prix N − réf × 1,1] ; base N−2 : déduire la PHP N−1."
+  },
+  {
+   "texte": "PHP : 6873/143 ; reprise obligatoire à la 6e année : 143/7873, imposable."
+  },
+  {
+   "texte": "Dérogatoire = fiscal (dégressif dès le 1er du mois d'acquisition) − économique (linéaire dès la mise en service)."
+  },
+  {
+   "texte": "Dotation 68725/145, reprise 145/78725 ; dotations = reprises sur la durée."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "PHP : règles et calculs",
+   "parties": "Parties I-II (p. 1-2) + TOP EXO 1 et 3"
+  },
+  {
+   "titre": "Amortissements dérogatoires et plans comparés",
+   "parties": "Partie III + BLAM (p. 3-4)"
+  },
+  {
+   "titre": "Tableau de l'annexe et analyse",
+   "parties": "BERLIN (p. 6) + capitaux propres (p. 5)"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "cp-05-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Les avantages fiscaux de la SA Mistral",
+   "duree": 180,
+   "documents": "Liste des comptes du plan comptable général, à l'exclusion de toute autre information. Calculatrice autorisée (session 2027).",
+   "consignes": "Le sujet comporte des dossiers indépendants. Toute information calculée doit être justifiée. Les écritures comptables doivent comporter les numéros et les noms des comptes et un libellé. Si le sujet vous conduit à formuler une hypothèse, mentionnez-la explicitement.",
+   "chapitres": [
+    "cp-05"
+   ],
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Provision pour hausse des prix",
+     "points": 7,
+     "contexte": "La SA Mistral (exercice civil, IS au taux de 25 %) détient au 31/12/N les stocks suivants. Coût unitaire fin N−2 / fin N−1 / fin N, quantité N, PHP dotée en N−1 : article X 40 / 42 / 47 €, 10 000 unités, 6 000 € ; article Y 60 / 58 / 66 €, 5 000 unités, 0 € ; article Z 80 / 85 / 87 €, 3 000 unités, 4 000 € ; article W 25 / 24 / 30 €, 20 000 unités, 1 000 €.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 1,
+       "texte": "Rappeler l'objet de la provision pour hausse des prix et ses conditions de constitution."
+      },
+      {
+       "num": "1.2",
+       "points": 3,
+       "texte": "Calculer la PHP de l'exercice N, article par article."
+      },
+      {
+       "num": "1.3",
+       "points": 1,
+       "texte": "Comptabiliser la dotation et indiquer la date et l'écriture de sa reprise."
+      },
+      {
+       "num": "1.4",
+       "points": 2,
+       "texte": "Mesurer l'avantage fiscal procuré par la PHP de N et son incidence sur les capitaux propres ; conclure sur la nature de l'avantage."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Amortissement dérogatoire",
+     "points": 9,
+     "contexte": "Le 10 septembre N, la SA Mistral acquiert une machine de 90 000 € HT, mise en service le 1er octobre N. Fiscalement, elle est amortie en dégressif sur 5 ans (coefficient 1,75) ; économiquement, en linéaire sur 6 ans, sans valeur résiduelle.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 1.5,
+       "texte": "Présenter le plan d'amortissement économique."
+      },
+      {
+       "num": "2.2",
+       "points": 2.5,
+       "texte": "Présenter le plan d'amortissement fiscal."
+      },
+      {
+       "num": "2.3",
+       "points": 2,
+       "texte": "Présenter le tableau des amortissements dérogatoires (dotations et reprises)."
+      },
+      {
+       "num": "2.4",
+       "points": 1.5,
+       "texte": "Comptabiliser les écritures d'inventaire de N et de N+5."
+      },
+      {
+       "num": "2.5",
+       "points": 1.5,
+       "texte": "Présenter le tableau de l'annexe relatif aux amortissements dérogatoires pour l'exercice N+2."
+      }
+     ]
+    },
+    {
+     "num": 3,
+     "titre": "Analyse",
+     "points": 4,
+     "contexte": "Le directeur financier de la SA Mistral s'interroge sur la présentation des provisions réglementées et sur leur intérêt.",
+     "questions": [
+      {
+       "num": "3.1",
+       "points": 2,
+       "texte": "Expliquer en quoi les provisions réglementées diffèrent des provisions classiques et justifier leur classement au bilan."
+      },
+      {
+       "num": "3.2",
+       "points": 2,
+       "texte": "Analyser l'effet de l'amortissement dérogatoire de N sur le résultat, l'IS, l'actif et les capitaux propres."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "La PHP compense l'effet de l'inflation sur le renouvellement des stocks : elle réduit le bénéfice et l'IS. Conditions : hausse des prix supérieure à 10 % ; calcul sur 2 ans au plus avec le prix de référence le plus bas (N−1 ou N−2) ; si la base est N−2, on déduit la PHP de N−1. Reprise obligatoire à la clôture de la 6e année suivant la dotation, imposable."
+     ],
+     "bareme": "1"
+    },
+    "1.2": {
+     "calculs": [
+      {
+       "titre": "PHP de N",
+       "colonnes": [
+        "Article",
+        "Prix de référence",
+        "Hausse",
+        "Calcul",
+        "PHP N"
+       ],
+       "lignes": [
+        [
+         "X",
+         "40 (N−2)",
+         "17,5 %",
+         "10 000 × (47 − 44) − 6 000",
+         "24 000"
+        ],
+        [
+         "Y",
+         "58 (N−1)",
+         "13,8 %",
+         "5 000 × (66 − 63,80)",
+         "11 000"
+        ],
+        [
+         "Z",
+         "80 (N−2)",
+         "8,75 %",
+         "hausse ≤ 10 % (87 < 88)",
+         "0"
+        ],
+        [
+         "W",
+         "24 (N−1)",
+         "25 %",
+         "20 000 × (30 − 26,40)",
+         "72 000"
+        ],
+        [
+         "Total",
+         "",
+         "",
+         "",
+         "107 000"
+        ]
+       ]
+      }
+     ],
+     "texte": [
+      "X : base N−2, on déduit la PHP de N−1 (6 000 €). W : base N−1, pas de déduction de la PHP de N−1. Z : pas de provision, la hausse ne dépasse pas 10 %."
+     ],
+     "bareme": "0,75 par article."
+    },
+    "1.3": {
+     "texte": [
+      "31/12/N : 6873 Dotations aux provisions réglementées (stocks) au débit, 143 Provision pour hausse des prix au crédit, 107 000 €.",
+      "Reprise obligatoire au 31/12/N+6 : 143 au débit, 7873 Reprises sur provisions réglementées au crédit, 107 000 € ; produit imposable."
+     ],
+     "bareme": "0,5 + 0,5"
+    },
+    "1.4": {
+     "texte": [
+      "IS économisé en N : 107 000 × 25 % = 26 750 €. Le résultat net baisse de 107 000 − 26 750 = 80 250 €, mais la provision (107 000 €) est classée en capitaux propres : les capitaux propres augmentent de 26 750 €.",
+      "L'IS est seulement différé : il sera payé en N+6 lors de la reprise. L'avantage est temporaire, c'est un gain de trésorerie."
+     ],
+     "bareme": "1 + 1"
+    },
+    "2.1": {
+     "calculs": [
+      {
+       "titre": "Plan économique (linéaire 1/6, dès le 1/10/N)",
+       "colonnes": [
+        "Année",
+        "Dotation",
+        "Cumul",
+        "VNC"
+       ],
+       "lignes": [
+        [
+         "N",
+         "90 000 × 1/6 × 3/12 = 3 750",
+         "3 750",
+         "86 250"
+        ],
+        [
+         "N+1 à N+5",
+         "15 000",
+         "18 750 … 78 750",
+         "71 250 … 11 250"
+        ],
+        [
+         "N+6",
+         "15 000 × 9/12 = 11 250",
+         "90 000",
+         "0"
+        ]
+       ]
+      }
+     ],
+     "texte": [
+      "Le prorata linéaire part de la mise en service (1/10/N)."
+     ],
+     "bareme": "1,5"
+    },
+    "2.2": {
+     "calculs": [
+      {
+       "titre": "Plan fiscal (dégressif 35 %, dès le 1/09/N)",
+       "colonnes": [
+        "Année",
+        "Base",
+        "Taux",
+        "Dotation",
+        "VNF"
+       ],
+       "lignes": [
+        [
+         "N",
+         "90 000",
+         "35 % × 4/12",
+         "10 500",
+         "79 500"
+        ],
+        [
+         "N+1",
+         "79 500",
+         "35 %",
+         "27 825",
+         "51 675"
+        ],
+        [
+         "N+2",
+         "51 675",
+         "35 % (linéaire 33,33 %)",
+         "18 086,25",
+         "33 588,75"
+        ],
+        [
+         "N+3",
+         "33 588,75",
+         "50 % (linéaire)",
+         "16 794,38",
+         "16 794,37"
+        ],
+        [
+         "N+4",
+         "16 794,37",
+         "100 %",
+         "16 794,37",
+         "0"
+        ]
+       ]
+      }
+     ],
+     "texte": [
+      "Le prorata dégressif part du 1er jour du mois d'acquisition (septembre : 4 mois). Taux 20 % × 1,75 = 35 % ; on passe au linéaire en N+3, quand 1/2 = 50 % dépasse 35 %."
+     ],
+     "bareme": "2,5"
+    },
+    "2.3": {
+     "calculs": [
+      {
+       "titre": "Amortissements dérogatoires",
+       "colonnes": [
+        "Année",
+        "Fiscal",
+        "Économique",
+        "Dotation",
+        "Reprise"
+       ],
+       "lignes": [
+        [
+         "N",
+         "10 500",
+         "3 750",
+         "6 750",
+         ""
+        ],
+        [
+         "N+1",
+         "27 825",
+         "15 000",
+         "12 825",
+         ""
+        ],
+        [
+         "N+2",
+         "18 086,25",
+         "15 000",
+         "3 086,25",
+         ""
+        ],
+        [
+         "N+3",
+         "16 794,38",
+         "15 000",
+         "1 794,38",
+         ""
+        ],
+        [
+         "N+4",
+         "16 794,37",
+         "15 000",
+         "1 794,37",
+         ""
+        ],
+        [
+         "N+5",
+         "0",
+         "15 000",
+         "",
+         "15 000"
+        ],
+        [
+         "N+6",
+         "0",
+         "11 250",
+         "",
+         "11 250"
+        ],
+        [
+         "Total",
+         "90 000",
+         "90 000",
+         "26 250",
+         "26 250"
+        ]
+       ]
+      }
+     ],
+     "texte": [
+      "Les dotations égalent les reprises : l'avantage n'est qu'un décalage dans le temps."
+     ],
+     "bareme": "2"
+    },
+    "2.4": {
+     "texte": [
+      "31/12/N : 681 Dotations aux amortissements 3 750 et 68725 Dotations aux amortissements dérogatoires 6 750 au débit ; 2815 Amortissements des installations et matériel 3 750 et 145 Amortissements dérogatoires 6 750 au crédit.",
+      "31/12/N+5 : 681 au débit, 2815 au crédit, 15 000 € ; 145 au débit, 78725 Reprises sur amortissements dérogatoires au crédit, 15 000 € (l'économique dépasse le fiscal, nul)."
+     ],
+     "bareme": "0,75 + 0,75"
+    },
+    "2.5": {
+     "calculs": [
+      {
+       "titre": "Annexe N+2",
+       "colonnes": [
+        "Poste",
+        "Au 01/01/N+2",
+        "Dotations",
+        "Reprises",
+        "Au 31/12/N+2"
+       ],
+       "lignes": [
+        [
+         "Amortissements dérogatoires",
+         "19 575 (6 750 + 12 825)",
+         "3 086,25",
+         "0",
+         "22 661,25"
+        ]
+       ]
+      }
+     ],
+     "texte": [],
+     "bareme": "1,5"
+    },
+    "3.1": {
+     "texte": [
+      "Une provision classique constate une dépréciation ou un risque probable ; les provisions réglementées n'en ont pas l'objet : elles ont une origine purement fiscale (avantage, en général temporaire, voulu par le législateur).",
+      "Elles sont donc classées dans les capitaux propres (compte 14 : 143 PHP, 145 amortissements dérogatoires), et non en provisions pour risques ou en dépréciations ; l'annexe en donne l'évolution (début, dotations, reprises, fin)."
+     ],
+     "bareme": "1 + 1"
+    },
+    "3.2": {
+     "texte": [
+      "Résultat : charges + 10 500 € (3 750 économique + 6 750 dérogatoire) ; l'IS baisse de 6 750 × 25 % = 1 687,50 € par rapport au seul amortissement économique.",
+      "Actif : la machine n'est diminuée que de l'amortissement économique (VNC 86 250 €), qui reflète l'usure réelle. Capitaux propres : + 6 750 € de provision réglementée. L'avantage est temporaire : les reprises de N+5 et N+6 seront imposées."
+     ],
+     "bareme": "1 + 1"
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "TOP EXO 3, question 3 : extrait des capitaux propres « si PHP de 100 000 € » complété avec un résultat de 300 000 €, une provision de 107 600 € et un total de 407 600 €.",
+   "raison": "Corrigé dans Verdict. Avec une PHP de 100 000 € : IS 75 000, résultat 225 000, provision 100 000, capitaux propres 775 000 € (+ 25 000). Avec 107 600 € : résultat 219 300, capitaux propres 776 900 € (+ 26 900)."
+  },
+  {
+   "texte": "TOP EXO 4 BERLIN (corrigé imprimé) : amortissement économique N+3 = 5 000 € et dotation dérogatoire N+3 = 3 965,63 € ; provision au 31/12/N+3 46 574,38 €.",
+   "raison": "Linéaire 8 ans : 15 000 € en N+3 ; dérogatoire 18 695,63 − 15 000 = 3 695,63 € ; provision 42 608,75 + 3 695,63 = 46 304,38 €. Corrigé dans Verdict."
+  },
+  {
+   "texte": "TOP EXO 2 BLAM : colonne « taux linéaire » du plan fiscal (20 %, 25 %, 33,33 %…) alors que le calcul applique 35 % jusqu'en N+2.",
+   "raison": "C'est le taux linéaire sur la durée restante, comparé au taux dégressif pour savoir quand passer au linéaire."
+  },
+  {
+   "texte": "Comptes : PHP au 143 (exemple) et au 1431 (TOP EXO 1) ; matériel au 28154 (BLAM).",
+   "raison": "Variantes de subdivision, sans incidence."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/cp-05-fiche.pdf",
+  "tombe": "docs/cp-05-tombe.pdf",
+  "sujet": "docs/cp-05-sujet.pdf",
+  "corrige": "docs/cp-05-corrige.pdf"
+ }
+}

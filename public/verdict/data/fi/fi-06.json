@@ -1,0 +1,1165 @@
+{
+ "id": "fi-06",
+ "matiere": "fi",
+ "num": "6",
+ "titre": "L'analyse par les ratios",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 6 L'analyse par les ratios-cours.pdf",
+  "pages": 13,
+  "auteur": "M. Perrin"
+ },
+ "inventaire": {
+  "definitions": [
+   "Diagnostic financier et ses utilisateurs (p. 2)",
+   "Normes internes / externes (p. 2)",
+   "Endettement financier, brut, net (p. 5)",
+   "Délais clients / fournisseurs (p. 5)",
+   "Ratios en niveau / en taux de croissance (p. 12)"
+  ],
+  "regles": [
+   "Usage : charges financières ≤ 4 % du CA (p. 2)",
+   "Centrale des bilans BDF : 29 ratios, probabilité de défaillance (p. 2)",
+   "Équilibre financier > 1 (p. 4)",
+   "Taux d'endettement < 1 (p. 5)",
+   "Capacité de remboursement < 4 (p. 5)",
+   "Indépendance financière autour de 0,5 (p. 5)",
+   "Limites des ratios (p. 13)"
+  ],
+  "articles": [],
+  "chiffres": [
+   "4 % ; 29 ratios ; 1 ; 4 ; 0,5 ; TVA 20 % (p. 2-12)",
+   "Bakouche (p. 7-10)",
+   "Sponcer (p. 11-13)"
+  ],
+  "formules": [
+   "Ratios d'activité (p. 3)",
+   "Ratios de profitabilité (p. 3-4)",
+   "Ratios de structure (p. 4)",
+   "Ratios d'endettement (p. 5)",
+   "Ratios de rotation (p. 5-6)",
+   "Ratios de rentabilité (p. 6)"
+  ],
+  "exemples": [
+   "Bakouche : SIG, CAF, ratios, répartition de la VA, bilan",
+   "Sponcer : comparaison sectorielle"
+  ],
+  "pieges": [
+   "Délais clients et fournisseurs en TTC (p. 5)",
+   "Durée de stockage des produits finis sur CA TTC dans le cours (p. 6)",
+   "Limites des ratios (p. 13)"
+  ]
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "I. La méthode des ratios",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "Diagnostic financier",
+      "texte": "Jugement sur les forces et faiblesses financières de l'entreprise pour évaluer sa santé financière ; l'analyse financière utilise traditionnellement la méthode des ratios.",
+      "source": "p. 2"
+     },
+     {
+      "id": "b2",
+      "type": "tableau",
+      "titre": "Les utilisateurs",
+      "colonnes": [
+       "Utilisateur",
+       "Objectif"
+      ],
+      "lignes": [
+       [
+        "Dirigeants",
+        "Préparer les décisions, se situer face aux concurrents et aux normes bancaires, évaluer les risques, répondre aux exigences légales"
+       ],
+       [
+        "Investisseurs et actionnaires",
+        "Rentabilité financière : bénéfices attendus, qualité de la gestion"
+       ],
+       [
+        "Prêteurs (banques)",
+        "Risque d'insolvabilité : structure financière, remboursement et intérêts"
+       ],
+       [
+        "Autres",
+        "Salariés (partage de la VA, pérennité), auditeurs et agences de notation (capacité à rembourser), pouvoirs publics (subventions), fournisseurs (rentabilité, solvabilité avant contrat)"
+       ]
+      ],
+      "source": "p. 2"
+     },
+     {
+      "id": "b3",
+      "type": "liste",
+      "titre": "Comparer les ratios à des normes",
+      "items": [
+       "Internes : ratios des périodes passées (évolution dans le temps).",
+       "Externes : un usage (consensus des analystes, par exemple charges financières ≤ 4 % du CA) ou un échantillon d'entreprises d'activité et de taille analogues.",
+       "La Centrale des bilans de la Banque de France propose 29 ratios et étudie les probabilités de défaillance."
+      ],
+      "source": "p. 2"
+     }
+    ],
+    "source": "p. 2"
+   },
+   {
+    "titre": "II. Les ratios",
+    "blocs": [
+     {
+      "id": "b4",
+      "type": "formule",
+      "titre": "Taux de marge commerciale",
+      "formule": "Marge commerciale / ventes de marchandises HT × 100",
+      "termes": "Mesure la contribution des produits à la performance, sert de base à la fixation des prix, se compare à la concurrence.",
+      "exemple": "Bakouche : 32 712 / 136 889 = 23,9 % (24,5 % en N-1).",
+      "source": "p. 3"
+     },
+     {
+      "id": "b5",
+      "type": "formule",
+      "titre": "Taux de croissance du CA",
+      "formule": "(CA N − CA N-1) / CA N-1 × 100",
+      "termes": "Une forte hausse interroge sur les marges et la rentabilité, et sur la trésorerie (effet ciseaux, ETE).",
+      "exemple": "Bakouche : +2,9 %.",
+      "source": "p. 3"
+     },
+     {
+      "id": "b6",
+      "type": "formule",
+      "titre": "Taux de croissance de la VA",
+      "formule": "(VA N − VA N-1) / VA N-1 × 100",
+      "termes": "Croissance de l'activité liée aux moyens matériels et humains : origine de la richesse créée, partage, performance.",
+      "source": "p. 3"
+     },
+     {
+      "id": "b7",
+      "type": "formule",
+      "titre": "Taux de valeur ajoutée",
+      "formule": "VA / CA HT × 100",
+      "termes": "Contribution de l'entreprise à la valeur de la production.",
+      "exemple": "Sponcer : 39,9 % (40,6 % en N-1), secteur 44 %.",
+      "source": "p. 3 et 12",
+      "tombe": [
+       "fi-2020-d1-q1-2"
+      ]
+     },
+     {
+      "id": "b8",
+      "type": "formule",
+      "titre": "Taux de marge brute d'exploitation (profitabilité brute)",
+      "formule": "EBE / CA HT × 100",
+      "termes": "Capacité bénéficiaire de l'exploitation : capacité à engendrer des ressources de trésorerie. Souvent demandé au DCG.",
+      "exemple": "Bakouche : 5 854 / 136 889 = 4,28 % (4,34 %).",
+      "source": "p. 3",
+      "tombe": [
+       "fi-2020-d1-q1-1",
+       "fi-2020-d1-q1-2",
+       "fi-2021-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b9",
+      "type": "formule",
+      "titre": "Taux de marge bénéficiaire (nette)",
+      "formule": "Résultat net / CA HT × 100",
+      "termes": "Performance globale : exploitation, mais aussi résultats financier et exceptionnel.",
+      "source": "p. 4",
+      "tombe": [
+       "fi-2020-d1-q1-1",
+       "fi-2020-d1-q1-2",
+       "fi-2021-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b10",
+      "type": "tableau",
+      "titre": "Ratios de structure",
+      "colonnes": [
+       "Ratio",
+       "Formule",
+       "Norme ou lecture"
+      ],
+      "lignes": [
+       [
+        "Équilibre financier (fonctionnel)",
+        "Ressources stables / emplois stables",
+        "Supérieur à 1"
+       ],
+       [
+        "Taux de couverture des capitaux investis (fonctionnel)",
+        "Ressources stables / (emplois stables + BFRE)",
+        ""
+       ],
+       [
+        "Liquidité générale (financier)",
+        "Actif à court terme / passif à court terme",
+        ""
+       ],
+       [
+        "Liquidité immédiate (financier)",
+        "(Actif à court terme − stocks) / passif à court terme",
+        ""
+       ],
+       [
+        "Intensité capitalistique",
+        "Actif immobilisé corporel et incorporel / CA",
+        ""
+       ],
+       [
+        "Taux de vétusté",
+        "Amortissements / valeur d'origine des immobilisations",
+        ""
+       ],
+       [
+        "Rendement des capitaux investis",
+        "Capitaux investis / CA",
+        ""
+       ]
+      ],
+      "source": "p. 4",
+      "tombe": [
+       "fi-2020-d1-q1-7"
+      ]
+     },
+     {
+      "id": "b11",
+      "type": "tableau",
+      "titre": "Ratios d'endettement",
+      "colonnes": [
+       "Ratio",
+       "Formule",
+       "Norme"
+      ],
+      "lignes": [
+       [
+        "Taux d'endettement",
+        "Endettement financier / capitaux propres",
+        "Inférieur à 1"
+       ],
+       [
+        "Capacité (délai) de remboursement",
+        "Dettes financières / CAF",
+        "Inférieur à 4 (années)"
+       ],
+       [
+        "Indépendance financière",
+        "Capitaux propres / total bilan",
+        "Autour de 0,5 pour garantir la solvabilité"
+       ]
+      ],
+      "source": "p. 5",
+      "tombe": [
+       "fi-2022-d1-q1-2",
+       "fi-2024-nc-d1-q1-4",
+       "fi-2026-d1-q1-5"
+      ]
+     },
+     {
+      "id": "b12",
+      "type": "retenir",
+      "titre": "Ce que mesurent ces ratios",
+      "texte": "L'équilibre entre dettes financières et capitaux propres (ou total bilan) ; le délai pour rembourser la dette grâce à la CAF ; la faculté de rembourser.",
+      "source": "p. 5"
+     },
+     {
+      "id": "b13",
+      "type": "definition",
+      "titre": "Endettement financier",
+      "texte": "Par simplification : dettes financières (on peut ne prendre que les emprunts). Brut : dettes financières + CBC + soldes créditeurs de banque. Net : brut − VMP − disponibilités.",
+      "source": "p. 5"
+     },
+     {
+      "id": "b14",
+      "type": "tableau",
+      "titre": "Ratios de rotation",
+      "colonnes": [
+       "Ratio",
+       "Formule",
+       "Lecture"
+      ],
+      "lignes": [
+       [
+        "Délai fournisseurs",
+        "(Dettes fournisseurs − avances versées) × 360 / achats TTC (marchandises, matières, charges externes)",
+        "Délai de paiement accordé par les fournisseurs"
+       ],
+       [
+        "Délai clients",
+        "(Créances clients − avances reçues) × 360 / CA TTC",
+        "Délai entre la facture et le règlement du client"
+       ],
+       [
+        "Durée de stockage des matières",
+        "Stock de matières / achats de matières × 360",
+        ""
+       ],
+       [
+        "Durée de stockage des produits finis",
+        "Stock de produits finis / CA TTC × 360 (formule du cours)",
+        ""
+       ],
+       [
+        "BFRE en jours",
+        "BFRE / CA HT (× 360)",
+        ""
+       ]
+      ],
+      "source": "p. 5-6"
+     },
+     {
+      "id": "b15",
+      "type": "piege",
+      "texte": "Délais clients et fournisseurs se calculent sur des montants TTC (TVA à 20 % dans les applications) ; la durée de stockage des matières sur les achats HT.",
+      "source": "p. 5 et 10"
+     },
+     {
+      "id": "b16",
+      "type": "tableau",
+      "titre": "Ratios de rentabilité (retour sur les capitaux investis)",
+      "colonnes": [
+       "Ratio",
+       "Formule"
+      ],
+      "lignes": [
+       [
+        "Taux de rentabilité brute",
+        "EBE / capitaux investis × 100"
+       ],
+       [
+        "Rentabilité économique",
+        "Résultat d'exploitation / capitaux investis"
+       ],
+       [
+        "Rentabilité financière",
+        "Résultat net / capitaux propres"
+       ]
+      ],
+      "source": "p. 6"
+     }
+    ],
+    "source": "p. 3-6"
+   },
+   {
+    "titre": "III. Applications",
+    "blocs": [
+     {
+      "id": "b17",
+      "type": "exemple",
+      "titre": "Bakouche : compte de résultat (N / N-1)",
+      "texte": "Marge commerciale 32 712 / 32 651 ; VA 24 326 / 23 840 ; EBE 5 854 / 5 773 ; RE 4 573 / 4 386 ; RF −4 126 / −3 063 ; RCAI 447 / 1 323 ; RN 297 / 943. CAF = 297 − 1 016 + 873 + 1 424 = 1 578 (N-1 : 2 330). CA +2,9 % ; marge commerciale +0,2 % ; EBE +1,4 %. Répartition de la VA N (N-1) : personnel 70,65 % (70,94 %) ; banque 17,14 % (13,12 %) ; État 5,7 % (6,82 %) ; entreprise 6,41 % (9,12 %).",
+      "source": "p. 7-9"
+     },
+     {
+      "id": "b18",
+      "type": "exemple",
+      "titre": "Bakouche : commentaire",
+      "texte": "CA +2,9 %, profitabilité stable à 4,3 % malgré un léger effritement du taux de marge ; VA stable en volume, en baisse en taux ; la part de la banque augmente fortement au détriment de l'entreprise (−3 points, 6,4 % de la VA) ; part de l'État −0,8 point.",
+      "source": "p. 9"
+     },
+     {
+      "id": "b19",
+      "type": "exemple",
+      "titre": "Bakouche : bilan (N / N-1)",
+      "texte": "Intensité capitalistique 6 748 / 136 889 = 0,05 (0,046). Taux d'endettement 7 011 / 10 202 = 68,7 % (42,84 %). Stockage 25 005 / 108 918 × 360 = 82,6 j (74,2 j). Clients 25 732 / (136 889 × 1,2) × 360 = 56,4 j (45,9 j). Fournisseurs 40 400 / (108 918 × 1,2) × 360 = 111,3 j (100,4 j). Remboursement 7 011 / 1 578 = 4,4 ans (1,7). Commentaire : faibles barrières à l'entrée (faible intensité capitalistique), forte concurrence ; endettement +26 points ; dette remboursable en 4,5 ans de CAF contre moins de 2 ; BFRE dégradé (stockage +8,4 j, clients +10,5 j) malgré un crédit fournisseurs déjà anormalement long (+10,9 j) ; part de la VA des banques en hausse.",
+      "source": "p. 10"
+     },
+     {
+      "id": "b20",
+      "type": "tableau",
+      "titre": "Sponcer : ratios N, N-1 et secteur",
+      "colonnes": [
+       "Ratio",
+       "N",
+       "N-1",
+       "Secteur N / N-1"
+      ],
+      "lignes": [
+       [
+        "Variation du CA",
+        "−1,7 %",
+        "+0,9 %",
+        "0,4 % / 1,2 %"
+       ],
+       [
+        "Stockage des matières",
+        "40 j",
+        "46,5 j",
+        "70 j / 68 j"
+       ],
+       [
+        "Crédit clients",
+        "61,4 j",
+        "53,8 j",
+        "61 j / 69 j"
+       ],
+       [
+        "Crédit fournisseurs",
+        "68,9 j",
+        "51,23 j",
+        "72 j / 67 j"
+       ],
+       [
+        "Intensité capitalistique",
+        "0,91",
+        "0,88",
+        "1,1 / 1,0"
+       ],
+       [
+        "Taux de VA",
+        "39,9 %",
+        "40,6 %",
+        "44 % / 46 %"
+       ],
+       [
+        "Profitabilité",
+        "−1,3 %",
+        "3,7 %",
+        "0,5 % / 2 %"
+       ],
+       [
+        "Rentabilité (sur AI + BFR)",
+        "−1,25 %",
+        "3,7 %",
+        "1,9 % / 1,8 %"
+       ],
+       [
+        "Endettement à terme",
+        "1,6 %",
+        "1,3 %",
+        "3,3 / 3,2"
+       ],
+       [
+        "Délai de remboursement",
+        "1,1 an",
+        "0,67 (8 mois)",
+        "1,3 / 1,3"
+       ]
+      ],
+      "source": "p. 12-13"
+     },
+     {
+      "id": "b21",
+      "type": "liste",
+      "titre": "Sponcer : classer et commenter",
+      "items": [
+       "Ratios d'activité générale : 1, 6, 7, 8 ; ratios de structure : 2, 3, 4, 5, 9, 10. En taux de croissance : 1 ; en niveau : 2 à 10.",
+       "Secteur en faible croissance ; Sponcer fait moins bien : CA en baisse, résultat déficitaire en N, VA en baisse constante (≈ 40 %, sous le secteur).",
+       "Profitabilité inférieure au secteur et négative ; CAF en forte baisse : alarmant pour l'avenir.",
+       "Stockage des matières bien inférieur au secteur et en amélioration ; clients 60 j (dégradation de 6 j) ; crédit fournisseurs amélioré.",
+       "Forte intensité capitalistique du secteur (≈ 1 € d'actif pour 1 € de CA), un peu moindre chez Sponcer ; endettement très faible, peu de problème de remboursement."
+      ],
+      "source": "p. 12-13"
+     },
+     {
+      "id": "b22",
+      "type": "liste",
+      "titre": "Limites des ratios",
+      "items": [
+       "Risques d'interprétation ;",
+       "ils reposent sur le passé ;",
+       "pas de normes, ratios sectoriels pas toujours disponibles ;",
+       "interprétation souvent subjective : les ratios illustrent des constats, ils ne suffisent pas."
+      ],
+      "source": "p. 13"
+     }
+    ],
+    "source": "p. 7-13"
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Charges financières (usage)",
+    "valeur": "≤ 4 % du CA",
+    "source": "p. 2"
+   },
+   {
+    "libelle": "Ratios de la Centrale des bilans",
+    "valeur": "29",
+    "source": "p. 2"
+   },
+   {
+    "libelle": "Équilibre financier",
+    "valeur": "> 1",
+    "source": "p. 4"
+   },
+   {
+    "libelle": "Taux d'endettement",
+    "valeur": "< 1",
+    "source": "p. 5"
+   },
+   {
+    "libelle": "Capacité de remboursement",
+    "valeur": "< 4",
+    "source": "p. 5"
+   },
+   {
+    "libelle": "Indépendance financière",
+    "valeur": "≈ 0,5",
+    "source": "p. 5"
+   },
+   {
+    "libelle": "TVA des applications",
+    "valeur": "20 %",
+    "source": "p. 10-12"
+   }
+  ]
+ },
+ "formules": [
+  {
+   "nom": "Taux de marge commerciale",
+   "formule": "Marge commerciale / ventes de marchandises HT × 100",
+   "termes": "Mesure la contribution des produits à la performance, sert de base à la fixation des prix, se compare à la concurrence."
+  },
+  {
+   "nom": "Taux de croissance du CA",
+   "formule": "(CA N − CA N-1) / CA N-1 × 100",
+   "termes": "Une forte hausse interroge sur les marges et la rentabilité, et sur la trésorerie (effet ciseaux, ETE)."
+  },
+  {
+   "nom": "Taux de croissance de la VA",
+   "formule": "(VA N − VA N-1) / VA N-1 × 100",
+   "termes": "Croissance de l'activité liée aux moyens matériels et humains : origine de la richesse créée, partage, performance."
+  },
+  {
+   "nom": "Taux de valeur ajoutée",
+   "formule": "VA / CA HT × 100",
+   "termes": "Contribution de l'entreprise à la valeur de la production."
+  },
+  {
+   "nom": "Taux de marge brute d'exploitation (profitabilité brute)",
+   "formule": "EBE / CA HT × 100",
+   "termes": "Capacité bénéficiaire de l'exploitation : capacité à engendrer des ressources de trésorerie. Souvent demandé au DCG."
+  },
+  {
+   "nom": "Taux de marge bénéficiaire (nette)",
+   "formule": "Résultat net / CA HT × 100",
+   "termes": "Performance globale : exploitation, mais aussi résultats financier et exceptionnel."
+  }
+ ],
+ "cartes": [
+  {
+   "id": "fi-06-c01",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Normes internes et externes d'un ratio ?",
+   "verso": "Internes : périodes passées ; externes : usage des analystes ou échantillon d'entreprises comparables.",
+   "source": "I, p. 2"
+  },
+  {
+   "id": "fi-06-c02",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Usage sur les charges financières ?",
+   "verso": "Elles ne devraient pas dépasser 4 % du CA.",
+   "source": "I, p. 2"
+  },
+  {
+   "id": "fi-06-c03",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Taux de marge commerciale ?",
+   "verso": "Marge commerciale / ventes de marchandises HT × 100.",
+   "source": "II.A, p. 3"
+  },
+  {
+   "id": "fi-06-c04",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Taux de valeur ajoutée ?",
+   "verso": "VA / CA HT × 100.",
+   "source": "II.A, p. 3",
+   "tombe": [
+    "fi-2020-d1-q1-2"
+   ]
+  },
+  {
+   "id": "fi-06-c05",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Taux de marge brute d'exploitation ?",
+   "verso": "EBE / CA HT × 100 : souvent demandé au DCG.",
+   "source": "II.B, p. 3",
+   "tombe": [
+    "fi-2020-d1-q1-1",
+    "fi-2020-d1-q1-2",
+    "fi-2021-d1-q1-1"
+   ]
+  },
+  {
+   "id": "fi-06-c06",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Taux de marge nette ?",
+   "verso": "Résultat net / CA HT × 100.",
+   "source": "II.B, p. 4",
+   "tombe": [
+    "fi-2020-d1-q1-1",
+    "fi-2020-d1-q1-2",
+    "fi-2021-d1-q1-1"
+   ]
+  },
+  {
+   "id": "fi-06-c07",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Équilibre financier (fonctionnel) ?",
+   "verso": "Ressources stables / emplois stables, supérieur à 1.",
+   "source": "II.C, p. 4"
+  },
+  {
+   "id": "fi-06-c08",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Liquidité générale et immédiate ?",
+   "verso": "Actif CT / passif CT ; (actif CT − stocks) / passif CT.",
+   "source": "II.C, p. 4",
+   "tombe": [
+    "fi-2020-d1-q1-7"
+   ]
+  },
+  {
+   "id": "fi-06-c09",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Taux d'endettement et norme ?",
+   "verso": "Endettement financier / capitaux propres, inférieur à 1.",
+   "source": "II.D, p. 5",
+   "tombe": [
+    "fi-2022-d1-q1-2",
+    "fi-2024-nc-d1-q1-4",
+    "fi-2026-d1-q1-5"
+   ]
+  },
+  {
+   "id": "fi-06-c10",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Capacité de remboursement et norme ?",
+   "verso": "Dettes financières / CAF, inférieure à 4.",
+   "source": "II.D, p. 5",
+   "tombe": [
+    "fi-2022-d1-q1-2",
+    "fi-2024-nc-d1-q1-4",
+    "fi-2026-d1-q1-5"
+   ]
+  },
+  {
+   "id": "fi-06-c11",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Indépendance financière ?",
+   "verso": "Capitaux propres / total bilan, autour de 0,5.",
+   "source": "II.D, p. 5",
+   "tombe": [
+    "fi-2024-nc-d1-q1-4"
+   ]
+  },
+  {
+   "id": "fi-06-c12",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Endettement financier net ?",
+   "verso": "Dettes financières + CBC + soldes créditeurs − VMP − disponibilités.",
+   "source": "II.D, p. 5"
+  },
+  {
+   "id": "fi-06-c13",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Délai clients ?",
+   "verso": "(Créances clients − avances reçues) × 360 / CA TTC.",
+   "source": "II.E, p. 5"
+  },
+  {
+   "id": "fi-06-c14",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Délai fournisseurs ?",
+   "verso": "(Dettes fournisseurs − avances versées) × 360 / achats TTC.",
+   "source": "II.E, p. 5"
+  },
+  {
+   "id": "fi-06-c15",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Intensité capitalistique et taux de vétusté ?",
+   "verso": "Actif immobilisé / CA ; amortissements / valeur d'origine.",
+   "source": "II.C, p. 4"
+  },
+  {
+   "id": "fi-06-c16",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Rentabilité brute, économique, financière (ch. 6) ?",
+   "verso": "EBE / capitaux investis ; RE / capitaux investis ; RN / capitaux propres.",
+   "source": "II.F, p. 6"
+  },
+  {
+   "id": "fi-06-c17",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Limites des ratios ?",
+   "verso": "Passé, pas de normes, ratios sectoriels manquants, interprétation subjective.",
+   "source": "V, p. 13"
+  },
+  {
+   "id": "fi-06-c18",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Bakouche : délai de remboursement N ?",
+   "verso": "7 011 / 1 578 = 4,4 ans (1,7 en N-1).",
+   "source": "IV, p. 10"
+  },
+  {
+   "id": "fi-06-c19",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Bakouche : délai clients N ?",
+   "verso": "25 732 / (136 889 × 1,2) × 360 = 56,4 j.",
+   "source": "IV, p. 10"
+  },
+  {
+   "id": "fi-06-c20",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Bakouche : part de la banque dans la VA ?",
+   "verso": "4 194 / 24 326 = 17,14 % (13,12 % en N-1).",
+   "source": "III, p. 9"
+  },
+  {
+   "id": "fi-06-c21",
+   "niveau": "bonus",
+   "type": "retenir",
+   "recto": "Faible intensité capitalistique : conséquence (Bakouche) ?",
+   "verso": "Faibles barrières à l'entrée, forte concurrence.",
+   "source": "IV, p. 10"
+  },
+  {
+   "id": "fi-06-c22",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Combien de ratios à la Centrale des bilans BDF ?",
+   "verso": "29.",
+   "source": "I, p. 2"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Taux d'endettement et capacité de remboursement",
+   "question": "Calculer et interpréter le degré d'endettement et la capacité de remboursement (deux ratios).",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fi-2022-d1-q1-2",
+   "fois": 3
+  },
+  {
+   "regle": "Autonomie financière et capacité de remboursement",
+   "question": "Analyser l'endettement : autonomie financière et capacité de remboursement.",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "fi-2024-nc-d1-q1-4",
+   "fois": 3,
+   "session": "2024-NC"
+  },
+  {
+   "regle": "Cinq ratios : taux de marge commerciale, délais clients et fournisseurs, taux d'endettement, capacité de remboursement",
+   "question": "Calculer cinq ratios : taux de marge commerciale, délais clients et fournisseurs, taux d'endettement, capacité de remboursement. — Résultats exacts : 13,85 % ; 26,7 j ; 11,34 j ; 17,29 % ; 2,56 ans. Erreur dans le corrigé : pour le délai fournisseurs, il écrit (7 666 768 + 319 327) × 1,2 en disant ne retenir que marchandises et matières premières ; or 319 327 sont les autres charges externes, et 11,34 j s'obtient avec les trois postes d'achats (8 247 581 × 1,2), comme les 14,43 j de 2024. Délais calculés sans déduire les avances (choix du sujet pour 2024) ; avec la formule du cours : clients 23,7 j, fournisseurs 8,5 j.",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "fi-2026-d1-q1-5",
+   "fois": 3
+  },
+  {
+   "regle": "Ratios de profitabilité (EBE/CA, RN/CA, VA/CA, FP/VA) : choisir et justifier",
+   "question": "Conseiller deux SIG et deux ratios de profitabilité pertinents (entreprise industrielle) et justifier.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "fi-2020-d1-q1-1",
+   "fois": 2
+  },
+  {
+   "regle": "Calculer et interpréter les ratios de profitabilité",
+   "question": "Calculer et interpréter ces SIG et ratios sur deux ans, avec le taux d'évolution des SIG.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fi-2020-d1-q1-2",
+   "fois": 2
+  },
+  {
+   "regle": "Deux ratios de profitabilité sur SIG retraités",
+   "question": "Intérêt d'un tableau de SIG retraités ; le commenter avec des soldes et 2 ratios de profitabilité sur deux ans.",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "fi-2021-d1-q1-1",
+   "fois": 2
+  },
+  {
+   "regle": "Liquidité générale et immédiate, fonds de roulement financier",
+   "question": "Évaluer le risque financier : fonds de roulement financier, liquidité générale, liquidité immédiate.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.7",
+   "ref": "fi-2020-d1-q1-7",
+   "fois": 1
+  },
+  {
+   "regle": "Commentaire structuré sur l'endettement",
+   "question": "Commentaire structuré sur les deux axes (endettement, trésorerie).",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "fi-2022-d1-q1-5",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "Les ratios d'endettement (capacité de remboursement surtout) sont tombés 3 fois (2022, 2024 NC, 2026) ; les ratios de profitabilité 2 fois (2020, 2021) ; les délais clients et fournisseurs et le taux de marge commerciale en 2026.",
+ "points_cles": [
+  {
+   "texte": "Utilisateurs du diagnostic ; normes internes et externes ; 4 % ; 29 ratios BDF."
+  },
+  {
+   "texte": "Ratios d'activité : marge commerciale, croissance du CA et de la VA, taux de VA."
+  },
+  {
+   "texte": "Profitabilité : EBE / CA et RN / CA."
+  },
+  {
+   "texte": "Structure : équilibre > 1, couverture, liquidités, intensité capitalistique, vétusté."
+  },
+  {
+   "texte": "Endettement : taux < 1, remboursement < 4, indépendance ≈ 0,5 ; endettement brut et net."
+  },
+  {
+   "texte": "Rotation en TTC : clients, fournisseurs ; stockage ; BFRE en jours."
+  },
+  {
+   "texte": "Rentabilité brute, économique, financière."
+  },
+  {
+   "texte": "Limites des ratios ; commentaires Bakouche et Sponcer."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Méthode, ratios d'activité et de profitabilité",
+   "parties": "I et II.A-B (p. 2-4)"
+  },
+  {
+   "titre": "Structure, endettement, rotation, rentabilité",
+   "parties": "II.C à II.F (p. 4-6)"
+  },
+  {
+   "titre": "Bakouche : refaire SIG, CAF, ratios",
+   "parties": "III et IV (p. 7-10)"
+  },
+  {
+   "titre": "Sponcer : comparaison sectorielle",
+   "parties": "V (p. 11-13)"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "fi-06-s1",
+   "invente": true,
+   "matiere": "fi",
+   "chapitres": [
+    "fi-06"
+   ],
+   "titre": "Analyse par les ratios de la SA Tellis",
+   "duree": 180,
+   "documents": "Aucun document autorisé. Calculatrice en mode examen (ou type « collège »).",
+   "consignes": "Sujet inventé à partir du cours du chapitre 6 (ce n'est pas un sujet officiel). 2 dossiers indépendants. TVA 20 %. Les calculs doivent apparaître.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Activité, profitabilité et endettement",
+     "points": 11,
+     "contexte": "La SA Tellis distribue des équipements de jardin. Sa banque examine une demande de prêt de 1 500 k€.",
+     "annexes": [
+      {
+       "titre": "Annexe 1 · Données (k€)",
+       "colonnes": [
+        "",
+        "N",
+        "N-1"
+       ],
+       "lignes": [
+        [
+         "Ventes de marchandises HT",
+         "24 000",
+         "22 500"
+        ],
+        [
+         "Marge commerciale",
+         "7 200",
+         "7 000"
+        ],
+        [
+         "Valeur ajoutée",
+         "5 280",
+         "5 400"
+        ],
+        [
+         "EBE",
+         "1 680",
+         "1 890"
+        ],
+        [
+         "Résultat net",
+         "420",
+         "600"
+        ],
+        [
+         "CAF",
+         "960",
+         "1 100"
+        ],
+        [
+         "Charges financières",
+         "300",
+         "210"
+        ],
+        [
+         "Capitaux propres",
+         "5 600",
+         "5 300"
+        ],
+        [
+         "Dettes financières (hors CBC)",
+         "4 200",
+         "3 100"
+        ],
+        [
+         "CBC",
+         "500",
+         "200"
+        ],
+        [
+         "Disponibilités et VMP",
+         "300",
+         "450"
+        ],
+        [
+         "Total bilan",
+         "13 400",
+         "11 800"
+        ]
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 1.5,
+       "texte": "Qui sont les utilisateurs de cette analyse et à quelles normes comparer les ratios ?"
+      },
+      {
+       "num": "1.2",
+       "points": 3,
+       "texte": "Calculez pour N et N-1 : croissance du CA, taux de marge commerciale, taux de VA, taux de marge brute d'exploitation, taux de marge nette."
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Calculez pour N et N-1 : taux d'endettement (endettement brut), endettement net, capacité de remboursement, indépendance financière, poids des charges financières dans le CA. Comparez aux normes du cours."
+      },
+      {
+       "num": "1.4",
+       "points": 3.5,
+       "texte": "La banque doit-elle accorder le prêt ? Rédigez un commentaire structuré."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Le cycle d'exploitation",
+     "points": 9,
+     "contexte": "Données complémentaires de Tellis.",
+     "annexes": [
+      {
+       "titre": "Annexe 2 · Cycle d'exploitation (k€)",
+       "colonnes": [
+        "",
+        "N",
+        "N-1"
+       ],
+       "lignes": [
+        [
+         "Stock de marchandises",
+         "4 200",
+         "3 300"
+        ],
+        [
+         "Achats de marchandises HT",
+         "17 700",
+         "15 600"
+        ],
+        [
+         "Créances clients",
+         "5 200",
+         "4 125"
+        ],
+        [
+         "Dettes fournisseurs",
+         "3 540",
+         "3 120"
+        ],
+        [
+         "Charges externes HT",
+         "1 920",
+         "1 600"
+        ],
+        [
+         "BFRE",
+         "5 860",
+         "4 300"
+        ],
+        [
+         "Immobilisations brutes / amortissements",
+         "6 000 / 3 900",
+         "5 600 / 3 400"
+        ]
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 4,
+       "texte": "Calculez pour N et N-1 : durée de stockage (sur achats HT), délai clients, délai fournisseurs (achats et charges externes TTC), BFRE en jours de CA HT."
+      },
+      {
+       "num": "2.2",
+       "points": 1.5,
+       "texte": "Calculez le taux de vétusté et commentez."
+      },
+      {
+       "num": "2.3",
+       "points": 2,
+       "texte": "Analysez l'évolution du cycle d'exploitation et proposez des mesures."
+      },
+      {
+       "num": "2.4",
+       "points": 1.5,
+       "texte": "Présentez les limites d'une analyse fondée uniquement sur les ratios."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Utilisateurs : la banque (risque d'insolvabilité, remboursement et intérêts), les dirigeants, les actionnaires (rentabilité), mais aussi salariés, fournisseurs, pouvoirs publics, agences de notation.",
+      "Normes internes (N-1) et externes : usages des analystes (charges financières ≤ 4 % du CA, endettement < 1, remboursement < 4 ans, indépendance ≈ 0,5) ou ratios d'entreprises comparables."
+     ],
+     "bareme": "0,75 + 0,75."
+    },
+    "1.2": {
+     "texte": [
+      "Croissance du CA = (24 000 − 22 500) / 22 500 = +6,67 %.",
+      "Taux de marge commerciale : 7 200 / 24 000 = 30,0 % ; 7 000 / 22 500 = 31,11 %.",
+      "Taux de VA : 5 280 / 24 000 = 22,0 % ; 5 400 / 22 500 = 24,0 %.",
+      "EBE / CA : 7,0 % ; 8,4 %.",
+      "RN / CA : 1,75 % ; 2,67 %."
+     ],
+     "bareme": "0,5 par ratio (sur les deux années) ; 0,5 présentation."
+    },
+    "1.3": {
+     "texte": [
+      "Endettement brut = 4 200 + 500 = 4 700 (N) ; 3 100 + 200 = 3 300 (N-1). Taux d'endettement = 4 700 / 5 600 = 0,84 ; 3 300 / 5 300 = 0,62 : < 1 mais en forte hausse.",
+      "Endettement net = 4 700 − 300 = 4 400 ; 3 300 − 450 = 2 850.",
+      "Capacité de remboursement = 4 200 / 960 = 4,38 ans ; 3 100 / 1 100 = 2,82 : la norme de 4 est dépassée en N.",
+      "Indépendance financière = 5 600 / 13 400 = 0,42 ; 5 300 / 11 800 = 0,45 : sous 0,5.",
+      "Charges financières / CA = 300 / 24 000 = 1,25 % ; 0,93 % : sous les 4 %."
+     ],
+     "bareme": "0,5 par ratio ; 0,5 comparaison aux normes."
+    },
+    "1.4": {
+     "texte": [
+      "Activité : croissance du CA (+6,67 %) mais taux de marge et de VA en baisse : croissance obtenue en sacrifiant les marges.",
+      "Profitabilité : EBE / CA et marge nette reculent ; la CAF baisse de 13 %.",
+      "Endettement : déjà en hausse (+1 100 de dettes), capacité de remboursement au-delà de 4 ans, indépendance sous 0,5. Avec 1 500 de plus, l'endettement brut atteindrait 6 200, soit 1,1 fois les capitaux propres (> 1), et 5,9 ans de CAF.",
+      "Conclusion : prêt risqué en l'état ; la banque peut le conditionner à un renforcement des fonds propres, des garanties, ou à un montant réduit, et à un plan d'amélioration des marges et du BFR."
+     ],
+     "bareme": "0,75 par axe ; 1,25 conclusion argumentée."
+    },
+    "2.1": {
+     "texte": [
+      "Stockage : 4 200 / 17 700 × 360 = 85,4 j ; 3 300 / 15 600 × 360 = 76,2 j.",
+      "Clients : 5 200 / (24 000 × 1,2) × 360 = 65 j ; 4 125 / (22 500 × 1,2) × 360 = 55 j.",
+      "Fournisseurs : 3 540 / ((17 700 + 1 920) × 1,2) × 360 = 54,1 j ; 3 120 / ((15 600 + 1 600) × 1,2) × 360 = 54,4 j.",
+      "BFRE : 5 860 / 24 000 × 360 = 87,9 j ; 4 300 / 22 500 × 360 = 68,8 j."
+     ],
+     "bareme": "1 par ratio (deux années)."
+    },
+    "2.2": {
+     "texte": [
+      "Vétusté = 3 900 / 6 000 = 65 % ; 3 400 / 5 600 = 60,7 % : équipements de plus en plus anciens, des investissements de renouvellement seront nécessaires, ce qui pèsera sur l'endettement."
+     ],
+     "bareme": "1 calcul ; 0,5 commentaire."
+    },
+    "2.3": {
+     "texte": [
+      "Le BFRE gagne 19 jours de CA : stocks +9 j et clients +10 j, alors que le crédit fournisseurs est stable.",
+      "La croissance est financée par le cycle d'exploitation : risque d'effet ciseaux, d'où la hausse des CBC (200 → 500).",
+      "Mesures : réduire les stocks (gestion des références), raccourcir les délais clients (relances, escompte), négocier des délais fournisseurs plus longs."
+     ],
+     "bareme": "0,75 + 0,5 + 0,75."
+    },
+    "2.4": {
+     "texte": [
+      "Les ratios reposent sur le passé, il n'existe pas de normes universelles et les ratios sectoriels ne sont pas toujours disponibles ; leur interprétation est souvent subjective : ils illustrent des constats mais ne suffisent pas au diagnostic."
+     ],
+     "bareme": "1,5."
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "Délai fournisseurs : « (Dettes financière – avances versées) × 360 / achats TTC ».",
+   "raison": "Il s'agit des dettes fournisseurs (l'application utilise 40 400 de dettes fournisseurs)."
+  },
+  {
+   "texte": "Taux d'endettement : « inférieur à 1 pour la première formule ou supérieur à 1 dans la seconde », mais une seule formule est donnée.",
+   "raison": "La seconde (probablement capitaux propres / endettement) manque."
+  },
+  {
+   "texte": "Bakouche : « remboursable en 4,5 ans de CAF ».",
+   "raison": "Le tableau donne 4,4 (7 011 / 1 578 = 4,44)."
+  },
+  {
+   "texte": "Sponcer : production de l'exercice N « 59 339 ».",
+   "raison": "57 049 − 2 290 = 54 759."
+  },
+  {
+   "texte": "Sponcer : profitabilité et rentabilité calculées avec −750 (résultat net) au lieu du résultat d'exploitation (−823).",
+   "raison": "Avec −823 : −1,44 % et −1,37 %."
+  },
+  {
+   "texte": "Sponcer : tableau sectoriel titré « N / N+1 ».",
+   "raison": "Il s'agit de N et N-1."
+  },
+  {
+   "texte": "Sponcer, commentaire : clients « 60 jours, dégradation de 6 jours », fournisseurs « amélioration de 26 jours ».",
+   "raison": "Calculs du cours : 61,4 contre 53,8 j (+7,6 j) ; 68,9 contre 51,2 j (+17,7 j)."
+  },
+  {
+   "texte": "Rentabilité économique : RE / capitaux investis ici, alors que le chapitre 3 la calcule nette d'IS.",
+   "raison": "Préciser à l'examen la formule utilisée."
+  },
+  {
+   "texte": "Durée de stockage des produits finis : stock / CA TTC × 360.",
+   "raison": "Formule reprise telle quelle ; on rapporte souvent ce stock au coût de production HT. À confirmer avec le professeur."
+  }
+ ]
+}

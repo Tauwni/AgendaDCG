@@ -1,0 +1,630 @@
+{
+ "id": "so-09",
+ "matiere": "so",
+ "num": "9",
+ "titre": "La SASU",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 9 : la SASU (partie théorique et application corrigée Kocovin)"
+ },
+ "inventaire": {
+  "definitions": [
+   "SASU [b1]"
+  ],
+  "regles": [
+   "Fond, forme, BODACC [b2,b3]",
+   "Commissaire aux apports [b4]",
+   "Président, cumul, pouvoirs [b5,b6,b7]",
+   "Décisions de l'associé unique [b8]",
+   "Comptes [b9]",
+   "Conventions [b10,b11]",
+   "CAC, transformation, dissolution [b13,b14,b15]"
+  ],
+  "exemples": [
+   "Kocovin [b12]"
+  ],
+  "pieges": [
+   "Cumul [b16]",
+   "Dépôt valant approbation [b17]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": []
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "Présentation",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "SASU",
+      "texte": "SAS instituée par une seule personne, qui ne supporte les pertes qu'à concurrence de ses apports ; elle peut aussi résulter de la réunion de toutes les actions d'une SAS dans une seule main. Dirigée par un président, qui peut être assisté d'un ou plusieurs DG ou DGD. La plupart des règles sont celles de la SAS (chapitre 8).",
+      "source": "intro",
+      "tombe": [
+       "so-2022-d1-q1-1"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "I. La constitution",
+    "blocs": [
+     {
+      "id": "b2",
+      "type": "regle",
+      "titre": "Conditions de fond",
+      "texte": "Capital et apports : comme la SAS pluripersonnelle. Associé unique : même capacité qu'en SAS ; personne physique ou morale ; une SASU peut être associée unique d'une autre SASU.",
+      "source": "I",
+      "tombe": [
+       "so-2022-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b3",
+      "type": "regle",
+      "titre": "Conditions de forme",
+      "texte": "Statuts écrits ; autres formalités comme la SAS. Pas d'avis au BODACC quand l'associé unique, personne physique, est aussi président.",
+      "source": "I"
+     },
+     {
+      "id": "b4",
+      "type": "conditions",
+      "titre": "Dispense de commissaire aux apports (loi Sapin II 2016, décret du 25 avril 2017)",
+      "texte": "Principe : apports en nature évalués par un commissaire aux apports ; dispense par décision de l'associé (« décision unanime des futurs associés ») si les deux conditions cumulatives sont réunies.",
+      "items": [
+       "Aucun apport en nature n'excède 30 000 €",
+       "Le total des apports en nature ne dépasse pas la moitié du capital"
+      ],
+      "source": "I"
+     }
+    ]
+   },
+   {
+    "titre": "II.A. Le président",
+    "blocs": [
+     {
+      "id": "b5",
+      "type": "regle",
+      "titre": "Nomination",
+      "texte": "L'associé unique exerce la présidence, sauf s'il la confie à un tiers, personne physique ou morale. Depuis la loi du 15 juin 2010 (EIRL), un mineur émancipé peut diriger une SASU, sous conditions, si l'activité n'est pas commerciale. DG et DGD : comme la SAS.",
+      "source": "II.A.1"
+     },
+     {
+      "id": "b6",
+      "type": "conditions",
+      "titre": "Cumul",
+      "items": [
+       "Cumul de mandats dans plusieurs SASU : en principe illimité",
+       "Mandat + contrat de travail : seulement pour le président non associé",
+       "Emploi salarié effectif, rémunération et fonctions distinctes",
+       "Lien de subordination"
+      ],
+      "source": "II.A.2"
+     },
+     {
+      "id": "b7",
+      "type": "regle",
+      "titre": "Pouvoirs du président",
+      "texte": "Il représente la société envers les tiers, dans la limite de l'objet social et sous réserve des pouvoirs que la loi attribue aux assemblées ; limitation statutaire possible. Société engagée même hors objet social, sauf mauvaise foi du tiers ; clauses limitatives inopposables aux tiers. Rémunération, cessation des fonctions, responsabilité : comme la SAS.",
+      "article": "L. 227-6 C. com.",
+      "source": "II.A.3"
+     }
+    ]
+   },
+   {
+    "titre": "II.B. L'associé unique",
+    "blocs": [
+     {
+      "id": "b8",
+      "type": "liste",
+      "titre": "Décisions unilatérales de l'associé unique",
+      "texte": "Il ne peut pas déléguer ses pouvoirs ; ses décisions sont répertoriées dans un registre.",
+      "items": [
+       "Approbation des comptes et affectation du résultat",
+       "Nomination et renouvellement des mandats",
+       "Révocation du président et des CAC",
+       "Modification des statuts"
+      ],
+      "source": "II.B"
+     },
+     {
+      "id": "b9",
+      "type": "tableau",
+      "titre": "Approbation des comptes",
+      "colonnes": [
+       "Situation",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Associé unique non président",
+        "Le président arrête le rapport de gestion et les comptes ; l'associé unique les approuve, après rapport du CAC s'il existe, dans les 6 mois de la clôture ; décision portée au registre"
+       ],
+       [
+        "Associé unique personne physique président",
+        "Le dépôt au RCS, dans les 6 mois de la clôture, de l'inventaire et des comptes annuels signés vaut approbation, sans reporter le récépissé du greffe au registre. Pas de rapport de gestion si 2 des 3 seuils ne sont pas dépassés (bilan 7,5 M€, CA 15 M€, 50 salariés, décret du 28 février 2024) ; le rapport établi n'a plus à être déposé au greffe"
+       ]
+      ],
+      "source": "II.B.1"
+     },
+     {
+      "id": "b10",
+      "type": "tableau",
+      "titre": "Les conventions",
+      "colonnes": [
+       "Catégorie",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Libres",
+        "Définition de la SA"
+       ],
+       [
+        "Réglementées",
+        "Conclues directement ou par personne interposée entre la SASU et son président ou son associé unique ; seule formalité : mention au registre des décisions"
+       ],
+       [
+        "Interdites",
+        "Définition de la SA"
+       ]
+      ],
+      "source": "II.B.2"
+     },
+     {
+      "id": "b11",
+      "type": "regle",
+      "titre": "Liberté statutaire sur les conventions",
+      "texte": "Rien n'interdit à l'associé unique d'imposer dans les statuts une autorisation préalable de toute convention entre le président et la société : le président ne peut s'y opposer.",
+      "source": "application Kocovin"
+     },
+     {
+      "id": "b12",
+      "type": "exemple",
+      "titre": "Application Kocovin",
+      "texte": "SASU Kocovin (volailles) : M. Bresse associé unique, M. Tendori président depuis janvier 2012. Tendori veut louer à la société un local lui appartenant ; la clause statutaire d'autorisation préalable de l'associé unique n'est pas abusive et s'applique. Comptes : arrêtés par Tendori, approuvés par Bresse dans les 6 mois.",
+      "source": "application"
+     }
+    ]
+   },
+   {
+    "titre": "II.C et III. CAC, transformation, dissolution",
+    "blocs": [
+     {
+      "id": "b13",
+      "type": "regle",
+      "titre": "Commissaire aux comptes",
+      "texte": "Facultatif pour les sociétés constituées après le 1er janvier 2009 ; obligatoire en cas de dépassement des seuils (chapitres 3 et 8).",
+      "source": "II.C"
+     },
+     {
+      "id": "b14",
+      "type": "regle",
+      "titre": "Transformation",
+      "texte": "Précédée d'un rapport d'un CAC attestant que les capitaux propres sont au moins égaux au capital.",
+      "source": "III.A"
+     },
+     {
+      "id": "b15",
+      "type": "tableau",
+      "titre": "Dissolution et liquidation",
+      "colonnes": [
+       "Associé unique",
+       "Conséquence"
+      ],
+      "lignes": [
+       [
+        "Personne physique",
+        "Causes et publicité communes (chapitre 3) ; règles communes de liquidation"
+       ],
+       [
+        "Personne morale",
+        "Pas de liquidation : l'associé unique s'approprie tout le patrimoine de la société, en l'absence d'opposition des créanciers sociaux dans les 30 jours de la publication de la dissolution"
+       ]
+      ],
+      "source": "III.B"
+     },
+     {
+      "id": "b16",
+      "type": "piege",
+      "texte": "Le président associé unique ne peut pas cumuler son mandat avec un contrat de travail : le cumul est réservé au président non associé.",
+      "source": "II.A.2"
+     },
+     {
+      "id": "b17",
+      "type": "piege",
+      "texte": "Approbation par simple dépôt au greffe : seulement si l'associé unique est une personne physique ET président.",
+      "source": "II.B.1"
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Associé",
+    "valeur": "1, personne physique ou morale",
+    "source": "I"
+   },
+   {
+    "libelle": "Dispense de commissaire aux apports",
+    "valeur": "aucun apport > 30 000 € et total ≤ 1/2 du capital",
+    "source": "I"
+   },
+   {
+    "libelle": "Mineur émancipé président",
+    "valeur": "loi du 15 juin 2010, activité non commerciale",
+    "source": "II.A"
+   },
+   {
+    "libelle": "Approbation des comptes",
+    "valeur": "6 mois après la clôture",
+    "source": "II.B"
+   },
+   {
+    "libelle": "Dispense de rapport de gestion",
+    "valeur": "2 des 3 non dépassés : 7,5 M€, 15 M€, 50 salariés (décret 2024)",
+    "source": "application"
+   },
+   {
+    "libelle": "CAC facultatif",
+    "valeur": "sociétés constituées après le 1er janvier 2009",
+    "source": "II.C"
+   },
+   {
+    "libelle": "Opposition des créanciers (associé PM)",
+    "valeur": "30 jours",
+    "source": "III.B"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-09-c01",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Comment naît une SASU ?",
+   "verso": "Création par une seule personne ou réunion de toutes les actions d'une SAS.",
+   "source": "intro",
+   "tombe": [
+    "so-2022-d1-q1-1"
+   ]
+  },
+  {
+   "id": "so-09-c02",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Une SASU peut-elle être associée unique d'une autre SASU ?",
+   "verso": "Oui.",
+   "source": "I",
+   "tombe": [
+    "so-2022-d1-q1-1"
+   ]
+  },
+  {
+   "id": "so-09-c03",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Dispense de commissaire aux apports en SASU ?",
+   "verso": "Aucun apport > 30 000 € et total ≤ moitié du capital.",
+   "source": "I"
+  },
+  {
+   "id": "so-09-c04",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Avis au BODACC non requis quand ?",
+   "verso": "Associé unique personne physique et président.",
+   "source": "I"
+  },
+  {
+   "id": "so-09-c05",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Qui préside la SASU ?",
+   "verso": "L'associé unique, ou un tiers (personne physique ou morale).",
+   "source": "II.A"
+  },
+  {
+   "id": "so-09-c06",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Un mineur émancipé peut-il diriger une SASU ?",
+   "verso": "Oui, depuis la loi du 15 juin 2010, activité non commerciale.",
+   "source": "II.A"
+  },
+  {
+   "id": "so-09-c07",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Cumul présidence et contrat de travail en SASU ?",
+   "verso": "Président non associé seulement : emploi effectif, fonctions distinctes, subordination.",
+   "source": "II.A"
+  },
+  {
+   "id": "so-09-c08",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "La SASU est-elle engagée hors objet social ?",
+   "verso": "Oui, sauf mauvaise foi du tiers ; limitations inopposables.",
+   "source": "II.A"
+  },
+  {
+   "id": "so-09-c09",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "L'associé unique peut-il déléguer ses pouvoirs ?",
+   "verso": "Non ; décisions consignées dans un registre.",
+   "source": "II.B"
+  },
+  {
+   "id": "so-09-c10",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Approbation des comptes, associé unique non président ?",
+   "verso": "Comptes arrêtés par le président, approuvés par l'associé dans les 6 mois.",
+   "source": "II.B"
+  },
+  {
+   "id": "so-09-c11",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Approbation, associé unique personne physique président ?",
+   "verso": "Le dépôt des comptes signés au RCS en 6 mois vaut approbation.",
+   "source": "II.B"
+  },
+  {
+   "id": "so-09-c12",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Convention réglementée en SASU : formalité ?",
+   "verso": "Mention au registre des décisions.",
+   "source": "II.B"
+  },
+  {
+   "id": "so-09-c13",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Les statuts peuvent-ils exiger une autorisation préalable des conventions ?",
+   "verso": "Oui (Kocovin) ; le président ne peut s'y opposer.",
+   "source": "application"
+  },
+  {
+   "id": "so-09-c14",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Transformation d'une SASU : préalable ?",
+   "verso": "Rapport d'un CAC : capitaux propres ≥ capital.",
+   "source": "III.A"
+  },
+  {
+   "id": "so-09-c15",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Dissolution d'une SASU à associé personne morale ?",
+   "verso": "Pas de liquidation : transmission du patrimoine, opposition des créanciers 30 jours.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-09-c16",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Dispense de rapport de gestion ?",
+   "verso": "2 des 3 non dépassés : 7,5 M€, 15 M€, 50 salariés.",
+   "source": "application"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Choisir entre entreprise individuelle, EURL et SASU pour entreprendre seul",
+   "question": "Formes possibles pour entreprendre seule et forme la plus adaptée.",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "so-2022-d1-q1-1",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "SASU = SAS à associé unique (personne physique ou morale), mêmes règles sauf particularités."
+  },
+  {
+   "texte": "Président : l'associé ou un tiers ; cumul avec un contrat de travail réservé au président non associé."
+  },
+  {
+   "texte": "L'associé unique décide seul, sans délégation, par registre ; conventions mentionnées au registre."
+  },
+  {
+   "texte": "Associé personne physique président : dépôt des comptes en 6 mois = approbation."
+  },
+  {
+   "texte": "Associé personne morale : dissolution sans liquidation, opposition des créanciers 30 jours."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Constitution et président de la SASU",
+   "parties": "I et II.A"
+  },
+  {
+   "titre": "Associé unique, conventions, dissolution",
+   "parties": "II.B à III"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-09-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 9 · La SASU",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "La SASU Pixel Marne",
+     "points": 10,
+     "contexte": "Léa Martin crée la SASU Pixel Marne (création de sites internet) avec 20 000 € en numéraire et du matériel informatique évalué 12 000 €. Elle confie la présidence à Yanis, développeur salarié de la société, et reste associée unique. Les statuts exigent l'accord préalable de Léa pour tout contrat entre la société et son président. Yanis loue à la société sa voiture personnelle sans demander cet accord.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Un commissaire aux apports doit-il évaluer le matériel ?"
+      },
+      {
+       "num": "1.2",
+       "points": 3,
+       "texte": "Yanis peut-il être président tout en restant salarié ?"
+      },
+      {
+       "num": "1.3",
+       "points": 4,
+       "texte": "Quel est le régime de la location de la voiture ? Yanis peut-il contester la clause statutaire ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Apports à la SASU Pixel Marne",
+       "lignes": [
+        [
+         "Numéraire",
+         "20 000 €"
+        ],
+        [
+         "Matériel informatique",
+         "12 000 €"
+        ]
+       ],
+       "colonnes": [
+        "Apport",
+        "Valeur"
+       ]
+      },
+      {
+       "titre": "Document 2 · Extrait des statuts",
+       "lignes": [
+        [
+         "Conventions",
+         "« Tout contrat entre la société et son président est soumis à l'accord préalable de l'associée unique. »"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "La vie de la SASU",
+     "points": 10,
+     "contexte": "Trois ans plus tard, Léa reprend elle-même la présidence. Elle demande comment approuver les comptes de l'exercice clos le 31 décembre. Elle envisage ensuite de vendre toutes ses actions à la SAS Web Holding, qui projette de dissoudre la SASU pour récupérer directement son activité.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 4,
+       "texte": "Comment et dans quel délai les comptes seront-ils approuvés ? Un rapport de gestion est-il nécessaire ?"
+      },
+      {
+       "num": "2.2",
+       "points": 3,
+       "texte": "Léa pourrait-elle signer un contrat de travail avec la SASU ?"
+      },
+      {
+       "num": "2.3",
+       "points": 3,
+       "texte": "Quelles seraient les conséquences de la dissolution décidée par Web Holding ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 3 · Courriel de Web Holding à Léa",
+       "lignes": [
+        [
+         "Texte",
+         "« Si nous achetons 100 % des actions, nous dissoudrons la SASU pour reprendre directement son activité et ses contrats. »"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : les apports en nature sont en principe évalués par un commissaire aux apports ; dispense si aucun apport en nature ne dépasse 30 000 € et si leur total ne dépasse pas la moitié du capital (loi Sapin II).",
+      "Application : capital 32 000 € ; matériel 12 000 € < 30 000 € et < 16 000 €.",
+      "Conclusion : Léa peut se dispenser de commissaire aux apports."
+     ],
+     "bareme": "1 pt règle, 1 pt application, 1 pt conclusion."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : l'associé unique peut confier la présidence à un tiers ; le cumul du mandat avec un contrat de travail n'est possible que pour le président non associé : emploi effectif, rémunération et fonctions distinctes, subordination.",
+      "Application : Yanis n'est pas associé ; ses fonctions de développeur doivent rester distinctes et exercées sous la subordination de Léa.",
+      "Conclusion : cumul possible à ces conditions."
+     ],
+     "bareme": "1 pt règle, 1 pt application, 1 pt conclusion."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : la convention entre la SASU et son président est réglementée ; la loi impose seulement sa mention au registre des décisions. Les statuts peuvent librement imposer une autorisation préalable de l'associé unique, que le président ne peut contester (application Kocovin).",
+      "Application : la location est conclue entre la société et Yanis, président, sans l'accord prévu.",
+      "Conclusion : convention réglementée à mentionner au registre ; la clause est valable : Yanis a violé les statuts, ce qui peut justifier sa révocation et engager sa responsabilité si la société subit un préjudice."
+     ],
+     "bareme": "1 pt qualification, 1 pt registre, 1 pt clause, 1 pt conclusion."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : quand l'associé unique, personne physique, est président, le dépôt au RCS, dans les 6 mois de la clôture, de l'inventaire et des comptes annuels signés vaut approbation, sans reporter le récépissé au registre. Le rapport de gestion n'est pas requis si 2 des 3 seuils ne sont pas dépassés (bilan 7,5 M€, CA 15 M€, 50 salariés, décret du 28 février 2024) ; s'il est établi, il n'est plus déposé au greffe.",
+      "Application : Léa est associée unique et présidente ; clôture au 31 décembre.",
+      "Conclusion : le dépôt des comptes signés au greffe avant le 30 juin vaudra approbation ; rapport de gestion inutile sous les seuils."
+     ],
+     "bareme": "1 pt dépôt, 1 pt délai, 1 pt rapport, 1 pt conclusion."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : le cumul d'un mandat et d'un contrat de travail n'est possible que pour le président non associé.",
+      "Conclusion : Léa, associée unique et présidente, ne peut pas être salariée de la SASU."
+     ],
+     "bareme": "1 pt règle, 2 pts conclusion argumentée (absence de subordination)."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : si l'associé unique est une personne morale, la dissolution n'est pas suivie de liquidation : il s'approprie l'ensemble du patrimoine de la société dissoute, en l'absence d'opposition des créanciers sociaux dans les 30 jours de la publication de la dissolution.",
+      "Application : Web Holding, SAS, serait associée unique.",
+      "Conclusion : transmission du patrimoine à Web Holding sans liquidation, sauf opposition des créanciers dans les 30 jours."
+     ],
+     "bareme": "1 pt règle, 1 pt application, 1 pt conclusion."
+    }
+   },
+   "chapitres": [
+    "so-09"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Dispense du commissaire aux apports : le cours écrit « commissaire aux comptes » et « décision unanime des futurs associés ».",
+   "raison": "Coquilles reprises du chapitre SAS : il s'agit du commissaire aux apports, et en SASU de la décision de l'associé unique."
+  },
+  {
+   "texte": "Seuils mis à jour : CAC obligatoire au-delà de 2 des 3 seuils (5 M€ de bilan, 10 M€ de CA HT, 50 salariés) ; dispense de rapport de gestion pour les petites entreprises (2 des 3 seuils non dépassés : 7,5 M€ de bilan, 15 M€ de CA, 50 salariés).",
+   "raison": "Le cours donnait 4 M€ / 8 M€ / 50 salariés. Seuils relevés par le décret n° 2024-152 du 28 février 2024 (exercices ouverts depuis le 1er janvier 2024), retenus aussi par le corrigé officiel 2025."
+  },
+  {
+   "texte": "Le corrigé Kocovin répète deux fois ses conclusions.",
+   "raison": "Doublon sans incidence."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-09-fiche.pdf",
+  "tombe": "docs/so-09-tombe.pdf",
+  "sujet": "docs/so-09-sujet.pdf",
+  "corrige": "docs/so-09-corrige.pdf"
+ }
+}
