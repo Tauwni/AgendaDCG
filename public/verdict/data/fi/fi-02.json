@@ -1,0 +1,1379 @@
+{
+ "id": "fi-02",
+ "matiere": "fi",
+ "num": "2",
+ "titre": "L'analyse de l'activité",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 2 L'analyse de l'activité.pdf",
+  "pages": 20,
+  "auteur": "M. Perrin"
+ },
+ "inventaire": {
+  "definitions": [
+   "CAF (p. 2)",
+   "Ressources internes / externes (p. 2)",
+   "Autofinancement (p. 4)",
+   "7 SIG et leur signification (p. 4-5)",
+   "Coût d'achat des marchandises vendues, production de l'exercice, production stockée, consommations en provenance de tiers (p. 5)",
+   "SIG retraités Banque de France (p. 8)",
+   "Personnel extérieur, crédit-bail, participation (p. 8-10)",
+   "Répartition de la VA (p. 10)"
+  ],
+  "regles": [
+   "Méthode additive et soustractive de la CAF (p. 2-3)",
+   "757 exclu de la CAF : fonction investissement (p. 3)",
+   "CAF depuis la liasse : 2054, 2055, 2056, renvois (p. 3)",
+   "Valeur d'origine des cessions = 2054 cadre B diminutions − prêts et immobilisations financières (p. 4)",
+   "Le résultat net des SIG ne doit pas changer (p. 5)",
+   "5 retraitements dont 2 hors programme (p. 8)",
+   "Seul le crédit-bail modifie la CAF (p. 10)",
+   "Participation obligatoire au-delà de 50 salariés (p. 10)"
+  ],
+  "articles": [
+   "Comptes 681, 686, 687, 781, 786, 787, 657, 757, 747, 791, 691, 695, 621, 612 (p. 2-9)",
+   "Regroupement des comptes par SIG (p. 6-7)"
+  ],
+  "chiffres": [
+   "Corot SA : SIG, CAF 650 534, retraitements, CAF corrigée 690 534, répartition de la VA (p. 12-18)",
+   "Dubois : intérim 9 k€, crédit-bail 5 k€ (4 + 1), participation 2 k€ (p. 8-10)",
+   "Kamaze : CA +0,9 %, production −2,2 %, taux de VA 45,9 % → 45,1 %, CAF 6 402 / 5 252 / 3 977 (p. 19-20)",
+   "Seuil de 50 salariés (p. 10)"
+  ],
+  "formules": [
+   "CAF additive, CAF soustractive (p. 2-3)",
+   "Équation des subventions (p. 3)",
+   "Autofinancement = CAF − dividendes (p. 4)",
+   "Tableau des SIG (p. 6)",
+   "CAMV, variations de stocks, production de l'exercice, consommations (p. 5)",
+   "Dotation CB, intérêts CB (p. 9)",
+   "CAF retraitée = CAF + DAP du CB (p. 10)",
+   "Taux de VA = VA / CA (p. 18)"
+  ],
+  "exemples": [
+   "Corot SA (applications 1 à 3)",
+   "Dubois (exemples de retraitement)",
+   "Kamaze SAS (application 4)"
+  ],
+  "pieges": [
+   "Variation de stocks inverse côté produits (p. 5)",
+   "Production stockée positive pas forcément bon signe (p. 5)",
+   "Production de l'exercice peu homogène (p. 12)",
+   "Capacité d'autofinancement : vision optimiste (provisions) (p. 18)",
+   "Le résultat net retraité est inchangé (p. 5)"
+  ]
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "I. La capacité d'autofinancement (CAF)",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "CAF",
+      "texte": "Ensemble des ressources potentielles générées par l'activité qui permettent d'assurer le financement : la trésorerie dont disposerait l'entreprise en fin d'exercice grâce à son exploitation et aux éléments financiers et exceptionnels encaissables, si tous les produits encaissables avaient été encaissés et toutes les charges décaissables décaissées. C'est une ressource interne (≠ ressources externes : emprunts nouveaux, augmentations de capital, subventions reçues).",
+      "source": "p. 2",
+      "tombe": [
+       "fi-2022-d1-q1-1",
+       "fi-2025-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b2",
+      "type": "retenir",
+      "titre": "Interprétation",
+      "texte": "La CAF indique si l'entreprise doit faire appel à des ressources extérieures (emprunt, apport) pour fonctionner et investir. Plus elle est élevée, plus l'entreprise a de sécurité financière ; une CAF faible la met en danger à court terme.",
+      "source": "p. 2"
+     },
+     {
+      "id": "b3",
+      "type": "formule",
+      "titre": "CAF par la méthode additive",
+      "formule": "Résultat net + dotations aux amortissements, dépréciations et provisions (681, 686, 687) + VNC des éléments d'actif cédés (657) − reprises (781, 786, 787) − produits de cession (757) − quote-part des subventions d'investissement virée au résultat (747)",
+      "termes": "On annule les charges non décaissables et les produits non encaissables : CAF = RN + charges non décaissables − produits non encaissables.",
+      "exemple": "Corot SA : 650 534 € ; Kamaze N : 2 186 + 1 198 + 187 + 164 + 242 = 3 977 k€.",
+      "source": "p. 2-3",
+      "tombe": [
+       "fi-2025-d1-q1-2",
+       "fi-2026-d1-q1-2"
+      ]
+     },
+     {
+      "id": "b4",
+      "type": "piege",
+      "texte": "Le produit de cession (757) entraîne bien une entrée de trésorerie mais il est exclu de la CAF : le PCG le rattache à la fonction investissement.",
+      "source": "p. 3"
+     },
+     {
+      "id": "b5",
+      "type": "formule",
+      "titre": "CAF par la méthode soustractive",
+      "formule": "EBE + autres produits d'exploitation (75, hors 757) + transferts de charges d'exploitation (791) + produits financiers encaissables + produits exceptionnels encaissables − autres charges d'exploitation (65, hors 657) − charges financières décaissables (66) − charges exceptionnelles décaissables − participation (691) − impôt sur les sociétés (695)",
+      "termes": "On ne garde que les produits encaissables et les charges décaissables.",
+      "exemple": "Corot SA : 1 029 186 + 25 000 − 80 000 + 4 650 − 36 800 + 12 000 − 402 − 100 000 − 203 100 = 650 534 €.",
+      "source": "p. 3",
+      "tombe": [
+       "fi-2022-d1-q1-1",
+       "fi-2025-d1-q1-2",
+       "fi-2026-d1-q1-2"
+      ]
+     },
+     {
+      "id": "b6",
+      "type": "etapes",
+      "titre": "CAF à partir de la liasse fiscale",
+      "etapes": [
+       "Résultat net : capitaux propres de N.",
+       "+ Dotations : 2055 cadre A, colonne augmentations ; 2056 colonne augmentations.",
+       "+ VNC des éléments cédés (657) : 2054 cadre B.",
+       "− Reprises : 2055 et 2056, colonne diminutions.",
+       "− Produits de cession (757) : en renvoi en général.",
+       "− Quote-part de subvention virée (747) : en renvoi, sinon subvention N-1 + subventions reçues − quote-part virée = solde fin N."
+      ],
+      "source": "p. 3"
+     },
+     {
+      "id": "b7",
+      "type": "retenir",
+      "titre": "Valeur d'origine des immobilisations cédées",
+      "texte": "2054, cadre B : total de la colonne diminutions moins les prêts et autres immobilisations financières (on ne cède ni des prêts ni des cautions versées).",
+      "source": "p. 4"
+     },
+     {
+      "id": "b8",
+      "type": "formule",
+      "titre": "Autofinancement",
+      "formule": "Autofinancement = CAF − dividendes versés sur l'exercice",
+      "source": "p. 4"
+     },
+     {
+      "id": "b9",
+      "type": "retenir",
+      "titre": "Pourquoi « capacité » d'autofinancement ?",
+      "texte": "Dans la méthode additive, toutes les dotations aux provisions sont rajoutées au résultat ; or certaines couvrent des risques réels qui seront décaissés : c'est une vision optimiste de la capacité à s'autofinancer.",
+      "source": "p. 18"
+     }
+    ],
+    "source": "p. 2-4"
+   },
+   {
+    "titre": "II. Les soldes intermédiaires de gestion du PCG",
+    "blocs": [
+     {
+      "id": "b10",
+      "type": "definition",
+      "titre": "SIG",
+      "texte": "Ils analysent la formation du résultat : comment on passe d'un CA de X € à un résultat net de Y €, en regroupant les postes du compte de résultat en soldes.",
+      "source": "p. 4"
+     },
+     {
+      "id": "b11",
+      "type": "tableau",
+      "titre": "Les 7 SIG et leur signification",
+      "colonnes": [
+       "SIG",
+       "Signification"
+      ],
+      "lignes": [
+       [
+        "Marge commerciale",
+        "Marge sur le coût d'achat des marchandises vendues ; profit des activités commerciales avant frais de structure (réservée au négoce). En baisse : baisse du prix de vente ou hausse du coût d'achat ?"
+       ],
+       [
+        "Production de l'exercice",
+        "Activité des entreprises industrielles (fabrication + vente) et prestataires ; indicateur peu homogène (prix de vente et coût de production mélangés)"
+       ],
+       [
+        "Valeur ajoutée",
+        "Richesse créée par les activités courantes de l'exercice ; sert à rémunérer salariés, banques, associés, État ; bon estimateur du poids économique"
+       ],
+       [
+        "EBE",
+        "Potentiel de trésorerie lié à l'exploitation, après rémunération des salariés mais avant le mode de financement ; bon indicateur de la performance commerciale et industrielle (EBITDA)"
+       ],
+       [
+        "Résultat d'exploitation",
+        "Produits − charges liés à l'exploitation des seuls facteurs de production, après amortissements et provisions d'exploitation ; métier de base"
+       ],
+       [
+        "RCAI",
+        "Performance de l'activité économique et financière"
+       ],
+       [
+        "Résultat de l'exercice",
+        "Revenu qui revient aux associés ; base de la répartition des bénéfices"
+       ]
+      ],
+      "source": "p. 4-5 et 11",
+      "tombe": [
+       "fi-2020-d1-q1-1",
+       "fi-2024-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b12",
+      "type": "etapes",
+      "titre": "Le tableau des SIG",
+      "etapes": [
+       "Marge commerciale = ventes de marchandises − coût d'achat des marchandises vendues",
+       "Production de l'exercice = production vendue + production stockée + production immobilisée",
+       "Valeur ajoutée = marge commerciale + production − consommations en provenance de tiers",
+       "EBE = VA + subventions d'exploitation − impôts et taxes − charges de personnel",
+       "Résultat d'exploitation = EBE + reprises − dotations ± autres produits et charges",
+       "Résultat financier = produits financiers − charges financières ; RCAI = RE + RF",
+       "Résultat net = RCAI ± résultat exceptionnel − participation − IS"
+      ],
+      "source": "p. 6",
+      "tombe": [
+       "fi-2020-d1-q1-2",
+       "fi-2025-d1-q1-2",
+       "fi-2026-d1-q1-2"
+      ]
+     },
+     {
+      "id": "b13",
+      "type": "formule",
+      "titre": "Coût d'achat des marchandises vendues",
+      "formule": "Achats de marchandises + variation de stocks de marchandises (SI − SF)",
+      "termes": "Variation positive : déstockage ; négative : stockage.",
+      "source": "p. 5"
+     },
+     {
+      "id": "b14",
+      "type": "formule",
+      "titre": "Production stockée",
+      "formule": "SF − SI des produits finis et en-cours",
+      "termes": "Positive : une partie de la production est stockée et non vendue, ce qui n'est pas forcément un bon signe.",
+      "source": "p. 5"
+     },
+     {
+      "id": "b15",
+      "type": "formule",
+      "titre": "Consommations en provenance de tiers",
+      "formule": "Achats de matières et autres approvisionnements + variation de stocks de ces achats + autres achats et services extérieurs",
+      "source": "p. 5"
+     },
+     {
+      "id": "b16",
+      "type": "piege",
+      "texte": "Côté produits, la variation de stocks se calcule à l'inverse : SF − SI.",
+      "source": "p. 5"
+     },
+     {
+      "id": "b17",
+      "type": "piege",
+      "texte": "Le tableau des SIG, même retraité, ne modifie jamais le résultat net : un résultat différent de celui du compte de résultat signale une erreur.",
+      "source": "p. 5"
+     },
+     {
+      "id": "b18",
+      "type": "tableau",
+      "titre": "Regroupement des comptes",
+      "colonnes": [
+       "SIG",
+       "Comptes"
+      ],
+      "lignes": [
+       [
+        "Marge commerciale",
+        "707, 6037, 607"
+       ],
+       [
+        "Production de l'exercice",
+        "701, 702, 708, 7135"
+       ],
+       [
+        "Consommations en provenance de tiers",
+        "6011, 6021, 6031, 6032, 6081, 6082, 6087, 611, 6122, 6132, 615, 616, 6211, 6226, 6234, 6251, 6262, 627"
+       ],
+       [
+        "EBE",
+        "74 ; 631 ; 6411, 6451, 6453, 6454"
+       ],
+       [
+        "Résultat d'exploitation",
+        "751, 752, 7555, 757, 78173 ; 651, 653, 6555, 657, 68111, 68112, 6815, 68173, 68174"
+       ],
+       [
+        "Résultat financier",
+        "764, 7865 ; 6611, 6865"
+       ],
+       [
+        "Résultat exceptionnel",
+        "771, 777, 7872 ; 6712, 6872"
+       ],
+       [
+        "Résultat net",
+        "691, 695"
+       ]
+      ],
+      "source": "p. 6-7"
+     },
+     {
+      "id": "b19",
+      "type": "exemple",
+      "titre": "Corot SA (en €)",
+      "texte": "Marge commerciale 900 000 − (610 000 + 20 000) = 270 000. Production 3 147 594 + 600 000 + 50 000 = 3 797 594. Consommations 2 232 058. VA 1 835 536. EBE 1 835 536 + 10 000 − 7 760 − 808 590 = 1 029 186. Résultat d'exploitation 903 730 ; résultat financier 12 650 − 38 500 = −25 850 ; RCAI 877 880 ; exceptionnel 31 598 ; participation 100 000 ; IS 203 100 ; résultat net 606 378.",
+      "source": "p. 13-15"
+     }
+    ],
+    "source": "p. 4-7"
+   },
+   {
+    "titre": "III. Les SIG retraités",
+    "blocs": [
+     {
+      "id": "b20",
+      "type": "definition",
+      "titre": "SIG retraités",
+      "texte": "SIG présentés par la Centrale des bilans de la Banque de France, différents de ceux du PCG, pour une approche plus économique (le PCG a une approche comptable ou juridique).",
+      "source": "p. 8",
+      "tombe": [
+       "fi-2021-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b21",
+      "type": "liste",
+      "titre": "Les 5 principaux retraitements",
+      "items": [
+       "Charges de personnel (personnel extérieur)",
+       "Contrats de location-financement (crédit-bail)",
+       "Subventions d'exploitation : hors programme DCG",
+       "Impôts, taxes et versements assimilés : hors programme DCG",
+       "Participation des salariés"
+      ],
+      "source": "p. 8"
+     },
+     {
+      "id": "b22",
+      "type": "regle",
+      "titre": "Personnel extérieur (intérim)",
+      "texte": "PCG : charge externe (621), pas de contrat de travail ni de bulletin de salaire. BDF : charge de personnel, les intérimaires étant assimilés à des salariés. Retraitement : retirer l'intérim des charges externes et l'ajouter aux charges de personnel (la VA augmente, l'EBE ne change pas).",
+      "source": "p. 8"
+     },
+     {
+      "id": "b23",
+      "type": "exemple",
+      "titre": "Dubois : intérim 9 k€",
+      "texte": "Consommations 413 → 404 ; charges de personnel 280 → 289.",
+      "source": "p. 8"
+     },
+     {
+      "id": "b24",
+      "type": "regle",
+      "titre": "Crédit-bail",
+      "texte": "La redevance (612), en charge externe, couvre l'amortissement que pratiquerait l'entreprise propriétaire et les intérêts du capital immobilisé par le loueur. Retraitement : comme si l'entreprise était propriétaire et avait emprunté. La redevance sort des charges externes ; la dotation va aux dotations d'exploitation ; le solde va aux charges financières.",
+      "source": "p. 9",
+      "tombe": [
+       "fi-2021-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b25",
+      "type": "formule",
+      "titre": "Retraitement du crédit-bail",
+      "formule": "Dotation CB = (valeur d'origine − valeur résiduelle) / durée du contrat ; intérêts = redevance − dotation CB",
+      "exemple": "Dubois : redevance 5 k€ = dotation 4 + intérêts 1 (consommations −5, DA +4, charges financières +1). Corot : redevance 53 000, dotation 200 000 / 5 = 40 000, intérêts 13 000.",
+      "source": "p. 9 et 17",
+      "tombe": [
+       "fi-2021-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b26",
+      "type": "regle",
+      "titre": "Participation des salariés",
+      "texte": "Forme d'intéressement aux bénéfices, obligatoire pour les entreprises de plus de 50 salariés. Juridiquement : prélèvement obligatoire ; économiquement : rémunération supplémentaire du personnel. Retraitement : elle sort du calcul du résultat net et entre dans les charges de personnel.",
+      "source": "p. 10"
+     },
+     {
+      "id": "b27",
+      "type": "exemple",
+      "titre": "Dubois : participation 2 k€",
+      "texte": "Charges de personnel 280 → 282 ; ligne participation 2 → 0.",
+      "source": "p. 10"
+     },
+     {
+      "id": "b28",
+      "type": "formule",
+      "titre": "CAF retraitée",
+      "formule": "CAF retraitée = CAF non retraitée + dotation aux amortissements du crédit-bail",
+      "termes": "Seul le retraitement du crédit-bail modifie la CAF.",
+      "exemple": "Corot : 650 534 + 40 000 = 690 534 €.",
+      "source": "p. 10 et 18"
+     },
+     {
+      "id": "b29",
+      "type": "tableau",
+      "titre": "Corot SA : SIG retraités (€)",
+      "colonnes": [
+       "Élément",
+       "PCG",
+       "Reclassement",
+       "Retraité"
+      ],
+      "lignes": [
+       [
+        "Consommations en provenance de tiers",
+        "2 232 058",
+        "− intérim 220 000 − crédit-bail 53 000",
+        "1 959 058"
+       ],
+       [
+        "Valeur ajoutée",
+        "1 835 536",
+        "",
+        "2 108 536"
+       ],
+       [
+        "Charges de personnel",
+        "808 590",
+        "+ intérim 220 000 + participation 100 000",
+        "1 128 590"
+       ],
+       [
+        "EBE",
+        "1 029 186",
+        "",
+        "982 186"
+       ],
+       [
+        "Dotations aux amortissements et provisions",
+        "130 156",
+        "+ DA crédit-bail 40 000",
+        "170 156"
+       ],
+       [
+        "Résultat d'exploitation",
+        "903 730",
+        "",
+        "816 730"
+       ],
+       [
+        "Charges financières",
+        "38 500",
+        "+ intérêts crédit-bail 13 000",
+        "51 500"
+       ],
+       [
+        "Résultat courant",
+        "877 880",
+        "",
+        "777 880"
+       ],
+       [
+        "Participation",
+        "100 000",
+        "− 100 000",
+        "0"
+       ],
+       [
+        "Résultat net",
+        "606 378",
+        "",
+        "606 378"
+       ]
+      ],
+      "source": "p. 17"
+     },
+     {
+      "id": "b30",
+      "type": "tableau",
+      "titre": "Répartition de la valeur ajoutée (Corot, VA corrigée)",
+      "colonnes": [
+       "Acteur",
+       "€",
+       "%"
+      ],
+      "lignes": [
+       [
+        "Valeur ajoutée corrigée",
+        "2 108 536",
+        "100,0 %"
+       ],
+       [
+        "Personnel",
+        "1 128 590",
+        "53,5 %"
+       ],
+       [
+        "État (impôts et taxes + IS)",
+        "210 860",
+        "10,0 %"
+       ],
+       [
+        "Banque (charges d'intérêts)",
+        "51 500",
+        "2,4 %"
+       ],
+       [
+        "Entreprise",
+        "717 586",
+        "34,0 %"
+       ]
+      ],
+      "source": "p. 18"
+     },
+     {
+      "id": "b31",
+      "type": "liste",
+      "titre": "Culture financière (Corot)",
+      "items": [
+       "Taux de VA (VA / CA) plus élevé dans un cabinet d'expertise comptable que dans un supermarché : le cabinet crée de la valeur par le travail ; le négoce n'a pas de transformation (seulement acheminement et mise à disposition).",
+       "Délocalisation : quand la VA ne suffit pas à rémunérer les deux facteurs, on rémunère moins le travail pour maintenir la rémunération du capital.",
+       "L'EBE intéresse l'actionnaire : indicateur de rémunération du capital, il mesure la capacité à financer les investissements, rembourser les emprunts, rémunérer actionnaires et banques (EBITDA)."
+      ],
+      "source": "p. 18"
+     }
+    ],
+    "source": "p. 8-11 et 16-18"
+   },
+   {
+    "titre": "IV. Commenter les SIG et la CAF : Kamaze SAS",
+    "blocs": [
+     {
+      "id": "b32",
+      "type": "exemple",
+      "titre": "Kamaze SAS (k€, N-2 / N-1 / N)",
+      "texte": "Analyse sur plusieurs exercices. CA +0,9 % en N, production −2,2 % : la production stockée est négative (déstockage) ; le stock déstocké passe dans le CA avec la marge et aurait dû faire monter la VA, ce qui n'est pas le cas. Taux de VA 45,9 % → 45,1 % (−0,8 point). EBE 6 022 / 5 029 / 3 381. CAF 6 402 / 5 252 / 3 977 (additive : RN 3 298 / 2 033 / 2 186 + DA 1 875 / 1 686 / 1 198 + dotations d'exploitation 71 / 434 / 187 + financières 0 / 334 / 164 + exceptionnelles 1 158 / 765 / 242).",
+      "source": "p. 19-20"
+     },
+     {
+      "id": "b33",
+      "type": "etapes",
+      "titre": "Plan de commentaire (Kamaze)",
+      "etapes": [
+       "Indicateurs d'activité en retrait : baisse continue de la production, forte réduction de la VA.",
+       "Profitabilité d'exploitation en diminution : baisse de l'EBE, recul du résultat d'exploitation.",
+       "Amélioration du résultat net : impact négatif du résultat financier, positif du résultat exceptionnel en N.",
+       "Dégradation continue de la CAF."
+      ],
+      "source": "p. 20",
+      "tombe": [
+       "fi-2020-d1-q1-2"
+      ]
+     }
+    ],
+    "source": "p. 19-20"
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Participation obligatoire",
+    "valeur": "plus de 50 salariés",
+    "source": "p. 10"
+   },
+   {
+    "libelle": "Nombre de SIG",
+    "valeur": "7",
+    "source": "p. 4"
+   },
+   {
+    "libelle": "Retraitements BDF",
+    "valeur": "5 (dont 2 hors programme : subventions, impôts et taxes)",
+    "source": "p. 8"
+   },
+   {
+    "libelle": "Corot : CAF / CAF retraitée",
+    "valeur": "650 534 € / 690 534 €",
+    "source": "p. 15 et 18"
+   },
+   {
+    "libelle": "Corot : répartition de la VA",
+    "valeur": "personnel 53,5 % ; État 10,0 % ; banque 2,4 % ; entreprise 34,0 %",
+    "source": "p. 18"
+   },
+   {
+    "libelle": "Kamaze : taux de VA",
+    "valeur": "45,9 % → 45,1 %",
+    "source": "p. 20"
+   }
+  ]
+ },
+ "formules": [
+  {
+   "nom": "CAF par la méthode additive",
+   "formule": "Résultat net + dotations aux amortissements, dépréciations et provisions (681, 686, 687) + VNC des éléments d'actif cédés (657) − reprises (781, 786, 787) − produits de cession (757) − quote-part des subventions d'investissement virée au résultat (747)",
+   "termes": "On annule les charges non décaissables et les produits non encaissables : CAF = RN + charges non décaissables − produits non encaissables."
+  },
+  {
+   "nom": "CAF par la méthode soustractive",
+   "formule": "EBE + autres produits d'exploitation (75, hors 757) + transferts de charges d'exploitation (791) + produits financiers encaissables + produits exceptionnels encaissables − autres charges d'exploitation (65, hors 657) − charges financières décaissables (66) − charges exceptionnelles décaissables − participation (691) − impôt sur les sociétés (695)",
+   "termes": "On ne garde que les produits encaissables et les charges décaissables."
+  },
+  {
+   "nom": "Autofinancement",
+   "formule": "Autofinancement = CAF − dividendes versés sur l'exercice"
+  },
+  {
+   "nom": "Coût d'achat des marchandises vendues",
+   "formule": "Achats de marchandises + variation de stocks de marchandises (SI − SF)",
+   "termes": "Variation positive : déstockage ; négative : stockage."
+  },
+  {
+   "nom": "Production stockée",
+   "formule": "SF − SI des produits finis et en-cours",
+   "termes": "Positive : une partie de la production est stockée et non vendue, ce qui n'est pas forcément un bon signe."
+  },
+  {
+   "nom": "Consommations en provenance de tiers",
+   "formule": "Achats de matières et autres approvisionnements + variation de stocks de ces achats + autres achats et services extérieurs"
+  },
+  {
+   "nom": "Retraitement du crédit-bail",
+   "formule": "Dotation CB = (valeur d'origine − valeur résiduelle) / durée du contrat ; intérêts = redevance − dotation CB"
+  },
+  {
+   "nom": "CAF retraitée",
+   "formule": "CAF retraitée = CAF non retraitée + dotation aux amortissements du crédit-bail",
+   "termes": "Seul le retraitement du crédit-bail modifie la CAF."
+  }
+ ],
+ "cartes": [
+  {
+   "id": "fi-02-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qu'est-ce que la CAF ?",
+   "verso": "La trésorerie potentielle dégagée par l'activité si tous les produits encaissables étaient encaissés et les charges décaissables décaissées ; ressource interne.",
+   "source": "I.A, p. 2",
+   "tombe": [
+    "fi-2025-d1-q1-1"
+   ]
+  },
+  {
+   "id": "fi-02-c02",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "CAF par la méthode additive ?",
+   "verso": "RN + dotations (681, 686, 687) + VNC cédées (657) − reprises (781, 786, 787) − produits de cession (757) − quote-part de subvention (747).",
+   "source": "I.A, p. 2",
+   "tombe": [
+    "fi-2025-d1-q1-2",
+    "fi-2026-d1-q1-2"
+   ]
+  },
+  {
+   "id": "fi-02-c03",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "CAF par la méthode soustractive : point de départ et principe ?",
+   "verso": "EBE + produits encaissables (hors 757) − charges décaissables (hors 657) − participation − IS.",
+   "source": "I.A, p. 3",
+   "tombe": [
+    "fi-2022-d1-q1-1"
+   ]
+  },
+  {
+   "id": "fi-02-c04",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : le prix de cession d'une immobilisation entre dans la CAF.",
+   "verso": "Faux : le PCG le rattache à l'investissement.",
+   "source": "I.A, p. 3"
+  },
+  {
+   "id": "fi-02-c05",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Autofinancement ?",
+   "verso": "CAF − dividendes versés sur l'exercice.",
+   "source": "I.A, p. 4"
+  },
+  {
+   "id": "fi-02-c06",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Que mesure l'EBE ?",
+   "verso": "Le potentiel de trésorerie de l'exploitation, après les salariés et avant le mode de financement (EBITDA).",
+   "source": "I.B, p. 5",
+   "tombe": [
+    "fi-2024-d1-q1-1"
+   ]
+  },
+  {
+   "id": "fi-02-c07",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Que mesure la valeur ajoutée ?",
+   "verso": "La richesse créée par l'activité courante, qui rémunère salariés, banques, associés et État.",
+   "source": "I.B, p. 4",
+   "tombe": [
+    "fi-2020-d1-q1-1"
+   ]
+  },
+  {
+   "id": "fi-02-c08",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "EBE à partir de la VA ?",
+   "verso": "VA + subventions d'exploitation − impôts et taxes − charges de personnel.",
+   "source": "I.D, p. 6",
+   "tombe": [
+    "fi-2025-d1-q1-2",
+    "fi-2026-d1-q1-2"
+   ]
+  },
+  {
+   "id": "fi-02-c09",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Production de l'exercice ?",
+   "verso": "Production vendue + production stockée (SF − SI) + production immobilisée.",
+   "source": "I.C, p. 5"
+  },
+  {
+   "id": "fi-02-c10",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Coût d'achat des marchandises vendues ?",
+   "verso": "Achats de marchandises + (SI − SF).",
+   "source": "I.C, p. 5"
+  },
+  {
+   "id": "fi-02-c11",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : retraiter les SIG modifie le résultat net.",
+   "verso": "Faux : un résultat net différent signale une erreur.",
+   "source": "I.B, p. 5"
+  },
+  {
+   "id": "fi-02-c12",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Pourquoi retraiter l'intérim ?",
+   "verso": "PCG : charge externe ; BDF : charge de personnel (intérimaires assimilés à des salariés).",
+   "source": "II.B, p. 8",
+   "tombe": [
+    "fi-2021-d1-q1-1"
+   ]
+  },
+  {
+   "id": "fi-02-c13",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Retraitement du crédit-bail ?",
+   "verso": "Redevance hors charges externes ; dotation = (VO − VR) / durée en DA ; redevance − dotation en charges financières.",
+   "source": "II.B, p. 9",
+   "tombe": [
+    "fi-2021-d1-q1-3"
+   ]
+  },
+  {
+   "id": "fi-02-c14",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Participation : seuil d'obligation et retraitement ?",
+   "verso": "Plus de 50 salariés ; elle passe en charges de personnel.",
+   "source": "II.B, p. 10"
+  },
+  {
+   "id": "fi-02-c15",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Quel retraitement modifie la CAF, et comment ?",
+   "verso": "Seul le crédit-bail : CAF retraitée = CAF + DAP du crédit-bail.",
+   "source": "II.C, p. 10"
+  },
+  {
+   "id": "fi-02-c16",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Entre qui se répartit la valeur ajoutée ?",
+   "verso": "Personnel, organismes sociaux, État, banques, entreprise.",
+   "source": "II.D, p. 10"
+  },
+  {
+   "id": "fi-02-c17",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Corot : CAF et CAF retraitée ?",
+   "verso": "650 534 € ; 650 534 + 40 000 = 690 534 €.",
+   "source": "Appl. 1-2, p. 15-18"
+  },
+  {
+   "id": "fi-02-c18",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Corot : part du personnel dans la VA corrigée ?",
+   "verso": "1 128 590 / 2 108 536 = 53,5 %.",
+   "source": "Appl. 2, p. 18"
+  },
+  {
+   "id": "fi-02-c19",
+   "niveau": "bonus",
+   "type": "retenir",
+   "recto": "Pourquoi parle-t-on de « capacité » d'autofinancement ?",
+   "verso": "Les provisions réintégrées couvrent parfois des risques qui seront décaissés : vision optimiste.",
+   "source": "Appl. 3, p. 18"
+  },
+  {
+   "id": "fi-02-c20",
+   "niveau": "bonus",
+   "type": "retenir",
+   "recto": "Pourquoi un cabinet comptable a-t-il un taux de VA plus élevé qu'un supermarché ?",
+   "verso": "Il crée de la valeur par le travail ; le négoce ne transforme pas.",
+   "source": "Appl. 3, p. 18"
+  },
+  {
+   "id": "fi-02-c21",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Kamaze : CA +0,9 %, production −2,2 %. Explication ?",
+   "verso": "Déstockage (production stockée négative).",
+   "source": "Appl. 4, p. 20"
+  },
+  {
+   "id": "fi-02-c22",
+   "niveau": "bonus",
+   "type": "retenir",
+   "recto": "Production stockée positive : bon signe ?",
+   "verso": "Pas forcément : une partie de la production n'a pas été vendue.",
+   "source": "I.C, p. 5"
+  },
+  {
+   "id": "fi-02-c23",
+   "niveau": "bonus",
+   "type": "retenir",
+   "recto": "Valeur d'origine des immobilisations cédées dans la liasse ?",
+   "verso": "2054 cadre B, diminutions − prêts et immobilisations financières.",
+   "source": "I.A, p. 4"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Calcul de la CAF (méthode soustractive ou additive)",
+   "question": "Retrouver l'EBE et calculer la CAF 2024.",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fi-2025-d1-q1-2",
+   "fois": 4
+  },
+  {
+   "regle": "CAF par la méthode soustractive à partir de l'EBE",
+   "question": "Utilité de la CAF et calcul par la méthode soustractive (à partir de l'EBE).",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "fi-2022-d1-q1-1",
+   "fois": 4
+  },
+  {
+   "regle": "Calculer la CAF (méthode additive) pour justifier le tableau emplois-ressources",
+   "question": "Justifier dividendes, remboursements, CAF, acquisitions et cessions du tableau emplois-ressources. — Corrigé (Compta Online, non officiel) vérifié : dividendes = 4 847 − 4 025 − 141 = 681 ; remboursement = 304 400 − 267 000 = 37 400 (hors ICNE) ; CAF = 3 233 + 101 945 − 900 + 4 428 − 4 150 = 104 556 (même résultat par l'EBE) ; acquisitions = 2 738 664 + 6 278 − 2 740 830 = 4 112 ; cessions 4 150.",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fi-2026-d1-q1-2",
+   "fois": 4
+  },
+  {
+   "regle": "Signification et calcul de l'EBE",
+   "question": "Pertinence de l'EBE pour le diagnostic ; le calculer pour 2023.",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "fi-2024-d1-q1-1",
+   "fois": 3
+  },
+  {
+   "regle": "Choisir des SIG pertinents selon l'activité (VA, EBE, résultat d'exploitation)",
+   "question": "Conseiller deux SIG et deux ratios de profitabilité pertinents (entreprise industrielle) et justifier.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "fi-2020-d1-q1-1",
+   "fois": 2
+  },
+  {
+   "regle": "Calculer et commenter les SIG et leur évolution",
+   "question": "Calculer et interpréter ces SIG et ratios sur deux ans, avec le taux d'évolution des SIG.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fi-2020-d1-q1-2",
+   "fois": 2
+  },
+  {
+   "regle": "EBE contre CAF : point commun et différence",
+   "question": "Un point commun et une différence entre EBE et CAF.",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "fi-2025-d1-q1-1",
+   "fois": 1
+  },
+  {
+   "regle": "SIG retraités : intérêt et commentaire",
+   "question": "Intérêt d'un tableau de SIG retraités ; le commenter avec des soldes et 2 ratios de profitabilité sur deux ans.",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "fi-2021-d1-q1-1",
+   "fois": 1
+  },
+  {
+   "regle": "Retraitement du crédit-bail",
+   "question": "Justifier les acquisitions d'immobilisations et compléter le tableau de financement avec retraitement du crédit-bail (parties I et II).",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fi-2021-d1-q1-3",
+   "fois": 1
+  },
+  {
+   "regle": "EBE : trésorerie potentielle seulement",
+   "question": "Expliquer pourquoi l'EBE ne suffit pas pour apprécier la trésorerie d'exploitation et l'intérêt du flux de trésorerie d'exploitation.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fi-2020-d1-q1-3",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "La CAF est la notion la plus souvent tombée du chapitre (2022, 2025, 2026) ; l'EBE et les SIG suivent (2020, 2024, 2025).",
+ "points_cles": [
+  {
+   "texte": "Définition de la CAF ; ressource interne ; interprétation."
+  },
+  {
+   "texte": "CAF additive et soustractive avec les numéros de comptes ; 757 exclu."
+  },
+  {
+   "texte": "CAF depuis la liasse (2054, 2055, 2056) et équation des subventions."
+  },
+  {
+   "texte": "Autofinancement = CAF − dividendes."
+  },
+  {
+   "texte": "Les 7 SIG, leur formule et leur signification."
+  },
+  {
+   "texte": "CAMV, production de l'exercice, production stockée, consommations."
+  },
+  {
+   "texte": "Retraitements BDF : intérim, crédit-bail (dotation et intérêts), participation (> 50 salariés)."
+  },
+  {
+   "texte": "CAF retraitée = CAF + DAP du crédit-bail ; répartition de la VA."
+  },
+  {
+   "texte": "Commenter : activité, profitabilité d'exploitation, résultat net, CAF (Kamaze)."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "La CAF : définition, deux méthodes, liasse",
+   "parties": "I.A (p. 2-4)"
+  },
+  {
+   "titre": "Les SIG du PCG",
+   "parties": "I.B à I.E (p. 4-7)"
+  },
+  {
+   "titre": "Les SIG retraités et la répartition de la VA",
+   "parties": "II (p. 8-11)"
+  },
+  {
+   "titre": "Corot SA : refaire les applications 1 à 3",
+   "parties": "III à V (p. 12-18)"
+  },
+  {
+   "titre": "Kamaze SAS : commenter SIG et CAF",
+   "parties": "VI (p. 19-20)"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "fi-02-s1",
+   "invente": true,
+   "matiere": "fi",
+   "chapitres": [
+    "fi-02"
+   ],
+   "titre": "Analyse de l'activité de la SA Ferlane",
+   "duree": 180,
+   "documents": "Aucun document autorisé. Calculatrice en mode examen (ou type « collège »).",
+   "consignes": "Sujet inventé à partir du cours du chapitre 2 (ce n'est pas un sujet officiel). 3 dossiers indépendants. Les calculs doivent apparaître.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "SIG et CAF",
+     "points": 9,
+     "contexte": "La SA Ferlane fabrique des menuiseries en aluminium et revend des accessoires (poignées, volets) achetés à des fournisseurs. Le directeur financier vous confie l'analyse de l'exercice N.",
+     "annexes": [
+      {
+       "titre": "Annexe 1 · Compte de résultat N (k€)",
+       "colonnes": [
+        "Charges",
+        "N",
+        "Produits",
+        "N"
+       ],
+       "lignes": [
+        [
+         "Achats de marchandises",
+         "1 200",
+         "Ventes de marchandises",
+         "1 800"
+        ],
+        [
+         "Variation de stocks de marchandises",
+         "−40",
+         "Production vendue",
+         "6 400"
+        ],
+        [
+         "Achats de matières premières",
+         "2 300",
+         "Production stockée",
+         "−60"
+        ],
+        [
+         "Variation de stocks de matières",
+         "30",
+         "Production immobilisée",
+         "80"
+        ],
+        [
+         "Autres achats et charges externes (dont intérim 180, redevance de crédit-bail 95)",
+         "1 150",
+         "Subventions d'exploitation",
+         "20"
+        ],
+        [
+         "Impôts et taxes",
+         "110",
+         "Reprises sur dépréciations d'exploitation",
+         "35"
+        ],
+        [
+         "Salaires et traitements",
+         "1 420",
+         "Autres produits (hors 757)",
+         "15"
+        ],
+        [
+         "Charges sociales",
+         "590",
+         "Produits de cession (757)",
+         "60"
+        ],
+        [
+         "Dotations aux amortissements",
+         "310",
+         "Produits financiers (intérêts reçus)",
+         "12"
+        ],
+        [
+         "Dotations aux dépréciations d'exploitation",
+         "45",
+         "Reprises sur provisions financières",
+         "8"
+        ],
+        [
+         "VNC des éléments cédés (657)",
+         "70",
+         "Produits exceptionnels sur opérations de gestion",
+         "10"
+        ],
+        [
+         "Autres charges",
+         "25",
+         "Quote-part de subvention virée au résultat (747)",
+         "15"
+        ],
+        [
+         "Charges financières (intérêts)",
+         "90",
+         "",
+         ""
+        ],
+        [
+         "Charges exceptionnelles sur opérations de gestion",
+         "6",
+         "",
+         ""
+        ],
+        [
+         "Participation des salariés",
+         "40",
+         "",
+         ""
+        ],
+        [
+         "Impôt sur les bénéfices",
+         "290",
+         "",
+         ""
+        ]
+       ],
+       "note": "Le crédit-bail porte sur une presse de 400 k€, contrat de 5 ans, valeur résiduelle nulle. Ferlane compte 85 salariés."
+      }
+     ],
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Présentez le tableau des soldes intermédiaires de gestion de N (PCG)."
+      },
+      {
+       "num": "1.2",
+       "points": 2.5,
+       "texte": "Calculez la CAF par les deux méthodes. Rappelez pourquoi les produits de cession en sont exclus."
+      },
+      {
+       "num": "1.3",
+       "points": 1.5,
+       "texte": "Les dividendes versés en N s'élèvent à 120 k€. Calculez l'autofinancement et commentez."
+      },
+      {
+       "num": "1.4",
+       "points": 2,
+       "texte": "Expliquez pourquoi l'EBE intéresse particulièrement l'actionnaire et pourquoi la CAF est une vision « optimiste »."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Les SIG retraités",
+     "points": 7,
+     "contexte": "La banque de Ferlane raisonne avec les retraitements de la Banque de France.",
+     "annexes": [],
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 1.5,
+       "texte": "Justifiez les trois retraitements à opérer."
+      },
+      {
+       "num": "2.2",
+       "points": 3,
+       "texte": "Présentez les SIG retraités jusqu'au résultat net et la CAF retraitée."
+      },
+      {
+       "num": "2.3",
+       "points": 2.5,
+       "texte": "Répartissez la valeur ajoutée retraitée entre les acteurs et commentez."
+      }
+     ]
+    },
+    {
+     "num": 3,
+     "titre": "Commenter l'évolution",
+     "points": 4,
+     "contexte": "Données de Ferlane sur trois ans.",
+     "annexes": [
+      {
+       "titre": "Annexe 2 · Indicateurs (k€)",
+       "colonnes": [
+        "",
+        "N-2",
+        "N-1",
+        "N"
+       ],
+       "lignes": [
+        [
+         "Chiffre d'affaires",
+         "7 600",
+         "7 900",
+         "8 200"
+        ],
+        [
+         "Production de l'exercice",
+         "6 500",
+         "6 480",
+         "6 420"
+        ],
+        [
+         "Valeur ajoutée",
+         "3 650",
+         "3 560",
+         "à reprendre du dossier 1"
+        ],
+        [
+         "EBE",
+         "1 520",
+         "1 380",
+         "à reprendre du dossier 1"
+        ],
+        [
+         "CAF",
+         "1 100",
+         "1 010",
+         "à reprendre du dossier 1"
+        ]
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "num": "3.1",
+       "points": 1,
+       "texte": "Calculez le taux de valeur ajoutée sur les trois ans (VA / CA)."
+      },
+      {
+       "num": "3.2",
+       "points": 3,
+       "texte": "Rédigez un commentaire structuré de l'évolution de l'activité, de la profitabilité et de la CAF."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Marge commerciale = 1 800 − (1 200 − 40) = 640.",
+      "Production de l'exercice = 6 400 − 60 + 80 = 6 420.",
+      "Consommations en provenance de tiers = 2 300 + 30 + 1 150 = 3 480.",
+      "VA = 640 + 6 420 − 3 480 = 3 580.",
+      "EBE = 3 580 + subventions (20 + quote-part 747 de 15, rangée par le cours dans les subventions d'exploitation) − 110 − (1 420 + 590) = 1 495.",
+      "Résultat d'exploitation = 1 495 + 35 + 15 + 60 (757, autres produits d'exploitation) − 310 − 45 − 70 (657) − 25 = 1 155.",
+      "Résultat financier = 12 + 8 − 90 = −70 ; RCAI = 1 155 − 70 = 1 085.",
+      "Résultat exceptionnel = 10 − 6 = 4 ; résultat net = 1 085 + 4 − 40 − 290 = 759, égal à produits (8 395) − charges (7 636)."
+     ],
+     "calculs": [
+      {
+       "titre": "Tableau des SIG (k€)",
+       "colonnes": [
+        "SIG",
+        "N"
+       ],
+       "lignes": [
+        [
+         "Marge commerciale",
+         "640"
+        ],
+        [
+         "Production de l'exercice",
+         "6 420"
+        ],
+        [
+         "Valeur ajoutée",
+         "3 580"
+        ],
+        [
+         "EBE",
+         "1 495"
+        ],
+        [
+         "Résultat d'exploitation",
+         "1 155"
+        ],
+        [
+         "Résultat financier",
+         "−70"
+        ],
+        [
+         "RCAI",
+         "1 085"
+        ],
+        [
+         "Résultat exceptionnel",
+         "4"
+        ],
+        [
+         "Résultat net",
+         "759"
+        ]
+       ]
+      }
+     ],
+     "bareme": "0,25 par solde juste et 0,75 pour la cohérence (résultat net vérifié par différence produits − charges)."
+    },
+    "1.2": {
+     "texte": [
+      "Méthode additive : 759 + 310 + 45 + 70 − 35 − 8 − 60 − 15 = 1 066.",
+      "Méthode soustractive : EBE 1 495 − 15 (747 inclus dans l'EBE, non encaissable) + 15 autres produits − 25 autres charges + 12 produits financiers encaissables − 90 charges financières + 10 − 6 − 40 − 290 = 1 066.",
+      "Le produit de cession entraîne une entrée de trésorerie mais le PCG le rattache à la fonction investissement : il est exclu de la CAF."
+     ],
+     "bareme": "1 par méthode ; 0,5 pour la justification du 757."
+    },
+    "1.3": {
+     "texte": [
+      "Autofinancement = 1 066 − 120 = 946 k€.",
+      "Ferlane conserve près de 89 % de sa CAF pour financer ses investissements et rembourser ses emprunts : forte capacité de financement interne, qui limite le recours aux ressources externes."
+     ],
+     "bareme": "0,5 calcul ; 1 commentaire."
+    },
+    "1.4": {
+     "texte": [
+      "L'EBE mesure le potentiel de trésorerie de l'exploitation avant le mode de financement : c'est l'indicateur de rémunération du capital, qui montre la capacité à financer les investissements, rembourser les emprunts et rémunérer actionnaires et banques (EBITDA).",
+      "La CAF ajoute au résultat toutes les dotations aux provisions, alors que certaines couvrent des risques réels qui seront décaissés : c'est une capacité, vision optimiste de l'autofinancement."
+     ],
+     "bareme": "1 + 1."
+    },
+    "2.1": {
+     "texte": [
+      "Intérim (180) : charge externe pour le PCG, charge de personnel pour la BDF (intérimaires assimilés à des salariés).",
+      "Crédit-bail (95) : on fait comme si Ferlane était propriétaire et avait emprunté : dotation et intérêts.",
+      "Participation (40) : obligatoire (85 salariés > 50), rémunération supplémentaire du personnel : en charges de personnel."
+     ],
+     "bareme": "0,5 par retraitement."
+    },
+    "2.2": {
+     "texte": [
+      "Dotation crédit-bail = 400 / 5 = 80 ; intérêts = 95 − 80 = 15.",
+      "Consommations retraitées = 3 480 − 180 − 95 = 3 205 ; VA retraitée = 640 + 6 420 − 3 205 = 3 855.",
+      "Charges de personnel retraitées = 2 010 + 180 + 40 = 2 230 ; EBE retraité = 3 855 + 35 − 110 − 2 230 = 1 550.",
+      "Résultat d'exploitation retraité = 1 155 − 80 + 95 − 40 = 1 130 (soit 1 550 + 35 + 15 + 60 − 390 − 45 − 70 − 25).",
+      "Charges financières retraitées = 90 + 15 = 105 ; RCAI retraité = 1 130 + 20 − 105 = 1 045.",
+      "Résultat net = 1 045 + 4 − 0 − 290 = 759 : inchangé.",
+      "CAF retraitée = 1 066 + 80 = 1 146."
+     ],
+     "bareme": "0,5 dotation/intérêts ; 0,5 VA ; 0,75 EBE ; 0,75 résultats ; 0,5 CAF."
+    },
+    "2.3": {
+     "texte": [
+      "Personnel 2 230 / 3 855 = 57,8 % ; État (110 + 290) = 400, soit 10,4 % ; banques 105, soit 2,7 % ; entreprise 3 855 − 2 230 − 400 − 105 = 1 120, soit 29,1 %.",
+      "Le personnel absorbe plus de la moitié de la richesse créée, ce qui est normal pour une activité de fabrication ; la part conservée par l'entreprise (29 %) lui permet de s'autofinancer ; la part des banques est faible : endettement limité."
+     ],
+     "bareme": "1,5 calculs ; 1 commentaire."
+    },
+    "3.1": {
+     "texte": [
+      "N-2 : 3 650 / 7 600 = 48,0 % ; N-1 : 3 560 / 7 900 = 45,1 % ; N : 3 580 / 8 200 = 43,7 %."
+     ],
+     "bareme": "1."
+    },
+    "3.2": {
+     "texte": [
+      "Activité : le CA progresse (+3,9 % puis +3,8 %) mais la production de l'exercice recule légèrement : Ferlane déstocke (production stockée négative en N) et la croissance repose sur le négoce.",
+      "Création de richesse : le taux de VA baisse de plus de 4 points : l'entreprise intègre moins de valeur (part croissante du négoce, consommations en hausse).",
+      "Profitabilité : l'EBE retombe de 1 520 à 1 380 puis remonte à 1 495 ; il reste inférieur à N-2.",
+      "CAF : 1 100, 1 010 puis 1 066 : légère reprise en N, sans retrouver N-2.",
+      "Conclusion : activité commerciale dynamique mais création de valeur en recul ; surveiller les consommations et la politique de stockage."
+     ],
+     "bareme": "0,75 par axe ; 0,75 conclusion."
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "Corot, CAF additive : la liste du cours (reprises financières 20 000, reprises exceptionnelles 8 000, « + quote part 20 000 », dotations exceptionnelles 20 000) donne 690 534 et non 650 534.",
+   "raison": "Avec les comptes de la balance : − reprises financières 8 000 − reprises réglementées 40 000 + dotations réglementées 20 000 (sans « quote part ») = 650 534, le résultat de la méthode soustractive."
+  },
+  {
+   "texte": "Corot, résumé des SIG : produits financiers 24 650 et résultat financier −13 850.",
+   "raison": "Le tableau détaillé donne 4 650 + 8 000 = 12 650 et 12 650 − 38 500 = −25 850 (877 880 = 903 730 − 25 850)."
+  },
+  {
+   "texte": "Corot : subventions d'exploitation 30 000 (compte 741 de la balance) contre 10 000 dans les SIG.",
+   "raison": "Balance en image peu lisible ; 10 000 est le montant qui redonne l'EBE du cours."
+  },
+  {
+   "texte": "Exemple Dubois crédit-bail : consommations 413 → « 407 » après retrait de 5 k€.",
+   "raison": "413 − 5 = 408 ; lecture d'une image peu nette."
+  },
+  {
+   "texte": "Pages 10, 11 et 12 (schémas et tableaux en image) en partie illisibles.",
+   "raison": "Contenu repris du texte du cours quand il existe."
+  }
+ ]
+}

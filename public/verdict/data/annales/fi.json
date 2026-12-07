@@ -1,0 +1,1752 @@
+{
+ "matiere": "fi",
+ "maj": "2026-12-05",
+ "sessions": [
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "sessions_detail": [
+  "2020 (Mondoux)",
+  "2021 (Daniel / Pablo)",
+  "2022 (Lepoix)",
+  "2023 (Delmar)",
+  "2024 (Bati Construction)",
+  "2024 NC (Cory), second sujet de la session 2024",
+  "2025 (Payet)",
+  "2026 (InfoPro)"
+ ],
+ "manquantes": [],
+ "remarques": [
+  "Session 2019 exclue à la demande de Tony : elle est antérieure à la réforme.",
+  "2026 : sujet et proposition de corrigé de Compta Online déposés par Tony dans le Projet ; corrigé non officiel. Calculs vérifiés le 5 décembre 2026 : les erreurs et remarques sont dans le champ verification des questions.",
+  "Sujet zéro 2027 (Payet) lu mais non compté comme « déjà tombé » : ce n'est pas une session d'examen.",
+  "Sujets 2021, 2024, 2025 et corrigés 2024, 2025, NC 2024 scannés : lus par reconnaissance de caractères."
+ ],
+ "questions": [
+  {
+   "id": "fi-2020-d1-q1-1",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Conseiller deux SIG et deux ratios de profitabilité pertinents (entreprise industrielle) et justifier.",
+   "regles": [
+    "Signification des SIG (production, VA, EBE, résultat d'exploitation)",
+    "Ratios de profitabilité (EBE/CA, RN/CA, VA/CA, FP/VA)"
+   ],
+   "chapitres": [
+    "fi-02",
+    "fi-06"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2020-d1-q1-2",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Calculer et interpréter ces SIG et ratios sur deux ans, avec le taux d'évolution des SIG.",
+   "regles": [
+    "Calcul des SIG du PCG",
+    "Taux d'évolution",
+    "Ratios de profitabilité"
+   ],
+   "chapitres": [
+    "fi-02",
+    "fi-06"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2020-d1-q1-3",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Expliquer pourquoi l'EBE ne suffit pas pour apprécier la trésorerie d'exploitation et l'intérêt du flux de trésorerie d'exploitation.",
+   "regles": [
+    "EBE = trésorerie potentielle",
+    "ETE = EBE − variation du BFRE"
+   ],
+   "chapitres": [
+    "fi-02",
+    "fi-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2020-d1-q1-4",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Calculer le flux de trésorerie d'exploitation 2019 et juger s'il est suffisant.",
+   "regles": [
+    "ETE = EBE − ΔBFRE",
+    "Usages du flux d'exploitation (intérêts, dividendes, investissements, remboursements)"
+   ],
+   "chapitres": [
+    "fi-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2020-d1-q1-5",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Expliquer l'intérêt du bilan financier et présenter ses éléments.",
+   "regles": [
+    "Bilan financier : liquidité/exigibilité, valeur de marché, actifs fictifs"
+   ],
+   "chapitres": [
+    "fi-01"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2020-d1-q1-6",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.6",
+   "question": "Construire le bilan financier 2019.",
+   "regles": [
+    "Bilan financier : retraitements (plus-values, actifs fictifs, dividendes, échéances)"
+   ],
+   "chapitres": [
+    "fi-01"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2020-d1-q1-7",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.7",
+   "question": "Évaluer le risque financier : fonds de roulement financier, liquidité générale, liquidité immédiate.",
+   "regles": [
+    "FR financier = capitaux permanents − actif à plus d'un an",
+    "Ratios de liquidité"
+   ],
+   "chapitres": [
+    "fi-06"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2020-d2-q2-1",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Présenter le budget de trésorerie : objectifs et étapes d'élaboration.",
+   "regles": [
+    "Budget de trésorerie"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : gestion de la trésorerie"
+  },
+  {
+   "id": "fi-2020-d2-q2-2",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Construire le budget de trésorerie du dernier trimestre.",
+   "regles": [
+    "Budget de trésorerie"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : gestion de la trésorerie"
+  },
+  {
+   "id": "fi-2020-d2-q2-3",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Commenter le budget et proposer des mesures d'équilibrage.",
+   "regles": [
+    "Équilibrage de la trésorerie"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : gestion de la trésorerie"
+  },
+  {
+   "id": "fi-2020-d3-q3-1",
+   "annee": 2020,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Intérêts et limite du BFRE normatif.",
+   "regles": [
+    "BFRE normatif"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : BFRE normatif"
+  },
+  {
+   "id": "fi-2020-d3-q3-2",
+   "annee": 2020,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Calculer le BFRE normatif en jours de CA HT et en euros.",
+   "regles": [
+    "BFRE normatif"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : BFRE normatif"
+  },
+  {
+   "id": "fi-2020-d3-q3-3",
+   "annee": 2020,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Analyser l'incidence du BFRE normatif sur la trésorerie et proposer des solutions.",
+   "regles": [
+    "BFRE normatif"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : BFRE normatif"
+  },
+  {
+   "id": "fi-2021-d1-q1-1",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Intérêt d'un tableau de SIG retraités ; le commenter avec des soldes et 2 ratios de profitabilité sur deux ans.",
+   "regles": [
+    "SIG retraités (intérim, crédit-bail, participation)",
+    "Ratios de profitabilité"
+   ],
+   "chapitres": [
+    "fi-02",
+    "fi-06"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2021-d1-q1-2",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "En quoi le tableau de financement complète l'analyse des SIG.",
+   "regles": [
+    "Tableau de financement (emplois et ressources)"
+   ],
+   "chapitres": [
+    "fi-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2021-d1-q1-3",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Justifier les acquisitions d'immobilisations et compléter le tableau de financement avec retraitement du crédit-bail (parties I et II).",
+   "regles": [
+    "Tableau de financement parties I et II",
+    "Retraitement du crédit-bail"
+   ],
+   "chapitres": [
+    "fi-05",
+    "fi-02"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2021-d1-q1-4",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Analyser la variation de trésorerie à l'aide des deux parties du tableau de financement.",
+   "regles": [
+    "Commentaire du tableau de financement"
+   ],
+   "chapitres": [
+    "fi-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2021-d1-q1-5",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Note : en quoi une analyse par les flux de trésorerie compléterait le diagnostic.",
+   "regles": [
+    "Tableau des flux de trésorerie"
+   ],
+   "chapitres": [
+    "fi-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2021-d2-q2-1",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Justifier CAF d'exploitation et flux nets de trésorerie prévisionnels ; différence entre les deux.",
+   "regles": [
+    "CAF d'exploitation d'un projet",
+    "FNT"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2021-d2-q2-2",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Vérifier le coût du capital et préciser son utilité.",
+   "regles": [
+    "Coût du capital"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2021-d2-q2-3",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Calculer la VAN et un autre critère ; interpréter.",
+   "regles": [
+    "VAN, TRI, délai de récupération, IP"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2021-d2-q2-4",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Deux critères non financiers de faisabilité du projet.",
+   "regles": [
+    "Critères non financiers"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2021-d3-q3-1",
+   "annee": 2021,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Deux avantages et deux inconvénients de l'endettement.",
+   "regles": [
+    "Financement par emprunt"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : financement"
+  },
+  {
+   "id": "fi-2021-d3-q3-2",
+   "annee": 2021,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Calculer le coût du crédit-bail.",
+   "regles": [
+    "Coût du crédit-bail"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : financement"
+  },
+  {
+   "id": "fi-2021-d3-q3-3",
+   "annee": 2021,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Conclure sur le financement à privilégier.",
+   "regles": [
+    "Choix de financement"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : financement"
+  },
+  {
+   "id": "fi-2021-d4-q4-1",
+   "annee": 2021,
+   "dossier": 4,
+   "numero": "4.1",
+   "question": "Calculer les rentabilités mensuelles d'une action et commenter.",
+   "regles": [
+    "Rentabilité d'un titre"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : marchés financiers et placements"
+  },
+  {
+   "id": "fi-2021-d4-q4-2",
+   "annee": 2021,
+   "dossier": 4,
+   "numero": "4.2",
+   "question": "Rentabilité moyenne espérée et risque (écart type) du titre.",
+   "regles": [
+    "Espérance et écart type"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : marchés financiers et placements"
+  },
+  {
+   "id": "fi-2021-d4-q4-3",
+   "annee": 2021,
+   "dossier": 4,
+   "numero": "4.3",
+   "question": "Conseiller pour un portefeuille à risque limité.",
+   "regles": [
+    "Diversification"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : marchés financiers et placements"
+  },
+  {
+   "id": "fi-2022-d1-q1-1",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Utilité de la CAF et calcul par la méthode soustractive (à partir de l'EBE).",
+   "regles": [
+    "CAF méthode soustractive"
+   ],
+   "chapitres": [
+    "fi-02"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2022-d1-q1-2",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Calculer et interpréter le degré d'endettement et la capacité de remboursement (deux ratios).",
+   "regles": [
+    "Taux d'endettement",
+    "Capacité de remboursement (dettes financières / CAF)"
+   ],
+   "chapitres": [
+    "fi-06"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2022-d1-q1-3",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Intérêt du flux de trésorerie lié à l'activité en complément de la CAF.",
+   "regles": [
+    "CAF ≠ trésorerie réelle ; flux lié à l'activité"
+   ],
+   "chapitres": [
+    "fi-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2022-d1-q1-4",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Déterminer le flux de trésorerie lié à l'activité et le flux lié aux opérations d'investissement.",
+   "regles": [
+    "Tableau des flux de trésorerie (activité, investissement)"
+   ],
+   "chapitres": [
+    "fi-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2022-d1-q1-5",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Commentaire structuré sur les deux axes (endettement, trésorerie).",
+   "regles": [
+    "Synthèse du diagnostic"
+   ],
+   "chapitres": [
+    "fi-07",
+    "fi-06",
+    "fi-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2022-d2-q2-1",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Justifier la CAF d'exploitation et le flux net de trésorerie d'une année.",
+   "regles": [
+    "CAF d'exploitation d'un projet"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2022-d2-q2-2",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Intérêt du TRI et équation permettant de le calculer.",
+   "regles": [
+    "TRI"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2022-d2-q2-3",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Deux autres critères de choix ; en calculer un.",
+   "regles": [
+    "Critères de choix d'investissement"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2022-d2-q2-4",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Conclure sur l'opportunité du projet.",
+   "regles": [
+    "Décision d'investissement"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2022-d3-q3-1",
+   "annee": 2022,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Note : importance du plan de financement (deux objectifs).",
+   "regles": [
+    "Plan de financement"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : financement"
+  },
+  {
+   "id": "fi-2022-d3-q3-2",
+   "annee": 2022,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Compléter le plan de financement sur trois ans.",
+   "regles": [
+    "Plan de financement"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : financement"
+  },
+  {
+   "id": "fi-2022-d3-q3-3",
+   "annee": 2022,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Commenter le plan et proposer trois solutions d'équilibre.",
+   "regles": [
+    "Plan de financement"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : financement"
+  },
+  {
+   "id": "fi-2022-d4-q4-1",
+   "annee": 2022,
+   "dossier": 4,
+   "numero": "4.1",
+   "question": "Rentabilité moyenne et risque d'un titre.",
+   "regles": [
+    "Espérance et écart type"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : marchés financiers et placements"
+  },
+  {
+   "id": "fi-2022-d4-q4-2",
+   "annee": 2022,
+   "dossier": 4,
+   "numero": "4.2",
+   "question": "Deux autres indicateurs de comparaison de performance des titres.",
+   "regles": [
+    "Indicateurs de performance (coefficient de variation, bêta…)"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : marchés financiers et placements"
+  },
+  {
+   "id": "fi-2022-d4-q4-3",
+   "annee": 2022,
+   "dossier": 4,
+   "numero": "4.3",
+   "question": "Conseiller sur la composition du portefeuille.",
+   "regles": [
+    "Choix de portefeuille"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : marchés financiers et placements"
+  },
+  {
+   "id": "fi-2023-d1-q1-1",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Utilité du bilan fonctionnel ; l'établir avec retraitements et reclassements.",
+   "regles": [
+    "Bilan fonctionnel : retraitements et reclassements"
+   ],
+   "chapitres": [
+    "fi-04"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2023-d1-q1-2",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Calculer FRNG, BFRE, BFRHE et trésorerie nette.",
+   "regles": [
+    "FRNG",
+    "BFRE",
+    "BFRHE",
+    "Trésorerie nette"
+   ],
+   "chapitres": [
+    "fi-04"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2023-d1-q1-3",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "En quoi le tableau de financement complète l'analyse fonctionnelle.",
+   "regles": [
+    "Limites du bilan fonctionnel ; tableau de financement"
+   ],
+   "chapitres": [
+    "fi-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2023-d1-q1-4",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Retrouver distributions mises en paiement, remboursements de dettes financières et augmentation des autres capitaux propres du tableau de financement.",
+   "regles": [
+    "Calcul des postes du tableau de financement"
+   ],
+   "chapitres": [
+    "fi-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2023-d1-q1-5",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Commentaire structuré sur les préoccupations de la dirigeante.",
+   "regles": [
+    "Synthèse du diagnostic"
+   ],
+   "chapitres": [
+    "fi-07",
+    "fi-04",
+    "fi-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2023-d2-q2-1",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Utilité du budget de trésorerie pour répondre à l'attente de la dirigeante.",
+   "regles": [
+    "Budget de trésorerie"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : gestion de la trésorerie"
+  },
+  {
+   "id": "fi-2023-d2-q2-2",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Budget des décaissements du 4e trimestre et budget de trésorerie.",
+   "regles": [
+    "Budget de trésorerie"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : gestion de la trésorerie"
+  },
+  {
+   "id": "fi-2023-d2-q2-3",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Analyser et conseiller sur les actions correctrices.",
+   "regles": [
+    "Équilibrage de la trésorerie"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : gestion de la trésorerie"
+  },
+  {
+   "id": "fi-2023-d3-q3-1",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Justifier l'approche normative du BFRE.",
+   "regles": [
+    "BFRE normatif"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : BFRE normatif"
+  },
+  {
+   "id": "fi-2023-d3-q3-2",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "BFRE normatif en jours de CA HT et en euros.",
+   "regles": [
+    "BFRE normatif"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : BFRE normatif"
+  },
+  {
+   "id": "fi-2023-d3-q3-3",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Deux solutions pour réduire le besoin de financement lié aux clients.",
+   "regles": [
+    "BFRE normatif"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : BFRE normatif"
+  },
+  {
+   "id": "fi-2023-d3-q3-4",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.4",
+   "question": "Impact d'une baisse de 5 jours du délai clients ; commenter.",
+   "regles": [
+    "BFRE normatif"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : BFRE normatif"
+  },
+  {
+   "id": "fi-2023-d4-q4-1",
+   "annee": 2023,
+   "dossier": 4,
+   "numero": "4.1",
+   "question": "Intérêt d'un taux d'actualisation ; le calculer (structure des ressources).",
+   "regles": [
+    "Coût du capital"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2023-d4-q4-2",
+   "annee": 2023,
+   "dossier": 4,
+   "numero": "4.2",
+   "question": "Chiffrer le capital investi.",
+   "regles": [
+    "Capital investi"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2023-d4-q4-3",
+   "annee": 2023,
+   "dossier": 4,
+   "numero": "4.3",
+   "question": "Déterminer la VAN à 10 %.",
+   "regles": [
+    "VAN"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2023-d4-q4-4",
+   "annee": 2023,
+   "dossier": 4,
+   "numero": "4.4",
+   "question": "Conclure et proposer 2 critères non financiers.",
+   "regles": [
+    "Critères non financiers"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2024-d1-q1-1",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Pertinence de l'EBE pour le diagnostic ; le calculer pour 2023.",
+   "regles": [
+    "Signification et calcul de l'EBE"
+   ],
+   "chapitres": [
+    "fi-02"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2024-d1-q1-2",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Pourquoi le suivi de l'évolution du BFRE est essentiel (BTP).",
+   "regles": [
+    "BFRE et trésorerie"
+   ],
+   "chapitres": [
+    "fi-04",
+    "fi-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2024-d1-q1-3",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Compléter le tableau de flux de trésorerie 2023.",
+   "regles": [
+    "Tableau des flux de trésorerie"
+   ],
+   "chapitres": [
+    "fi-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2024-d1-q1-4",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Diagnostic financier expliquant l'évolution de la trésorerie.",
+   "regles": [
+    "Synthèse du diagnostic"
+   ],
+   "chapitres": [
+    "fi-07",
+    "fi-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2024-d2-q2-1",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Risque d'exploitation : seuil de rentabilité et indice de sécurité ; interpréter.",
+   "regles": [
+    "Seuil de rentabilité",
+    "Indice de sécurité"
+   ],
+   "chapitres": [
+    "fi-03"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2024-d2-q2-2",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Proposer un autre indicateur du risque d'exploitation (levier d'exploitation).",
+   "regles": [
+    "Levier d'exploitation"
+   ],
+   "chapitres": [
+    "fi-03"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2024-d2-q2-3",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Définir la rentabilité économique et la calculer après IS.",
+   "regles": [
+    "Rentabilité économique"
+   ],
+   "chapitres": [
+    "fi-03"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2024-d2-q2-4",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Taux d'intérêt des dettes financières ; rentabilité financière (effet de levier).",
+   "regles": [
+    "Effet de levier financier"
+   ],
+   "chapitres": [
+    "fi-03"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2024-d2-q2-5",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.5",
+   "question": "Comparer avec une autre société et expliquer comment améliorer la rentabilité financière.",
+   "regles": [
+    "Effet de levier financier"
+   ],
+   "chapitres": [
+    "fi-03"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2024-d3-q3-1",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Pourquoi la VAN n'est pas pertinente ici ; projet à retenir.",
+   "regles": [
+    "Limites de la VAN"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2024-d3-q3-2",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Avantages et inconvénients d'une augmentation de capital.",
+   "regles": [
+    "Augmentation de capital"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : financement"
+  },
+  {
+   "id": "fi-2024-d3-q3-3",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Pourquoi la CAF d'exploitation est dans le plan de financement ; la calculer.",
+   "regles": [
+    "CAF d'exploitation"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : financement"
+  },
+  {
+   "id": "fi-2024-d3-q3-4",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.4",
+   "question": "Compléter et commenter le plan de financement.",
+   "regles": [
+    "Plan de financement"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : financement"
+  },
+  {
+   "id": "fi-2024-d4-q4-1",
+   "annee": 2024,
+   "dossier": 4,
+   "numero": "4.1",
+   "question": "Avantages du placement en obligations.",
+   "regles": [
+    "Obligations"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : marchés financiers et placements"
+  },
+  {
+   "id": "fi-2024-d4-q4-2",
+   "annee": 2024,
+   "dossier": 4,
+   "numero": "4.2",
+   "question": "Retrouver le coupon couru.",
+   "regles": [
+    "Coupon couru"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : marchés financiers et placements"
+  },
+  {
+   "id": "fi-2024-d4-q4-3",
+   "annee": 2024,
+   "dossier": 4,
+   "numero": "4.3",
+   "question": "Prix d'achat de 100 obligations.",
+   "regles": [
+    "Prix d'une obligation"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : marchés financiers et placements"
+  },
+  {
+   "id": "fi-2024-d4-q4-4",
+   "annee": 2024,
+   "dossier": 4,
+   "numero": "4.4",
+   "question": "Expliquer l'évolution du cours de l'obligation.",
+   "regles": [
+    "Taux et cours obligataire"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : marchés financiers et placements"
+  },
+  {
+   "id": "fi-2024-nc-d1-q1-1",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Objectifs d'un diagnostic fondé sur l'analyse fonctionnelle du bilan.",
+   "regles": [
+    "Bilan fonctionnel : objectifs"
+   ],
+   "chapitres": [
+    "fi-04"
+   ],
+   "calculs": [],
+   "session": "2024-NC"
+  },
+  {
+   "id": "fi-2024-nc-d1-q1-2",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Construire le bilan fonctionnel avec retraitements et reclassements.",
+   "regles": [
+    "Bilan fonctionnel"
+   ],
+   "chapitres": [
+    "fi-04"
+   ],
+   "calculs": [],
+   "session": "2024-NC"
+  },
+  {
+   "id": "fi-2024-nc-d1-q1-3",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Compléter le tableau des agrégats (FRNG, BFRE, BFRHE, trésorerie).",
+   "regles": [
+    "FRNG, BFR, trésorerie"
+   ],
+   "chapitres": [
+    "fi-04"
+   ],
+   "calculs": [],
+   "session": "2024-NC"
+  },
+  {
+   "id": "fi-2024-nc-d1-q1-4",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Analyser l'endettement : autonomie financière et capacité de remboursement.",
+   "regles": [
+    "Ratios d'endettement"
+   ],
+   "chapitres": [
+    "fi-06"
+   ],
+   "calculs": [],
+   "session": "2024-NC"
+  },
+  {
+   "id": "fi-2024-nc-d1-q1-5",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Analyse de la situation financière et capacité à investir.",
+   "regles": [
+    "Synthèse du diagnostic"
+   ],
+   "chapitres": [
+    "fi-07",
+    "fi-04",
+    "fi-06"
+   ],
+   "calculs": [],
+   "session": "2024-NC"
+  },
+  {
+   "id": "fi-2024-nc-d2-q2-1",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Utilité du BFRE normatif pour un projet d'investissement.",
+   "regles": [
+    "BFRE normatif"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "2024-NC",
+   "theme": "Hors thème 1 : BFRE normatif"
+  },
+  {
+   "id": "fi-2024-nc-d2-q2-2",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "BFRE normatif en jours de CA HT.",
+   "regles": [
+    "BFRE normatif"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "2024-NC",
+   "theme": "Hors thème 1 : BFRE normatif"
+  },
+  {
+   "id": "fi-2024-nc-d2-q2-3",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Analyser les résultats.",
+   "regles": [
+    "BFRE normatif"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "2024-NC",
+   "theme": "Hors thème 1 : BFRE normatif"
+  },
+  {
+   "id": "fi-2024-nc-d3-q3-1",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "CAF d'exploitation et flux nets de trésorerie d'un projet.",
+   "regles": [
+    "FNT d'un projet"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "2024-NC",
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2024-nc-d3-q3-2",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Deux critères financiers pour comparer deux projets.",
+   "regles": [
+    "VAN, TRI, IP, délai"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "2024-NC",
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2024-nc-d3-q3-3",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Pourquoi la VAN n'est pas pertinente ici.",
+   "regles": [
+    "Limites de la VAN"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "2024-NC",
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2024-nc-d3-q3-4",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.4",
+   "question": "Analyse comparative des projets, aspect non financier compris.",
+   "regles": [
+    "Critères non financiers"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "2024-NC",
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2024-nc-d4-q4-1",
+   "annee": 2024,
+   "dossier": 4,
+   "numero": "4.1",
+   "question": "Critères de choix d'un placement de trésorerie.",
+   "regles": [
+    "Placements"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "2024-NC",
+   "theme": "Hors thème 1 : marchés financiers et placements"
+  },
+  {
+   "id": "fi-2024-nc-d4-q4-2",
+   "annee": 2024,
+   "dossier": 4,
+   "numero": "4.2",
+   "question": "Avantages et inconvénients de trois placements.",
+   "regles": [
+    "Placements"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "2024-NC",
+   "theme": "Hors thème 1 : marchés financiers et placements"
+  },
+  {
+   "id": "fi-2024-nc-d4-q4-3",
+   "annee": 2024,
+   "dossier": 4,
+   "numero": "4.3",
+   "question": "Prix d'achat d'une obligation à une date donnée.",
+   "regles": [
+    "Prix d'une obligation, coupon couru"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "session": "2024-NC",
+   "theme": "Hors thème 1 : marchés financiers et placements"
+  },
+  {
+   "id": "fi-2025-d1-q1-1",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Un point commun et une différence entre EBE et CAF.",
+   "regles": [
+    "EBE vs CAF"
+   ],
+   "chapitres": [
+    "fi-02"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2025-d1-q1-2",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Retrouver l'EBE et calculer la CAF 2024.",
+   "regles": [
+    "Calcul de l'EBE et de la CAF"
+   ],
+   "chapitres": [
+    "fi-02"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2025-d1-q1-3",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Intérêt du flux net de trésorerie lié à l'activité (FNTA) ; le calculer.",
+   "regles": [
+    "FNTA = CAF − ΔBFR (tableau des flux)"
+   ],
+   "chapitres": [
+    "fi-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2025-d1-q1-4",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Diagnostic : profitabilité et activité, équilibre financier, trésorerie.",
+   "regles": [
+    "Synthèse du diagnostic"
+   ],
+   "chapitres": [
+    "fi-07",
+    "fi-02",
+    "fi-04",
+    "fi-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2025-d2-q2-1",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Deux critères financiers de rentabilité d'un investissement.",
+   "regles": [
+    "VAN, TRI"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2025-d2-q2-2",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Justifier capital investi, CAF d'exploitation et FNTE.",
+   "regles": [
+    "Flux d'un projet"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2025-d2-q2-3",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Impact du taux d'actualisation sur la décision.",
+   "regles": [
+    "Taux d'actualisation"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2025-d2-q2-4",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.4",
+   "question": "Calculer le TRI.",
+   "regles": [
+    "TRI"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2025-d2-q2-5",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.5",
+   "question": "Conseiller sur le projet avec deux critères non financiers.",
+   "regles": [
+    "Critères non financiers"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2025-d3-q3-1",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Deux avantages et un inconvénient du crédit-bail.",
+   "regles": [
+    "Crédit-bail"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : financement"
+  },
+  {
+   "id": "fi-2025-d3-q3-2",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Coût de revient en % de l'emprunt et du crédit-bail.",
+   "regles": [
+    "Coût d'un financement"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : financement"
+  },
+  {
+   "id": "fi-2025-d3-q3-3",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Arguments pour la décision de financement.",
+   "regles": [
+    "Choix de financement"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : financement"
+  },
+  {
+   "id": "fi-2025-d4-q4-1",
+   "annee": 2025,
+   "dossier": 4,
+   "numero": "4.1",
+   "question": "Deux intérêts du budget de trésorerie.",
+   "regles": [
+    "Budget de trésorerie"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : gestion de la trésorerie"
+  },
+  {
+   "id": "fi-2025-d4-q4-2",
+   "annee": 2025,
+   "dossier": 4,
+   "numero": "4.2",
+   "question": "Budget de trésorerie du dernier trimestre.",
+   "regles": [
+    "Budget de trésorerie"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : gestion de la trésorerie"
+  },
+  {
+   "id": "fi-2025-d4-q4-3",
+   "annee": 2025,
+   "dossier": 4,
+   "numero": "4.3",
+   "question": "Analyser et conseiller sur les actions correctrices.",
+   "regles": [
+    "Équilibrage de la trésorerie"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : gestion de la trésorerie"
+  },
+  {
+   "id": "fi-2026-d1-q1-1",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Intérêt du tableau emplois-ressources pour l'analyse financière (deux arguments).",
+   "regles": [
+    "Tableau de financement : 1re partie (ressources et emplois stables), 2e partie (variation du BFR et de la trésorerie)"
+   ],
+   "chapitres": [
+    "fi-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2026-d1-q1-2",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Justifier dividendes, remboursements, CAF, acquisitions et cessions du tableau emplois-ressources.",
+   "regles": [
+    "Dividendes = résultat N−1 − mises en réserve − variation du report à nouveau",
+    "Remboursements = baisse des dettes financières",
+    "CAF additive",
+    "Acquisitions = valeur brute finale + cessions − valeur brute initiale"
+   ],
+   "chapitres": [
+    "fi-02",
+    "fi-05"
+   ],
+   "calculs": [],
+   "verification": "Corrigé (Compta Online, non officiel) vérifié : dividendes = 4 847 − 4 025 − 141 = 681 ; remboursement = 304 400 − 267 000 = 37 400 (hors ICNE) ; CAF = 3 233 + 101 945 − 900 + 4 428 − 4 150 = 104 556 (même résultat par l'EBE) ; acquisitions = 2 738 664 + 6 278 − 2 740 830 = 4 112 ; cessions 4 150."
+  },
+  {
+   "id": "fi-2026-d1-q1-3",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Ce que le FNTA apporte aux préoccupations des gérants.",
+   "regles": [
+    "FNTA : trésorerie réellement générée par l'activité"
+   ],
+   "chapitres": [
+    "fi-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "fi-2026-d1-q1-4",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Calculer le FNTA 2025 en précisant la démarche.",
+   "regles": [
+    "FNTA = CAF − variation du BFR lié à l'activité"
+   ],
+   "chapitres": [
+    "fi-05"
+   ],
+   "calculs": [],
+   "verification": "Corrigé vérifié : FNTA = 104 556 − 114 118 − 6 552 + 20 650 = 4 536, cohérent avec la baisse de trésorerie de 33 507 (investissement +38, financement −38 081). Le sujet range les VMP et les ICNE hors trésorerie (document 6)."
+  },
+  {
+   "id": "fi-2026-d1-q1-5",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Calculer cinq ratios : taux de marge commerciale, délais clients et fournisseurs, taux d'endettement, capacité de remboursement.",
+   "regles": [
+    "Ratios d'activité, de rotation et d'endettement"
+   ],
+   "chapitres": [
+    "fi-06"
+   ],
+   "calculs": [],
+   "verification": "Résultats exacts : 13,85 % ; 26,7 j ; 11,34 j ; 17,29 % ; 2,56 ans. Erreur dans le corrigé : pour le délai fournisseurs, il écrit (7 666 768 + 319 327) × 1,2 en disant ne retenir que marchandises et matières premières ; or 319 327 sont les autres charges externes, et 11,34 j s'obtient avec les trois postes d'achats (8 247 581 × 1,2), comme les 14,43 j de 2024. Délais calculés sans déduire les avances (choix du sujet pour 2024) ; avec la formule du cours : clients 23,7 j, fournisseurs 8,5 j."
+  },
+  {
+   "id": "fi-2026-d1-q1-6",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.6",
+   "question": "Analyse de la situation financière : activité, équilibre financier, trésorerie.",
+   "regles": [
+    "Synthèse du diagnostic"
+   ],
+   "chapitres": [
+    "fi-07",
+    "fi-02",
+    "fi-04",
+    "fi-05",
+    "fi-06"
+   ],
+   "calculs": [],
+   "verification": "Corrigé vérifié (VA −7,91 %, EBE −6,76 %, RE −31 %, matières consommées +14,5 %, FRNG +66 513, trésorerie −33 507). Petite erreur : il appelle « BFR » le BFRE de 1 050 885 (BFR total : 1 043 932)."
+  },
+  {
+   "id": "fi-2026-d2-q2-1",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Intérêt du BFRE normatif (deux arguments).",
+   "regles": [
+    "BFRE normatif"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : BFRE normatif"
+  },
+  {
+   "id": "fi-2026-d2-q2-2",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "BFRE normatif en jours de CA HT.",
+   "regles": [
+    "BFRE normatif"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : BFRE normatif",
+   "verification": "Corrigé vérifié à l'arrondi près : stocks de matières = 260 000 / 9 000 000 × 30 = 0,867 j (le corrigé écrit 0,0288 et 0,864) ; besoins 61,16 j − ressources 20,6 j (fournisseurs 13,2 ; TVA collectée 7,4) = 40,56 j de CA HT."
+  },
+  {
+   "id": "fi-2026-d2-q2-3",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Analyser et proposer des améliorations.",
+   "regles": [
+    "BFRE normatif"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : BFRE normatif"
+  },
+  {
+   "id": "fi-2026-d3-q3-1",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Coût de revient net des dettes financières en %.",
+   "regles": [
+    "Coût de la dette"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : financement"
+  },
+  {
+   "id": "fi-2026-d3-q3-2",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Vérifier le coût du capital (CMPC).",
+   "regles": [
+    "CMPC"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : financement",
+   "verification": "Corrigé vérifié : 8 % × 85 % + 3,4 % × 0,75 × 15 % = 7,18 %."
+  },
+  {
+   "id": "fi-2026-d3-q3-3",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Conditions pour actualiser au coût du capital.",
+   "regles": [
+    "Taux d'actualisation"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2026-d3-q3-4",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.4",
+   "question": "Capital investi et flux net de trésorerie d'une année.",
+   "regles": [
+    "Flux d'un projet"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement",
+   "verification": "Corrigé vérifié : capital investi = 500 000 + 35 556 = 535 556 (le corrigé tronque à 535 555) ; FNT 2027 = 116 500 − 3 556 = 112 944."
+  },
+  {
+   "id": "fi-2026-d3-q3-5",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.5",
+   "question": "Calculer la VAN.",
+   "regles": [
+    "VAN"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement",
+   "verification": "VAN à 7,18 % = 63 448 avec les flux du sujet (TRI 11,09 % retrouvé). Erreur probable du sujet : avec ses propres hypothèses (+10 % par an, charges fixes 70 000, BFRE de 40 jours récupéré fin 2031), les FNT 2030 et 2031 valent 159 432 et 235 387, et non 150 720 et 216 656 (2027 à 2029 se retrouvent). Avec ces flux, la VAN serait d'environ 83 292. Le corrigé ne le signale pas."
+  },
+  {
+   "id": "fi-2026-d3-q3-6",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.6",
+   "question": "Conclure sur le projet.",
+   "regles": [
+    "Décision d'investissement"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : investissement"
+  },
+  {
+   "id": "fi-2026-d4-q4-1",
+   "annee": 2026,
+   "dossier": 4,
+   "numero": "4.1",
+   "question": "Espérance de rentabilité et écart-type d'un titre.",
+   "regles": [
+    "Rentabilité et risque d'un titre"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : marchés financiers et placements"
+  },
+  {
+   "id": "fi-2026-d4-q4-2",
+   "annee": 2026,
+   "dossier": 4,
+   "numero": "4.2",
+   "question": "Calculer espérance et écart-type d'un titre et conclure.",
+   "regles": [
+    "Rentabilité et risque d'un titre"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : marchés financiers et placements",
+   "verification": "Corrigé vérifié : rentabilité moyenne 0,50 % par mois ; écart-type 4,22 % (sur 6 mois ; 4,63 % en divisant par 5)."
+  },
+  {
+   "id": "fi-2026-d4-q4-3",
+   "annee": 2026,
+   "dossier": 4,
+   "numero": "4.3",
+   "question": "Comment réduire le risque d'un portefeuille.",
+   "regles": [
+    "Diversification"
+   ],
+   "chapitres": [],
+   "calculs": [],
+   "theme": "Hors thème 1 : marchés financiers et placements"
+  }
+ ]
+}

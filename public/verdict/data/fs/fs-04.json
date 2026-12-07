@@ -1,0 +1,4099 @@
+{
+ "id": "fs-04",
+ "matiere": "fs",
+ "num": "14 à 18",
+ "titre": "L'impôt sur les sociétés (IS)",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitres 14 à 18 du cours (docx ; les fichiers du prof sont numérotés 15 à 19) + parties pratiques corrigées",
+  "pages": null
+ },
+ "inventaire": {
+  "definitions": [
+   "IS",
+   "option pour l'IS",
+   "SARL de famille",
+   "option temporaire",
+   "établissement autonome, cycle commercial complet",
+   "régime mère-fille",
+   "quote-part de frais et charges",
+   "retenue à la source, crédit d'impôt",
+   "OPCVM, valeur liquidative",
+   "administrateurs",
+   "abandon de créance commercial / financier",
+   "titres de participation",
+   "PVLT à 0 %",
+   "contribution sociale",
+   "acomptes, solde",
+   "report en avant / en arrière",
+   "JEI, JEU, ZRR, ZFU",
+   "CIR, CII"
+  ],
+  "regles": [
+   "art. 205 et 209",
+   "personnes imposables et exclues",
+   "options IR (temporaire, famille)",
+   "territorialité",
+   "quote-part de société de personnes",
+   "mère-fille (4 conditions)",
+   "crédit d'impôt : méthodes",
+   "OPCVM",
+   "TVS non déductible",
+   "rémunération des dirigeants",
+   "administrateurs",
+   "comptes courants",
+   "charges financières 3 M€ / 30 %",
+   "abandons de créances",
+   "qualification à l'IS",
+   "titres de participation : définition, 12 %, dépréciations, frais d'acquisition, transferts",
+   "sinistres à l'IS",
+   "taux normal et PME",
+   "contribution sociale",
+   "imputation des crédits",
+   "déclaration",
+   "acomptes",
+   "TGE",
+   "solde",
+   "report en avant et en arrière",
+   "aides fiscales",
+   "CIR"
+  ],
+  "articles": [
+   "CGI art. 205",
+   "CGI art. 209"
+  ],
+  "chiffres": [
+   "3 mois / 5 exercices",
+   "< 5 ans, < 50 salariés, < 10 M€, 50 % / 34 %",
+   "5 %, 2 ans, 5 %",
+   "30 % de retenue sans convention",
+   "90 % actions, 5 ans FCPR",
+   "457 €, 5 %, 5 ou 10 personnes",
+   "3 M€, 30 %",
+   "> 10 %, 12 %",
+   "10 %, 15 %, 19 %",
+   "25 %, 15 %, 42 500 € (38 120 €), 7,63 / 10 M€, 75 %",
+   "3,3 %, 763 000 €",
+   "15/03, 15/06, 15/09, 15/12 ; 3 000 € ; 15 mai",
+   "95 % / 98 % ; 5,26 % / 2,04 %",
+   "1 M€ + 50 %",
+   "1 M€, 5 ans",
+   "200 000 €",
+   "30 % / 5 % / 100 M€ ; 43 % / 75 % ; 20 % / 400 000 €",
+   "60 %, 5 ‰, 20 000 €, 5 ans",
+   "50 % / 25 % / 500 000 € ; 30 %"
+  ],
+  "formules": [
+   "quote-part mère-fille",
+   "5 % × nets / (1 − retenue)",
+   "méthode pratique du crédit",
+   "écart de valeur liquidative",
+   "limite d'abandon à une filiale en procédure",
+   "IS PME",
+   "contribution sociale",
+   "acompte",
+   "plafond du report en avant",
+   "créance de report en arrière",
+   "CIR"
+  ],
+  "exemples": [
+   "Emma",
+   "Satex",
+   "Gendro",
+   "Manon",
+   "Saad",
+   "Camcam",
+   "Jean",
+   "Dorian",
+   "frais d'acquisition 1 200 €",
+   "Alpha",
+   "Mear",
+   "Alpha dépréciations",
+   "entrepôt incendié",
+   "RAN",
+   "Yann",
+   "Julia",
+   "Naïm / Paulo",
+   "Sophie",
+   "Cylian",
+   "5 cas de report en avant",
+   "Combi",
+   "Evan",
+   "Muriani"
+  ],
+  "pieges": [
+   "qualité de la société, pas l'activité",
+   "territorialité dans les deux sens",
+   "mère-fille : deux lignes",
+   "TVS non déductible à l'IS",
+   "immobilisations toujours CT à l'IS",
+   "titres de placement hors régime",
+   "12 % pas sur les reprises",
+   "pas d'étalement de PVNCT hors sinistre",
+   "1er acompte régularisé",
+   "créance au taux de l'année du bénéfice"
+  ]
+ },
+ "sous_chapitres": [
+  {
+   "id": "fs-04a",
+   "num": "4a",
+   "titre": "Champ d'application de l'IS",
+   "parties": [
+    "Ch. 14"
+   ]
+  },
+  {
+   "id": "fs-04b",
+   "num": "4b",
+   "titre": "Assiette de l'IS",
+   "parties": [
+    "Ch. 15"
+   ]
+  },
+  {
+   "id": "fs-04c",
+   "num": "4c",
+   "titre": "Plus et moins-values à l'IS",
+   "parties": [
+    "Ch. 16"
+   ]
+  },
+  {
+   "id": "fs-04d",
+   "num": "4d",
+   "titre": "Liquidation, paiement et déficits",
+   "parties": [
+    "Ch. 17"
+   ]
+  },
+  {
+   "id": "fs-04e",
+   "num": "4e",
+   "titre": "Aides fiscales",
+   "parties": [
+    "Ch. 18"
+   ]
+  }
+ ],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "Ch. 14 · I. Personnes imposables à l'IS",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "regle",
+      "sous": "fs-04a",
+      "titre": "Principe",
+      "texte": "L'IS frappe l'ensemble des bénéfices ou revenus des sociétés et autres personnes morales. L'assujettissement dépend de la qualité de la personne, pas de la nature des bénéfices : une société à l'IS qui exerce aussi une activité civile (location d'appartements) est imposée à l'IS sur la totalité de ses revenus.",
+      "article": "CGI, art. 205",
+      "source": "Ch. 14, I"
+     },
+     {
+      "id": "b2",
+      "type": "regle",
+      "sous": "fs-04a",
+      "titre": "Option pour l'IS",
+      "texte": "Certaines sociétés de personnes peuvent opter pour l'IS : option prévue par les statuts ou demandée à l'unanimité des associés, notifiée dans les 3 premiers mois de l'exercice ; révocable pendant 5 exercices, puis définitive.",
+      "source": "Ch. 14, I.1",
+      "tombe": [
+       "fs-2022-d2-q2.1",
+       "fs-2022-d2-q2.3",
+       "fs-2024-d2-q2.3",
+       "fs-2024-d2-q2.4",
+       "fs-2026-d2-q2.4",
+       "fs-sz27-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b3",
+      "type": "tableau",
+      "sous": "fs-04a",
+      "titre": "Personnes imposables (tableau du cours)",
+      "colonnes": [
+       "Personne morale",
+       "De plein droit",
+       "Sur option"
+      ],
+      "lignes": [
+       [
+        "SA, SCA, SAS, SARL",
+        "X",
+        ""
+       ],
+       [
+        "SNC, sociétés en participation, sociétés de fait",
+        "",
+        "X"
+       ],
+       [
+        "Sociétés civiles",
+        "X (selon le cours)",
+        ""
+       ],
+       [
+        "Sociétés en commandite simple et en participation",
+        "Part des commanditaires",
+        "Part des commandités"
+       ],
+       [
+        "EIRL",
+        "",
+        "X"
+       ],
+       [
+        "Établissements publics, coopératives, autres personnes morales",
+        "X",
+        ""
+       ],
+       [
+        "Associations à but lucratif",
+        "X",
+        ""
+       ],
+       [
+        "Certains organismes bancaires",
+        "X",
+        ""
+       ]
+      ],
+      "source": "Ch. 14, I.1"
+     },
+     {
+      "id": "b4",
+      "type": "liste",
+      "sous": "fs-04a",
+      "titre": "Exclus de l'IS (imposés comme des sociétés de personnes)",
+      "items": [
+       "GIE, groupements d'intérêt public, groupements forestiers.",
+       "Sociétés civiles professionnelles et sociétés civiles de moyens.",
+       "Sociétés civiles de construction-vente ou de placement immobilier.",
+       "Sociétés immobilières de copropriété transparentes."
+      ],
+      "source": "Ch. 14, I.1"
+     },
+     {
+      "id": "b5",
+      "type": "liste",
+      "sous": "fs-04a",
+      "titre": "Intérêt de l'option pour le régime des sociétés de personnes (IR)",
+      "items": [
+       "Imputer sur sa part de bénéfice les frais d'acquisition des parts (intérêts d'emprunt sans limite).",
+       "Utiliser immédiatement les déficits de l'activité qui démarre (au lieu d'attendre que la société devienne bénéficiaire à l'IS).",
+       "Conséquences : associés imposés à l'IR sur leur part, distribuée ou non ; bénéfices et réserves réputés distribués ; avantages d'un CGA possibles."
+      ],
+      "source": "Ch. 14, I.2",
+      "tombe": [
+       "fs-2022-d2-q2.1",
+       "fs-2022-d2-q2.3",
+       "fs-2024-d2-q2.3",
+       "fs-2024-d2-q2.4",
+       "fs-2026-d2-q2.4",
+       "fs-sz27-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b6",
+      "type": "tableau",
+      "sous": "fs-04a",
+      "titre": "Option temporaire des jeunes sociétés de capitaux (SA, SARL, SAS)",
+      "colonnes": [
+       "Élément",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Activité",
+        "Industrielle, commerciale, artisanale, agricole ou libérale à titre principal, hors gestion de son patrimoine mobilier ou immobilier"
+       ],
+       [
+        "Âge",
+        "Créée depuis moins de 5 ans à l'ouverture de l'exercice d'application"
+       ],
+       [
+        "Cotation",
+        "Non cotée"
+       ],
+       [
+        "Détention",
+        "50 % au moins par des personnes physiques, dont 34 % directement par les dirigeants et leur foyer fiscal"
+       ],
+       [
+        "Taille",
+        "Moins de 50 salariés et CA ou total de bilan inférieur à 10 M€"
+       ],
+       [
+        "Option",
+        "Unanimité des associés"
+       ],
+       [
+        "Durée",
+        "5 ans non renouvelables ; fin anticipée si une condition cesse ou en cas de renonciation"
+       ]
+      ],
+      "source": "Ch. 14, I.2",
+      "tombe": [
+       "fs-2022-d2-q2.1",
+       "fs-2022-d2-q2.3",
+       "fs-2024-d2-q2.3",
+       "fs-2024-d2-q2.4",
+       "fs-2026-d2-q2.4",
+       "fs-sz27-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b7",
+      "type": "tableau",
+      "sous": "fs-04a",
+      "titre": "Option permanente des SARL de famille",
+      "colonnes": [
+       "Élément",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Activité",
+        "Industrielle, commerciale, agricole ou artisanale"
+       ],
+       [
+        "Associés",
+        "Uniquement parents en ligne directe (parents, grands-parents, enfants…), frères et sœurs, conjoints (mariés, pacsés) ; chacun lié aux autres par le mariage, le pacs ou la parenté directe ou collatérale jusqu'au 2e degré"
+       ],
+       [
+        "Option",
+        "Unanimité"
+       ],
+       [
+        "Fin",
+        "Sans limite de durée ; fin si les conditions ne sont plus remplies ou par révocation (aucune nouvelle option possible ensuite)"
+       ]
+      ],
+      "source": "Ch. 14, I.2",
+      "tombe": [
+       "fs-2022-d2-q2.1",
+       "fs-2022-d2-q2.3",
+       "fs-2024-d2-q2.3",
+       "fs-2024-d2-q2.4",
+       "fs-2026-d2-q2.4",
+       "fs-sz27-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b8",
+      "type": "regle",
+      "sous": "fs-04a",
+      "titre": "Exonérations",
+      "texte": "Certaines personnes morales passibles de l'IS en sont exonérées, totalement ou partiellement, pour des raisons d'intérêt général économique ou social.",
+      "source": "Ch. 14, I.3"
+     }
+    ],
+    "source": "Ch. 14, I"
+   },
+   {
+    "titre": "Ch. 14 · II. Territorialité",
+    "blocs": [
+     {
+      "id": "b9",
+      "type": "regle",
+      "sous": "fs-04a",
+      "titre": "Principe de territorialité",
+      "texte": "Seuls sont imposables les bénéfices des entreprises exploitées en France et ceux attribués à la France par une convention internationale.",
+      "article": "CGI, art. 209",
+      "source": "Ch. 14, II",
+      "tombe": [
+       "fs-2025-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b10",
+      "type": "liste",
+      "sous": "fs-04a",
+      "titre": "Inclus dans le résultat imposable en France",
+      "items": [
+       "Bénéfices ou pertes des entreprises exploitées en France (métropole et DOM) : établissement autonome (succursale, usine), représentants sans personnalité professionnelle distincte, ou cycle commercial complet.",
+       "Résultats d'entreprises étrangères attribués à la France par convention (notion d'établissement stable, variable selon les pays).",
+       "Revenus des immeubles situés en France."
+      ],
+      "source": "Ch. 14, II",
+      "tombe": [
+       "fs-2025-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b11",
+      "type": "regle",
+      "sous": "fs-04a",
+      "titre": "Opérations à l'étranger",
+      "texte": "Les résultats, positifs ou négatifs, réalisés à l'étranger par une société française via un établissement autonome, un représentant ou un cycle commercial complet ne sont pas imposés en France (des dérogations existent pour favoriser le commerce international ou lutter contre l'évasion fiscale).",
+      "source": "Ch. 14, II",
+      "tombe": [
+       "fs-2025-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b12",
+      "type": "piege",
+      "sous": "fs-04a",
+      "titre": "Ch. 14, II",
+      "texte": "Une perte d'une succursale étrangère ne peut pas être déduite du résultat français : la territorialité joue dans les deux sens."
+     }
+    ],
+    "source": "Ch. 14, II"
+   },
+   {
+    "titre": "Ch. 15 · I. Imposition des produits à l'IS",
+    "blocs": [
+     {
+      "id": "b13",
+      "type": "retenir",
+      "sous": "fs-04b",
+      "titre": "Principe",
+      "texte": "Le bénéfice imposable suit les règles des BIC (ch. 9 à 11), adaptées à la séparation des patrimoines, aux règles propres aux sociétés et aux groupes. C'est la nature de la société, pas l'activité, qui détermine l'imposition.",
+      "source": "Ch. 15, intro"
+     },
+     {
+      "id": "b14",
+      "type": "regle",
+      "sous": "fs-04b",
+      "titre": "Produits non commerciaux",
+      "texte": "Les produits d'opérations non commerciales (loyers, revenus non commerciaux, revenus mobiliers) sont compris dans le bénéfice imposable à l'IS. Les SA, SARL, SNC, SCS et SCA sont commerciales par nature : toutes leurs opérations sont des actes de commerce. En BIC au contraire, chaque revenu suit en général ses propres règles.",
+      "source": "Ch. 15, I.1"
+     },
+     {
+      "id": "b15",
+      "type": "regle",
+      "sous": "fs-04b",
+      "titre": "Quote-part d'une société de personnes (IR)",
+      "texte": "La société à l'IS associée d'une société de personnes intègre sa quote-part du bénéfice fiscal de l'année (réintégration, ou déduction si déficit). Les dividendes encaissés ensuite, déjà imposés, sont déduits.",
+      "source": "Ch. 15, I.2",
+      "tombe": [
+       "fs-2023-d2-q2.1",
+       "fs-sz-d3-qB3"
+      ]
+     },
+     {
+      "id": "b16",
+      "type": "exemple",
+      "sous": "fs-04b",
+      "titre": "Exemple Emma",
+      "texte": "SA Emma : résultat comptable 71 500 € ; 30 % d'une SNC (bénéfice fiscal 35 000 €) qui lui a versé 3 000 €. Réintégration 35 000 × 30 % = 10 500 € ; déduction des 3 000 € (résultat de N-1 déjà imposé). Résultat fiscal : 71 500 + 10 500 − 3 000 = 79 000 €.",
+      "source": "Ch. 15, I.2"
+     },
+     {
+      "id": "b17",
+      "type": "liste",
+      "sous": "fs-04b",
+      "titre": "Régime mère-fille : conditions",
+      "items": [
+       "Mère et filiale soumises à l'IS (de plein droit ou sur option).",
+       "Titres nominatifs, détenus en pleine ou nue-propriété (pas en usufruit).",
+       "Au moins 5 % du capital de la filiale.",
+       "Conservés au moins 2 ans.",
+       "Option filiale par filiale, globale pour tous les titres d'une filiale ; simple mention sur la liasse."
+      ],
+      "source": "Ch. 15, I.2",
+      "tombe": [
+       "fs-2024-d2-q2.1",
+       "fs-2024nc-d2-q2.1",
+       "fs-2025-d2-q2.1",
+       "fs-sz-d3-qB1",
+       "fs-sz-d3-qB3"
+      ]
+     },
+     {
+      "id": "b18",
+      "type": "formule",
+      "sous": "fs-04b",
+      "titre": "Régime mère-fille",
+      "formule": "Déduction des dividendes perçus ; réintégration de la quote-part de frais et charges = 5 % × (dividendes bruts + crédits d'impôt)",
+      "termes": [
+       "Dividendes bruts : avant retenue à la source étrangère.",
+       "Les dividendes sont exonérés à 95 %.",
+       "Une filiale étrangère : la mère perd l'usage du crédit d'impôt."
+      ],
+      "exemple": "Gendro (15 %, titres de 5 ans) : 80 000 − 2 500 + 125 = 77 625 €.",
+      "source": "Ch. 15, I.2",
+      "tombe": [
+       "fs-2024-d2-q2.1",
+       "fs-2024nc-d2-q2.1",
+       "fs-2025-d2-q2.1",
+       "fs-sz-d3-qB1",
+       "fs-sz-d3-qB3"
+      ]
+     },
+     {
+      "id": "b19",
+      "type": "piege",
+      "sous": "fs-04b",
+      "titre": "Ch. 15, I.2",
+      "texte": "Ne jamais compenser : une ligne de déduction (dividendes) et une ligne de réintégration (quote-part de 5 %)."
+     },
+     {
+      "id": "b20",
+      "type": "tableau",
+      "sous": "fs-04b",
+      "titre": "Récapitulatif des dividendes",
+      "colonnes": [
+       "Origine",
+       "Traitement"
+      ],
+      "lignes": [
+       [
+        "Filiale française ou étrangère, régime général",
+        "Imposables : aucun retraitement"
+       ],
+       [
+        "Filiale française, mère-fille",
+        "Déduction des dividendes ; réintégration de 5 % des dividendes"
+       ],
+       [
+        "Filiale étrangère, mère-fille",
+        "Déduction des dividendes nets ; réintégration de 5 % des dividendes bruts = 5 % × dividendes nets / (1 − taux de retenue)"
+       ],
+       [
+        "Société à l'IR",
+        "Déduction des dividendes ; réintégration de la quote-part de bénéfice (ou déduction de la quote-part de déficit) de l'année"
+       ]
+      ],
+      "source": "Ch. 15, I.2",
+      "tombe": [
+       "fs-2024-d2-q2.1",
+       "fs-2024nc-d2-q2.1",
+       "fs-2025-d2-q2.1",
+       "fs-sz-d3-qB1",
+       "fs-sz-d3-qB3"
+      ]
+     },
+     {
+      "id": "b21",
+      "type": "exemple",
+      "sous": "fs-04b",
+      "titre": "Exemple Satex",
+      "texte": "Satex : 3 % d'une filiale (titres de 5 ans), dividendes 1 520 € : moins de 5 %, pas de régime mère-fille ; résultat imposable inchangé, 95 000 €.",
+      "source": "Ch. 15, I.2"
+     },
+     {
+      "id": "b22",
+      "type": "exemple",
+      "sous": "fs-04b",
+      "titre": "Exemple Manon",
+      "texte": "Manon : dividendes français 15 000 € et étrangers 17 000 € (retenue 15 %). Régime général : aucun retraitement. Mère-fille : déduction 15 000 € et réintégration 750 € ; déduction 17 000 € et réintégration 5 % × 17 000 / 0,85 = 1 000 €.",
+      "source": "Ch. 15, I.2"
+     },
+     {
+      "id": "b23",
+      "type": "regle",
+      "sous": "fs-04b",
+      "titre": "Produits à revenu fixe et retenue à la source",
+      "texte": "Les intérêts sont imposables à l'exercice où ils courent : pas de retraitement. Pour certains placements (bons de caisse, obligations, titres participatifs, dividendes étrangers), une retenue à la source est prélevée par l'organisme payeur ; elle vaut paiement anticipé et ouvre droit à un crédit d'impôt égal, imputable sur l'IS ou restituable. Taux fixé par les conventions ; 30 % à défaut.",
+      "source": "Ch. 15, I.2",
+      "tombe": [
+       "fs-2024nc-d2-q2.1"
+      ]
+     },
+     {
+      "id": "b24",
+      "type": "exemple",
+      "sous": "fs-04b",
+      "titre": "Exemple Saad",
+      "texte": "SA Saad, 10 % d'une filiale étrangère qui distribue 30 % de 300 000 € avec 15 % de retenue : dividende brut 300 000 × 30 % × 10 % = 9 000 € ; retenue 1 350 € ; dividende net 7 650 €.",
+      "source": "Ch. 15, I.2"
+     },
+     {
+      "id": "b25",
+      "type": "tableau",
+      "sous": "fs-04b",
+      "titre": "Crédit d'impôt : 2 méthodes (exemple Camcam : 350 € nets après 30 % de retenue, résultat 80 000 €, IS 28 %)",
+      "colonnes": [
+       "Étape",
+       "Méthode théorique",
+       "Méthode pratique (usuelle)"
+      ],
+      "lignes": [
+       [
+        "Brut et retenue",
+        "350 / 0,70 = 500 € ; retenue 150 €",
+        "idem"
+       ],
+       [
+        "Base",
+        "80 000 + 150 = 80 150 €",
+        "80 000 €"
+       ],
+       [
+        "IS brut",
+        "80 150 × 28 % = 22 442 €",
+        "80 000 × 28 % = 22 400 €"
+       ],
+       [
+        "IS à payer",
+        "22 442 − 150 = 22 292 €",
+        "22 400 − 150 × (1 − 28 %) = 22 292 €"
+       ]
+      ],
+      "source": "Ch. 15, I.2",
+      "tombe": [
+       "fs-2024nc-d2-q2.1"
+      ]
+     },
+     {
+      "id": "b26",
+      "type": "regle",
+      "sous": "fs-04b",
+      "titre": "OPCVM : écarts de valeur liquidative",
+      "texte": "Les résultats de cession d'OPCVM (FCP, SICAV) sont imposés au taux normal (pas de régime des plus-values). Les écarts de valeur liquidative latents sont imposés chaque année : valeur à la clôture − valeur à l'ouverture (ou prix d'acquisition) ; écart positif réintégré, négatif déduit ; la dépréciation éventuelle est réintégrée. Exonérés : OPCVM investis en permanence à 90 % au moins en actions ; FCPR conservés au moins 5 ans.",
+      "source": "Ch. 15, I.2",
+      "tombe": [
+       "fs-2023-d2-q2.1",
+       "fs-sz-d3-qB3"
+      ]
+     },
+     {
+      "id": "b27",
+      "type": "tableau",
+      "sous": "fs-04b",
+      "titre": "Exemple Jean : SICAV achetées 50 000 € en juin N",
+      "colonnes": [
+       "Clôture",
+       "Écart",
+       "Retraitement"
+      ],
+      "lignes": [
+       [
+        "31/12/N : 51 200",
+        "+ 1 200",
+        "Réintégration"
+       ],
+       [
+        "31/12/N+1 : 56 000",
+        "+ 4 800",
+        "Réintégration"
+       ],
+       [
+        "N+2 : cession 48 000",
+        "− 8 000",
+        "Déduction ; dépréciation de 8 000 € réintégrée"
+       ]
+      ],
+      "source": "Ch. 15, I.2",
+      "tombe": [
+       "fs-2023-d2-q2.1",
+       "fs-sz-d3-qB3"
+      ]
+     }
+    ],
+    "source": "Ch. 15, I"
+   },
+   {
+    "titre": "Ch. 15 · II. Déductibilité des charges à l'IS",
+    "blocs": [
+     {
+      "id": "b28",
+      "type": "regle",
+      "sous": "fs-04b",
+      "titre": "Impôts",
+      "texte": "Non déductibles : l'IS et ses contributions exceptionnelles, la contribution sociale sur l'IS, la TVS (contrairement aux sociétés à l'IR).",
+      "source": "Ch. 15, II.1",
+      "tombe": [
+       "fs-2023-d2-q2.1",
+       "fs-2024nc-d2-q2.1"
+      ]
+     },
+     {
+      "id": "b29",
+      "type": "regle",
+      "sous": "fs-04b",
+      "titre": "Charges de personnel",
+      "texte": "Différence avec les BIC : la rémunération des dirigeants et de leurs conjoints est déductible si elle correspond à un travail effectif et n'est pas excessive. Remboursements de frais justifiés et non excessifs déductibles, y compris les frais incombant personnellement au dirigeant en déplacement. Dirigeants salariés : cumul possible frais réels + salaire. Dirigeants non salariés : pas de cumul frais réels et allocations forfaitaires ; les allocations sont réintégrées.",
+      "source": "Ch. 15, II.2",
+      "tombe": [
+       "fs-2021-d2-q2.3",
+       "fs-2022-d2-q2.3",
+       "fs-2023-d2-q2.1",
+       "fs-2024-d2-q2.1",
+       "fs-2024nc-d2-q2.1",
+       "fs-2025-d2-q2.1"
+      ]
+     },
+     {
+      "id": "b30",
+      "type": "tableau",
+      "sous": "fs-04b",
+      "titre": "Rémunération des administrateurs (ex-jetons de présence) : limite de déduction",
+      "colonnes": [
+       "Effectif",
+       "Limite"
+      ],
+      "lignes": [
+       [
+        "< 5 salariés",
+        "457 € × nombre de membres du conseil"
+       ],
+       [
+        "5 à 200 salariés",
+        "5 % × moyenne des rémunérations des 5 personnes les mieux payées × nombre de membres"
+       ],
+       [
+        "> 200 salariés",
+        "5 % × moyenne des rémunérations des 10 personnes les mieux payées × nombre de membres"
+       ]
+      ],
+      "texte": "L'excédent est un bénéfice réputé distribué, réintégré.",
+      "source": "Ch. 15, II.3",
+      "tombe": [
+       "fs-2021-d2-q2.3",
+       "fs-2022-d2-q2.3",
+       "fs-2023-d2-q2.1",
+       "fs-2024-d2-q2.1",
+       "fs-2024nc-d2-q2.1",
+       "fs-2025-d2-q2.1"
+      ]
+     },
+     {
+      "id": "b31",
+      "type": "regle",
+      "sous": "fs-04b",
+      "titre": "Intérêts de comptes courants",
+      "texte": "Mêmes conditions qu'à l'IR : capital entièrement libéré et taux limité ; la fraction au-delà est réintégrée. Entre sociétés liées : taux légal ou taux du marché s'il est supérieur. Les intérêts (excédentaires ou non) sont imposés chez le bénéficiaire en revenus mobiliers.",
+      "source": "Ch. 15, II.4",
+      "tombe": [
+       "fs-2021-d2-q2.3",
+       "fs-2025-d2-q2.1"
+      ]
+     },
+     {
+      "id": "b32",
+      "type": "regle",
+      "sous": "fs-04b",
+      "titre": "Très grandes entreprises",
+      "texte": "Charges financières nettes non déductibles au-delà du plus élevé de : 3 M€ par exercice (ramené à 12 mois) ou 30 % de l'EBITDA fiscal.",
+      "source": "Ch. 15, II.5"
+     },
+     {
+      "id": "b33",
+      "type": "tableau",
+      "sous": "fs-04b",
+      "titre": "Abandons de créances",
+      "colonnes": [
+       "Nature",
+       "Chez la société qui abandonne",
+       "Chez la bénéficiaire"
+      ],
+      "lignes": [
+       [
+        "Commercial (relations commerciales)",
+        "Déductible",
+        "Imposable"
+       ],
+       [
+        "Financier (mère-filiale)",
+        "Non déductible, sauf filiale en sauvegarde, redressement, liquidation ou conciliation : déductible à hauteur de la situation nette négative, puis au-delà en proportion du capital des autres associés",
+        "Imposable ; exonéré pour la part non déductible chez la mère si celle-ci relève du régime mère-fille et que la filiale augmente son capital à son profit d'au moins le montant abandonné avant la clôture du 2e exercice suivant"
+       ]
+      ],
+      "source": "Ch. 15, II.6"
+     },
+     {
+      "id": "b34",
+      "type": "exemple",
+      "sous": "fs-04b",
+      "titre": "Exemple Dorian",
+      "texte": "Dorian abandonne 10 000 € à son client Rox pour préserver ses approvisionnements : commercial, déductible. Elle abandonne 120 000 € à sa filiale Real (70 %, situation nette − 50 000 €). Sans procédure collective : financier, réintégration de 120 000 €. Avec procédure : limite 50 000 + (− 50 000 + 120 000) × 30 % = 71 000 € ; réintégration 49 000 €.",
+      "source": "Ch. 15, II.6"
+     }
+    ],
+    "source": "Ch. 15, II"
+   },
+   {
+    "titre": "Ch. 16 · I. Qualification des plus-values à l'IS",
+    "blocs": [
+     {
+      "id": "b35",
+      "type": "retenir",
+      "sous": "fs-04c",
+      "titre": "Principe",
+      "texte": "À l'IS, le long terme est très restreint : seuls les titres de participation (cession et dépréciation) et les brevets (taux de 10 %) bénéficient d'un régime de faveur. Les autres immobilisations donnent toujours du court terme ; les titres de placement sont hors régime.",
+      "source": "Ch. 16, intro et I"
+     },
+     {
+      "id": "b36",
+      "type": "tableau",
+      "sous": "fs-04c",
+      "titre": "Qualification à l'IS",
+      "colonnes": [
+       "Élément",
+       "Cession",
+       "Dépréciation"
+      ],
+      "lignes": [
+       [
+        "Brevets et propriété industrielle",
+        "Régime spécial au taux de 10 % (cessions et concessions)",
+        "Résultat de droit commun"
+       ],
+       [
+        "Autres immobilisations corporelles et incorporelles",
+        "Toujours à court terme (quelle que soit la durée, amortissables ou non)",
+        "Droit commun"
+       ],
+       [
+        "Titres de participation",
+        "Régime des plus-values : PVLT à 0 % (quote-part de 12 %)",
+        "MVLT / PVLT"
+       ],
+       [
+        "Titres de placement",
+        "Exclus : résultat de droit commun",
+        ""
+       ]
+      ],
+      "source": "Ch. 16, I",
+      "tombe": [
+       "fs-2021-d2-q2.1",
+       "fs-2021-d2-q2.2",
+       "fs-2024-d2-q2.1",
+       "fs-sz-d3-qB2",
+       "fs-sz27-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b37",
+      "type": "regle",
+      "sous": "fs-04c",
+      "titre": "Brevets",
+      "texte": "Le résultat net sur brevets est imposé à 10 % : gain déduit, perte réintégrée. Un élément taxé à un taux préférentiel doit être retiré du résultat soumis au taux normal.",
+      "source": "Ch. 16, I.1",
+      "tombe": [
+       "fs-2024-d2-q2.1"
+      ]
+     },
+     {
+      "id": "b38",
+      "type": "liste",
+      "sous": "fs-04c",
+      "titre": "Titres de participation (au sens fiscal)",
+      "items": [
+       "Titres de participation comptables (plus de 10 % du capital).",
+       "Actions acquises par une OPA ou OPE dont l'entreprise est l'initiatrice.",
+       "Titres ouvrant droit au régime mère-fille (au moins 5 % du capital).",
+       "Les autres sont des titres de placement (exclus du long terme, immobilisés ou non)."
+      ],
+      "source": "Ch. 16, I.2",
+      "tombe": [
+       "fs-2020-d2-q2.1",
+       "fs-2020-d2-q2.2",
+       "fs-2020-d2-q2.3",
+       "fs-2024-d2-q2.1",
+       "fs-2024nc-d2-q2.1",
+       "fs-2025-d2-q2.1",
+       "fs-sz-d3-qB2",
+       "fs-sz27-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b39",
+      "type": "tableau",
+      "sous": "fs-04c",
+      "titre": "Qualification des titres de participation",
+      "colonnes": [
+       "Détention",
+       "MV",
+       "PV"
+      ],
+      "lignes": [
+       [
+        "Moins de 2 ans",
+        "MVCT",
+        "PVCT"
+       ],
+       [
+        "2 ans et plus",
+        "MVLT",
+        "PVLT"
+       ],
+       [
+        "Dépréciation / reprise (toute durée)",
+        "Dotation = MVLT",
+        "Reprise = PVLT"
+       ]
+      ],
+      "source": "Ch. 16, I.2",
+      "tombe": [
+       "fs-2020-d2-q2.1",
+       "fs-2020-d2-q2.2",
+       "fs-2020-d2-q2.3",
+       "fs-2020-d2-q2.4",
+       "fs-2024-d2-q2.1",
+       "fs-2024nc-d2-q2.1",
+       "fs-2025-d2-q2.1",
+       "fs-sz-d3-qB2",
+       "fs-sz27-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b40",
+      "type": "regle",
+      "sous": "fs-04c",
+      "titre": "Frais d'acquisition des titres de participation",
+      "texte": "Fiscalement, ils sont obligatoirement incorporés au prix de revient des titres. Si la société les immobilise comptablement : amortissement dérogatoire linéaire sur 5 ans (prorata la 1re et la dernière année), aucun retraitement. Si elle les passe en charges : réintégration l'année d'achat, puis déductions au rythme de cet amortissement.",
+      "source": "Ch. 16, I.2"
+     },
+     {
+      "id": "b41",
+      "type": "exemple",
+      "sous": "fs-04c",
+      "titre": "Frais d'acquisition",
+      "texte": "Titres acquis le 01/07/N, frais 1 200 €. Option 1 (amortissement) : dérogatoire 120 € en N (1 200 × 20 % × 6/12), 240 € de N+1 à N+4, 120 € en N+5 ; aucun retraitement. Option 2 (charge) : réintégration de 1 200 € en N, puis déductions de 120 € (N), 240 € (N+1 à N+4) et 120 € (N+5).",
+      "source": "Ch. 16, I.2"
+     },
+     {
+      "id": "b42",
+      "type": "tableau",
+      "sous": "fs-04c",
+      "titre": "Traitement des cessions de titres de participation",
+      "colonnes": [
+       "Détention",
+       "Qualification",
+       "Retraitement"
+      ],
+      "lignes": [
+       [
+        "Moins de 2 ans",
+        "PV ou MV à CT",
+        "Aucun"
+       ],
+       [
+        "Plus de 2 ans",
+        "PV ou MV à LT",
+        "PVLT déduite (0 %) + quote-part de 12 % de la plus-value brute réintégrée ; MVLT réintégrée"
+       ]
+      ],
+      "source": "Ch. 16, I.2",
+      "tombe": [
+       "fs-2020-d2-q2.1",
+       "fs-2020-d2-q2.2",
+       "fs-2020-d2-q2.3",
+       "fs-2024-d2-q2.1",
+       "fs-2024nc-d2-q2.1",
+       "fs-2025-d2-q2.1",
+       "fs-sz-d3-qB2",
+       "fs-sz27-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b43",
+      "type": "piege",
+      "sous": "fs-04c",
+      "titre": "Ch. 16, I.2",
+      "texte": "La quote-part de 12 % porte sur les plus-values de cession, jamais sur les reprises de dépréciation.",
+      "tombe": [
+       "fs-2020-d2-q2.1",
+       "fs-2020-d2-q2.2",
+       "fs-2020-d2-q2.3",
+       "fs-2024-d2-q2.1",
+       "fs-2024nc-d2-q2.1",
+       "fs-2025-d2-q2.1",
+       "fs-sz-d3-qB2",
+       "fs-sz27-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b44",
+      "type": "exemple",
+      "sous": "fs-04c",
+      "titre": "Exemple Alpha (sans frais)",
+      "texte": "Alpha cède le 30/06/N 400 titres de participation à 220 € (200 achetés 200 € le 15/07/N-4, 200 à 220 € le 15/07/N-1), CMUP 210 €. Résultat : 88 000 − 84 000 = 4 000 €. 50 % PVLT (2 000 €) : déduction et réintégration de 240 € ; 50 % PVCT (2 000 €) : aucun retraitement.",
+      "source": "Ch. 16, I.2",
+      "tombe": [
+       "fs-2020-d2-q2.1",
+       "fs-2020-d2-q2.2",
+       "fs-2020-d2-q2.3",
+       "fs-2024-d2-q2.1",
+       "fs-2024nc-d2-q2.1",
+       "fs-2025-d2-q2.1",
+       "fs-sz-d3-qB2",
+       "fs-sz27-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b45",
+      "type": "exemple",
+      "sous": "fs-04c",
+      "titre": "Exemple Mear (avec frais)",
+      "texte": "Mear : 20 000 titres XL à 80 € le 01/10/N + frais 7 200 € ; cession le 01/05/N+3 à 90 €. Coût : 1 607 200 €. Amortissement des frais : 360 + 1 440 + 1 440 + 480 = 3 720 €. Valeur nette fiscale : 1 603 480 €. PV : 1 800 000 − 1 603 480 = 196 520 € (LT). Déduction de 196 520 € ; réintégration de 12 % = 23 582,40 €.",
+      "source": "Ch. 16, I.2"
+     },
+     {
+      "id": "b46",
+      "type": "exemple",
+      "sous": "fs-04c",
+      "titre": "Exemple des dépréciations",
+      "texte": "Alpha au 31/12/N : reprise sur titres de participation C 200 € : PVLT, déduction. Reprise sur actions D (pas des titres de participation) 300 € : produit ordinaire, aucun retraitement. Dotation sur titres E 250 € : MVLT, réintégration.",
+      "source": "Ch. 16, I.2",
+      "tombe": [
+       "fs-2020-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b47",
+      "type": "regle",
+      "sous": "fs-04c",
+      "titre": "Transferts de compte à compte",
+      "texte": "Le transfert d'un titre entre le compte de titres de participation et un autre compte est un fait générateur : sortie des titres de participation (détenus depuis plus de 2 ans) : PV ou MV à LT ; entrée : profit imposable ou perte déductible. Résultat = valeur réelle − valeur comptable ; imposition reportée à la cession effective.",
+      "source": "Ch. 16, I.2"
+     }
+    ],
+    "source": "Ch. 16, I"
+   },
+   {
+    "titre": "Ch. 16 · II. Plus et moins-values nettes à l'IS",
+    "blocs": [
+     {
+      "id": "b48",
+      "type": "regle",
+      "sous": "fs-04c",
+      "titre": "PVNCT et sinistres",
+      "texte": "Pas d'étalement de la PVNCT à l'IS (sauf sinistre ou expropriation) : elle reste dans le résultat au taux normal. Pour un sinistre ou une expropriation, la PVCT sur biens amortissables peut être étalée comme en BIC, mais la société constitue une provision pour impôt (PVCT × taux d'IS), non déductible : réintégrée. Ensuite, une fraction de la PVCT est réintégrée chaque année et la reprise de provision est déduite.",
+      "source": "Ch. 16, II.1",
+      "tombe": [
+       "fs-2021-d2-q2.1",
+       "fs-2021-d2-q2.2",
+       "fs-2024-d2-q2.1",
+       "fs-sz-d3-qB2",
+       "fs-sz27-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b49",
+      "type": "exemple",
+      "sous": "fs-04c",
+      "titre": "Exemple de l'entrepôt incendié",
+      "texte": "Entrepôt mis en service le 02/01/N-8 (1 200 000 €, linéaire 15 ans), incendié le 01/07/N, indemnité 1 350 000 €. Amortissements : 1 200 000 × 8,5/15 = 680 000 € ; VNC 520 000 € ; PV 830 000 € (CT). Sans étalement : aucun retraitement. Avec étalement sur 9 ans (8,5 arrondi) : déduction de 830 000 € en N, provision pour impôt réintégrée ; puis réintégration de 92 222,22 € par an de N+1 à N+9 et déduction des reprises de provision.",
+      "source": "Ch. 16, II.1",
+      "tombe": [
+       "fs-2021-d2-q2.1",
+       "fs-2021-d2-q2.2",
+       "fs-2024-d2-q2.1",
+       "fs-sz-d3-qB2",
+       "fs-sz27-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b50",
+      "type": "tableau",
+      "sous": "fs-04c",
+      "titre": "Tableau récapitulatif des plus et moins-values nettes",
+      "colonnes": [
+       "Élément",
+       "Traitement",
+       "Retraitement"
+      ],
+      "lignes": [
+       [
+        "MVNCT",
+        "Déductible",
+        "Aucun"
+       ],
+       [
+        "PVNCT hors sinistre",
+        "Imposée au taux normal, pas d'étalement",
+        "Aucun"
+       ],
+       [
+        "PVNCT de sinistre ou expropriation",
+        "Étalée à partir de N+1",
+        "Déduction en N, réintégration de la quote-part ensuite"
+       ],
+       [
+        "MVNLT",
+        "Non déductible ; celles à 15 % ou 19 % s'imputent sur les PVNLT de même taux des 10 exercices suivants ; celles à 0 % (titres de participation) ne sont ni imputables ni reportables",
+        "Réintégration"
+       ],
+       [
+        "PVNLT de cession de titres de participation",
+        "Exonérée (0 %) sauf quote-part de 12 % de la plus-value brute",
+        "Déduction ; réintégration de 12 %"
+       ],
+       [
+        "PVNLT de reprise de dépréciation sur titres de participation",
+        "Exonérée",
+        "Déduction"
+       ],
+       [
+        "PVNLT de reprise sur titres de SPI cotées / de capital-risque",
+        "Taux réduit 19 % / 15 % (+ PS)",
+        "Déduction"
+       ],
+       [
+        "Résultat net de brevets",
+        "Sur option, 10 % (+ PS), ratio nexus ; pertes reportables sans limite",
+        "Déduction (gain) ou réintégration (perte)"
+       ]
+      ],
+      "source": "Ch. 16, II",
+      "tombe": [
+       "fs-2021-d2-q2.1",
+       "fs-2021-d2-q2.2",
+       "fs-2024-d2-q2.1",
+       "fs-sz-d3-qB2",
+       "fs-sz27-d1-q1.3"
+      ]
+     },
+     {
+      "id": "b51",
+      "type": "regle",
+      "sous": "fs-04c",
+      "titre": "PVNLT et brevets",
+      "texte": "Brevets : imposition après imputation des pertes reportables ; si le résultat global est déficitaire, le gain peut être maintenu dans le résultat pour compenser le déficit. Titres de participation (0 %) : les plus-values ne sont pas imposées et les moins-values antérieures ne sont pas imputables.",
+      "source": "Ch. 16, II.4",
+      "tombe": [
+       "fs-2024-d2-q2.1"
+      ]
+     },
+     {
+      "id": "b52",
+      "type": "tableau",
+      "sous": "fs-04c",
+      "titre": "Exemple SARL RAN (bénéfice comptable 2 896 000 €, IS 26,5 % par hypothèse)",
+      "colonnes": [
+       "Opération",
+       "Calcul",
+       "Résultat"
+      ],
+      "lignes": [
+       [
+        "Titres Steven : 15 000 cédés 1 188 000 € (79,20 €), PEPS",
+        "5 000 × (79,20 − 50) ; 10 000 × (79,20 − 55)",
+        "PVLT 146 000 € ; PVCT 242 000 €"
+       ],
+       [
+        "Dépréciation de titres de participation",
+        "1 600 €",
+        "MVLT"
+       ],
+       [
+        "Concession de brevets",
+        "Résultat net 84 000 € × ratio 1",
+        "84 000 € à 10 %"
+       ],
+       [
+        "Immeuble acquis 800 000 € HT le 01/06/N-6, cédé 1 157 280 € le 01/12/N, amorti 260 000 €",
+        "Reversement 800 000 × 20 % × 13/20 = 104 000 ; VNC 644 000",
+        "PVCT 513 280 €"
+       ],
+       [
+        "Synthèse",
+        "PVNCT 755 280 € ; brevets 84 000 € ; PVNLT 146 000 − 1 600 = 144 400 €",
+        ""
+       ],
+       [
+        "Résultat fiscal",
+        "2 896 000 − 84 000 − 144 400 + 17 520 (12 % × 146 000)",
+        "2 685 120 €"
+       ],
+       [
+        "Impôt",
+        "2 685 120 × 26,5 % = 711 557 ; 84 000 × 10 % = 8 400 ; PVNLT × 0 %",
+        "719 957 €"
+       ]
+      ],
+      "source": "Ch. 16, II"
+     }
+    ],
+    "source": "Ch. 16, II"
+   },
+   {
+    "titre": "Ch. 17 · I. Calcul de l'IS",
+    "blocs": [
+     {
+      "id": "b53",
+      "type": "regle",
+      "sous": "fs-04d",
+      "titre": "Taux normal",
+      "texte": "La société calcule elle-même l'IS et le paie spontanément. Taux normal : 33,33 % à l'origine, ramené progressivement à 25 % d'ici 2022 pour toutes les entreprises.",
+      "source": "Ch. 17, I.1",
+      "tombe": [
+       "fs-2022-d2-q2.3",
+       "fs-2023-d2-q2.2",
+       "fs-2024-d2-q2.2",
+       "fs-2025-d2-q2.2"
+      ]
+     },
+     {
+      "id": "b54",
+      "type": "liste",
+      "sous": "fs-04d",
+      "titre": "Taux réduit des PME : 4 conditions cumulatives",
+      "items": [
+       "Soumise à l'IS (de plein droit ou sur option).",
+       "Capital entièrement libéré à la clôture.",
+       "CA HT réalisé en France inférieur à 7 630 000 € (exercices ouverts jusqu'au 31/12/2020) puis 10 000 000 € (à partir du 01/01/2021).",
+       "Capital détenu de manière continue à 75 % au moins par des personnes physiques (ou des sociétés remplissant elles-mêmes les 3 premières conditions)."
+      ],
+      "source": "Ch. 17, I.1",
+      "tombe": [
+       "fs-2022-d2-q2.3",
+       "fs-2023-d2-q2.2",
+       "fs-2024-d2-q2.2",
+       "fs-2025-d2-q2.2"
+      ]
+     },
+     {
+      "id": "b55",
+      "type": "regle",
+      "sous": "fs-04d",
+      "titre": "Taux réduit : modalités",
+      "texte": "15 % jusqu'à 42 500 € de bénéfice par an (hors plus-values à long terme et bénéfices exonérés ; prorata si l'exercice ne dure pas 12 mois), taux normal au-delà. Le tableau de synthèse du cours (2022) indique encore 15 % jusqu'à 38 120 €, 25 % au-delà.",
+      "source": "Ch. 17, I.1",
+      "tombe": [
+       "fs-2022-d2-q2.3",
+       "fs-2023-d2-q2.2",
+       "fs-2024-d2-q2.2",
+       "fs-2025-d2-q2.2"
+      ]
+     },
+     {
+      "id": "b56",
+      "type": "exemple",
+      "sous": "fs-04d",
+      "titre": "Exemple Yann",
+      "texte": "SA Yann (PME, taux normal 25 %) : bénéfice fiscal 94 127 €, PVLT sur titres de participation 4 000 €, résultat de concession de brevet 6 000 €. IS : 38 120 × 15 % = 5 718 € ; (94 127 − 38 120) × 25 % = 14 001,75 € ; 6 000 × 10 % = 600 € ; total 20 319,75 € (exemple calculé avec le seuil de 38 120 €).",
+      "source": "Ch. 17, I.1",
+      "tombe": [
+       "fs-2022-d2-q2.3",
+       "fs-2023-d2-q2.2",
+       "fs-2024-d2-q2.2",
+       "fs-2025-d2-q2.2"
+      ]
+     },
+     {
+      "id": "b57",
+      "type": "formule",
+      "sous": "fs-04d",
+      "titre": "Contribution sociale sur l'IS",
+      "formule": "CS = 3,3 % × (IS de référence − 763 000 €)",
+      "termes": [
+       "IS de référence : IS au taux normal et au taux réduit des PVNLT, avant imputation des crédits d'impôt (le cours parle de l'IS de l'exercice précédent).",
+       "763 000 € : abattement, réduit au prorata si l'exercice dure moins de 12 mois.",
+       "Ne s'applique pas aux PME bénéficiant du taux réduit ; non déductible ; crédits d'impôt et créance de report en arrière non imputables."
+      ],
+      "exemple": "SA Julia (CA 25 M€) : IS 4 000 000 × 25 % + 10 000 × 10 % = 1 001 000 € ; CS (1 001 000 − 763 000) × 3,3 % = 7 854 € ; impôt total 1 008 854 € ; bénéfice net 2 991 146 €.",
+      "source": "Ch. 17, I.2"
+     },
+     {
+      "id": "b58",
+      "type": "etapes",
+      "sous": "fs-04d",
+      "titre": "Imputation des crédits et réductions d'impôt",
+      "etapes": [
+       "IS brut.",
+       "− créances non reportables et non restituables (l'excédent est perdu).",
+       "− créances reportables (sur l'IS ou les acomptes des exercices suivants).",
+       "− créances non reportables mais restituables (l'excédent est remboursé).",
+       "= montant à payer ou excédent."
+      ],
+      "source": "Ch. 17, I.3"
+     },
+     {
+      "id": "b59",
+      "type": "regle",
+      "sous": "fs-04d",
+      "titre": "Crédits d'impôt attachés aux revenus",
+      "texte": "Crédit d'impôt sur revenus étrangers : méthode théorique (crédit ajouté à la base puis imputé ; l'excédent n'est pas remboursé) ou pratique (crédit imputé directement pour crédit × (1 − taux), dans la limite de l'IS). Avec plusieurs taux, retenir le taux auquel le crédit aurait été imposé. Régime mère-fille : pas d'imputation du crédit d'impôt (dividendes exonérés) ; sans option, crédit imputable.",
+      "source": "Ch. 17, I.3"
+     },
+     {
+      "id": "b60",
+      "type": "tableau",
+      "sous": "fs-04d",
+      "titre": "Exemple Naïm (crédit d'impôt non comptabilisé 15 000 €, bénéfice 550 000 €)",
+      "colonnes": [
+       "",
+       "Théorique",
+       "Pratique"
+      ],
+      "lignes": [
+       [
+        "H1 : taux 27,5 %",
+        "565 000 × 27,5 % = 155 375 − 15 000 = 140 375",
+        "151 250 − 15 000 × 72,5 % (10 875) = 140 375"
+       ],
+       [
+        "H2 (Paulo, PME : 15 % jusqu'à 38 120, 26,5 % au-delà)",
+        "38 120 × 15 % + 526 880 × 26,5 % = 145 341 − 15 000 = 130 341",
+        "141 366 − 15 000 × 73,5 % (11 025) = 130 341"
+       ]
+      ],
+      "source": "Ch. 17, I.3"
+     },
+     {
+      "id": "b61",
+      "type": "exemple",
+      "sous": "fs-04d",
+      "titre": "Exemple Sophie",
+      "texte": "SA Sophie (22 % d'une filiale portugaise, taux 26,5 %) : dividendes 51 000 €, crédit 9 000 € ; bénéfice 144 000 €. Sans option : IS 38 160 € − 9 000 × 73,5 % (6 615) = 31 545 € (le cours écrit 38 120). Avec option mère-fille : 144 000 − 51 000 + 5 % × 60 000 (3 000) = 96 000 € ; IS 25 440 € sans crédit : option plus favorable.",
+      "source": "Ch. 17, I.3"
+     }
+    ],
+    "source": "Ch. 17, I"
+   },
+   {
+    "titre": "Ch. 17 · II. Établissement et paiement",
+    "blocs": [
+     {
+      "id": "b62",
+      "type": "regle",
+      "sous": "fs-04d",
+      "titre": "Établissement",
+      "texte": "L'IS est établi comme l'IR (BIC), au nom de la personne morale, au lieu du principal établissement, par télédéclaration (EDI).",
+      "source": "Ch. 17, II.1"
+     },
+     {
+      "id": "b63",
+      "type": "tableau",
+      "sous": "fs-04d",
+      "titre": "Délais de déclaration",
+      "colonnes": [
+       "Situation",
+       "Date"
+      ],
+      "lignes": [
+       [
+        "Exercice clos le 31/12, ou aucun exercice clos dans l'année",
+        "2e jour ouvré suivant le 1er mai"
+       ],
+       [
+        "Exercice clos à une autre date",
+        "Dans les 3 mois de la clôture"
+       ],
+       [
+        "Cession ou cessation",
+        "60 jours au plus"
+       ],
+       [
+        "Société nouvelle",
+        "Au choix : 31/12 de l'année d'ouverture, clôture du 1er exercice, ou 31/12 de l'année suivante"
+       ]
+      ],
+      "source": "Ch. 17, II.1",
+      "tombe": [
+       "fs-2022-d2-q2.3",
+       "fs-2025-d2-q2.3",
+       "fs-sz27-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b64",
+      "type": "tableau",
+      "sous": "fs-04d",
+      "titre": "Dates des acomptes",
+      "colonnes": [
+       "Clôture entre",
+       "1er",
+       "2e",
+       "3e",
+       "4e"
+      ],
+      "lignes": [
+       [
+        "20/11 et 19/02 (dont 31/12)",
+        "15 mars",
+        "15 juin",
+        "15 septembre",
+        "15 décembre"
+       ],
+       [
+        "20/02 et 19/05",
+        "15 juin",
+        "15 septembre",
+        "15 décembre",
+        "15 mars"
+       ],
+       [
+        "20/05 et 19/08",
+        "15 septembre",
+        "15 décembre",
+        "15 mars",
+        "15 juin"
+       ],
+       [
+        "20/08 et 19/11",
+        "15 décembre",
+        "15 mars",
+        "15 juin",
+        "15 septembre"
+       ]
+      ],
+      "source": "Ch. 17, II.2",
+      "tombe": [
+       "fs-2022-d2-q2.3",
+       "fs-2025-d2-q2.3",
+       "fs-sz27-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b65",
+      "type": "formule",
+      "sous": "fs-04d",
+      "titre": "Montant d'un acompte",
+      "formule": "Acompte = 1/4 × IS du dernier exercice clos (bénéfice à 15 % × 15 % + bénéfice au taux normal × taux + résultat de brevets × 10 %)",
+      "termes": [
+       "Soit 3,75 % du bénéfice à 15 %, 6,25 % du bénéfice à 25 %, 2,5 % du résultat de brevets.",
+       "1er acompte : souvent calculé sur N-2 (bénéfice N-1 inconnu), régularisé avec le 2e."
+      ],
+      "source": "Ch. 17, II.2",
+      "tombe": [
+       "fs-2022-d2-q2.3",
+       "fs-2025-d2-q2.3",
+       "fs-sz27-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b66",
+      "type": "exemple",
+      "sous": "fs-04d",
+      "titre": "Exemple Cylian",
+      "texte": "Cylian : N-2 150 000 € ; N-1 180 000 € + 8 000 € de brevets ; N 185 000 € + 10 000 € (taux 25 %). 1er acompte : 1/4 × 150 000 × 25 % = 9 375 €. Acompte de référence N-1 : 1/4 × (45 000 + 800) = 11 450 €. 2e acompte : 11 450 + (11 450 − 9 375) = 13 525 € (le cours écrit 13 535). 3e et 4e : 11 450 €. IS N : 46 250 + 1 000 = 47 250 € ; solde : 47 250 − 45 800 = 1 450 €.",
+      "source": "Ch. 17, II.2",
+      "tombe": [
+       "fs-2022-d2-q2.3",
+       "fs-2025-d2-q2.3",
+       "fs-sz27-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b67",
+      "type": "tableau",
+      "sous": "fs-04d",
+      "titre": "Dernier acompte des très grandes entreprises",
+      "colonnes": [
+       "CA HT",
+       "Hausse du bénéfice estimé",
+       "Dernier acompte"
+      ],
+      "lignes": [
+       [
+        "250 M€ à 1 Md€",
+        "Plus de 5,26 %",
+        "95 % de l'IS estimé − 3 acomptes versés"
+       ],
+       [
+        "Plus de 1 Md€",
+        "Plus de 2,04 %",
+        "98 % de l'IS estimé − 3 acomptes versés"
+       ]
+      ],
+      "source": "Ch. 17, II.2"
+     },
+     {
+      "id": "b68",
+      "type": "liste",
+      "sous": "fs-04d",
+      "titre": "Dispenses et limitations d'acomptes",
+      "items": [
+       "Exercice de référence déficitaire, ou IS de référence ≤ 3 000 € : pas d'acompte.",
+       "Sociétés nouvelles : aucun acompte pendant les 12 premiers mois ; acomptes réduits en proportion d'une exonération.",
+       "Dispense ou limitation si les acomptes versés couvrent l'IS dû (après crédits d'impôt attachés aux valeurs mobilières seulement : retenus pour (1 − taux) × montant s'ils ne sont pas comptabilisés)."
+      ],
+      "source": "Ch. 17, II.2",
+      "tombe": [
+       "fs-2022-d2-q2.3",
+       "fs-2025-d2-q2.3",
+       "fs-sz27-d1-q1.1"
+      ]
+     },
+     {
+      "id": "b69",
+      "type": "regle",
+      "sous": "fs-04d",
+      "titre": "Solde et contribution sociale",
+      "texte": "Solde : versé dans les 15 jours suivant l'expiration du délai de dépôt, soit le 15 mai pour une clôture au 31/12. Excédent d'acomptes : remboursé dans les 30 jours du dépôt du relevé de solde, ou imputé sur les acomptes suivants. Contribution sociale : 4 acomptes aux mêmes dates = (IS de référence − 763 000) × 0,825 %, solde avec celui de l'IS.",
+      "source": "Ch. 17, II.2",
+      "tombe": [
+       "fs-2022-d2-q2.3",
+       "fs-2025-d2-q2.3",
+       "fs-sz27-d1-q1.1"
+      ]
+     }
+    ],
+    "source": "Ch. 17, II"
+   },
+   {
+    "titre": "Ch. 17 · III. Déficits à l'IS",
+    "blocs": [
+     {
+      "id": "b70",
+      "type": "formule",
+      "sous": "fs-04d",
+      "titre": "Report en avant (droit commun, sans limite de durée)",
+      "formule": "Imputation maximale sur le bénéfice = 1 000 000 € + 50 % × (bénéfice − 1 000 000 €)",
+      "termes": [
+       "Le reliquat est reportable sur les exercices suivants, dans la même limite, sans limite de durée."
+      ],
+      "source": "Ch. 17, III.1",
+      "tombe": [
+       "fs-2024-d2-q2.4",
+       "fs-sz-d3-qA"
+      ]
+     },
+     {
+      "id": "b71",
+      "type": "tableau",
+      "sous": "fs-04d",
+      "titre": "Les 5 cas du cours (déficit N, bénéfice N+1)",
+      "colonnes": [
+       "Cas",
+       "Déficit / bénéfice",
+       "Imputation",
+       "Imposable N+1",
+       "Reste"
+      ],
+      "lignes": [
+       [
+        "1",
+        "900 000 / 1 650 000",
+        "900 000",
+        "750 000",
+        "0"
+       ],
+       [
+        "2",
+        "900 000 / 700 000",
+        "700 000",
+        "0",
+        "200 000"
+       ],
+       [
+        "3",
+        "1 600 000 / 800 000",
+        "800 000",
+        "0",
+        "800 000"
+       ],
+       [
+        "4",
+        "1 600 000 / 1 200 000",
+        "1 000 000 + 50 % × 200 000 = 1 100 000",
+        "100 000",
+        "500 000"
+       ],
+       [
+        "5",
+        "1 600 000 / 2 800 000",
+        "Plafond 1 000 000 + 50 % × 1 800 000 = 1 900 000 : tout",
+        "1 200 000",
+        "0"
+       ]
+      ],
+      "source": "Ch. 17, III.1",
+      "tombe": [
+       "fs-2024-d2-q2.4",
+       "fs-sz-d3-qA"
+      ]
+     },
+     {
+      "id": "b72",
+      "type": "tableau",
+      "sous": "fs-04d",
+      "titre": "Report en arrière (option, exercée l'année du déficit)",
+      "colonnes": [
+       "Élément",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Bénéfices exclus",
+        "Part distribuée ; PVLT et brevets imposés à taux réduit ; bénéfices dont l'impôt a été payé par des crédits ou réductions d'impôt (part non distribuée) ; bénéfices exonérés (JEI, zones franches…)"
+       ],
+       [
+        "Limite",
+        "Bénéfice de l'exercice précédent, dans la limite de 1 M€ ; le surplus est reporté en avant"
+       ],
+       [
+        "Déficits concernés",
+        "Celui de l'exercice et les déficits antérieurs encore reportables"
+       ],
+       [
+        "Créance",
+        "Déficit reporté × taux d'IS de l'exercice du bénéfice"
+       ],
+       [
+        "Utilisation",
+        "Paiement de l'IS (acomptes, solde) ; pas sur la contribution sociale ; remboursée au bout de 5 ans ; mobilisable auprès d'une banque ; non imposable (déduction extra-comptable)"
+       ]
+      ],
+      "source": "Ch. 17, III.2",
+      "tombe": [
+       "fs-2021-d2-q2.4",
+       "fs-sz-d3-qA"
+      ]
+     },
+     {
+      "id": "b73",
+      "type": "etapes",
+      "sous": "fs-04d",
+      "titre": "Calcul de la créance de report en arrière",
+      "etapes": [
+       "Retirer du bénéfice N-1 la part distribuée.",
+       "Retirer la part non distribuée du bénéfice dont l'impôt a été payé par des crédits d'impôt : (crédits / taux de N-1) × bénéfice non distribué / bénéfice.",
+       "Plafonner à 1 M€ et au déficit.",
+       "Créance = montant reporté × taux d'IS de N-1."
+      ],
+      "source": "Ch. 17, III.2",
+      "tombe": [
+       "fs-2021-d2-q2.4",
+       "fs-sz-d3-qA"
+      ]
+     },
+     {
+      "id": "b74",
+      "type": "exemple",
+      "sous": "fs-04d",
+      "titre": "Exemple Combi",
+      "texte": "Combi : déficit N 500 000 € ; bénéfice N-1 800 000 € dont 100 000 € distribués ; taux 25 %. Base : 700 000 € ; report de 500 000 € ; créance 125 000 €.",
+      "source": "Ch. 17, III.2",
+      "tombe": [
+       "fs-2021-d2-q2.4",
+       "fs-sz-d3-qA"
+      ]
+     },
+     {
+      "id": "b75",
+      "type": "exemple",
+      "sous": "fs-04d",
+      "titre": "Exemple Evan",
+      "texte": "Evan : déficit 2021 520 000 € ; bénéfice 2020 250 000 € dont 50 000 € distribués ; crédit sur revenus étrangers 21 000 € (non comptabilisé), CIR 18 000 €. Le cours retient 25 % : IS payé par crédits 21 000 × 75 % + 18 000 = 33 750 € ; bénéfice correspondant 33 750 / 25 % = 135 000 € ; part non distribuée 135 000 × 200 000 / 250 000 = 108 000 €. Report : 200 000 − 108 000 = 92 000 € ; créance 23 000 € ; report en avant 428 000 €.",
+      "source": "Ch. 17, III.2",
+      "tombe": [
+       "fs-2021-d2-q2.4",
+       "fs-sz-d3-qA"
+      ]
+     }
+    ],
+    "source": "Ch. 17, III"
+   },
+   {
+    "titre": "Ch. 18 · I. Allégements fiscaux",
+    "blocs": [
+     {
+      "id": "b76",
+      "type": "retenir",
+      "sous": "fs-04e",
+      "titre": "Principe",
+      "texte": "Les aides fiscales (allégements, crédits d'impôt) servent la politique économique et sociale ; la plupart visent aussi bien les entreprises à l'IR que les sociétés à l'IS. S'y ajoutent des exonérations temporaires d'impôts locaux.",
+      "source": "Ch. 18, intro"
+     },
+     {
+      "id": "b77",
+      "type": "tableau",
+      "sous": "fs-04e",
+      "titre": "Entreprises nouvelles",
+      "colonnes": [
+       "Élément",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Zones",
+        "Entreprises créées jusqu'au 31/12/2022 dans certaines zones"
+       ],
+       [
+        "Entreprises",
+        "Régime réel ; activité industrielle, commerciale ou artisanale (pas immobilière ou financière), ou non commerciale si société à l'IS d'au moins 3 salariés ; capital détenu au plus à 50 % par d'autres sociétés"
+       ],
+       [
+        "Exonération (5 ans)",
+        "Totale les 2 premières années, puis abattements de 75 %, 50 % et 25 % sur les 3 périodes de 12 mois suivantes (prorata si exercices décalés)"
+       ],
+       [
+        "Plafond",
+        "200 000 € d'aides sur 3 exercices glissants (« de minimis »)"
+       ]
+      ],
+      "source": "Ch. 18, I.1"
+     },
+     {
+      "id": "b78",
+      "type": "tableau",
+      "sous": "fs-04e",
+      "titre": "ZRR et ZFU",
+      "colonnes": [
+       "",
+       "ZRR",
+       "ZFU – territoire entrepreneur"
+      ],
+      "lignes": [
+       [
+        "Zones",
+        "Critères de densité, revenu, déclin démographique",
+        "Quartiers de plus de 10 000 habitants en zone sensible avec contrat de ville ; quartiers prioritaires"
+       ],
+       [
+        "Entreprises",
+        "Créées ou reprises jusqu'au 31/12/2022 ; régime réel ; moins de 50 % détenu par d'autres sociétés ; activité industrielle, commerciale, artisanale ou libérale ; moins de 11 salariés",
+        "Créées ou reprises avant le 31/12/2022 ; régime réel ; moins de 25 % détenu par des entreprises de plus de 250 salariés ; CA (cours : « inférieur à 10 000 € ») ou bilan < 10 M€ ; au plus 50 salariés dont au moins 50 % résidant dans la zone"
+       ],
+       [
+        "Exonération",
+        "Totale 5 ans, puis 75 %, 50 %, 25 % (8 ans au total)",
+        "Totale 5 ans, puis 60 %, 40 %, 20 % ; bénéfice exonéré plafonné à 50 000 € par période de 12 mois, + 5 000 € par salarié embauché"
+       ],
+       [
+        "Plafond",
+        "200 000 € sur 3 exercices (de minimis)",
+        ""
+       ]
+      ],
+      "source": "Ch. 18, I.2"
+     },
+     {
+      "id": "b79",
+      "type": "tableau",
+      "sous": "fs-04e",
+      "titre": "Jeunes entreprises innovantes (JEI)",
+      "colonnes": [
+       "Élément",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Entreprises",
+        "PME (moins de 250 salariés, CA < 50 M€ ou bilan < 43 M€) ; moins de 8 ans, créées jusqu'au 31/12/2025 ; 50 % au moins du capital détenu par des personnes physiques (ou certains fonds, fondations, établissements de recherche, JEI) ; dépenses de recherche ≥ 15 % des charges"
+       ],
+       [
+        "Exonération",
+        "Totale au 1er exercice bénéficiaire, puis 50 % au suivant (exercices bénéficiaires non nécessairement consécutifs)"
+       ],
+       [
+        "Plafond",
+        "200 000 € sur 3 exercices (de minimis)"
+       ]
+      ],
+      "source": "Ch. 18, I.3"
+     },
+     {
+      "id": "b80",
+      "type": "regle",
+      "sous": "fs-04e",
+      "titre": "Jeunes entreprises universitaires (JEU)",
+      "texte": "Variante des JEI, dirigées ou détenues à 10 % au moins par des étudiants, des titulaires d'un master ou d'un doctorat depuis moins de 5 ans, ou des enseignants-chercheurs ; pas de seuil de dépenses de recherche.",
+      "source": "Ch. 18, I.3"
+     }
+    ],
+    "source": "Ch. 18, I"
+   },
+   {
+    "titre": "Ch. 18 · II. Crédits d'impôt",
+    "blocs": [
+     {
+      "id": "b81",
+      "type": "definition",
+      "sous": "fs-04e",
+      "titre": "Crédit d'impôt",
+      "texte": "Avantage imputé sur l'impôt dû et remboursé par l'État lorsqu'il excède l'impôt à payer.",
+      "source": "Ch. 18, II"
+     },
+     {
+      "id": "b82",
+      "type": "regle",
+      "sous": "fs-04e",
+      "titre": "Crédit d'impôt recherche (CIR)",
+      "texte": "Pour les entreprises industrielles, commerciales ou agricoles à l'IR ou à l'IS au régime réel (y compris exonérées : JEI, ZFU, entreprises nouvelles), sur les dépenses de recherche fondamentale, appliquée et de développement expérimental engagées dans l'UE, en Norvège, en Islande ou au Liechtenstein (liste limitative).",
+      "source": "Ch. 18, II.1"
+     },
+     {
+      "id": "b83",
+      "type": "tableau",
+      "sous": "fs-04e",
+      "titre": "Dépenses éligibles",
+      "colonnes": [
+       "Dépense",
+       "Observation"
+      ],
+      "lignes": [
+       [
+        "Dotations aux amortissements",
+        "Immobilisations (dont brevets) créées ou acquises neuves, affectées directement à la recherche"
+       ],
+       [
+        "Personnel",
+        "Rémunérations et cotisations obligatoires des chercheurs et techniciens (intéressement, participation, chercheurs mis à disposition)"
+       ],
+       [
+        "Sous-traitance",
+        "Organismes publics ou fondations agréées ; organismes privés dans la limite de 3 fois les autres dépenses ; plafond global 10 M€ par an"
+       ],
+       [
+        "Fonctionnement",
+        "Forfait : 43 % des dépenses de personnel + 75 % des amortissements"
+       ],
+       [
+        "Autres",
+        "Prise et maintenance de brevets, veille technologique, normalisation"
+       ],
+       [
+        "Innovation des PME (CII)",
+        "Prototypes et installations pilotes jusqu'au 31/12/2022 ; limite 400 000 € par an"
+       ]
+      ],
+      "source": "Ch. 18, II.1"
+     },
+     {
+      "id": "b84",
+      "type": "tableau",
+      "sous": "fs-04e",
+      "titre": "Taux",
+      "colonnes": [
+       "Crédit",
+       "Base",
+       "Taux"
+      ],
+      "lignes": [
+       [
+        "CIR",
+        "Dépenses jusqu'à 100 M€",
+        "30 %"
+       ],
+       [
+        "CIR",
+        "Au-delà de 100 M€",
+        "5 %"
+       ],
+       [
+        "CII",
+        "Dépenses d'innovation des PME (400 000 € max)",
+        "20 % (80 000 € max par an)"
+       ]
+      ],
+      "source": "Ch. 18, II.1"
+     },
+     {
+      "id": "b85",
+      "type": "exemple",
+      "sous": "fs-04e",
+      "titre": "Exemple Muriani",
+      "texte": "Muriani : 120 000 000 € de dépenses éligibles en N. CIR : 100 000 000 × 30 % + 20 000 000 × 5 % = 31 000 000 €.",
+      "source": "Ch. 18, II.1"
+     },
+     {
+      "id": "b86",
+      "type": "regle",
+      "sous": "fs-04e",
+      "titre": "Utilisation du CIR et du CII",
+      "texte": "Imputés sur l'IR (exploitant ou associé) ou l'IS de l'année des dépenses (ou sur la contribution additionnelle avec le solde). L'excédent est une créance utilisable pour payer l'impôt des 3 années suivantes, puis remboursée ; cessible en garantie à une banque. Remboursement immédiat sur demande : PME, JEI, entreprises en conciliation, sauvegarde, redressement ou liquidation.",
+      "source": "Ch. 18, II.1"
+     },
+     {
+      "id": "b87",
+      "type": "tableau",
+      "sous": "fs-04e",
+      "titre": "Autres crédits et réductions d'impôt (entreprises au réel, IR ou IS ; imputés ou remboursés)",
+      "colonnes": [
+       "Dispositif",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Crédit famille",
+        "50 % des dépenses de crèches pour enfants de moins de 3 ans des salariés ; 25 % de l'aide aux services à la personne ; plafond 500 000 €"
+       ],
+       [
+        "Formation du chef d'entreprise",
+        "Heures de formation payante jusqu'au 31/12/2022 (40 h max par an) × taux horaire du SMIC"
+       ],
+       [
+        "Rénovation énergétique des PME",
+        "30 % des dépenses du 01/10/2020 au 31/12/2021 ; plafond 25 000 €"
+       ],
+       [
+        "Intéressement",
+        "30 % des sommes versées au titre d'un accord d'intéressement"
+       ],
+       [
+        "Mécénat (réduction d'impôt)",
+        "60 % des dons à des organismes d'intérêt général, dans la limite du plus élevé de 5 ‰ du CA HT ou 20 000 € ; excédent reporté sur 5 exercices"
+       ]
+      ],
+      "source": "Ch. 18, II.2",
+      "tombe": [
+       "fs-2023-d2-q2.1",
+       "fs-2025-d2-q2.1"
+      ]
+     }
+    ],
+    "source": "Ch. 18, II"
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Option pour l'IS",
+    "valeur": "3 premiers mois de l'exercice ; révocable pendant 5 exercices",
+    "source": "Ch. 14"
+   },
+   {
+    "libelle": "Option temporaire IR",
+    "valeur": "< 5 ans, < 50 salariés, < 10 M€, 50 % / 34 %, 5 ans",
+    "source": "Ch. 14"
+   },
+   {
+    "libelle": "Territorialité",
+    "valeur": "CGI, art. 209",
+    "source": "Ch. 14"
+   },
+   {
+    "libelle": "Mère-fille",
+    "valeur": "5 % du capital, 2 ans, nominatif ; quote-part 5 %",
+    "source": "Ch. 15"
+   },
+   {
+    "libelle": "Retenue à la source sans convention",
+    "valeur": "30 %",
+    "source": "Ch. 15"
+   },
+   {
+    "libelle": "OPCVM exonérés",
+    "valeur": "≥ 90 % d'actions ; FCPR conservés 5 ans",
+    "source": "Ch. 15"
+   },
+   {
+    "libelle": "Administrateurs",
+    "valeur": "457 € par membre (< 5 salariés) ; 5 % des 5 ou 10 meilleures rémunérations",
+    "source": "Ch. 15"
+   },
+   {
+    "libelle": "Charges financières",
+    "valeur": "3 M€ ou 30 % de l'EBITDA fiscal",
+    "source": "Ch. 15"
+   },
+   {
+    "libelle": "Titres de participation comptables",
+    "valeur": "> 10 % du capital",
+    "source": "Ch. 16"
+   },
+   {
+    "libelle": "Mère-fille",
+    "valeur": "≥ 5 %",
+    "source": "Ch. 16"
+   },
+   {
+    "libelle": "Détention LT",
+    "valeur": "2 ans",
+    "source": "Ch. 16"
+   },
+   {
+    "libelle": "Quote-part PVLT",
+    "valeur": "12 % de la plus-value brute de cession",
+    "source": "Ch. 16"
+   },
+   {
+    "libelle": "Brevets",
+    "valeur": "10 %",
+    "source": "Ch. 16"
+   },
+   {
+    "libelle": "SPI cotées / capital-risque",
+    "valeur": "19 % / 15 %",
+    "source": "Ch. 16"
+   },
+   {
+    "libelle": "Frais d'acquisition des titres",
+    "valeur": "amortissement sur 5 ans",
+    "source": "Ch. 16"
+   },
+   {
+    "libelle": "Taux normal",
+    "valeur": "25 %",
+    "source": "Ch. 17"
+   },
+   {
+    "libelle": "Taux réduit PME",
+    "valeur": "15 % jusqu'à 42 500 € (38 120 € dans les exemples)",
+    "source": "Ch. 17"
+   },
+   {
+    "libelle": "Conditions PME",
+    "valeur": "CA < 10 M€, 75 % personnes physiques, capital libéré",
+    "source": "Ch. 17"
+   },
+   {
+    "libelle": "Contribution sociale",
+    "valeur": "3,3 % × (IS − 763 000 €)",
+    "source": "Ch. 17"
+   },
+   {
+    "libelle": "Acomptes",
+    "valeur": "15/03, 15/06, 15/09, 15/12 ; dispense si IS ≤ 3 000 €",
+    "source": "Ch. 17"
+   },
+   {
+    "libelle": "Solde",
+    "valeur": "15 mai (clôture au 31/12)",
+    "source": "Ch. 17"
+   },
+   {
+    "libelle": "Report en avant",
+    "valeur": "1 M€ + 50 % de l'excédent",
+    "source": "Ch. 17"
+   },
+   {
+    "libelle": "Report en arrière",
+    "valeur": "1 M€, exercice précédent ; créance remboursée après 5 ans",
+    "source": "Ch. 17"
+   },
+   {
+    "libelle": "TGE",
+    "valeur": "95 % / 98 %",
+    "source": "Ch. 17"
+   },
+   {
+    "libelle": "Entreprises nouvelles",
+    "valeur": "2 ans exonérés puis 75/50/25 %",
+    "source": "Ch. 18"
+   },
+   {
+    "libelle": "ZRR",
+    "valeur": "5 ans puis 75/50/25 %",
+    "source": "Ch. 18"
+   },
+   {
+    "libelle": "ZFU",
+    "valeur": "5 ans puis 60/40/20 % ; 50 000 € + 5 000 € par salarié",
+    "source": "Ch. 18"
+   },
+   {
+    "libelle": "JEI",
+    "valeur": "< 8 ans ; recherche ≥ 15 % ; 100 % puis 50 %",
+    "source": "Ch. 18"
+   },
+   {
+    "libelle": "De minimis",
+    "valeur": "200 000 € sur 3 exercices",
+    "source": "Ch. 18"
+   },
+   {
+    "libelle": "CIR",
+    "valeur": "30 % jusqu'à 100 M€, 5 % au-delà ; fonctionnement 43 % / 75 %",
+    "source": "Ch. 18"
+   },
+   {
+    "libelle": "CII",
+    "valeur": "20 % de 400 000 € max",
+    "source": "Ch. 18"
+   },
+   {
+    "libelle": "Mécénat",
+    "valeur": "60 % ; 5 ‰ du CA ou 20 000 € ; report 5 ans",
+    "source": "Ch. 18"
+   },
+   {
+    "libelle": "Crédit famille",
+    "valeur": "50 % / 25 % ; 500 000 €",
+    "source": "Ch. 18"
+   }
+  ]
+ },
+ "formules": [],
+ "cartes": [
+  {
+   "id": "fs-04-c01",
+   "niveau": "noyau",
+   "type": "article",
+   "recto": "Quel article définit l'IS ?",
+   "verso": "CGI, art. 205.",
+   "source": "Ch. 14, I",
+   "sous": "fs-04a"
+  },
+  {
+   "id": "fs-04-c02",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "SA qui loue aussi des appartements : imposition des loyers ?",
+   "verso": "À l'IS : c'est la qualité de la société qui compte.",
+   "source": "Ch. 14, I",
+   "sous": "fs-04a"
+  },
+  {
+   "id": "fs-04-c03",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "SNC : IS de plein droit ?",
+   "verso": "Non, sur option.",
+   "source": "Ch. 14, I.1",
+   "sous": "fs-04a",
+   "tombe": [
+    "fs-2022-d2-q2.1",
+    "fs-2022-d2-q2.3",
+    "fs-2024-d2-q2.3",
+    "fs-2024-d2-q2.4",
+    "fs-2026-d2-q2.4",
+    "fs-sz27-d2-q2.4"
+   ]
+  },
+  {
+   "id": "fs-04-c04",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Option d'une SNC pour l'IS : modalités ?",
+   "verso": "Statuts ou unanimité, 3 premiers mois ; révocable 5 exercices.",
+   "source": "Ch. 14, I.1",
+   "sous": "fs-04a",
+   "tombe": [
+    "fs-2022-d2-q2.1",
+    "fs-2022-d2-q2.3",
+    "fs-2024-d2-q2.3",
+    "fs-2024-d2-q2.4",
+    "fs-2026-d2-q2.4",
+    "fs-sz27-d2-q2.4"
+   ]
+  },
+  {
+   "id": "fs-04-c05",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Citer 2 entités exclues de l'IS.",
+   "verso": "GIE, SCP, SCM, SCPI…",
+   "source": "Ch. 14, I.1",
+   "sous": "fs-04a"
+  },
+  {
+   "id": "fs-04-c06",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Intérêt de l'option pour l'IR en démarrage ?",
+   "verso": "Imputer immédiatement les déficits chez les associés.",
+   "source": "Ch. 14, I.2",
+   "sous": "fs-04a",
+   "tombe": [
+    "fs-2022-d2-q2.1",
+    "fs-2022-d2-q2.3",
+    "fs-2024-d2-q2.3",
+    "fs-2024-d2-q2.4",
+    "fs-2026-d2-q2.4",
+    "fs-sz27-d2-q2.4"
+   ]
+  },
+  {
+   "id": "fs-04-c07",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Option temporaire IR : durée ?",
+   "verso": "5 ans non renouvelables.",
+   "source": "Ch. 14, I.2",
+   "sous": "fs-04a",
+   "tombe": [
+    "fs-2022-d2-q2.1",
+    "fs-2022-d2-q2.3",
+    "fs-2024-d2-q2.3",
+    "fs-2024-d2-q2.4",
+    "fs-2026-d2-q2.4",
+    "fs-sz27-d2-q2.4"
+   ]
+  },
+  {
+   "id": "fs-04-c08",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Option temporaire : activité exclue ?",
+   "verso": "La gestion de son propre patrimoine mobilier ou immobilier.",
+   "source": "Ch. 14, I.2",
+   "sous": "fs-04a",
+   "tombe": [
+    "fs-2022-d2-q2.1",
+    "fs-2022-d2-q2.3",
+    "fs-2024-d2-q2.3",
+    "fs-2024-d2-q2.4",
+    "fs-2026-d2-q2.4",
+    "fs-sz27-d2-q2.4"
+   ]
+  },
+  {
+   "id": "fs-04-c09",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "SARL de famille : associés admis ?",
+   "verso": "Ligne directe, frères et sœurs, conjoints ou partenaires de pacs.",
+   "source": "Ch. 14, I.2",
+   "sous": "fs-04a",
+   "tombe": [
+    "fs-2022-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-04-c10",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "SARL de famille qui révoque l'option : peut-elle opter à nouveau ?",
+   "verso": "Non.",
+   "source": "Ch. 14, I.2",
+   "sous": "fs-04a",
+   "tombe": [
+    "fs-2022-d2-q2.1",
+    "fs-2022-d2-q2.3",
+    "fs-2024-d2-q2.3",
+    "fs-2024-d2-q2.4",
+    "fs-2026-d2-q2.4",
+    "fs-sz27-d2-q2.4"
+   ]
+  },
+  {
+   "id": "fs-04-c11",
+   "niveau": "noyau",
+   "type": "article",
+   "recto": "Territorialité de l'IS : article ?",
+   "verso": "CGI, art. 209.",
+   "source": "Ch. 14, II",
+   "sous": "fs-04a",
+   "tombe": [
+    "fs-2025-d2-q2.4"
+   ]
+  },
+  {
+   "id": "fs-04-c12",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "3 critères d'une entreprise exploitée en France ?",
+   "verso": "Établissement autonome, représentant sans personnalité propre, cycle commercial complet.",
+   "source": "Ch. 14, II",
+   "sous": "fs-04a",
+   "tombe": [
+    "fs-2025-d2-q2.4"
+   ]
+  },
+  {
+   "id": "fs-04-c13",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Perte d'une usine en Chine d'une SA française : déductible en France ?",
+   "verso": "Non : résultats étrangers exclus (territorialité).",
+   "source": "Ch. 14, II",
+   "sous": "fs-04a",
+   "tombe": [
+    "fs-2025-d2-q2.4"
+   ]
+  },
+  {
+   "id": "fs-04-c14",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Revenus d'un immeuble en France détenu par une société étrangère ?",
+   "verso": "Imposables en France.",
+   "source": "Ch. 14, II",
+   "sous": "fs-04a"
+  },
+  {
+   "id": "fs-04-c15",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Quote-part de bénéfice d'une SNC chez une SA à l'IS ?",
+   "verso": "Réintégrée l'année où la SNC la dégage ; dividendes ultérieurs déduits.",
+   "source": "Ch. 15, I.2",
+   "sous": "fs-04b",
+   "tombe": [
+    "fs-2023-d2-q2.1",
+    "fs-2024nc-d2-q2.1",
+    "fs-sz-d3-qB3"
+   ]
+  },
+  {
+   "id": "fs-04-c16",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Régime mère-fille : 4 conditions ?",
+   "verso": "IS, titres nominatifs en pleine ou nue-propriété, ≥ 5 %, conservés 2 ans.",
+   "source": "Ch. 15, I.2",
+   "sous": "fs-04b",
+   "tombe": [
+    "fs-2024-d2-q2.1",
+    "fs-2024nc-d2-q2.1",
+    "fs-2025-d2-q2.1",
+    "fs-sz-d3-qB1",
+    "fs-sz-d3-qB3"
+   ]
+  },
+  {
+   "id": "fs-04-c17",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Mère-fille : retraitements ?",
+   "verso": "Déduction des dividendes ; réintégration de 5 % (dividendes bruts + crédits).",
+   "source": "Ch. 15, I.2",
+   "sous": "fs-04b",
+   "tombe": [
+    "fs-2024-d2-q2.1",
+    "fs-2024nc-d2-q2.1",
+    "fs-2025-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-04-c18",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Mère-fille : peut-on déduire directement 95 % ?",
+   "verso": "Non : deux lignes distinctes.",
+   "source": "Ch. 15, I.2",
+   "sous": "fs-04b"
+  },
+  {
+   "id": "fs-04-c19",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Quote-part 5 % sur dividendes étrangers nets ?",
+   "verso": "5 % × nets / (1 − taux de retenue).",
+   "source": "Ch. 15, I.2",
+   "sous": "fs-04b",
+   "tombe": [
+    "fs-2024nc-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-04-c20",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Mère-fille avec une filiale étrangère : crédit d'impôt ?",
+   "verso": "Perdu.",
+   "source": "Ch. 15, I.2",
+   "sous": "fs-04b",
+   "tombe": [
+    "fs-2024nc-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-04-c21",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Méthode pratique du crédit d'impôt ?",
+   "verso": "IS sur le résultat − retenue × (1 − taux d'IS).",
+   "source": "Ch. 15, I.2",
+   "sous": "fs-04b",
+   "tombe": [
+    "fs-2024nc-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-04-c22",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Écart positif de valeur liquidative d'une SICAV ?",
+   "verso": "Réintégré (imposé chaque année).",
+   "source": "Ch. 15, I.2",
+   "sous": "fs-04b",
+   "tombe": [
+    "fs-2023-d2-q2.1",
+    "fs-sz-d3-qB3"
+   ]
+  },
+  {
+   "id": "fs-04-c23",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "OPCVM exonérés de l'imposition latente ?",
+   "verso": "≥ 90 % d'actions ; FCPR conservés 5 ans.",
+   "source": "Ch. 15, I.2",
+   "sous": "fs-04b",
+   "tombe": [
+    "fs-2023-d2-q2.1",
+    "fs-sz-d3-qB3"
+   ]
+  },
+  {
+   "id": "fs-04-c24",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "TVS à l'IS : déductible ?",
+   "verso": "Non (déductible à l'IR).",
+   "source": "Ch. 15, II.1",
+   "sous": "fs-04b",
+   "tombe": [
+    "fs-2023-d2-q2.1",
+    "fs-2024nc-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-04-c25",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Rémunération du gérant majoritaire d'une SARL à l'IS ?",
+   "verso": "Déductible si travail effectif et non excessive.",
+   "source": "Ch. 15, II.2",
+   "sous": "fs-04b",
+   "tombe": [
+    "fs-2021-d2-q2.3",
+    "fs-2022-d2-q2.3",
+    "fs-2023-d2-q2.1",
+    "fs-2024-d2-q2.1",
+    "fs-2024nc-d2-q2.1",
+    "fs-2025-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-04-c26",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Dirigeant non salarié : frais réels + allocation forfaitaire ?",
+   "verso": "Cumul interdit : allocation réintégrée.",
+   "source": "Ch. 15, II.2",
+   "sous": "fs-04b"
+  },
+  {
+   "id": "fs-04-c27",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Administrateurs d'une SA de 3 salariés : limite ?",
+   "verso": "457 € × nombre de membres du conseil.",
+   "source": "Ch. 15, II.3",
+   "sous": "fs-04b",
+   "tombe": [
+    "fs-2024nc-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-04-c28",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Intérêts de comptes courants à l'IS ?",
+   "verso": "Capital libéré, taux limité ; excédent réintégré ; RCM chez l'associé.",
+   "source": "Ch. 15, II.4",
+   "sous": "fs-04b",
+   "tombe": [
+    "fs-2021-d2-q2.3",
+    "fs-2025-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-04-c29",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Plafond des charges financières nettes ?",
+   "verso": "3 M€ ou 30 % de l'EBITDA fiscal, le plus élevé.",
+   "source": "Ch. 15, II.5",
+   "sous": "fs-04b"
+  },
+  {
+   "id": "fs-04-c30",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Abandon de créance financier à une filiale saine ?",
+   "verso": "Non déductible.",
+   "source": "Ch. 15, II.6",
+   "sous": "fs-04b"
+  },
+  {
+   "id": "fs-04-c31",
+   "niveau": "bonus",
+   "type": "formule",
+   "recto": "Abandon à une filiale en procédure : limite ?",
+   "verso": "Situation nette négative + reste × % des autres associés.",
+   "source": "Ch. 15, II.6",
+   "sous": "fs-04b"
+  },
+  {
+   "id": "fs-04-c32",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Immeuble détenu 10 ans cédé par une SA : PVLT ?",
+   "verso": "Non : toujours CT à l'IS (immobilisation corporelle).",
+   "source": "Ch. 16, I",
+   "sous": "fs-04c",
+   "tombe": [
+    "fs-2021-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-04-c33",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Titres de placement cédés par une SA : régime ?",
+   "verso": "Exclus du régime des plus-values : résultat ordinaire.",
+   "source": "Ch. 16, I",
+   "sous": "fs-04c"
+  },
+  {
+   "id": "fs-04-c34",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Titres de participation fiscaux : 3 cas ?",
+   "verso": "> 10 % (comptable), OPA/OPE initiée, titres mère-fille (≥ 5 %).",
+   "source": "Ch. 16, I.2",
+   "sous": "fs-04c",
+   "tombe": [
+    "fs-2020-d2-q2.1",
+    "fs-2020-d2-q2.2",
+    "fs-2020-d2-q2.3",
+    "fs-2024-d2-q2.1",
+    "fs-2024nc-d2-q2.1",
+    "fs-2025-d2-q2.1",
+    "fs-sz-d3-qB2",
+    "fs-sz27-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-04-c35",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "PVLT sur titres de participation : taux ?",
+   "verso": "0 %, avec réintégration d'une quote-part de 12 % de la PV brute.",
+   "source": "Ch. 16, I.2",
+   "sous": "fs-04c",
+   "tombe": [
+    "fs-2020-d2-q2.1",
+    "fs-2020-d2-q2.2",
+    "fs-2020-d2-q2.3",
+    "fs-2024-d2-q2.1",
+    "fs-2024nc-d2-q2.1",
+    "fs-2025-d2-q2.1",
+    "fs-sz-d3-qB2",
+    "fs-sz27-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-04-c36",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Quote-part de 12 % sur une reprise de dépréciation ?",
+   "verso": "Non, seulement sur les plus-values de cession.",
+   "source": "Ch. 16, I.2",
+   "sous": "fs-04c",
+   "tombe": [
+    "fs-2020-d2-q2.1",
+    "fs-2020-d2-q2.2",
+    "fs-2020-d2-q2.3",
+    "fs-2020-d2-q2.4",
+    "fs-2024-d2-q2.1",
+    "fs-2024nc-d2-q2.1",
+    "fs-2025-d2-q2.1",
+    "fs-sz-d3-qB2",
+    "fs-sz27-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-04-c37",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Dotation pour dépréciation de titres de participation ?",
+   "verso": "MVLT : réintégrée.",
+   "source": "Ch. 16, I.2",
+   "sous": "fs-04c",
+   "tombe": [
+    "fs-2020-d2-q2.1",
+    "fs-2020-d2-q2.2",
+    "fs-2020-d2-q2.3",
+    "fs-2020-d2-q2.4",
+    "fs-2024-d2-q2.1",
+    "fs-2024nc-d2-q2.1",
+    "fs-2025-d2-q2.1",
+    "fs-sz-d3-qB2",
+    "fs-sz27-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-04-c38",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "MVLT sur titres de participation : reportable ?",
+   "verso": "Non : réintégrée, ni imputable ni reportable.",
+   "source": "Ch. 16, II",
+   "sous": "fs-04c",
+   "tombe": [
+    "fs-2020-d2-q2.1",
+    "fs-2020-d2-q2.2",
+    "fs-2020-d2-q2.3",
+    "fs-2024-d2-q2.1",
+    "fs-2024nc-d2-q2.1",
+    "fs-2025-d2-q2.1",
+    "fs-sz-d3-qB2",
+    "fs-sz27-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-04-c39",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Titres de participation cédés après 23 mois : qualification ?",
+   "verso": "PV ou MV à court terme, sans retraitement.",
+   "source": "Ch. 16, I.2",
+   "sous": "fs-04c",
+   "tombe": [
+    "fs-2020-d2-q2.1",
+    "fs-2020-d2-q2.2",
+    "fs-2020-d2-q2.3",
+    "fs-2021-d2-q2.1",
+    "fs-2021-d2-q2.2",
+    "fs-2024-d2-q2.1",
+    "fs-2024nc-d2-q2.1",
+    "fs-2025-d2-q2.1",
+    "fs-sz-d3-qB2",
+    "fs-sz27-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-04-c40",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Frais d'acquisition de titres de participation passés en charges ?",
+   "verso": "Réintégrés, puis déduits sur 5 ans.",
+   "source": "Ch. 16, I.2",
+   "sous": "fs-04c",
+   "tombe": [
+    "fs-2020-d2-q2.1",
+    "fs-2020-d2-q2.2",
+    "fs-2020-d2-q2.3",
+    "fs-2024-d2-q2.1",
+    "fs-2024nc-d2-q2.1",
+    "fs-2025-d2-q2.1",
+    "fs-sz-d3-qB2",
+    "fs-sz27-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-04-c41",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "PVNCT d'une SA : étalement ?",
+   "verso": "Non, sauf sinistre ou expropriation.",
+   "source": "Ch. 16, II.1",
+   "sous": "fs-04c",
+   "tombe": [
+    "fs-2021-d2-q2.1",
+    "fs-2021-d2-q2.2",
+    "fs-2024-d2-q2.1",
+    "fs-sz-d3-qB2",
+    "fs-sz27-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-04-c42",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Étalement d'une PV de sinistre à l'IS : particularité ?",
+   "verso": "Provision pour impôt non déductible (réintégrée), reprises déduites.",
+   "source": "Ch. 16, II.1",
+   "sous": "fs-04c",
+   "tombe": [
+    "fs-2021-d2-q2.1",
+    "fs-2021-d2-q2.2",
+    "fs-2024-d2-q2.1",
+    "fs-sz-d3-qB2",
+    "fs-sz27-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-04-c43",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Transfert de titres de participation vers les VMP ?",
+   "verso": "Fait générateur ; PV/MV LT si > 2 ans ; imposition reportée à la cession.",
+   "source": "Ch. 16, I.2",
+   "sous": "fs-04c",
+   "tombe": [
+    "fs-2020-d2-q2.1",
+    "fs-2020-d2-q2.2",
+    "fs-2020-d2-q2.3",
+    "fs-2021-d2-q2.1",
+    "fs-2021-d2-q2.2",
+    "fs-2024-d2-q2.1",
+    "fs-2024nc-d2-q2.1",
+    "fs-2025-d2-q2.1",
+    "fs-sz-d3-qB2",
+    "fs-sz27-d1-q1.3"
+   ]
+  },
+  {
+   "id": "fs-04-c44",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "PVNLT sur titres de SPI cotées / capital-risque ?",
+   "verso": "19 % / 15 % (+ PS).",
+   "source": "Ch. 16, II",
+   "sous": "fs-04c"
+  },
+  {
+   "id": "fs-04-c45",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Gain sur concession de brevet en période déficitaire ?",
+   "verso": "Peut être maintenu dans le résultat pour réduire le déficit.",
+   "source": "Ch. 16, II.4",
+   "sous": "fs-04c",
+   "tombe": [
+    "fs-2024-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-04-c46",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Taux normal de l'IS ?",
+   "verso": "25 %.",
+   "source": "Ch. 17, I.1",
+   "sous": "fs-04d",
+   "tombe": [
+    "fs-2024-d2-q2.2"
+   ]
+  },
+  {
+   "id": "fs-04-c47",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Taux réduit PME : taux et plafond ?",
+   "verso": "15 % jusqu'à 42 500 € de bénéfice.",
+   "source": "Ch. 17, I.1",
+   "sous": "fs-04d",
+   "tombe": [
+    "fs-2022-d2-q2.3",
+    "fs-2023-d2-q2.2",
+    "fs-2024-d2-q2.2",
+    "fs-2025-d2-q2.2"
+   ]
+  },
+  {
+   "id": "fs-04-c48",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Taux réduit PME : 4 conditions ?",
+   "verso": "IS, capital libéré, CA < 10 M€, 75 % détenus par des personnes physiques.",
+   "source": "Ch. 17, I.1",
+   "sous": "fs-04d",
+   "tombe": [
+    "fs-2022-d2-q2.3",
+    "fs-2023-d2-q2.2",
+    "fs-2024-d2-q2.2",
+    "fs-2025-d2-q2.2"
+   ]
+  },
+  {
+   "id": "fs-04-c49",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Contribution sociale sur l'IS ?",
+   "verso": "3,3 % × (IS − 763 000 €) ; pas pour les PME au taux réduit.",
+   "source": "Ch. 17, I.2",
+   "sous": "fs-04d",
+   "tombe": [
+    "fs-2022-d2-q2.3",
+    "fs-2023-d2-q2.2",
+    "fs-2024-d2-q2.2",
+    "fs-2025-d2-q2.2"
+   ]
+  },
+  {
+   "id": "fs-04-c50",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Contribution sociale : déductible ? crédits imputables ?",
+   "verso": "Non et non.",
+   "source": "Ch. 17, I.2",
+   "sous": "fs-04d"
+  },
+  {
+   "id": "fs-04-c51",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Méthode pratique d'imputation d'un crédit d'impôt non comptabilisé ?",
+   "verso": "Crédit × (1 − taux d'IS).",
+   "source": "Ch. 17, I.3",
+   "sous": "fs-04d"
+  },
+  {
+   "id": "fs-04-c52",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Mère-fille et crédit d'impôt étranger ?",
+   "verso": "Crédit non imputable (dividendes exonérés).",
+   "source": "Ch. 17, I.3",
+   "sous": "fs-04d"
+  },
+  {
+   "id": "fs-04-c53",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Dates des acomptes pour une clôture au 31/12 ?",
+   "verso": "15 mars, 15 juin, 15 septembre, 15 décembre.",
+   "source": "Ch. 17, II.2",
+   "sous": "fs-04d",
+   "tombe": [
+    "fs-2022-d2-q2.3",
+    "fs-2025-d2-q2.3",
+    "fs-sz27-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-04-c54",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Montant d'un acompte ?",
+   "verso": "1/4 de l'IS du dernier exercice clos (3,75 % / 6,25 % / 2,5 %).",
+   "source": "Ch. 17, II.2",
+   "sous": "fs-04d",
+   "tombe": [
+    "fs-2022-d2-q2.3",
+    "fs-2025-d2-q2.3",
+    "fs-sz27-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-04-c55",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "1er acompte calculé sur N-2 : conséquence ?",
+   "verso": "Régularisation avec le 2e acompte.",
+   "source": "Ch. 17, II.2",
+   "sous": "fs-04d",
+   "tombe": [
+    "fs-2022-d2-q2.3",
+    "fs-2025-d2-q2.3",
+    "fs-sz27-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-04-c56",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Seuil de dispense des acomptes ?",
+   "verso": "IS de référence ≤ 3 000 € (ou référence déficitaire).",
+   "source": "Ch. 17, II.2",
+   "sous": "fs-04d",
+   "tombe": [
+    "fs-2022-d2-q2.3",
+    "fs-2025-d2-q2.3",
+    "fs-sz27-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-04-c57",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Date du solde d'IS (clôture 31/12) ?",
+   "verso": "15 mai.",
+   "source": "Ch. 17, II.2",
+   "sous": "fs-04d",
+   "tombe": [
+    "fs-2022-d2-q2.3",
+    "fs-2025-d2-q2.3",
+    "fs-sz27-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-04-c58",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Déclaration d'IS si clôture au 30/06 ?",
+   "verso": "Dans les 3 mois de la clôture.",
+   "source": "Ch. 17, II.1",
+   "sous": "fs-04d"
+  },
+  {
+   "id": "fs-04-c59",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Report en avant : limite annuelle ?",
+   "verso": "1 M€ + 50 % du bénéfice au-delà de 1 M€ ; sans limite de durée.",
+   "source": "Ch. 17, III.1",
+   "sous": "fs-04d",
+   "tombe": [
+    "fs-2024-d2-q2.4"
+   ]
+  },
+  {
+   "id": "fs-04-c60",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Report en arrière : limites ?",
+   "verso": "Bénéfice de l'exercice précédent seulement, 1 M€ maximum.",
+   "source": "Ch. 17, III.2",
+   "sous": "fs-04d",
+   "tombe": [
+    "fs-2021-d2-q2.4",
+    "fs-sz-d3-qA"
+   ]
+  },
+  {
+   "id": "fs-04-c61",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Report en arrière : taux de la créance ?",
+   "verso": "Taux de l'exercice du bénéfice.",
+   "source": "Ch. 17, III.2",
+   "sous": "fs-04d",
+   "tombe": [
+    "fs-2021-d2-q2.4",
+    "fs-sz-d3-qA"
+   ]
+  },
+  {
+   "id": "fs-04-c62",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Bénéfices exclus du report en arrière ?",
+   "verso": "Part distribuée, PVLT, bénéfice payé par crédits d'impôt, bénéfices exonérés.",
+   "source": "Ch. 17, III.2",
+   "sous": "fs-04d",
+   "tombe": [
+    "fs-2021-d2-q2.4",
+    "fs-sz-d3-qA"
+   ]
+  },
+  {
+   "id": "fs-04-c63",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Utilisation de la créance de report en arrière ?",
+   "verso": "Paiement de l'IS ; remboursée après 5 ans ; mobilisable ; non imposable.",
+   "source": "Ch. 17, III.2",
+   "sous": "fs-04d",
+   "tombe": [
+    "fs-2021-d2-q2.4",
+    "fs-sz-d3-qA"
+   ]
+  },
+  {
+   "id": "fs-04-c64",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Dernier acompte d'une société de 500 M€ de CA en forte hausse ?",
+   "verso": "95 % de l'IS estimé − 3 acomptes.",
+   "source": "Ch. 17, II.2",
+   "sous": "fs-04d",
+   "tombe": [
+    "fs-2022-d2-q2.3",
+    "fs-2025-d2-q2.3",
+    "fs-sz27-d1-q1.1"
+   ]
+  },
+  {
+   "id": "fs-04-c65",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Entreprise nouvelle : profil de l'exonération ?",
+   "verso": "2 ans totale, puis 75 %, 50 %, 25 %.",
+   "source": "Ch. 18, I.1",
+   "sous": "fs-04e"
+  },
+  {
+   "id": "fs-04-c66",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Plafond de minimis ?",
+   "verso": "200 000 € d'aides sur 3 exercices glissants.",
+   "source": "Ch. 18, I",
+   "sous": "fs-04e"
+  },
+  {
+   "id": "fs-04-c67",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "ZFU : abattements après 5 ans ?",
+   "verso": "60 %, 40 %, 20 % ; plafond 50 000 € par an + 5 000 € par salarié.",
+   "source": "Ch. 18, I.2",
+   "sous": "fs-04e"
+  },
+  {
+   "id": "fs-04-c68",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "ZRR : condition d'effectif ?",
+   "verso": "Moins de 11 salariés.",
+   "source": "Ch. 18, I.2",
+   "sous": "fs-04e"
+  },
+  {
+   "id": "fs-04-c69",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "JEI : conditions principales ?",
+   "verso": "PME de moins de 8 ans, 50 % personnes physiques, recherche ≥ 15 % des charges.",
+   "source": "Ch. 18, I.3",
+   "sous": "fs-04e"
+  },
+  {
+   "id": "fs-04-c70",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "JEI : exonération ?",
+   "verso": "100 % au 1er exercice bénéficiaire, 50 % au suivant.",
+   "source": "Ch. 18, I.3",
+   "sous": "fs-04e"
+  },
+  {
+   "id": "fs-04-c71",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Taux du CIR ?",
+   "verso": "30 % jusqu'à 100 M€, 5 % au-delà.",
+   "source": "Ch. 18, II.1",
+   "sous": "fs-04e"
+  },
+  {
+   "id": "fs-04-c72",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Forfait des dépenses de fonctionnement du CIR ?",
+   "verso": "43 % du personnel + 75 % des amortissements.",
+   "source": "Ch. 18, II.1",
+   "sous": "fs-04e"
+  },
+  {
+   "id": "fs-04-c73",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "CII : taux et plafond ?",
+   "verso": "20 % de 400 000 € maximum.",
+   "source": "Ch. 18, II.1",
+   "sous": "fs-04e"
+  },
+  {
+   "id": "fs-04-c74",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "CIR non imputé : sort ?",
+   "verso": "Créance utilisable 3 ans puis remboursée (immédiatement pour les PME).",
+   "source": "Ch. 18, II.1",
+   "sous": "fs-04e"
+  },
+  {
+   "id": "fs-04-c75",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Réduction d'impôt mécénat ?",
+   "verso": "60 %, limite 5 ‰ du CA HT ou 20 000 €, report 5 ans.",
+   "source": "Ch. 18, II.2",
+   "sous": "fs-04e",
+   "tombe": [
+    "fs-2023-d2-q2.1",
+    "fs-2025-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-04-c76",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Crédit d'impôt intéressement ?",
+   "verso": "30 % des sommes versées.",
+   "source": "Ch. 18, II.2",
+   "sous": "fs-04e"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Titres de participation : qualification (2 ans, 5 %), plus-value exonérée et quote-part de 12 %",
+   "question": "Analyser la cession d'un entrepôt neuf et de titres de participation (TVA et imposition des bénéfices) et conseiller. Aussi tombé : 2025, dossier 2, question 2.1 ; 2024 NC, dossier 2, question 2.1 ; 2024, dossier 2, question 2.1 ; 2020, dossier 2, question 2.3 ; 2020, dossier 2, question 2.1 ; 2020, dossier 2, question 2.2 ; sujet zéro, dossier 3, question B2.",
+   "annee": "sujet zéro 2027",
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fs-sz27-d1-q1.3",
+   "refs": [
+    "fs-sz27-d1-q1.3",
+    "fs-2025-d2-q2.1",
+    "fs-2024nc-d2-q2.1",
+    "fs-2024-d2-q2.1",
+    "fs-2020-d2-q2.3",
+    "fs-2020-d2-q2.1",
+    "fs-2020-d2-q2.2",
+    "fs-sz-d3-qB2"
+   ],
+   "fois": 8,
+   "sous": "fs-04c"
+  },
+  {
+   "regle": "Options entre IR et IS (SARL de famille, option temporaire des jeunes sociétés, option pour l'IS)",
+   "question": "Revenu global des époux et incidences d'une option pour l'IS de l'EURL. Aussi tombé : 2026, dossier 2, question 2.4 ; 2024, dossier 2, question 2.4 ; 2024, dossier 2, question 2.3 ; 2022, dossier 2, question 2.3 ; 2022, dossier 2, question 2.1.",
+   "annee": "sujet zéro 2027",
+   "dossier": 2,
+   "numero": "2.4 et 2.5",
+   "ref": "fs-sz27-d2-q2.4",
+   "refs": [
+    "fs-sz27-d2-q2.4",
+    "fs-2026-d2-q2.4",
+    "fs-2024-d2-q2.4",
+    "fs-2024-d2-q2.3",
+    "fs-2022-d2-q2.3",
+    "fs-2022-d2-q2.1"
+   ],
+   "fois": 6,
+   "sous": "fs-04a"
+  },
+  {
+   "regle": "Rémunération des dirigeants et des administrateurs",
+   "question": "Retraitements fiscaux à l'IS (rémunération de la présidente, intérêts de compte courant, véhicule de tourisme, dividendes et cession de titres de participation, provision pour hausse des prix, don). Aussi tombé : 2024 NC, dossier 2, question 2.1 ; 2024, dossier 2, question 2.1 ; 2023, dossier 2, question 2.1 ; 2022, dossier 2, question 2.3 ; 2021, dossier 2, question 2.3.",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "fs-2025-d2-q2.1",
+   "refs": [
+    "fs-2025-d2-q2.1",
+    "fs-2024nc-d2-q2.1",
+    "fs-2024-d2-q2.1",
+    "fs-2023-d2-q2.1",
+    "fs-2022-d2-q2.3",
+    "fs-2021-d2-q2.3"
+   ],
+   "fois": 6,
+   "sous": "fs-04b"
+  },
+  {
+   "regle": "Plus-values à court terme à l'IS (VMP, immobilisations, sinistre)",
+   "question": "Analyser la cession d'un entrepôt neuf et de titres de participation (TVA et imposition des bénéfices) et conseiller. Aussi tombé : 2024, dossier 2, question 2.1 ; 2021, dossier 2, question 2.2 ; 2021, dossier 2, question 2.1 ; sujet zéro, dossier 3, question B2.",
+   "annee": "sujet zéro 2027",
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fs-sz27-d1-q1.3",
+   "refs": [
+    "fs-sz27-d1-q1.3",
+    "fs-2024-d2-q2.1",
+    "fs-2021-d2-q2.2",
+    "fs-2021-d2-q2.1",
+    "fs-sz-d3-qB2"
+   ],
+   "fois": 5,
+   "sous": "fs-04c"
+  },
+  {
+   "regle": "Régime mère-fille : conditions et quote-part de 5 %",
+   "question": "Retraitements fiscaux à l'IS (rémunération de la présidente, intérêts de compte courant, véhicule de tourisme, dividendes et cession de titres de participation, provision pour hausse des prix, don). Aussi tombé : 2024 NC, dossier 2, question 2.1 ; 2024, dossier 2, question 2.1 ; sujet zéro, dossier 3, question B3 ; sujet zéro, dossier 3, question B1.",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "fs-2025-d2-q2.1",
+   "refs": [
+    "fs-2025-d2-q2.1",
+    "fs-2024nc-d2-q2.1",
+    "fs-2024-d2-q2.1",
+    "fs-sz-d3-qB3",
+    "fs-sz-d3-qB1"
+   ],
+   "fois": 5,
+   "sous": "fs-04b"
+  },
+  {
+   "regle": "Taux réduit des PME : conditions et calcul de l'IS",
+   "question": "Justifier le bénéfice du taux réduit d'IS des PME. Aussi tombé : 2024, dossier 2, question 2.2 ; 2023, dossier 2, question 2.2 ; 2022, dossier 2, question 2.3.",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.2",
+   "ref": "fs-2025-d2-q2.2",
+   "refs": [
+    "fs-2025-d2-q2.2",
+    "fs-2024-d2-q2.2",
+    "fs-2023-d2-q2.2",
+    "fs-2022-d2-q2.3"
+   ],
+   "fois": 4,
+   "sous": "fs-04d"
+  },
+  {
+   "regle": "Acomptes et solde de l'IS",
+   "question": "Finaliser l'agenda fiscal du semestre (TVA, IS) OU note sur les retards, la remise gracieuse et les services compétents. Aussi tombé : 2025, dossier 2, question 2.3 ; 2022, dossier 2, question 2.3.",
+   "annee": "sujet zéro 2027",
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "fs-sz27-d1-q1.1",
+   "refs": [
+    "fs-sz27-d1-q1.1",
+    "fs-2025-d2-q2.3",
+    "fs-2022-d2-q2.3"
+   ],
+   "fois": 3,
+   "sous": "fs-04d"
+  },
+  {
+   "regle": "Intérêts des comptes courants à l'IS",
+   "question": "Retraitements fiscaux à l'IS (rémunération de la présidente, intérêts de compte courant, véhicule de tourisme, dividendes et cession de titres de participation, provision pour hausse des prix, don). Aussi tombé : 2021, dossier 2, question 2.3.",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "fs-2025-d2-q2.1",
+   "refs": [
+    "fs-2025-d2-q2.1",
+    "fs-2021-d2-q2.3"
+   ],
+   "fois": 2,
+   "sous": "fs-04b"
+  },
+  {
+   "regle": "Réduction d'impôt mécénat",
+   "question": "Retraitements fiscaux à l'IS (rémunération de la présidente, intérêts de compte courant, véhicule de tourisme, dividendes et cession de titres de participation, provision pour hausse des prix, don). Aussi tombé : 2023, dossier 2, question 2.1.",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "fs-2025-d2-q2.1",
+   "refs": [
+    "fs-2025-d2-q2.1",
+    "fs-2023-d2-q2.1"
+   ],
+   "fois": 2,
+   "sous": "fs-04e"
+  },
+  {
+   "regle": "Impôts non déductibles à l'IS (IS, taxes sur les véhicules)",
+   "question": "Déterminer les retraitements du résultat fiscal d'une SA (cadeaux, assurances, assurance-vie, taxes sur véhicules, rémunération et allocation du PDG, administrateurs, dépréciation, dégrèvement, dividendes, crédit d'impôt, plus-value sur titres). Aussi tombé : 2023, dossier 2, question 2.1.",
+   "annee": "2024 NC",
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "fs-2024nc-d2-q2.1",
+   "refs": [
+    "fs-2024nc-d2-q2.1",
+    "fs-2023-d2-q2.1"
+   ],
+   "fois": 2,
+   "sous": "fs-04b"
+  },
+  {
+   "regle": "Report en avant des déficits",
+   "question": "Conséquences d'un déficit avec ou sans option pour l'IR. Aussi tombé : sujet zéro, dossier 3, question A1 à A4.",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.4",
+   "ref": "fs-2024-d2-q2.4",
+   "refs": [
+    "fs-2024-d2-q2.4",
+    "fs-sz-d3-qA"
+   ],
+   "fois": 2,
+   "sous": "fs-04d"
+  },
+  {
+   "regle": "Quote-part de résultat d'une société de personnes",
+   "question": "Déterminer le résultat fiscal à l'IS (SICAV, quote-part de SNC déficitaire, rémunération du gérant, taxe sur véhicules, don, provision pour perte de change, amende, amortissement d'un véhicule de tourisme). Aussi tombé : sujet zéro, dossier 3, question B3.",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "fs-2023-d2-q2.1",
+   "refs": [
+    "fs-2023-d2-q2.1",
+    "fs-sz-d3-qB3"
+   ],
+   "fois": 2,
+   "sous": "fs-04b"
+  },
+  {
+   "regle": "OPCVM et SICAV : écarts de valeur liquidative",
+   "question": "Déterminer le résultat fiscal à l'IS (SICAV, quote-part de SNC déficitaire, rémunération du gérant, taxe sur véhicules, don, provision pour perte de change, amende, amortissement d'un véhicule de tourisme). Aussi tombé : sujet zéro, dossier 3, question B3.",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "fs-2023-d2-q2.1",
+   "refs": [
+    "fs-2023-d2-q2.1",
+    "fs-sz-d3-qB3"
+   ],
+   "fois": 2,
+   "sous": "fs-04b"
+  },
+  {
+   "regle": "Report en arrière des déficits et créance",
+   "question": "Présenter le report en arrière des déficits et calculer la créance d'IS. Aussi tombé : sujet zéro, dossier 3, question A1 à A4.",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.4",
+   "ref": "fs-2021-d2-q2.4",
+   "refs": [
+    "fs-2021-d2-q2.4",
+    "fs-sz-d3-qA"
+   ],
+   "fois": 2,
+   "sous": "fs-04d"
+  },
+  {
+   "regle": "Territorialité de l'IS : établissement à l'étranger",
+   "question": "Lieu d'imposition d'un atelier en Chine (établissement stable).",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.4",
+   "ref": "fs-2025-d2-q2.4",
+   "refs": [
+    "fs-2025-d2-q2.4"
+   ],
+   "fois": 1,
+   "sous": "fs-04a"
+  },
+  {
+   "regle": "Dividendes hors mère-fille et crédits d'impôt étrangers",
+   "question": "Déterminer les retraitements du résultat fiscal d'une SA (cadeaux, assurances, assurance-vie, taxes sur véhicules, rémunération et allocation du PDG, administrateurs, dépréciation, dégrèvement, dividendes, crédit d'impôt, plus-value sur titres).",
+   "annee": "2024 NC",
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "fs-2024nc-d2-q2.1",
+   "refs": [
+    "fs-2024nc-d2-q2.1"
+   ],
+   "fois": 1,
+   "sous": "fs-04b"
+  },
+  {
+   "regle": "Brevets : régime de faveur à 10 %",
+   "question": "Déterminer le résultat fiscal à l'IS (rémunération de la gérante, cession de titres de participation, VMP, pertes et gains de change, dividendes mère-fille, amortissements différés et excédentaires, concession de brevet).",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "fs-2024-d2-q2.1",
+   "refs": [
+    "fs-2024-d2-q2.1"
+   ],
+   "fois": 1,
+   "sous": "fs-04c"
+  },
+  {
+   "regle": "Dépréciation des titres de participation",
+   "question": "Calculer la dépréciation de titres de participation et exposer son traitement fiscal.",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.4",
+   "ref": "fs-2020-d2-q2.4",
+   "refs": [
+    "fs-2020-d2-q2.4"
+   ],
+   "fois": 1,
+   "sous": "fs-04c"
+  }
+ ],
+ "deja_tombe_statut": "L'IS est le dossier 2 de presque toutes les sessions : un tableau de passage du résultat comptable au résultat fiscal tombe chaque année. 29 questions d'annales portent sur ce bloc. Le plus tombé : Titres de participation (8 fois) ; Options entre IR et IS (SARL de famille, option temporaire des jeunes sociétés, option pour l'IS) (6 fois) ; Rémunération des dirigeants et des administrateurs (6 fois) ; Plus-values à court terme à l'IS (VMP, immobilisations, sinistre) (5 fois). Parties jamais interrogées dans ce bloc : Allégements fiscaux.",
+ "points_cles": [
+  {
+   "sous": "fs-04a",
+   "texte": "Qui est à l'IS de plein droit ou sur option ; exclusions."
+  },
+  {
+   "sous": "fs-04a",
+   "texte": "Options pour l'IR (temporaire et SARL de famille) : conditions et intérêt."
+  },
+  {
+   "sous": "fs-04a",
+   "texte": "Territorialité (art. 209) : 3 critères de l'entreprise exploitée en France."
+  },
+  {
+   "sous": "fs-04b",
+   "texte": "Quote-part de SNC (Emma) et régime mère-fille : conditions et deux lignes (Gendro, Manon)."
+  },
+  {
+   "sous": "fs-04b",
+   "texte": "Retenue à la source et crédit d'impôt (méthode pratique, Camcam)."
+  },
+  {
+   "sous": "fs-04b",
+   "texte": "OPCVM : écarts de valeur liquidative imposés (Jean)."
+  },
+  {
+   "sous": "fs-04b",
+   "texte": "Charges propres à l'IS : TVS, rémunération des dirigeants, administrateurs, comptes courants, abandons de créances (Dorian)."
+  },
+  {
+   "sous": "fs-04c",
+   "texte": "À l'IS : CT pour toutes les immobilisations, LT pour les seuls titres de participation, 10 % pour les brevets."
+  },
+  {
+   "sous": "fs-04c",
+   "texte": "Titres de participation : définition, 2 ans, PVLT déduite + 12 %, MVLT réintégrée, dépréciations (Alpha, Mear)."
+  },
+  {
+   "sous": "fs-04c",
+   "texte": "Sinistre à l'IS : étalement avec provision pour impôt (entrepôt)."
+  },
+  {
+   "sous": "fs-04c",
+   "texte": "Tableau récapitulatif et exemple RAN."
+  },
+  {
+   "sous": "fs-04d",
+   "texte": "Taux normal et taux réduit PME (4 conditions, 15 %, plafond) ; contribution sociale."
+  },
+  {
+   "sous": "fs-04d",
+   "texte": "Crédits d'impôt : ordre d'imputation, méthode pratique, cas mère-fille (Sophie)."
+  },
+  {
+   "sous": "fs-04d",
+   "texte": "Acomptes : dates, montant, régularisation du 1er (Cylian), dispenses ; solde au 15 mai."
+  },
+  {
+   "sous": "fs-04d",
+   "texte": "Déficits : report en avant plafonné, report en arrière et calcul de la créance (Combi, Evan)."
+  },
+  {
+   "sous": "fs-04e",
+   "texte": "Entreprises nouvelles, ZRR, ZFU, JEI : profil d'exonération et plafond de minimis."
+  },
+  {
+   "sous": "fs-04e",
+   "texte": "CIR : dépenses, taux (Muriani), utilisation de la créance."
+  },
+  {
+   "sous": "fs-04e",
+   "texte": "Mécénat : 60 %, plafond, report ; autres crédits."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "IS ch. 14 : personnes imposables, options, territorialité",
+   "sous": "fs-04a",
+   "parties": "I et II"
+  },
+  {
+   "titre": "IS ch. 15 : produits (quote-part, mère-fille, crédits d'impôt, OPCVM)",
+   "sous": "fs-04b",
+   "parties": "I"
+  },
+  {
+   "titre": "IS ch. 15 : charges propres à l'IS",
+   "sous": "fs-04b",
+   "parties": "II"
+  },
+  {
+   "titre": "IS ch. 16 : qualification, titres de participation",
+   "sous": "fs-04c",
+   "parties": "I"
+  },
+  {
+   "titre": "IS ch. 16 : plus-values nettes, sinistres, exemple RAN",
+   "sous": "fs-04c",
+   "parties": "II"
+  },
+  {
+   "titre": "IS ch. 17 : calcul de l'IS et crédits d'impôt",
+   "sous": "fs-04d",
+   "parties": "I"
+  },
+  {
+   "titre": "IS ch. 17 : déclaration, acomptes, solde",
+   "sous": "fs-04d",
+   "parties": "II"
+  },
+  {
+   "titre": "IS ch. 17 : report des déficits",
+   "sous": "fs-04d",
+   "parties": "III"
+  },
+  {
+   "titre": "IS ch. 18 : allégements et crédits d'impôt",
+   "sous": "fs-04e",
+   "parties": "I et II"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "fs-04a-s1",
+   "invente": true,
+   "titre": "Application · Champ d'application de l'IS",
+   "duree": 30,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite.",
+   "consignes": "Sujet inventé d'application du chapitre 14. Règle, application, conclusion.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Le groupe Verdon",
+     "points": 20,
+     "contexte": "Les frères Verdon dirigent plusieurs structures et vous interrogent.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 4,
+       "texte": "La SNC Verdon Frères, déficitaire depuis sa création, envisage d'opter pour l'IS. Selon quelles modalités ? Est-ce opportun ?"
+      },
+      {
+       "num": "1.2",
+       "points": 5,
+       "texte": "La SAS Verdon Tech, créée il y a 2 ans, 12 salariés, 2 M€ de CA, est détenue à 70 % par les deux frères (présidents) et à 30 % par un fonds. Peut-elle opter pour l'IR ? Pour combien de temps ?"
+      },
+      {
+       "num": "1.3",
+       "points": 4,
+       "texte": "Les frères veulent créer une SARL avec leur mère et le mari de leur sœur. Pourra-t-elle opter pour le régime des sociétés de personnes ?"
+      },
+      {
+       "num": "1.4",
+       "points": 4,
+       "texte": "La SA Verdon Industrie ouvre en Espagne une usine autonome qui perd 200 000 € en N. Cette perte réduit-elle son bénéfice imposable en France ?"
+      },
+      {
+       "num": "1.5",
+       "points": 3,
+       "texte": "La SA perçoit aussi des loyers d'appartements. Ces loyers sont-ils imposés à l'IS ou en revenus fonciers ?"
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : une SNC peut opter pour l'IS si l'option est prévue par les statuts ou décidée à l'unanimité, notifiée dans les 3 premiers mois de l'exercice ; révocable pendant 5 exercices.",
+      "Analyse : à l'IR, les déficits de la SNC s'imputent chez les associés ; à l'IS, ils resteraient bloqués dans la société jusqu'à des bénéfices futurs.",
+      "Conclusion : tant que la SNC est déficitaire, l'option pour l'IS n'est pas opportune."
+     ],
+     "bareme": "2 pts modalités, 2 pts conseil."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : option temporaire pour les SA, SAS, SARL non cotées de moins de 5 ans, activité opérationnelle, moins de 50 salariés, CA ou bilan < 10 M€, 50 % au moins détenus par des personnes physiques dont 34 % par les dirigeants ; unanimité ; 5 ans non renouvelables.",
+      "Application : 2 ans, 12 salariés, 2 M€, 70 % par les dirigeants personnes physiques : conditions remplies.",
+      "Conclusion : option possible pour 5 ans, à l'unanimité."
+     ],
+     "bareme": "2 pts conditions, 2 pts application, 1 pt durée."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : la SARL de famille ne réunit que des parents en ligne directe, des frères et sœurs et leurs conjoints, chacun lié aux autres.",
+      "Application : la mère et les frères sont en ligne directe ; le beau-frère n'est conjoint que de la sœur, qui n'est pas associée : il n'est lié directement à aucun associé.",
+      "Conclusion : l'option ne serait possible que si la sœur entrait aussi au capital (ou sans le beau-frère)."
+     ],
+     "bareme": "2 pts règle, 2 pts application."
+    },
+    "1.4": {
+     "texte": [
+      "Règle (CGI, art. 209) : seuls les bénéfices d'entreprises exploitées en France sont imposés ; un établissement autonome à l'étranger en est exclu, que le résultat soit positif ou négatif.",
+      "Conclusion : la perte espagnole ne réduit pas le résultat français ; elle sera traitée en Espagne."
+     ],
+     "bareme": "2 pts règle, 2 pts conclusion."
+    },
+    "1.5": {
+     "texte": [
+      "Règle (CGI, art. 205) : l'IS frappe tous les revenus de la société, quelle que soit leur nature.",
+      "Conclusion : les loyers sont compris dans le résultat imposable à l'IS."
+     ],
+     "bareme": "2 pts règle, 1 pt conclusion."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-04a-sujet.pdf",
+    "corrige": "docs/fs-04a-corrige.pdf"
+   }
+  },
+  {
+   "id": "fs-04b-s1",
+   "invente": true,
+   "titre": "Application · Assiette de l'IS",
+   "duree": 60,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite.",
+   "consignes": "Sujet inventé d'application du chapitre 15. Pour chaque élément : règle, retraitement (réintégration ou déduction, sur des lignes distinctes) et montant. Taux plafond des intérêts de comptes courants : 4 %.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "SA Horizon (3 salariés, conseil de 4 membres)",
+     "points": 20,
+     "contexte": "Exercice N clos le 31/12. Résultat comptable avant IS : 300 000 €. Capital entièrement libéré.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 4,
+       "texte": "Horizon détient 40 % d'une SNC dont le bénéfice fiscal N est de 50 000 € ; en N, la SNC lui a versé 8 000 € (bénéfice de N-1), comptabilisés en produits."
+      },
+      {
+       "num": "1.2",
+       "points": 4,
+       "texte": "Dividendes reçus : 20 000 € d'une filiale française détenue à 25 % depuis 6 ans (option mère-fille) ; 3 000 € d'une société dont elle détient 2 %."
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "SICAV monétaires achetées 40 000 € en mars N, valeur liquidative au 31/12/N : 41 000 €."
+      },
+      {
+       "num": "1.4",
+       "points": 3,
+       "texte": "TVS comptabilisée : 2 500 € ; rémunération du PDG : 90 000 € (travail effectif, non excessive)."
+      },
+      {
+       "num": "1.5",
+       "points": 3,
+       "texte": "Rémunération des administrateurs comptabilisée : 3 000 €."
+      },
+      {
+       "num": "1.6",
+       "points": 3,
+       "texte": "Intérêts versés au PDG sur son compte courant de 100 000 € (toute l'année) au taux de 6 %. Calculez le résultat fiscal."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : la société à l'IS associée d'une SNC réintègre sa quote-part du bénéfice de l'année et déduit les sommes reçues ensuite (déjà imposées).",
+      "Réintégration : 50 000 × 40 % = 20 000 €. Déduction : 8 000 €."
+     ],
+     "bareme": "2 pts règle, 1 pt par ligne."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : régime mère-fille si IS, titres nominatifs, au moins 5 % du capital, conservés 2 ans : déduction des dividendes et réintégration d'une quote-part de 5 %.",
+      "Filiale (25 %, 6 ans) : déduction 20 000 € ; réintégration 20 000 × 5 % = 1 000 €.",
+      "Participation de 2 % : moins de 5 %, régime général : aucun retraitement."
+     ],
+     "bareme": "1 pt règle, 2 pts filiale, 1 pt 2 %."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : l'écart de valeur liquidative des OPCVM (hors OPCVM actions à 90 %) est imposé chaque année.",
+      "Écart : 41 000 − 40 000 = 1 000 € : réintégration de 1 000 €."
+     ],
+     "bareme": "1,5 pt règle, 1,5 pt calcul."
+    },
+    "1.4": {
+     "texte": [
+      "La TVS n'est pas déductible à l'IS : réintégration de 2 500 €.",
+      "La rémunération du dirigeant d'une société à l'IS est déductible si elle correspond à un travail effectif et n'est pas excessive : aucun retraitement."
+     ],
+     "bareme": "1,5 pt par élément."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : dans une SA de moins de 5 salariés, la rémunération des administrateurs est déductible dans la limite de 457 € × nombre de membres.",
+      "Limite : 457 × 4 = 1 828 €. Réintégration : 3 000 − 1 828 = 1 172 € (bénéfice réputé distribué)."
+     ],
+     "bareme": "1,5 pt règle, 1,5 pt calcul."
+    },
+    "1.6": {
+     "texte": [
+      "Règle : intérêts de comptes courants déductibles si le capital est libéré et dans la limite du taux plafond.",
+      "Versés : 100 000 × 6 % = 6 000 € ; déductibles : 100 000 × 4 % = 4 000 € ; réintégration : 2 000 €.",
+      "Résultat fiscal = 300 000 + 20 000 − 8 000 − 20 000 + 1 000 + 1 000 + 2 500 + 1 172 + 2 000 = 299 672 €."
+     ],
+     "bareme": "1 pt intérêts, 2 pts résultat fiscal."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-04b-sujet.pdf",
+    "corrige": "docs/fs-04b-corrige.pdf"
+   }
+  },
+  {
+   "id": "fs-04c-s1",
+   "invente": true,
+   "titre": "Application · Plus-values à l'IS",
+   "duree": 60,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite.",
+   "consignes": "Sujet inventé d'application du chapitre 16. Qualifiez, puis indiquez les retraitements sur des lignes distinctes.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "SA Kerlan (exercice civil)",
+     "points": 20,
+     "contexte": "Résultat comptable N : 500 000 €. Opérations de N :",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 5,
+       "texte": "Cession le 15/09/N de 1 000 titres de participation de la société B à 150 € : 600 titres achetés 100 € le 10/02/N-3 et 400 achetés 120 € le 20/03/N-1 (méthode PEPS)."
+      },
+      {
+       "num": "1.2",
+       "points": 3,
+       "texte": "Cession d'un terrain acquis 200 000 € il y a 12 ans, pour 260 000 €."
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Cession de VMP détenues depuis 5 ans (0,5 % du capital de l'émetteur) : plus-value comptable 4 000 €."
+      },
+      {
+       "num": "1.4",
+       "points": 3,
+       "texte": "Dotation pour dépréciation de titres de participation C : 6 000 € ; reprise de dépréciation sur titres de participation D : 2 500 €."
+      },
+      {
+       "num": "1.5",
+       "points": 3,
+       "texte": "Concession de brevets : résultat net 20 000 €, ratio nexus 1, option pour le taux réduit."
+      },
+      {
+       "num": "1.6",
+       "points": 3,
+       "texte": "Calculez le résultat fiscal au taux normal et l'impôt sur le brevet."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : titres de participation détenus depuis 2 ans : PV ou MV à LT, PVLT déduite (0 %) avec réintégration de 12 % ; moins de 2 ans mais cédés avec des titres de plus de 2 ans : CT.",
+      "Lot N-3 : 600 × (150 − 100) = 30 000 € PVLT : déduction 30 000 € ; réintégration 12 % = 3 600 €.",
+      "Lot N-1 : 400 × (150 − 120) = 12 000 € PVCT : aucun retraitement."
+     ],
+     "bareme": "1 pt règle, 2 pts LT, 2 pts CT."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : à l'IS, les plus-values sur immobilisations corporelles sont toujours à court terme, quelle que soit la durée.",
+      "PV : 60 000 € PVCT, imposée au taux normal : aucun retraitement."
+     ],
+     "bareme": "2 pts règle, 1 pt conclusion."
+    },
+    "1.3": {
+     "texte": [
+      "Les titres de placement sont exclus du régime des plus-values à l'IS : la plus-value de 4 000 € reste un produit ordinaire, aucun retraitement."
+     ],
+     "bareme": "3 pts."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : quelle que soit la durée, la dotation pour dépréciation de titres de participation est une MVLT (non déductible) et la reprise une PVLT (exonérée, sans quote-part de 12 %).",
+      "Réintégration de 6 000 € ; déduction de 2 500 €."
+     ],
+     "bareme": "1,5 pt par élément."
+    },
+    "1.5": {
+     "texte": [
+      "Le résultat net de concession de brevets est imposé sur option à 10 % (ratio nexus) : déduction de 20 000 € du résultat au taux normal."
+     ],
+     "bareme": "3 pts."
+    },
+    "1.6": {
+     "texte": [
+      "Résultat fiscal au taux normal = 500 000 − 30 000 + 3 600 + 6 000 − 2 500 − 20 000 = 457 100 €.",
+      "Impôt sur les brevets : 20 000 × 10 % = 2 000 €."
+     ],
+     "bareme": "2 pts résultat, 1 pt impôt."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-04c-sujet.pdf",
+    "corrige": "docs/fs-04c-corrige.pdf"
+   }
+  },
+  {
+   "id": "fs-04d-s1",
+   "invente": true,
+   "titre": "Application · Liquidation, paiement de l'IS et déficits",
+   "duree": 60,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite.",
+   "consignes": "Sujet inventé d'application du chapitre 17. Taux normal 25 % ; taux réduit 15 % jusqu'à 42 500 €. Énoncez la règle avant chaque calcul.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "SAS Nautilus (exercice civil)",
+     "points": 20,
+     "contexte": "Capital de 100 000 € entièrement libéré, détenu à 80 % par deux personnes physiques et à 20 % par une société cotée. CA HT N : 4 000 000 €.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Nautilus peut-elle bénéficier du taux réduit des PME ? Justifiez."
+      },
+      {
+       "num": "1.2",
+       "points": 4,
+       "texte": "Bénéfice fiscal N-1 : 102 500 € ; N : 142 500 €, dont un résultat de concession de brevets de 10 000 € (déjà déduit du bénéfice, imposé à 10 %). Calculez l'IS de N-1 et de N."
+      },
+      {
+       "num": "1.3",
+       "points": 5,
+       "texte": "Calculez les acomptes versés en N (base N-1) avec leurs dates, puis le solde et sa date."
+      },
+      {
+       "num": "1.4",
+       "points": 4,
+       "texte": "En N+1, Nautilus subit un déficit de 300 000 €. Le bénéfice de N (142 500 €) n'a pas été distribué. Calculez la créance si elle opte pour le report en arrière (on retiendra par hypothèse un taux unique de 25 %) et indiquez comment l'utiliser."
+      },
+      {
+       "num": "1.5",
+       "points": 4,
+       "texte": "Si elle n'opte pas : en N+2, le bénéfice est de 1 400 000 €. Quel déficit imputer et quel bénéfice reste imposable ?"
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : taux réduit si la société est à l'IS, capital entièrement libéré, CA HT < 10 M€, capital détenu de manière continue à 75 % au moins par des personnes physiques.",
+      "Application : IS, capital libéré, CA 4 M€, 80 % détenus par des personnes physiques.",
+      "Conclusion : oui, taux réduit applicable."
+     ],
+     "bareme": "2 pts conditions, 1 pt conclusion."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : 15 % jusqu'à 42 500 €, 25 % au-delà ; brevets à 10 %.",
+      "N-1 : 42 500 × 15 % = 6 375 € ; (102 500 − 42 500) × 25 % = 60 000 × 25 % = 15 000 € ; IS 21 375 €.",
+      "N : bénéfice au taux normal et réduit 142 500 − 10 000 = 132 500 € ; 6 375 + (132 500 − 42 500) × 25 % = 6 375 + 22 500 = 28 875 € ; brevets 1 000 € ; IS 29 875 €."
+     ],
+     "bareme": "1 pt règle, 1 pt N-1, 2 pts N."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : 4 acomptes égaux à 1/4 de l'IS du dernier exercice clos, les 15/03, 15/06, 15/09 et 15/12 ; solde le 15 mai suivant.",
+      "Acomptes : 21 375 / 4 = 5 343,75 € à chaque échéance ; total 21 375 €.",
+      "Solde : 29 875 − 21 375 = 8 500 €, à payer le 15 mai N+1."
+     ],
+     "bareme": "1 pt règle, 2 pts acomptes, 2 pts solde."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : report en arrière sur le bénéfice de l'exercice précédent, dans la limite de 1 M€, hors part distribuée et hors résultats imposés à taux réduit (brevets) ; créance au taux de l'exercice du bénéfice.",
+      "Base : 142 500 − 10 000 (brevets) = 132 500 € ; déficit reporté : 132 500 € ; reste 167 500 € reporté en avant.",
+      "Créance : 132 500 × 25 % = 33 125 €.",
+      "Utilisation : paiement de l'IS des exercices suivants (acomptes et solde), remboursement au bout de 5 ans, mobilisation possible auprès d'une banque ; non imposable."
+     ],
+     "bareme": "1 pt règle, 1 pt base, 1 pt créance, 1 pt utilisation."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : imputation en avant limitée à 1 000 000 € + 50 % du bénéfice au-delà de 1 000 000 €.",
+      "Plafond : 1 000 000 + 50 % × 400 000 = 1 200 000 € > 300 000 € : tout le déficit est imputé.",
+      "Bénéfice imposable N+2 : 1 400 000 − 300 000 = 1 100 000 €."
+     ],
+     "bareme": "1 pt règle, 2 pts plafond, 1 pt résultat."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-04d-sujet.pdf",
+    "corrige": "docs/fs-04d-corrige.pdf"
+   }
+  },
+  {
+   "id": "fs-04e-s1",
+   "invente": true,
+   "titre": "Application · Aides fiscales",
+   "duree": 30,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite.",
+   "consignes": "Sujet inventé d'application du chapitre 18. Règle, application, conclusion.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "SAS Biolab (start-up de biotechnologies)",
+     "points": 20,
+     "contexte": "SAS créée il y a 3 ans, 40 salariés, CA 6 M€, capital détenu à 70 % par ses fondateurs. Charges totales N : 5 000 000 €, dont dépenses de recherche éligibles 1 000 000 €.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 5,
+       "texte": "Biolab peut-elle bénéficier du statut de JEI ? Quel avantage sur ses bénéfices ?"
+      },
+      {
+       "num": "1.2",
+       "points": 5,
+       "texte": "Les dépenses éligibles se composent de 600 000 € de salaires et cotisations de chercheurs et de 100 000 € de dotations aux amortissements de matériel de recherche neuf, plus 300 000 € de sous-traitance à un laboratoire public. Calculez la base (avec le forfait de fonctionnement) et le CIR."
+      },
+      {
+       "num": "1.3",
+       "points": 5,
+       "texte": "Biolab est exonérée d'IS cette année. Que devient son CIR ?"
+      },
+      {
+       "num": "1.4",
+       "points": 5,
+       "texte": "Biolab a fait un don de 30 000 € à une fondation reconnue d'utilité publique. Traitement du don et montant de la réduction d'impôt de l'année ?"
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : JEI = PME (moins de 250 salariés, CA < 50 M€), moins de 8 ans, capital détenu à 50 % au moins par des personnes physiques, dépenses de recherche ≥ 15 % des charges.",
+      "Application : 40 salariés, 6 M€, 3 ans, 70 % ; recherche : 1 000 000 / 5 000 000 = 20 % ≥ 15 %.",
+      "Conclusion : statut JEI ; exonération totale au 1er exercice bénéficiaire puis 50 % au suivant, dans la limite de 200 000 € d'aides sur 3 exercices."
+     ],
+     "bareme": "2 pts conditions, 2 pts application, 1 pt avantage."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : base du CIR = dépenses de personnel + amortissements + forfait de fonctionnement (43 % du personnel + 75 % des amortissements) + sous-traitance ; taux 30 % jusqu'à 100 M€.",
+      "Fonctionnement : 600 000 × 43 % + 100 000 × 75 % = 258 000 + 75 000 = 333 000 €.",
+      "Base : 600 000 + 100 000 + 333 000 + 300 000 = 1 333 000 €.",
+      "CIR : 1 333 000 × 30 % = 399 900 €."
+     ],
+     "bareme": "1 pt règle, 2 pts forfait, 1 pt base, 1 pt CIR."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : le CIR bénéficie aussi aux entreprises exonérées ; l'excédent non imputé est une créance utilisable 3 ans puis remboursée, mais les PME et JEI peuvent en demander le remboursement immédiat.",
+      "Conclusion : Biolab demande le remboursement immédiat de 399 900 €."
+     ],
+     "bareme": "3 pts règle, 2 pts conclusion."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : le don n'est pas déductible (réintégré) ; réduction d'impôt de 60 % dans la limite du plus élevé de 5 ‰ du CA HT ou 20 000 € ; excédent reporté sur 5 exercices.",
+      "Plafond : 5 ‰ × 6 000 000 = 30 000 € > 20 000 € : on retient 30 000 € ; tout le don est retenu.",
+      "Réduction : 30 000 × 60 % = 18 000 € ; réintégration de 30 000 €."
+     ],
+     "bareme": "2 pts règle, 2 pts plafond, 1 pt réduction."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-04e-sujet.pdf",
+    "corrige": "docs/fs-04e-corrige.pdf"
+   }
+  }
+ ],
+ "calculs": [
+  "is-calcul",
+  "deficit-report",
+  "pv-pro"
+ ],
+ "modeles_calcul": [
+  {
+   "sous": "fs-04b",
+   "cle": "is-calcul",
+   "titre": "Régime mère-fille",
+   "enonce": "Dividendes d'une filiale à {p} % détenue depuis 3 ans : {D} €. Résultat comptable {R} €. Résultat fiscal avec le régime mère-fille ?",
+   "methode": "Déduction de D ; réintégration de 5 % × D.",
+   "resultat": "R − D + 5 % D",
+   "exemple": {
+    "valeurs": {
+     "p": "15",
+     "D": "2 500",
+     "R": "80 000"
+    },
+    "resultat": "80 000 − 2 500 + 125 = 77 625 €"
+   }
+  },
+  {
+   "sous": "fs-04b",
+   "cle": "is-calcul",
+   "titre": "Quote-part d'une SNC",
+   "enonce": "SA détenant {p} % d'une SNC dont le bénéfice fiscal est {B} € ; elle a reçu {d} € de la SNC. Résultat comptable {R} €. Résultat fiscal ?",
+   "methode": "Réintégrer p × B ; déduire d.",
+   "resultat": "R + p × B − d",
+   "exemple": {
+    "valeurs": {
+     "p": "30",
+     "B": "35 000",
+     "d": "3 000",
+     "R": "71 500"
+    },
+    "resultat": "71 500 + 10 500 − 3 000 = 79 000 €"
+   }
+  },
+  {
+   "sous": "fs-04c",
+   "cle": "pv-pro",
+   "titre": "Cession de titres de participation",
+   "enonce": "Titres de participation acquis il y a 3 ans pour {A} €, cédés {P} €. Retraitements ?",
+   "methode": "PVLT = P − A ; déduction de la PVLT ; réintégration de 12 %.",
+   "resultat": "Effet net : − 88 % × (P − A)",
+   "exemple": {
+    "valeurs": {
+     "A": "100 000",
+     "P": "150 000"
+    },
+    "resultat": "Déduction 50 000 € ; réintégration 6 000 €"
+   }
+  },
+  {
+   "sous": "fs-04c",
+   "cle": "pv-pro",
+   "titre": "Plus-value de cession d'un bien à l'IS",
+   "enonce": "Machine acquise {V} €, amortie {A} €, cédée {P} € par une SA après 6 ans. Qualification ?",
+   "methode": "PV = P − (V − A) ; toujours à court terme à l'IS, imposée au taux normal.",
+   "resultat": "PVCT = P − V + A, sans retraitement",
+   "exemple": {
+    "valeurs": {
+     "V": "50 000",
+     "A": "30 000",
+     "P": "35 000"
+    },
+    "resultat": "PVCT 15 000 €"
+   }
+  },
+  {
+   "sous": "fs-04d",
+   "cle": "is-calcul",
+   "titre": "IS d'une PME",
+   "enonce": "PME éligible au taux réduit, bénéfice fiscal {B} €. IS (15 % jusqu'à 42 500 €, 25 % au-delà) ?",
+   "methode": "42 500 × 15 % = 6 375 € ; (B − 42 500) × 25 %.",
+   "resultat": "6 375 + (B − 42 500) × 25 %",
+   "exemple": {
+    "valeurs": {
+     "B": "142 500"
+    },
+    "resultat": "6 375 + 25 000 = 31 375 €"
+   }
+  },
+  {
+   "sous": "fs-04d",
+   "cle": "is-calcul",
+   "titre": "Acomptes d'IS",
+   "enonce": "IS de N-1 au taux normal : bénéfice {B} € à 25 % (pas de PME). Montant de chaque acompte de N et date du 2e (clôture au 31/12) ?",
+   "methode": "Acompte = B × 25 % / 4 = 6,25 % × B ; 15/03, 15/06, 15/09, 15/12.",
+   "resultat": "6,25 % × B ; 2e acompte le 15 juin",
+   "exemple": {
+    "valeurs": {
+     "B": "200 000"
+    },
+    "resultat": "12 500 € par acompte"
+   }
+  },
+  {
+   "sous": "fs-04d",
+   "cle": "deficit-report",
+   "titre": "Report en avant plafonné",
+   "enonce": "Déficit reportable {D} € ; bénéfice de l'exercice {B} € (> 1 M€). Déficit imputable et bénéfice imposable ?",
+   "methode": "Plafond = 1 000 000 + 50 % × (B − 1 000 000) ; imputation = min(D, plafond).",
+   "resultat": "B − min(D ; 1 M + 50 % (B − 1 M))",
+   "exemple": {
+    "valeurs": {
+     "D": "1 600 000",
+     "B": "1 200 000"
+    },
+    "resultat": "Plafond 1 100 000 € ; imposable 100 000 € ; reste 500 000 €"
+   }
+  },
+  {
+   "sous": "fs-04d",
+   "cle": "deficit-report",
+   "titre": "Créance de report en arrière",
+   "enonce": "Déficit N {D} € ; bénéfice N-1 {B} € dont {d} € distribués ; taux N-1 25 %. Créance ?",
+   "methode": "Base = B − d (1 M€ maximum) ; report = min(D, base) ; créance = report × 25 %.",
+   "resultat": "min(D ; B − d) × 25 %",
+   "exemple": {
+    "valeurs": {
+     "D": "500 000",
+     "B": "800 000",
+     "d": "100 000"
+    },
+    "resultat": "500 000 × 25 % = 125 000 €"
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "Ch. 14 : « sociétés civiles » soumises à l'IS de plein droit",
+   "raison": "Le tableau du cours l'indique ; en principe les sociétés civiles sont à l'IR sauf activité commerciale ou option. À vérifier avec le prof."
+  },
+  {
+   "texte": "Ch. 15 : formule « autre solution » de l'exemple Dorian",
+   "raison": "La seconde formule du cours est incohérente ; seule la première (71 000 €) est reprise."
+  },
+  {
+   "texte": "Ch. 16 : exemple de l'entrepôt incendié",
+   "raison": "Le cours écrit « plus-value : 1 350 000 − 680 000 » au lieu de − 520 000 (VNC) ; le montant de 830 000 € est juste."
+  },
+  {
+   "texte": "Ch. 17 : plafond du taux réduit 42 500 € dans la règle, 38 120 € dans le tableau et les exemples (Yann, Paulo)",
+   "raison": "38 120 € était le plafond jusqu'en 2022 ; 42 500 € depuis 2023. Les exemples sont reproduits tels quels. À vérifier au 1er janvier 2027."
+  },
+  {
+   "texte": "Ch. 17 : exemple Cylian",
+   "raison": "« Taux de 28 % » annoncé mais calculs à 25 % ; 1er acompte écrit « 1/4 × 42 000 » pour 9 375 € ; 2e acompte 13 535 € au lieu de 13 525 €."
+  },
+  {
+   "texte": "Ch. 17 : exemples Naïm (550 000 000) et Sophie (38 120 au lieu de 38 160)",
+   "raison": "Coquilles de calcul du cours ; les résultats finaux sont cohérents."
+  },
+  {
+   "texte": "Ch. 17 : exemple Evan",
+   "raison": "Taux annoncé 28 % pour 2020 mais calculs à 25 %."
+  },
+  {
+   "texte": "Ch. 17 : contribution sociale calculée sur « l'IS de l'exercice précédent »",
+   "raison": "Formulation du cours ; l'exemple Julia l'applique à l'IS de l'exercice. À vérifier."
+  },
+  {
+   "texte": "Ch. 18 : dispositifs datés (entreprises nouvelles, ZRR, ZFU jusqu'au 31/12/2022, CII, formation, rénovation énergétique)",
+   "raison": "Nombreux dispositifs prorogés, modifiés ou supprimés (ZRR remplacées par France Ruralités Revitalisation en 2024) : à vérifier au 1er janvier 2027."
+  },
+  {
+   "texte": "Ch. 18 : ZFU « chiffre d'affaires inférieur à 10 000 € »",
+   "raison": "Coquille probable (10 M€)."
+  },
+  {
+   "texte": "Taux d'IS, contribution sociale, CIR, seuils PME",
+   "raison": "Susceptibles de changer avec la loi de finances : à vérifier au 1er janvier 2027."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/fs-04-fiche.pdf",
+  "tombe": "docs/fs-04-tombe.pdf"
+ }
+}

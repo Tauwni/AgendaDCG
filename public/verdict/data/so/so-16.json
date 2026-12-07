@@ -1,0 +1,1047 @@
+{
+ "id": "so-16",
+ "matiere": "so",
+ "num": "16",
+ "titre": "La SCA",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 16 : la SCA (partie théorique avec application Glacial, partie pratique corrigée, applications 1 à 3)"
+ },
+ "inventaire": {
+  "definitions": [
+   "SCA [b1]"
+  ],
+  "regles": [
+   "Associés [b2]",
+   "Capital, apports, forme [b3]",
+   "Gérant [b5,b7,b8,b9]",
+   "Conseil de surveillance [b11,b12,b13]",
+   "Associés, votes [b14,b15]",
+   "CAC, conventions [b16,b17]",
+   "Cession [b19]",
+   "Transformation, dissolution [b20,b21]",
+   "Avantages [b22]"
+  ],
+  "exemples": [
+   "Solupro [b4]",
+   "Glacial [b6]",
+   "Parapluies de Cherbourg [b10]",
+   "Burotech [b18]"
+  ],
+  "pieges": [
+   "Muraille [b23]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": []
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "Présentation et constitution",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "Société en commandite par actions",
+      "texte": "Société de capitaux à deux catégories d'associés, personnes physiques ou morales : les commandités, tenus indéfiniment et solidairement des dettes sociales (régime proche de la SNC), et les commanditaires, tenus à concurrence de leurs apports (régime proche de la SA). Dirigée par un gérant, contrôlée par un conseil de surveillance. Avec ou sans offre au public de titres financiers.",
+      "source": "intro",
+      "tombe": [
+       "so-2024-d3-q3-3",
+       "so-2024-d3-q3-4"
+      ]
+     },
+     {
+      "id": "b2",
+      "type": "tableau",
+      "titre": "Les associés",
+      "texte": "4 associés minimum (1 commandité et 3 commanditaires), pas de maximum ; personne morale par un représentant permanent.",
+      "colonnes": [
+       "Associé",
+       "Règles"
+      ],
+      "lignes": [
+       [
+        "Commandité",
+        "Capacité commerciale : pas de mineur non émancipé ni de majeur protégé (mineur émancipé autorisé par le juge à faire le commerce, loi du 15 juin 2010) ; ni déchu, ni incompatible, ni interdit. Tout type d'apport, industrie comprise"
+       ],
+       [
+        "Commanditaire",
+        "Capacité civile suffit : mineurs et majeurs protégés par leur représentant ; personnes interdites, incompatibles ou déchues admises. Apports en numéraire et en nature seulement"
+       ]
+      ],
+      "source": "I.A.1",
+      "tombe": [
+       "so-2024-d3-q3-2"
+      ]
+     },
+     {
+      "id": "b3",
+      "type": "regle",
+      "titre": "Capital et apports",
+      "texte": "37 000 € minimum, avec ou sans offre au public ; actions de nominal statutaire. Actions des commandités non négociables : cédées comme des parts sociales. Apports en nature obligatoirement évalués par un commissaire aux apports ; souscription et libération comme en SA. Bénéfices répartis proportionnellement ou non (sauf clause léonine). Formalités de constitution de la SA.",
+      "source": "I.A.2 et 3, I.B",
+      "tombe": [
+       "so-2024-d3-q3-1"
+      ]
+     },
+     {
+      "id": "b4",
+      "type": "exemple",
+      "titre": "Application 2 · Solupro",
+      "texte": "Solupro (Antoine, plein d'idées mais sans argent ; Igor, qui parcourt les mers, et Kévin, DG d'une autre société, qui ont des capitaux mais ne veulent pas gérer) : la SCA dissocie gestion et capital : Antoine commandité gère, Igor et Kévin commanditaires financent. Mais le conseil de surveillance d'au moins 3 commanditaires impose de trouver un troisième commanditaire.",
+      "source": "pratique, application 2",
+      "tombe": [
+       "so-2024-d3-q3-4"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "II.A. Le gérant",
+    "blocs": [
+     {
+      "id": "b5",
+      "type": "regle",
+      "titre": "Statut",
+      "texte": "Un ou plusieurs gérants, associés commandités ou tiers (jamais un commanditaire), personnes physiques ou morales ; tiers : capacité exigée en SARL. Durée et limite d'âge fixées par les statuts, à défaut 65 ans (art. L. 226-3). Cumul de gérances possible sauf clause. Premiers gérants nommés par les statuts ou l'assemblée constitutive, puis par l'AGO ; nomination publiée. Seul le gérant non associé peut cumuler un contrat de travail.",
+      "article": "L. 226-3 C. com.",
+      "source": "II.A.1",
+      "tombe": [
+       "so-2024-d3-q3-2"
+      ]
+     },
+     {
+      "id": "b6",
+      "type": "exemple",
+      "titre": "Application corrigée · Glacial",
+      "texte": "SCA Glacial (surgelés ; 3 commandités, 6 commanditaires) : M. Frigaut, gérant non associé de 54 ans, peut être renouvelé après 10 ans ; Mme Congelo, commanditée de 66 ans, ne peut être nommée que si les statuts dérogent à la limite de 65 ans.",
+      "source": "II.A.1"
+     },
+     {
+      "id": "b7",
+      "type": "regle",
+      "titre": "Pouvoirs",
+      "texte": "Gérance unique : tous actes de gestion dans l'intérêt social si les statuts sont muets. Envers les tiers : pouvoirs les plus étendus (sous réserve des pouvoirs des associés) ; société engagée même hors objet social, sauf si elle prouve que le tiers le savait ou ne pouvait l'ignorer (la publication des statuts ne suffit pas) ; clauses limitatives inopposables. Gérance collégiale : chacun agit séparément et peut s'opposer, avant sa conclusion, à l'acte d'un autre pour dégager sa responsabilité ; opposition sans effet envers les tiers sauf s'ils la connaissaient (la société n'est alors pas engagée). Les gérants convoquent les AG, fixent l'ordre du jour, établissent les documents sociaux et le rapport de gestion.",
+      "article": "L. 226-7 C. com.",
+      "source": "II.A.2.a et application 3"
+     },
+     {
+      "id": "b8",
+      "type": "regle",
+      "titre": "Rémunération",
+      "texte": "Fixée par les statuts, sinon par l'AGO, avec l'accord des commandités (unanimité sauf clause) ; relève des conventions réglementées. SCA cotées : politique de rémunération établie par le conseil de surveillance (comme en SA) et présentation annuelle des rémunérations globales et individuelles des dirigeants (et des membres du conseil).",
+      "source": "II.A.2.b"
+     },
+     {
+      "id": "b9",
+      "type": "liste",
+      "titre": "Cessation des fonctions",
+      "texte": "Publicité habituelle. Responsabilités : celles des administrateurs de SA.",
+      "items": [
+       "Arrivée du terme",
+       "Incapacité, interdiction ou incompatibilité (gérant commandité)",
+       "Décès",
+       "Révocation aux conditions statutaires ; révocation par le tribunal de commerce pour cause légitime à la demande de tout associé ou de la société",
+       "Démission à tout moment, notifiée, sans acceptation ; rétractation sans effet, même rapide"
+      ],
+      "source": "II.A.2.c et d"
+     },
+     {
+      "id": "b10",
+      "type": "exemple",
+      "titre": "Application 3 · Les Parapluies de Cherbourg",
+      "texte": "Statuts de la SCA Les Parapluies de Cherbourg : art. 10.1 « un ou plusieurs gérants » imprécis (qui décide du nombre ? préciser qu'un commanditaire ne peut être gérant) ; nomination par l'AG sur proposition du commandité non gérant, après consultation du conseil de surveillance, présentée par le président de la gérance : équilibre entre les deux blocs ; mandat de 4 ans conforme (durée statutaire), il oblige à faire le bilan du gérant ; renouvellement sur proposition du commandité, accord du conseil (proposition 4 mois et avis 3 mois avant l'AG) ; limite d'âge de 72 ans (prorogeable 3 ans) valable, pas de texte sur la discrimination par l'âge en droit des sociétés. Art. 10.3 : chaque gérant engage la société (sauf emprunts obligataires) ; la répartition des compétences par le président de la gérance, qui garde le pouvoir ultime (utile en cas de nombre pair), est purement interne ; information du conseil et du commandité non gérant, exposé à une responsabilité indéfinie. Art. 15 : conseil de 3 à 10 actionnaires non commandités, conforme ; les commandités ne votent pas la désignation de ses membres (art. L. 226-4 al. 3).",
+      "source": "pratique, application 3",
+      "tombe": [
+       "so-2024-d3-q3-3"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "II.B. Le conseil de surveillance",
+    "blocs": [
+     {
+      "id": "b11",
+      "type": "regle",
+      "titre": "Composition",
+      "texte": "3 membres au moins, tous commanditaires ; un commandité ne peut en être membre, à peine de nullité de la nomination, ni voter leur désignation. Statuts : conditions ; à défaut, au plus 1/3 des membres de plus de 70 ans et mandat de 6 ans. Premiers membres nommés par les statuts ou l'assemblée constitutive, puis par l'AGO des seuls commanditaires ; le conseil élit son président ; rémunération et cooptation comme les administrateurs de SA ; nomination publiée.",
+      "article": "L. 226-4 C. com.",
+      "source": "II.B.1",
+      "tombe": [
+       "so-2024-d3-q3-3"
+      ]
+     },
+     {
+      "id": "b12",
+      "type": "conditions",
+      "titre": "Parité (au moins 40 % de chaque sexe)",
+      "items": [
+       "SCA cotées",
+       "SCA non cotées employant au moins 250 salariés permanents depuis 3 exercices et réalisant au moins 50 M€ de CA net ou de total de bilan",
+       "Conseil de 8 membres au plus : écart entre les sexes ≤ 2",
+       "Sanction : nullité de la nomination"
+      ],
+      "source": "II.B.1"
+     },
+     {
+      "id": "b13",
+      "type": "regle",
+      "titre": "Pouvoirs et responsabilité",
+      "texte": "Contrôle permanent de la gestion avec les pouvoirs des CAC ; rapport à l'AGO annuelle (irrégularités et inexactitudes des comptes) ; rapport sur le gouvernement d'entreprise joint au rapport de gestion ; peut convoquer l'AG ; fonctionnement et rémunération selon les statuts. Il vérifie la régularité de l'information comptable et apprécie l'opportunité des décisions de gestion. Responsabilité : celle des membres du conseil de surveillance de SA.",
+      "source": "II.B.3 et application 3"
+     }
+    ]
+   },
+   {
+    "titre": "II.C à E. Associés, contrôle, cession",
+    "blocs": [
+     {
+      "id": "b14",
+      "type": "regle",
+      "titre": "Droits des associés",
+      "texte": "Commandités : droits et obligations des associés de SNC ; consultation par correspondance possible sauf pour l'approbation des comptes. Commanditaires : droits des actionnaires de SA.",
+      "source": "II.C",
+      "tombe": [
+       "so-2024-d3-q3-2"
+      ]
+     },
+     {
+      "id": "b15",
+      "type": "tableau",
+      "titre": "Règles de vote",
+      "colonnes": [
+       "Assemblée",
+       "Commandités",
+       "Commanditaires"
+      ],
+      "lignes": [
+       [
+        "AGO",
+        "Unanimité sauf clause",
+        "Quorum 1/5 des actions votantes en 1re convocation, aucun en 2e ; majorité des voix des présents ou représentés"
+       ],
+       [
+        "AGE",
+        "Unanimité sauf clause",
+        "Quorum 1/4 puis 1/5 ; majorité des 2/3 des voix des présents, représentés ou votant par correspondance"
+       ]
+      ],
+      "source": "II.C"
+     },
+     {
+      "id": "b16",
+      "type": "regle",
+      "titre": "Commissaire aux comptes",
+      "texte": "Facultatif ; obligatoire au-delà de 2 des 3 seuils (5 M€ de bilan, 10 M€ de CA HT, 50 salariés) ; en justice à la demande d'associés détenant 1/10 du capital ; sur demande motivée d'associés détenant 1/3, pour 3 exercices (loi du 19 juillet 2019).",
+      "source": "II.D"
+     },
+     {
+      "id": "b17",
+      "type": "regle",
+      "titre": "Conventions",
+      "texte": "Libres et interdites : comme la SA (interdiction visant le gérant, son conjoint, ses ascendants…). Réglementées : conventions, directes ou non, entre la SCA et un gérant, un membre du conseil de surveillance, un actionnaire de plus de 10 % des droits de vote (ou la société qui le contrôle, art. L. 233-3), ou une société dont un gérant ou membre du conseil est propriétaire, associé indéfiniment responsable, gérant, administrateur, DG, membre du directoire ou du conseil de surveillance. Procédure : autorisation préalable du conseil de surveillance ; son président informe le CAC, qui fait un rapport spécial ; approbation par l'AG. Non approuvées, elles produisent leurs effets ; le gérant et l'associé contractant supportent les conséquences préjudiciables (action en 3 ans). Conventions courantes à conditions normales : libres.",
+      "source": "II.D et application 1"
+     },
+     {
+      "id": "b18",
+      "type": "exemple",
+      "titre": "Application 1 · Burotech",
+      "texte": "SCA Burotech : le gérant loue à la société, au prix du marché, un hangar lui appartenant pour stocker des produits finis : convention réglementée (autorisation du conseil de surveillance, information du CAC), sauf si elle remplit les conditions des conventions libres (courante, conditions normales).",
+      "source": "pratique, application 1"
+     },
+     {
+      "id": "b19",
+      "type": "tableau",
+      "titre": "Cession des titres",
+      "texte": "Information des salariés en cas de projet de cession donnant accès à la majorité du capital.",
+      "colonnes": [
+       "Titres cédés",
+       "Accord requis"
+      ],
+      "lignes": [
+       [
+        "Totalité des titres des commandités",
+        "Unanimité des commandités et des commanditaires"
+       ],
+       [
+        "Partie des titres d'un commandité, à un tiers ou un commanditaire",
+        "Unanimité des commandités et majorité en nombre et en capital des commanditaires"
+       ],
+       [
+        "Titres des commanditaires",
+        "Libre entre associés"
+       ]
+      ],
+      "source": "II.E"
+     }
+    ]
+   },
+   {
+    "titre": "III et IV. Transformation et dissolution",
+    "blocs": [
+     {
+      "id": "b20",
+      "type": "regle",
+      "titre": "Transformation de la SCA",
+      "texte": "Préalables : 2 ans d'existence et 2 premiers exercices approuvés ; rapport d'un CAC (capitaux propres ≥ capital), sauf vers SNC ou SE. Décision en AGE : en SA ou SARL, majorité des commandités et règles de l'AGE pour les commanditaires ; en SNC ou SAS, unanimité de tous ; en SCS, accord des futurs commandités.",
+      "source": "III",
+      "tombe": [
+       "so-2024-d3-q3-1"
+      ]
+     },
+     {
+      "id": "b21",
+      "type": "regle",
+      "titre": "Dissolution",
+      "texte": "Causes communes et perte de la moitié du capital (chapitre 7). Causes propres, sauf clause ou décision unanime de continuer : perte de la capacité commerciale d'un commandité (transformation, cession de ses titres ou remboursement) ; révocation du gérant associé statutaire (sauf clause ou unanimité des autres associés lors de la révocation) ; décès d'un associé (clause de continuation possible ; héritiers sans capacité commerciale : transformation dans l'année).",
+      "source": "IV"
+     },
+     {
+      "id": "b22",
+      "type": "retenir",
+      "titre": "Avantages et inconvénients (synthèse)",
+      "texte": "Avantages : dissociation du pouvoir (commandités, gérant protégé, difficile à révoquer) et du capital (commanditaires) ; protection contre les prises de contrôle. Inconvénients : responsabilité indéfinie et solidaire des commandités, qualité de commerçant, lourdeur (4 associés, 37 000 €, conseil de surveillance).",
+      "source": "intro et application 2",
+      "tombe": [
+       "so-2024-d3-q3-4"
+      ]
+     },
+     {
+      "id": "b23",
+      "type": "piege",
+      "texte": "Un commanditaire ne peut être ni gérant ni s'immiscer dans la gestion ; un commandité ne peut être ni membre du conseil de surveillance ni voter sa désignation.",
+      "source": "II.A et II.B"
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Associés",
+    "valeur": "4 minimum (1 commandité + 3 commanditaires)",
+    "source": "I.A"
+   },
+   {
+    "libelle": "Capital",
+    "valeur": "37 000 €",
+    "source": "I.A"
+   },
+   {
+    "libelle": "Limite d'âge du gérant",
+    "valeur": "65 ans à défaut de clause",
+    "source": "II.A"
+   },
+   {
+    "libelle": "Conseil de surveillance",
+    "valeur": "≥ 3 commanditaires ; ≤ 1/3 de plus de 70 ans ; 6 ans à défaut",
+    "source": "II.B"
+   },
+   {
+    "libelle": "Parité",
+    "valeur": "40 % ; 250 salariés, 50 M€ ; écart ≤ 2 si ≤ 8 membres",
+    "source": "II.B"
+   },
+   {
+    "libelle": "AGO commanditaires",
+    "valeur": "quorum 1/5 puis aucun ; majorité simple",
+    "source": "II.C"
+   },
+   {
+    "libelle": "AGE commanditaires",
+    "valeur": "quorum 1/4 puis 1/5 ; 2/3",
+    "source": "II.C"
+   },
+   {
+    "libelle": "CAC",
+    "valeur": "2 des 3 : 5 M€, 10 M€, 50 ; 1/10 ; 1/3 (3 exercices)",
+    "source": "II.D"
+   },
+   {
+    "libelle": "Action sur convention non approuvée",
+    "valeur": "3 ans",
+    "source": "II.D"
+   },
+   {
+    "libelle": "Transformation",
+    "valeur": "2 ans et 2 exercices approuvés",
+    "source": "III"
+   },
+   {
+    "libelle": "Héritiers sans capacité",
+    "valeur": "transformation dans 1 an",
+    "source": "IV"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-16-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Les deux catégories d'associés de SCA ?",
+   "verso": "Commandités (indéfiniment et solidairement) et commanditaires (à hauteur des apports).",
+   "source": "intro",
+   "tombe": [
+    "so-2024-d3-q3-3"
+   ]
+  },
+  {
+   "id": "so-16-c02",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Nombre minimal d'associés ?",
+   "verso": "4 : 1 commandité et 3 commanditaires.",
+   "source": "I.A",
+   "tombe": [
+    "so-2024-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-16-c03",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Capital minimum ?",
+   "verso": "37 000 €.",
+   "source": "I.A",
+   "tombe": [
+    "so-2024-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-16-c04",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Capacité du commandité ?",
+   "verso": "Capacité commerciale (il est commerçant).",
+   "source": "I.A",
+   "tombe": [
+    "so-2024-d3-q3-2"
+   ]
+  },
+  {
+   "id": "so-16-c05",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Apport en industrie d'un commanditaire ?",
+   "verso": "Interdit (seulement les commandités).",
+   "source": "I.A"
+  },
+  {
+   "id": "so-16-c06",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Qui peut être gérant ?",
+   "verso": "Un commandité ou un tiers, jamais un commanditaire.",
+   "source": "II.A",
+   "tombe": [
+    "so-2024-d3-q3-3"
+   ]
+  },
+  {
+   "id": "so-16-c07",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Limite d'âge du gérant à défaut de clause ?",
+   "verso": "65 ans.",
+   "source": "II.A"
+  },
+  {
+   "id": "so-16-c08",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Gérant commandité salarié ?",
+   "verso": "Non : cumul réservé au gérant non associé.",
+   "source": "II.A",
+   "tombe": [
+    "so-2024-d3-q3-2"
+   ]
+  },
+  {
+   "id": "so-16-c09",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Acte hors objet social du gérant ?",
+   "verso": "Engage la société, sauf tiers qui savait (publication des statuts insuffisante).",
+   "source": "II.A"
+  },
+  {
+   "id": "so-16-c10",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Rémunération du gérant ?",
+   "verso": "Statuts ou AGO, avec accord unanime des commandités ; convention réglementée.",
+   "source": "II.A"
+  },
+  {
+   "id": "so-16-c11",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Révocation judiciaire du gérant ?",
+   "verso": "Par le tribunal de commerce pour cause légitime, à la demande d'un associé ou de la société.",
+   "source": "II.A"
+  },
+  {
+   "id": "so-16-c12",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Composition du conseil de surveillance ?",
+   "verso": "≥ 3 commanditaires ; aucun commandité.",
+   "source": "II.B",
+   "tombe": [
+    "so-2024-d3-q3-3"
+   ]
+  },
+  {
+   "id": "so-16-c13",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Qui désigne le conseil de surveillance ?",
+   "verso": "L'AGO des seuls commanditaires.",
+   "source": "II.B",
+   "tombe": [
+    "so-2024-d3-q3-3"
+   ]
+  },
+  {
+   "id": "so-16-c14",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Pouvoirs du conseil de surveillance ?",
+   "verso": "Contrôle permanent avec les pouvoirs du CAC ; rapport à l'AGO ; peut convoquer l'AG.",
+   "source": "II.B"
+  },
+  {
+   "id": "so-16-c15",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Convention réglementée : qui autorise ?",
+   "verso": "Le conseil de surveillance, puis approbation de l'AG sur rapport du CAC.",
+   "source": "II.D"
+  },
+  {
+   "id": "so-16-c16",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Décisions des commandités ?",
+   "verso": "Unanimité sauf clause.",
+   "source": "II.C"
+  },
+  {
+   "id": "so-16-c17",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Cession de tous les titres d'un commandité ?",
+   "verso": "Unanimité des commandités et des commanditaires.",
+   "source": "II.E"
+  },
+  {
+   "id": "so-16-c18",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Transformation de la SCA : préalables ?",
+   "verso": "2 ans, 2 exercices approuvés, rapport du CAC.",
+   "source": "III"
+  },
+  {
+   "id": "so-16-c19",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Transformation en SAS ?",
+   "verso": "Unanimité de tous les associés.",
+   "source": "III"
+  },
+  {
+   "id": "so-16-c20",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Avantages de la SCA ?",
+   "verso": "Gérant protégé, pouvoir dissocié du capital, protection anti-prise de contrôle.",
+   "source": "application 2",
+   "tombe": [
+    "so-2024-d3-q3-4"
+   ]
+  },
+  {
+   "id": "so-16-c21",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Inconvénients de la SCA ?",
+   "verso": "Responsabilité illimitée des commandités, lourdeur.",
+   "source": "intro",
+   "tombe": [
+    "so-2024-d3-q3-4"
+   ]
+  },
+  {
+   "id": "so-16-c22",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Quorum AGE des commanditaires ?",
+   "verso": "1/4 puis 1/5 ; majorité des 2/3.",
+   "source": "II.C"
+  },
+  {
+   "id": "so-16-c23",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Parité au conseil de surveillance ?",
+   "verso": "40 % (cotées ou 250 salariés et 50 M€).",
+   "source": "II.B"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Transformer une SAS en SCA",
+   "question": "Modalités de transformation d'une SAS en SCA.",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.1",
+   "ref": "so-2024-d3-q3-1",
+   "fois": 1
+  },
+  {
+   "regle": "Conséquences pour l'associé qui devient commandité-gérant",
+   "question": "Conséquences de la transformation en SCA pour l'associée qui devient commandité-gérante.",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.2",
+   "ref": "so-2024-d3-q3-2",
+   "fois": 1
+  },
+  {
+   "regle": "Gouvernance de la SCA (commandités, commanditaires, gérant, conseil)",
+   "question": "Schématiser la gouvernance d'une SCA.",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.3",
+   "ref": "so-2024-d3-q3-3",
+   "fois": 1
+  },
+  {
+   "regle": "Avantages et inconvénients de la SCA",
+   "question": "Avantages et inconvénients de la SCA.",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.4",
+   "ref": "so-2024-d3-q3-4",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "SCA : commandités (SNC, indéfiniment et solidairement) + commanditaires (SA, apports) ; 4 associés, 37 000 €."
+  },
+  {
+   "texte": "Gérant : commandité ou tiers, jamais commanditaire ; limite d'âge 65 ans ; engage la société même hors objet."
+  },
+  {
+   "texte": "Conseil de surveillance : ≥ 3 commanditaires, désignés sans les commandités ; contrôle permanent."
+  },
+  {
+   "texte": "Conventions réglementées : autorisation du conseil de surveillance."
+  },
+  {
+   "texte": "Transformation : 2 ans, CAC ; unanimité vers SNC ou SAS."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Associés, constitution, gérant",
+   "parties": "I et II.A"
+  },
+  {
+   "titre": "Conseil de surveillance, associés, transformation",
+   "parties": "II.B à IV"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-16-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 16 · La SCA",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Créer la SCA Brie Tech",
+     "points": 10,
+     "contexte": "Léna, ingénieure sans capitaux, veut développer des capteurs agricoles. Trois investisseurs, dont Paul (avocat) et une SARL, sont prêts à apporter 120 000 € sans gérer. Léna veut rester seule maître de la gestion et se demande si elle pourra être salariée.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 4,
+       "texte": "Montrer que la SCA convient et présenter sa composition minimale."
+      },
+      {
+       "num": "1.2",
+       "points": 3,
+       "texte": "Paul et la SARL peuvent-ils être associés ? Avec quel statut ?"
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Quelles conséquences pour Léna si elle est commanditée et gérante ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Les partenaires du projet Brie Tech",
+       "lignes": [
+        [
+         "Léna",
+         "Ingénieure, sans capitaux, veut gérer seule"
+        ],
+        [
+         "Paul",
+         "Avocat, investisseur"
+        ],
+        [
+         "Une SARL",
+         "Investisseur"
+        ],
+        [
+         "Troisième investisseur",
+         "Investisseur"
+        ],
+        [
+         "Apports des investisseurs",
+         "120 000 €, sans participation à la gestion"
+        ]
+       ],
+       "colonnes": [
+        "Personne",
+        "Rôle"
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "La vie de la SCA",
+     "points": 10,
+     "contexte": "La SCA est constituée. Les statuts ne fixent ni la limite d'âge du gérant ni la durée du mandat du conseil de surveillance. Léna veut faire louer par la société un entrepôt qu'elle possède, à un loyer 20 % supérieur au marché. Les commanditaires veulent la révoquer.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 3,
+       "texte": "Quelles règles s'appliquent à défaut de clause ?"
+      },
+      {
+       "num": "2.2",
+       "points": 4,
+       "texte": "Quelle procédure pour le bail de l'entrepôt ?"
+      },
+      {
+       "num": "2.3",
+       "points": 3,
+       "texte": "Les commanditaires peuvent-ils révoquer Léna ? Conséquences ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 2 · Projet de bail",
+       "lignes": [
+        [
+         "Bailleur",
+         "Léna"
+        ],
+        [
+         "Preneur",
+         "SCA Brie Tech"
+        ],
+        [
+         "Loyer",
+         "20 % au-dessus du marché"
+        ]
+       ],
+       "colonnes": [
+        "Rubrique",
+        "Contenu"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : la SCA associe des commandités, tenus indéfiniment et solidairement, et des commanditaires, tenus à hauteur de leurs apports ; elle dissocie gestion et capital ; 4 associés minimum (1 commandité, 3 commanditaires), 37 000 € de capital, gérant et conseil de surveillance d'au moins 3 commanditaires.",
+      "Application : Léna apporte ses idées et gérera ; les trois investisseurs financent sans gérer.",
+      "Conclusion : la SCA convient : Léna commanditée gérante, les trois investisseurs commanditaires formant le conseil de surveillance."
+     ],
+     "bareme": "2 pts règle, 1 pt application, 1 pt conclusion."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : le commanditaire n'a besoin que de la capacité civile ; les personnes frappées d'incompatibilité peuvent être commanditaires ; personnes morales admises (représentant permanent).",
+      "Conclusion : Paul, avocat (incompatible avec le commerce), et la SARL peuvent être commanditaires, pas commandités."
+     ],
+     "bareme": "2 pts règle, 1 pt conclusion."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : le commandité a la qualité de commerçant (capacité commerciale), répond indéfiniment et solidairement des dettes ; seul le gérant non associé peut cumuler un contrat de travail.",
+      "Conclusion : Léna sera commerçante, exposée sur son patrimoine personnel, et ne pourra pas être salariée."
+     ],
+     "bareme": "1 pt par conséquence."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : à défaut de clause, limite d'âge du gérant de 65 ans (art. L. 226-3) ; mandat des membres du conseil de surveillance de 6 ans ; au plus 1/3 des membres de plus de 70 ans."
+     ],
+     "bareme": "3 pts."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : la convention entre la SCA et son gérant est réglementée, sauf opération courante à conditions normales : autorisation préalable du conseil de surveillance, information du CAC par son président, rapport spécial et approbation de l'AG ; non approuvée, elle produit ses effets mais le gérant supporte les conséquences préjudiciables (action en 3 ans).",
+      "Application : loyer 20 % au-dessus du marché : conditions anormales.",
+      "Conclusion : convention réglementée, à faire autoriser par le conseil de surveillance."
+     ],
+     "bareme": "2 pts règle, 1 pt application, 1 pt conclusion."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : le gérant est révoqué aux conditions statutaires, ou par le tribunal de commerce pour cause légitime à la demande de tout associé ; la révocation du gérant associé statutaire dissout la société sauf clause ou décision unanime des autres associés.",
+      "Conclusion : les commanditaires suivront les statuts ou saisiront le tribunal ; si Léna, commanditée, a été nommée par les statuts, la société sera dissoute sauf continuation."
+     ],
+     "bareme": "2 pts règle, 1 pt conclusion."
+    }
+   },
+   "chapitres": [
+    "so-16"
+   ]
+  },
+  {
+   "id": "so-16-g1",
+   "invente": true,
+   "titre": "Sujet inventé · Gros sujet 3 h · SCA",
+   "duree": 180,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Sujet complet au format de l'épreuve 2027 (sujet zéro) : 2 dossiers indépendants, base documentaire. La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Soin de la présentation, de l'expression et de l'orthographe.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Transformer la SAS Optima Lab en SCA",
+     "points": 12,
+     "contexte": "La SAS Optima Lab (biotechnologies, Marne-la-Vallée), créée en 2019, a un capital de 80 000 € (document 1). Sa fondatrice, Claire Vasseur, présidente, détient 40 % ; trois fonds se partagent le reste. Elle craint une prise de contrôle hostile et envisage de transformer la SAS en SCA dont elle serait l'unique commanditée et gérante. Ses chiffres figurent au document 2.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Présenter les conditions de la transformation de la SAS en SCA."
+      },
+      {
+       "num": "1.2",
+       "points": 2.5,
+       "texte": "Quelles en seraient les conséquences pour Claire ?"
+      },
+      {
+       "num": "1.3",
+       "points": 2.5,
+       "texte": "Schématiser la gouvernance de la future SCA et le rôle de chaque organe."
+      },
+      {
+       "num": "1.4",
+       "points": 2,
+       "texte": "Présenter les avantages et inconvénients de la SCA pour Optima Lab."
+      },
+      {
+       "num": "1.5",
+       "points": 2,
+       "texte": "La SCA devra-t-elle désigner un CAC et respecter la parité au conseil de surveillance ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Répartition du capital de la SAS Optima Lab",
+       "lignes": [
+        [
+         "Claire Vasseur",
+         "32 000 € (40 %)"
+        ],
+        [
+         "Fonds Alpha",
+         "24 000 € (30 %)"
+        ],
+        [
+         "Fonds Beta",
+         "16 000 € (20 %)"
+        ],
+        [
+         "Fonds Gamma",
+         "8 000 € (10 %)"
+        ]
+       ],
+       "colonnes": [
+        "Associé",
+        "Capital"
+       ]
+      },
+      {
+       "titre": "Document 2 · Données du dernier exercice",
+       "lignes": [
+        [
+         "Total du bilan",
+         "12 M€"
+        ],
+        [
+         "CA HT",
+         "8,5 M€"
+        ],
+        [
+         "Effectif moyen",
+         "64 salariés"
+        ],
+        [
+         "Capitaux propres",
+         "2,4 M€"
+        ]
+       ],
+       "colonnes": [
+        "Critère",
+        "Valeur"
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "La vie de la SCA Optima Lab",
+     "points": 8,
+     "contexte": "La transformation est faite. Les statuts prévoient que la gérante est nommée par les statuts et ne fixent pas sa limite d'âge. Claire, 63 ans, fait conclure à la société un contrat de recherche avec la SARL Vasseur Conseil, dont elle est gérante. Un fonds souhaite céder ses actions à un groupe concurrent.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 2,
+       "texte": "Claire pourra-t-elle rester gérante jusqu'à 70 ans ?"
+      },
+      {
+       "num": "2.2",
+       "points": 2.5,
+       "texte": "Quelle procédure pour le contrat avec la SARL Vasseur Conseil ?"
+      },
+      {
+       "num": "2.3",
+       "points": 1.5,
+       "texte": "Le fonds peut-il céder librement ses actions ?"
+      },
+      {
+       "num": "2.4",
+       "points": 2,
+       "texte": "Quelles seraient les conséquences d'une révocation de Claire ?"
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : la SCA suppose au moins 1 commandité et 3 commanditaires et 37 000 € de capital ; la transformation est précédée d'un rapport d'un CAC attestant que les capitaux propres sont au moins égaux au capital ; elle exige l'accord unanime des associés qui deviennent commandités (corrigé de l'annale 2024) et une décision collective de la SAS.",
+      "Application : Claire commanditée, trois fonds commanditaires ; capital 80 000 € ≥ 37 000 € ; capitaux propres 2,4 M€ ≥ 80 000 €.",
+      "Conclusion : la transformation est possible, sur rapport du CAC, avec l'accord de Claire comme commanditée."
+     ],
+     "bareme": "1 pt conditions SCA, 1 pt CAC, 1 pt décision."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : le commandité a la qualité de commerçant (capacité commerciale), répond indéfiniment et solidairement des dettes sociales ; le gérant associé ne peut cumuler un contrat de travail.",
+      "Conclusion : Claire deviendra commerçante, exposée sur son patrimoine personnel, et devra renoncer à tout contrat de travail ; en contrepartie, elle contrôle la gestion."
+     ],
+     "bareme": "1 pt responsabilité, 1 pt commerçant, 0,5 pt contrat de travail."
+    },
+    "1.3": {
+     "texte": [
+      "Commandités (Claire) : décisions à l'unanimité, droits d'associé de SNC. Gérant (Claire) : dirige et représente la société, pouvoirs les plus étendus. Commanditaires (les fonds) : AG à la majorité, droits d'actionnaires de SA. Conseil de surveillance (au moins 3 commanditaires, désignés sans les commandités) : contrôle permanent de la gestion avec les pouvoirs du CAC, rapport à l'AGO, autorise les conventions réglementées. CAC : contrôle légal des comptes."
+     ],
+     "bareme": "0,5 pt par organe."
+    },
+    "1.4": {
+     "texte": [
+      "Avantages : pouvoir dissocié du capital ; gérant difficile à révoquer (statuts, tribunal) ; cession des titres des commandités verrouillée : protection contre une prise de contrôle hostile.",
+      "Inconvénients : responsabilité indéfinie et solidaire de Claire ; qualité de commerçante ; lourdeur (conseil de surveillance, règles de la SA) ; perte de la souplesse de la SAS."
+     ],
+     "bareme": "1 pt avantages, 1 pt inconvénients."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : CAC obligatoire au-delà de 2 des 3 seuils (5 M€ de bilan, 10 M€ de CA HT, 50 salariés). Parité de 40 % pour les SCA cotées ou employant au moins 250 salariés et réalisant 50 M€ de CA ou de bilan pendant 3 exercices.",
+      "Application : bilan 12 M€ et 64 salariés : 2 seuils dépassés ; 64 salariés < 250.",
+      "Conclusion : CAC obligatoire ; parité légale non imposée."
+     ],
+     "bareme": "1 pt CAC, 1 pt parité."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : la limite d'âge du gérant est fixée par les statuts, à défaut 65 ans (art. L. 226-3).",
+      "Conclusion : faute de clause, Claire devra quitter la gérance à 65 ans, sauf modification des statuts."
+     ],
+     "bareme": "2 pts."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : est réglementée la convention entre la SCA et une société dont un gérant de la SCA est gérant ; autorisation préalable du conseil de surveillance, information du CAC par son président, rapport spécial et approbation de l'AG ; non approuvée, la convention produit ses effets, le gérant et l'associé contractant supportant les conséquences préjudiciables (action en 3 ans).",
+      "Conclusion : le conseil de surveillance doit autoriser le contrat avant sa conclusion."
+     ],
+     "bareme": "1,5 pt règle, 1 pt conclusion."
+    },
+    "2.3": {
+     "texte": [
+      "Règle et conclusion : les titres des commanditaires sont librement cessibles entre associés ; la cession à un tiers suit les statuts (une clause d'agrément peut l'encadrer) ; information des salariés si la cession donne accès à la majorité du capital."
+     ],
+     "bareme": "1,5 pt."
+    },
+    "2.4": {
+     "texte": [
+      "Règle : la révocation du gérant associé statutaire entraîne la dissolution, sauf clause ou décision unanime des autres associés au moment de la révocation ; révocation possible par le tribunal de commerce pour cause légitime.",
+      "Conclusion : Claire, gérante statutaire et commanditée, ne peut guère être révoquée sans entraîner la dissolution : c'est la protection recherchée."
+     ],
+     "bareme": "1 pt règle, 1 pt conclusion."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/so-16-g1-sujet.pdf",
+    "corrige": "docs/so-16-g1-corrige.pdf"
+   },
+   "chapitres": [
+    "so-16"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Conventions interdites : la phrase du cours est tronquée (« le gérant et son conjoint, ascendants »).",
+   "raison": "Complétée par renvoi au régime de la SA (conjoint, ascendants, descendants, personnes interposées)."
+  },
+  {
+   "texte": "La partie pratique est titrée « Chapitre 15 » alors qu'il s'agit du chapitre 16 (SCA).",
+   "raison": "Coquille de numérotation."
+  },
+  {
+   "texte": "Seuils mis à jour : CAC obligatoire au-delà de 2 des 3 seuils (5 M€ de bilan, 10 M€ de CA HT, 50 salariés) ; dispense de rapport de gestion pour les petites entreprises (2 des 3 seuils non dépassés : 7,5 M€ de bilan, 15 M€ de CA, 50 salariés).",
+   "raison": "Le cours donnait 4 M€ / 8 M€ / 50 salariés. Seuils relevés par le décret n° 2024-152 du 28 février 2024 (exercices ouverts depuis le 1er janvier 2024), retenus aussi par le corrigé officiel 2025."
+  },
+  {
+   "texte": "Le cours ne détaille pas la transformation d'une autre société EN SCA (annale 2024, dossier 3).",
+   "raison": "Le corrigé 2024 retient l'unanimité de ceux qui deviennent commandités, le rapport du CAC, 1 commandité + 3 commanditaires et 37 000 €."
+  },
+  {
+   "texte": "Avantages et inconvénients de la SCA (protection anti-OPA) : non listés dans la théorie.",
+   "raison": "Synthèse tirée de l'application 2 et de la structure du cours ; repris dans un bloc « à retenir »."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-16-fiche.pdf",
+  "tombe": "docs/so-16-tombe.pdf",
+  "sujet": "docs/so-16-sujet.pdf",
+  "corrige": "docs/so-16-corrige.pdf"
+ }
+}

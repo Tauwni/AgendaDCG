@@ -1,0 +1,1609 @@
+{
+ "id": "fi-05",
+ "matiere": "fi",
+ "num": "5",
+ "titre": "L'analyse par les tableaux de flux",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre V l'analyse par les tableaux de flux.pdf",
+  "pages": 39,
+  "auteur": "M. Perrin"
+ },
+ "inventaire": {
+  "definitions": [
+   "Flux de fonds / flux de trésorerie (p. 2)",
+   "Tableau des emplois et des ressources (p. 4)",
+   "Besoin / dégagement (p. 4)",
+   "Tableau de flux de trésorerie (p. 15)",
+   "Flux / non-flux (p. 17)",
+   "ETE (p. 17-18)",
+   "Effet ciseaux (p. 18)",
+   "Flux d'exploitation, d'activité, d'investissement, de financement (p. 16-22)"
+  ],
+  "regles": [
+   "Limites du bilan fonctionnel (p. 4)",
+   "Parties 1 et 2 du TER (p. 4-5, 12)",
+   "TER obligatoire selon la taille (loi du 1er mars 1984) (p. 4)",
+   "Distributions, immobilisations en cours, charges à répartir, réduction de capital, remboursements (p. 6-10)",
+   "Ressources : CAF, cessions, augmentation de capital, dettes (p. 11)",
+   "Méthodologie de la 2e partie (p. 12-13)",
+   "Commentaire du TER (p. 13)",
+   "Retraitements du TFT OEC ; crédit-bail et EENE non traités (p. 19)",
+   "Différences TER / TFT (p. 23)"
+  ],
+  "articles": [
+   "Loi du 1er mars 1984 (p. 4)",
+   "Comptes 4816, 791, 6272, 681, 757, 767 (p. 9-11)",
+   "Liasse 2055 cadre C (p. 10)"
+  ],
+  "chiffres": [
+   "DIALLO 1 200 HT / 1 440 TTC (p. 2)",
+   "Dividendes : 4 000 ; 740 000 ; 20 000 (p. 6-8)",
+   "Immobilisations en cours : 200 000 (p. 9)",
+   "ETEX (p. 19-22)",
+   "Corens (p. 25-29)",
+   "Biga (p. 29-35)",
+   "Invest (p. 36)",
+   "MIAGE (p. 37-39)",
+   "Réforme 2025 : 791 remplacé par le crédit du 6272 (p. 9)"
+  ],
+  "formules": [
+   "ΔTrésorerie = ΔFRNG − ΔBFR (p. 5)",
+   "Dividendes = résultat N-1 − Δréserves et RAN − réserves incorporées (p. 6-8)",
+   "Augmentation des immobilisations = augmentations − diminution des en-cours (p. 8)",
+   "Charges à répartir fin = début + augmentation − amortissement (p. 10)",
+   "ETE directe et indirecte (p. 18)",
+   "Flux d'activité (p. 21)",
+   "Flux d'investissement et de financement (p. 22)",
+   "Nouveaux emprunts = Δdettes + remboursements (p. 38)",
+   "Subvention reçue (p. 38)"
+  ],
+  "exemples": [
+   "DIALLO",
+   "Dividendes (3 exemples)",
+   "Immobilisations en cours",
+   "ETEX",
+   "Corens",
+   "Biga",
+   "Invest",
+   "MIAGE"
+  ],
+  "pieges": [
+   "Dividendes versés en N viennent du résultat N-1 (p. 6)",
+   "Immobilisations en cours : augmentation fictive (p. 8)",
+   "Charges à répartir : pas le solde du bilan (p. 9)",
+   "Diminutions des tableaux annexes = valeurs d'origine, pas des prix de cession (p. 11)",
+   "Incorporation de réserves et réévaluation ne sont pas des flux (p. 11)",
+   "Pas de signe − dans les colonnes besoins/dégagements ; ΔFRNG de signe inverse en 2e partie (p. 13)",
+   "EENE à traiter en 2e partie (p. 13)",
+   "Variations du BFR en valeurs brutes (p. 19)"
+  ]
+ },
+ "sous_chapitres": [
+  {
+   "id": "fi-05a",
+   "num": "5a",
+   "titre": "Le tableau des emplois et des ressources",
+   "parties": [
+    "I",
+    "II",
+    "IV",
+    "V"
+   ]
+  },
+  {
+   "id": "fi-05b",
+   "num": "5b",
+   "titre": "Les tableaux de flux de trésorerie",
+   "parties": [
+    "III",
+    "VI",
+    "VII"
+   ]
+  }
+ ],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "I. Flux de fonds et flux de trésorerie",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "sous": "fi-05a",
+      "titre": "Objectif des tableaux de flux",
+      "texte": "Comprendre comment la trésorerie a été générée et pourquoi elle a évolué entre deux dates (vision dynamique), alors que SIG et bilan fonctionnel décrivent la performance et la situation à une date. Sans trésorerie, l'entreprise peut vite être en cessation de paiements : il faut surtout expliquer les diminutions.",
+      "source": "p. 2"
+     },
+     {
+      "id": "b2",
+      "type": "tableau",
+      "sous": "fi-05a",
+      "titre": "Deux raisonnements",
+      "colonnes": [
+       "Approche",
+       "Principe",
+       "Tableau"
+      ],
+      "lignes": [
+       [
+        "Flux de fonds",
+        "La trésorerie est un résidu ; on analyse la variation du FRNG et du BFR",
+        "Tableau des emplois et des ressources du PCG"
+       ],
+       [
+        "Flux de trésorerie",
+        "La trésorerie est l'élément explicatif tout au long",
+        "Tableaux de flux de trésorerie"
+       ]
+      ],
+      "source": "p. 2"
+     },
+     {
+      "id": "b3",
+      "type": "exemple",
+      "sous": "fi-05a",
+      "titre": "DIALLO : flux de fonds puis flux de trésorerie",
+      "texte": "Vente le 3/05/N de 2 climatisations à 600 € HT : flux de fonds = vente (707) de 1 200 € HT. Règlement le 7/06/N : flux de trésorerie = encaissement de 1 440 € TTC (1 200 + TVA 240).",
+      "source": "p. 2"
+     }
+    ],
+    "source": "p. 2-3"
+   },
+   {
+    "titre": "II. Le tableau des emplois et des ressources (ancien tableau de financement)",
+    "blocs": [
+     {
+      "id": "b4",
+      "type": "retenir",
+      "sous": "fi-05a",
+      "titre": "Limites du bilan fonctionnel",
+      "texte": "Il ne donne ni les investissements réalisés, ni l'endettement contracté, ni les dividendes distribués, ni la CAF. Le tableau des emplois et des ressources les fournit et éclaire les stratégies (croissance, financement, distribution, recentrage).",
+      "source": "p. 4",
+      "tombe": [
+       "fi-2021-d1-q1-2",
+       "fi-2023-d1-q1-3",
+       "fi-2026-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b5",
+      "type": "definition",
+      "sous": "fi-05a",
+      "titre": "Tableau des emplois et des ressources",
+      "texte": "Document de synthèse du système développé du PCG qui présente les emplois et ressources de l'exercice pour comprendre la politique de financement et d'investissement et expliquer les variations du patrimoine. Version dynamique du bilan fonctionnel (trésorerie = FRNG − BFR). Obligatoire sous certaines conditions de taille (loi du 1er mars 1984).",
+      "source": "p. 4"
+     },
+     {
+      "id": "b6",
+      "type": "formule",
+      "sous": "fi-05a",
+      "titre": "Équation dynamique",
+      "formule": "Δ trésorerie = Δ FRNG − Δ BFR",
+      "termes": "Partie 1 : origine de la variation du FRNG (ressources stables − emplois stables). Partie 2 : utilisation de cette variation (exploitation, hors exploitation, trésorerie).",
+      "interpretation": "La variation du FRNG doit être positive et couvrir celle du BFR pour ne pas détériorer la trésorerie.",
+      "source": "p. 4-5"
+     },
+     {
+      "id": "b7",
+      "type": "regle",
+      "sous": "fi-05a",
+      "texte": "Si un actif augmente ou un passif diminue : besoin de financement (emploi). Si un passif augmente ou un actif diminue : ressource (dégagement).",
+      "source": "p. 4 et 12"
+     },
+     {
+      "id": "b8",
+      "type": "tableau",
+      "sous": "fi-05a",
+      "titre": "Première partie",
+      "colonnes": [
+       "Emplois stables",
+       "Ressources durables"
+      ],
+      "lignes": [
+       [
+        "Distributions mises en paiement au cours de l'exercice",
+        "Capacité d'autofinancement"
+       ],
+       [
+        "Acquisitions d'immobilisations incorporelles, corporelles, financières",
+        "Cessions d'immobilisations incorporelles et corporelles (757) ou financières (767)"
+       ],
+       [
+        "Charges à répartir sur plusieurs exercices",
+        "Réductions d'immobilisations financières (remboursements de prêts)"
+       ],
+       [
+        "Réduction des capitaux propres",
+        "Augmentation de capital (capital + prime, moins le capital non appelé) et des autres capitaux propres (subventions reçues)"
+       ],
+       [
+        "Remboursement de dettes financières",
+        "Augmentation des dettes financières (obligations nettes de prime de remboursement)"
+       ],
+       [
+        "Variation du FRNG : ressource nette si ressources > emplois",
+        "Variation du FRNG : emploi net si emplois > ressources"
+       ]
+      ],
+      "source": "p. 5-11",
+      "tombe": [
+       "fi-2021-d1-q1-3",
+       "fi-2023-d1-q1-4",
+       "fi-2026-d1-q1-2"
+      ]
+     },
+     {
+      "id": "b9",
+      "type": "formule",
+      "sous": "fi-05a",
+      "titre": "Dividendes versés en N",
+      "formule": "Dividendes N = résultat N-1 − variation des réserves et du RAN − réserves (et primes) incorporées au capital en N",
+      "termes": "Les dividendes versés en N viennent du résultat de N-1 ; on ne regarde que les réserves et le RAN.",
+      "exemple": "Résultat N-1 4 310, réserves +310 : 4 000. Résultat N-1 920 000, réserves et RAN −120 000, incorporation 60 % × 500 000 = 300 000 : 920 000 + 120 000 − 300 000 = 740 000. Résultat N-1 21 550, réserves +1 550, pas d'incorporation : 20 000.",
+      "source": "p. 6-8",
+      "tombe": [
+       "fi-2023-d1-q1-4",
+       "fi-2026-d1-q1-2"
+      ]
+     },
+     {
+      "id": "b10",
+      "type": "formule",
+      "sous": "fi-05a",
+      "titre": "Acquisitions d'immobilisations corporelles",
+      "formule": "Augmentations de l'exercice (en-cours et acomptes compris) − diminution des immobilisations en cours et acomptes",
+      "termes": "Le virement d'en-cours vers le compte définitif est un jeu d'écritures sans sortie de trésorerie.",
+      "exemple": "Constructions +220 000, en-cours +50 000, en-cours −70 000 : 270 000 − 70 000 = 200 000 (et non 390 000 − 250 000).",
+      "source": "p. 8-9",
+      "tombe": [
+       "fi-2021-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b11",
+      "type": "formule",
+      "sous": "fi-05a",
+      "titre": "Charges à répartir (frais d'émission d'emprunt)",
+      "formule": "Montant fin N-1 + augmentation de N (à inscrire au tableau) − amortissement direct = montant fin N",
+      "termes": "Écritures fin N : 4816 débit / 791 crédit (depuis 2025 : crédit du 6272) pour le montant transféré ; puis 681 / 4816 pour l'amortissement, direct, sans compte d'amortissement. Avec la liasse : 2055 cadre C, frais d'émission d'emprunt à étaler, colonne augmentation.",
+      "source": "p. 9-10"
+     },
+     {
+      "id": "b12",
+      "type": "piege",
+      "sous": "fi-05a",
+      "texte": "Ne jamais reprendre le solde du 481 du bilan pour les charges à répartir. Ne pas prendre les « diminutions » des tableaux annexes comme prix de cession (ce sont des valeurs d'origine). Une augmentation de capital par incorporation de réserves ou un écart de réévaluation n'est pas un flux.",
+      "source": "p. 9-11"
+     },
+     {
+      "id": "b13",
+      "type": "retenir",
+      "sous": "fi-05a",
+      "texte": "Réduction des capitaux propres : remboursement de capital aux associés, très rare au DCG. Remboursement de dettes financières : par différence avec les nouveaux emprunts.",
+      "source": "p. 10"
+     },
+     {
+      "id": "b14",
+      "type": "etapes",
+      "sous": "fi-05a",
+      "titre": "Deuxième partie : méthode",
+      "etapes": [
+       "Établir le bas du bilan fonctionnel N et N-1 et la variation de chaque poste (valeurs brutes, EENE compris).",
+       "Pour chaque poste : actif en hausse = besoin ; actif en baisse = dégagement ; passif en hausse = dégagement ; passif en baisse = besoin.",
+       "Ventiler en exploitation (A), hors exploitation (B), trésorerie (C).",
+       "Variation du FRNG = A + B + C, de signe inverse de celle de la première partie. Jamais de signe − dans les colonnes besoins et dégagements."
+      ],
+      "source": "p. 12-13"
+     },
+     {
+      "id": "b15",
+      "type": "liste",
+      "sous": "fi-05a",
+      "titre": "Commenter le tableau",
+      "items": [
+       "Le solde (variation du FRNG) fait la synthèse : positive, amélioration de la structure ; à comparer à la variation du BFR.",
+       "Ressources : poids des 4 sources (CAF, cessions, augmentation de capital, dettes) ; ressources propres contre dettes ; plus la CAF pèse, plus l'autonomie financière est grande.",
+       "Emplois : politique de dividendes et d'autofinancement (CAF − dividendes) ; croissance interne si les immobilisations corporelles l'emportent, externe si les financières l'emportent.",
+       "Deuxième partie : repérer les postes qui font monter le BFRE pour décider des corrections."
+      ],
+      "source": "p. 13",
+      "tombe": [
+       "fi-2021-d1-q1-4"
+      ]
+     },
+     {
+      "id": "b16",
+      "type": "exemple",
+      "sous": "fi-05a",
+      "titre": "Corens (€)",
+      "texte": "FRNG −29 400 (N) contre 5 500 ; BFRE 28 100 contre 4 500 ; BFRHE 2 400 contre −1 700 ; trésorerie −59 900 contre 2 700. Immobilisation cédée : valeur d'origine 45 000 (colonne diminutions, ou virement de poste), amortissements 30 000, VNC 15 000. Emprunt nouveau = 46 000 − 15 000 + 9 000 = 40 000. CAF = 35 100. Emplois 122 000 (dividendes 1 500, incorporelles 1 000, corporelles 110 000, financières 500, remboursement 9 000) ; ressources 87 100 (CAF 35 100, cession 12 000, emprunt 40 000) : emploi net de 34 900. Partie 2 : stocks 1 400, clients 21 800, dettes d'exploitation 400 → −23 600 ; hors exploitation −4 100 ; trésorerie +62 600 (disponibilités 2 200, CBC 60 400).",
+      "source": "p. 25-29"
+     },
+     {
+      "id": "b17",
+      "type": "exemple",
+      "sous": "fi-05a",
+      "titre": "Corens : commentaire",
+      "texte": "Investissements de 110 000 financés en partie par la CAF (35 100) et un endettement net de 31 000 : le FRNG se dégrade. Le BFR augmente de 27 700 (clients +21 800, dettes fournisseurs en baisse) : trésorerie dégradée (CBC +62 600). Solutions : réduire le crédit clients, allonger le crédit fournisseurs, convertir les CBC en financement à long terme. Perspectives : la hausse des créances peut annoncer une hausse d'activité ; investissements non reconduits chaque année, la CAF devrait rétablir la trésorerie.",
+      "source": "p. 29"
+     },
+     {
+      "id": "b18",
+      "type": "exemple",
+      "sous": "fi-05a",
+      "titre": "Biga (k€)",
+      "texte": "SIG : production 21 363, VA 13 508, EBE 1 068, RE 829, RF −119, RCAI 710, exceptionnel −31, participation 82, IS 241, RN 356. CAF 832 (deux méthodes). Partie 1 : dividendes 226 − (442 − 344) = 128 ; incorporelles 2 ; corporelles 672 − 200 d'en-cours = 472 ; financières 256 ; remboursements (900 − 195 − 148) − (1 200 − 110 − 22) = 511 ; total 1 369. Ressources : CAF 832, cessions 290, remboursement de prêts 60, augmentation de capital 300 ; total 1 482 ; ressource nette 113. Partie 2 (valeurs brutes) : stocks 36, clients 164, fournisseurs 80 (besoins) → −280 ; hors exploitation −235 ; trésorerie +402 (disponibilités 224, CBC et EENE 178).",
+      "source": "p. 29-35"
+     },
+     {
+      "id": "b19",
+      "type": "exemple",
+      "sous": "fi-05a",
+      "titre": "Biga : commentaire",
+      "texte": "Résultat 356 k€ = 1,7 % du CA (faible) ; CAF 832 = 3,9 % de la production. Investissements de 730 k€ (87 % de la CAF), dividendes 128, remboursements 511, financés en totalité (+ prêts remboursés 60, augmentation de capital 300) : ressource en FRNG de 113. Mais BFR +515 (réduction du crédit fournisseurs) : trésorerie −224 et CBC +178. Attention à l'effet de ciseaux.",
+      "source": "p. 35"
+     }
+    ],
+    "source": "p. 4-14"
+   },
+   {
+    "titre": "III. Les tableaux de flux de trésorerie",
+    "blocs": [
+     {
+      "id": "b20",
+      "type": "definition",
+      "sous": "fi-05b",
+      "titre": "Tableau de flux de trésorerie",
+      "texte": "Décrit les entrées et sorties effectives de liquidités (dénouement monétaire, pas variation des valeurs comptables) pour expliquer pourquoi et comment la trésorerie a évolué. Lecture accessible, préféré par les marchés, actionnaires, banques et agences de notation. Il respecte les trois cycles (exploitation, investissement, financement) et ne retient que les flux financiers : démarche dynamique, non patrimoniale, qui montre les choix stratégiques.",
+      "source": "p. 15",
+      "tombe": [
+       "fi-2021-d1-q1-5",
+       "fi-2022-d1-q1-3",
+       "fi-2026-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b21",
+      "type": "retenir",
+      "sous": "fi-05b",
+      "titre": "Tableaux normalisés",
+      "texte": "Tableau de l'Ordre des experts-comptables (OEC) et de la Centrale des bilans de la Banque de France : leur détail n'est pas exigé, mais l'OEC est très utilisé. Il part du résultat net (ou du résultat d'exploitation, ressource potentielle proche de l'EBE).",
+      "source": "p. 16"
+     },
+     {
+      "id": "b22",
+      "type": "tableau",
+      "sous": "fi-05b",
+      "titre": "Les flux du tableau",
+      "colonnes": [
+       "Flux",
+       "Signification"
+      ],
+      "lignes": [
+       [
+        "Flux net de trésorerie d'exploitation",
+        "Flux réel issu de l'exploitation au sens strict ; assimilable à l'ETE"
+       ],
+       [
+        "Flux de trésorerie généré par l'activité",
+        "Plus large : ajoute produits et charges financiers, exceptionnels de gestion, IS et participation"
+       ],
+       [
+        "Flux lié à l'investissement",
+        "Acquisitions et cessions d'immobilisations, prêts"
+       ],
+       [
+        "Flux lié au financement",
+        "Capital, subventions, emprunts, remboursements, dividendes"
+       ]
+      ],
+      "source": "p. 16-22",
+      "tombe": [
+       "fi-2022-d1-q1-4",
+       "fi-2024-d1-q1-3",
+       "fi-2025-d1-q1-3",
+       "fi-2026-d1-q1-4"
+      ]
+     },
+     {
+      "id": "b23",
+      "type": "tableau",
+      "sous": "fi-05b",
+      "titre": "Non-flux (sans effet sur la trésorerie)",
+      "colonnes": [
+       "Catégorie",
+       "Exemples"
+      ],
+      "lignes": [
+       [
+        "Dépréciations et risques",
+        "Dotations aux amortissements et aux provisions"
+       ],
+       [
+        "Activation de charges",
+        "Production immobilisée"
+       ],
+       [
+        "Virements de compte à compte",
+        "Mise en réserve du résultat, incorporation de réserves au capital, quote-part de subvention virée au résultat"
+       ],
+       [
+        "Réévaluations",
+        "Changement de valeur des postes, méthode de valorisation des stocks, écarts de conversion"
+       ],
+       [
+        "Comptes d'attente",
+        "Capital souscrit non appelé"
+       ],
+       [
+        "Variations de stocks",
+        "Stock initial et final"
+       ],
+       [
+        "Régularisations",
+        "CCA, PCA, factures non parvenues et à établir"
+       ]
+      ],
+      "source": "p. 17"
+     },
+     {
+      "id": "b24",
+      "type": "definition",
+      "sous": "fi-05b",
+      "titre": "Excédent de trésorerie d'exploitation (ETE)",
+      "texte": "Trésorerie gagnée ou perdue du fait des opérations d'exploitation : encaissements − décaissements d'exploitation. L'EBE et la CAF ne sont que des flux de fonds (surplus potentiels). L'ETE ne dépend ni des variations de stocks ni des amortissements et provisions : calculable à tout moment, c'est un indicateur du risque de défaillance plus sensible que l'EBE.",
+      "source": "p. 17-18",
+      "tombe": [
+       "fi-2020-d1-q1-3",
+       "fi-2020-d1-q1-4"
+      ]
+     },
+     {
+      "id": "b25",
+      "type": "retenir",
+      "sous": "fi-05b",
+      "titre": "Interprétation de l'ETE",
+      "texte": "Négatif : l'exploitation consomme de la trésorerie au lieu d'en dégager. Positif : le cycle d'exploitation dégage de la trésorerie, à placer.",
+      "source": "p. 18"
+     },
+     {
+      "id": "b26",
+      "type": "formule",
+      "sous": "fi-05b",
+      "titre": "ETE (méthode directe)",
+      "formule": "ETE = produits d'exploitation encaissés − charges d'exploitation décaissées",
+      "termes": "Encaissés = produits encaissables − variation des créances d'exploitation ; décaissées = charges décaissables hors variation de stocks − variation des dettes d'exploitation. Sans production stockée ni variations de stocks.",
+      "exemple": "ETEX : encaissements 200 000 + 40 000 − 35 000 = 205 000 ; décaissements 156 000 + 32 000 − 45 000 = 143 000 ; flux d'exploitation 62 000.",
+      "source": "p. 18 et 21",
+      "tombe": [
+       "fi-2020-d1-q1-4"
+      ]
+     },
+     {
+      "id": "b27",
+      "type": "formule",
+      "sous": "fi-05b",
+      "titre": "ETE (méthode indirecte)",
+      "formule": "ETE = EBE − variation du BFRE (variation du BFR pour la trésorerie d'activité)",
+      "termes": "Variation du BFR en valeurs brutes (retrouver les bruts de N-1).",
+      "exemple": "ETEX : EBE 52 000 ; BFRE 10 000 (N) contre 20 000 : ETE = 52 000 + 10 000 = 62 000. MIAGE : 200 − (25 − 38) = 213 k€.",
+      "source": "p. 18-19 et 38",
+      "tombe": [
+       "fi-2020-d1-q1-4"
+      ]
+     },
+     {
+      "id": "b28",
+      "type": "formule",
+      "sous": "fi-05b",
+      "titre": "Flux de trésorerie d'activité",
+      "formule": "(EBE + autres produits encaissables hors cessions − autres charges décaissables) − variation du BFR (BFRE + BFRHE hors dettes et créances sur immobilisations et capital appelé non versé)",
+      "exemple": "ETEX : 52 000 − 6 000 − 10 000 = 36 000 ; BFR 5 000 contre 17 000 ; flux d'activité = 36 000 + 12 000 = 48 000 (méthode directe : 62 000 − 14 000).",
+      "source": "p. 21",
+      "tombe": [
+       "fi-2022-d1-q1-4",
+       "fi-2025-d1-q1-3",
+       "fi-2026-d1-q1-4"
+      ]
+     },
+     {
+      "id": "b29",
+      "type": "definition",
+      "sous": "fi-05b",
+      "titre": "Effet ciseaux",
+      "texte": "Une hausse du CA n'améliore pas forcément la trésorerie : elle augmente l'EBE mais aussi le BFRE. Il y a effet ciseaux quand le BFRE augmente plus vite que l'EBE : la croissance réduit la trésorerie. Causes : forte baisse des prix pour gagner des parts de marché, hausse d'un facteur de production ou de distribution, coût élevé de l'innovation, dégradation des délais de paiement.",
+      "source": "p. 18",
+      "tombe": [
+       "fi-2024-d1-q1-2"
+      ]
+     },
+     {
+      "id": "b30",
+      "type": "formule",
+      "sous": "fi-05b",
+      "titre": "Flux lié à l'investissement",
+      "formule": "Encaissements (cessions + créances sur immobilisations N-1 − N ; remboursements de prêts) − décaissements (acquisitions + dettes sur immobilisations N-1 − N ; prêts accordés)",
+      "exemple": "ETEX : 0 − (30 000 + 0 − 11 000) = −19 000. Invest : encaissements 10 000 + (170 000 + 60 000 − 20 000) = 220 000 ; décaissements 50 000 + 5 000 + 20 000 = 75 000 ; flux +145 000 (plus-value 170 000 − 140 000 = 30 000, non retenue).",
+      "source": "p. 22 et 36",
+      "tombe": [
+       "fi-2022-d1-q1-4"
+      ]
+     },
+     {
+      "id": "b31",
+      "type": "formule",
+      "sous": "fi-05b",
+      "titre": "Flux lié au financement",
+      "formule": "Encaissements (augmentation de capital en numéraire − capital non appelé − capital appelé non versé + subventions reçues + nouveaux emprunts) − décaissements (remboursements + dividendes)",
+      "exemple": "ETEX : 30 000 − 9 000 = +21 000. MIAGE : 480 + 400 + 10 − 600 − 20 = 270 k€.",
+      "source": "p. 22 et 39"
+     },
+     {
+      "id": "b32",
+      "type": "formule",
+      "sous": "fi-05b",
+      "titre": "Nouveaux emprunts et subventions reçues",
+      "formule": "Nouveaux emprunts = dettes N − dettes N-1 + remboursements ; subvention reçue = subvention N − N-1 + quote-part virée",
+      "exemple": "MIAGE : (2 300 − 2 500) + 600 = 400 ; 20 − 12 + 2 = 10. ETEX : remboursement = (50 000 − 1 000 d'ICNE) − 70 000 + 30 000 = 9 000.",
+      "source": "p. 22 et 38"
+     },
+     {
+      "id": "b33",
+      "type": "exemple",
+      "sous": "fi-05b",
+      "titre": "MIAGE : augmentation de capital et dividendes",
+      "texte": "4 000 actions de 100 € émises à 140 € : capital appelé et versé 400 − 80 (appelé non versé) = 320 k€ + prime 160 = 480 k€. Incorporation de réserves (100) : aucun flux. Dividendes : réserves 580 = 630 − 100 + affectation → affectation 50 ; dividendes = 70 − 50 = 20 k€.",
+      "source": "p. 38"
+     },
+     {
+      "id": "b34",
+      "type": "liste",
+      "sous": "fi-05b",
+      "titre": "Retraitements du tableau OEC",
+      "items": [
+       "Écarts de conversion : ramener les postes à leur valeur d'origine.",
+       "Autres débiteurs : intérêts courus sur titres et prêts, déduits des immobilisations financières.",
+       "Autres créditeurs : intérêts courus sur dettes, déduits des dettes financières et mis en dettes à court terme (BFR).",
+       "CBC en trésorerie passive, déduits des dettes financières.",
+       "Le crédit-bail et les EENE ne sont pas retraités."
+      ],
+      "source": "p. 19"
+     },
+     {
+      "id": "b35",
+      "type": "formule",
+      "sous": "fi-05b",
+      "titre": "Variation de trésorerie",
+      "formule": "Flux d'activité + flux d'investissement + flux de financement",
+      "exemple": "ETEX : 48 000 − 19 000 + 21 000 = 50 000 (trésorerie 0 → 50 000).",
+      "source": "p. 22"
+     },
+     {
+      "id": "b36",
+      "type": "tableau",
+      "sous": "fi-05b",
+      "titre": "TER contre tableau de flux de trésorerie",
+      "colonnes": [
+       "Tableau des emplois et des ressources",
+       "Tableau de flux de trésorerie (OEC)"
+      ],
+      "lignes": [
+       [
+        "Flux de fonds, centré sur la variation du FRNG, calqué sur le bilan",
+        "Flux de trésorerie, en trois cycles"
+       ],
+       [
+        "Conception patrimoniale : respect des grands équilibres (le FRNG doit financer tout le BFR)",
+        "Explique la variation de trésorerie et en distingue les causes"
+       ],
+       [
+        "N'isole pas la trésorerie d'exploitation ; la trésorerie n'est qu'une résultante",
+        "Met en évidence la trésorerie d'exploitation, précieuse pour l'analyste"
+       ]
+      ],
+      "source": "p. 14 et 23",
+      "tombe": [
+       "fi-2021-d1-q1-5",
+       "fi-2022-d1-q1-3",
+       "fi-2026-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b37",
+      "type": "retenir",
+      "sous": "fi-05b",
+      "titre": "Pourquoi l'EBE ne suffit pas (MIAGE)",
+      "texte": "L'EBE est un flux de fonds, excédent potentiel. Pour apprécier la trésorerie d'exploitation, on le corrige des décalages liés aux stocks, créances et dettes d'exploitation : EBE − variation du BFRE = ETE.",
+      "source": "p. 37-38",
+      "tombe": [
+       "fi-2020-d1-q1-3"
+      ]
+     }
+    ],
+    "source": "p. 15-24"
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Loi rendant le TER obligatoire selon la taille",
+    "valeur": "1er mars 1984",
+    "source": "p. 4"
+   },
+   {
+    "libelle": "Compte 791 supprimé",
+    "valeur": "à partir de 2025, crédit du 6272",
+    "source": "p. 9"
+   },
+   {
+    "libelle": "ETEX",
+    "valeur": "ETE 62 000 ; activité 48 000 ; investissement −19 000 ; financement 21 000 ; trésorerie +50 000",
+    "source": "p. 21-22"
+   },
+   {
+    "libelle": "Corens",
+    "valeur": "CAF 35 100 ; emploi net 34 900 ; BFR +27 700",
+    "source": "p. 27-29"
+   },
+   {
+    "libelle": "Biga",
+    "valeur": "CAF 832 ; ressource nette 113 ; BFR +515",
+    "source": "p. 32-35"
+   },
+   {
+    "libelle": "MIAGE",
+    "valeur": "ETE 213 ; financement 270 (k€)",
+    "source": "p. 38-39"
+   }
+  ]
+ },
+ "formules": [
+  {
+   "nom": "Équation dynamique",
+   "formule": "Δ trésorerie = Δ FRNG − Δ BFR",
+   "termes": "Partie 1 : origine de la variation du FRNG (ressources stables − emplois stables). Partie 2 : utilisation de cette variation (exploitation, hors exploitation, trésorerie).",
+   "interpretation": "La variation du FRNG doit être positive et couvrir celle du BFR pour ne pas détériorer la trésorerie."
+  },
+  {
+   "nom": "Dividendes versés en N",
+   "formule": "Dividendes N = résultat N-1 − variation des réserves et du RAN − réserves (et primes) incorporées au capital en N",
+   "termes": "Les dividendes versés en N viennent du résultat de N-1 ; on ne regarde que les réserves et le RAN."
+  },
+  {
+   "nom": "Acquisitions d'immobilisations corporelles",
+   "formule": "Augmentations de l'exercice (en-cours et acomptes compris) − diminution des immobilisations en cours et acomptes",
+   "termes": "Le virement d'en-cours vers le compte définitif est un jeu d'écritures sans sortie de trésorerie."
+  },
+  {
+   "nom": "Charges à répartir (frais d'émission d'emprunt)",
+   "formule": "Montant fin N-1 + augmentation de N (à inscrire au tableau) − amortissement direct = montant fin N",
+   "termes": "Écritures fin N : 4816 débit / 791 crédit (depuis 2025 : crédit du 6272) pour le montant transféré ; puis 681 / 4816 pour l'amortissement, direct, sans compte d'amortissement. Avec la liasse : 2055 cadre C, frais d'émission d'emprunt à étaler, colonne augmentation."
+  },
+  {
+   "nom": "ETE (méthode directe)",
+   "formule": "ETE = produits d'exploitation encaissés − charges d'exploitation décaissées",
+   "termes": "Encaissés = produits encaissables − variation des créances d'exploitation ; décaissées = charges décaissables hors variation de stocks − variation des dettes d'exploitation. Sans production stockée ni variations de stocks."
+  },
+  {
+   "nom": "ETE (méthode indirecte)",
+   "formule": "ETE = EBE − variation du BFRE (variation du BFR pour la trésorerie d'activité)",
+   "termes": "Variation du BFR en valeurs brutes (retrouver les bruts de N-1)."
+  },
+  {
+   "nom": "Flux de trésorerie d'activité",
+   "formule": "(EBE + autres produits encaissables hors cessions − autres charges décaissables) − variation du BFR (BFRE + BFRHE hors dettes et créances sur immobilisations et capital appelé non versé)"
+  },
+  {
+   "nom": "Flux lié à l'investissement",
+   "formule": "Encaissements (cessions + créances sur immobilisations N-1 − N ; remboursements de prêts) − décaissements (acquisitions + dettes sur immobilisations N-1 − N ; prêts accordés)"
+  },
+  {
+   "nom": "Flux lié au financement",
+   "formule": "Encaissements (augmentation de capital en numéraire − capital non appelé − capital appelé non versé + subventions reçues + nouveaux emprunts) − décaissements (remboursements + dividendes)"
+  },
+  {
+   "nom": "Nouveaux emprunts et subventions reçues",
+   "formule": "Nouveaux emprunts = dettes N − dettes N-1 + remboursements ; subvention reçue = subvention N − N-1 + quote-part virée"
+  },
+  {
+   "nom": "Variation de trésorerie",
+   "formule": "Flux d'activité + flux d'investissement + flux de financement"
+  }
+ ],
+ "cartes": [
+  {
+   "id": "fi-05-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "À quoi sert la 1re partie du tableau des emplois et des ressources ?",
+   "verso": "Expliquer l'origine de la variation du FRNG (ressources stables − emplois stables).",
+   "source": "II.B, p. 4",
+   "sous": "fi-05a",
+   "tombe": [
+    "fi-2021-d1-q1-3",
+    "fi-2023-d1-q1-4",
+    "fi-2026-d1-q1-2"
+   ]
+  },
+  {
+   "id": "fi-05-c02",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Équation dynamique du TER ?",
+   "verso": "Δ trésorerie = Δ FRNG − Δ BFR.",
+   "source": "II.B, p. 5",
+   "sous": "fi-05a"
+  },
+  {
+   "id": "fi-05-c03",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Dividendes versés en N ?",
+   "verso": "Résultat N-1 − variation des réserves et RAN − réserves incorporées au capital.",
+   "source": "II.C, p. 6",
+   "sous": "fi-05a",
+   "tombe": [
+    "fi-2023-d1-q1-4",
+    "fi-2026-d1-q1-2"
+   ]
+  },
+  {
+   "id": "fi-05-c04",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Immobilisations en cours : quelle acquisition retenir ?",
+   "verso": "Augmentations − diminution des en-cours (virement = jeu d'écritures).",
+   "source": "II.C, p. 8",
+   "sous": "fi-05a"
+  },
+  {
+   "id": "fi-05-c05",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : l'incorporation de réserves au capital est une ressource du TER.",
+   "verso": "Faux : ce n'est pas un flux.",
+   "source": "II.C, p. 11",
+   "sous": "fi-05a"
+  },
+  {
+   "id": "fi-05-c06",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Poste de passif qui diminue : besoin ou dégagement ?",
+   "verso": "Besoin (emploi).",
+   "source": "II.D, p. 12",
+   "sous": "fi-05a"
+  },
+  {
+   "id": "fi-05-c07",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Les 4 ressources durables du TER ?",
+   "verso": "CAF, cessions d'actifs, augmentation de capital, augmentation des dettes financières.",
+   "source": "II.E, p. 13",
+   "sous": "fi-05a"
+  },
+  {
+   "id": "fi-05-c08",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Croissance interne ou externe dans le TER ?",
+   "verso": "Interne si les immobilisations corporelles dominent ; externe si les financières dominent.",
+   "source": "II.E, p. 13",
+   "sous": "fi-05a"
+  },
+  {
+   "id": "fi-05-c09",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Limites du bilan fonctionnel comblées par le TER ?",
+   "verso": "Investissements, endettement contracté, dividendes, CAF.",
+   "source": "II.A, p. 4",
+   "sous": "fi-05a",
+   "tombe": [
+    "fi-2021-d1-q1-2",
+    "fi-2023-d1-q1-3",
+    "fi-2026-d1-q1-1"
+   ]
+  },
+  {
+   "id": "fi-05-c10",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Charges à répartir : prendre le solde du 481 ?",
+   "verso": "Non : l'augmentation de l'exercice (2055 cadre C ou reconstitution).",
+   "source": "II.C, p. 9",
+   "sous": "fi-05a"
+  },
+  {
+   "id": "fi-05-c11",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Biga : remboursement de dettes financières ?",
+   "verso": "(900 − 195 − 148) − (1 200 − 110 − 22) = 511 k€.",
+   "source": "V, p. 33",
+   "sous": "fi-05a"
+  },
+  {
+   "id": "fi-05-c12",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Corens : emprunt contracté en N ?",
+   "verso": "46 000 − 15 000 + 9 000 = 40 000 €.",
+   "source": "IV, p. 28",
+   "sous": "fi-05a"
+  },
+  {
+   "id": "fi-05-c13",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "ETE ?",
+   "verso": "Encaissements − décaissements d'exploitation : trésorerie réellement dégagée par l'exploitation.",
+   "source": "III.C, p. 17",
+   "sous": "fi-05b",
+   "tombe": [
+    "fi-2020-d1-q1-3",
+    "fi-2020-d1-q1-4"
+   ]
+  },
+  {
+   "id": "fi-05-c14",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "ETE par la méthode indirecte ?",
+   "verso": "EBE − variation du BFRE.",
+   "source": "III.C, p. 18",
+   "sous": "fi-05b",
+   "tombe": [
+    "fi-2020-d1-q1-4"
+   ]
+  },
+  {
+   "id": "fi-05-c15",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Pourquoi l'EBE ne suffit-il pas ?",
+   "verso": "C'est un flux de fonds potentiel : il ignore les décalages de stocks, créances et dettes.",
+   "source": "VII, p. 37",
+   "sous": "fi-05b",
+   "tombe": [
+    "fi-2020-d1-q1-3"
+   ]
+  },
+  {
+   "id": "fi-05-c16",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Effet ciseaux ?",
+   "verso": "Le BFRE augmente plus vite que l'EBE : la croissance réduit la trésorerie.",
+   "source": "III.C, p. 18",
+   "sous": "fi-05b",
+   "tombe": [
+    "fi-2024-d1-q1-2"
+   ]
+  },
+  {
+   "id": "fi-05-c17",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Flux d'activité contre flux d'exploitation ?",
+   "verso": "L'activité ajoute financier, exceptionnel de gestion, IS et participation.",
+   "source": "III.A, p. 16",
+   "sous": "fi-05b",
+   "tombe": [
+    "fi-2025-d1-q1-3",
+    "fi-2026-d1-q1-4"
+   ]
+  },
+  {
+   "id": "fi-05-c18",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Flux d'investissement ?",
+   "verso": "Cessions ± créances sur immobilisations + prêts remboursés − acquisitions ± dettes sur immobilisations − prêts accordés.",
+   "source": "III.C, p. 22",
+   "sous": "fi-05b",
+   "tombe": [
+    "fi-2022-d1-q1-4"
+   ]
+  },
+  {
+   "id": "fi-05-c19",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Flux de financement ?",
+   "verso": "Capital en numéraire versé + subventions + nouveaux emprunts − remboursements − dividendes.",
+   "source": "III.C, p. 22",
+   "sous": "fi-05b"
+  },
+  {
+   "id": "fi-05-c20",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Crédit-bail et EENE dans le tableau OEC ?",
+   "verso": "Ils ne sont pas retraités.",
+   "source": "III.C, p. 19",
+   "sous": "fi-05b"
+  },
+  {
+   "id": "fi-05-c21",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Trois exemples de non-flux ?",
+   "verso": "Dotations, incorporation de réserves, variations de stocks (aussi CCA/PCA, capital non appelé).",
+   "source": "III.B, p. 17",
+   "sous": "fi-05b"
+  },
+  {
+   "id": "fi-05-c22",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "ETEX : ETE et flux d'activité ?",
+   "verso": "62 000 € et 48 000 €.",
+   "source": "III.C, p. 21",
+   "sous": "fi-05b"
+  },
+  {
+   "id": "fi-05-c23",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "MIAGE : flux de financement ?",
+   "verso": "480 + 400 + 10 − 600 − 20 = 270 k€.",
+   "source": "VII, p. 39",
+   "sous": "fi-05b"
+  },
+  {
+   "id": "fi-05-c24",
+   "niveau": "bonus",
+   "type": "retenir",
+   "recto": "Principale différence TER / TFT ?",
+   "verso": "Le TER explique le FRNG (trésorerie résiduelle) ; le TFT explique la trésorerie et isole l'exploitation.",
+   "source": "III.D, p. 23",
+   "sous": "fi-05b",
+   "tombe": [
+    "fi-2021-d1-q1-5"
+   ]
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Calculer le flux de trésorerie d'activité (FNTA)",
+   "question": "Intérêt du flux net de trésorerie lié à l'activité (FNTA) ; le calculer.",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fi-2025-d1-q1-3",
+   "fois": 4,
+   "sous": "fi-05b"
+  },
+  {
+   "regle": "Calculer le FNTA (CAF − variation du BFR lié à l'activité)",
+   "question": "Calculer le FNTA 2025 en précisant la démarche. — Corrigé vérifié : FNTA = 104 556 − 114 118 − 6 552 + 20 650 = 4 536, cohérent avec la baisse de trésorerie de 33 507 (investissement +38, financement −38 081). Le sujet range les VMP et les ICNE hors trésorerie (document 6).",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "fi-2026-d1-q1-4",
+   "fois": 4
+  },
+  {
+   "regle": "Compléter un tableau de flux de trésorerie",
+   "question": "Compléter le tableau de flux de trésorerie 2023.",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fi-2024-d1-q1-3",
+   "fois": 3,
+   "sous": "fi-05b"
+  },
+  {
+   "regle": "Flux liés à l'activité et à l'investissement",
+   "question": "Déterminer le flux de trésorerie lié à l'activité et le flux lié aux opérations d'investissement.",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "fi-2022-d1-q1-4",
+   "fois": 3,
+   "sous": "fi-05b"
+  },
+  {
+   "regle": "Compléter le tableau de financement (parties I et II), dont retraitement du crédit-bail",
+   "question": "Justifier les acquisitions d'immobilisations et compléter le tableau de financement avec retraitement du crédit-bail (parties I et II).",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fi-2021-d1-q1-3",
+   "fois": 3,
+   "sous": "fi-05a"
+  },
+  {
+   "regle": "Retrouver distributions, remboursements et augmentation des capitaux propres du tableau de financement",
+   "question": "Retrouver distributions mises en paiement, remboursements de dettes financières et augmentation des autres capitaux propres du tableau de financement.",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "fi-2023-d1-q1-4",
+   "fois": 3,
+   "sous": "fi-05a"
+  },
+  {
+   "regle": "En quoi le tableau de financement complète l'analyse (SIG, analyse fonctionnelle)",
+   "question": "En quoi le tableau de financement complète l'analyse fonctionnelle.",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fi-2023-d1-q1-3",
+   "fois": 3,
+   "sous": "fi-05a"
+  },
+  {
+   "regle": "En quoi le tableau de financement complète l'analyse des SIG",
+   "question": "En quoi le tableau de financement complète l'analyse des SIG.",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fi-2021-d1-q1-2",
+   "fois": 3,
+   "sous": "fi-05a"
+  },
+  {
+   "regle": "Intérêt du flux de trésorerie (activité) en complément de la CAF",
+   "question": "Intérêt du flux de trésorerie lié à l'activité en complément de la CAF.",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fi-2022-d1-q1-3",
+   "fois": 3,
+   "sous": "fi-05b"
+  },
+  {
+   "regle": "Expliquer l'évolution de la trésorerie dans le diagnostic",
+   "question": "Diagnostic financier expliquant l'évolution de la trésorerie.",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "fi-2024-d1-q1-4",
+   "fois": 3,
+   "sous": "fi-05b"
+  },
+  {
+   "regle": "Intérêt du tableau emplois-ressources (deux arguments)",
+   "question": "Intérêt du tableau emplois-ressources pour l'analyse financière (deux arguments).",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "fi-2026-d1-q1-1",
+   "fois": 3
+  },
+  {
+   "regle": "Justifier dividendes, remboursements, CAF, acquisitions et cessions du tableau emplois-ressources",
+   "question": "Justifier dividendes, remboursements, CAF, acquisitions et cessions du tableau emplois-ressources. — Corrigé (Compta Online, non officiel) vérifié : dividendes = 4 847 − 4 025 − 141 = 681 ; remboursement = 304 400 − 267 000 = 37 400 (hors ICNE) ; CAF = 3 233 + 101 945 − 900 + 4 428 − 4 150 = 104 556 (même résultat par l'EBE) ; acquisitions = 2 738 664 + 6 278 − 2 740 830 = 4 112 ; cessions 4 150.",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fi-2026-d1-q1-2",
+   "fois": 3
+  },
+  {
+   "regle": "Ce que le FNTA apporte à l'analyse",
+   "question": "Ce que le FNTA apporte aux préoccupations des gérants.",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fi-2026-d1-q1-3",
+   "fois": 3
+  },
+  {
+   "regle": "Trésorerie dans le diagnostic de synthèse",
+   "question": "Analyse de la situation financière : activité, équilibre financier, trésorerie. — Corrigé vérifié (VA −7,91 %, EBE −6,76 %, RE −31 %, matières consommées +14,5 %, FRNG +66 513, trésorerie −33 507). Petite erreur : il appelle « BFR » le BFRE de 1 050 885 (BFR total : 1 043 932).",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.6",
+   "ref": "fi-2026-d1-q1-6",
+   "fois": 3
+  },
+  {
+   "regle": "Intérêt d'une analyse par les flux de trésorerie",
+   "question": "Note : en quoi une analyse par les flux de trésorerie compléterait le diagnostic.",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "fi-2021-d1-q1-5",
+   "fois": 2,
+   "sous": "fi-05b"
+  },
+  {
+   "regle": "Analyser la variation de trésorerie avec les deux parties du tableau",
+   "question": "Analyser la variation de trésorerie à l'aide des deux parties du tableau de financement.",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "fi-2021-d1-q1-4",
+   "fois": 1,
+   "sous": "fi-05a"
+  },
+  {
+   "regle": "EBE insuffisant : intérêt du flux de trésorerie d'exploitation",
+   "question": "Expliquer pourquoi l'EBE ne suffit pas pour apprécier la trésorerie d'exploitation et l'intérêt du flux de trésorerie d'exploitation.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fi-2020-d1-q1-3",
+   "fois": 1,
+   "sous": "fi-05b"
+  },
+  {
+   "regle": "Calculer l'ETE / flux de trésorerie d'exploitation",
+   "question": "Calculer le flux de trésorerie d'exploitation 2019 et juger s'il est suffisant.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "fi-2020-d1-q1-4",
+   "fois": 1,
+   "sous": "fi-05b"
+  }
+ ],
+ "deja_tombe_statut": "Chapitre tombé à chaque session de 2020 à 2026 : tableau de financement (2021, 2023, 2026) et flux de trésorerie ou FNTA (2020, 2022, 2024, 2025, 2026).",
+ "points_cles": [
+  {
+   "sous": "fi-05a",
+   "texte": "Flux de fonds contre flux de trésorerie (DIALLO)."
+  },
+  {
+   "sous": "fi-05a",
+   "texte": "Limites du bilan fonctionnel ; définition et 2 parties du TER ; ΔT = ΔFRNG − ΔBFR."
+  },
+  {
+   "sous": "fi-05a",
+   "texte": "Postes de la 1re partie : dividendes (formule), en-cours, charges à répartir, remboursements, pièges."
+  },
+  {
+   "sous": "fi-05a",
+   "texte": "2e partie : besoin / dégagement ; signe inverse ; EENE."
+  },
+  {
+   "sous": "fi-05a",
+   "texte": "Commenter le TER (4 ressources, dividendes, croissance interne / externe) : Corens, Biga."
+  },
+  {
+   "sous": "fi-05b",
+   "texte": "Définition et 3 cycles du TFT ; tableau OEC ; non-flux."
+  },
+  {
+   "sous": "fi-05b",
+   "texte": "ETE directe et indirecte ; EBE insuffisant ; effet ciseaux."
+  },
+  {
+   "sous": "fi-05b",
+   "texte": "Flux d'activité, d'investissement, de financement (ETEX, Invest, MIAGE)."
+  },
+  {
+   "sous": "fi-05b",
+   "texte": "Retraitements OEC ; crédit-bail et EENE non retraités ; différences TER / TFT."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Flux de fonds et TER : définition, 1re partie",
+   "sous": "fi-05a",
+   "parties": "I et II.A à II.C (p. 2-11)"
+  },
+  {
+   "titre": "TER : 2e partie et commentaire",
+   "sous": "fi-05a",
+   "parties": "II.D et II.E (p. 12-14)"
+  },
+  {
+   "titre": "Corens : refaire le TER et le commentaire",
+   "sous": "fi-05a",
+   "parties": "IV (p. 25-29)"
+  },
+  {
+   "titre": "Biga : SIG, CAF, TER",
+   "sous": "fi-05a",
+   "parties": "V (p. 29-35)"
+  },
+  {
+   "titre": "TFT, non-flux, ETE, effet ciseaux",
+   "sous": "fi-05b",
+   "parties": "III.A à III.C.2 (p. 15-19)"
+  },
+  {
+   "titre": "ETEX : les trois flux",
+   "sous": "fi-05b",
+   "parties": "III.C (p. 19-24)"
+  },
+  {
+   "titre": "Invest et MIAGE",
+   "sous": "fi-05b",
+   "parties": "VI et VII (p. 36-39)"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "fi-05-s1",
+   "invente": true,
+   "matiere": "fi",
+   "chapitres": [
+    "fi-05"
+   ],
+   "titre": "Les flux de la SAS Morvane",
+   "duree": 180,
+   "documents": "Aucun document autorisé. Calculatrice en mode examen (ou type « collège »).",
+   "consignes": "Sujet inventé à partir du cours du chapitre 5 (ce n'est pas un sujet officiel). 2 dossiers indépendants. Les calculs doivent apparaître.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Le tableau des emplois et des ressources",
+     "points": 10,
+     "contexte": "La SAS Morvane fabrique des huisseries. Le dirigeant constate que sa trésorerie a fondu alors que l'entreprise a beaucoup investi et que son activité progresse.",
+     "annexes": [
+      {
+       "titre": "Annexe 1 · Bilans fonctionnels (k€)",
+       "colonnes": [
+        "",
+        "N",
+        "N-1"
+       ],
+       "lignes": [
+        [
+         "Emplois stables",
+         "5 360",
+         "4 600"
+        ],
+        [
+         "Ressources stables",
+         "6 060",
+         "5 400"
+        ],
+        [
+         "Stocks (bruts)",
+         "900",
+         "750"
+        ],
+        [
+         "Clients bruts, EENE compris",
+         "1 500",
+         "1 150"
+        ],
+        [
+         "Dont EENE",
+         "300",
+         "100"
+        ],
+        [
+         "Dettes d'exploitation",
+         "1 000",
+         "950"
+        ],
+        [
+         "Actif circulant hors exploitation",
+         "60",
+         "80"
+        ],
+        [
+         "Dettes hors exploitation",
+         "110",
+         "70"
+        ],
+        [
+         "Dont dettes sur immobilisations",
+         "70",
+         "30"
+        ],
+        [
+         "Disponibilités",
+         "40",
+         "210"
+        ],
+        [
+         "Trésorerie passive (CBC + EENE)",
+         "690",
+         "370"
+        ]
+       ]
+      },
+      {
+       "titre": "Annexe 2 · Informations N (k€)",
+       "colonnes": [
+        "Élément",
+        "Montant"
+       ],
+       "lignes": [
+        [
+         "Résultat N-1",
+         "260"
+        ],
+        [
+         "Réserves et RAN : N-1 / N",
+         "900 / 980"
+        ],
+        [
+         "Augmentation de capital par incorporation de réserves",
+         "100"
+        ],
+        [
+         "Augmentation de capital en numéraire (prime comprise), entièrement libérée",
+         "150"
+        ],
+        [
+         "Immobilisations corporelles : augmentations (dont en-cours 120)",
+         "1 020"
+        ],
+        [
+         "Diminution des immobilisations en cours (mise en service)",
+         "90"
+        ],
+        [
+         "Immobilisations financières acquises",
+         "40"
+        ],
+        [
+         "Cession d'une machine : prix / valeur d'origine / amortissements",
+         "70 / 210 / 180"
+        ],
+        [
+         "Emprunts hors ICNE et CBC : N-1 / N ; remboursements de N",
+         "1 200 / 1 450 ; 250"
+        ]
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 1.5,
+       "texte": "Expliquez en quoi le tableau des emplois et des ressources complète le bilan fonctionnel."
+      },
+      {
+       "num": "1.2",
+       "points": 2.5,
+       "texte": "Calculez les dividendes versés en N, les acquisitions d'immobilisations corporelles, le nouvel emprunt et le montant de cession à retenir."
+      },
+      {
+       "num": "1.3",
+       "points": 2,
+       "texte": "Calculez la variation du FRNG, déduisez-en la CAF de N et présentez la première partie du tableau."
+      },
+      {
+       "num": "1.4",
+       "points": 2,
+       "texte": "Présentez la deuxième partie du tableau et vérifiez la cohérence avec la première."
+      },
+      {
+       "num": "1.5",
+       "points": 2,
+       "texte": "Commentez la situation."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Le tableau de flux de trésorerie",
+     "points": 10,
+     "contexte": "La banque demande à Morvane un tableau de flux de trésorerie pour N (méthode du cours : EENE non retraités, CBC en trésorerie).",
+     "annexes": [
+      {
+       "titre": "Annexe 3 · Données N (k€)",
+       "colonnes": [
+        "Élément",
+        "Montant"
+       ],
+       "lignes": [
+        [
+         "EBE",
+         "640"
+        ],
+        [
+         "Charges financières décaissées",
+         "60"
+        ],
+        [
+         "Impôt sur les sociétés",
+         "110"
+        ],
+        [
+         "Produits exceptionnels de gestion encaissés",
+         "10"
+        ]
+       ],
+       "note": "Pas d'autres produits ni charges encaissables ou décaissables. Utiliser aussi les annexes 1 et 2."
+      }
+     ],
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 1.5,
+       "texte": "Expliquez pourquoi l'EBE ne suffit pas pour apprécier la trésorerie d'exploitation."
+      },
+      {
+       "num": "2.2",
+       "points": 2,
+       "texte": "Calculez la variation du BFRE hors EENE, puis l'ETE."
+      },
+      {
+       "num": "2.3",
+       "points": 1.5,
+       "texte": "Calculez le flux de trésorerie lié à l'activité (BFR hors exploitation pris hors dettes sur immobilisations)."
+      },
+      {
+       "num": "2.4",
+       "points": 2,
+       "texte": "Calculez les flux liés à l'investissement et au financement."
+      },
+      {
+       "num": "2.5",
+       "points": 1,
+       "texte": "Vérifiez la variation de la trésorerie (hors EENE)."
+      },
+      {
+       "num": "2.6",
+       "points": 2,
+       "texte": "Morvane subit-elle un effet ciseaux ? Concluez sur l'intérêt du tableau de flux par rapport au tableau des emplois et des ressources."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Le bilan fonctionnel est une photo à une date : il ne montre ni les investissements de l'exercice, ni les emprunts contractés, ni les dividendes, ni la CAF.",
+      "Le tableau des emplois et des ressources, version dynamique du bilan fonctionnel (ΔT = ΔFRNG − ΔBFR), explique l'origine de la variation du FRNG puis son utilisation, et éclaire les politiques d'investissement, de financement et de distribution."
+     ],
+     "bareme": "0,75 + 0,75."
+    },
+    "1.2": {
+     "texte": [
+      "Dividendes = résultat N-1 − variation des réserves et RAN − réserves incorporées = 260 − (980 − 900) − 100 = 80 k€.",
+      "Acquisitions corporelles = 1 020 − 90 = 930 k€ (la mise en service des en-cours n'est qu'un virement de compte).",
+      "Nouvel emprunt = 1 450 − 1 200 + 250 = 500 k€.",
+      "Cession : on retient le prix, 70 k€, et non la valeur d'origine (210)."
+     ],
+     "bareme": "0,5 dividendes ; 0,75 acquisitions ; 0,75 emprunt ; 0,5 cession."
+    },
+    "1.3": {
+     "texte": [
+      "FRNG N = 6 060 − 5 360 = 700 ; N-1 = 5 400 − 4 600 = 800 : variation = −100 (emploi net).",
+      "Emplois = 80 + 930 + 40 + 250 = 1 300. Ressources = 1 300 − 100 = 1 200 = CAF + 70 + 150 + 500, d'où CAF = 480 k€. L'incorporation de réserves (100) n'est pas un flux."
+     ],
+     "calculs": [
+      {
+       "titre": "Tableau des emplois et des ressources, 1re partie (k€)",
+       "colonnes": [
+        "Emplois",
+        "N",
+        "Ressources",
+        "N"
+       ],
+       "lignes": [
+        [
+         "Distributions mises en paiement",
+         "80",
+         "Capacité d'autofinancement",
+         "480"
+        ],
+        [
+         "Acquisitions d'immobilisations corporelles",
+         "930",
+         "Cessions d'immobilisations",
+         "70"
+        ],
+        [
+         "Acquisitions d'immobilisations financières",
+         "40",
+         "Augmentation de capital",
+         "150"
+        ],
+        [
+         "Remboursement de dettes financières",
+         "250",
+         "Augmentation des dettes financières",
+         "500"
+        ],
+        [
+         "Total",
+         "1 300",
+         "Total",
+         "1 200"
+        ],
+        [
+         "",
+         "",
+         "Variation du FRNG (emploi net)",
+         "100"
+        ]
+       ]
+      }
+     ],
+     "bareme": "0,5 ΔFRNG ; 0,5 CAF ; 1 tableau."
+    },
+    "1.4": {
+     "texte": [
+      "Exploitation : stocks +150 (besoin) ; clients et EENE +350 (besoin) ; dettes d'exploitation +50 (dégagement). A = −450.",
+      "Hors exploitation : actif −20 (dégagement) ; dettes +40 (dégagement). B = +60.",
+      "Trésorerie : disponibilités −170 (dégagement) ; CBC et EENE +320 (dégagement). C = +490.",
+      "A + B + C = +100 : emploi net de 100, de signe inverse de la 1re partie (−100) : cohérent. Contrôle : ΔBFR = 450 − 60 = 390 ; ΔT = (40 − 690) − (210 − 370) = −490 ; ΔFRNG = 390 − 490 = −100."
+     ],
+     "bareme": "0,5 par bloc ; 0,5 contrôle."
+    },
+    "1.5": {
+     "texte": [
+      "Morvane a beaucoup investi (970 k€) et remboursé 250 k€ ; ces emplois sont financés par la CAF (480, 37 % des ressources), un emprunt (500), une augmentation de capital (150) et une cession (70) : le FRNG baisse de 100.",
+      "Le BFRE augmente de 450 (clients +350, stocks +150) alors que les dettes d'exploitation progressent peu : l'exploitation absorbe la trésorerie.",
+      "La trésorerie nette passe de −160 à −650 : dépendance accrue aux CBC et à l'escompte.",
+      "Pistes : réduire délais clients et stocks, financer les investissements par des ressources longues, limiter les dividendes."
+     ],
+     "bareme": "0,5 par axe."
+    },
+    "2.1": {
+     "texte": [
+      "L'EBE est un flux de fonds, un excédent potentiel : il ignore les décalages d'encaissement et de décaissement liés aux stocks, créances et dettes d'exploitation.",
+      "L'ETE (EBE − ΔBFRE) mesure la trésorerie réellement dégagée par l'exploitation : indicateur du risque de défaillance plus sensible que l'EBE."
+     ],
+     "bareme": "0,75 + 0,75."
+    },
+    "2.2": {
+     "texte": [
+      "BFRE hors EENE : N = 900 + (1 500 − 300) − 1 000 = 1 100 ; N-1 = 750 + (1 150 − 100) − 950 = 850 ; variation = +250.",
+      "ETE = 640 − 250 = 390 k€."
+     ],
+     "bareme": "1 + 1."
+    },
+    "2.3": {
+     "texte": [
+      "Ressource potentielle de l'activité = 640 − 60 − 110 + 10 = 480 (égale à la CAF).",
+      "BFRHE hors dettes sur immobilisations : N = 60 − (110 − 70) = 20 ; N-1 = 80 − (70 − 30) = 40 ; variation −20.",
+      "Flux d'activité = 480 − (250 − 20) = 250 k€."
+     ],
+     "bareme": "0,5 + 0,5 + 0,5."
+    },
+    "2.4": {
+     "texte": [
+      "Investissement : encaissement de cession 70 ; décaissements = 930 + 40 − (70 − 30) d'augmentation des dettes sur immobilisations = 930 ; flux = −860 k€.",
+      "Financement : 150 + 500 − 250 − 80 = +320 k€."
+     ],
+     "bareme": "1 + 1."
+    },
+    "2.5": {
+     "texte": [
+      "Flux total = 250 − 860 + 320 = −290 k€.",
+      "Trésorerie hors EENE : N = 40 − (690 − 300) = −350 ; N-1 = 210 − (370 − 100) = −60 ; variation = −290 : vérifié."
+     ],
+     "bareme": "0,5 + 0,5."
+    },
+    "2.6": {
+     "texte": [
+      "Oui : l'activité progresse mais le BFRE augmente de 250 et absorbe près de 40 % de l'EBE (ETE 390 contre EBE 640) : c'est l'effet ciseaux.",
+      "Le tableau des emplois et des ressources explique la variation du FRNG et laisse la trésorerie comme résidu ; le tableau de flux isole la trésorerie d'exploitation (390) et d'activité (250) et montre que ce sont les investissements (−860), plus que l'activité, qui ont consommé la trésorerie : c'est l'outil que préfèrent les banques."
+     ],
+     "bareme": "1 + 1."
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "Corens, commentaire : « baisse des dettes fournisseurs (de 1 200 €) ».",
+   "raison": "Fournisseurs 12 400 → 11 100 (−1 300) et autres dettes d'exploitation +900 : variation nette −400, comme dans le tableau."
+  },
+  {
+   "texte": "Corens : la CAF (question 4) n'est pas corrigée dans le cours.",
+   "raison": "Recalculée : 4 500 + 1 500 + 24 000 + 3 200 + 800 − 1 500 − 400 − 12 000 + 15 000 = 35 100, montant du tableau."
+  },
+  {
+   "texte": "Biga : EENE (192 / 140), ICNE (195 / 110) et CBC (148 / 22) utilisés dans la correction sans figurer dans l'énoncé lisible.",
+   "raison": "Probablement dans une partie de l'énoncé en image ; repris tels quels."
+  },
+  {
+   "texte": "Biga, 2e partie : signe de la variation du FRNG « Emploi net − 113 ».",
+   "raison": "La 1re partie donne une ressource nette de 113 : en 2e partie elle apparaît avec le signe inverse (convention du cours)."
+  },
+  {
+   "texte": "Compte 791 « n'existe plus à partir de 2025 » (crédit du 6272).",
+   "raison": "Réforme du PCG ; à garder en tête pour les sujets 2027."
+  },
+  {
+   "texte": "ETEX : décaissements de la méthode directe calculés avec les achats (100 000) sans la variation de stocks.",
+   "raison": "Conforme à la règle du cours (pas de variation de stocks dans la méthode directe) ; l'écart avec l'EBE passe par le stock dans le BFRE."
+  }
+ ]
+}

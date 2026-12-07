@@ -1,0 +1,1542 @@
+{
+ "id": "so-21",
+ "matiere": "so",
+ "num": "21",
+ "titre": "Les entreprises en difficulté",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 21 : prévention et traitement des entreprises en difficulté (partie théorique, partie pratique corrigée : applications 1 à 10)"
+ },
+ "inventaire": {
+  "definitions": [
+   "Entreprise en difficulté [b1]",
+   "Cessation des paiements [b2]",
+   "Droit d'alerte [b7]",
+   "Privilège de conciliation [b18]"
+  ],
+  "regles": [
+   "Objectifs [b4]",
+   "Information, fonds propres [b5,b6]",
+   "Alerte CAC [b8,b9]",
+   "Alerte CSE, tribunal, associés [b10,b11,b12]",
+   "Champ amiable [b13]",
+   "Mandat ad hoc [b14]",
+   "Conciliation [b15,b16,b17]",
+   "Sauvegarde [b23,b24,b25,b26,b27]",
+   "Sauvegardes accélérées [b28]",
+   "Redressement [b29,b30,b31,b32,b33]",
+   "Liquidation [b35,b36,b37]",
+   "Rétablissement professionnel [b38]"
+  ],
+  "exemples": [
+   "Léa Mann [b3]",
+   "Omer [b19]",
+   "LBV [b20]",
+   "Alma [b21]",
+   "Micropièces [b34]",
+   "Mobilier Alpin, Paslonfeu [b39]",
+   "SPA et Compagnie [b40]",
+   "Textilor [b41]",
+   "Bio Léon [b42]",
+   "Béro [b43]"
+  ],
+  "pieges": [
+   "Amiable [b22]",
+   "Période suspecte [b44]",
+   "Dessaisissement [b45]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": []
+ },
+ "sous_chapitres": [
+  {
+   "id": "so-21a",
+   "num": "21a",
+   "titre": "Prévention et procédures amiables",
+   "parties": "I, II, III.A.1 et 2"
+  },
+  {
+   "id": "so-21b",
+   "num": "21b",
+   "titre": "Sauvegarde, redressement et liquidation",
+   "parties": "III.A.3 à 5, III.B"
+  }
+ ],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "21a · I. La notion d'entreprise en difficulté",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "sous": "so-21a",
+      "titre": "Entreprise en difficulté",
+      "texte": "Entreprise au sens large (entreprise individuelle, société, certains groupements comme l'association ; le « débiteur ») qui rencontre des problèmes financiers d'origine commerciale (clientèle, fournisseurs, perte d'un marché), juridique (procès, contrats litigieux, changement de loi), politique (instabilité d'un pays partenaire), naturelle (tempête, inondation) ou économique (politique du gouvernement). Gravité variable, jusqu'à l'impossibilité de payer. La plupart des procédures sont déclenchées par le chef d'entreprise ou le dirigeant.",
+      "source": "intro et I"
+     },
+     {
+      "id": "b2",
+      "type": "definition",
+      "sous": "so-21a",
+      "titre": "Cessation des paiements",
+      "texte": "Impossibilité de faire face au passif exigible avec l'actif disponible. Passif exigible : dettes certaines (incontestables), liquides (montant déterminé) et exigibles (échues et impayées), sauf celles pour lesquelles le créancier a accordé un délai supplémentaire. Actif disponible : sommes en caisse ou en compte, valeurs mobilières immédiatement disponibles, bons du Trésor, avances en compte courant, promesses de crédit et réserves de crédit (découvert autorisé). Une entreprise peut être solvable (gros actif immobilisé) et en cessation des paiements faute de trésorerie.",
+      "source": "I et application 3",
+      "tombe": [
+       "so-2020-d2-q2-1",
+       "so-2023-d2-q2-2",
+       "so-2026-d3-q3-1"
+      ]
+     },
+     {
+      "id": "b3",
+      "type": "exemple",
+      "sous": "so-21a",
+      "titre": "Application 3 · Léa Mann",
+      "texte": "Léa Mann (salon BIOTIF à Dijon), au 25 avril : passif exigible 2 800 € (URSSAF 900 € + loyer d'avril 1 500 € + échéance de prêt 400 €) ; la facture HAIR NATUR de 600 € est exclue (délai accordé au 30 mai), le salaire de la coiffeuse (1 200 €) n'est pas encore échu. Actif disponible 800 € (compte 200 € + caisse 100 € + découvert autorisé 500 €). 800 < 2 800 : cessation des paiements.",
+      "source": "application 3",
+      "tombe": [
+       "so-2020-d2-q2-1",
+       "so-2023-d2-q2-2",
+       "so-2026-d3-q3-1"
+      ]
+     },
+     {
+      "id": "b4",
+      "type": "regle",
+      "sous": "so-21a",
+      "titre": "Objectifs et réformes",
+      "texte": "Permettre la poursuite de l'activité et la sauvegarde des emplois, en tenant compte des créanciers. Deux orientations : prévention et traitement (amiable ou judiciaire). Loi PACTE du 22 mai 2019, première ordonnance du 18 septembre 2019.",
+      "source": "I"
+     }
+    ]
+   },
+   {
+    "titre": "21a · II.A. Prévention par l'information",
+    "blocs": [
+     {
+      "id": "b5",
+      "type": "regle",
+      "sous": "so-21a",
+      "titre": "Obligations générales et particulières",
+      "texte": "Personnes physiques professionnelles : comptes annuels (bilan, compte de résultat, annexe). Sociétés commerciales : dépôt des PV d'AG sur les comptes, des comptes annuels et du rapport de gestion ; CAC au-delà de certains seuils. Entreprises de 300 salariés et plus ou d'un CA d'au moins 18 M€ : situation de l'actif réalisable et disponible et du passif exigible, tableau de financement, plan de financement prévisionnel, compte de résultat prévisionnel.",
+      "source": "II.A.1 et 2"
+     },
+     {
+      "id": "b6",
+      "type": "regle",
+      "sous": "so-21a",
+      "titre": "Fonds propres",
+      "texte": "Capital minimum pour certaines sociétés (SA : 37 000 €, libérés de moitié à la constitution). Les sociétés ne pouvant émettre de valeurs mobilières doivent veiller à ce que leurs capitaux propres ne tombent pas sous la moitié du capital.",
+      "source": "II.A.3"
+     }
+    ]
+   },
+   {
+    "titre": "21a · II.B. Le droit d'alerte",
+    "blocs": [
+     {
+      "id": "b7",
+      "type": "definition",
+      "sous": "so-21a",
+      "titre": "Droit d'alerte",
+      "texte": "Droit d'interpeller le dirigeant sur des faits inquiétants, qui l'oblige à répondre. Déclenché notamment par le CAC, le CSE, le tribunal et les associés. Applicable aussi aux personnes morales de droit privé non commerçantes ayant une activité économique au-delà de certains seuils et aux associations subventionnées à plus de 153 000 € (art. L. 612-3 et L. 612-4 C. com.).",
+      "article": "C. com., art. L. 612-3",
+      "source": "II.B"
+     },
+     {
+      "id": "b8",
+      "type": "etapes",
+      "sous": "so-21a",
+      "titre": "Alerte du CAC dans la SA",
+      "texte": "Déclencheur : tout fait de nature à compromettre la continuité de l'exploitation.",
+      "etapes": [
+       "1. Demande d'explications au PCA ou au directoire (phase confidentielle)",
+       "2. Sans réponse en 15 jours (LRAR) ou réponse insuffisante : le CAC demande dans les 8 jours la convocation du CA ou du conseil de surveillance, réuni dans les 8 jours de la demande, CAC convoqué, tribunal informé ; délibération dans les 15 jours de la lettre du CAC, communiquée au président du TC et aux élus du personnel",
+       "3. Conseil non réuni ou décisions insuffisantes : AG convoquée immédiatement, rapport spécial du CAC",
+       "4. Après l'AG, continuité toujours compromise : le CAC informe le président du TC de ses démarches et résultats"
+      ],
+      "source": "II.B.1.a"
+     },
+     {
+      "id": "b9",
+      "type": "etapes",
+      "sous": "so-21a",
+      "titre": "Alerte du CAC dans les autres sociétés",
+      "texte": "Le CAC qui ne déclenche pas l'alerte à temps engage sa responsabilité civile si la situation se dégrade irrémédiablement.",
+      "etapes": [
+       "Demande d'explications au dirigeant ; réponse dans les 15 jours, communiquée aux élus du personnel et au conseil de surveillance s'il existe",
+       "Dès la réponse, ou sans réponse en 15 jours : information du président du TC",
+       "Sans réponse ou continuité toujours compromise : rapport spécial et convocation immédiate d'une AG",
+       "Après l'AG, décisions insuffisantes : information du président du TC"
+      ],
+      "source": "II.B.1.b"
+     },
+     {
+      "id": "b10",
+      "type": "regle",
+      "sous": "so-21a",
+      "titre": "Alerte du CSE",
+      "texte": "CSE dans les entreprises d'au moins 11 salariés ; droit d'alerte (facultatif) à partir de 50 salariés, pour des faits de nature à affecter de manière préoccupante la situation économique. Explications des dirigeants à la séance suivante ; sinon rapport d'alerte transmis aux dirigeants et au CAC, expert-comptable possible, CAC convoqué ; avis sur la saisine des organes sociaux ou l'information des associés.",
+      "source": "II.B.2"
+     },
+     {
+      "id": "b11",
+      "type": "regle",
+      "sous": "so-21a",
+      "titre": "Alerte du tribunal",
+      "texte": "Le président du TC ou du tribunal judiciaire (selon l'activité) peut convoquer le dirigeant pour lui demander des mesures de redressement ; il obtient toute information économique et financière, sans secret professionnel opposable.",
+      "source": "II.B.3"
+     },
+     {
+      "id": "b12",
+      "type": "tableau",
+      "sous": "so-21a",
+      "titre": "Alerte des associés (tout fait de nature à compromettre la continuité de l'exploitation)",
+      "colonnes": [
+       "Société",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "SA",
+        "Actionnaires représentant au moins 5 % du capital ou association d'actionnaires : questions écrites 2 fois par exercice au PCA ou au directoire ; réponse en 1 mois ; CAC informé"
+       ],
+       [
+        "SARL",
+        "Chaque associé : questions écrites 2 fois par exercice au gérant ; réponse écrite en 1 mois ; CAC informé"
+       ]
+      ],
+      "source": "II.B.4"
+     }
+    ]
+   },
+   {
+    "titre": "21a · III.A. Procédures amiables (pas de cessation des paiements)",
+    "blocs": [
+     {
+      "id": "b13",
+      "type": "regle",
+      "sous": "so-21a",
+      "titre": "Champ",
+      "texte": "Le représentant de l'entreprise choisit entre mandat ad hoc, conciliation et sauvegarde. Mandat ad hoc et conciliation : personnes physiques ou morales de droit privé exerçant une activité commerciale, artisanale ou libérale ; sauvegarde : en plus, activité agricole.",
+      "source": "III.A"
+     },
+     {
+      "id": "b14",
+      "type": "tableau",
+      "sous": "so-21a",
+      "titre": "Le mandat ad hoc",
+      "colonnes": [
+       "Étape",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Objectif",
+        "Procédure confidentielle : trouver un accord avec les créanciers ; difficulté de toute nature"
+       ],
+       [
+        "Requête",
+        "Par le seul représentant de l'entreprise au tribunal (commerce ou judiciaire), qui peut proposer un nom : nature des difficultés et mesures, engagement de ne pas être en cessation des paiements, plan de financement et compte de résultat prévisionnels, état des créances et dettes et principaux créanciers, état de l'actif, du passif, des sûretés et privilèges, comptes annuels, cessions d'immobilisations des 18 derniers mois"
+       ],
+       [
+        "Entretien",
+        "Le représentant est convoqué à un entretien préalable"
+       ],
+       [
+        "Désignation",
+        "Ordonnance du président du tribunal, qui fixe mission, durée et rémunération (à la charge de la société) ; aucune publicité ; IRP non informées ; refus : appel possible"
+       ],
+       [
+        "Mission (3 mois renouvelables)",
+        "Aider le dirigeant, non dessaisi ; négocier remises et délais avec les créanciers ; résoudre un conflit entre associés ou avec un tiers"
+       ],
+       [
+        "Fin",
+        "Accord avec les créanciers ou impossibilité d'accord ; accord soumis au droit commun des contrats (engage les seuls signataires)"
+       ]
+      ],
+      "source": "III.A.1 et applications 4 et 5",
+      "tombe": [
+       "so-2023-d2-q2-1"
+      ]
+     },
+     {
+      "id": "b15",
+      "type": "conditions",
+      "sous": "so-21a",
+      "titre": "Conditions de la conciliation",
+      "items": [
+       "Difficulté juridique, économique ou financière, réelle ou prévisible",
+       "Pas de cessation des paiements, ou depuis moins de 45 jours",
+       "Pas de conciliation dans les 3 mois précédents (corrigé application 5)",
+       "Requête du seul représentant (mêmes pièces et entretien que le mandat ad hoc)"
+      ],
+      "source": "III.A.2 et application 5",
+      "tombe": [
+       "so-2023-d2-q2-3"
+      ]
+     },
+     {
+      "id": "b16",
+      "type": "tableau",
+      "sous": "so-21a",
+      "titre": "Déroulement de la conciliation",
+      "colonnes": [
+       "Étape",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Désignation",
+        "Conciliateur désigné par le président du tribunal, sans publicité ; ouverture sans appel ; refus : appel du débiteur dans les 10 jours de la notification ; décision communiquée au ministère public, voire au CAC ; pouvoirs d'investigation étendus du juge (experts, banques)"
+       ],
+       [
+        "Mission (4 mois, prorogeable 1 mois)",
+        "Favoriser un accord amiable avec les principaux créanciers (efforts réciproques) ; proposer toute mesure pour sauvegarder l'entreprise, l'activité et l'emploi ; depuis mars 2014, préparer une cession totale ou partielle ; il ne gère pas, ne licencie pas, n'agit pas en justice, ne signe pas l'accord et reste confidentiel (application 2)"
+       ],
+       [
+        "Pendant",
+        "Dirigeant non dessaisi ; poursuites non suspendues ; délai de grâce de 2 ans au plus possible"
+       ],
+       [
+        "Fin",
+        "Accord avec les principaux créanciers ou échec ; inexécution : résolution de l'accord (constaté ou homologué) à la demande d'une partie, déchéance des délais et anéantissement des remises"
+       ]
+      ],
+      "source": "III.A.2 et application 2",
+      "tombe": [
+       "so-2023-d2-q2-3"
+      ]
+     },
+     {
+      "id": "b17",
+      "type": "tableau",
+      "sous": "so-21a",
+      "titre": "Accord constaté ou homologué",
+      "texte": "Créanciers non signataires qui poursuivent : délai de grâce de 2 ans à la demande du débiteur.",
+      "colonnes": [
+       "",
+       "Constaté",
+       "Homologué"
+      ],
+      "lignes": [
+       [
+        "Qui",
+        "Ordonnance du président du tribunal",
+        "À la demande du débiteur ; obligatoire si l'accord concerne tous les créanciers"
+       ],
+       [
+        "Effets",
+        "Force exécutoire ; fin de la procédure ; effet entre signataires",
+        "Signataires : pas de poursuite pendant l'accord (actions en cours interrompues) ; levée de l'interdiction d'émettre des chèques ; autorité de la chose jugée : la date de cessation des paiements ne peut être fixée avant l'homologation ; privilège de conciliation ; mandataire à l'exécution possible"
+       ],
+       [
+        "Publicité",
+        "Confidentiel",
+        "JAL et BODACC : fin de la confidentialité"
+       ],
+       [
+        "Appel",
+        "Impossible",
+        "Possible"
+       ],
+       [
+        "Conditions",
+        "—",
+        "Pas de cessation des paiements ou accord qui y met fin ; pérennité de l'entreprise ; pas d'atteinte aux non-signataires"
+       ]
+      ],
+      "source": "III.A.2 et applications 4 et 5",
+      "tombe": [
+       "so-2023-d2-q2-3"
+      ]
+     },
+     {
+      "id": "b18",
+      "type": "definition",
+      "sous": "so-21a",
+      "titre": "Privilège de conciliation (« new money »)",
+      "texte": "Le créancier qui apporte, dans l'accord homologué, une nouvelle trésorerie ou un nouveau bien ou service pour la poursuite de l'activité est payé, en cas de procédure collective ultérieure, avant les créances nées avant l'ouverture de la conciliation (avant tous, sauf les salariés et frais de justice).",
+      "source": "III.A.2 et application 5",
+      "tombe": [
+       "so-2023-d2-q2-3"
+      ]
+     },
+     {
+      "id": "b19",
+      "type": "exemple",
+      "sous": "so-21a",
+      "titre": "Application 2 · SARL Omer",
+      "texte": "Conciliateur André Pax (SARL Omer, gérant Jean Omer) : NON pour licencier un salarié, donner une interview (confidentialité), agir en justice contre un client (5 000 €), signer l'accord (pouvoirs du gérant) ; OUI pour réunir Jean Omer et le fournisseur Bart (12 000 €), consulter la banque du Sud (prêt de 100 000 €) sur une cession à un repreneur américain, demander l'état des dettes échues.",
+      "source": "application 2"
+     },
+     {
+      "id": "b20",
+      "type": "exemple",
+      "sous": "so-21a",
+      "titre": "Application 4 · LBV",
+      "texte": "SARL LBV (bois de chêne ; deux clients à 20 % du CA chacun) : accord en mandat ad hoc avec la SA Maison Nature = contrat de droit commun (résolution, responsabilité contractuelle si inexécution) ; accord de conciliation constaté ou homologué avec la SAS Bois Habitat = pas d'action en justice pendant l'accord, délai de paiement possible pour une autre créance, privilège de conciliation si l'accord est homologué et LBV continue à livrer.",
+      "source": "application 4",
+      "tombe": [
+       "so-2023-d2-q2-3"
+      ]
+     },
+     {
+      "id": "b21",
+      "type": "exemple",
+      "sous": "so-21a",
+      "titre": "Application 5 · SA Alma",
+      "texte": "SA Alma (optique, lunettes intelligentes ; banques LOR et SILVER) : Q1 financement refusé, discrétion voulue : mandat ad hoc demandé au président du TC. Q2 échéances impayées depuis début janvier, trésorerie de quelques milliers d'euros : cessation des paiements de moins de 45 jours, conciliation possible avant fin janvier. Q3 accord homologué fin mai : action de LOR (janvier) interrompue ; loyer du 1er trimestre réclamé par la SCI des Vieux Murs : délai de paiement possible ; Optix, qui livre en juin, bénéficie du privilège de conciliation.",
+      "source": "application 5",
+      "tombe": [
+       "so-2023-d2-q2-1",
+       "so-2023-d2-q2-3"
+      ]
+     },
+     {
+      "id": "b22",
+      "type": "piege",
+      "sous": "so-21a",
+      "texte": "Mandat ad hoc : jamais en cessation des paiements. Conciliation : possible en cessation des paiements de moins de 45 jours. Le conciliateur ne gère pas l'entreprise.",
+      "source": "III.A"
+     }
+    ]
+   },
+   {
+    "titre": "21b · III.A.3. La sauvegarde",
+    "blocs": [
+     {
+      "id": "b23",
+      "type": "regle",
+      "sous": "so-21b",
+      "titre": "Conditions et ouverture",
+      "texte": "Difficultés que l'entreprise ne peut surmonter, sans cessation des paiements ; but : plan de sauvegarde, avec suspension des poursuites de tous les créanciers. Demande du dirigeant au greffe du tribunal (nature des difficultés et raisons de ne pouvoir les surmonter). Jugement d'ouverture : période d'observation de 6 mois renouvelable une fois ; dirigeant non dessaisi ; publicité (JAL, BODACC) ; comités de créanciers pour proposer des solutions. Extension possible à d'autres personnes (confusion des patrimoines, fictivité), à la demande de l'administrateur, du mandataire, du débiteur ou du ministère public.",
+      "source": "III.A.3.a et application 10"
+     },
+     {
+      "id": "b24",
+      "type": "tableau",
+      "sous": "so-21b",
+      "titre": "Les organes de la procédure",
+      "colonnes": [
+       "Organe",
+       "Mission"
+      ],
+      "lignes": [
+       [
+        "Juge-commissaire",
+        "Veille au déroulement et aux intérêts en présence ; autorise : paiement d'une créance antérieure, vente ou achat d'actifs, licenciements (urgents, inévitables, indispensables), sûretés réelles ; admet les créances, relève de forclusion ; peut nommer des créanciers contrôleurs"
+       ],
+       [
+        "Administrateur judiciaire",
+        "Facultatif sous 20 salariés et 3 M€ de CA (le débiteur fait alors sa mission) ; surveille ou assiste le dirigeant (cosigne les actes en cas d'assistance), établit le bilan économique et social, décide de la poursuite des contrats, propose un plan"
+       ],
+       [
+        "Mandataire judiciaire",
+        "Représente l'intérêt collectif des créanciers : reçoit et vérifie les déclarations, établit le passif, consulte les créanciers sur remises et délais, transmet au juge-commissaire"
+       ],
+       [
+        "Représentant des salariés",
+        "Désigné par le CSE ou les salariés ; aide à vérifier les créances salariales ; contestation devant le tribunal judiciaire en dernier ressort (cassation seulement)"
+       ]
+      ],
+      "source": "III.A.3.a et application 7",
+      "tombe": [
+       "so-2020-d2-q2-2",
+       "so-2026-d3-q3-2"
+      ]
+     },
+     {
+      "id": "b25",
+      "type": "regle",
+      "sous": "so-21b",
+      "titre": "Contrats en cours et bail",
+      "texte": "Poursuite décidée, tacitement ou non, par l'administrateur ; mis en demeure par le cocontractant, sans réponse pendant plus d'1 mois : résiliation de plein droit. Poursuite de plein droit : contrats de travail, d'édition, bail (même avec des loyers antérieurs impayés) ; l'administrateur peut demander la résiliation du bail (dommages-intérêts du bailleur). Le bailleur ne peut demander la résiliation que pour des loyers postérieurs impayés, après 3 mois depuis le jugement d'ouverture ; privilège pour les 2 dernières années de loyers avant le jugement, pour l'année courante si le bail est résilié.",
+      "source": "III.A.3.a et application 1"
+     },
+     {
+      "id": "b26",
+      "type": "liste",
+      "sous": "so-21b",
+      "titre": "Principes de la procédure (sauvegarde et redressement)",
+      "items": [
+       "Interdiction de payer les créances antérieures au jugement d'ouverture ; déclaration au mandataire judiciaire dans les 2 mois (de la publication) ; sinon forclusion ; relevé de forclusion par le juge-commissaire dans les 6 mois de la publication au BODACC si la défaillance n'est pas due au créancier ou si le débiteur a omis volontairement la créance",
+       "Paiement à l'échéance des créances postérieures utiles à la poursuite de l'activité",
+       "Poursuite des contrats de travail (licenciements économiques autorisés par le juge-commissaire)",
+       "Interdiction et suspension des poursuites individuelles"
+      ],
+      "source": "III.A.3.b, III.B.1.b et application 1",
+      "tombe": [
+       "so-2020-d2-q2-3",
+       "so-2026-d3-q3-3",
+       "so-2026-d3-q3-2"
+      ]
+     },
+     {
+      "id": "b27",
+      "type": "regle",
+      "sous": "so-21b",
+      "titre": "Fin de la sauvegarde",
+      "texte": "Redressement ou liquidation judiciaire, ou plan de sauvegarde : 10 ans au plus (15 ans pour l'agriculture), modalités de maintien (arrêt ou cession d'activités), financement, règlement du passif, garanties. Le tribunal prend acte des délais et remises ; il peut imposer des délais identiques aux créanciers qui n'en ont pas accordé (contrairement à la conciliation). Inexécution : résolution du plan et déchéance des délais. Un commissaire à l'exécution du plan reçoit les annuités et les répartit (application 10).",
+      "source": "III.A.3.c et application 10"
+     },
+     {
+      "id": "b28",
+      "type": "tableau",
+      "sous": "so-21b",
+      "titre": "Sauvegardes accélérées",
+      "colonnes": [
+       "",
+       "Sauvegarde accélérée",
+       "Sauvegarde financière accélérée"
+      ],
+      "lignes": [
+       [
+        "Entreprises",
+        "Comptes consolidés, ou comptes certifiés par un CAC ou établis par un expert-comptable ET au moins un seuil : 20 salariés, 3 M€ de CA, 1,5 M€ de bilan",
+        "Mêmes"
+       ],
+       [
+        "Conditions",
+        "Demande du représentant légal ; conciliation en cours avec un projet de plan ; cessation des paiements de moins de 45 jours admise ; rapport du conciliateur",
+        "Mêmes"
+       ],
+       [
+        "Durée",
+        "3 mois",
+        "1 mois, prorogeable 1 mois"
+       ],
+       [
+        "Créanciers visés",
+        "Tous les créanciers antérieurs, sauf les salariés ; plan adopté à la majorité des 2/3 du montant des créances",
+        "Seuls les créanciers financiers (période d'observation, suspension des poursuites, interdiction des paiements antérieurs) ; plan imposé à tous, même aux opposants de la conciliation"
+       ]
+      ],
+      "source": "III.A.4 et 5"
+     }
+    ]
+   },
+   {
+    "titre": "21b · III.B.1. Le redressement judiciaire",
+    "blocs": [
+     {
+      "id": "b29",
+      "type": "regle",
+      "sous": "so-21b",
+      "titre": "Conditions et ouverture",
+      "texte": "Cessation des paiements, redressement encore envisageable ; activité commerciale, artisanale, agricole, profession libérale réglementée ou personne morale de droit privé. Le débiteur doit faire connaître sa situation dans les 45 jours de la cessation des paiements (sauf conciliation), sous peine d'interdiction de gérer (application 8). Ouverture à l'initiative du débiteur, d'un créancier (créance certaine, liquide, exigible), du tribunal d'office ou du ministère public. Demande du débiteur : état du passif exigible et de l'actif disponible, déclaration de cessation des paiements, comptes annuels du dernier exercice. Entretien préalable avec le dirigeant et les représentants du personnel. Loi PACTE : le débiteur peut proposer un administrateur (celui de la sauvegarde convertie) ; sa rémunération est maintenue sauf décision du juge-commissaire.",
+      "source": "III.B.1.a et application 8",
+      "tombe": [
+       "so-2026-d3-q3-1"
+      ]
+     },
+     {
+      "id": "b30",
+      "type": "regle",
+      "sous": "so-21b",
+      "titre": "Jugement d'ouverture",
+      "texte": "Période d'observation de 6 mois renouvelable une fois ; publication ; mêmes organes que la sauvegarde ; l'administrateur peut recevoir la gestion, le dirigeant étant alors dessaisi. Le tribunal fixe la date de cessation des paiements, point de départ de la période suspecte, au plus 18 mois avant le jugement (ex. : jugement du 28 juin 2019, date au plus tôt le 28 décembre 2017).",
+      "source": "III.B.1.a",
+      "tombe": [
+       "so-2020-d2-q2-2"
+      ]
+     },
+     {
+      "id": "b31",
+      "type": "tableau",
+      "sous": "so-21b",
+      "titre": "Nullités de la période suspecte",
+      "colonnes": [
+       "Nullités",
+       "Actes visés"
+      ],
+      "lignes": [
+       [
+        "Facultatives",
+        "Paiement d'une créance par un créancier connaissant la cessation des paiements ; actes à titre gratuit dans les 6 mois précédant la date de cessation des paiements"
+       ],
+       [
+        "Obligatoires (de droit)",
+        "Actes à titre gratuit translatifs de propriété ; contrats commutatifs déséquilibrés (vente nettement sous la valeur) ; paiement de dettes non échues (sauf effets de commerce ou chèque) ; paiement de dettes échues autrement qu'en espèces, effets de commerce ou virements ; constitution de garanties (hypothèque)"
+       ]
+      ],
+      "source": "III.B.1.a et application 1"
+     },
+     {
+      "id": "b32",
+      "type": "regle",
+      "sous": "so-21b",
+      "titre": "Fin du redressement",
+      "texte": "Liquidation si le redressement est manifestement impossible, ou plan de redressement (continuation ou cession) de 10 ans au plus, avec un commissaire à l'exécution du plan ; inexécution : résolution, déchéance des délais, liquidation.",
+      "source": "III.B.1.c"
+     },
+     {
+      "id": "b33",
+      "type": "liste",
+      "sous": "so-21b",
+      "titre": "Ordre de paiement (redressement et sauvegarde)",
+      "items": [
+       "1. Superprivilège des salaires (60 derniers jours de travail)",
+       "2. Frais de justice antérieurs au jugement d'ouverture",
+       "3. Privilège de conciliation",
+       "4. Créances postérieures éligibles au traitement préférentiel (utiles à la poursuite de l'activité)",
+       "5. En cas de vente d'un bien grevé d'une sûreté réelle spéciale pendant la période d'observation ou le plan : titulaires de la sûreté, après les postérieurs éligibles mais avant les autres",
+       "6. Créances postérieures non éligibles et créances antérieures"
+      ],
+      "source": "III.B.1.d",
+      "tombe": [
+       "so-2026-d3-q3-3"
+      ]
+     },
+     {
+      "id": "b34",
+      "type": "exemple",
+      "sous": "so-21b",
+      "titre": "Application 6 · Micropièces",
+      "texte": "Classement des créanciers de la SARL Micropièces (sauvegarde du 5 janvier N) : URSSAF de février N, administrateur judiciaire (honoraires du 1er trimestre), assurance du camion du 1er semestre N = créanciers postérieurs privilégiés (activité ou frais de procédure) ; NordAcier (livraison échue avant) = antérieur ; indemnité prud'homale de Léo Tardi (10 février N) = postérieur non privilégié (sans lien avec l'activité).",
+      "source": "application 6"
+     }
+    ]
+   },
+   {
+    "titre": "21b · III.B.2 à 4. Liquidation et rétablissement professionnel",
+    "blocs": [
+     {
+      "id": "b35",
+      "type": "regle",
+      "sous": "so-21b",
+      "titre": "Liquidation judiciaire",
+      "texte": "Cessation des paiements et redressement manifestement impossible ; mêmes personnes et initiative qu'en redressement ; entretien préalable ; publicité ; débiteur automatiquement dessaisi (actes inopposables) ; date de cessation des paiements et période suspecte comme en redressement. Organes : liquidateur (gère, missions de l'administrateur et du mandataire, réalise l'actif et apure le passif ; vend les biens sur autorisation du juge-commissaire et paie les créanciers) et juge-commissaire. Principes : interdiction de payer les créances antérieures (déclaration dans les 2 mois au liquidateur), interdiction des poursuites, déchéance du terme. Fin : arrêt de l'activité (licenciements) ou cession (contrats de travail transférés). Clôture pour extinction du passif ou pour insuffisance d'actif (les créanciers non payés ne peuvent plus agir).",
+      "source": "III.B.2 et application 9"
+     },
+     {
+      "id": "b36",
+      "type": "liste",
+      "sous": "so-21b",
+      "titre": "Ordre de paiement en liquidation",
+      "items": [
+       "1. Superprivilège des salaires",
+       "2. Frais de justice antérieurs au jugement d'ouverture",
+       "3. Privilège de conciliation",
+       "4. Créances antérieures garanties par des sûretés immobilières, des sûretés mobilières spéciales avec droit de rétention ou un nantissement de l'outillage et du matériel",
+       "5. Créances postérieures éligibles au traitement préférentiel",
+       "6. Créances postérieures non éligibles et créances antérieures chirographaires (au prorata si les fonds manquent)"
+      ],
+      "source": "III.B.2.d et application 9"
+     },
+     {
+      "id": "b37",
+      "type": "regle",
+      "sous": "so-21b",
+      "titre": "Liquidation simplifiée",
+      "texte": "Loi PACTE : seuils obligatoires relevés par décret (vraisemblablement 5 salariés au plus et 750 000 € de CA) ; procédure à clôturer en 6 mois (prorogeable 3 mois), 1 an au-delà de seuils fixés par décret ; possible si l'actif ne comprend pas d'immeuble.",
+      "source": "III.B.3"
+     },
+     {
+      "id": "b38",
+      "type": "conditions",
+      "sous": "so-21b",
+      "titre": "Rétablissement professionnel (ordonnance du 12 mars 2014, loi PACTE)",
+      "texte": "Durée 4 mois ; ni suspension des poursuites ni dessaisissement, mais le juge peut suspendre des procédures d'exécution ou reporter un paiement (4 mois au plus) ; créanciers informés, déclarent dans les 2 mois. Clôture : effacement des dettes portées à la connaissance du juge, sauf salaires, sommes liées à des infractions pénales, remboursement de cautions ou garanties.",
+      "items": [
+       "Débiteur personne physique (commerçant, artisan, agriculteur, indépendant, libéral), autre qu'EIRL ; à son initiative, et examiné d'office par le juge qui ouvre une procédure collective",
+       "Cessation des paiements et redressement manifestement impossible",
+       "Aucun salarié depuis 6 mois",
+       "Actif inférieur à 5 000 €",
+       "Activité cessée depuis moins d'un an"
+      ],
+      "source": "III.B.4"
+     }
+    ]
+   },
+   {
+    "titre": "21b · Applications",
+    "blocs": [
+     {
+      "id": "b39",
+      "type": "exemple",
+      "sous": "so-21b",
+      "titre": "Application 1 · Mobilier Alpin et Paslonfeu",
+      "texte": "SARL Mobilier Alpin (meubles montagnards ; facture PROD/ALPES de 5 000 € livrée le 30 juin 2018) : cessation des paiements fixée 6 mois avant le jugement, donc plus de 45 jours : conciliation impossible, redressement seul possible. SARL Paslonfeu (40 salariés ; RJ du 10 janvier 2019 ; cessation au 15 juillet 2018 ; administrateur en assistance) : action de FILOCHE (15 000 €, mise en demeure du 15 septembre 2018) suspendue, déclaration dans les 2 mois ; bailleur de Rumilly : bail poursuivi, résiliation seulement pour loyers postérieurs impayés ; parrainage de juin 2018 (10 000 €, journées médiévales d'Alby-sur-Chéran) : acte gratuit dans les 6 mois avant la cessation, nullité facultative.",
+      "source": "application 1",
+      "tombe": [
+       "so-2020-d2-q2-3",
+       "so-2026-d3-q3-3"
+      ]
+     },
+     {
+      "id": "b40",
+      "type": "exemple",
+      "sous": "so-21b",
+      "titre": "Application 7 · SPA et Compagnie",
+      "texte": "SPA et Compagnie (SARL unipersonnelle, Agen ; BODACC du 25 octobre 2018) : RJ du 16 octobre 2018, cessation fixée au 16 avril 2017 (18 mois avant, maximum) ; Me Thomas Levert, administrateur avec assistance, cosigne les actes et prépare le bilan économique et social ; Me Pierre Harmon, mandataire, reçoit les déclarations (2 mois) et les vérifie avant admission par le juge-commissaire ; les actes depuis le 16 avril 2017 peuvent être annulés.",
+      "source": "application 7",
+      "tombe": [
+       "so-2020-d2-q2-2",
+       "so-2020-d2-q2-3",
+       "so-2026-d3-q3-3"
+      ]
+     },
+     {
+      "id": "b41",
+      "type": "exemple",
+      "sous": "so-21b",
+      "titre": "Application 8 · Textilor",
+      "texte": "SAS Textilor (60 salariés ; au 31 mars, 150 000 € de dettes échues pour 20 000 € en banque, crédit refusé, conjoncture favorable) : redressement judiciaire ; le président saisit le TC dans les 45 jours, soit vers la mi-mai.",
+      "source": "application 8"
+     },
+     {
+      "id": "b42",
+      "type": "exemple",
+      "sous": "so-21b",
+      "titre": "Application 9 · Bio Léon",
+      "texte": "SASU Bio Léon (Léon Armand ; LJ du 30 septembre ; liquidatrice Virginie Cosme ; salaires 6 000 €, prêt 8 000 €, loyer 5 000 €, Paul Moraud 3 000 € ; actifs : mobilier 3 000 €, ordinateurs 1 000 €, camionnette 5 000 €, soit 9 000 €) : Léon ne peut ni vendre la camionnette ni payer le loyer à son ami René Bart ; le liquidateur vend sur autorisation du juge-commissaire ; salariés payés d'abord, le solde au prorata des chirographaires ; Paul Moraud ne sera pas payé intégralement et ne pourra plus agir après clôture pour insuffisance d'actif.",
+      "source": "application 9"
+     },
+     {
+      "id": "b43",
+      "type": "exemple",
+      "sous": "so-21b",
+      "titre": "Application 10 · Marc Béro",
+      "texte": "Marc Béro (escape game, entrepreneur individuel ; 2 salariés, CA 256 000 € en N-1) : sauvegarde du 2 juin N (difficultés sans cessation des paiements), gestion conservée (sous les seuils de l'administrateur), créances antérieures déclarées et admises, postérieures payées à l'échéance ; plan du 2 décembre N : superprivilégiées 21 490 € payées immédiatement, 127 050 € en 8 annuités (5 %, 5 %, puis 6 × 15 %) ; Me Sylvie Rouand, commissaire à l'exécution ; annuité impayée : résolution du plan, liquidation si redressement impossible.",
+      "source": "application 10"
+     },
+     {
+      "id": "b44",
+      "type": "piege",
+      "sous": "so-21b",
+      "texte": "Période suspecte : au plus 18 mois avant le jugement ; nullité facultative des actes gratuits dans les 6 mois AVANT la date de cessation des paiements.",
+      "source": "III.B.1.a"
+     },
+     {
+      "id": "b45",
+      "type": "piege",
+      "sous": "so-21b",
+      "texte": "Sauvegarde : dirigeant jamais dessaisi ; redressement : il peut l'être ; liquidation : il l'est toujours.",
+      "source": "III"
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Documents prévisionnels",
+    "valeur": "≥ 300 salariés ou CA ≥ 18 M€",
+    "source": "II.A.2"
+   },
+   {
+    "libelle": "Alerte des associations",
+    "valeur": "subventions > 153 000 €",
+    "source": "II.B"
+   },
+   {
+    "libelle": "Alerte CAC : réponse",
+    "valeur": "15 jours",
+    "source": "II.B.1"
+   },
+   {
+    "libelle": "Alerte CAC en SA : demande de réunion du conseil",
+    "valeur": "8 jours ; réunion dans les 8 jours ; délibération dans les 15 jours",
+    "source": "II.B.1"
+   },
+   {
+    "libelle": "CSE",
+    "valeur": "≥ 11 salariés ; alerte à partir de 50",
+    "source": "II.B.2"
+   },
+   {
+    "libelle": "Alerte des actionnaires de SA",
+    "valeur": "≥ 5 % du capital, 2 fois par exercice, réponse en 1 mois",
+    "source": "II.B.4"
+   },
+   {
+    "libelle": "Alerte des associés de SARL",
+    "valeur": "chacun, 2 fois par exercice, réponse en 1 mois",
+    "source": "II.B.4"
+   },
+   {
+    "libelle": "Mandat ad hoc",
+    "valeur": "3 mois renouvelables ; cessions des 18 derniers mois dans la requête",
+    "source": "III.A.1"
+   },
+   {
+    "libelle": "Conciliation : cessation des paiements admise",
+    "valeur": "< 45 jours",
+    "source": "III.A.2"
+   },
+   {
+    "libelle": "Conciliation : appel du refus",
+    "valeur": "10 jours",
+    "source": "III.A.2"
+   },
+   {
+    "libelle": "Mission du conciliateur",
+    "valeur": "4 mois + 1 mois",
+    "source": "III.A.2"
+   },
+   {
+    "libelle": "Délai de grâce",
+    "valeur": "2 ans au plus",
+    "source": "III.A.2"
+   },
+   {
+    "libelle": "Conciliation antérieure",
+    "valeur": "pas dans les 3 mois précédents",
+    "source": "application 5"
+   },
+   {
+    "libelle": "Période d'observation",
+    "valeur": "6 mois renouvelable une fois",
+    "source": "III.A.3"
+   },
+   {
+    "libelle": "Administrateur facultatif",
+    "valeur": "< 20 salariés et < 3 M€ de CA",
+    "source": "III.A.3"
+   },
+   {
+    "libelle": "Mise en demeure de l'administrateur",
+    "valeur": "résiliation après plus d'1 mois sans réponse",
+    "source": "III.A.3"
+   },
+   {
+    "libelle": "Bail",
+    "valeur": "résiliation après 3 mois ; privilège 2 ans (année courante si résilié)",
+    "source": "III.A.3"
+   },
+   {
+    "libelle": "Déclaration des créances",
+    "valeur": "2 mois",
+    "source": "III.A.3"
+   },
+   {
+    "libelle": "Relevé de forclusion",
+    "valeur": "6 mois de la publication au BODACC",
+    "source": "III.A.3"
+   },
+   {
+    "libelle": "Plan de sauvegarde ou de redressement",
+    "valeur": "10 ans (15 ans agriculture)",
+    "source": "III.A.3"
+   },
+   {
+    "libelle": "Sauvegarde accélérée",
+    "valeur": "seuils 20 salariés, 3 M€ de CA, 1,5 M€ de bilan ; 3 mois ; 2/3 des créances",
+    "source": "III.A.4"
+   },
+   {
+    "libelle": "Sauvegarde financière accélérée",
+    "valeur": "1 mois + 1 mois",
+    "source": "III.A.5"
+   },
+   {
+    "libelle": "Saisine du tribunal en cessation des paiements",
+    "valeur": "45 jours",
+    "source": "application 8"
+   },
+   {
+    "libelle": "Période suspecte",
+    "valeur": "≤ 18 mois avant le jugement",
+    "source": "III.B.1"
+   },
+   {
+    "libelle": "Actes gratuits (nullité facultative)",
+    "valeur": "6 mois avant la cessation des paiements",
+    "source": "III.B.1"
+   },
+   {
+    "libelle": "Superprivilège des salaires",
+    "valeur": "60 derniers jours",
+    "source": "III.B.1"
+   },
+   {
+    "libelle": "Liquidation simplifiée",
+    "valeur": "5 salariés, 750 000 € (vraisemblablement) ; 6 mois + 3 mois ; 1 an",
+    "source": "III.B.3"
+   },
+   {
+    "libelle": "Rétablissement professionnel",
+    "valeur": "actif < 5 000 € ; 0 salarié depuis 6 mois ; activité cessée < 1 an ; 4 mois ; déclaration en 2 mois",
+    "source": "III.B.4"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-21-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Cessation des paiements ?",
+   "verso": "Impossibilité de faire face au passif exigible avec l'actif disponible.",
+   "source": "I",
+   "sous": "so-21a",
+   "tombe": [
+    "so-2020-d2-q2-1",
+    "so-2023-d2-q2-2",
+    "so-2026-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-21-c02",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Une dette avec délai accordé est-elle dans le passif exigible ?",
+   "verso": "Non.",
+   "source": "application 3",
+   "sous": "so-21a",
+   "tombe": [
+    "so-2020-d2-q2-1",
+    "so-2023-d2-q2-2",
+    "so-2026-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-21-c03",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Le découvert autorisé est-il de l'actif disponible ?",
+   "verso": "Oui (réserve de crédit).",
+   "source": "application 3",
+   "sous": "so-21a",
+   "tombe": [
+    "so-2020-d2-q2-1",
+    "so-2023-d2-q2-2",
+    "so-2026-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-21-c04",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Documents prévisionnels obligatoires dès ?",
+   "verso": "300 salariés ou 18 M€ de CA.",
+   "source": "II.A",
+   "sous": "so-21a"
+  },
+  {
+   "id": "so-21-c05",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Quand le CAC déclenche-t-il l'alerte ?",
+   "verso": "Fait de nature à compromettre la continuité de l'exploitation.",
+   "source": "II.B",
+   "sous": "so-21a"
+  },
+  {
+   "id": "so-21-c06",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Délai de réponse du dirigeant à l'alerte du CAC ?",
+   "verso": "15 jours.",
+   "source": "II.B",
+   "sous": "so-21a"
+  },
+  {
+   "id": "so-21-c07",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Alerte des actionnaires de SA ?",
+   "verso": "5 % du capital, 2 fois par exercice, réponse en 1 mois.",
+   "source": "II.B",
+   "sous": "so-21a"
+  },
+  {
+   "id": "so-21-c08",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Alerte du CSE dès ?",
+   "verso": "50 salariés.",
+   "source": "II.B",
+   "sous": "so-21a"
+  },
+  {
+   "id": "so-21-c09",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Mandat ad hoc : qui le demande ?",
+   "verso": "Le seul représentant de l'entreprise, au président du tribunal.",
+   "source": "III.A.1",
+   "sous": "so-21a",
+   "tombe": [
+    "so-2023-d2-q2-1"
+   ]
+  },
+  {
+   "id": "so-21-c10",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Mandat ad hoc : publicité ?",
+   "verso": "Aucune ; confidentiel.",
+   "source": "III.A.1",
+   "sous": "so-21a",
+   "tombe": [
+    "so-2023-d2-q2-1"
+   ]
+  },
+  {
+   "id": "so-21-c11",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Conciliation possible en cessation des paiements ?",
+   "verso": "Oui, depuis moins de 45 jours.",
+   "source": "III.A.2",
+   "sous": "so-21a",
+   "tombe": [
+    "so-2023-d2-q2-3"
+   ]
+  },
+  {
+   "id": "so-21-c12",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Durée de la mission du conciliateur ?",
+   "verso": "4 mois, prorogeable 1 mois.",
+   "source": "III.A.2",
+   "sous": "so-21a"
+  },
+  {
+   "id": "so-21-c13",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Accord homologué : effet pour les signataires ?",
+   "verso": "Pas de poursuite pendant l'accord ; actions en cours interrompues.",
+   "source": "III.A.2",
+   "sous": "so-21a",
+   "tombe": [
+    "so-2023-d2-q2-3"
+   ]
+  },
+  {
+   "id": "so-21-c14",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Privilège de conciliation ?",
+   "verso": "Nouvel apport homologué payé avant les créances antérieures.",
+   "source": "III.A.2",
+   "sous": "so-21a",
+   "tombe": [
+    "so-2023-d2-q2-3"
+   ]
+  },
+  {
+   "id": "so-21-c15",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Le conciliateur peut-il signer l'accord ?",
+   "verso": "Non : seul le dirigeant engage l'entreprise.",
+   "source": "application 2",
+   "sous": "so-21a"
+  },
+  {
+   "id": "so-21-c16",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Période d'observation ?",
+   "verso": "6 mois renouvelable une fois.",
+   "source": "III.A.3",
+   "sous": "so-21b"
+  },
+  {
+   "id": "so-21-c17",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Délai de déclaration des créances ?",
+   "verso": "2 mois au mandataire judiciaire ; sinon forclusion.",
+   "source": "III.A.3",
+   "sous": "so-21b",
+   "tombe": [
+    "so-2020-d2-q2-3",
+    "so-2026-d3-q3-3",
+    "so-2026-d3-q3-2"
+   ]
+  },
+  {
+   "id": "so-21-c18",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Rôle du mandataire judiciaire ?",
+   "verso": "Représente les créanciers, vérifie les créances.",
+   "source": "III.A.3",
+   "sous": "so-21b",
+   "tombe": [
+    "so-2020-d2-q2-2",
+    "so-2026-d3-q3-2"
+   ]
+  },
+  {
+   "id": "so-21-c19",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Administrateur avec mission d'assistance ?",
+   "verso": "Cosigne les actes de gestion avec le dirigeant.",
+   "source": "application 7",
+   "sous": "so-21b",
+   "tombe": [
+    "so-2020-d2-q2-2"
+   ]
+  },
+  {
+   "id": "so-21-c20",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Administrateur facultatif quand ?",
+   "verso": "Moins de 20 salariés et 3 M€ de CA.",
+   "source": "III.A.3",
+   "sous": "so-21b"
+  },
+  {
+   "id": "so-21-c21",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Sort du bail en procédure ?",
+   "verso": "Poursuivi de plein droit ; résiliation pour loyers postérieurs après 3 mois.",
+   "source": "III.A.3",
+   "sous": "so-21b"
+  },
+  {
+   "id": "so-21-c22",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Durée maximale du plan ?",
+   "verso": "10 ans (15 en agriculture).",
+   "source": "III.A.3",
+   "sous": "so-21b"
+  },
+  {
+   "id": "so-21-c23",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Délai pour saisir le tribunal en cessation des paiements ?",
+   "verso": "45 jours.",
+   "source": "application 8",
+   "sous": "so-21b"
+  },
+  {
+   "id": "so-21-c24",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Recul maximal de la date de cessation des paiements ?",
+   "verso": "18 mois avant le jugement.",
+   "source": "III.B.1",
+   "sous": "so-21b"
+  },
+  {
+   "id": "so-21-c25",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Premier rang dans l'ordre des créanciers ?",
+   "verso": "Superprivilège des salaires (60 derniers jours).",
+   "source": "III.B.1",
+   "sous": "so-21b"
+  },
+  {
+   "id": "so-21-c26",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Dirigeant en liquidation judiciaire ?",
+   "verso": "Dessaisi : le liquidateur agit à sa place.",
+   "source": "III.B.2",
+   "sous": "so-21b"
+  },
+  {
+   "id": "so-21-c27",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Rétablissement professionnel : actif maximal ?",
+   "verso": "Moins de 5 000 €.",
+   "source": "III.B.4",
+   "sous": "so-21b"
+  },
+  {
+   "id": "so-21-c28",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Sauvegarde accélérée : majorité du plan ?",
+   "verso": "2/3 du montant des créances.",
+   "source": "III.A.4",
+   "sous": "so-21b"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Caractériser la cessation des paiements (actif disponible / passif exigible)",
+   "question": "Caractériser la cessation des paiements ; incidence de la mise en vente d'un bien non encore vendu (Cass. com. 15 févr. 2011).",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "so-2020-d2-q2-1",
+   "fois": 3
+  },
+  {
+   "regle": "Caractériser la cessation des paiements (actif disponible / passif exigible)",
+   "question": "Caractériser l'état de cessation des paiements.",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.2",
+   "ref": "so-2023-d2-q2-2",
+   "fois": 3
+  },
+  {
+   "regle": "Caractériser la cessation des paiements (actif disponible / passif exigible)",
+   "question": "Les conditions d'ouverture d'un redressement judiciaire sont-elles remplies (SARL de restauration) ?",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.1",
+   "ref": "so-2026-d3-q3-1",
+   "fois": 3
+  },
+  {
+   "regle": "Recouvrer une créance antérieure : déclaration au mandataire, arrêt des poursuites",
+   "question": "Modalités de recouvrement d'une créance d'un fournisseur sur une société en redressement judiciaire.",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.3",
+   "ref": "so-2020-d2-q2-3",
+   "fois": 2
+  },
+  {
+   "regle": "Recouvrer une créance antérieure : déclaration au mandataire, arrêt des poursuites",
+   "question": "Effets de l'ouverture du redressement sur une créance antérieure et une créance née pendant la période d'observation.",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.3",
+   "ref": "so-2026-d3-q3-3",
+   "fois": 2
+  },
+  {
+   "regle": "Rôle de l'administrateur judiciaire (mission d'assistance)",
+   "question": "Rôle de l'administrateur judiciaire désigné avec une mission d'assistance dans un redressement judiciaire.",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.2",
+   "ref": "so-2020-d2-q2-2",
+   "fois": 1
+  },
+  {
+   "regle": "Pertinence du mandat ad hoc",
+   "question": "Pertinence du mandat ad hoc.",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "so-2023-d2-q2-1",
+   "fois": 1
+  },
+  {
+   "regle": "Homologation de l'accord de conciliation et privilège de conciliation",
+   "question": "Homologation de l'accord de conciliation et intérêt pour la banque.",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.3",
+   "ref": "so-2023-d2-q2-3",
+   "fois": 1
+  },
+  {
+   "regle": "Rôle du mandataire judiciaire et déclaration des créances dans les 2 mois",
+   "question": "Rôle du mandataire judiciaire désigné (annonce BODACC).",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.2",
+   "ref": "so-2026-d3-q3-2",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "Cessation des paiements = passif exigible > actif disponible (dettes avec délai exclues, découvert autorisé inclus).",
+   "sous": "so-21a"
+  },
+  {
+   "texte": "Alerte : CAC, CSE (50 salariés), tribunal, associés (5 % en SA, chacun en SARL).",
+   "sous": "so-21a"
+  },
+  {
+   "texte": "Mandat ad hoc : confidentiel, sans cessation des paiements ; conciliation : jusqu'à 45 jours de cessation, accord constaté ou homologué, privilège de conciliation.",
+   "sous": "so-21a"
+  },
+  {
+   "texte": "Sauvegarde sans cessation des paiements, dirigeant non dessaisi ; redressement si cessation et redressement possible ; liquidation sinon.",
+   "sous": "so-21b"
+  },
+  {
+   "texte": "Déclaration des créances en 2 mois, arrêt des poursuites, période suspecte de 18 mois au plus, ordre des créanciers.",
+   "sous": "so-21b"
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Notion, information, alerte",
+   "parties": "I, II",
+   "sous": "so-21a"
+  },
+  {
+   "titre": "Mandat ad hoc et conciliation",
+   "parties": "III.A.1 et 2",
+   "sous": "so-21a"
+  },
+  {
+   "titre": "Sauvegarde et ses organes",
+   "parties": "III.A.3 à 5",
+   "sous": "so-21b"
+  },
+  {
+   "titre": "Redressement, liquidation, rétablissement",
+   "parties": "III.B",
+   "sous": "so-21b"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-21-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 21 · Les entreprises en difficulté",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "La SARL Atelier Meldois",
+     "points": 10,
+     "contexte": "La SARL Atelier Meldois (menuiserie, Meaux, 15 salariés) a perdu son principal client. Son CAC s'inquiète. Le 10 mars, ses dettes échues et impayées sont : URSSAF 18 000 €, loyer 6 000 €, échéance d'emprunt 9 000 € ; un fournisseur, payable le 1er mars pour 5 000 €, lui a accordé un délai au 30 avril. Elle a 4 000 € en banque, un découvert autorisé de 10 000 € et 500 € en caisse ; elle possède un entrepôt valant 300 000 €.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 2.5,
+       "texte": "Décrire la procédure d'alerte que peut déclencher le CAC."
+      },
+      {
+       "num": "1.2",
+       "points": 3,
+       "texte": "La SARL est-elle en cessation des paiements le 10 mars ?"
+      },
+      {
+       "num": "1.3",
+       "points": 2,
+       "texte": "Le gérant peut-il demander un mandat ad hoc ou une conciliation ? Jusqu'à quand ?"
+      },
+      {
+       "num": "1.4",
+       "points": 2.5,
+       "texte": "Un accord est conclu avec la banque et homologué ; la banque prête 20 000 € de plus. Quels effets ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Situation de trésorerie au 10 mars",
+       "lignes": [
+        [
+         "URSSAF (échue)",
+         "18 000 €"
+        ],
+        [
+         "Loyer (échu)",
+         "6 000 €"
+        ],
+        [
+         "Échéance d'emprunt (échue)",
+         "9 000 €"
+        ],
+        [
+         "Fournisseur (délai accordé au 30 avril)",
+         "5 000 €"
+        ],
+        [
+         "Banque",
+         "4 000 €"
+        ],
+        [
+         "Découvert autorisé",
+         "10 000 €"
+        ],
+        [
+         "Caisse",
+         "500 €"
+        ],
+        [
+         "Entrepôt",
+         "300 000 €"
+        ]
+       ],
+       "colonnes": [
+        "Poste",
+        "Montant"
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Le redressement de la SARL Atelier Meldois",
+     "points": 10,
+     "contexte": "Faute d'accord, le tribunal ouvre un redressement judiciaire le 15 juin N et fixe la cessation des paiements au 1er mars N. L'administrateur a une mission d'assistance. Le 20 février N, le gérant avait remboursé par anticipation un prêt de son frère non encore échu ; le 10 décembre N-1, la société avait donné une machine à une association. Le fournisseur Bois de l'Est, créancier de 12 000 € depuis janvier, poursuit la société en justice. Depuis le 20 juin, le transporteur Rapid'Est livre chaque semaine les chantiers en cours, pour 3 000 € par mois (document 2 : avis BODACC).",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 1.5,
+       "texte": "La date de cessation des paiements est-elle régulière ?"
+      },
+      {
+       "num": "2.2",
+       "points": 3,
+       "texte": "Le remboursement anticipé et le don de la machine peuvent-ils être annulés ?"
+      },
+      {
+       "num": "2.3",
+       "points": 3.5,
+       "texte": "Que doit faire Bois de l'Est, auprès de qui et dans quel délai ? Quel est le rôle de Me Leclerc ? Rapid'Est sera-t-il payé ?"
+      },
+      {
+       "num": "2.4",
+       "points": 2,
+       "texte": "Quel est le rôle de l'administrateur et quelle sera l'issue possible de la procédure ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 2 · Avis publié au BODACC",
+       "lignes": [
+        [
+         "Débiteur",
+         "SARL Atelier Meldois, Meaux (menuiserie)"
+        ],
+        [
+         "Jugement",
+         "Ouverture d'une procédure de redressement judiciaire, 15 juin N"
+        ],
+        [
+         "Date de cessation des paiements",
+         "1er mars N"
+        ],
+        [
+         "Administrateur judiciaire",
+         "Me Duval, mission d'assistance"
+        ],
+        [
+         "Mandataire judiciaire",
+         "Me Leclerc"
+        ],
+        [
+         "Mention",
+         "Les déclarations de créances sont à adresser au mandataire judiciaire dans les deux mois de la publication au BODACC."
+        ]
+       ],
+       "colonnes": [
+        "Rubrique",
+        "Contenu"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : dans les sociétés autres que la SA, le CAC qui relève un fait de nature à compromettre la continuité de l'exploitation demande des explications au gérant, qui répond dans les 15 jours (réponse communiquée aux élus du personnel) ; le CAC informe le président du TC ; sans réponse ou si la continuité reste compromise, rapport spécial et convocation d'une AG ; après l'AG, si les décisions sont insuffisantes, nouvelle information du président du TC.",
+      "Conclusion : le CAC de l'Atelier Meldois doit déclencher cette procédure, sous peine de responsabilité civile."
+     ],
+     "bareme": "2,5 pts."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : cessation des paiements = impossibilité de faire face au passif exigible avec l'actif disponible ; les dettes avec délai sont exclues ; le découvert autorisé compte dans l'actif disponible ; un immeuble n'est pas disponible.",
+      "Application : passif exigible 18 000 + 6 000 + 9 000 = 33 000 € (le fournisseur est exclu) ; actif disponible 4 000 + 10 000 + 500 = 14 500 € ; l'entrepôt n'est pas pris en compte.",
+      "Conclusion : 14 500 < 33 000 : cessation des paiements, bien que la société soit solvable."
+     ],
+     "bareme": "1 pt règle, 1,5 pt calcul, 0,5 pt conclusion."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : le mandat ad hoc suppose l'engagement de ne pas être en cessation des paiements ; la conciliation est ouverte en cessation des paiements depuis moins de 45 jours ; au-delà, le dirigeant doit demander l'ouverture d'un redressement dans les 45 jours.",
+      "Conclusion : mandat ad hoc impossible ; conciliation possible si la cessation date de moins de 45 jours (cessation au 1er mars : demande avant mi-avril)."
+     ],
+     "bareme": "1 pt par procédure."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : l'accord homologué empêche les signataires de poursuivre pendant l'accord, est publié (JAL, BODACC), lève l'interdiction d'émettre des chèques, empêche de fixer une cessation des paiements antérieure ; le créancier qui apporte de la trésorerie nouvelle bénéficie du privilège de conciliation.",
+      "Conclusion : la banque ne peut agir pendant l'accord, mais ses 20 000 € seront payés en priorité (après salaires et frais de justice) si une procédure collective s'ouvre."
+     ],
+     "bareme": "1,5 pt effets, 1 pt privilège."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : le tribunal fixe la date de cessation des paiements au plus 18 mois avant le jugement d'ouverture.",
+      "Application : du 1er mars au 15 juin N : 3,5 mois.",
+      "Conclusion : date régulière ; la période suspecte court du 1er mars au 15 juin N."
+     ],
+     "bareme": "1,5 pt."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : nullité obligatoire pour le paiement de dettes non échues pendant la période suspecte ; nullité facultative pour les actes à titre gratuit faits dans les 6 mois précédant la cessation des paiements (une donation pendant la période suspecte serait nulle de droit).",
+      "Application : le remboursement du 20 février précède le 1er mars, il est hors période suspecte ; la donation du 10 décembre N-1 est dans les 6 mois précédant le 1er mars.",
+      "Conclusion : le remboursement ne relève pas des nullités de la période suspecte ; la donation peut être annulée (nullité facultative)."
+     ],
+     "bareme": "1,5 pt par acte."
+    },
+    "2.3": {
+     "texte": [
+      "Problème : quel est le sort d'une créance née avant le jugement d'ouverture et d'une créance née pendant la période d'observation ?",
+      "Règle : le jugement d'ouverture interdit de payer les créances antérieures et arrête les poursuites individuelles ; le créancier déclare sa créance au mandataire judiciaire dans les 2 mois de la publication au BODACC, sinon forclusion (relevé possible par le juge-commissaire dans les 6 mois). Le mandataire judiciaire représente l'intérêt collectif des créanciers : il reçoit et vérifie les déclarations, établit le passif, consulte les créanciers sur les remises et délais et transmet au juge-commissaire. Les créances postérieures utiles à la poursuite de l'activité sont payées à leur échéance.",
+      "Application : la créance de Bois de l'Est (janvier) est antérieure au 15 juin : son action est arrêtée. Me Leclerc est le mandataire judiciaire désigné (document 2). Les livraisons de Rapid'Est, nées après le 15 juin, servent les chantiers en cours.",
+      "Conclusion : Bois de l'Est doit déclarer ses 12 000 € à Me Leclerc dans les 2 mois de la publication au BODACC ; Rapid'Est sera payé à l'échéance, sans déclaration."
+     ],
+     "bareme": "1,5 pt créance antérieure, 1 pt mandataire, 1 pt créance postérieure."
+    },
+    "2.4": {
+     "texte": [
+      "Règle : l'administrateur en mission d'assistance cosigne les actes de gestion, établit le bilan économique et social, décide de la poursuite des contrats, propose un plan ; à la fin de la période d'observation (6 mois renouvelable une fois), le tribunal arrête un plan de redressement (10 ans au plus, commissaire à l'exécution) ou prononce la liquidation si le redressement est manifestement impossible.",
+      "Conclusion : le gérant reste en place, assisté ; un plan est possible vu la valeur de l'entrepôt et le retour de clients."
+     ],
+     "bareme": "1 pt administrateur, 1 pt issue."
+    }
+   },
+   "chapitres": [
+    "so-21"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Application 1, situation 1 : jugement d'ouverture daté du 1er septembre 2016, cessation des paiements au 1er mars 2018.",
+   "raison": "Date incohérente (sans doute 1er septembre 2018, le corrigé parlant de 6 mois)."
+  },
+  {
+   "texte": "Application 6 : URSSAF « échéance 15/3/N » dans l'énoncé, « 15/02/N » dans le corrigé ; NordAcier « N-7 » puis « N-1 ».",
+   "raison": "Coquilles ; la qualification ne change pas."
+  },
+  {
+   "texte": "Application 8 : le corrigé écrit que le passif exigible (150 000 €) est « inférieur » à l'actif disponible (20 000 €).",
+   "raison": "Inversion : c'est l'inverse."
+  },
+  {
+   "texte": "Application 3 : « actif exigible » ; CSE : « conseil de sécurité » ; sauvegarde : jugement rendu par « le président du tribunal ».",
+   "raison": "Coquilles pour actif disponible, conseil de surveillance, tribunal."
+  },
+  {
+   "texte": "Liquidation judiciaire : le cours prévoit une « période d'observation de 6 mois renouvelable ».",
+   "raison": "Douteux : la période d'observation est propre à la sauvegarde et au redressement."
+  },
+  {
+   "texte": "Application 10 : le corrigé parle de « plan de redressement » pour un plan de sauvegarde.",
+   "raison": "Coquille."
+  },
+  {
+   "texte": "Le cours est antérieur à l'ordonnance du 15 septembre 2021 (classes de parties affectées au lieu des comités de créanciers, sauvegarde accélérée unifiée, EIRL supprimée, seuils de la liquidation simplifiée fixés par décret).",
+   "raison": "Règles du cours reprises telles quelles ; à vérifier avec le prof."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-21-fiche.pdf",
+  "tombe": "docs/so-21-tombe.pdf",
+  "sujet": "docs/so-21-sujet.pdf",
+  "corrige": "docs/so-21-corrige.pdf"
+ }
+}

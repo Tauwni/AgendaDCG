@@ -1,0 +1,1261 @@
+{
+ "id": "cp-10",
+ "matiere": "cp",
+ "num": "10",
+ "titre": "Le crédit-bail mobilier",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 10 - Le crédit-bail mobilier (scan, 12 p. + page 6 en double) + DST dossier 2",
+  "pages": 12
+ },
+ "inventaire": {
+  "definitions": [
+   "crédit-bail",
+   "annexe",
+   "information significative",
+   "charge",
+   "actif",
+   "événement majeur et inhabituel",
+   "lease-back"
+  ],
+  "regles": [
+   "bien non inscrit à l'actif",
+   "redevances 6122",
+   "IFRS substance over form",
+   "dépôt 275",
+   "CCA 486",
+   "5 informations de l'annexe",
+   "2 informations essentielles",
+   "seuils micro/petite/moyenne/grande",
+   "petite : redevances restantes + option",
+   "classe 8 facultative",
+   "levée : coût = prix d'option, dépôt récupéré",
+   "durée probable ou résiduelle",
+   "cession 757/657",
+   "véhicule de tourisme TTC",
+   "fiscalité : plafond CO2",
+   "dégressif biens neufs"
+  ],
+  "articles": [],
+  "chiffres": [
+   "450 000/900 000/10",
+   "7,5 M/15 M/50",
+   "25 M/50 M/250",
+   "30 000/20 300/18 300/9 900",
+   "25 %"
+  ],
+  "formules": [
+   "engagement reçu = valeur − amortissements théoriques",
+   "réintégration = amortissement théorique − amortissement plafonné"
+  ],
+  "exemples": [
+   "JLV",
+   "DCG utilitaire",
+   "GASTON",
+   "Atelier Mécanique",
+   "DST serveur",
+   "BLACK EIGHT"
+  ],
+  "pieges": [
+   "775/675 abandonnés",
+   "TTC tourisme",
+   "8091/8016 vs 8026/8092"
+  ]
+ },
+ "ecritures": [
+  {
+   "partie": "Définition",
+   "titre": "Règle · Définition et issues du contrat",
+   "lignes": [],
+   "justification": "Contrat par lequel une société de financement achète un bien (véhicule, machine, matériel informatique…) et le met à la disposition d'une entreprise ou d'un particulier en échange de loyers périodiques appelés redevances. À la fin du contrat, trois possibilités : acheter le bien pour un prix fixé à l'avance (option d'achat), le restituer, renouveler le contrat. Le bien n'appartient pas à l'entreprise qui l'utilise : il n'est pas inscrit à l'actif ; il le sera seulement à l'échéance si l'option est levée. C'est une location avec option d'achat à l'échéance.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2020-d1-q2"
+   ]
+  },
+  {
+   "partie": "I. Pendant la location",
+   "titre": "Redevance de crédit-bail",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6122",
+     "intitule": "Crédit-bail mobilier",
+     "montant": "redevance HT"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "État – TVA déductible",
+     "montant": "TVA"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "redevance TTC"
+    }
+   ],
+   "justification": "Location assortie d'une promesse de vente : le bien reste la propriété du bailleur ; seules les redevances sont des charges (charges externes d'exploitation). Bilan : hausse des créances (TVA déductible), baisse des disponibilités. Pas d'inscription du bien à l'actif.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2020-d1-q6"
+   ]
+  },
+  {
+   "partie": "I. Pendant la location",
+   "titre": "Règle · PCG contre IFRS",
+   "lignes": [],
+   "justification": "PCG : le bien n'est pas inscrit à l'actif car il n'appartient pas à l'entreprise : le PCG privilégie l'aspect juridique, le droit de propriété, le patrimonial (tant que le bien ne m'appartient pas, je ne l'inscris pas au bilan). IFRS : le bien est inscrit directement à l'actif : prééminence de la réalité économique sur la forme juridique ou l'apparence (« substance over form ») ; le bien est placé sous le contrôle du preneur et lui procure des avantages économiques futurs. Les grandes sociétés cotées appliquent les IFRS.",
+   "source": "p. 1 ; p. 8 q. 7",
+   "tombe": [
+    "cp-2020-d1-q4"
+   ]
+  },
+  {
+   "partie": "I. Pendant la location",
+   "titre": "Règle · Charge contre actif",
+   "lignes": [],
+   "justification": "Une charge est une ressource définitivement consommée qui appauvrit l'entreprise sur l'exercice en cours (redevances de crédit-bail) ; un bien de l'actif est une ressource contrôlée dont les avantages économiques futurs s'étendent au-delà de l'exercice et justifient son inscription au bilan. À la levée de l'option, on passe des charges à l'activation.",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2020-d1-q2"
+   ]
+  },
+  {
+   "partie": "I. Pendant la location",
+   "titre": "Dépôt de garantie versé",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "275",
+     "intitule": "Dépôts et cautionnements versés",
+     "montant": "dépôt"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "dépôt"
+    }
+   ],
+   "justification": "Récupéré à la levée de l'option. Augmente l'actif immobilisé (immobilisations financières) ; fait baisser la trésorerie (sortie récupérée à la fin du contrat).",
+   "source": "p. 2"
+  },
+  {
+   "partie": "I. Pendant la location",
+   "titre": "Inventaire : redevance concernant l'exercice suivant",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "486",
+     "intitule": "Charges constatées d'avance",
+     "montant": "part de N+1"
+    },
+    {
+     "sens": "C",
+     "compte": "6122",
+     "intitule": "Redevances de crédit-bail mobilier",
+     "montant": "part de N+1"
+    }
+   ],
+   "justification": "La dernière redevance payée en N peut en partie concerner N+1 : principe d'indépendance des exercices. DCG : 5 000 × 2/12 = 833 €.",
+   "source": "p. 2 ; app. 2",
+   "tombe": [
+    "cp-2020-d1-q6"
+   ]
+  },
+  {
+   "partie": "I. Pendant la location",
+   "titre": "Règle · Annexe : définition et informations obligatoires",
+   "lignes": [],
+   "justification": "L'annexe complète et commente l'information du bilan et du compte de résultat afin de donner une image fidèle du patrimoine, de la situation financière et du résultat. Information donnée seulement si significative (pourrait influencer le jugement d'un lecteur : associé, banquier, investisseur, administration fiscale). Pour le crédit-bail (tableau privilégié) : 1) valeur d'origine du bien ; 2) redevances payées de l'exercice et cumul des exercices précédents ; 3) amortissements qui auraient été pratiqués si l'entreprise était propriétaire, de l'exercice et cumul ; 4) redevances restant à payer à 1 an au plus, à plus d'1 an et 5 ans au plus, à plus de 5 ans ; 5) prix d'achat résiduel. Les deux plus importantes : redevances restant à courir et prix d'exercice de l'option, lorsqu'ils sont significatifs. L'annexe sert à expliciter les chiffres, préciser les méthodes utilisées, révéler le hors bilan, informer sur les faits marquants.",
+   "source": "p. 2 ; p. 8 q. 6",
+   "tombe": [
+    "cp-2020-d1-q3"
+   ]
+  },
+  {
+   "partie": "I. Pendant la location",
+   "titre": "Règle · Annexe : seuils (2 des 3 seuils à ne pas dépasser)",
+   "lignes": [],
+   "justification": "Micro-entreprise : bilan ≤ 450 000 €, CA net ≤ 900 000 €, ≤ 10 salariés : dispense d'annexe. Petite : ≤ 7 500 000 €, ≤ 15 000 000 €, ≤ 50 salariés : annexe simplifiée. Moyenne : ≤ 25 000 000 €, ≤ 50 000 000 €, ≤ 250 salariés : annexe complète. Grande : dépasse au moins 2 des 3 seuils des moyennes : annexe complète. En crédit-bail, la petite entreprise peut présenter uniquement : les redevances restant à courir (si significatif), le prix d'exercice de l'option (si significatif), en distinguant le crédit-bail mobilier et immobilier.",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2020-d1-q3"
+   ]
+  },
+  {
+   "partie": "I. Pendant la location",
+   "titre": "Comptabilité d'engagement (facultative) · engagement reçu",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "8026",
+     "intitule": "Engagement reçu pour l'utilisation en crédit-bail",
+     "montant": "valeur d'origine − amortissements théoriques"
+    },
+    {
+     "sens": "C",
+     "compte": "8092",
+     "intitule": "Contrepartie 802",
+     "montant": "valeur d'origine − amortissements théoriques"
+    }
+   ],
+   "justification": "Non obligatoire : pour un meilleur suivi des engagements, en parallèle de l'information obligatoire (classe 8). Engagement reçu : l'utilisation du bien. JLV au 31/12/N+2 : 180 000 − 36 000 − 54 000 = 90 000 €.",
+   "source": "p. 3 ; JLV",
+   "tombe": [
+    "cp-2020-d1-q3"
+   ]
+  },
+  {
+   "partie": "I. Pendant la location",
+   "titre": "Comptabilité d'engagement · engagement donné",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "8091",
+     "intitule": "Contrepartie 801",
+     "montant": "redevances restantes"
+    },
+    {
+     "sens": "C",
+     "compte": "8016",
+     "intitule": "Redevances crédit-bail restant à courir",
+     "montant": "redevances restantes"
+    }
+   ],
+   "justification": "Engagement donné : payer les redevances restantes. JLV : 58 000 € ; DCG : 10 000 € ; DST serveur : 30 000 €.",
+   "source": "p. 3 ; DST",
+   "tombe": [
+    "cp-2020-d1-q3"
+   ]
+  },
+  {
+   "partie": "II. Levée de l'option",
+   "titre": "Levée de l'option d'achat",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "2154",
+     "intitule": "Matériel industriel (ou 2182)",
+     "montant": "prix de levée HT"
+    },
+    {
+     "sens": "D",
+     "compte": "44562",
+     "intitule": "État – TVA sur immobilisations",
+     "montant": "TVA"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "prix TTC − dépôt"
+    },
+    {
+     "sens": "C",
+     "compte": "275",
+     "intitule": "Dépôts et cautionnements versés",
+     "montant": "dépôt"
+    }
+   ],
+   "justification": "Le locataire devient propriétaire : le bien est inscrit à l'actif pour son coût d'acquisition = prix de levée de l'option. Il récupère l'éventuel dépôt de garantie (DCG : 3 000 + 600 − 1 500 = 2 100 € en banque).",
+   "source": "p. 3 ; app. 2"
+  },
+  {
+   "partie": "II. Levée de l'option",
+   "titre": "Amortissement du bien acquis",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6811",
+     "intitule": "Dotations aux amortissements (681)",
+     "montant": "prix de levée ÷ durée × prorata"
+    },
+    {
+     "sens": "C",
+     "compte": "2815",
+     "intitule": "Amortissements des installations et matériel (28154, 28182)",
+     "montant": "prix de levée ÷ durée × prorata"
+    }
+   ],
+   "justification": "Durée probable d'utilisation déterminée à la levée de l'option ; sinon durée résiduelle d'utilisation. Si rien n'est précisé : durée résiduelle (GASTON : 5 − 3 = 2 ans). Le dégressif n'est autorisé que pour les biens neufs (JLV q. 6).",
+   "source": "p. 3 ; p. 10"
+  },
+  {
+   "partie": "III. Cession du bien acquis",
+   "titre": "Cession du bien acquis en fin de contrat",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "prix TTC"
+    },
+    {
+     "sens": "C",
+     "compte": "757",
+     "intitule": "Produits des cessions d'éléments d'actif",
+     "montant": "prix HT"
+    },
+    {
+     "sens": "C",
+     "compte": "44571",
+     "intitule": "État – TVA collectée",
+     "montant": "TVA"
+    },
+    {
+     "sens": "D",
+     "compte": "657",
+     "intitule": "Valeur comptable des éléments d'actif cédés",
+     "montant": "VNC"
+    },
+    {
+     "sens": "D",
+     "compte": "2818",
+     "intitule": "Amortissements",
+     "montant": "cumul"
+    },
+    {
+     "sens": "C",
+     "compte": "218",
+     "intitule": "Immobilisation",
+     "montant": "valeur d'origine"
+    }
+   ],
+   "justification": "Cession normale d'immobilisation : 757 au crédit, 657 (VNC) au débit. Les comptes 775 et 675 (exceptionnels) ne sont plus utilisés : la cession est une opération courante de gestion. Seuls les événements majeurs et inhabituels (non liés à l'activité normale, aux conséquences suffisamment importantes pour influencer l'appréciation des comptes) vont en exceptionnel.",
+   "source": "p. 4",
+   "tombe": [
+    "cp-2020-d1-q6"
+   ]
+  },
+  {
+   "partie": "IV-V. Véhicule de tourisme et fiscalité",
+   "titre": "Véhicule de tourisme : redevance TTC",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6122",
+     "intitule": "Crédit-bail mobilier",
+     "montant": "redevance TTC"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "redevance TTC"
+    }
+   ],
+   "justification": "Pour un véhicule de tourisme, les redevances sont comptabilisées TTC (TVA non déductible). À la levée de l'option, la base amortissable est aussi le TTC. GASTON : 1 440 €.",
+   "source": "p. 4 ; p. 9",
+   "tombe": [
+    "cp-2020-d1-q6"
+   ]
+  },
+  {
+   "partie": "IV-V. Véhicule de tourisme et fiscalité",
+   "titre": "Règle · Fiscalité du crédit-bail mobilier",
+   "lignes": [],
+   "justification": "Les redevances sont en principe totalement déductibles. Véhicule de tourisme : déductibilité plafonnée selon les émissions de CO2 ; la fraction de la redevance égale à l'amortissement que le propriétaire aurait dû réintégrer n'est pas déductible. Plafonds (GASTON) : < 20 g/km : 30 000 € (100 % électrique) ; 20 à 50 g : 20 300 € (hybrides rechargeables performants) ; 50 à 160 g : 18 300 € (thermiques ou hybrides peu polluants) ; dès 160 g : 9 900 € (très polluants). Le régime est particulier pour le crédit-bail immobilier.",
+   "source": "p. 4 ; p. 9"
+  },
+  {
+   "partie": "Lease-back",
+   "titre": "Règle · Cession-bail (lease-back)",
+   "lignes": [],
+   "justification": "Technique de financement : l'entreprise vend un bien (immobilier ou mobilier) à un organisme financier et le récupère immédiatement en location. La vente génère immédiatement des liquidités ; la location (contrat de crédit-bail avec l'acheteur) ne change rien à l'exploitation ; option finale : rachat pour une valeur symbolique. Moyen de mobiliser de la valeur sans se priver de ses outils de travail. Intérêt : se procurer des fonds en conservant les moyens de production, sans emprunter à une banque ou au marché financier. Annexe : opération significative et fait marquant : bien vendu, prix de cession, résultat dégagé, son imposition, engagements hors bilan du contrat.",
+   "source": "p. 10-11"
+  },
+  {
+   "partie": "Lease-back",
+   "titre": "L'Atelier Mécanique · cession-bail",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "600 000"
+    },
+    {
+     "sens": "C",
+     "compte": "757",
+     "intitule": "Produits des cessions",
+     "montant": "500 000"
+    },
+    {
+     "sens": "C",
+     "compte": "44571",
+     "intitule": "État – TVA collectée",
+     "montant": "100 000"
+    },
+    {
+     "sens": "D",
+     "compte": "657",
+     "intitule": "Valeur comptable des éléments cédés",
+     "montant": "300 000"
+    },
+    {
+     "sens": "D",
+     "compte": "28154",
+     "intitule": "Amortissements du matériel industriel",
+     "montant": "200 000"
+    },
+    {
+     "sens": "C",
+     "compte": "2154",
+     "intitule": "Matériel industriel",
+     "montant": "500 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6122",
+     "intitule": "Redevances de crédit-bail",
+     "montant": "9 500"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "État – TVA déductible",
+     "montant": "1 900"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "11 400"
+    },
+    {
+     "sens": "D",
+     "compte": "2154",
+     "intitule": "Matériel industriel",
+     "montant": "5 000"
+    },
+    {
+     "sens": "D",
+     "compte": "44562",
+     "intitule": "État – TVA sur immobilisations",
+     "montant": "1 000"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "6 000"
+    }
+   ],
+   "justification": "Machine laser de 500 000 €, amortie de 200 000 €, vendue 500 000 € HT au bailleur le 01/01/N ; loyer mensuel 9 500 € sur 5 ans (31/01/N) ; option symbolique de 1 % (5 000 €) levée le 01/01/N+5. Résultat dégagé 500 000 − 300 000 = 200 000 €, imposable au taux de 25 % (sans étalement possible).",
+   "source": "p. 11"
+  },
+  {
+   "partie": "Applications du cours",
+   "titre": "JLV · Machine-outil (redevance, annexe, engagements, levée)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6122",
+     "intitule": "Redevances de crédit-bail",
+     "montant": "58 000"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "État – TVA déductible",
+     "montant": "11 600"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "69 600"
+    },
+    {
+     "sens": "D",
+     "compte": "2154",
+     "intitule": "Matériel industriel",
+     "montant": "48 000"
+    },
+    {
+     "sens": "D",
+     "compte": "44562",
+     "intitule": "État – TVA sur immobilisations",
+     "montant": "9 600"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "57 600"
+    },
+    {
+     "sens": "D",
+     "compte": "6811",
+     "intitule": "Dotations aux amortissements",
+     "montant": "12 000"
+    },
+    {
+     "sens": "C",
+     "compte": "28154",
+     "intitule": "Amortissements du matériel industriel",
+     "montant": "12 000"
+    }
+   ],
+   "justification": "Contrat du 1/7/N, machine de 180 000 € HT (5 ans, linéaire) ; 6 redevances semestrielles de 58 000 € HT d'avance (1/7 et 1/1) ; option de 48 000 € HT levée le 1/7/N+3, payée par chèque ; durée d'utilisation = durée restante sur la durée initiale. JLV (CA 50 000 000 €, bilan 25 000 000 €, 450 salariés) ne peut pas présenter d'annexe simplifiée. Annexe au 31/12/N+2 : valeur 180 000 ; redevances de l'exercice 116 000, cumul 174 000 ; amortissements de l'exercice 36 000, cumul 54 000 ; restant à 1 an 58 000 ; prix résiduel 48 000. Engagements : 8091 / 8016 58 000 ; 8026 / 8092 90 000. Amortissement N+3 : 48 000 ÷ 2 × 6/12 = 12 000.",
+   "source": "p. 4-6"
+  },
+  {
+   "partie": "Applications du cours",
+   "titre": "DCG · Véhicule utilitaire, dépôt, levée et cession",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "275",
+     "intitule": "Dépôts et cautionnements versés",
+     "montant": "1 500"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "1 500"
+    },
+    {
+     "sens": "D",
+     "compte": "6122",
+     "intitule": "Redevances de crédit-bail",
+     "montant": "5 000"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "État – TVA déductible",
+     "montant": "1 000"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "6 000"
+    },
+    {
+     "sens": "D",
+     "compte": "486",
+     "intitule": "Charges constatées d'avance",
+     "montant": "833"
+    },
+    {
+     "sens": "C",
+     "compte": "6122",
+     "intitule": "Redevances de crédit-bail",
+     "montant": "833"
+    }
+   ],
+   "justification": "Contrat du 01/03/N, véhicule de 20 000 € HT, redevance annuelle de 5 000 € HT d'avance le 1/3, option 3 000 € HT le 01/03/N+5, utilisation 9 ans au total. Levée : 2182 3 000 / 44562 600 / 512 2 100 / 275 1 500 ; amortissement N+5 : 3 000 ÷ 4 × 10/12 = 625 €. Cession le 31/12/N+7 pour 2 000 € HT : amortissements 625 + 750 × 2 = 2 125 ; VNC 875 ; résultat comptable et fiscal +1 125 € (512 2 400 / 757 2 000 / 44571 400 ; 681 / 28182 750 ; 657 875 et 28182 2 125 / 2182 3 000). Annexe au 31/12/N+2 : 20 000 ; redevances 5 000 et 10 000 ; amortissements 2 222 et 4 074 ; restant 5 000 à 1 an et 5 000 de 1 à 5 ans ; prix 3 000. Engagements : 8026 / 8092 13 704 ; 8091 / 8016 10 000.",
+   "source": "p. 6-8"
+  },
+  {
+   "partie": "Applications du cours",
+   "titre": "GASTON · Véhicule de tourisme",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6122",
+     "intitule": "Redevances de crédit-bail",
+     "montant": "1 440"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "1 440"
+    },
+    {
+     "sens": "D",
+     "compte": "2182",
+     "intitule": "Matériel de transport",
+     "montant": "1 440"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "1 440"
+    },
+    {
+     "sens": "D",
+     "compte": "6811",
+     "intitule": "Dotations aux amortissements",
+     "montant": "600"
+    },
+    {
+     "sens": "C",
+     "compte": "28182",
+     "intitule": "Amortissements du matériel de transport",
+     "montant": "600"
+    }
+   ],
+   "justification": "Voiture de 40 000 € TTC (< 20 g/km) au 1/3/n ; redevances le 1er de chaque mois 1 200 € HT (1 440 € TTC) sur 3 ans ; option 1 440 € TTC au 1/3/n+3 ; utilisation 5 ans. GASTON (70 salariés, bilan 9 000 000 €, CA 12 000 000 €) dépasse 2 seuils de la petite entreprise : annexe complète. Levée au 1/3/n+3 ; amortissement n+3 sur la durée résiduelle (5 − 3 = 2 ans) : 1 440 ÷ 2 × 10/12 = 600 €. Plafond fiscal 30 000 € : réintégration refaite (voir signalements) 6 667 − 5 000 = 1 667 €.",
+   "source": "p. 9-10"
+  },
+  {
+   "partie": "Applications du cours",
+   "titre": "DST ALPHA SERVICES · Serveur en crédit-bail",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "8026",
+     "intitule": "Engagement reçu pour l'utilisation en crédit-bail",
+     "montant": "30 000"
+    },
+    {
+     "sens": "C",
+     "compte": "8092",
+     "intitule": "Contrepartie 802",
+     "montant": "30 000"
+    },
+    {
+     "sens": "D",
+     "compte": "8091",
+     "intitule": "Contrepartie 801",
+     "montant": "30 000"
+    },
+    {
+     "sens": "C",
+     "compte": "8016",
+     "intitule": "Redevances crédit-bail restant à courir",
+     "montant": "30 000"
+    }
+   ],
+   "justification": "Serveur de 40 000 € HT (4 ans), redevance annuelle de 10 000 € HT d'avance le 1/1, option 2 000 € HT au 31/12/N+3. Au 31/12/N : 3 redevances restantes (30 000 €) ; VNC théorique 40 000 − 10 000 = 30 000 €. Le corrigé regroupe les deux engagements en une écriture 8026 / 8016.",
+   "source": "DST dossier 2"
+  },
+  {
+   "partie": "Applications du cours",
+   "titre": "Règle · BLACK EIGHT · Sujet DCG 2012 (dates remplacées)",
+   "lignes": [],
+   "justification": "Énoncé seul, sans corrigé dans le cours (années remplacées : 2011 → 2024, 2012 → 2025, 2014 → 2027, 2015 → 2028 ; CO2 180 → 100 g/km). SARL : CA 16 000 000 €, bilan 6 900 000 €, 60 salariés : 2 seuils de la petite entreprise dépassés, annexe développée. Véhicule de tourisme : 20 250 € HT, 5 ans, 48 mensualités à terme échu de 500 € HT le 1er du mois, option 3 000 € HT au 01/04/2028, base fiscale 18 300 €. Utilitaire : 33 600 € HT, 4 ans, 12 trimestrialités d'avance de 2 700 € HT (01/03, 01/06, 01/09, 01/12), option 9 000 € HT au 01/03/2027. Mes calculs (non vérifiés par le prof) au 31/12/2025, tourisme en TTC : valeur 24 300 ; redevances 7 200 et 5 400 ; amortissements 4 860 et 4 050 ; restant 7 200 à 1 an et 9 000 de 1 à 5 ans ; prix 3 600. Utilitaire : 33 600 ; 10 800 et 10 800 ; 8 400 et 7 000 ; restant 10 800 à 1 an ; prix 9 000. Levée du 01/04/2028 : 2182 / 512 3 600 TTC.",
+   "source": "p. 12"
+  }
+ ],
+ "cartes": [
+  {
+   "id": "cp-10-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Crédit-bail : définition ?",
+   "verso": "Location d'un bien acheté par une société de financement, contre des redevances, avec option d'achat.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-10-c02",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Les 3 issues du contrat ?",
+   "verso": "Lever l'option d'achat, restituer le bien, renouveler le contrat.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-10-c03",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Le bien en crédit-bail est-il à l'actif (PCG) ?",
+   "verso": "Non : il appartient au bailleur ; seules les redevances sont des charges.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2020-d1-q2",
+    "cp-2026-d1-q1"
+   ]
+  },
+  {
+   "id": "cp-10-c04",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Écriture de la redevance ?",
+   "verso": "6122 et 44566 au débit, 512 au crédit.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2020-d1-q6",
+    "cp-2026-d1-q4"
+   ]
+  },
+  {
+   "id": "cp-10-c05",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Principe IFRS qui inscrit le bien à l'actif ?",
+   "verso": "Prééminence de la réalité économique sur l'apparence (substance over form).",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2020-d1-q4"
+   ]
+  },
+  {
+   "id": "cp-10-c06",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Pourquoi le PCG n'inscrit pas le bien ?",
+   "verso": "Il privilégie l'aspect juridique : le droit de propriété.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2020-d1-q2",
+    "cp-2026-d1-q1"
+   ]
+  },
+  {
+   "id": "cp-10-c07",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Dépôt de garantie : écriture ?",
+   "verso": "275 au débit, 512 au crédit ; récupéré à la levée.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2026-d1-q4"
+   ]
+  },
+  {
+   "id": "cp-10-c08",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Redevance qui couvre en partie N+1 ?",
+   "verso": "Charge constatée d'avance : 486 / 6122 (indépendance des exercices).",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2020-d1-q6",
+    "cp-2026-d1-q6"
+   ]
+  },
+  {
+   "id": "cp-10-c09",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "5 informations de l'annexe ?",
+   "verso": "Valeur d'origine ; redevances payées ; amortissements théoriques ; redevances restantes (1 an, 1-5 ans, + 5 ans) ; prix résiduel.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2020-d1-q3",
+    "cp-2026-d1-q7"
+   ]
+  },
+  {
+   "id": "cp-10-c10",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Les 2 informations les plus importantes ?",
+   "verso": "Redevances restant à courir et prix de l'option, s'ils sont significatifs.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2020-d1-q3"
+   ]
+  },
+  {
+   "id": "cp-10-c11",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Seuils de la petite entreprise ?",
+   "verso": "Bilan ≤ 7 500 000 €, CA ≤ 15 000 000 €, ≤ 50 salariés (2 sur 3).",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-10-c12",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Seuils de la micro-entreprise ?",
+   "verso": "Bilan ≤ 450 000 €, CA ≤ 900 000 €, ≤ 10 salariés : dispense d'annexe.",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-10-c13",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Engagement donné en crédit-bail ?",
+   "verso": "Redevances restantes : 8091 / 8016.",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2020-d1-q3"
+   ]
+  },
+  {
+   "id": "cp-10-c14",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Engagement reçu en crédit-bail ?",
+   "verso": "Utilisation du bien : 8026 / 8092 (valeur − amortissements théoriques).",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-10-c15",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Comptabilité d'engagement obligatoire ?",
+   "verso": "Non : l'obligation est l'annexe ; la classe 8 est un outil de suivi.",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-10-c16",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Valeur d'entrée à la levée de l'option ?",
+   "verso": "Le prix de levée de l'option.",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-10-c17",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Durée d'amortissement après la levée ?",
+   "verso": "Durée probable d'utilisation ; sinon durée résiduelle.",
+   "source": "p. 3 ; p. 10"
+  },
+  {
+   "id": "cp-10-c18",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Cession du bien acquis : comptes ?",
+   "verso": "757 et 657 (plus 775 et 675).",
+   "source": "p. 4",
+   "tombe": [
+    "cp-2020-d1-q6"
+   ]
+  },
+  {
+   "id": "cp-10-c19",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Véhicule de tourisme : redevance HT ou TTC ?",
+   "verso": "TTC ; la base amortissable après levée aussi.",
+   "source": "p. 4",
+   "tombe": [
+    "cp-2020-d1-q6"
+   ]
+  },
+  {
+   "id": "cp-10-c20",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Redevance non déductible (véhicule de tourisme) ?",
+   "verso": "L'amortissement que le propriétaire aurait dû réintégrer.",
+   "source": "p. 4"
+  },
+  {
+   "id": "cp-10-c21",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Plafonds CO2 du cours ?",
+   "verso": "< 20 g : 30 000 ; 20-50 g : 20 300 ; 50-160 g : 18 300 ; ≥ 160 g : 9 900 €.",
+   "source": "p. 9"
+  },
+  {
+   "id": "cp-10-c22",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Amortissement dégressif après la levée ?",
+   "verso": "Non : réservé aux biens neufs.",
+   "source": "p. 6"
+  },
+  {
+   "id": "cp-10-c23",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Lease-back ?",
+   "verso": "Vendre un bien à un financeur et le reprendre aussitôt en crédit-bail.",
+   "source": "p. 10"
+  },
+  {
+   "id": "cp-10-c24",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Intérêt du lease-back ?",
+   "verso": "Obtenir des fonds sans emprunter, en gardant l'outil de production.",
+   "source": "p. 11"
+  },
+  {
+   "id": "cp-10-c25",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Événement majeur et inhabituel ?",
+   "verso": "Non lié à l'activité normale, assez important pour influencer l'appréciation des comptes.",
+   "source": "p. 4"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Redevances (6122), charge constatée d'avance, cession d'un véhicule",
+   "question": "Comptabiliser les opérations de 2019 sur le véhicule cédé et le véhicule pris en crédit-bail (loyer semestriel de 930 € TTC, CCA 930 × 2/6).",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.6",
+   "ref": "cp-2020-d1-q6",
+   "fois": 3
+  },
+  {
+   "regle": "Redevances (6122), charge constatée d'avance, cession d'un véhicule",
+   "question": "Écritures du chariot au 01/08/2025 : dépôt de garantie 5 000 (275) et 1re redevance 3 600 HT d'avance.",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "cp-2026-d1-q4",
+   "fois": 3
+  },
+  {
+   "regle": "Redevances (6122), charge constatée d'avance, cession d'un véhicule",
+   "question": "Clôture 2025 : charge constatée d'avance de 1 200 € (redevance du 01/11 qui couvre janvier 2026).",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.6",
+   "ref": "cp-2026-d1-q6",
+   "fois": 3
+  },
+  {
+   "regle": "Annexe du crédit-bail : valeur d'origine, amortissements théoriques, redevances payées et restantes, prix de l'option ; redevances en charges",
+   "question": "Informations à faire figurer dans les comptes sociaux pour un véhicule de tourisme pris en crédit-bail.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "cp-2020-d1-q3",
+   "fois": 2
+  },
+  {
+   "regle": "Le bien répond à la définition d'un actif mais le PCG impose les redevances en charges",
+   "question": "Le véhicule de tourisme pris en crédit-bail remplit-il les conditions d'activation du PCG ?",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "cp-2020-d1-q2",
+   "fois": 2
+  },
+  {
+   "regle": "Le bien répond à la définition d'un actif mais le PCG impose les redevances en charges",
+   "question": "Différence de traitement entre un entrepôt acheté et un chariot en crédit-bail.",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "cp-2026-d1-q1",
+   "fois": 2
+  },
+  {
+   "regle": "Annexe du crédit-bail : valeur d'origine, amortissements théoriques, redevances payées et restantes, prix de l'option ; redevances en charges",
+   "question": "Tableau d'annexe au 31/12/2025 : valeur 60 000, amortissement théorique 2 500, redevances payées 7 200, restant 14 400 à 1 an et 50 400 de 1 à 5 ans, option 6 000.",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.7",
+   "ref": "cp-2026-d1-q7",
+   "fois": 2
+  },
+  {
+   "regle": "Prééminence de la substance sur l'apparence (IFRS)",
+   "question": "Citer et expliquer le principe IFRS qui imposerait d'inscrire au bilan le véhicule pris en crédit-bail.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "cp-2020-d1-q4",
+   "fois": 1
+  }
+ ],
+ "points_cles": [
+  {
+   "texte": "PCG : bien non inscrit à l'actif (propriété) ; redevances 6122 + 44566 / 512 ; IFRS : substance over form."
+  },
+  {
+   "texte": "Dépôt de garantie 275 / 512, récupéré à la levée ; CCA 486 / 6122 pour la part de N+1."
+  },
+  {
+   "texte": "Annexe : valeur d'origine, redevances payées, amortissements théoriques, redevances restantes (1 an, 1-5 ans, + 5 ans), prix résiduel."
+  },
+  {
+   "texte": "Petite entreprise (≤ 7,5 M€ bilan, ≤ 15 M€ CA, ≤ 50 salariés) : redevances restantes et prix de l'option seulement."
+  },
+  {
+   "texte": "Classe 8 facultative : 8091 / 8016 (donné, redevances restantes) ; 8026 / 8092 (reçu, valeur − amortissements théoriques)."
+  },
+  {
+   "texte": "Levée : actif au prix de l'option, amorti sur la durée d'utilisation ou la durée résiduelle ; cession en 757 / 657."
+  },
+  {
+   "texte": "Véhicule de tourisme : redevance TTC ; réintégration = amortissement théorique au-delà du plafond CO2."
+  },
+  {
+   "texte": "Lease-back : trésorerie immédiate sans emprunt, plus-value imposable, information en annexe."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Définition, redevances, PCG et IFRS",
+   "parties": "p. 1-2"
+  },
+  {
+   "titre": "Annexe, seuils et engagements",
+   "parties": "p. 2-3, JLV"
+  },
+  {
+   "titre": "Levée, cession, véhicule de tourisme",
+   "parties": "p. 3-4, DCG, GASTON"
+  },
+  {
+   "titre": "Lease-back et BLACK EIGHT",
+   "parties": "p. 10-12"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "cp-10-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Les financements de la SAS Cobalt",
+   "duree": 180,
+   "documents": "Liste des comptes du plan comptable général, à l'exclusion de toute autre information. Calculatrice autorisée (session 2027).",
+   "consignes": "Le sujet comporte des dossiers indépendants. Toute information calculée doit être justifiée. Les écritures comptables doivent comporter les numéros et les noms des comptes et un libellé. Si le sujet vous conduit à formuler une hypothèse, mentionnez-la explicitement.",
+   "chapitres": [
+    "cp-10"
+   ],
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Le cadre du crédit-bail",
+     "points": 4,
+     "contexte": "Le dirigeant de la SAS Cobalt découvre le crédit-bail et vous interroge.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 1,
+       "texte": "Définir le crédit-bail et citer les issues possibles à la fin du contrat."
+      },
+      {
+       "num": "1.2",
+       "points": 1,
+       "texte": "Expliquer pourquoi, selon le PCG, la machine n'est pas inscrite à l'actif et pourquoi la redevance est une charge."
+      },
+      {
+       "num": "1.3",
+       "points": 1,
+       "texte": "Citer et expliquer le principe IFRS qui conduirait à inscrire le bien au bilan."
+      },
+      {
+       "num": "1.4",
+       "points": 1,
+       "texte": "Cobalt peut-elle présenter une annexe simplifiée ? Justifier."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "La machine en crédit-bail",
+     "points": 8,
+     "contexte": "La SAS Cobalt (clôture au 31/12 ; bilan 12 000 000 € ; CA 20 000 000 € ; 80 salariés) a signé le 01/04/N un contrat de crédit-bail pour une machine de 120 000 € HT, d'une durée d'utilisation de 5 ans (linéaire). Contrat de 4 ans ; 4 redevances annuelles de 33 000 € HT payables d'avance le 01/04 ; dépôt de garantie de 6 000 € versé le 01/04/N ; option d'achat de 9 000 € HT au 01/04/N+4, que Cobalt lèvera. TVA 20 %. Cobalt tient une comptabilité des engagements.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 1.5,
+       "texte": "Passer les écritures du 01/04/N."
+      },
+      {
+       "num": "2.2",
+       "points": 1,
+       "texte": "Passer l'écriture d'inventaire au 31/12/N et la justifier."
+      },
+      {
+       "num": "2.3",
+       "points": 2.5,
+       "texte": "Présenter le tableau de l'annexe au 31/12/N+1."
+      },
+      {
+       "num": "2.4",
+       "points": 1.5,
+       "texte": "Passer les écritures d'engagements hors bilan au 31/12/N+1 et dire si elles sont obligatoires."
+      },
+      {
+       "num": "2.5",
+       "points": 1.5,
+       "texte": "Comptabiliser la levée de l'option le 01/04/N+4 et l'amortissement de N+4 en justifiant la durée."
+      }
+     ]
+    },
+    {
+     "num": 3,
+     "titre": "La voiture de tourisme",
+     "points": 5,
+     "contexte": "Le 01/07/N, Cobalt a pris en crédit-bail une voiture de tourisme de 36 000 € TTC émettant 30 g de CO2 par km (plafond du cours : 20 300 €). Redevances mensuelles de 900 € TTC le 1er de chaque mois pendant 4 ans ; option de 2 400 € TTC au 01/07/N+4 ; durée d'utilisation prévue : 5 ans.",
+     "questions": [
+      {
+       "num": "3.1",
+       "points": 1,
+       "texte": "Passer l'écriture de la redevance du 01/07/N et la justifier."
+      },
+      {
+       "num": "3.2",
+       "points": 2,
+       "texte": "Calculer la fraction des redevances de N à réintégrer fiscalement."
+      },
+      {
+       "num": "3.3",
+       "points": 2,
+       "texte": "Comptabiliser la levée de l'option et l'amortissement de N+4."
+      }
+     ]
+    },
+    {
+     "num": 4,
+     "titre": "La cession-bail",
+     "points": 3,
+     "contexte": "Début N+1, Cobalt a un besoin urgent de trésorerie. Le 02/01/N+1, elle vend à une société de financement une presse acquise 300 000 € HT et amortie de 180 000 €, pour 200 000 € HT, et la reprend le jour même en crédit-bail : loyer mensuel de 4 000 € HT payé fin de mois pendant 4 ans, option symbolique de 2 000 € HT.",
+     "questions": [
+      {
+       "num": "4.1",
+       "points": 1.5,
+       "texte": "Passer les écritures de la cession et du premier loyer."
+      },
+      {
+       "num": "4.2",
+       "points": 1.5,
+       "texte": "Expliquer l'intérêt de l'opération, son résultat et l'information à donner dans l'annexe."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Contrat par lequel une société de financement achète un bien et le met à la disposition de l'entreprise contre des redevances : location avec option d'achat. À l'échéance : lever l'option pour un prix fixé d'avance, restituer le bien ou renouveler le contrat."
+     ],
+     "bareme": "0,5 + 0,5"
+    },
+    "1.2": {
+     "texte": [
+      "Le PCG privilégie l'aspect juridique : la machine appartient au bailleur tant que l'option n'est pas levée ; elle n'entre donc pas dans le bilan patrimonial de Cobalt.",
+      "La redevance est une ressource définitivement consommée sur l'exercice (le droit d'utiliser la machine pendant la période) : c'est une charge (6122)."
+     ],
+     "bareme": "0,5 + 0,5"
+    },
+    "1.3": {
+     "texte": [
+      "Prééminence de la réalité économique sur l'apparence juridique (substance over form) : Cobalt contrôle la machine et en tire des avantages économiques futurs comme si elle en était propriétaire ; en IFRS, elle l'inscrirait à l'actif."
+     ],
+     "bareme": "1"
+    },
+    "1.4": {
+     "texte": [
+      "Annexe simplifiée si l'entreprise ne dépasse pas 2 des 3 seuils : bilan 7 500 000 €, CA 15 000 000 €, 50 salariés. Cobalt les dépasse tous les trois (12 M€, 20 M€, 80 salariés) : annexe complète obligatoire."
+     ],
+     "bareme": "1"
+    },
+    "2.1": {
+     "texte": [
+      "Dépôt : 275 Dépôts et cautionnements versés au débit, 512 au crédit, 6 000 € (immobilisation financière récupérée à la levée).",
+      "Redevance : 6122 33 000 et 44566 6 600 au débit ; 512 39 600 au crédit."
+     ],
+     "bareme": "0,5 + 1"
+    },
+    "2.2": {
+     "texte": [
+      "La redevance du 01/04/N couvre la période du 01/04/N au 31/03/N+1 : 3 mois concernent N+1. Indépendance des exercices : 33 000 × 3/12 = 8 250 €.",
+      "31/12/N : 486 Charges constatées d'avance au débit, 6122 au crédit, 8 250 €."
+     ],
+     "bareme": "0,5 + 0,5"
+    },
+    "2.3": {
+     "texte": [
+      "Valeur d'origine : 120 000 €.",
+      "Redevances payées : de l'exercice N+1 33 000 € ; cumul des exercices précédents 33 000 €.",
+      "Amortissements théoriques (120 000 ÷ 5 = 24 000 par an) : de l'exercice 24 000 € ; cumul précédent (N, 9 mois) 18 000 €.",
+      "Redevances restantes (01/04/N+2 et 01/04/N+3) : à 1 an au plus 33 000 € ; de 1 à 5 ans 33 000 € ; plus de 5 ans 0.",
+      "Prix d'achat résiduel : 9 000 €."
+     ],
+     "bareme": "0,5 par colonne"
+    },
+    "2.4": {
+     "texte": [
+      "Engagement donné (redevances restantes) : 8091 au débit, 8016 au crédit, 66 000 €.",
+      "Engagement reçu (utilisation du bien) : 120 000 − 18 000 − 24 000 = 78 000 € : 8026 au débit, 8092 au crédit.",
+      "Facultatif : seule l'information en annexe est obligatoire ; la classe 8 permet un meilleur suivi des engagements."
+     ],
+     "bareme": "0,5 × 3"
+    },
+    "2.5": {
+     "texte": [
+      "01/04/N+4 : 2154 Matériel industriel 9 000 et 44562 1 800 au débit ; 275 6 000 et 512 4 800 au crédit (le dépôt de garantie est récupéré et s'impute sur le prix).",
+      "Rien n'est précisé : durée résiduelle d'utilisation = 5 − 4 = 1 an. Amortissement N+4 = 9 000 × 9/12 = 6 750 € : 6811 / 28154."
+     ],
+     "bareme": "0,75 + 0,75"
+    },
+    "3.1": {
+     "texte": [
+      "Véhicule de tourisme : TVA non récupérable, redevance comptabilisée TTC : 6122 au débit, 512 au crédit, 900 €."
+     ],
+     "bareme": "1"
+    },
+    "3.2": {
+     "texte": [
+      "Règle : la fraction de redevance égale à l'amortissement que le propriétaire aurait dû réintégrer n'est pas déductible.",
+      "Amortissement théorique N = 36 000 ÷ 5 × 6/12 = 3 600 € ; amortissement déductible = 20 300 ÷ 5 × 6/12 = 2 030 €.",
+      "Réintégration = 3 600 − 2 030 = 1 570 €."
+     ],
+     "bareme": "0,5 + 1 + 0,5"
+    },
+    "3.3": {
+     "texte": [
+      "01/07/N+4 : 2182 Matériel de transport au débit, 512 au crédit, 2 400 € TTC (base amortissable TTC).",
+      "Durée résiduelle : 5 − 4 = 1 an ; amortissement N+4 = 2 400 × 6/12 = 1 200 € : 6811 / 28182."
+     ],
+     "bareme": "1 + 1"
+    },
+    "4.1": {
+     "texte": [
+      "02/01/N+1 : 512 240 000 / 757 200 000 / 44571 40 000 ; sortie : 657 120 000 et 28154 180 000 / 2154 300 000.",
+      "31/01/N+1 : 6122 4 000 et 44566 800 / 512 4 800."
+     ],
+     "bareme": "1 + 0,5"
+    },
+    "4.2": {
+     "texte": [
+      "Intérêt : obtenir immédiatement 240 000 € de trésorerie sans emprunter, tout en continuant d'utiliser la presse.",
+      "Résultat de cession : 200 000 − 120 000 = 80 000 €, imposable (selon le cours, sans étalement possible).",
+      "Annexe : opération significative et fait marquant : bien vendu, prix de cession, résultat dégagé, imposition, et engagements hors bilan du contrat (redevances restantes, prix de l'option)."
+     ],
+     "bareme": "0,5 × 3"
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "GASTON 2), annexe au 31/12/n : cumul des exercices précédents 14 400 et 6 667 ; redevances de 1 à 5 ans 34 560 ; valeur d'origine 33 333.",
+   "raison": "Contrat signé en n : cumuls précédents = 0. Restent 26 redevances : 12 × 1 440 = 17 280 à 1 an et 14 × 1 440 = 20 160 de 1 à 5 ans. Le cours dit que la base est TTC (40 000 €), alors que la valeur d'origine écrite est HT ; l'amortissement 6 667 correspond à 40 000 ÷ 5 × 10/12."
+  },
+  {
+   "texte": "GASTON 2) : annexe complète « car 70 salariés et 12 000 000 € de CA ».",
+   "raison": "Le CA (12 M€) est sous le seuil de 15 M€ ; ce sont le bilan (9 M€ > 7,5 M€) et l'effectif (70 > 50) qui dépassent."
+  },
+  {
+   "texte": "GASTON 4) : réintégration = 14 400 − 6 667 = 7 733 €.",
+   "raison": "Selon la règle du cours (amortissement théorique non déductible au-delà du plafond) : 40 000 ÷ 5 × 10/12 = 6 667 ; plafond 30 000 ÷ 5 × 10/12 = 5 000 ; réintégration 1 667 €. Corrigé dans Verdict."
+  },
+  {
+   "texte": "JLV 4) : écritures d'engagements datées du 31/12/N au lieu du 31/12/N+2.",
+   "raison": "Coquille de date."
+  },
+  {
+   "texte": "DST ALPHA SERVICES : une seule écriture 8026 / 8016 pour l'engagement réciproque.",
+   "raison": "Le cours passe deux écritures (8026 / 8092 et 8091 / 8016)."
+  },
+  {
+   "texte": "BLACK EIGHT (sujet DCG 2012) : pas de corrigé ; note « 180 g/km par 100 g/kg ».",
+   "raison": "Sujet antérieur à 2019 : exclu de « Déjà tombé ». Mes calculs restent à vérifier ; « g/kg » est une coquille pour g/km."
+  },
+  {
+   "texte": "Lease-back : imposition « au taux de 25 % (sans étalement possible) » ; levée d'option avec le libellé « État TVA déductible » sur 44562.",
+   "raison": "Le taux d'IS peut changer selon la loi de finances. 44562 est la TVA sur immobilisations."
+  },
+  {
+   "texte": "Seuils de l'annexe et plafonds CO2 (30 000, 20 300, 18 300, 9 900 €).",
+   "raison": "Chiffres légaux susceptibles d'évoluer : à revérifier pour la session 2027."
+  },
+  {
+   "texte": "Annale 2020 1.2 : le corrigé officiel répond avec les art. 211-1 et 212-1 du PCG (définition et conditions d'activation d'un actif) et l'art. 212-5 (redevances en charges).",
+   "raison": "Ces articles ne figurent pas dans le cours : à connaître pour l'examen."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/cp-10-fiche.pdf",
+  "tombe": "docs/cp-10-tombe.pdf",
+  "sujet": "docs/cp-10-sujet.pdf",
+  "corrige": "docs/cp-10-corrige.pdf"
+ }
+}

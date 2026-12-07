@@ -1,0 +1,644 @@
+{
+ "version": 1,
+ "maj": "2026-12-05",
+ "aide": "Index des chapitres. Un chapitre avec contenu a un fichier data/<matière>/<id>.json (voir MAJ.md). Un chapitre peut avoir des sous-chapitres (champ sous : [{id, num, titre}]). annales : chemin de data/annales/<matière>.json quand l'index des annales existe, sinon null. calculs (chapitres de droit fiscal) : types de calcul du jour débloqués par le chapitre (voir MAJ.md).",
+ "matieres": [
+  {
+   "id": "so",
+   "ue": "UE2",
+   "nom": "Droit des sociétés",
+   "court": "Sociétés",
+   "fiches": true,
+   "calcul": "Pas de calcul",
+   "chapitres": [
+    {
+     "id": "so-01",
+     "num": "1",
+     "titre": "La notion de société",
+     "contenu": true
+    },
+    {
+     "id": "so-02",
+     "num": "2",
+     "titre": "La société-contrat",
+     "contenu": true
+    },
+    {
+     "id": "so-03",
+     "num": "3",
+     "titre": "La société, personne juridique",
+     "contenu": true,
+     "sous": [
+      {
+       "id": "so-03a",
+       "num": "3a",
+       "titre": "La naissance de la société"
+      },
+      {
+       "id": "so-03b",
+       "num": "3b",
+       "titre": "Le fonctionnement : dirigeants et associés"
+      },
+      {
+       "id": "so-03c",
+       "num": "3c",
+       "titre": "Les contrôles de la société"
+      },
+      {
+       "id": "so-03d",
+       "num": "3d",
+       "titre": "La disparition de la société"
+      }
+     ]
+    },
+    {
+     "id": "so-04",
+     "num": "4",
+     "titre": "La société sans personnalité juridique",
+     "contenu": true
+    },
+    {
+     "id": "so-05",
+     "num": "5",
+     "titre": "La SARL",
+     "contenu": true,
+     "sous": [
+      {
+       "id": "so-05a",
+       "num": "5a",
+       "titre": "Constituer une SARL"
+      },
+      {
+       "id": "so-05b",
+       "num": "5b",
+       "titre": "Le fonctionnement de la SARL"
+      },
+      {
+       "id": "so-05c",
+       "num": "5c",
+       "titre": "Transformation et dissolution de la SARL"
+      }
+     ]
+    },
+    {
+     "id": "so-06",
+     "num": "6",
+     "titre": "L'EURL",
+     "contenu": true
+    },
+    {
+     "id": "so-07",
+     "num": "7",
+     "titre": "La SA",
+     "contenu": true,
+     "sous": [
+      {
+       "id": "so-07a",
+       "num": "7a",
+       "titre": "SA : règles communes"
+      },
+      {
+       "id": "so-07b",
+       "num": "7b",
+       "titre": "La SA classique (conseil d'administration)"
+      },
+      {
+       "id": "so-07c",
+       "num": "7c",
+       "titre": "La SA moderne (directoire et conseil de surveillance)"
+      }
+     ]
+    },
+    {
+     "id": "so-08",
+     "num": "8",
+     "titre": "La SAS",
+     "contenu": true
+    },
+    {
+     "id": "so-09",
+     "num": "9",
+     "titre": "La SASU",
+     "contenu": true
+    },
+    {
+     "id": "so-10",
+     "num": "10",
+     "titre": "La SNC",
+     "contenu": true
+    },
+    {
+     "id": "so-11",
+     "num": "11",
+     "titre": "La société civile de droit commun",
+     "contenu": true
+    },
+    {
+     "id": "so-12",
+     "num": "12",
+     "titre": "Les valeurs mobilières",
+     "contenu": true
+    },
+    {
+     "id": "so-13",
+     "num": "13",
+     "titre": "L'économie sociale et solidaire",
+     "contenu": true
+    },
+    {
+     "id": "so-14",
+     "num": "14",
+     "titre": "L'association",
+     "contenu": true
+    },
+    {
+     "id": "so-15",
+     "num": "15",
+     "titre": "La coopérative",
+     "contenu": true
+    },
+    {
+     "id": "so-16",
+     "num": "16",
+     "titre": "La SCA",
+     "contenu": true
+    },
+    {
+     "id": "so-17",
+     "num": "17",
+     "titre": "Les sociétés d'exercice libéral",
+     "contenu": true
+    },
+    {
+     "id": "so-18",
+     "num": "18",
+     "titre": "Les sociétés civiles à statut particulier",
+     "contenu": true
+    },
+    {
+     "id": "so-19",
+     "num": "19",
+     "titre": "Les sociétés agricoles",
+     "contenu": true
+    },
+    {
+     "id": "so-20",
+     "num": "20",
+     "titre": "Le GIE",
+     "contenu": true
+    },
+    {
+     "id": "so-21",
+     "num": "21",
+     "titre": "Les entreprises en difficulté",
+     "contenu": true,
+     "sous": [
+      {
+       "id": "so-21a",
+       "num": "21a",
+       "titre": "Prévention et procédures amiables"
+      },
+      {
+       "id": "so-21b",
+       "num": "21b",
+       "titre": "Sauvegarde, redressement et liquidation"
+      }
+     ]
+    },
+    {
+     "id": "so-22",
+     "num": "22",
+     "titre": "Le droit pénal des groupements d'affaires",
+     "contenu": true,
+     "sous": [
+      {
+       "id": "so-22a",
+       "num": "22a",
+       "titre": "Droit pénal général et procédure pénale"
+      },
+      {
+       "id": "so-22b",
+       "num": "22b",
+       "titre": "Les infractions des affaires et des sociétés"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fs",
+   "ue": "UE4",
+   "nom": "Droit fiscal",
+   "court": "Fiscal",
+   "fiches": true,
+   "calcul": "Calculatrice interdite (maintenu en 2027)",
+   "chapitres": [
+    {
+     "id": "fs-01",
+     "num": "1",
+     "titre": "Introduction générale à la fiscalité",
+     "contenu": true
+    },
+    {
+     "id": "fs-02",
+     "num": "2 à 6",
+     "titre": "La TVA",
+     "contenu": true,
+     "calculs": [
+      "tva-liquidation",
+      "tva-exigibilite",
+      "tva-coef"
+     ],
+     "sous": [
+      {
+       "id": "fs-02a",
+       "num": "2a",
+       "titre": "Principes et champ d'application"
+      },
+      {
+       "id": "fs-02b",
+       "num": "2b",
+       "titre": "Territorialité"
+      },
+      {
+       "id": "fs-02c",
+       "num": "2c",
+       "titre": "TVA exigible"
+      },
+      {
+       "id": "fs-02d",
+       "num": "2d",
+       "titre": "TVA déductible"
+      },
+      {
+       "id": "fs-02e",
+       "num": "2e",
+       "titre": "Déclaration et paiement"
+      }
+     ]
+    },
+    {
+     "id": "fs-03",
+     "num": "7 à 13",
+     "titre": "Les bénéfices industriels et commerciaux (BIC)",
+     "contenu": true,
+     "calculs": [
+      "rf-passage",
+      "pv-pro"
+     ],
+     "sous": [
+      {
+       "id": "fs-03a",
+       "num": "3a",
+       "titre": "Imposition du résultat : principes"
+      },
+      {
+       "id": "fs-03b",
+       "num": "3b",
+       "titre": "Champ d'application des BIC"
+      },
+      {
+       "id": "fs-03c",
+       "num": "3c",
+       "titre": "Imposition des produits"
+      },
+      {
+       "id": "fs-03d",
+       "num": "3d",
+       "titre": "Charges décaissées"
+      },
+      {
+       "id": "fs-03e",
+       "num": "3e",
+       "titre": "Amortissements, dépréciations, provisions"
+      },
+      {
+       "id": "fs-03f",
+       "num": "3f",
+       "titre": "Plus et moins-values"
+      },
+      {
+       "id": "fs-03g",
+       "num": "3g",
+       "titre": "Régimes et résultat imposable"
+      }
+     ]
+    },
+    {
+     "id": "fs-04",
+     "num": "14 à 18",
+     "titre": "L'impôt sur les sociétés (IS)",
+     "contenu": true,
+     "calculs": [
+      "is-calcul",
+      "deficit-report",
+      "pv-pro"
+     ],
+     "sous": [
+      {
+       "id": "fs-04a",
+       "num": "4a",
+       "titre": "Champ d'application de l'IS"
+      },
+      {
+       "id": "fs-04b",
+       "num": "4b",
+       "titre": "Assiette de l'IS"
+      },
+      {
+       "id": "fs-04c",
+       "num": "4c",
+       "titre": "Plus et moins-values à l'IS"
+      },
+      {
+       "id": "fs-04d",
+       "num": "4d",
+       "titre": "Liquidation, paiement et déficits"
+      },
+      {
+       "id": "fs-04e",
+       "num": "4e",
+       "titre": "Aides fiscales"
+      }
+     ]
+    },
+    {
+     "id": "fs-05",
+     "num": "19 à 23",
+     "titre": "L'impôt sur le revenu (IR)",
+     "contenu": true,
+     "calculs": [
+      "ir-bareme"
+     ],
+     "sous": [
+      {
+       "id": "fs-05a",
+       "num": "5a",
+       "titre": "Champ de l'IR, foyer fiscal et quotient familial"
+      },
+      {
+       "id": "fs-05b",
+       "num": "5b",
+       "titre": "Revenus d'activité : TS, BNC, BA"
+      },
+      {
+       "id": "fs-05c",
+       "num": "5c",
+       "titre": "Revenus du patrimoine : RF et RCM"
+      },
+      {
+       "id": "fs-05d",
+       "num": "5d",
+       "titre": "Plus-values des particuliers"
+      },
+      {
+       "id": "fs-05e",
+       "num": "5e",
+       "titre": "Liquidation et paiement de l'IR"
+      }
+     ]
+    },
+    {
+     "id": "fs-06",
+     "num": "24 à 25",
+     "titre": "Droits d'enregistrement et IFI",
+     "contenu": true,
+     "sous": [
+      {
+       "id": "fs-06a",
+       "num": "6a",
+       "titre": "Droits d'enregistrement"
+      },
+      {
+       "id": "fs-06b",
+       "num": "6b",
+       "titre": "Impôt sur la fortune immobilière (IFI)"
+      }
+     ]
+    },
+    {
+     "id": "fs-07",
+     "num": "26 à 27",
+     "titre": "Impôts locaux et taxes sur les salaires",
+     "contenu": true,
+     "sous": [
+      {
+       "id": "fs-07a",
+       "num": "7a",
+       "titre": "Impôts locaux"
+      },
+      {
+       "id": "fs-07b",
+       "num": "7b",
+       "titre": "Taxes assises sur les salaires"
+      }
+     ]
+    },
+    {
+     "id": "fs-08",
+     "num": "28",
+     "titre": "Le contrôle fiscal",
+     "contenu": true,
+     "sous": [
+      {
+       "id": "fs-08a",
+       "num": "8a",
+       "titre": "Les procédures de contrôle"
+      },
+      {
+       "id": "fs-08b",
+       "num": "8b",
+       "titre": "Rectification, sanctions et recours"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fi",
+   "ue": "UE6",
+   "nom": "Finance d'entreprise",
+   "court": "Finance",
+   "fiches": true,
+   "calcul": "Calculatrice autorisée (mode examen ou type collège)",
+   "chapitres": [
+    {
+     "id": "fi-01",
+     "num": "1",
+     "titre": "La démarche de diagnostic financier et extra-financier",
+     "contenu": true
+    },
+    {
+     "id": "fi-02",
+     "num": "2",
+     "titre": "L'analyse de l'activité",
+     "contenu": true
+    },
+    {
+     "id": "fi-03",
+     "num": "3",
+     "titre": "Appréhender la rentabilité et les risques",
+     "contenu": true
+    },
+    {
+     "id": "fi-04",
+     "num": "4",
+     "titre": "L'analyse de la structure financière",
+     "contenu": true,
+     "sous": [
+      {
+       "id": "fi-04a",
+       "num": "4a",
+       "titre": "Construire le bilan fonctionnel"
+      },
+      {
+       "id": "fi-04b",
+       "num": "4b",
+       "titre": "FRNG, BFR et trésorerie"
+      }
+     ]
+    },
+    {
+     "id": "fi-05",
+     "num": "5",
+     "titre": "L'analyse par les tableaux de flux",
+     "contenu": true,
+     "sous": [
+      {
+       "id": "fi-05a",
+       "num": "5a",
+       "titre": "Le tableau des emplois et des ressources"
+      },
+      {
+       "id": "fi-05b",
+       "num": "5b",
+       "titre": "Les tableaux de flux de trésorerie"
+      }
+     ]
+    },
+    {
+     "id": "fi-06",
+     "num": "6",
+     "titre": "L'analyse par les ratios",
+     "contenu": true
+    },
+    {
+     "id": "fi-07",
+     "num": "7",
+     "titre": "Le diagnostic de performance durable",
+     "contenu": true
+    }
+   ]
+  },
+  {
+   "id": "cp",
+   "ue": "UE10",
+   "nom": "Comptabilité approfondie",
+   "court": "Compta appro",
+   "fiches": false,
+   "calcul": "Calculatrice autorisée à partir de 2027",
+   "chapitres": [
+    {
+     "id": "cp-01",
+     "num": "1",
+     "titre": "La constitution des sociétés",
+     "contenu": true
+    },
+    {
+     "id": "cp-02",
+     "num": "2",
+     "titre": "L'augmentation de capital",
+     "contenu": true
+    },
+    {
+     "id": "cp-03",
+     "num": "3",
+     "titre": "La réduction et l'amortissement du capital",
+     "contenu": true
+    },
+    {
+     "id": "cp-04",
+     "num": "4",
+     "titre": "L'affectation du résultat",
+     "contenu": true
+    },
+    {
+     "id": "cp-05",
+     "num": "5",
+     "titre": "Les provisions réglementées",
+     "contenu": true
+    },
+    {
+     "id": "cp-06",
+     "num": "6",
+     "titre": "Les provisions pour risques et charges",
+     "contenu": true
+    },
+    {
+     "id": "cp-07",
+     "num": "7",
+     "titre": "Les événements postérieurs à la clôture",
+     "contenu": true
+    },
+    {
+     "id": "cp-08",
+     "num": "8",
+     "titre": "Les passifs éventuels et engagements hors bilan",
+     "contenu": true
+    },
+    {
+     "id": "cp-09",
+     "num": "9",
+     "titre": "Les contrats à long terme",
+     "contenu": true
+    },
+    {
+     "id": "cp-10",
+     "num": "10",
+     "titre": "Le crédit-bail mobilier",
+     "contenu": true
+    },
+    {
+     "id": "cp-11",
+     "num": "11",
+     "titre": "L'emprunt obligataire",
+     "contenu": true
+    },
+    {
+     "id": "cp-12",
+     "num": "12",
+     "titre": "L'évaluation des titres",
+     "contenu": true,
+     "sous": [
+      {
+       "id": "cp-12a",
+       "num": "12a",
+       "titre": "Classement des titres et règles communes"
+      },
+      {
+       "id": "cp-12b",
+       "num": "12b",
+       "titre": "Les titres de participation"
+      },
+      {
+       "id": "cp-12c",
+       "num": "12c",
+       "titre": "TIAP et autres titres immobilisés"
+      },
+      {
+       "id": "cp-12d",
+       "num": "12d",
+       "titre": "Les valeurs mobilières de placement"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "annales": {
+  "fi": "data/annales/fi.json",
+  "so": "data/annales/so.json",
+  "fs": "data/annales/fs.json",
+  "cp": "data/annales/cp.json"
+ }
+}

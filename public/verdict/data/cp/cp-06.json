@@ -1,0 +1,1323 @@
+{
+ "id": "cp-06",
+ "matiere": "cp",
+ "num": "6",
+ "titre": "Les provisions pour risques et charges",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 6 - Compta appro (scan 24 p.) + Provisions, PROVISIONS EPC Corrigé, Corrigé des applications, DST dossier 1",
+  "pages": 24
+ },
+ "inventaire": {
+  "definitions": [
+   "provision",
+   "dette",
+   "passif",
+   "obligation",
+   "obligation implicite",
+   "passif éventuel",
+   "provision pour litige",
+   "pour garantie",
+   "pour restructuration",
+   "pour retraite",
+   "pour impôt"
+  ],
+  "regles": [
+   "3 conditions du passif",
+   "5 conditions de la provision",
+   "actuelle à la clôture",
+   "probabilité à l'arrêté",
+   "sans contrepartie",
+   "estimation fiable sinon annexe",
+   "meilleure estimation",
+   "plus probable / espérance",
+   "annexe état des provisions",
+   "restructuration : décision, plan, annonce",
+   "coûts inclus/exclus",
+   "art. 323-5, 323-7",
+   "retraite : référence/option, changement de méthode rétrospectif",
+   "provision impôt : 2 cas",
+   "passif éventuel : 2 cas"
+  ],
+  "articles": [
+   "212-1 (211-1)",
+   "323-5",
+   "323-7",
+   "335-1"
+  ],
+  "chiffres": [
+   "2002"
+  ],
+  "formules": [
+   "espérance mathématique",
+   "dotation = provision nécessaire − existante",
+   "contrat déficitaire : perte totale − perte constatée"
+  ],
+  "exemples": [
+   "litige 5 000/40 000",
+   "TV 650 000",
+   "DRO SART",
+   "ELECTRO-PLUS",
+   "Électro-Logis",
+   "BAROZ",
+   "ALBATROS",
+   "BÉTA",
+   "TOP PROVISIONS",
+   "tableau p. 15",
+   "Provision ou non ? 10 cas",
+   "Deville",
+   "ALPHATECH",
+   "DST ALPHA SERVICES dossier 1"
+  ],
+  "pieges": [
+   "publicité/formation",
+   "lettre en N+1",
+   "honoraires",
+   "plus-value non déduite",
+   "110 pour les droits antérieurs"
+  ]
+ },
+ "ecritures": [
+  {
+   "partie": "I. Passif et provision",
+   "titre": "Règle · Provision et dette",
+   "lignes": [],
+   "justification": "Une provision est un passif dont l'échéance OU le montant n'est pas fixé avec précision. Une dette a une échéance et un montant précis.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2023-d4-q1",
+    "cp-2023-d4-q2"
+   ]
+  },
+  {
+   "partie": "I. Passif et provision",
+   "titre": "Règle · Définition du passif (art. 212-1 du PCG)",
+   "lignes": [],
+   "justification": "Élément du patrimoine ayant une valeur économique négative pour l'entité : une obligation à l'égard d'un tiers dont il est probable ou certain qu'elle provoquera une sortie de ressources au bénéfice de ce tiers, sans contrepartie au moins équivalente attendue de celui-ci. Obligation d'ordre légal, réglementaire ou contractuel (lien de droit : le créancier peut exiger du débiteur de donner, faire ou ne pas faire). Trois conditions : obligation envers un tiers (déterminé ou non, individuel ou collectif) ; sortie de ressources probable ou certaine ; sans contrepartie.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2021-d5-q1"
+   ]
+  },
+  {
+   "partie": "II. Les 5 conditions et l'évaluation",
+   "titre": "Règle · Les 5 conditions cumulatives d'une provision",
+   "lignes": [],
+   "justification": "1) Obligation envers un tiers : juridique (légale, réglementaire, contractuelle) ou implicite (pratiques passées, politique affichée, engagements publics : ex. politique de dépollution). 2) Obligation actuelle : fait générateur avant la clôture, appréciée à la date de clôture (et non plus à l'arrêté) : indépendance des exercices. 3) Sortie de ressources certaine ou probable, appréciée à la date d'arrêté des comptes, et sans contrepartie équivalente : interdit de provisionner les charges de l'exercice suivant (entretien, formation, déménagement, marketing, publicité déjà décidés). 4) Estimation fiable : si impossible (exceptionnel), pas de provision mais information en annexe. 5) Montant ou échéance non fixés de façon précise, sinon dette ou charge à payer.",
+   "source": "p. 1-2",
+   "tombe": [
+    "cp-2023-d4-q1",
+    "cp-2023-d4-q2"
+   ]
+  },
+  {
+   "partie": "II. Les 5 conditions et l'évaluation",
+   "titre": "Règle · Pourquoi des règles plus strictes",
+   "lignes": [],
+   "justification": "Avant 2002, une simple prévision de dépenses (publicité) entraînait une provision qui jouait le rôle de réserves : prudence utilisée de façon excessive, voire abusive. Avec les 5 conditions, l'indépendance des exercices est renforcée (seules les obligations nées avant la clôture) et la prudence ne peut plus faire l'objet d'abus.",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2023-d4-q1"
+   ]
+  },
+  {
+   "partie": "II. Les 5 conditions et l'évaluation",
+   "titre": "Règle · Évaluation : meilleure estimation",
+   "lignes": [],
+   "justification": "Montant = meilleure estimation de la sortie de ressources nécessaire pour éteindre l'obligation. Obligation unique avec plusieurs hypothèses : la plus probable (litige fournisseur : 10 % 5 000 €, 90 % 40 000 € → 40 000 €). Grand nombre d'obligations similaires : espérance mathématique (50 000 TV garanties 2 ans : 80 % sans panne, 15 % 20 €, 5 % 200 € → 50 000 × 0,15 × 20 + 50 000 × 0,05 × 200 = 650 000 €).",
+   "source": "p. 2"
+  },
+  {
+   "partie": "II. Les 5 conditions et l'évaluation",
+   "titre": "Règle · Annexe : état des provisions",
+   "lignes": [],
+   "justification": "Pour chaque catégorie : valeur à l'ouverture et à la clôture, dotations, montants utilisés, montants non utilisés repris. Si significatif : nature de l'obligation et dépenses attendues, incertitudes sur montants et échéances, montant de tout remboursement attendu.",
+   "source": "p. 3"
+  },
+  {
+   "partie": "III. Litiges et garanties",
+   "titre": "Dotation à une provision pour risques",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions d'exploitation",
+     "montant": "montant estimé (ou complément)"
+    },
+    {
+     "sens": "C",
+     "compte": "1511",
+     "intitule": "Provisions pour litiges (1512 garanties, 1516 pertes sur contrats, 1518 autres)",
+     "montant": "montant estimé"
+    }
+   ],
+   "justification": "À la clôture, pour le montant de la meilleure estimation connue à la date d'arrêté des comptes. Si une provision existe, on ne dote que le complément (ELECTRO-PLUS : 138 600 − 100 000 = 38 600). Événement majeur et inhabituel : 6875 Dotations aux provisions exceptionnelles.",
+   "source": "p. 4-5",
+   "tombe": [
+    "cp-2023-d4-q1",
+    "cp-2023-d4-q2"
+   ]
+  },
+  {
+   "partie": "III. Litiges et garanties",
+   "titre": "Dénouement du litige en N+1",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "648",
+     "intitule": "Charge (indemnité versée)",
+     "montant": "montant de la condamnation"
+    },
+    {
+     "sens": "C",
+     "compte": "4286",
+     "intitule": "Autres charges à payer",
+     "montant": "montant de la condamnation"
+    },
+    {
+     "sens": "D",
+     "compte": "4286",
+     "intitule": "Autres charges à payer",
+     "montant": "montant"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "montant"
+    },
+    {
+     "sens": "D",
+     "compte": "1511",
+     "intitule": "Provisions pour litiges",
+     "montant": "provision"
+    },
+    {
+     "sens": "C",
+     "compte": "7815",
+     "intitule": "Reprises sur provisions d'exploitation",
+     "montant": "provision"
+    }
+   ],
+   "justification": "DRO SART : charge réelle 28 000 en N+1 et reprise de la provision de 30 000 : effet net N+1 = + 2 000.",
+   "source": "p. 4"
+  },
+  {
+   "partie": "III. Litiges et garanties",
+   "titre": "Règle · Provision pour garantie (1512)",
+   "lignes": [],
+   "justification": "Passif destiné à couvrir le coût estimé des réparations, remplacements ou interventions gratuites que l'entreprise devra faire après la vente, en vertu de ses obligations contractuelles ou légales de garantie. Ventes de N avant la clôture, rien attendu des clients, méthode statistique (espérance mathématique).",
+   "source": "p. 5"
+  },
+  {
+   "partie": "IV. Restructuration",
+   "titre": "Règle · Provision pour restructuration (1522) : conditions",
+   "lignes": [],
+   "justification": "Opérations de restructuration : arrêt d'une branche, fermeture d'un site, délocalisation. Passif si : obligation envers des tiers, née d'une décision de l'organe compétent, matérialisée avant la clôture par l'annonce aux tiers concernés, sans contrepartie attendue d'eux. Plan formalisé et détaillé : activité concernée, principaux sites, localisation, fonction et nombre approximatif de salariés indemnisés, dépenses, date de mise en œuvre. Annonce publique ou aux représentants des salariés (CSE) suffisante ; l'information individuelle n'est pas exigée ; le conseil d'administration seul ne suffit pas (pas d'annonce aux tiers).",
+   "source": "p. 6 ; Deville",
+   "tombe": [
+    "cp-sz27-d2-q4",
+    "cp-sz27-d2-q5",
+    "cp-sz27-d2-q6"
+   ]
+  },
+  {
+   "partie": "IV. Restructuration",
+   "titre": "Règle · Provision pour restructuration : coûts",
+   "lignes": [],
+   "justification": "Seulement les dépenses nécessairement entraînées par la restructuration et non liées aux activités futures (PCG art. 323-5). Inclus : indemnités de fin de contrat de travail, indemnités de rupture avec un fournisseur, de résiliation du bail, remise en état des locaux, déménagement et mise au rebut des biens non réutilisés. Exclus : formation et déménagement du personnel conservé, déménagement des biens réutilisés, informatique, marketing, honoraires de conseil, pertes d'exploitation futures (contrepartie ou activité future). Les profits de cession attendus ne sont pas déduits (art. 323-7) ; une perte sur stock est une dépréciation d'actif.",
+   "source": "p. 6-7 ; Deville",
+   "tombe": [
+    "cp-sz27-d2-q4",
+    "cp-sz27-d2-q5",
+    "cp-sz27-d2-q6"
+   ]
+  },
+  {
+   "partie": "IV. Restructuration",
+   "titre": "Dotation pour restructuration",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions d'exploitation (6875 si majeur et inhabituel)",
+     "montant": "coûts retenus"
+    },
+    {
+     "sens": "C",
+     "compte": "1522",
+     "intitule": "Provisions pour restructuration",
+     "montant": "coûts retenus"
+    }
+   ],
+   "justification": "Deville : 200 000 + 3 000 + 10 000 + 12 000 = 225 000 €.",
+   "source": "Deville",
+   "tombe": [
+    "cp-sz27-d2-q4",
+    "cp-sz27-d2-q5",
+    "cp-sz27-d2-q6"
+   ]
+  },
+  {
+   "partie": "V. Retraite",
+   "titre": "Règle · Provision pour retraite (1521) : principe",
+   "lignes": [],
+   "justification": "Obligations légales ou contractuelles donnant au personnel des droits à la retraite ou d'autres avantages postérieurs à l'emploi (assurance vie, couverture médicale). Les droits des salariés actifs augmentent avec l'ancienneté mais ne sont que probables (ne pas décéder avant, être présent au départ). Deux traitements : information en annexe (option) ou provision (méthode de référence). Bonus fiscal : dotations non déductibles ; indemnités de départ déductibles l'année du versement.",
+   "source": "p. 8 ; BÉTA",
+   "tombe": [
+    "cp-2021-d5-q1",
+    "cp-2021-d5-q2",
+    "cp-2021-d5-q3",
+    "cp-2021-d5-q4",
+    "cp-2021-d5-q5"
+   ]
+  },
+  {
+   "partie": "V. Retraite",
+   "titre": "Passage de l'annexe à la provision (changement de méthode)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "110",
+     "intitule": "Report à nouveau (droits des exercices antérieurs)",
+     "montant": "engagement au 31/12/N−1"
+    },
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions (droits acquis en N)",
+     "montant": "variation de N"
+    },
+    {
+     "sens": "C",
+     "compte": "1521",
+     "intitule": "Provisions pour retraite",
+     "montant": "engagement au 31/12/N"
+    }
+   ],
+   "justification": "Changement de méthode comptable (adoption de la méthode de référence), appliqué rétrospectivement : l'engagement antérieur est imputé sur les capitaux propres à l'ouverture, pas sur le résultat de N. BAROZ : 110 800 000 ; 6815 20 000 ; 1521 820 000. BÉTA : 140 000 et 25 000 (total 165 000).",
+   "source": "p. 8 ; BÉTA",
+   "tombe": [
+    "cp-2021-d5-q1",
+    "cp-2021-d5-q2",
+    "cp-2021-d5-q3",
+    "cp-2021-d5-q4",
+    "cp-2021-d5-q5"
+   ]
+  },
+  {
+   "partie": "VI. Impôt et passif éventuel",
+   "titre": "Règle · Provision pour impôt (1523)",
+   "lignes": [],
+   "justification": "Charge probable d'impôt rattachable à l'exercice mais différée, dont la prise en compte définitive dépend des résultats futurs : vérification fiscale en cours laissant prévoir un redressement jugé justifié ; étalement de l'imposition d'une plus-value nette à court terme d'indemnisation d'expropriation ou de sinistre.",
+   "source": "p. 9"
+  },
+  {
+   "partie": "VI. Impôt et passif éventuel",
+   "titre": "Redressement fiscal : provision puis paiement",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions",
+     "montant": "rappel + pénalités"
+    },
+    {
+     "sens": "C",
+     "compte": "1523",
+     "intitule": "Provisions pour impôts",
+     "montant": "rappel + pénalités"
+    },
+    {
+     "sens": "D",
+     "compte": "6952",
+     "intitule": "Impôt sur les sociétés (rappel)",
+     "montant": "rappel d'IS"
+    },
+    {
+     "sens": "D",
+     "compte": "6582",
+     "intitule": "Pénalités",
+     "montant": "pénalités"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "total"
+    },
+    {
+     "sens": "D",
+     "compte": "1523",
+     "intitule": "Provisions pour impôts",
+     "montant": "provision"
+    },
+    {
+     "sens": "C",
+     "compte": "7815",
+     "intitule": "Reprises sur provisions",
+     "montant": "provision"
+    }
+   ],
+   "justification": "ALBATROS : proposition de rectification du 15/12/N, IS 15 000 + pénalités 3 000, risque probable (70 %) : provision 18 000. Paiement en septembre N+1, puis reprise au 31/12/N+1. Gain de cause : simple reprise.",
+   "source": "p. 9-10"
+  },
+  {
+   "partie": "VI. Impôt et passif éventuel",
+   "titre": "Règle · Passif éventuel",
+   "lignes": [],
+   "justification": "Une condition du passif manque : pas de comptabilisation, seulement une information en annexe (description, montant en jeu, raisons de la non-sortie de ressources). Cas 1 : obligation potentielle, confirmée seulement par des événements futurs incertains hors du contrôle de l'entité (loi pas encore votée ; lettre de licenciement envoyée en N+1 ; restructuration annoncée au CSE en N+1). Cas 2 : obligation dont la sortie de ressources n'est pas probable (litige que l'avocat pense gagner ; caution dont la mise en jeu est peu probable).",
+   "source": "p. 10 et 15"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "DRO SART · Litige prud'homal (EPC)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions",
+     "montant": "20 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1511",
+     "intitule": "Provisions pour litiges",
+     "montant": "20 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions (avocat 01/02/N+1)",
+     "montant": "5 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1511",
+     "intitule": "Provisions pour litiges",
+     "montant": "5 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions (jugement 25/03/N+1)",
+     "montant": "5 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1511",
+     "intitule": "Provisions pour litiges",
+     "montant": "5 000"
+    },
+    {
+     "sens": "D",
+     "compte": "648",
+     "intitule": "Indemnité",
+     "montant": "28 000"
+    },
+    {
+     "sens": "C",
+     "compte": "4286",
+     "intitule": "Autres charges à payer",
+     "montant": "28 000"
+    },
+    {
+     "sens": "D",
+     "compte": "4286",
+     "intitule": "Autres charges à payer",
+     "montant": "28 000"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "28 000"
+    },
+    {
+     "sens": "D",
+     "compte": "1511",
+     "intitule": "Provisions pour litiges",
+     "montant": "30 000"
+    },
+    {
+     "sens": "C",
+     "compte": "7815",
+     "intitule": "Reprises sur provisions",
+     "montant": "30 000"
+    }
+   ],
+   "justification": "Lettre 1/11/N, prud'hommes saisis 1/12/N, arrêté des comptes 01/04/N+1 : la provision au 31/12/N retient le dernier montant connu avant l'arrêté (jugement du 25/03 : 30 000). Appel : cour d'appel 1/07/N+1 : 28 000, payé le 1/08. Résultat : N − 30 000 ; N+1 − 28 000 + 30 000. Si deux hypothèses (80 % 30 000, 20 % 20 000) : la plus probable, 30 000.",
+   "source": "p. 3-4"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "ELECTRO-PLUS · Garantie (espérance mathématique)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions",
+     "montant": "38 600"
+    },
+    {
+     "sens": "C",
+     "compte": "1512",
+     "intitule": "Provisions pour garanties données aux clients",
+     "montant": "38 600"
+    }
+   ],
+   "justification": "12 000 lave-linges, garantie 1 an : 88 % sans défaut ; 9 % × 45 € ; 3 % × 250 € : 48 600 + 90 000 = 138 600 € ; provision existante 100 000 € : dotation 38 600 €.",
+   "source": "p. 5"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "Électro-Logis SA · Restructuration",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions",
+     "montant": "590 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1522",
+     "intitule": "Provisions pour restructuration",
+     "montant": "590 000"
+    }
+   ],
+   "justification": "Plan détaillé arrêté par le CA le 15/11/N, présenté au CSE et aux salariés le 10/12/N : conditions remplies. Retenus : indemnités 450 000 + reclassement et formation du personnel licencié 80 000 + résiliation du bail 60 000 = 590 000. Exclus : honoraires d'avocat du PSE 30 000 (ils ont une contrepartie : correction du prof ; l'exemple imprimé disait 620 000), déménagement vers le site central 35 000, formation du personnel conservé 25 000, marketing 15 000, pertes d'exploitation 50 000.",
+   "source": "p. 6-7"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "BAROZ / BÉTA · Première provision pour retraite",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions",
+     "montant": "20 000"
+    },
+    {
+     "sens": "D",
+     "compte": "110",
+     "intitule": "Report à nouveau",
+     "montant": "800 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1521",
+     "intitule": "Provisions pour retraite",
+     "montant": "820 000"
+    }
+   ],
+   "justification": "BAROZ : engagements 800 000 (31/12/N−1) puis 820 000 (31/12/N). BÉTA (IDR, actuaire) : 140 000 puis 165 000 : 110 140 000 et 6815 25 000.",
+   "source": "p. 8 et IDR"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "DST ALPHA SERVICES · Litige et garantie",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions",
+     "montant": "16 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1511",
+     "intitule": "Provisions pour litiges",
+     "montant": "10 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1512",
+     "intitule": "Provisions pour garanties données aux clients",
+     "montant": "6 000"
+    }
+   ],
+   "justification": "Salarié licencié en septembre N, prud'hommes, 15 000 € réclamés, montant le plus probable 10 000 € ; garantie 12 mois, coûts statistiques 6 000 €, pas de provision antérieure.",
+   "source": "DST dossier 1"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "ALPHATECH · Litige, garantie, restructuration, contrat déficitaire",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions",
+     "montant": "75 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1511",
+     "intitule": "Provisions pour litiges",
+     "montant": "75 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions",
+     "montant": "57 600"
+    },
+    {
+     "sens": "C",
+     "compte": "1512",
+     "intitule": "Provisions pour garanties",
+     "montant": "57 600"
+    },
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions",
+     "montant": "180 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1522",
+     "intitule": "Provisions pour restructuration",
+     "montant": "180 000"
+    },
+    {
+     "sens": "D",
+     "compte": "4181",
+     "intitule": "Clients – factures à établir",
+     "montant": "300 000"
+    },
+    {
+     "sens": "C",
+     "compte": "704",
+     "intitule": "Travaux",
+     "montant": "250 000"
+    },
+    {
+     "sens": "C",
+     "compte": "4458",
+     "intitule": "TVA à régulariser",
+     "montant": "50 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions",
+     "montant": "30 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1516",
+     "intitule": "Provisions pour pertes sur contrats",
+     "montant": "30 000"
+    }
+   ],
+   "justification": "Litige : 80 % de condamnation, 75 000 €. Garantie : 4 % × 12 000 × 120 € = 57 600 €. Restructuration : 180 000 € d'indemnités (la formation des 5 reclassés, 10 000 €, a une contrepartie). Contrat GOMORA : prix 400 000, coût 480 000 : perte 80 000 ; avancement 300 ÷ 480 = 62,5 % ; CA 250 000 ; perte déjà constatée 50 000 ; provision 30 000. Si la restructuration est majeure et inhabituelle : 6875.",
+   "source": "Corrigé des applications"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "Provision ou non ? · Les 10 cas",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions (cas 7 : caution)",
+     "montant": "engagement"
+    },
+    {
+     "sens": "C",
+     "compte": "1518",
+     "intitule": "Autres provisions pour risques",
+     "montant": "engagement"
+    },
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions (cas 9 : litige)",
+     "montant": "20 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1511",
+     "intitule": "Provisions pour litiges",
+     "montant": "20 000"
+    }
+   ],
+   "justification": "1 travaux (devis signé) : contrepartie, EHB. 2 lettre de licenciement en N+1 : passif éventuel. 3 déménagement de locaux réutilisés : contrepartie. 4 publicité N+1 : contrepartie. 5 résiliation de bail : 30 000 + 10 000 + 3 000 = 43 000 (les 20 000 de biens réutilisés exclus). 6 caution, mise en jeu peu probable : passif éventuel. 7 caution certaine, échéance inconnue : provision 1518. 8 litige peu probable : passif éventuel. 9 litige 80 % : provision 20 000. 10 mise en conformité légale : contrepartie, pas de provision.",
+   "source": "PROVISIONS EPC Corrigé"
+  }
+ ],
+ "cartes": [
+  {
+   "id": "cp-06-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Provision ?",
+   "verso": "Passif dont l'échéance ou le montant n'est pas fixé avec précision.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2023-d4-q1",
+    "cp-2023-d4-q2"
+   ]
+  },
+  {
+   "id": "cp-06-c02",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Différence provision / dette ?",
+   "verso": "La dette a une échéance et un montant précis.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-06-c03",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Trois conditions du passif ?",
+   "verso": "Obligation envers un tiers ; sortie de ressources probable ou certaine ; sans contrepartie au moins équivalente.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2021-d5-q1"
+   ]
+  },
+  {
+   "id": "cp-06-c04",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Les 5 conditions d'une provision ?",
+   "verso": "Obligation envers un tiers, actuelle, sortie sans contrepartie, estimation fiable, montant ou échéance imprécis.",
+   "source": "p. 1-2"
+  },
+  {
+   "id": "cp-06-c05",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Obligation actuelle : appréciée à quelle date ?",
+   "verso": "À la date de clôture (fait générateur avant la clôture).",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-06-c06",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Probabilité de la sortie de ressources : à quelle date ?",
+   "verso": "À la date d'arrêté des comptes.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-06-c07",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Obligation implicite ?",
+   "verso": "Née des pratiques passées, d'une politique affichée ou d'engagements publics (ex. dépollution).",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-06-c08",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Évaluation, obligation unique ?",
+   "verso": "L'hypothèse la plus probable.",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-06-c09",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Évaluation, nombreuses obligations similaires ?",
+   "verso": "Espérance mathématique (pondération des hypothèses).",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-06-c10",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Publicité, formation, entretien décidés pour N+1 : provision ?",
+   "verso": "Non : contrepartie attendue (charge de N+1).",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-06-c11",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Comptes litige / garantie / restructuration / retraite / impôt ?",
+   "verso": "1511 / 1512 / 1522 / 1521 / 1523 (numéros du cours).",
+   "source": "p. 3-9"
+  },
+  {
+   "id": "cp-06-c12",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Restructuration : quand naît l'obligation ?",
+   "verso": "À l'annonce avant la clôture aux tiers (CSE ou publique) d'un plan formalisé et détaillé décidé par l'organe compétent.",
+   "source": "p. 6",
+   "tombe": [
+    "cp-sz27-d2-q4",
+    "cp-sz27-d2-q5",
+    "cp-sz27-d2-q6"
+   ]
+  },
+  {
+   "id": "cp-06-c13",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Restructuration : formation du personnel conservé ?",
+   "verso": "Exclue : liée aux activités futures, contrepartie.",
+   "source": "p. 6",
+   "tombe": [
+    "cp-sz27-d2-q4",
+    "cp-sz27-d2-q5",
+    "cp-sz27-d2-q6"
+   ]
+  },
+  {
+   "id": "cp-06-c14",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Restructuration : plus-value de cession attendue ?",
+   "verso": "Non déduite de la provision (comptabilisée séparément).",
+   "source": "Deville"
+  },
+  {
+   "id": "cp-06-c15",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Retraite : méthode de référence ?",
+   "verso": "La provision ; l'information en annexe est l'option.",
+   "source": "p. 8",
+   "tombe": [
+    "cp-2021-d5-q1",
+    "cp-2021-d5-q2",
+    "cp-2021-d5-q3",
+    "cp-2021-d5-q4",
+    "cp-2021-d5-q5"
+   ]
+  },
+  {
+   "id": "cp-06-c16",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Passage annexe → provision retraite : droits antérieurs ?",
+   "verso": "Débités au 110 (capitaux propres) ; droits de N en dotation.",
+   "source": "p. 8",
+   "tombe": [
+    "cp-2021-d5-q1",
+    "cp-2021-d5-q2",
+    "cp-2021-d5-q3",
+    "cp-2021-d5-q4",
+    "cp-2021-d5-q5"
+   ]
+  },
+  {
+   "id": "cp-06-c17",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Passif éventuel ?",
+   "verso": "Obligation potentielle ou sortie non probable : pas comptabilisé, mentionné en annexe.",
+   "source": "p. 10"
+  },
+  {
+   "id": "cp-06-c18",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Lettre de licenciement envoyée en N+1 ?",
+   "verso": "Pas d'obligation actuelle : passif éventuel.",
+   "source": "PROVISIONS EPC Corrigé"
+  },
+  {
+   "id": "cp-06-c19",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Reprise d'une provision : compte ?",
+   "verso": "7815 Reprises sur provisions d'exploitation.",
+   "source": "p. 4"
+  },
+  {
+   "id": "cp-06-c20",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Restructuration majeure et inhabituelle : dotation ?",
+   "verso": "6875 Dotations aux provisions exceptionnelles.",
+   "source": "Corrigé des applications"
+  },
+  {
+   "id": "cp-06-c21",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Contrat déficitaire : provision ?",
+   "verso": "Perte totale − perte déjà constatée à l'avancement (GOMORA : 80 000 − 50 000 = 30 000, 1516).",
+   "source": "Corrigé des applications"
+  },
+  {
+   "id": "cp-06-c22",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Provision pour impôt : deux situations ?",
+   "verso": "Redressement attendu jugé justifié ; étalement de la plus-value d'expropriation ou de sinistre.",
+   "source": "p. 9"
+  },
+  {
+   "id": "cp-06-c23",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Pourquoi les 5 conditions (depuis 2002) ?",
+   "verso": "Éviter les provisions-réserves : indépendance des exercices renforcée, prudence sans abus.",
+   "source": "p. 3",
+   "tombe": [
+    "cp-2023-d4-q1"
+   ]
+  },
+  {
+   "id": "cp-06-c24",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Caution dont la mise en jeu devient probable ?",
+   "verso": "Provision 1518 Autres provisions pour risques.",
+   "source": "p. 15"
+  },
+  {
+   "id": "cp-06-c25",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Retraite : dotations fiscalement déductibles ?",
+   "verso": "Non ; l'indemnité est déductible l'année du versement.",
+   "source": "p. 8"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Engagements de retraite : passif, changement de méthode vers la provision, impact sur le report à nouveau, écritures et annexe",
+   "question": "Engagements de retraite : caractériser le passif, qualifier le changement, effets, écritures, annexe.",
+   "annee": 2021,
+   "dossier": 5,
+   "numero": "5.1 à 5.5",
+   "ref": "cp-2021-d5-q1",
+   "fois": 5
+  },
+  {
+   "regle": "Provision pour restructuration : décision et annonce avant la clôture ; classement au compte de résultat ; écriture",
+   "question": "Qualifier une restructuration, évaluer la provision, classer et comptabiliser.",
+   "annee": 2027,
+   "dossier": 2,
+   "numero": "2.4 à 2.6 (sujet zéro 2027)",
+   "ref": "cp-sz27-d2-q4",
+   "fois": 3
+  },
+  {
+   "regle": "Provision pour litige : principe de prudence et classement (1511)",
+   "question": "Principe sous-jacent et classement de la provision pour litige.",
+   "annee": 2023,
+   "dossier": 4,
+   "numero": "4.1-4.2",
+   "ref": "cp-2023-d4-q1",
+   "fois": 2
+  },
+  {
+   "regle": "Provision pour perte de change (1515), écarts de conversion (notion hors de ce cours)",
+   "question": "Justifier la provision pour pertes de change ; dettes en devises.",
+   "annee": 2022,
+   "dossier": 3,
+   "numero": "3.1 à 3.3",
+   "ref": "cp-2022-d3-q1",
+   "fois": 2
+  },
+  {
+   "regle": "EPC lié à un litige : ajustement de la provision",
+   "question": "Événements postérieurs à la clôture (condamnation).",
+   "annee": 2023,
+   "dossier": 4,
+   "numero": "4.3",
+   "ref": "cp-2023-d4-q3",
+   "fois": 1
+  },
+  {
+   "regle": "Provision pour gros entretien / composants (notion hors de ce cours)",
+   "question": "Comparer les traitements de la révision.",
+   "annee": 2019,
+   "dossier": 1,
+   "numero": "3 (sujet zéro)",
+   "ref": "cp-sz-d1-q3",
+   "fois": 1
+  }
+ ],
+ "points_cles": [
+  {
+   "texte": "Provision = passif à échéance ou montant imprécis ; passif = obligation envers un tiers, sortie probable ou certaine, sans contrepartie."
+  },
+  {
+   "texte": "5 conditions : tiers, actuelle (clôture), sortie sans contrepartie (probabilité à l'arrêté), estimation fiable, imprécision."
+  },
+  {
+   "texte": "Une hypothèse la plus probable pour une obligation unique ; espérance mathématique pour des obligations nombreuses."
+  },
+  {
+   "texte": "6815 / 151x à la dotation, 151x / 7815 à la reprise ; le dernier montant connu avant l'arrêté des comptes est retenu."
+  },
+  {
+   "texte": "Restructuration : annonce aux tiers avant la clôture + plan détaillé ; seulement les coûts sans contrepartie et non liés à l'avenir."
+  },
+  {
+   "texte": "Retraite : méthode de référence = provision ; antérieur au 110, année en dotation."
+  },
+  {
+   "texte": "Passif éventuel : obligation potentielle ou sortie non probable : annexe seulement."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Définitions et 5 conditions",
+   "parties": "Parties I à V (p. 1-3) + Provision ou non ?"
+  },
+  {
+   "titre": "Litiges et garanties",
+   "parties": "DRO SART, ELECTRO-PLUS, TOP PROVISIONS"
+  },
+  {
+   "titre": "Restructuration",
+   "parties": "Électro-Logis, Deville"
+  },
+  {
+   "titre": "Retraite, impôt, passif éventuel",
+   "parties": "BAROZ, BÉTA, ALBATROS, tableau p. 15"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "cp-06-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Les risques de la SA Horizon",
+   "duree": 180,
+   "documents": "Liste des comptes du plan comptable général, à l'exclusion de toute autre information. Calculatrice autorisée (session 2027).",
+   "consignes": "Le sujet comporte des dossiers indépendants. Toute information calculée doit être justifiée. Les écritures comptables doivent comporter les numéros et les noms des comptes et un libellé. Si le sujet vous conduit à formuler une hypothèse, mentionnez-la explicitement.",
+   "chapitres": [
+    "cp-06"
+   ],
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Provision ou non ?",
+     "points": 6,
+     "contexte": "La SA Horizon clôture le 31/12/N ; ses comptes sont arrêtés le 15/03/N+1. a) Le 20/12/N, elle a signé un contrat d'entretien de ses machines pour des travaux en février N+1 (25 000 €). b) Un salarié a été convoqué à un entretien préalable le 15/12/N ; la lettre de licenciement est partie le 8/01/N+1 ; l'avocat évalue l'indemnité probable à 12 000 €. c) Une loi promulguée en N impose une mise aux normes de ses ateliers en N+1 (40 000 €). d) En mars N, Horizon s'est portée caution d'un client pour un emprunt dont le capital restant dû est de 250 000 € au 31/12/N ; le client est placé en redressement judiciaire en février N+1 et la mise en jeu de la caution est jugée fort probable. e) Un fournisseur l'a assignée en N devant le tribunal de commerce pour 50 000 € ; l'avocat estime à 90 % les chances de gagner. f) Une facture d'achat de 18 000 € reçue le 28/12/N est payable à 60 jours.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 1,
+       "texte": "Situation a : provision ou non ? Justifier."
+      },
+      {
+       "num": "1.2",
+       "points": 1,
+       "texte": "Situation b."
+      },
+      {
+       "num": "1.3",
+       "points": 1,
+       "texte": "Situation c."
+      },
+      {
+       "num": "1.4",
+       "points": 1,
+       "texte": "Situation d : traitement et écriture éventuelle."
+      },
+      {
+       "num": "1.5",
+       "points": 1,
+       "texte": "Situation e."
+      },
+      {
+       "num": "1.6",
+       "points": 1,
+       "texte": "Situation f."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Litige et garantie",
+     "points": 7,
+     "contexte": "En septembre N, un client blessé dans le magasin d'Horizon a assigné la société et réclame 60 000 €. Au 31/12/N, l'avocat retient deux hypothèses : 70 % de chances d'une condamnation à 35 000 €, 30 % à 15 000 €. Le 20/02/N+1, le tribunal condamne Horizon à 40 000 € ; elle ne fait pas appel et paie le 30/04/N+1. Par ailleurs, Horizon a vendu 25 000 appareils en N, garantis 1 an : 90 % ne présentent aucun défaut, 7 % un défaut mineur (30 € par appareil), 3 % un défaut majeur (150 €). La provision pour garantie existante est de 140 000 €.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 2,
+       "texte": "Analyser le litige au regard des conditions de constitution d'une provision et indiquer le montant à retenir au 31/12/N avant le jugement."
+      },
+      {
+       "num": "2.2",
+       "points": 2,
+       "texte": "Indiquer l'incidence du jugement du 20/02/N+1 et passer les écritures de N et de N+1."
+      },
+      {
+       "num": "2.3",
+       "points": 1.5,
+       "texte": "Calculer et comptabiliser la provision pour garantie au 31/12/N."
+      },
+      {
+       "num": "2.4",
+       "points": 1.5,
+       "texte": "Présenter l'incidence de ces provisions sur le résultat et le bilan de N, et l'information à donner en annexe."
+      }
+     ]
+    },
+    {
+     "num": 3,
+     "titre": "Restructuration",
+     "points": 4,
+     "contexte": "Le conseil d'administration d'Horizon a approuvé le 25/11/N un plan détaillé de fermeture du site de Lyon (sites, postes, coûts, calendrier) ; le plan a été présenté au CSE le 12/12/N ; les lettres individuelles partiront en janvier N+1. Coûts prévus : indemnités de licenciement 320 000 € ; indemnité de résiliation du bail 40 000 € ; déménagement du matériel réutilisé 18 000 € ; formation du personnel conservé 12 000 € ; honoraires du cabinet de conseil 15 000 € ; pertes d'exploitation du site jusqu'à la fermeture 60 000 € ; mise au rebut du matériel non réutilisable 4 000 € ; plus-value attendue sur la cession d'un matériel 9 000 €.",
+     "questions": [
+      {
+       "num": "3.1",
+       "points": 1.5,
+       "texte": "Vérifier que les conditions d'une provision pour restructuration sont remplies et préciser son fait générateur."
+      },
+      {
+       "num": "3.2",
+       "points": 1.5,
+       "texte": "Déterminer le montant de la provision en justifiant chaque exclusion."
+      },
+      {
+       "num": "3.3",
+       "points": 1,
+       "texte": "Comptabiliser la provision."
+      }
+     ]
+    },
+    {
+     "num": 4,
+     "titre": "Engagements de retraite",
+     "points": 3,
+     "contexte": "Jusqu'ici, Horizon indiquait ses indemnités de départ à la retraite dans l'annexe. Elle décide de les provisionner à la clôture de N. Engagement actuariel : 260 000 € au 31/12/N−1 ; 290 000 € au 31/12/N.",
+     "questions": [
+      {
+       "num": "4.1",
+       "points": 1,
+       "texte": "Qualifier cette décision comptable."
+      },
+      {
+       "num": "4.2",
+       "points": 1,
+       "texte": "Indiquer ses effets sur le résultat et les capitaux propres."
+      },
+      {
+       "num": "4.3",
+       "points": 1,
+       "texte": "Passer l'écriture au 31/12/N."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Obligation envers le prestataire, mais la dépense aura une contrepartie (les travaux) : pas de sortie sans contrepartie, donc pas de passif ni de provision. Charge de N+1 ; engagement hors bilan à mentionner en annexe s'il est significatif."
+     ],
+     "bareme": "1"
+    },
+    "1.2": {
+     "texte": [
+      "L'obligation naît de la lettre de licenciement, envoyée en N+1 : au 31/12/N, l'obligation n'est que potentielle. Pas de provision ; passif éventuel à mentionner en annexe s'il est significatif."
+     ],
+     "bareme": "1"
+    },
+    "1.3": {
+     "texte": [
+      "Obligation légale actuelle (loi promulguée en N), sortie certaine et fiable, mais la dépense a une contrepartie : la mise aux normes améliore le matériel. Pas de provision."
+     ],
+     "bareme": "1"
+    },
+    "1.4": {
+     "texte": [
+      "Obligation contractuelle actuelle (caution signée en N) ; à la date d'arrêté, la mise en jeu est fort probable ; sortie sans contrepartie (rien ne sera rendu) ; montant fiable (contrat) ; échéance inconnue : provision.",
+      "31/12/N : 6815 Dotations aux provisions au débit, 1518 Autres provisions pour risques au crédit, 250 000 €."
+     ],
+     "bareme": "0,5 + 0,5"
+    },
+    "1.5": {
+     "texte": [
+      "Obligation actuelle (litige né en N), mais la sortie de ressources n'est pas probable (90 % de chances de gagner : hypothèse la plus probable 0 €). Passif éventuel : information en annexe (nature du litige, montant en jeu, raisons)."
+     ],
+     "bareme": "1"
+    },
+    "1.6": {
+     "texte": [
+      "Montant et échéance précis (facture, 60 jours) : c'est une dette fournisseur (401), pas une provision."
+     ],
+     "bareme": "1"
+    },
+    "2.1": {
+     "texte": [
+      "Obligation envers le client née en N (accident et assignation) ; sortie de ressources probable (avis de l'avocat) ; sans contrepartie (rien n'est attendu du client) ; estimation fiable par l'avocat ; montant et date du jugement incertains : provision pour litige.",
+      "Obligation unique avec plusieurs hypothèses : on retient la plus probable, 35 000 €."
+     ],
+     "bareme": "1,5 + 0,5"
+    },
+    "2.2": {
+     "texte": [
+      "Le jugement intervient entre la clôture et l'arrêté (15/03/N+1) et concerne un litige existant au 31/12/N : il faut ajuster la provision au dernier montant connu, 40 000 €.",
+      "31/12/N : 6815 au débit, 1511 Provisions pour litiges au crédit, 40 000 €.",
+      "N+1 (jugement accepté) : charge de l'indemnité au débit, 4286 Autres charges à payer au crédit, 40 000 € ; 30/04/N+1 : 4286 au débit, 512 au crédit, 40 000 € ; reprise : 1511 au débit, 7815 Reprises sur provisions au crédit, 40 000 €."
+     ],
+     "bareme": "0,5 analyse, 0,5 N, 1 N+1."
+    },
+    "2.3": {
+     "texte": [
+      "Nombreuses obligations similaires : espérance mathématique. 25 000 × 7 % × 30 = 52 500 € ; 25 000 × 3 % × 150 = 112 500 € ; total 165 000 €.",
+      "Provision existante 140 000 € : dotation 25 000 €. 31/12/N : 6815 au débit, 1512 Provisions pour garanties données aux clients au crédit, 25 000 €."
+     ],
+     "bareme": "1 + 0,5"
+    },
+    "2.4": {
+     "texte": [
+      "Résultat N : charges d'exploitation + 40 000 + 25 000 (+ 250 000 pour la caution du dossier 1). Bilan : provisions pour risques au passif, entre capitaux propres et dettes : 1511 40 000 ; 1512 165 000.",
+      "Annexe : état des provisions (ouverture, dotations, utilisations, reprises, clôture) ; pour les montants significatifs, nature de l'obligation, incertitudes, remboursement attendu."
+     ],
+     "bareme": "0,75 + 0,75"
+    },
+    "3.1": {
+     "texte": [
+      "Décision de l'organe compétent (CA du 25/11/N), plan formalisé et détaillé, annonce aux représentants des salariés avant la clôture (CSE du 12/12/N) : l'obligation existe au 31/12/N. L'information individuelle n'est pas exigée. Sortie certaine sans contrepartie, montant fiable (plan chiffré), échéance imprécise : provision.",
+      "Fait générateur : la présentation au CSE du 12/12/N (le CA seul ne suffit pas : pas d'annonce aux tiers)."
+     ],
+     "bareme": "1 + 0,5"
+    },
+    "3.2": {
+     "calculs": [
+      {
+       "titre": "Provision pour restructuration",
+       "colonnes": [
+        "Coût",
+        "Retenu",
+        "Motif"
+       ],
+       "lignes": [
+        [
+         "Indemnités de licenciement",
+         "320 000",
+         "sans contrepartie"
+        ],
+        [
+         "Résiliation du bail",
+         "40 000",
+         "sans contrepartie"
+        ],
+        [
+         "Mise au rebut",
+         "4 000",
+         "biens non réutilisés"
+        ],
+        [
+         "Déménagement du matériel réutilisé",
+         "exclu",
+         "contrepartie (réutilisation)"
+        ],
+        [
+         "Formation du personnel conservé",
+         "exclu",
+         "activité future"
+        ],
+        [
+         "Honoraires de conseil",
+         "exclu",
+         "prestation rémunérée : contrepartie"
+        ],
+        [
+         "Pertes d'exploitation futures",
+         "exclu",
+         "activité future"
+        ],
+        [
+         "Plus-value de cession",
+         "non déduite",
+         "profit comptabilisé séparément"
+        ],
+        [
+         "Total",
+         "364 000",
+         ""
+        ]
+       ]
+      }
+     ],
+     "texte": [],
+     "bareme": "1,5"
+    },
+    "3.3": {
+     "texte": [
+      "31/12/N : 6815 Dotations aux provisions au débit, 1522 Provisions pour restructuration au crédit, 364 000 € (6875 si l'opération est majeure et inhabituelle)."
+     ],
+     "bareme": "1"
+    },
+    "4.1": {
+     "texte": [
+      "Passer de l'information en annexe à la provision, c'est adopter la méthode de référence : changement de méthode comptable, appliqué de manière rétrospective."
+     ],
+     "bareme": "1"
+    },
+    "4.2": {
+     "texte": [
+      "Engagement antérieur (260 000 €) imputé sur les capitaux propres à l'ouverture (report à nouveau), sans passer par le résultat ; seuls les droits acquis en N (30 000 €) sont une charge de N."
+     ],
+     "bareme": "1"
+    },
+    "4.3": {
+     "texte": [
+      "31/12/N : 110 Report à nouveau 260 000 et 6815 Dotations aux provisions 30 000 au débit ; 1521 Provisions pour retraite 290 000 au crédit."
+     ],
+     "bareme": "1"
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "Électro-Logis (p. 7) : provision de 620 000 € incluant 30 000 € d'honoraires d'avocats.",
+   "raison": "Corrigé dans Verdict : 590 000 € (le prof exclut les honoraires, qui ont une contrepartie)."
+  },
+  {
+   "texte": "IDR BÉTA, corrigé manuscrit (p. 12) : 6815 / 1511 140 000 et 6815 / 1511 25 000.",
+   "raison": "Le texte du cours dit d'imputer les 140 000 € sur les capitaux propres (110) et d'utiliser la provision pour retraite (1521 dans le cours) : 110 140 000 + 6815 25 000 / 1521 165 000."
+  },
+  {
+   "texte": "Numéros de comptes du cours : 1521 retraite, 1522 restructuration, 1523 impôts.",
+   "raison": "Douteux : dans la liste du PCG, ce sont 153 (pensions ; le corrigé officiel 2021 utilise 1531), 154 (restructurations) et 155 (impôts). Vérifier avec la liste du PCG fournie à l'examen."
+  },
+  {
+   "texte": "Définition du passif citée comme art. 212-1 (p. 1) puis art. 211-1 (IDR).",
+   "raison": "Deux numéros différents pour la même définition."
+  },
+  {
+   "texte": "Provision ou non ? cas 2 : réponse manuscrite « oui car 3C ».",
+   "raison": "Le corrigé du prof dit le contraire : lettre en N+1, passif éventuel, pas de provision."
+  },
+  {
+   "texte": "Provision ou non ? cas 7 : la version imprimée ajoute un produit attendu de 200 000 € du recours ; le corrigé ne chiffre pas la provision.",
+   "raison": "Le cours indique seulement de mentionner en annexe « le montant de tout remboursement attendu »."
+  },
+  {
+   "texte": "ALBATROS (p. 10) : comptes manuscrits 6952 et 6582 peu lisibles.",
+   "raison": "Lecture incertaine du scan, gardée telle quelle."
+  },
+  {
+   "texte": "TOP PROVISIONS (p. 13) : énoncé sans corrigé.",
+   "raison": "Réponses à construire avec le cours (DRO SART suit la même logique)."
+  },
+  {
+   "texte": "Corrigé des applications, contrat GOMORA : degré d'avancement écrit « 300/380 ».",
+   "raison": "300 ÷ 480 = 62,5 % (le résultat est juste)."
+  },
+  {
+   "texte": "Pages 19 à 24 du scan : impression du fichier PROVISIONS EPC Corrigé (texte identique) ; les cas EPC (TIPHON, AUX BEAUX FRUITS) sont traités au chapitre 7.",
+   "raison": "Pas de doublon."
+  },
+  {
+   "texte": "Annales : pertes de change (2022) et gros entretien (sujet zéro) sont tombés sur les provisions mais ne figurent pas dans ce cours.",
+   "raison": "Signalé sans être ajouté."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/cp-06-fiche.pdf",
+  "tombe": "docs/cp-06-tombe.pdf",
+  "sujet": "docs/cp-06-sujet.pdf",
+  "corrige": "docs/cp-06-corrige.pdf"
+ }
+}

@@ -1,0 +1,662 @@
+{
+ "id": "so-17",
+ "matiere": "so",
+ "num": "17",
+ "titre": "Les sociétés d'exercice libéral",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 17 : les SEL (partie théorique, partie pratique corrigée : SELAFA Riber, SELARL Quinte et Pence)"
+ },
+ "inventaire": {
+  "definitions": [
+   "SEL, exercer en libéral [b1,b3]"
+  ],
+  "regles": [
+   "Professions, formes [b2,b4]",
+   "Immatriculation [b5]",
+   "Associés, capital [b6,b7]",
+   "Responsabilité [b8]",
+   "Direction [b9]",
+   "Comptes courants, exclusion, cession [b10,b11]",
+   "Tableau des SEL, conventions [b12,b13]",
+   "SEPEL, SPFPL [b14,b15]"
+  ],
+  "exemples": [
+   "Riber [b16]",
+   "Quinte et Pence [b17]"
+  ],
+  "pieges": [
+   "Responsabilité professionnelle [b18]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": []
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "Présentation",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "Société d'exercice libéral (SEL)",
+      "texte": "Forme sociale créée pour l'exercice des professions libérales réglementées : commerciale par la forme, objet civil. Elle permet de regrouper différentes professions, favorise la mobilité des associés sans remettre en cause la structure et limite dans une certaine mesure la responsabilité des professionnels.",
+      "source": "intro",
+      "tombe": [
+       "so-z27-d2-q3-1"
+      ]
+     },
+     {
+      "id": "b2",
+      "type": "liste",
+      "titre": "Quatre groupes de professions libérales",
+      "texte": "Les professions à statut législatif ou réglementaire, ou à titre protégé, disposent de structures spécifiques : SCP, sociétés en participation, SEL.",
+      "items": [
+       "Titulaires d'offices (notaires)",
+       "Professions organisées en ordres (experts-comptables)",
+       "Professions réglementées (mandataire-liquidateur)",
+       "Autres professions libérales (agents d'assurances)"
+      ],
+      "source": "intro"
+     },
+     {
+      "id": "b3",
+      "type": "definition",
+      "titre": "Exercer en libéral",
+      "texte": "Activité généralement civile ; prestations principalement intellectuelles, techniques ou de soins ; qualifications professionnelles appropriées ; principes éthiques ou déontologie.",
+      "source": "application 2"
+     },
+     {
+      "id": "b4",
+      "type": "liste",
+      "titre": "Les formes de SEL",
+      "texte": "Quelle que soit la forme (société civile ou SEL), les sociétés de professionnels libéraux obéissent à des règles spéciales dérogatoires et à des exigences éthiques (codes, déontologie) ; elles sont contrôlées par les ordres (médecins, OEC) ou l'autorité publique (chancellerie pour notaires et huissiers).",
+      "items": [
+       "SELARL et SELARLU (responsabilité limitée)",
+       "SELAFA (forme anonyme)",
+       "SELCA (commandite par actions)",
+       "SELAS et SELASU (actions simplifiée)",
+       "SEPEL (société en participation)",
+       "SPFPL (holding de participations financières)"
+      ],
+      "source": "I"
+     }
+    ]
+   },
+   {
+    "titre": "II. Règles communes",
+    "blocs": [
+     {
+      "id": "b5",
+      "type": "regle",
+      "titre": "Immatriculation et dénomination",
+      "texte": "Avant l'immatriculation au RCS : agrément de l'autorité compétente ou inscription au tableau de l'ordre. Dénomination suivie ou précédée de la forme (« SEL à responsabilité limitée » ou « SELARL ») et du montant du capital.",
+      "source": "II.A et B"
+     },
+     {
+      "id": "b6",
+      "type": "liste",
+      "titre": "Associés possibles",
+      "items": [
+       "Professionnels exerçant dans la société (catégorie obligatoire)",
+       "Professionnels exerçant hors de la SEL",
+       "Anciens professionnels ayant cessé leur activité (10 ans pour les professions de santé, corrigé Riber)",
+       "Ayants droit d'associés décédés",
+       "Sociétés de rachat par les salariés, SPFPL et autres professionnels du même secteur"
+      ],
+      "source": "II.C"
+     },
+     {
+      "id": "b7",
+      "type": "regle",
+      "titre": "Répartition du capital (loi Macron du 6 août 2015)",
+      "texte": "Principe : les associés exerçant dans la société détiennent plus de la moitié du capital et des droits de vote. Depuis la loi Macron (sauf professions de santé) : fin du plafonnement des participations des professionnels du même secteur ou exerçant hors de la SEL ; ceux qui exercent la profession hors de la SEL peuvent détenir la majorité ; pour les professions juridiques ou judiciaires, la majorité peut appartenir à des professionnels d'une autre profession juridique ou judiciaire. Seule contrainte : au moins un associé professionnel en exercice dans la société.",
+      "source": "II.C",
+      "tombe": [
+       "so-z27-d2-q3-1"
+      ]
+     },
+     {
+      "id": "b8",
+      "type": "tableau",
+      "titre": "Responsabilité des associés",
+      "colonnes": [
+       "Nature",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Patrimoniale (dettes sociales)",
+        "Limitée aux apports, sauf commandités (indéfinie et solidaire)"
+       ],
+       [
+        "Professionnelle",
+        "Chaque associé répond de ses actes professionnels sur tout son patrimoine ; la société est solidaire avec lui"
+       ]
+      ],
+      "source": "II.D",
+      "tombe": [
+       "so-z27-d2-q3-1"
+      ]
+     },
+     {
+      "id": "b9",
+      "type": "regle",
+      "titre": "Organes de direction",
+      "texte": "Règles de la forme choisie (gérant en SELARL et SELCA ; président et organes statutaires en SELAS ; DG ou PDG et CA, ou directoire et conseil de surveillance en SELAFA), avec des règles spéciales (loi du 31 décembre 2010) : tous les dirigeants sont des professionnels exerçant dans la société ; en SELAFA, aussi les 2/3 au moins du CA ou du conseil de surveillance, sauf si plus de la moitié du capital et des votes est détenue par des professionnels exerçant hors de la SEL ; SELAFA juridiques et judiciaires : au moins un professionnel en exercice au CA ou au conseil. Depuis la loi du 6 août 2015, le CA ou le conseil de surveillance doit comprendre au moins un professionnel en exercice. Cumul mandat et contrat de travail libre.",
+      "source": "II.E et application 1"
+     },
+     {
+      "id": "b10",
+      "type": "regle",
+      "titre": "Comptes courants d'associés",
+      "texte": "Créance de l'associé sur la société (avances remboursables, éventuellement rémunérées). Plafond : 3 fois la participation au capital pour les associés exerçant dans la société, 1 fois pour les autres. Préavis de remboursement : 6 mois (associé professionnel) ou 1 an (autres).",
+      "source": "II.F"
+     },
+     {
+      "id": "b11",
+      "type": "regle",
+      "titre": "Exclusion et cession",
+      "texte": "Exclusion possible si le décret de la profession le prévoit : droits de la défense, clauses statutaires, indemnisation. Cession : agrément à majorité renforcée ; à défaut d'agrément, rachat organisé par les décrets professionnels ; règles écartées si plus de la moitié du capital et des votes appartient à des professions juridiques ou judiciaires.",
+      "source": "II.G et H"
+     }
+    ]
+   },
+   {
+    "titre": "III. Règles propres",
+    "blocs": [
+     {
+      "id": "b12",
+      "type": "tableau",
+      "titre": "Les SEL classiques",
+      "colonnes": [
+       "",
+       "SELARL",
+       "SELAFA",
+       "SELCA",
+       "SELAS"
+      ],
+      "lignes": [
+       [
+        "Associés",
+        "1 (SELARLU) ; 2 à 100",
+        "3",
+        "4 : 1 commandité (personne physique, professionnel en exercice dans la société) et 3 commanditaires",
+        "1 (SELASU) ; 2"
+       ],
+       [
+        "Capital",
+        "Pas de minimum",
+        "37 000 € ; actions nominatives ; vote double possible (professionnels) ; actions à dividende prioritaire sans vote (non-professionnels)",
+        "37 000 €",
+        "Pas de minimum"
+       ],
+       [
+        "Agrément des cessions",
+        "À des tiers : 3/4 des associés exerçant dans la société",
+        "Selon les statuts : 2/3 des actionnaires exerçant la profession ou 2/3 des membres du CA ou du conseil exerçant la profession",
+        "2/3 des commandités",
+        "2/3 des actionnaires exerçant la profession"
+       ]
+      ],
+      "source": "III.A"
+     },
+     {
+      "id": "b13",
+      "type": "regle",
+      "titre": "Majorités renforcées et conventions",
+      "texte": "La loi Macron permet de renforcer les majorités d'agrément pour les cessions à des professionnels n'exerçant pas dans la SEL, ou (professions juridiques ou judiciaires) à des professionnels d'une autre profession juridique ou judiciaire. Conventions réglementées portant sur les conditions d'exercice de la profession : seuls les associés professionnels exerçant dans la société délibèrent ; les autres conventions suivent le droit commun de la forme.",
+      "source": "III.A"
+     },
+     {
+      "id": "b14",
+      "type": "regle",
+      "titre": "SEPEL",
+      "texte": "Pas de personnalité morale, mais dénomination, publication au JAL et inscription à l'ordre ; associés tenus indéfiniment et solidairement ; agrément des nouveaux associés à l'unanimité sauf convention contraire.",
+      "source": "III.B.1"
+     },
+     {
+      "id": "b15",
+      "type": "regle",
+      "titre": "SPFPL",
+      "texte": "Holding (SA, SARL, SAS ou SCA) ayant pour objet exclusif la prise de participations dans des SEL ; aucun acte de la profession. Plus de la moitié du capital et des votes à des personnes exerçant la profession des sociétés détenues ; le reste selon les règles des SEL. Les professions juridiques et judiciaires peuvent exercer en sociétés commerciales classiques, dans lesquelles la SPFPL peut prendre des participations.",
+      "source": "III.B.2"
+     }
+    ]
+   },
+   {
+    "titre": "Applications",
+    "blocs": [
+     {
+      "id": "b16",
+      "type": "exemple",
+      "titre": "Application 1 · SELAFA Riber",
+      "texte": "SELAFA Riber (domaine médical) : Xavier, Leila, Gabriel (kinésithérapeutes) et Irène (infirmière) peuvent constituer une SEL (art. R. 4381-8 CSP : infirmier, masseur-kinésithérapeute, pédicure-podologue, orthophoniste, orthoptiste, diététicien) ; Paul, infirmier retraité qui n'a pas exercé dans la société, ne peut pas en être associé ; il peut cependant siéger au CA, qui doit seulement comprendre au moins un professionnel en exercice (loi du 6 août 2015).",
+      "source": "application 1"
+     },
+     {
+      "id": "b17",
+      "type": "exemple",
+      "titre": "Application 2 · Quinte et Pence",
+      "texte": "SELARL Quinte et Pence (infirmiers mariés, désert médical ; capital 40 000 €, 2 000 parts de 20 € ; La Financière médicale 20 %) : avantages (pas de capital minimum, industrie possible, responsabilité limitée, unipersonnelle possible, contrôle par les professionnels, choix IR/IS) et inconvénients (formalisme, comptabilité, procédures collectives, RCS, IS sauf option, solidarité de la société pour les actes professionnels, frais). Formalités : statuts, avis au JAL, dépôt des fonds, dépôt au CFE, immatriculation, inscription au tableau de l'ordre des infirmiers. Clauses : art. 1, 2, 3, 4 conformes (20 % à un non-professionnel admis) ; art. 27 illégal (pertes au double des apports ; Financière exonérée des pertes = clause léonine, nullité) ; art. 47 illégal (gérant nommé par la seule Financière, associés privés de leurs pouvoirs légaux ; en SEL, le gérant doit exercer dans la société) ; art. 60 partiellement conforme (majorité renforcée possible, veto douteux). Sortie : cession avec agrément.",
+      "source": "application 2"
+     },
+     {
+      "id": "b18",
+      "type": "piege",
+      "texte": "En SEL, la responsabilité limitée ne joue que pour les dettes sociales : pour ses actes professionnels, l'associé répond sur tout son patrimoine, et la société avec lui.",
+      "source": "II.D",
+      "tombe": [
+       "so-z27-d2-q3-1"
+      ]
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Associés professionnels (principe)",
+    "valeur": "> 1/2 du capital et des votes",
+    "source": "II.C"
+   },
+   {
+    "libelle": "Loi Macron",
+    "valeur": "6 août 2015",
+    "source": "II.C"
+   },
+   {
+    "libelle": "Comptes courants",
+    "valeur": "3 × participation (professionnels), 1 × (autres)",
+    "source": "II.F"
+   },
+   {
+    "libelle": "Préavis de remboursement",
+    "valeur": "6 mois / 1 an",
+    "source": "II.F"
+   },
+   {
+    "libelle": "SELAFA",
+    "valeur": "3 associés, 37 000 €",
+    "source": "III.A"
+   },
+   {
+    "libelle": "SELCA",
+    "valeur": "4 associés, 37 000 €",
+    "source": "III.A"
+   },
+   {
+    "libelle": "SELARL",
+    "valeur": "1 à 100 associés",
+    "source": "III.A"
+   },
+   {
+    "libelle": "Agrément SELARL / SELAS / SELCA",
+    "valeur": "3/4 / 2/3 / 2/3 des commandités",
+    "source": "III.A"
+   },
+   {
+    "libelle": "Dirigeants en SELAFA (règle spéciale)",
+    "valeur": "≥ 2/3 du CA ou du conseil exerçant dans la société",
+    "source": "II.E"
+   },
+   {
+    "libelle": "Anciens professionnels de santé associés",
+    "valeur": "10 ans",
+    "source": "application 1"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-17-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "SEL ?",
+   "verso": "Société commerciale par la forme, objet civil : exercice d'une profession libérale réglementée.",
+   "source": "intro",
+   "tombe": [
+    "so-z27-d2-q3-1"
+   ]
+  },
+  {
+   "id": "so-17-c02",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Formes de SEL ?",
+   "verso": "SELARL(U), SELAFA, SELCA, SELAS(U), SEPEL, SPFPL.",
+   "source": "I"
+  },
+  {
+   "id": "so-17-c03",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Préalable à l'immatriculation d'une SEL ?",
+   "verso": "Agrément de l'autorité ou inscription à l'ordre.",
+   "source": "II.A"
+  },
+  {
+   "id": "so-17-c04",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Seule contrainte de capital depuis la loi Macron ?",
+   "verso": "Au moins un associé professionnel en exercice dans la SEL.",
+   "source": "II.C",
+   "tombe": [
+    "so-z27-d2-q3-1"
+   ]
+  },
+  {
+   "id": "so-17-c05",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Responsabilité patrimoniale des associés de SEL ?",
+   "verso": "Limitée aux apports (sauf commandités).",
+   "source": "II.D",
+   "tombe": [
+    "so-z27-d2-q3-1"
+   ]
+  },
+  {
+   "id": "so-17-c06",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Responsabilité professionnelle ?",
+   "verso": "Sur tout son patrimoine, société solidaire.",
+   "source": "II.D",
+   "tombe": [
+    "so-z27-d2-q3-1"
+   ]
+  },
+  {
+   "id": "so-17-c07",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Qui dirige une SEL ?",
+   "verso": "Des professionnels exerçant dans la société.",
+   "source": "II.E"
+  },
+  {
+   "id": "so-17-c08",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Cumul mandat et contrat de travail en SEL ?",
+   "verso": "Libre.",
+   "source": "II.E"
+  },
+  {
+   "id": "so-17-c09",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Plafond du compte courant d'un associé professionnel ?",
+   "verso": "3 fois sa participation au capital (1 fois pour les autres).",
+   "source": "II.F"
+  },
+  {
+   "id": "so-17-c10",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Préavis de remboursement du compte courant ?",
+   "verso": "6 mois (professionnel), 1 an (autres).",
+   "source": "II.F"
+  },
+  {
+   "id": "so-17-c11",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Exclusion d'un associé de SEL ?",
+   "verso": "Prévue par le décret de la profession ; droits de la défense ; statuts ; indemnité.",
+   "source": "II.G"
+  },
+  {
+   "id": "so-17-c12",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "SELAFA : associés et capital ?",
+   "verso": "3 associés, 37 000 €.",
+   "source": "III.A"
+  },
+  {
+   "id": "so-17-c13",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "SELCA : associés ?",
+   "verso": "4 : 1 commandité professionnel + 3 commanditaires.",
+   "source": "III.A"
+  },
+  {
+   "id": "so-17-c14",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Agrément des cessions en SELARL ?",
+   "verso": "3/4 des associés exerçant dans la société.",
+   "source": "III.A"
+  },
+  {
+   "id": "so-17-c15",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Conventions sur les conditions d'exercice ?",
+   "verso": "Seuls les associés professionnels en exercice délibèrent.",
+   "source": "III.A"
+  },
+  {
+   "id": "so-17-c16",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "SEPEL ?",
+   "verso": "Sans personnalité morale ; associés indéfiniment et solidairement responsables.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-17-c17",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "SPFPL ?",
+   "verso": "Holding de participations dans des SEL ; aucun acte professionnel.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-17-c18",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Clause exonérant un associé de toute perte ?",
+   "verso": "Clause léonine, nulle.",
+   "source": "application 2"
+  },
+  {
+   "id": "so-17-c19",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Professions de santé exclues de la loi Macron ?",
+   "verso": "Oui : le plafonnement reste pour elles.",
+   "source": "II.C"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Choisir entre SCP et SELAS pour des avocats (sujet zéro 2027)",
+   "question": "Choisir entre SCP et SELAS pour deux avocats, à court et long terme (argumentation sans cas pratique).",
+   "annee": "2027 (sujet zéro)",
+   "dossier": 2,
+   "numero": "3.1",
+   "ref": "so-z27-d2-q3-1",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "SEL : forme commerciale, objet libéral ; agrément ou inscription à l'ordre avant le RCS."
+  },
+  {
+   "texte": "Capital : au moins un professionnel en exercice (loi Macron), sauf professions de santé."
+  },
+  {
+   "texte": "Responsabilité limitée pour les dettes, illimitée (avec la société) pour les actes professionnels."
+  },
+  {
+   "texte": "Dirigeants professionnels ; comptes courants plafonnés ; agrément à majorité renforcée."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "SEL : règles communes",
+   "parties": "I et II"
+  },
+  {
+   "titre": "SELARL, SELAFA, SELCA, SELAS, SEPEL, SPFPL",
+   "parties": "III"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-17-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 17 · Les SEL",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Le cabinet Ostéo Meaux",
+     "points": 20,
+     "contexte": "Trois masseurs-kinésithérapeutes, Lucas, Inès et Maëlle, veulent exercer ensemble à Meaux en SELARL au capital de 15 000 €. Leur ancien maître de stage, Bernard, retraité, souhaite apporter 6 000 € et devenir gérant. Inès voudrait prêter 20 000 € à la société en compte courant alors qu'elle n'apporte que 5 000 € au capital. Un patient reproche à Lucas une faute dans ses soins.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 4,
+       "texte": "La SELARL est-elle adaptée ? Quelles formalités avant l'immatriculation ?"
+      },
+      {
+       "num": "1.2",
+       "points": 4,
+       "texte": "Bernard peut-il être associé ? Gérant ?"
+      },
+      {
+       "num": "1.3",
+       "points": 4,
+       "texte": "Le prêt d'Inès en compte courant est-il possible ?"
+      },
+      {
+       "num": "1.4",
+       "points": 4,
+       "texte": "Qui répond de la faute de Lucas ? Et des dettes de la société envers ses fournisseurs ?"
+      },
+      {
+       "num": "1.5",
+       "points": 4,
+       "texte": "Maëlle veut céder ses parts à un confrère qui n'exerce pas dans la société : quelle majorité ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Projet de capital de la SELARL",
+       "lignes": [
+        [
+         "Lucas",
+         "Masseur-kinésithérapeute"
+        ],
+        [
+         "Inès",
+         "Masseur-kinésithérapeute, apport de 5 000 € ; prêt proposé de 20 000 € en compte courant"
+        ],
+        [
+         "Maëlle",
+         "Masseur-kinésithérapeute"
+        ],
+        [
+         "Bernard",
+         "Kinésithérapeute retraité, apport proposé de 6 000 €"
+        ],
+        [
+         "Capital total",
+         "15 000 €"
+        ]
+       ],
+       "colonnes": [
+        "Personne",
+        "Situation"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : la SEL permet l'exercice en commun d'une profession libérale réglementée (les masseurs-kinésithérapeutes sont visés par l'art. R. 4381-8 CSP) ; SELARL : 2 à 100 associés, pas de capital minimum ; avant l'immatriculation au RCS, agrément de l'autorité ou inscription au tableau de l'ordre ; dénomination avec la forme et le capital.",
+      "Conclusion : la SELARL convient ; inscription à l'ordre des masseurs-kinésithérapeutes, puis statuts, JAL, dépôt des fonds, immatriculation."
+     ],
+     "bareme": "2 pts règle, 2 pts formalités."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : peuvent être associés les anciens professionnels ayant exercé dans la société (10 ans pour les professions de santé) ; les professions de santé restent soumises à la majorité des professionnels en exercice ; les dirigeants doivent être des professionnels exerçant dans la société.",
+      "Application : Bernard n'a jamais exercé dans cette société et n'exerce plus.",
+      "Conclusion : il ne peut être ni associé ni gérant."
+     ],
+     "bareme": "2 pts associé, 2 pts gérant."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : le compte courant d'un associé exerçant dans la SEL ne peut excéder 3 fois sa participation au capital ; préavis de remboursement de 6 mois.",
+      "Application : 3 × 5 000 € = 15 000 € < 20 000 €.",
+      "Conclusion : le prêt est limité à 15 000 € ; Inès devra respecter un préavis de 6 mois pour être remboursée."
+     ],
+     "bareme": "2 pts règle, 2 pts calcul."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : la responsabilité patrimoniale des associés de SEL est limitée à leurs apports ; mais chaque associé répond de ses actes professionnels sur tout son patrimoine, la société étant solidaire avec lui.",
+      "Conclusion : le patient peut agir contre Lucas et contre la SELARL ; les fournisseurs ne peuvent poursuivre que la société, les associés ne perdant que leurs apports."
+     ],
+     "bareme": "2 pts professionnel, 2 pts dettes."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : en SELARL, la cession à un tiers suppose l'agrément des 3/4 des associés exerçant dans la société ; la loi Macron permet de renforcer la majorité pour les cessions à des professionnels n'exerçant pas dans la SEL.",
+      "Conclusion : 3/4 de 3 associés exerçant = 2,25, soit en pratique les trois (Maëlle comprise, hypothèse : le cédant vote) ; Lucas et Inès disposent donc chacun d’un droit de blocage ; les statuts peuvent encore renforcer la majorité."
+     ],
+     "bareme": "2 pts règle, 2 pts application."
+    }
+   },
+   "chapitres": [
+    "so-17"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Dirigeants : la théorie exige que tous les dirigeants soient des professionnels exerçant dans la société, le corrigé Riber (loi du 6 août 2015) seulement au moins un membre du CA ou du conseil.",
+   "raison": "Les deux règles sont reprises ; la version loi Macron est la plus récente."
+  },
+  {
+   "texte": "SELAFA : « actions à dividende prioritaire sans droit de vote ».",
+   "raison": "Catégorie remplacée par les actions de préférence : à vérifier."
+  },
+  {
+   "texte": "Article 4 des statuts Quinte et Pence : numérotation incohérente (« 801 à 1 601 », « 1602 à 1601 »).",
+   "raison": "Coquille de l'énoncé."
+  },
+  {
+   "texte": "Article 47 (Quinte et Pence) : le corrigé ne relève pas que le gérant n'exerçant pas dans la société contredit la règle des dirigeants professionnels.",
+   "raison": "Ajouté dans la fiche par application de la règle II.E."
+  },
+  {
+   "texte": "« la SERARL applique les règles de la SARL ».",
+   "raison": "Coquille pour SELARL."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-17-fiche.pdf",
+  "tombe": "docs/so-17-tombe.pdf",
+  "sujet": "docs/so-17-sujet.pdf",
+  "corrige": "docs/so-17-corrige.pdf"
+ }
+}

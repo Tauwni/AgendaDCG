@@ -1,0 +1,2259 @@
+{
+ "id": "so-07",
+ "matiere": "so",
+ "num": "7",
+ "titre": "La SA",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 7 : la SA (partie théorique et partie pratique corrigée, applications 1 à 6)"
+ },
+ "inventaire": {
+  "definitions": [
+   "SA, classique/moderne [b1]",
+   "Offre au public [b2]",
+   "DPS [b18]"
+  ],
+  "regles": [
+   "Constitution [b3,b4,b6]",
+   "Assemblées [b7,b8,b9,b10,b11]",
+   "Conventions [b12]",
+   "Alerte, expertise [b14]",
+   "Cession, agrément, préemption [b16]",
+   "Augmentation, réduction, amortissement [b17,b20]",
+   "Transformation, dissolution, liquidation [b21,b22,b23]",
+   "Administrateurs [b25,b26,b28,b29,b31,b32,b33,b34]",
+   "PCA, DG, DGD [b35,b36,b38,b39]",
+   "CA : fonctionnement et pouvoirs [b40,b41,b42]",
+   "Responsabilités [b44,b53]",
+   "Directoire [b45,b46,b48]",
+   "CS [b49,b51]"
+  ],
+  "exemples": [
+   "Rayman [b5]",
+   "Croc, Boton [b13,b15]",
+   "Bornan [b19]",
+   "Pechenmer [b24]",
+   "Âge [b27]",
+   "Duloup, Dôme, Walbourg, Duroc [b30,b37]",
+   "Relax [b43]",
+   "Leroy [b47]",
+   "Mirre [b50]",
+   "Locaboat [b52]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": [],
+  "pieges": []
+ },
+ "sous_chapitres": [
+  {
+   "id": "so-07a",
+   "num": "7a",
+   "titre": "SA : règles communes",
+   "parties": "I, II, V à VIII"
+  },
+  {
+   "id": "so-07b",
+   "num": "7b",
+   "titre": "La SA classique (conseil d'administration)",
+   "parties": "III"
+  },
+  {
+   "id": "so-07c",
+   "num": "7c",
+   "titre": "La SA moderne (directoire et conseil de surveillance)",
+   "parties": "IV"
+  }
+ ],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "7a · I. Présentation de la SA",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "sous": "so-07a",
+      "titre": "Société anonyme",
+      "texte": "Société dont le capital est divisé en actions, constituée entre actionnaires qui ne supportent les pertes qu'à concurrence de leurs apports. Société de capitaux par excellence (« anonyme » : effacement des actionnaires, libre négociabilité des actions). Deux formes de gestion : classique ou moniste (DG, conseil d'administration et son président, DGD facultatifs), la plus courante ; moderne ou dualiste (directoire et conseil de surveillance).",
+      "source": "intro et I.B"
+     },
+     {
+      "id": "b2",
+      "type": "regle",
+      "sous": "so-07a",
+      "titre": "Offre au public de titres financiers",
+      "texte": "Communication présentant une information suffisante sur l'offre et les titres pour décider d'acheter ou de souscrire, ou placement par des intermédiaires financiers (règlement UE 2017/1129). Certaines règles ne s'appliquent pas aux offres de l'art. L. 411-2 CMF (cercle restreint de moins de 150 investisseurs ou investisseurs qualifiés ; financement participatif jusqu'à 8 M€ ; offres aux seuls associés) et L. 411-2-1 (moins de 8 M€ ; au moins 100 000 € par investisseur ; nominal supérieur à 100 000 €).",
+      "source": "I.A"
+     }
+    ]
+   },
+   {
+    "titre": "7a · II. Constitution",
+    "blocs": [
+     {
+      "id": "b3",
+      "type": "regle",
+      "sous": "so-07a",
+      "titre": "Conditions de fond",
+      "texte": "Capacité civile suffisante : mineurs (émancipés ou non), majeurs protégés, étrangers peuvent être actionnaires ; aucune incompatibilité ni interdiction ; personnes physiques ou morales (représentant permanent), sauf laboratoire d'analyses médicales. SA commerciale par la forme. Activités interdites (agences de placement d'artistes, droits d'auteur), réservées (crédit différé, assurances), réglementées (professions libérales, produits pharmaceutiques en gros).",
+      "source": "II.A.1"
+     },
+     {
+      "id": "b4",
+      "type": "tableau",
+      "sous": "so-07a",
+      "titre": "Conditions propres à la SA",
+      "colonnes": [
+       "Point",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Actionnaires",
+        "7 au moins avec offre au public, 2 sans ; pas de maximum ; en cours de vie : 1 an pour régulariser, sinon dissolution judiciaire à la demande de tout intéressé (délai de 6 mois possible)"
+       ],
+       [
+        "Capital",
+        "37 000 € minimum (sauf dérogations), divisé en actions de nominal statutaire"
+       ],
+       [
+        "Numéraire",
+        "Libération de la moitié du nominal au moins ; solde en 5 ans de l'immatriculation, sur appel du CA ou du directoire ; fonds déposés dans les 8 jours (banque, notaire, Caisse des dépôts)"
+       ],
+       [
+        "Nature",
+        "Libérés intégralement ; toujours évalués par un commissaire aux apports (unanimité ou président du TC sur requête)"
+       ],
+       [
+        "Industrie",
+        "Interdit"
+       ]
+      ],
+      "source": "II.A.2"
+     },
+     {
+      "id": "b5",
+      "type": "exemple",
+      "sous": "so-07a",
+      "texte": "SA Rayman (capital 1 200 000 €, actions de 40 €) : l'apport en nature de M. Sisco (300 000 €) doit être évalué par un commissaire aux apports (valeur différente possible, à justifier pour éviter la majoration frauduleuse des apports) ; libération d'un quart impossible : au moins 450 000 € (moitié des 900 000 € de numéraire) et apport en nature intégralement libéré ; les sociétés Créma et Délice (représentant permanent), M. Rojo (américain) et Élodie (17 ans) peuvent être actionnaires ; M. Treider, apporteur en industrie, non.",
+      "source": "application 1"
+     },
+     {
+      "id": "b6",
+      "type": "tableau",
+      "sous": "so-07a",
+      "titre": "Formalités de constitution",
+      "colonnes": [
+       "SA sans offre au public",
+       "SA avec offre au public (en plus)"
+      ],
+      "lignes": [
+       [
+        "Statuts signés ; numéraire libéré de moitié et déposé, certificat du dépositaire ; apports en nature évalués ; organes nommés ; enregistrement, dépôt au greffe, publicité (chapitre 3)",
+        "Projet de statuts déposé au greffe, notice au BALO ; rapport sur les apports en nature disponible 8 jours avant l'assemblée constitutive ; dépôt possible chez une entreprise d'investissement ; assemblée constitutive convoquée (JAL et BALO), réunie dans les 8 jours, aux règles de l'AGE : évalue les apports, constate la souscription et la libération, adopte les statuts (modifiables seulement à l'unanimité des souscripteurs), nomme les premiers organes"
+       ]
+      ],
+      "source": "II.B"
+     }
+    ]
+   },
+   {
+    "titre": "7a · V. Les droits des actionnaires",
+    "blocs": [
+     {
+      "id": "b7",
+      "type": "regle",
+      "sous": "so-07a",
+      "titre": "Convocation des assemblées",
+      "texte": "Par le CA ou le directoire ; à défaut, notamment par le CAC, un administrateur provisoire ou le conseil de surveillance. Actionnaires détenant au moins 5 % du capital ou association d'actionnaires : mandataire en justice. Convocation avec ordre du jour et projets de résolutions, par avis dans un JAL (offre au public) ou par lettre, 15 jours au moins avant (6 jours en 2e convocation). Inscription de résolutions : 5 % du capital (calcul par tranches au-delà de 750 000 €).",
+      "source": "V.A.1 et 3"
+     },
+     {
+      "id": "b8",
+      "type": "liste",
+      "sous": "so-07a",
+      "titre": "Droit de communication",
+      "items": [
+       "Permanent (3 derniers exercices) : ordres du jour et résolutions, comptes, rapports de gestion et du CAC, listes des dirigeants, des actionnaires et des mandats, montant global des rémunérations des 10 ou 5 personnes les mieux payées (selon l'effectif), feuilles de présence, PV, bilans sociaux, rapport sur l'actionnariat salarié",
+       "Avant l'AG annuelle : comptes, affectation du résultat, rapports du CA (ou du directoire et du CS) et sur le gouvernement d'entreprise, rapport du CAC, projets de résolutions, liste des dirigeants",
+       "Avant toute assemblée : ordre du jour, résolutions, rapport du CA ou du directoire, éventuellement du CAC et informations sur les candidats"
+      ],
+      "source": "V.A.2"
+     },
+     {
+      "id": "b9",
+      "type": "regle",
+      "sous": "so-07a",
+      "titre": "Participation et tenue",
+      "texte": "Tout actionnaire participe. Actions démembrées : usufruitier en AGO, nu-propriétaire en AGE (sauf clause). Représentation par le conjoint ou un autre actionnaire ; personne morale représentée par une personne physique. Vote par correspondance ou à distance si les statuts le prévoient. Feuille de présence à peine de nullité ; bureau (président, deux scrutateurs, secrétaire), présidé par le PCA ou le président du CS. SA non cotées : AG entièrement dématérialisées si les statuts le prévoient (ord. 4 mai 2017) ; 5 % du capital peuvent s'y opposer pour une AGE (opposition 25 jours avant si avis 35 jours avant, ou 7 jours après la convocation ; société avise 48 h avant).",
+      "source": "V.A.3.c et d"
+     },
+     {
+      "id": "b10",
+      "type": "tableau",
+      "sous": "so-07a",
+      "titre": "Quorum et majorité en SA",
+      "texte": "Les voix exprimées excluent les abstentions, blancs, nuls et non-votes (loi du 19 juillet 2019, y compris les formulaires par correspondance sans sens de vote). Participants à distance comptés si les statuts le prévoient. L'AGE modifie les statuts.",
+      "colonnes": [
+       "",
+       "AGO",
+       "AGE"
+      ],
+      "lignes": [
+       [
+        "Quorum 1re convocation",
+        "1/5 des actions ayant droit de vote",
+        "1/4"
+       ],
+       [
+        "Quorum 2e convocation",
+        "Aucun",
+        "1/5"
+       ],
+       [
+        "Majorité",
+        "Majorité des voix exprimées des présents ou représentés",
+        "2/3 des voix exprimées (présents, représentés, par correspondance)"
+       ]
+      ],
+      "source": "V.A.3.e",
+      "tombe": [
+       "so-2021-d1-q1-1",
+       "so-2021-d1-q1-2",
+       "so-2025-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b11",
+      "type": "regle",
+      "sous": "so-07a",
+      "titre": "Approbation des comptes",
+      "texte": "Dans les 6 mois de la clôture (prolongation par le président du TC sur requête). Documents communiqués 15 jours avant. Questions écrites jusqu'à 4 jours ouvrés avant l'AG ; réponse en assemblée, commune possible, réputée donnée si publiée sur le site ; délégation possible à un membre, au DG ou à un DGD. Dépôt au greffe dans le mois (2 mois en ligne). Dispense de rapport de gestion si 2 des 3 seuils non dépassés (bilan 7,5 M€, CA 15 M€, 50 salariés, décret 2024) ; non coté : le rapport n'est plus déposé au greffe (loi 22 mars 2012) mais tenu à disposition.",
+      "source": "V.A.4"
+     },
+     {
+      "id": "b12",
+      "type": "tableau",
+      "sous": "so-07a",
+      "titre": "Les conventions en SA",
+      "colonnes": [
+       "Type",
+       "Contenu",
+       "Régime"
+      ],
+      "lignes": [
+       [
+        "Libres",
+        "Opérations courantes à conditions normales ; conventions entre une société et sa filiale à 100 % (ord. 31 juill. 2014)",
+        "Aucune procédure (sociétés cotées : procédure d'évaluation régulière)"
+       ],
+       [
+        "Réglementées",
+        "SA et DG, DGD, administrateur, membre du directoire ou du CS, actionnaire à plus de 10 % des droits de vote, directement ou non ; SA et société ayant un dirigeant commun",
+        "Autorisation préalable motivée du CA ou du CS (l'intéressé ne vote pas) ; information du CAC (si autorisée et conclue) ; rapport spécial du CAC ; approbation de l'AG sans l'intéressé ; non approuvée : effets maintenus, conséquences pour les intéressés (action 3 ans) ; sans autorisation : annulable si préjudice (3 ans dès la conclusion ou la révélation), nullité couverte par un vote de l'AG sur rapport spécial ; réexamen annuel des conventions en cours"
+       ],
+       [
+        "Interdites",
+        "Administrateur, DG, DGD, membre du directoire ou du CS personnes physiques, représentants des personnes morales, conjoints, ascendants, descendants : emprunt, découvert, caution ou aval",
+        "Nullité absolue"
+       ]
+      ],
+      "article": "Art. L. 225-38 et L. 225-43 C. com.",
+      "source": "V.A.5",
+      "tombe": [
+       "so-nc24-d1-q1-2",
+       "so-z27-d1-q1-2",
+       "so-2026-d1-q1-5",
+       "so-2025-d1-q1-6"
+      ]
+     },
+     {
+      "id": "b13",
+      "type": "exemple",
+      "sous": "so-07a",
+      "texte": "SA Croc : le DG vend son local à la société malgré le refus du CA ; l'AG approuve : la convention, annulable si dommageable, est régularisée par le vote de l'AG sur rapport spécial du CAC. Prêt de 50 000 € à un sous-traitant : pas une convention interdite (tiers personne morale), à vérifier avec l'objet social. SA Boton : caution donnée à la SA Plastic (actionnaire à 15 %) : deux personnes morales, pas interdite, mais réglementée si conditions anormales.",
+      "source": "applications Croc et 3",
+      "tombe": [
+       "so-nc24-d1-q1-2",
+       "so-z27-d1-q1-2",
+       "so-2026-d1-q1-5"
+      ]
+     },
+     {
+      "id": "b14",
+      "type": "regle",
+      "sous": "so-07a",
+      "titre": "Alerte et expertise de gestion",
+      "texte": "Alerte : actionnaires détenant au moins 5 % du capital ou association d'actionnaires, 2 fois par exercice, questions écrites au PCA ou au directoire ; réponse dans le mois, CAC informé. Expertise : 5 % du capital, CSE, ministère public, AMF (cotées), association d'actionnaires ; les actionnaires posent d'abord des questions écrites sur une ou plusieurs opérations de gestion, puis saisissent le juge sans réponse satisfaisante dans le mois ; pas sur les décisions d'AG, les diligences du CAC ou les opérations entre actionnaires.",
+      "source": "V.B et application 3"
+     },
+     {
+      "id": "b15",
+      "type": "exemple",
+      "sous": "so-07a",
+      "texte": "SA Boton : Mme Fonte (7 %) a posé des questions restées sans réponse : elle peut demander une expertise, mais seulement sur le contrat ambigu conclu par le DG (opération de gestion), pas sur l'augmentation de capital décidée par l'AG.",
+      "source": "application 3"
+     }
+    ]
+   },
+   {
+    "titre": "7a · VI. Les opérations sur le capital",
+    "blocs": [
+     {
+      "id": "b16",
+      "type": "regle",
+      "sous": "so-07a",
+      "titre": "Cession des actions",
+      "texte": "Libre négociabilité, sauf actions des salariés bloquées et actions d'une société non immatriculée. DIPS : SA de moins de 250 salariés, cession de plus de 50 % (amende civile jusqu'à 2 %). Clause d'agrément statutaire : projet notifié par LRAR ; 3 mois pour répondre ; silence = agrément ; refus : rachat par la société (réduction de capital), un actionnaire ou un tiers ; pas de rachat dans les 3 mois : cession possible ; le cédant peut renoncer. Clause de préemption : les actions sont proposées d'abord aux bénéficiaires ; s'ils refusent, cession libre.",
+      "source": "VI.A",
+      "tombe": [
+       "so-2021-d3-q3-2"
+      ]
+     },
+     {
+      "id": "b17",
+      "type": "tableau",
+      "sous": "so-07a",
+      "titre": "L'augmentation de capital",
+      "colonnes": [
+       "Point",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Décision",
+        "AGE seule, sur rapport du CA ou du directoire ; délégation de pouvoirs (modalités) ou de compétence (décision, 26 mois) ; durée ou plafond dépassés : nullité relative (3 ans, facultative pour le juge, inopposable aux tiers)"
+       ],
+       [
+        "Salariés",
+        "Résolution d'augmentation réservée aux salariés proposée à l'AGE (sauf apport en nature ; sociétés contrôlées dispensées depuis 2011)"
+       ],
+       [
+        "Réalisation",
+        "Actions nouvelles ou hausse du nominal, dans les 5 ans ; PV déposé en 2 exemplaires au greffe dans le mois ; publicité"
+       ],
+       [
+        "Numéraire",
+        "Capital ancien entièrement libéré ; offre au public moins de 2 ans après la constitution : vérification de l'actif et du passif (sinon 1 an et 9 000 €) ; information par LRAR 14 jours avant la clôture de souscription, ou BALO et note visée par l'AMF ; souscription insuffisante : limitation possible si au moins 3/4"
+       ],
+       [
+        "Nature",
+        "Commissaire aux apports, rapport disponible 8 jours avant l'AGE ; l'apporteur ne vote pas"
+       ],
+       [
+        "Réserves",
+        "Libération préalable non exigée ; actions gratuites ou hausse du nominal"
+       ]
+      ],
+      "source": "VI.B",
+      "tombe": [
+       "so-nc24-d2-q2-1",
+       "so-z27-d1-q1-4"
+      ]
+     },
+     {
+      "id": "b18",
+      "type": "regle",
+      "sous": "so-07a",
+      "titre": "Le droit préférentiel de souscription (DPS)",
+      "texte": "Droit de souscrire les actions nouvelles en proportion de ses actions, pour conserver sa quote-part. L'AGE peut le supprimer (ex. : augmentation au profit de personnes dénommées), sur rapport du CA ou du directoire et rapport spécial du commissaire aux apports ou du CAC. Rôle du CAC (loi 17 mai 2011) : pas de délégation = rapport préalable ; délégation de pouvoirs = deux rapports ; délégation de compétence = rapport sur les conditions définitives. Renonciation individuelle possible (au profit d'une personne dénommée seulement en société non cotée).",
+      "source": "VI.B",
+      "tombe": [
+       "so-2020-d3-q3-2",
+       "so-nc24-d2-q2-2",
+       "so-z27-d1-q1-5"
+      ]
+     },
+     {
+      "id": "b19",
+      "type": "exemple",
+      "sous": "so-07a",
+      "texte": "SA Bornan : le CA, délégataire de l'AGE pour 80 000 €, décide une augmentation de 100 000 € au profit de M. Ski : plafond dépassé, nullité relative.",
+      "source": "application 5",
+      "tombe": [
+       "so-nc24-d2-q2-1",
+       "so-z27-d1-q1-4"
+      ]
+     },
+     {
+      "id": "b20",
+      "type": "regle",
+      "sous": "so-07a",
+      "titre": "Réduction et amortissement",
+      "texte": "Réduction par baisse du nominal ou du nombre d'actions. Motivée par des pertes : pas d'opposition des créanciers ; sinon opposition dans les 20 jours du dépôt au greffe du PV, devant le TC. Capital réduit sous le minimum légal : augmenter ou transformer. Amortissement : remboursement anticipé des apports (clause ou AGE), par sommes distribuables hors réserve légale ; actions de jouissance : perte du premier dividende et du remboursement du nominal, autres droits conservés.",
+      "source": "VI.C et D"
+     }
+    ]
+   },
+   {
+    "titre": "7a · VII et VIII. Transformation, dissolution, liquidation",
+    "blocs": [
+     {
+      "id": "b21",
+      "type": "tableau",
+      "sous": "so-07a",
+      "titre": "La transformation de la SA",
+      "colonnes": [
+       "Point",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Conditions",
+        "2 ans d'existence et deux premiers exercices approuvés (sauf en SNC) ; rapport d'un CAC attestant que les capitaux propres sont au moins égaux au capital (sauf SNC, SE) ; obligataires consultés (refus : remboursement de ceux qui le demandent)"
+       ],
+       [
+        "En SAS ou SNC",
+        "Unanimité (en SAS, actions toutes nominatives)"
+       ],
+       [
+        "En SARL",
+        "AGE ; 100 associés au plus"
+       ],
+       [
+        "En SCS, SCA",
+        "Majorité d'AGE et accord des futurs commandités"
+       ],
+       [
+        "Effets",
+        "Publicité ; fin des mandats, nomination des organes de la nouvelle forme"
+       ]
+      ],
+      "source": "VII et application 5"
+     },
+     {
+      "id": "b22",
+      "type": "regle",
+      "sous": "so-07a",
+      "titre": "Dissolution",
+      "texte": "Actionnaires inférieurs à 7 ou 2 depuis plus d'un an : dissolution judiciaire, délai de 6 mois possible. Capital inférieur à 37 000 € : régulariser ou transformer, sinon dissolution. Capitaux propres < moitié du capital : CA ou directoire consulte dans les 4 mois de l'approbation ; si poursuite, régularisation dans les 2 exercices suivants (reconstitution à au moins la moitié du capital ou réduction d'au moins les pertes non imputables sur les réserves), mention au RCS ; sinon dissolution judiciaire à la demande de toute personne, délai de 6 mois.",
+      "source": "VIII.A"
+     },
+     {
+      "id": "b23",
+      "type": "regle",
+      "sous": "so-07a",
+      "titre": "Liquidation",
+      "texte": "Liquidateur nommé par l'AGO, sinon par justice. Dissolution : fin des mandats du CA et du directoire ; CAC et CS maintenus. Pertes limitées aux apports ; boni partagé selon la participation au capital. Actions à dividende prioritaire sans droit de vote remboursées en premier.",
+      "source": "VIII.B"
+     },
+     {
+      "id": "b24",
+      "type": "exemple",
+      "sous": "so-07a",
+      "texte": "Pechenmer (SA moderne) : capitaux propres < 1/2, AG réunie 3 mois après l'approbation sans décision : dissolution judiciaire possible à la demande de toute personne. Dissolution prononcée : Mme Calypso, membre du directoire, perd son mandat.",
+      "source": "application 6"
+     }
+    ]
+   },
+   {
+    "titre": "7b · Le conseil d'administration : statut",
+    "blocs": [
+     {
+      "id": "b25",
+      "type": "regle",
+      "sous": "so-07b",
+      "titre": "Composition et conditions",
+      "texte": "3 à 18 administrateurs (24 en cas de fusion), actionnaires seulement si les statuts l'exigent (sinon : 6 mois pour régulariser, puis démission d'office ; le CAC signale la violation). Personne physique ou morale (représentant permanent soumis aux mêmes conditions). Capacité du gérant de SARL ; pas d'interdiction, déchéance, incompatibilité.",
+      "source": "III.A.1.a"
+     },
+     {
+      "id": "b26",
+      "type": "regle",
+      "sous": "so-07b",
+      "titre": "Limite d'âge",
+      "texte": "Fixée par les statuts ; à défaut, les administrateurs de plus de 70 ans ne peuvent dépasser le tiers des administrateurs en fonction (représentants permanents compris). Nomination contraire nulle, délibérations valables ; en cas de dépassement, le plus âgé est démissionnaire d'office.",
+      "source": "III.A.1.a",
+      "tombe": [
+       "so-2021-d2-q2-3",
+       "so-2025-d1-q1-4"
+      ]
+     },
+     {
+      "id": "b27",
+      "type": "exemple",
+      "sous": "so-07b",
+      "texte": "CA de 6 membres : M. A (75 ans), M. B (67), M. C (71), M. D (45), M. P (34), M. T (72) : 2 administrateurs au plus peuvent avoir plus de 70 ans ; trois les dépassent, le plus âgé (M. A) doit partir.",
+      "source": "III.A.1.a",
+      "tombe": [
+       "so-2021-d2-q2-3",
+       "so-2025-d1-q1-4"
+      ]
+     },
+     {
+      "id": "b28",
+      "type": "regle",
+      "sous": "so-07b",
+      "titre": "Représentation équilibrée femmes-hommes",
+      "texte": "Au moins 40 % de chaque sexe dans les sociétés cotées et les grandes non cotées (50 M€ de CA ou de bilan et 500 salariés sur 3 exercices) ; CA de 8 membres au plus : écart de 2 au plus. Nomination contraire nulle, délibérations valables ; versement de la rémunération suspendu.",
+      "source": "III.A.1.a",
+      "tombe": [
+       "so-2025-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b29",
+      "type": "regle",
+      "sous": "so-07b",
+      "titre": "Cumul des mandats d'administrateur",
+      "texte": "5 mandats d'administrateur de SA ayant leur siège en France au plus ; non comptés : mandats dans les sociétés contrôlées par celle où l'on est administrateur ; mandats dans des sociétés non cotées contrôlées par une même société : un seul mandat. Plafond global : 5 mandats de DG, DGU, membre du directoire, administrateur ou membre du CS. Infraction : se démettre dans les 3 mois, sinon démission réputée et restitution des rémunérations, délibérations valables. Le rapport de gestion liste les mandats.",
+      "source": "III.A.1.a",
+      "tombe": [
+       "so-2021-d2-q2-2"
+      ]
+     },
+     {
+      "id": "b30",
+      "type": "exemple",
+      "sous": "so-07b",
+      "texte": "M. Duloup, administrateur de la mère Bois et de ses filiales F1 et F2 : un seul mandat. Mme Dôme, administratrice de trois filiales non cotées de Puy : un seul mandat. Un DG avec 2 mandats d'administrateur, 2 de membre de CS et 1 de DG dans des SA indépendantes : 5 mandats, maximum atteint. Tifenbach : Mme Walbourg (DG d'Oslo, administratrice de Tifenbach, Dizen, PLC et de Bock contrôlée par Tifenbach, gérante de SARL) : 4 mandats, conforme (la SARL et Bock ne comptent pas).",
+      "source": "III.A.1.a et application 2",
+      "tombe": [
+       "so-2021-d2-q2-2"
+      ]
+     },
+     {
+      "id": "b31",
+      "type": "conditions",
+      "sous": "so-07b",
+      "titre": "Cumul administrateur et contrat de travail",
+      "texte": "Convention réglementée. Tifenbach (150 salariés, CA 45 M€, bilan 40 M€) : Mme Walbourg (5,6 % du capital) peut devenir directrice qualité salariée même après sa nomination.",
+      "items": [
+       "Contrat de travail antérieur au mandat (non exigé depuis 2012 si moins de 250 personnes et CA ≤ 50 M€ ou bilan ≤ 43 M€)",
+       "Emploi effectif ; rémunération et fonctions distinctes",
+       "Administrateurs salariés : pas plus du tiers des administrateurs en fonction"
+      ],
+      "source": "III.A.1.a et application 2",
+      "tombe": [
+       "so-2025-d1-q1-5"
+      ]
+     },
+     {
+      "id": "b32",
+      "type": "regle",
+      "sous": "so-07b",
+      "titre": "Administrateurs salariés",
+      "texte": "Actionnaires salariés > 3 % du capital (cotées, ou non cotées de 1 000 salariés en France / 5 000 hors France sur 2 exercices) : administrateur(s) parmi eux nommé(s) par l'AGO ; statuts modifiés ; sans AGE dans les 18 mois, référé. Statuts : administrateurs élus par le personnel, 4 au plus (5 si cotée), ≤ 1/3 des autres. Sociétés de 1 000 salariés (France) ou 5 000 (France et étranger) sur 2 exercices : administrateurs représentant les salariés, au moins 2 si plus de 8 administrateurs, sinon 1 ; statuts modifiés dans les 6 mois (sinon référé). Non comptés dans le minimum/maximum, hors règle de parité, formation d'au moins 40 heures par an.",
+      "source": "III.A.1.a"
+     },
+     {
+      "id": "b33",
+      "type": "tableau",
+      "sous": "so-07b",
+      "titre": "Nomination et cooptation",
+      "texte": "Premiers administrateurs dans les statuts, puis nomination par l'AGO ; la cooptation est provisoire (ratification par l'AG suivante). Mokat (12 membres, minimum statutaire 7, un décès) : facultative ; Sundaie (6, minimum 6, une démission) : obligatoire ; Sorbet (3, minimum légal, un décès) : interdite ; Tifenbach (4 membres, minimum statutaire 4, décès de Mme Weyer) : obligatoire.",
+      "colonnes": [
+       "Situation après vacance (décès, démission)",
+       "Cooptation"
+      ],
+      "lignes": [
+       [
+        "Au-dessus du minimum légal et statutaire",
+        "Facultative"
+       ],
+       [
+        "Au-dessus du minimum légal (3) mais sous le minimum statutaire",
+        "Obligatoire"
+       ],
+       [
+        "Sous le minimum légal",
+        "Interdite : AGO convoquée immédiatement"
+       ]
+      ],
+      "source": "III.A.1.b et applications",
+      "tombe": [
+       "so-2021-d2-q2-1",
+       "so-nc24-d1-q1-4"
+      ]
+     },
+     {
+      "id": "b34",
+      "type": "regle",
+      "sous": "so-07b",
+      "titre": "Durée, rémunération, fin des fonctions",
+      "texte": "Durée statutaire, 6 ans maximum, rééligibles. Rémunération facultative : somme fixe annuelle votée par l'AG et répartie par le CA ; rémunérations exceptionnelles (conventions réglementées). Fin : événement personnel, terme, âge, structure, passage en forme moderne, démission (libre mais non intempestive, notifiée et publiée ; d'office en cas d'incapacité, interdiction, cumul, âge, perte de la qualité d'actionnaire non régularisée en 6 mois, tutelle), révocation ad nutum par l'AGO à tout moment, même hors ordre du jour, sans motif mais sans abus ni circonstances vexatoires.",
+      "source": "III.A.1.c et d",
+      "tombe": [
+       "so-nc24-d1-q1-3",
+       "so-z27-d1-q1-3"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "7b · PCA, DG, DGD",
+    "blocs": [
+     {
+      "id": "b35",
+      "type": "tableau",
+      "sous": "so-07b",
+      "titre": "Statut des dirigeants de la SA classique",
+      "texte": "Une même personne peut être PCA et DG (PDG) sur décision du CA. Nomination contraire à la limite d'âge nulle, décisions valables ; démission d'office en cas de tutelle ou de dépassement d'âge (loi 19 juillet 2019).",
+      "colonnes": [
+       "",
+       "PCA",
+       "DG",
+       "DGD"
+      ],
+      "lignes": [
+       [
+        "Personne",
+        "Personne physique, administrateur",
+        "Personne physique, administrateur ou non, actionnaire ou non",
+        "Personne physique"
+       ],
+       [
+        "Âge (à défaut de clause)",
+        "65 ans",
+        "65 ans",
+        "comme le DG"
+       ],
+       [
+        "Nommé par",
+        "CA, majorité des membres",
+        "CA, majorité des membres",
+        "CA sur proposition du DG (5 au plus ; sélection mixte, loi 22 mai 2019)"
+       ],
+       [
+        "Durée",
+        "Statuts ou CA, sans dépasser le mandat d'administrateur",
+        "Statuts ou CA",
+        "Fixée par le CA"
+       ],
+       [
+        "Rémunération",
+        "Fixée par le CA, hors conventions réglementées",
+        "Fixée par le CA, hors conventions réglementées",
+        "Comme le DG"
+       ],
+       [
+        "Révocation",
+        "Ad nutum ; ne fait pas perdre le mandat d'administrateur",
+        "À tout moment par le CA ; sans juste motif : dommages-intérêts, sauf s'il est PCA ; ne fait pas perdre les mandats de PCA ou d'administrateur",
+        "Par le CA sur proposition du DG ; sans juste motif : dommages-intérêts"
+       ]
+      ],
+      "source": "III.A.2 à 4",
+      "tombe": [
+       "so-nc24-d1-q1-3",
+       "so-z27-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b36",
+      "type": "regle",
+      "sous": "so-07b",
+      "titre": "Cumul des mandats de direction",
+      "texte": "Un seul mandat de DG, membre du directoire ou DGU par personne ; administrateur et DG dans la même SA = un mandat (DG). Dérogations cumulables : un mandat de plus dans une société contrôlée ; un de plus dans une autre société si aucune des deux n'est cotée. Plafond global de 5 mandats ; 3 pour les DG des sociétés cotées de 5 000 salariés en France ou 10 000 en France et à l'étranger. Seules les SA comptent.",
+      "source": "III.A.3.a",
+      "tombe": [
+       "so-nc24-d1-q1-1",
+       "so-z27-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b37",
+      "type": "exemple",
+      "sous": "so-07b",
+      "texte": "M. Duroc, DG de Vaux (non cotée), administrateur de la filiale F1 et membre du CS de F2 : un seul mandat, celui de DG.",
+      "source": "application corrigée",
+      "tombe": [
+       "so-nc24-d1-q1-1",
+       "so-z27-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b38",
+      "type": "regle",
+      "sous": "so-07b",
+      "titre": "Politique de rémunération (sociétés cotées)",
+      "texte": "Établie par le CA, conforme à l'intérêt social : composantes fixes, variables, exceptionnelles, critères de performance, durée des mandats, indemnités de départ ; dans le rapport sur le gouvernement d'entreprise (art. L. 225-37-3) ; vote de l'AG chaque année et à chaque modification. Refus : l'ancienne politique s'applique (ou les pratiques existantes) et une politique révisée est soumise à l'AG suivante ; publication sur le site le jour ouvré suivant. Élément non conforme : nul. Dérogation temporaire en circonstances exceptionnelles.",
+      "source": "III.A.5"
+     },
+     {
+      "id": "b39",
+      "type": "regle",
+      "sous": "so-07b",
+      "titre": "Publicité des nominations et cessations",
+      "texte": "JAL, dépôt au greffe, inscription modificative au RCS, BODACC : condition d'opposabilité aux tiers.",
+      "source": "III.A.6"
+     }
+    ]
+   },
+   {
+    "titre": "7b · Pouvoirs et responsabilités",
+    "blocs": [
+     {
+      "id": "b40",
+      "type": "regle",
+      "sous": "so-07b",
+      "titre": "Fonctionnement du CA",
+      "texte": "Convocation et délibérations selon les statuts (irrégularité : en principe pas de nullité) ; réunion non tenue depuis plus de 2 mois : 1/3 des membres peut demander au PCA de convoquer ; le DG aussi, sans refus possible. Réunion au siège ; CAC convoqué pour les comptes ; un administrateur représente un seul absent ; registre de présence. Quorum : moitié des membres ; majorité des présents ou représentés (visioconférence si le règlement intérieur le prévoit, sauf comptes et rapport de gestion) ; majorité aggravable, pas réductible ; une voix par administrateur, voix du président prépondérante sauf clause. Consultation écrite possible (cooptation facultative, cautions, siège dans le département). PV sur registre coté et paraphé.",
+      "source": "III.B.1.a",
+      "tombe": [
+       "so-2021-d3-q3-1"
+      ]
+     },
+     {
+      "id": "b41",
+      "type": "liste",
+      "sous": "so-07b",
+      "titre": "Pouvoirs du CA",
+      "items": [
+       "Généraux : déterminer les orientations, veiller à leur mise en œuvre (intérêt social, enjeux sociaux et environnementaux), contrôles et vérifications ; société engagée même hors objet social sauf tiers de mauvaise foi",
+       "Convoquer les AG ; établir comptes et rapport de gestion (avec l'état des cautions, avals, garanties et sûretés) ; rapport sur le gouvernement d'entreprise",
+       "Autoriser les conventions réglementées ; répartir la somme fixe annuelle ; nommer et révoquer DG et DGD",
+       "Transférer le siège sur le territoire français (Sapin II), ratification par l'AGO suivante",
+       "Autoriser les cautions, avals et garanties au profit de tiers ; délégation au DG dans une limite globale, pour 1 an au plus (art. L. 225-35)"
+      ],
+      "source": "III.B.1",
+      "tombe": [
+       "so-2021-d5-q5-1"
+      ]
+     },
+     {
+      "id": "b42",
+      "type": "regle",
+      "sous": "so-07b",
+      "titre": "Le PCA et le DG",
+      "texte": "PCA : organise et dirige les travaux du CA, en rend compte à l'AG, veille au bon fonctionnement des organes, informe le CAC des conventions réglementées ; société cotée : rapport public sur les travaux du conseil, le contrôle interne, la parité, les limites aux pouvoirs du DG, les risques climatiques. DG : pouvoirs les plus étendus pour agir au nom de la société ; en interne, intérêt social, objet social, pouvoirs des AG et du CA, clauses limitatives possibles ; envers les tiers, société engagée même hors objet social (sauf mauvaise foi, la publication des statuts ne suffisant pas), clauses limitatives inopposables. DGD : pouvoirs fixés par le CA avec le DG ; envers les tiers, mêmes pouvoirs que le DG.",
+      "source": "III.B.2 à 4"
+     },
+     {
+      "id": "b43",
+      "type": "exemple",
+      "sous": "so-07b",
+      "texte": "SA Relax : M. Shui, DG, n'a pas atteint son objectif de CA et a vendu un local sans l'autorisation du CA prévue par les statuts ; révoqué sur-le-champ, hors ordre du jour : la violation des statuts est un juste motif, la révocation est valable.",
+      "source": "application Relax",
+      "tombe": [
+       "so-nc24-d1-q1-3",
+       "so-z27-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b44",
+      "type": "regle",
+      "sous": "so-07b",
+      "titre": "Responsabilités",
+      "texte": "Administrateurs : responsables, individuellement ou solidairement, des infractions aux lois et règlements des SA, des violations des statuts et des fautes de gestion ; PCA : mauvaise exécution de son mandat ; DG : mêmes causes ; DGD : fautes personnelles. Faute, dommage, lien de causalité ; action individuelle ou action sociale (ut singuli, ou actionnaires représentant 5 % du capital). Pénal : abus de biens sociaux (5 ans et 375 000 €).",
+      "source": "III.C",
+      "tombe": [
+       "so-2021-d5-q5-2"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "7c · Le directoire",
+    "blocs": [
+     {
+      "id": "b45",
+      "type": "regle",
+      "sous": "so-07c",
+      "titre": "Composition et conditions",
+      "texte": "2 à 5 membres (7 si cotée) ; capital inférieur à 150 000 € : un directeur général unique (DGU) possible ; représentation équilibrée. Personnes physiques, actionnaires ou non, capables, sans interdiction ni incompatibilité ; limite d'âge statutaire, à défaut 65 ans (nomination nulle, décisions valables, démission d'office). Cumul des mandats comme le DG ; contrat de travail : emploi effectif, fonctions distinctes, subordination (sans condition d'antériorité ni de proportion) ; convention réglementée. Cumul directoire et CS interdit dans la même SA.",
+      "source": "IV.A.1.a",
+      "tombe": [
+       "so-2026-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b46",
+      "type": "regle",
+      "sous": "so-07c",
+      "titre": "Nomination, durée, fin",
+      "texte": "Nommés par le conseil de surveillance (sélection mixte, loi 22 mai 2019), qui désigne le président ; vacance : remplaçant pour la durée restant à courir. Durée statutaire de 2 à 6 ans, à défaut 4 ans ; rééligibles. Rémunération fixée par le CS dans l'acte de nomination. Révocation à tout moment par l'AG ou par le CS si les statuts le prévoient (DGU : par le CS) ; sans juste motif, dommages-intérêts ; le contrat de travail subsiste. Tutelle : démission d'office.",
+      "source": "IV.A.1.b à d"
+     },
+     {
+      "id": "b47",
+      "type": "exemple",
+      "sous": "so-07c",
+      "texte": "SA Leroy : directoire composé de M. Clef (67 ans), M. Clou, Mme Pince (salariée) et la société Bricole : la personne morale et M. Clef (plus de 65 ans) sont démissionnaires d'office ; restent 2 membres, conforme.",
+      "source": "application Leroy"
+     },
+     {
+      "id": "b48",
+      "type": "regle",
+      "sous": "so-07c",
+      "titre": "Organisation et pouvoirs du directoire",
+      "texte": "Statuts : périodicité, convocation, quorum, majorité, PV ; à défaut, ni quorum, majorité simple. Pouvoirs les plus étendus pour agir au nom de la société (le DGU représente seul), orientations de l'activité (art. L. 225-64) ; en interne, respect de l'objet social et des pouvoirs du CS et des AG, action collégiale (répartition des tâches autorisée par le CS) ; envers les tiers, société engagée même hors objet social sauf mauvaise foi, clauses limitatives inopposables. Spéciaux : arrêter les comptes et convoquer les AG, rapport trimestriel au CS, comptes au CS dans les 3 mois de la clôture, rapport de gestion, documents prévisionnels.",
+      "source": "IV.B.1",
+      "tombe": [
+       "so-2026-d1-q1-2"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "7c · Le conseil de surveillance",
+    "blocs": [
+     {
+      "id": "b49",
+      "type": "regle",
+      "sous": "so-07c",
+      "titre": "Statut des membres du CS",
+      "texte": "3 à 18 membres (24 en cas de fusion), actionnaires si les statuts l'imposent, personnes physiques ou morales ; mêmes conditions que les administrateurs (âge : 1/3 au plus de plus de 70 ans ; 40 % de chaque sexe ; cumul ; contrat de travail : emploi effectif, fonctions distinctes, subordination, 1/3 des membres au plus). Nommés par l'AGO (premiers dans les statuts), cooptation possible ; président et vice-président personnes physiques ; durée statutaire, 6 ans maximum ; révocation ad nutum par l'AGO. Règles sur l'actionnariat salarié et les représentants des salariés transposées (art. L. 225-71 et L. 225-79-2).",
+      "source": "IV.A.2",
+      "tombe": [
+       "so-2026-d1-q1-4"
+      ]
+     },
+     {
+      "id": "b50",
+      "type": "exemple",
+      "sous": "so-07c",
+      "texte": "SA Mirre (CS : M. Majax, membre du directoire ; Mme Nette, 17 ans non émancipée ; Mme Ciffe, 72 ans ; M. Seune, 67 ans ; minimum statutaire 6) : M. Majax (cumul interdit) et Mme Nette doivent partir ; restent 5 membres, au-dessus du minimum légal mais sous le minimum statutaire : cooptation obligatoire. M. Pinsalinge, membre du directoire, peut devenir contrôleur de gestion salarié (emploi effectif, fonctions distinctes, subordination). Mme Brique, salariée, peut être nommée au directoire par le CS.",
+      "source": "application 4"
+     },
+     {
+      "id": "b51",
+      "type": "liste",
+      "sous": "so-07c",
+      "titre": "Pouvoirs du conseil de surveillance",
+      "items": [
+       "Contrôle permanent de la gestion du directoire ; vérifications à toute époque ; interdiction de représenter ou d'engager la société",
+       "Convocation : par son président, obligatoire sur demande d'un membre du directoire ou du tiers des membres, dans les 15 jours ; réunion après chaque rapport trimestriel ; quorum et majorité comme le CA",
+       "Convoquer les AG en cas de carence du directoire ; autoriser les conventions réglementées ; rapport sur le gouvernement d'entreprise et observations sur le rapport de gestion et les comptes",
+       "Nommer les membres du directoire, fixer leur rémunération, proposer leur révocation ; répartir la somme allouée par l'AG ; coopter",
+       "Transférer le siège en France (ratification) ; autoriser cautions, avals et garanties, délégation au directoire ou au DGU pour 1 an au plus (art. L. 225-68)"
+      ],
+      "source": "IV.B.2",
+      "tombe": [
+       "so-2026-d1-q1-2"
+      ]
+     },
+     {
+      "id": "b52",
+      "type": "exemple",
+      "sous": "so-07c",
+      "texte": "Locaboat (SA moderne, DGU Bruno Le Doyen) : un fournisseur demande une caution de 15 mois : le DGU l'accorde après autorisation du conseil de surveillance.",
+      "source": "application Locaboat"
+     },
+     {
+      "id": "b53",
+      "type": "regle",
+      "sous": "so-07c",
+      "titre": "Responsabilités",
+      "texte": "Membres du directoire : comme les administrateurs (lois, statuts, fautes de gestion). Membres du CS : fautes personnelles dans leur mandat et délits du directoire dont ils ont eu connaissance sans les révéler à l'AG ; pas les actes de gestion. Action sociale : 5 % du capital.",
+      "source": "IV.C"
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Actionnaires",
+    "valeur": "2 (sans offre au public) / 7 (avec)",
+    "source": "II"
+   },
+   {
+    "libelle": "Capital minimum",
+    "valeur": "37 000 €",
+    "source": "II"
+   },
+   {
+    "libelle": "Libération numéraire",
+    "valeur": "1/2 du nominal, solde en 5 ans",
+    "source": "II"
+   },
+   {
+    "libelle": "Offres L. 411-2 / 411-2-1",
+    "valeur": "< 150 investisseurs ; 8 M€ ; 100 000 €",
+    "source": "I"
+   },
+   {
+    "libelle": "CA / CS",
+    "valeur": "3 à 18 membres (24 si fusion)",
+    "source": "III, IV"
+   },
+   {
+    "libelle": "Directoire",
+    "valeur": "2 à 5 (7 si cotée) ; DGU si capital < 150 000 €",
+    "source": "IV"
+   },
+   {
+    "libelle": "Âge administrateurs / CS",
+    "valeur": "1/3 au plus de plus de 70 ans",
+    "source": "III"
+   },
+   {
+    "libelle": "Âge PCA, DG, directoire",
+    "valeur": "65 ans",
+    "source": "III, IV"
+   },
+   {
+    "libelle": "Parité",
+    "valeur": "40 % ; écart ≤ 2 si 8 membres au plus ; 50 M€ et 500 salariés",
+    "source": "III"
+   },
+   {
+    "libelle": "Mandats d'administrateur ; plafond global",
+    "valeur": "5 ; 5 (3 pour DG de grande cotée)",
+    "source": "III"
+   },
+   {
+    "libelle": "Mandats de direction",
+    "valeur": "1 (+1 contrôlée, +1 non cotée)",
+    "source": "III"
+   },
+   {
+    "libelle": "Régularisation du cumul",
+    "valeur": "3 mois",
+    "source": "III"
+   },
+   {
+    "libelle": "Antériorité du contrat de travail non exigée",
+    "valeur": "< 250 personnes et CA ≤ 50 M€ ou bilan ≤ 43 M€",
+    "source": "III"
+   },
+   {
+    "libelle": "Administrateurs salariés",
+    "valeur": "≤ 1/3",
+    "source": "III"
+   },
+   {
+    "libelle": "Actionnariat salarié",
+    "valeur": "> 3 % ; 1 000 / 5 000 salariés ; 18 mois ; 40 h de formation",
+    "source": "III"
+   },
+   {
+    "libelle": "Représentants des salariés",
+    "valeur": "2 si > 8 administrateurs, sinon 1 ; statuts en 6 mois",
+    "source": "III"
+   },
+   {
+    "libelle": "Mandat d'administrateur / CS",
+    "valeur": "6 ans maximum",
+    "source": "III"
+   },
+   {
+    "libelle": "Mandat du directoire",
+    "valeur": "2 à 6 ans, à défaut 4",
+    "source": "IV"
+   },
+   {
+    "libelle": "DGD",
+    "valeur": "5 au plus",
+    "source": "III"
+   },
+   {
+    "libelle": "CA non réuni",
+    "valeur": "2 mois : 1/3 des membres demande",
+    "source": "III"
+   },
+   {
+    "libelle": "Quorum du CA",
+    "valeur": "moitié des membres",
+    "source": "III"
+   },
+   {
+    "libelle": "Cautions autorisées",
+    "valeur": "1 an au plus",
+    "source": "III, IV"
+   },
+   {
+    "libelle": "Convocation du CS sur demande",
+    "valeur": "15 jours",
+    "source": "IV"
+   },
+   {
+    "libelle": "Comptes au CS",
+    "valeur": "3 mois après la clôture",
+    "source": "IV"
+   },
+   {
+    "libelle": "ABS",
+    "valeur": "5 ans et 375 000 €",
+    "source": "III"
+   },
+   {
+    "libelle": "Convocation AG",
+    "valeur": "15 jours (6 en 2e)",
+    "source": "V"
+   },
+   {
+    "libelle": "Seuil 5 %",
+    "valeur": "mandataire, résolutions, alerte, expertise, action sociale, opposition visioconférence",
+    "source": "V"
+   },
+   {
+    "libelle": "Quorum AGO / AGE",
+    "valeur": "1/5 puis 0 ; 1/4 puis 1/5",
+    "source": "V"
+   },
+   {
+    "libelle": "Majorité AGO / AGE",
+    "valeur": "majorité / 2/3 des voix exprimées",
+    "source": "V"
+   },
+   {
+    "libelle": "Conventions réglementées",
+    "valeur": "> 10 % des droits de vote ; actions 3 ans",
+    "source": "V"
+   },
+   {
+    "libelle": "Questions écrites",
+    "valeur": "4 jours ouvrés avant l'AG",
+    "source": "V"
+   },
+   {
+    "libelle": "Agrément des actions",
+    "valeur": "3 mois",
+    "source": "VI"
+   },
+   {
+    "libelle": "Délégation de compétence",
+    "valeur": "26 mois",
+    "source": "VI"
+   },
+   {
+    "libelle": "Augmentation",
+    "valeur": "réalisée en 5 ans ; PV au greffe 1 mois ; LRAR 14 jours ; 3/4 minimum ; vérification si < 2 ans (1 an, 9 000 €)",
+    "source": "VI"
+   },
+   {
+    "libelle": "Opposition à une réduction",
+    "valeur": "20 jours",
+    "source": "VI"
+   },
+   {
+    "libelle": "Transformation",
+    "valeur": "2 ans et 2 exercices ; capitaux propres ≥ capital",
+    "source": "VII"
+   },
+   {
+    "libelle": "Capitaux propres < 1/2",
+    "valeur": "4 mois ; 2 exercices ; 6 mois",
+    "source": "VIII"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-07-c01",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Nombre minimum d'actionnaires en SA ?",
+   "verso": "2 sans offre au public, 7 avec ; 1 an pour régulariser.",
+   "source": "II",
+   "sous": "so-07a"
+  },
+  {
+   "id": "so-07-c02",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Capital minimum et libération en SA ?",
+   "verso": "37 000 € ; numéraire libéré de moitié, solde en 5 ans ; nature intégralement.",
+   "source": "II",
+   "sous": "so-07a"
+  },
+  {
+   "id": "so-07-c03",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Apport en industrie en SA ?",
+   "verso": "Interdit.",
+   "source": "II",
+   "sous": "so-07a"
+  },
+  {
+   "id": "so-07-c04",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Quorum et majorité de l'AGE ?",
+   "verso": "1/4 puis 1/5 ; 2/3 des voix exprimées.",
+   "source": "V",
+   "sous": "so-07a",
+   "tombe": [
+    "so-2021-d1-q1-2",
+    "so-2025-d1-q1-1"
+   ]
+  },
+  {
+   "id": "so-07-c05",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Les abstentions comptent-elles dans les voix exprimées ?",
+   "verso": "Non (loi du 19 juillet 2019).",
+   "source": "V",
+   "sous": "so-07a",
+   "tombe": [
+    "so-2021-d1-q1-1"
+   ]
+  },
+  {
+   "id": "so-07-c06",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Qui est visé par les conventions réglementées en SA classique ?",
+   "verso": "DG, DGD, administrateurs, actionnaires > 10 % des droits de vote, sociétés à dirigeant commun.",
+   "source": "V",
+   "sous": "so-07a",
+   "tombe": [
+    "so-nc24-d1-q1-2",
+    "so-z27-d1-q1-2",
+    "so-2026-d1-q1-5"
+   ]
+  },
+  {
+   "id": "so-07-c07",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Convention réglementée conclue sans autorisation du CA ?",
+   "verso": "Annulable si dommageable (3 ans) ; l'AG peut couvrir la nullité sur rapport spécial.",
+   "source": "V",
+   "sous": "so-07a",
+   "tombe": [
+    "so-nc24-d1-q1-2",
+    "so-z27-d1-q1-2",
+    "so-2026-d1-q1-5"
+   ]
+  },
+  {
+   "id": "so-07-c08",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "La SA peut-elle cautionner le prêt personnel d'un administrateur ?",
+   "verso": "Non : convention interdite, nullité absolue.",
+   "source": "V",
+   "sous": "so-07a",
+   "tombe": [
+    "so-2025-d1-q1-6"
+   ]
+  },
+  {
+   "id": "so-07-c09",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Seuil de l'expertise de gestion en SA ?",
+   "verso": "5 % du capital, après questions écrites restées sans réponse un mois.",
+   "source": "V",
+   "sous": "so-07a"
+  },
+  {
+   "id": "so-07-c10",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Qui décide l'augmentation de capital ?",
+   "verso": "L'AGE, qui peut déléguer au CA ou au directoire (compétence : 26 mois).",
+   "source": "VI",
+   "sous": "so-07a",
+   "tombe": [
+    "so-nc24-d2-q2-1",
+    "so-z27-d1-q1-4",
+    "so-2026-d1-q1-1"
+   ]
+  },
+  {
+   "id": "so-07-c11",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qu'est-ce que le DPS ?",
+   "verso": "Droit de souscrire les actions nouvelles en proportion de ses actions ; l'AGE peut le supprimer.",
+   "source": "VI",
+   "sous": "so-07a",
+   "tombe": [
+    "so-2020-d3-q3-2",
+    "so-nc24-d2-q2-2",
+    "so-z27-d1-q1-5"
+   ]
+  },
+  {
+   "id": "so-07-c12",
+   "niveau": "bonus",
+   "type": "condition",
+   "recto": "Transformer une SA en SAS ?",
+   "verso": "2 ans et 2 exercices approuvés, rapport du CAC (capitaux propres ≥ capital), unanimité.",
+   "source": "VII",
+   "sous": "so-07a"
+  },
+  {
+   "id": "so-07-c13",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Taille du conseil d'administration ?",
+   "verso": "3 à 18 membres (24 en cas de fusion).",
+   "source": "III",
+   "sous": "so-07b",
+   "tombe": [
+    "so-2021-d2-q2-1",
+    "so-nc24-d1-q1-4"
+   ]
+  },
+  {
+   "id": "so-07-c14",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Cooptation obligatoire quand ?",
+   "verso": "Entre le minimum légal (3) et le minimum statutaire ; interdite sous 3.",
+   "source": "III",
+   "sous": "so-07b",
+   "tombe": [
+    "so-2021-d2-q2-1",
+    "so-nc24-d1-q1-4"
+   ]
+  },
+  {
+   "id": "so-07-c15",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Limite d'âge des administrateurs à défaut de clause ?",
+   "verso": "1/3 au plus des administrateurs de plus de 70 ans.",
+   "source": "III",
+   "sous": "so-07b",
+   "tombe": [
+    "so-2021-d2-q2-3",
+    "so-2025-d1-q1-4"
+   ]
+  },
+  {
+   "id": "so-07-c16",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Représentation équilibrée au CA ?",
+   "verso": "40 % de chaque sexe (écart ≤ 2 si 8 membres au plus), nomination nulle sinon.",
+   "source": "III",
+   "sous": "so-07b",
+   "tombe": [
+    "so-2025-d1-q1-3"
+   ]
+  },
+  {
+   "id": "so-07-c17",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Cumul des mandats d'administrateur ?",
+   "verso": "5 au plus en SA françaises ; sociétés contrôlées non comptées.",
+   "source": "III",
+   "sous": "so-07b",
+   "tombe": [
+    "so-2021-d2-q2-2"
+   ]
+  },
+  {
+   "id": "so-07-c18",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Mandats de directeur général ?",
+   "verso": "1, plus 1 dans une contrôlée et 1 si aucune n'est cotée ; plafond global 5.",
+   "source": "III",
+   "sous": "so-07b",
+   "tombe": [
+    "so-nc24-d1-q1-1",
+    "so-z27-d1-q1-1"
+   ]
+  },
+  {
+   "id": "so-07-c19",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Un administrateur peut-il devenir salarié ?",
+   "verso": "Contrat antérieur (sauf PME), emploi effectif, fonctions distinctes, 1/3 des administrateurs au plus.",
+   "source": "III",
+   "sous": "so-07b",
+   "tombe": [
+    "so-2025-d1-q1-5"
+   ]
+  },
+  {
+   "id": "so-07-c20",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Qui nomme et révoque le DG ?",
+   "verso": "Le CA, à tout moment ; sans juste motif : dommages-intérêts, sauf s'il est PCA.",
+   "source": "III",
+   "sous": "so-07b",
+   "tombe": [
+    "so-nc24-d1-q1-3",
+    "so-z27-d1-q1-3"
+   ]
+  },
+  {
+   "id": "so-07-c21",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Le DG peut-il seul cautionner une dette d'un tiers ?",
+   "verso": "Non : autorisation préalable du CA (délégation 1 an maximum).",
+   "source": "III",
+   "sous": "so-07b",
+   "tombe": [
+    "so-2021-d5-q5-1"
+   ]
+  },
+  {
+   "id": "so-07-c22",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Quorum et majorité du CA ?",
+   "verso": "Moitié des membres ; majorité des présents ou représentés, voix du président prépondérante.",
+   "source": "III",
+   "sous": "so-07b",
+   "tombe": [
+    "so-2021-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-07-c23",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Limite d'âge du PCA et du DG à défaut de clause ?",
+   "verso": "65 ans.",
+   "source": "III",
+   "sous": "so-07b"
+  },
+  {
+   "id": "so-07-c24",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Action sociale par un groupe d'actionnaires ?",
+   "verso": "5 % du capital.",
+   "source": "III",
+   "sous": "so-07b",
+   "tombe": [
+    "so-2021-d5-q5-2"
+   ]
+  },
+  {
+   "id": "so-07-c25",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Taille du directoire ?",
+   "verso": "2 à 5 (7 si cotée) ; DGU si capital < 150 000 €.",
+   "source": "IV",
+   "sous": "so-07c",
+   "tombe": [
+    "so-2026-d1-q1-1"
+   ]
+  },
+  {
+   "id": "so-07-c26",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Qui nomme le directoire ?",
+   "verso": "Le conseil de surveillance ; révocation par l'AG ou le CS si les statuts le prévoient.",
+   "source": "IV",
+   "sous": "so-07c",
+   "tombe": [
+    "so-2026-d1-q1-1"
+   ]
+  },
+  {
+   "id": "so-07-c27",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Durée du mandat du directoire ?",
+   "verso": "2 à 6 ans selon les statuts, à défaut 4 ans.",
+   "source": "IV",
+   "sous": "so-07c",
+   "tombe": [
+    "so-2026-d1-q1-1"
+   ]
+  },
+  {
+   "id": "so-07-c28",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Le conseil de surveillance peut-il engager la société ?",
+   "verso": "Non : il contrôle en permanence la gestion.",
+   "source": "IV",
+   "sous": "so-07c"
+  },
+  {
+   "id": "so-07-c29",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Peut-on être membre du directoire et du CS de la même SA ?",
+   "verso": "Non, cumul interdit.",
+   "source": "IV",
+   "sous": "so-07c",
+   "tombe": [
+    "so-2026-d1-q1-1"
+   ]
+  },
+  {
+   "id": "so-07-c30",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Que deviennent directoire et CS à la dissolution ?",
+   "verso": "Le directoire cesse ; le CS et le CAC restent en fonction.",
+   "source": "VIII",
+   "sous": "so-07c",
+   "tombe": [
+    "so-2026-d1-q1-1"
+   ]
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Conventions réglementées en SA",
+   "question": "Pourquoi une convention de sous-location figure dans le rapport du CAC sur les conventions réglementées.",
+   "annee": "2024 (Nouvelle-Calédonie)",
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "so-nc24-d1-q1-2",
+   "fois": 3
+  },
+  {
+   "regle": "Conventions réglementées en SA",
+   "question": "Convention de sous-location dans le rapport spécial du CAC.",
+   "annee": "2027 (sujet zéro)",
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "so-z27-d1-q1-2",
+   "fois": 3
+  },
+  {
+   "regle": "Conventions réglementées en SA",
+   "question": "Procédure de conclusion du contrat de travail d'un membre du conseil de surveillance.",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "so-2026-d1-q1-5",
+   "fois": 3
+  },
+  {
+   "regle": "Droit préférentiel de souscription et sa suppression",
+   "question": "Pertinence du maintien du DPS lors d'une augmentation de capital réservée à un investisseur.",
+   "annee": 2020,
+   "dossier": 3,
+   "numero": "3.2",
+   "ref": "so-2020-d3-q3-2",
+   "fois": 3
+  },
+  {
+   "regle": "Droit préférentiel de souscription et sa suppression",
+   "question": "Pourquoi le DPS a été supprimé.",
+   "annee": "2024 (Nouvelle-Calédonie)",
+   "dossier": 2,
+   "numero": "2.2",
+   "ref": "so-nc24-d2-q2-2",
+   "fois": 3
+  },
+  {
+   "regle": "Droit préférentiel de souscription et sa suppression",
+   "question": "Pourquoi supprimer le DPS malgré son importance.",
+   "annee": "2027 (sujet zéro)",
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "so-z27-d1-q1-5",
+   "fois": 3
+  },
+  {
+   "regle": "Modification des statuts : AGE, quorum, majorité",
+   "question": "Conditions pour modifier les statuts d'une SA.",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "so-2021-d1-q1-2",
+   "fois": 2
+  },
+  {
+   "regle": "Modification des statuts : AGE, quorum, majorité",
+   "question": "Modalités de modification des statuts d'une SA (insertion d'une raison d'être).",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "so-2025-d1-q1-1",
+   "fois": 2
+  },
+  {
+   "regle": "Cooptation et composition minimale du CA",
+   "question": "Le CA doit-il remplacer un administrateur démissionnaire (cooptation) ?",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "so-2021-d2-q2-1",
+   "fois": 2
+  },
+  {
+   "regle": "Cooptation et composition minimale du CA",
+   "question": "Validité d'un conseil d'administration réduit à trois membres.",
+   "annee": "2024 (Nouvelle-Calédonie)",
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "so-nc24-d1-q1-4",
+   "fois": 2
+  },
+  {
+   "regle": "Cumul des mandats de directeur général",
+   "question": "Le PDG respecte-t-il le cumul des mandats de directeur général ? (SAS et sociétés étrangères non comptées)",
+   "annee": "2024 (Nouvelle-Calédonie)",
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "so-nc24-d1-q1-1",
+   "fois": 2
+  },
+  {
+   "regle": "Cumul des mandats de directeur général",
+   "question": "Cumul des mandats de directeur général (reprise du sujet Nouvelle-Calédonie 2024).",
+   "annee": "2027 (sujet zéro)",
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "so-z27-d1-q1-1",
+   "fois": 2
+  },
+  {
+   "regle": "Limite d'âge des administrateurs",
+   "question": "Limite d'âge pour devenir administrateur.",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.3",
+   "ref": "so-2021-d2-q2-3",
+   "fois": 2
+  },
+  {
+   "regle": "Limite d'âge des administrateurs",
+   "question": "Conditions d'âge pour devenir administrateur.",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "so-2025-d1-q1-4",
+   "fois": 2
+  },
+  {
+   "regle": "Révocation ad nutum du PDG et des administrateurs",
+   "question": "Les actionnaires peuvent-ils révoquer le PDG ?",
+   "annee": "2024 (Nouvelle-Calédonie)",
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "so-nc24-d1-q1-3",
+   "fois": 2
+  },
+  {
+   "regle": "Révocation ad nutum du PDG et des administrateurs",
+   "question": "Le PDG révoqué pourra-t-il toucher les indemnités prévues par les statuts ? (révocation ad nutum d'ordre public)",
+   "annee": "2027 (sujet zéro)",
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "so-z27-d1-q1-3",
+   "fois": 2
+  },
+  {
+   "regle": "Compétence de l'AGE pour l'augmentation de capital et délégation",
+   "question": "Organe ayant décidé l'augmentation de capital et organe de la future augmentation.",
+   "annee": "2024 (Nouvelle-Calédonie)",
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "so-nc24-d2-q2-1",
+   "fois": 2
+  },
+  {
+   "regle": "Compétence de l'AGE pour l'augmentation de capital et délégation",
+   "question": "Organe ayant décidé l'augmentation de capital et organe de la future augmentation.",
+   "annee": "2027 (sujet zéro)",
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "so-z27-d1-q1-4",
+   "fois": 2
+  },
+  {
+   "regle": "Seuils et nomination du CAC",
+   "question": "Remplacement du commissaire aux comptes.",
+   "annee": "2024 (Nouvelle-Calédonie)",
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "so-nc24-d1-q1-5",
+   "fois": 2
+  },
+  {
+   "regle": "Seuils et nomination du CAC",
+   "question": "Le recours au CAC est-il obligatoire pour la SA ?",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "so-2025-d1-q1-2",
+   "fois": 2
+  },
+  {
+   "regle": "Majorité calculée sur les voix exprimées",
+   "question": "Rédiger la clause des statuts de SA sur la majorité en assemblée conformément à la loi de 2019 (voix exprimées).",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "so-2021-d1-q1-1",
+   "fois": 1
+  },
+  {
+   "regle": "Cumul des mandats d'administrateur",
+   "question": "Les mandats d'une personne font-ils obstacle à sa nomination comme administrateur ?",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.2",
+   "ref": "so-2021-d2-q2-2",
+   "fois": 1
+  },
+  {
+   "regle": "Délibérations du CA : quorum, majorité, voix prépondérante",
+   "question": "Comment le CA prendra la décision d'acquisition ; effet de l'opposition d'un administrateur.",
+   "annee": 2021,
+   "dossier": 3,
+   "numero": "3.1",
+   "ref": "so-2021-d3-q3-1",
+   "fois": 1
+  },
+  {
+   "regle": "Clause de préemption",
+   "question": "La SA peut-elle acquérir des actions soumises à une clause de préemption ?",
+   "annee": 2021,
+   "dossier": 3,
+   "numero": "3.2",
+   "ref": "so-2021-d3-q3-2",
+   "fois": 1
+  },
+  {
+   "regle": "Cautions, avals et garanties : autorisation du CA",
+   "question": "Le DG pouvait-il seul engager la SA comme caution ?",
+   "annee": 2021,
+   "dossier": 5,
+   "numero": "5.1",
+   "ref": "so-2021-d5-q5-1",
+   "fois": 1
+  },
+  {
+   "regle": "Responsabilité civile des dirigeants de SA",
+   "question": "La responsabilité civile du DG peut-elle être engagée par les actionnaires ?",
+   "annee": 2021,
+   "dossier": 5,
+   "numero": "5.2",
+   "ref": "so-2021-d5-q5-2",
+   "fois": 1
+  },
+  {
+   "regle": "Représentation équilibrée femmes-hommes au CA",
+   "question": "Composition du CA : représentation équilibrée femmes-hommes.",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "so-2025-d1-q1-3",
+   "fois": 1
+  },
+  {
+   "regle": "Cumul administrateur et contrat de travail",
+   "question": "Un administrateur peut-il devenir salarié de la SA ?",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "so-2025-d1-q1-5",
+   "fois": 1
+  },
+  {
+   "regle": "Conventions interdites",
+   "question": "La SA peut-elle se porter caution du prêt personnel d'un administrateur ?",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.6",
+   "ref": "so-2025-d1-q1-6",
+   "fois": 1
+  },
+  {
+   "regle": "Composition du directoire (2 à 5 membres ; DGU seulement sous 150 000 € de capital)",
+   "question": "La présidente du directoire peut-elle rester seule membre du directoire (SA au capital de 400 000 €) ?",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "so-2026-d1-q1-1",
+   "fois": 1
+  },
+  {
+   "regle": "Le conseil de surveillance contrôle mais n'engage pas la société",
+   "question": "Le président du conseil de surveillance peut-il engager la SA par un contrat de collaboration ?",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "so-2026-d1-q1-2",
+   "fois": 1
+  },
+  {
+   "regle": "Membre du conseil de surveillance devenant salarié (emploi effectif, 1/3 des membres au plus)",
+   "question": "Un membre du conseil de surveillance peut-il devenir salarié de la SA ?",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "so-2026-d1-q1-4",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "SA : 2 ou 7 actionnaires, 37 000 €, pas d'industrie, commissaire aux apports obligatoire.",
+   "sous": "so-07a"
+  },
+  {
+   "texte": "AGO 1/5 puis rien, majorité ; AGE 1/4 puis 1/5, 2/3 des voix exprimées.",
+   "sous": "so-07a"
+  },
+  {
+   "texte": "Conventions : libres, réglementées (autorisation du CA ou CS, rapport du CAC, AG), interdites (nullité absolue).",
+   "sous": "so-07a"
+  },
+  {
+   "texte": "Capital : AGE compétente, délégation 26 mois, DPS supprimable ; réduction pour pertes sans opposition.",
+   "sous": "so-07a"
+  },
+  {
+   "texte": "CA : 3 à 18, âge (1/3 > 70 ans), parité 40 %, cumul 5 mandats, cooptation selon minima.",
+   "sous": "so-07b"
+  },
+  {
+   "texte": "DG : nommé et révoqué par le CA, 1 mandat de direction (+ dérogations), cautions autorisées par le CA.",
+   "sous": "so-07b"
+  },
+  {
+   "texte": "Directoire 2 à 5, nommé par le CS, 4 ans à défaut ; CS contrôle sans gérer, autorise conventions et cautions.",
+   "sous": "so-07c"
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Présentation, constitution, assemblées",
+   "parties": "I, II, V.A",
+   "sous": "so-07a"
+  },
+  {
+   "titre": "Conventions, droits des actionnaires",
+   "parties": "V",
+   "sous": "so-07a"
+  },
+  {
+   "titre": "Capital, transformation, dissolution",
+   "parties": "VI à VIII",
+   "sous": "so-07a"
+  },
+  {
+   "titre": "Le conseil d'administration",
+   "parties": "III.A.1",
+   "sous": "so-07b"
+  },
+  {
+   "titre": "PCA, DG, DGD : statut et pouvoirs",
+   "parties": "III.A.2 à III.C",
+   "sous": "so-07b"
+  },
+  {
+   "titre": "Directoire et conseil de surveillance",
+   "parties": "IV",
+   "sous": "so-07c"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-07-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 7 · La SA",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "La SA Briard Cosmétiques (forme classique)",
+     "points": 10,
+     "contexte": "La SA Briard Cosmétiques (non cotée, 180 salariés, CA 30 M€, bilan 25 M€) a un conseil d'administration de 5 membres ; les statuts fixent un minimum de 5 administrateurs et ne prévoient pas de limite d'âge. Un administrateur a déjà plus de 70 ans. L'un des administrateurs de moins de 70 ans démissionne. Le CA envisage de nommer Mme Lenoir, 74 ans. M. Varin, directeur général, a signé seul une caution de 200 000 € au profit d'un fournisseur. Il propose aussi que la société lui accorde un prêt personnel de 30 000 €.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Le CA doit-il remplacer l'administrateur démissionnaire et peut-il nommer Mme Lenoir ?"
+      },
+      {
+       "num": "1.2",
+       "points": 2,
+       "texte": "La caution signée par M. Varin engage-t-elle la société ?"
+      },
+      {
+       "num": "1.3",
+       "points": 2,
+       "texte": "Le prêt envisagé est-il possible ?"
+      },
+      {
+       "num": "1.4",
+       "points": 3,
+       "texte": "Le CA, mécontent, veut révoquer M. Varin immédiatement. Est-ce possible et à quel prix ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Données de la SA Briard Cosmétiques",
+       "lignes": [
+        [
+         "Salariés",
+         "180"
+        ],
+        [
+         "Chiffre d'affaires",
+         "30 M€"
+        ],
+        [
+         "Total du bilan",
+         "25 M€"
+        ],
+        [
+         "Cotation",
+         "Non cotée"
+        ]
+       ],
+       "colonnes": [
+        "Critère",
+        "Valeur"
+       ]
+      },
+      {
+       "titre": "Document 2 · Composition du conseil d'administration",
+       "lignes": [
+        [
+         "Administrateur A",
+         "plus de 70 ans"
+        ],
+        [
+         "Administrateurs B, C, D",
+         "moins de 70 ans"
+        ],
+        [
+         "Administrateur E",
+         "moins de 70 ans, démissionnaire"
+        ],
+        [
+         "Mme Lenoir (candidate)",
+         "74 ans"
+        ]
+       ],
+       "colonnes": [
+        "Membre",
+        "Âge"
+       ],
+       "note": "Statuts : minimum de 5 administrateurs, aucune limite d'âge statutaire."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Capital, assemblées et passage à la forme moderne",
+     "points": 10,
+     "contexte": "L'AGE de Briard Cosmétiques a délégué au CA, pour 26 mois, la compétence d'augmenter le capital dans la limite de 150 000 €. Le CA décide une augmentation de 120 000 € réservée à un investisseur, en supprimant le droit préférentiel de souscription. Lors d'une AGE, sur 10 000 actions, 3 000 sont présentes ou représentées : 1 800 voix pour, 600 contre, 600 abstentions. Un an plus tard, la société, dont le capital atteint désormais 620 000 €, adopte la forme à directoire et conseil de surveillance (document 4). Mme Arnaud, présidente du directoire, voudrait en rester le seul membre. M. Pelletier, membre du conseil de surveillance, souhaite devenir directeur commercial salarié de la société.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 3,
+       "texte": "Le CA pouvait-il décider cette augmentation et supprimer le DPS ?"
+      },
+      {
+       "num": "2.2",
+       "points": 3,
+       "texte": "L'AGE a-t-elle valablement délibéré et la résolution est-elle adoptée ?"
+      },
+      {
+       "num": "2.3",
+       "points": 2,
+       "texte": "Mme Arnaud peut-elle être le seul membre du directoire ?"
+      },
+      {
+       "num": "2.4",
+       "points": 2,
+       "texte": "M. Pelletier peut-il devenir salarié de la société ? Selon quelle procédure ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 3 · Feuille de présence et vote de l'AGE",
+       "lignes": [
+        [
+         "Actions composant le capital",
+         "10 000"
+        ],
+        [
+         "Actions présentes ou représentées",
+         "3 000"
+        ],
+        [
+         "Voix pour",
+         "1 800"
+        ],
+        [
+         "Voix contre",
+         "600"
+        ],
+        [
+         "Abstentions",
+         "600"
+        ]
+       ],
+       "colonnes": [
+        "Ligne",
+        "Nombre"
+       ]
+      },
+      {
+       "titre": "Document 4 · Organes après le passage à la forme moderne",
+       "lignes": [
+        [
+         "Capital",
+         "620 000 €"
+        ],
+        [
+         "Directoire",
+         "Mme Arnaud, présidente (seul membre envisagé)"
+        ],
+        [
+         "Conseil de surveillance",
+         "6 membres, dont 1 déjà salarié de la société"
+        ],
+        [
+         "M. Pelletier",
+         "Membre du CS, candidat au poste salarié de directeur commercial"
+        ]
+       ],
+       "colonnes": [
+        "Rubrique",
+        "Contenu"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : le CA compte 3 à 18 membres. En cas de démission, la cooptation est obligatoire si le nombre restant est entre le minimum légal (3) et le minimum statutaire, facultative au-dessus des deux, interdite sous le minimum légal. Sans clause, les administrateurs de plus de 70 ans ne peuvent dépasser le tiers des administrateurs en fonction ; la nomination contraire est nulle.",
+      "Application : il reste 4 administrateurs, sous le minimum statutaire (5) : cooptation obligatoire. Avec Mme Lenoir, il y aurait 2 administrateurs de plus de 70 ans sur 5, plus que le tiers (5/3, soit 1,67).",
+      "Conclusion : le CA doit coopter, mais pas Mme Lenoir, dont la nomination serait nulle."
+     ],
+     "bareme": "1,5 pt cooptation, 1,5 pt âge."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : les cautions, avals et garanties donnés au nom de la SA au profit de tiers doivent être autorisés par le CA, qui peut déléguer au DG dans une limite globale pour un an au plus (art. L. 225-35 C. com.) ; à défaut, l'engagement est inopposable à la société.",
+      "Application : M. Varin a agi sans autorisation.",
+      "Conclusion : la caution n'engage pas la société ; M. Varin s'expose à la révocation et à sa responsabilité."
+     ],
+     "bareme": "1 pt règle, 1 pt application et conclusion."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : à peine de nullité absolue, il est interdit au DG, personne physique, d'emprunter à la société (art. L. 225-43 C. com.).",
+      "Conclusion : le prêt est impossible ; s'il était consenti, il serait nul."
+     ],
+     "bareme": "1 pt règle, 1 pt conclusion."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : le DG est révocable à tout moment par le CA ; sans juste motif, il a droit à des dommages-intérêts (sauf s'il est PCA). La violation des statuts ou de la loi est un juste motif.",
+      "Application : M. Varin a donné une caution sans autorisation et proposé une convention interdite.",
+      "Conclusion : le CA peut le révoquer immédiatement, avec juste motif, sans dommages-intérêts ; la révocation sera publiée (JAL, greffe, RCS, BODACC)."
+     ],
+     "bareme": "1 pt règle, 1 pt juste motif, 1 pt conclusion."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : l'AGE est seule compétente pour augmenter le capital, mais elle peut déléguer sa compétence au CA pour 26 mois dans un plafond ; dépassement : nullité relative. Le DPS peut être supprimé par l'AGE (augmentation au profit de personnes dénommées), sur rapport du CA et rapport spécial ; en cas de délégation de compétence, le CAC établit un rapport sur les conditions définitives.",
+      "Application : 120 000 € ≤ 150 000 €, dans les 26 mois ; mais la suppression du DPS au profit d'un investisseur suppose une décision de l'AGE.",
+      "Conclusion : le CA peut décider l'augmentation ; la suppression du DPS doit avoir été votée par l'AGE (dans sa délégation), avec les rapports requis."
+     ],
+     "bareme": "1 pt AGE et délégation, 2 pts DPS."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : quorum de l'AGE : 1/4 des actions ayant droit de vote en 1re convocation, 1/5 en 2e ; majorité des 2/3 des voix exprimées, les abstentions n'étant pas des voix exprimées (loi du 19 juillet 2019).",
+      "Application : 3 000 / 10 000 = 30 % > 1/4 : quorum atteint. Voix exprimées : 1 800 + 600 = 2 400 ; 2/3 = 1 600 ; 1 800 > 1 600.",
+      "Conclusion : l'AGE a valablement délibéré et la résolution est adoptée."
+     ],
+     "bareme": "1 pt quorum, 2 pts majorité."
+    },
+    "2.3": {
+     "texte": [
+      "Problème : une SA à directoire peut-elle n'avoir qu'un seul membre du directoire ?",
+      "Règle : le directoire compte 2 à 5 membres (7 si la société est cotée) ; un directeur général unique n'est possible que si le capital est inférieur à 150 000 €. Le conseil de surveillance, lui, contrôle la gestion sans pouvoir représenter ni engager la société.",
+      "Application : le capital de Briard Cosmétiques est de 620 000 € (document 4), au-delà de 150 000 €.",
+      "Conclusion : Mme Arnaud ne peut pas rester seule ; le conseil de surveillance doit nommer au moins un autre membre du directoire."
+     ],
+     "bareme": "1 pt règle, 1 pt application et conclusion."
+    },
+    "2.4": {
+     "texte": [
+      "Problème : un membre du conseil de surveillance peut-il conclure un contrat de travail avec la société, et selon quelle procédure ?",
+      "Règle : les membres du CS sont soumis aux conditions des administrateurs : emploi effectif, fonctions distinctes, lien de subordination, salariés limités au tiers des membres du conseil ; le contrat antérieur au mandat n'est pas exigé dans les sociétés de moins de 250 personnes dont le CA ne dépasse pas 50 M€ ou le bilan 43 M€. Le contrat conclu avec un membre du CS est une convention réglementée : autorisation préalable motivée du CS (l'intéressé ne vote pas), information du CAC, rapport spécial du CAC, approbation de l'AG sans les voix de l'intéressé.",
+      "Application : la société compte 180 salariés et 30 M€ de CA (document 1) ; le poste de directeur commercial est un emploi effectif distinct du contrôle exercé au CS ; avec M. Pelletier, 2 membres sur 6 seraient salariés, soit le tiers (document 4).",
+      "Conclusion : M. Pelletier peut devenir salarié, après autorisation préalable du conseil de surveillance sans prendre part au vote, puis rapport spécial du CAC et approbation de l'AGO sans ses voix."
+     ],
+     "bareme": "1 pt conditions, 1 pt procédure."
+    }
+   },
+   "chapitres": [
+    "so-07"
+   ]
+  },
+  {
+   "id": "so-07-g1",
+   "invente": true,
+   "titre": "Sujet inventé · Gros sujet 3 h · La SA",
+   "duree": 180,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Sujet complet au format de l'épreuve 2027 (sujet zéro) : 2 dossiers indépendants, base documentaire. La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Soin de la présentation, de l'expression et de l'orthographe.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Améliorer la gouvernance de la SA Seine Agro (forme classique)",
+     "points": 13,
+     "contexte": "La SA Seine Agro, non cotée, fabrique des aliments pour le bétail à Melun. Elle emploie 420 salariés ; son chiffre d'affaires est de 62 M€ et son bilan de 48 M€. Son conseil d'administration compte 6 membres (document 1). Vous êtes collaborateur du cabinet d'expertise comptable chargé de la mission de conseil juridique.\n\nM. Ferrand, PDG, souhaite faire entrer au conseil Mme Dalmas, qui exerce déjà plusieurs mandats (document 2). Il voudrait aussi que M. Rocher, administrateur nommé l'an dernier, devienne directeur de la production en tant que salarié. Par ailleurs, la société loue depuis mars un silo à la SARL Ferrand Logistique, dont M. Ferrand est gérant ; le CA n'a pas été consulté. Enfin, M. Ferrand a signé seul, au nom de la société, une garantie de 500 000 € au profit d'une coopérative cliente. Lors de l'AG du 20 juin, des actionnaires mécontents ont révoqué M. Ferrand de son mandat d'administrateur, alors que la question n'était pas à l'ordre du jour ; M. Ferrand invoque une clause des statuts lui accordant une indemnité de 300 000 € en cas de révocation.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 2.5,
+       "texte": "Vérifier la régularité de la composition actuelle du conseil (document 1)."
+      },
+      {
+       "num": "1.2",
+       "points": 2,
+       "texte": "Mme Dalmas peut-elle être nommée administratrice (document 2) ?"
+      },
+      {
+       "num": "1.3",
+       "points": 2,
+       "texte": "M. Rocher peut-il conclure un contrat de travail avec la société ?"
+      },
+      {
+       "num": "1.4",
+       "points": 2.5,
+       "texte": "Qualifier le bail du silo et indiquer comment régulariser la situation."
+      },
+      {
+       "num": "1.5",
+       "points": 2,
+       "texte": "La garantie signée par M. Ferrand engage-t-elle la société ?"
+      },
+      {
+       "num": "1.6",
+       "points": 2,
+       "texte": "La révocation de M. Ferrand est-elle régulière ? Quelles conséquences sur ses fonctions de PDG et sur l'indemnité statutaire ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Composition du conseil d'administration de Seine Agro",
+       "lignes": [
+        [
+         "M. Ferrand",
+         "Homme, 61 ans, PDG"
+        ],
+        [
+         "M. Rocher",
+         "Homme, 52 ans"
+        ],
+        [
+         "M. Picot",
+         "Homme, 73 ans"
+        ],
+        [
+         "M. Lavaud",
+         "Homme, 71 ans"
+        ],
+        [
+         "Mme Brun",
+         "Femme, 48 ans"
+        ],
+        [
+         "SAS Grains de Brie",
+         "Représentée par M. Tissier, 44 ans"
+        ]
+       ],
+       "colonnes": [
+        "Administrateur",
+        "Situation"
+       ],
+       "note": "Statuts : 5 administrateurs au minimum ; aucune limite d'âge ; aucune exigence de détention d'actions."
+      },
+      {
+       "titre": "Document 2 · Mandats de Mme Dalmas",
+       "lignes": [
+        [
+         "Directrice générale",
+         "SA Alpha (non cotée, indépendante)"
+        ],
+        [
+         "Administratrice",
+         "SA Bêta et SA Gamma (indépendantes)"
+        ],
+        [
+         "Membre du conseil de surveillance",
+         "SA Delta (indépendante)"
+        ],
+        [
+         "Présidente",
+         "SAS Epsilon"
+        ]
+       ],
+       "colonnes": [
+        "Mandat",
+        "Société"
+       ]
+      },
+      {
+       "titre": "Document 3 · Rappel du cours : délibérations du CA",
+       "lignes": [
+        [
+         "Quorum",
+         "La moitié au moins des membres"
+        ],
+        [
+         "Majorité",
+         "Membres présents ou représentés ; voix du président prépondérante sauf clause contraire"
+        ],
+        [
+         "Personne intéressée",
+         "Ne prend part ni à la délibération ni au vote sur l'autorisation d'une convention réglementée"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Accompagner la SA Optiflux (forme moderne)",
+     "points": 7,
+     "contexte": "La SA Optiflux, au capital de 400 000 €, a un directoire de 3 membres et un conseil de surveillance de 5 membres. Les comptes approuvés le 15 mai font apparaître des capitaux propres de 150 000 €. Mme Roux, membre du conseil de surveillance, voudrait aussi entrer au directoire. Un actionnaire détenant 6 % du capital s'interroge sur un contrat de sous-traitance très coûteux signé par le directoire ; ses questions écrites sont restées sans réponse depuis six semaines.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 2,
+       "texte": "Mme Roux peut-elle devenir membre du directoire ? Qui la nommerait ?"
+      },
+      {
+       "num": "2.2",
+       "points": 3,
+       "texte": "Quelles obligations résultent du niveau des capitaux propres ?"
+      },
+      {
+       "num": "2.3",
+       "points": 2,
+       "texte": "Quel recours a l'actionnaire sur le contrat de sous-traitance ?"
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : le CA compte 3 à 18 administrateurs, personnes physiques ou morales (représentant permanent). Sans clause, les administrateurs de plus de 70 ans ne peuvent excéder le tiers des administrateurs en fonction ; sinon le plus âgé est démissionnaire d'office. Dans les grandes sociétés non cotées (50 M€ de CA ou de bilan et 500 salariés sur 3 exercices) et les cotées, chaque sexe représente au moins 40 %.",
+      "Application : 6 membres, nombre régulier ; 2 administrateurs de plus de 70 ans sur 6 = 1/3, limite respectée. Seine Agro a 420 salariés : elle n'atteint pas le seuil de 500, la règle des 40 % ne s'impose pas (même si le conseil ne compte qu'une femme).",
+      "Conclusion : le conseil est régulièrement composé ; toute nouvelle nomination d'un administrateur de plus de 70 ans le rendrait irrégulier."
+     ],
+     "bareme": "1 pt nombre, 1 pt âge, 0,5 pt parité."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : une personne ne peut exercer plus de 5 mandats d'administrateur de SA ayant leur siège en France ; plafond global de 5 mandats de DG, DGU, membre du directoire, administrateur ou membre du CS de SA. Seules les SA comptent.",
+      "Application : Mme Dalmas a 4 mandats de SA (DG d'Alpha, administratrice de Bêta et Gamma, membre du CS de Delta) ; la présidence de la SAS Epsilon ne compte pas. Le mandat chez Seine Agro serait le 5e.",
+      "Conclusion : elle peut être nommée ; elle aura atteint le plafond et devrait se démettre d'un mandat dans les 3 mois en cas de nouveau mandat."
+     ],
+     "bareme": "1 pt règle, 1 pt calcul."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : un administrateur peut cumuler son mandat avec un contrat de travail si l'emploi est effectif, avec une rémunération et des fonctions distinctes, et si les administrateurs salariés ne dépassent pas le tiers du conseil ; le contrat doit être antérieur au mandat, sauf dans les sociétés de moins de 250 personnes dont le CA n'excède pas 50 M€ ou le bilan 43 M€. La conclusion est une convention réglementée.",
+      "Application : Seine Agro emploie 420 personnes : la dispense ne joue pas ; M. Rocher, administrateur depuis un an, n'a pas de contrat antérieur.",
+      "Conclusion : il ne peut pas devenir salarié tout en restant administrateur."
+     ],
+     "bareme": "1 pt règle, 1 pt application."
+    },
+    "1.4": {
+     "texte": [
+      "Problème : le bail conclu avec une société dont le PDG est gérant est-il une convention réglementée ?",
+      "Règle : est réglementée la convention entre la SA et une société dont le gérant est aussi DG ou administrateur de la SA (art. L. 225-38 C. com.), sauf opération courante à conditions normales. Elle suppose l'autorisation préalable motivée du CA (l'intéressé ne vote pas), un rapport spécial du CAC et l'approbation de l'AG sans l'intéressé. Conclue sans autorisation, elle peut être annulée si elle a eu des conséquences dommageables (3 ans) ; l'AG peut couvrir la nullité par un vote sur rapport spécial exposant pourquoi l'autorisation n'a pas été demandée.",
+      "Application : M. Ferrand est PDG de Seine Agro et gérant de la SARL bailleresse ; le CA n'a pas autorisé le bail.",
+      "Conclusion : convention réglementée irrégulière ; pour éviter l'annulation, l'AG doit la ratifier sur rapport spécial du CAC, sans les voix de M. Ferrand."
+     ],
+     "bareme": "0,5 pt problème, 1 pt qualification, 1 pt régularisation."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : les cautions, avals et garanties donnés au profit de tiers doivent être autorisés par le CA, qui peut déléguer au DG dans une limite globale pour un an au plus (art. L. 225-35 C. com.) ; à défaut, la garantie est inopposable à la société.",
+      "Conclusion : sans autorisation du CA, la garantie de 500 000 € n'engage pas Seine Agro ; M. Ferrand engage sa responsabilité."
+     ],
+     "bareme": "1 pt règle, 1 pt conclusion."
+    },
+    "1.6": {
+     "texte": [
+      "Règle : les administrateurs sont révocables à tout moment par l'AGO, même si la question n'est pas à l'ordre du jour, sans motif (ad nutum), sauf abus ou circonstances vexatoires. La révocation ad nutum est d'ordre public : une clause qui la rend plus difficile, comme une indemnité automatique, est inefficace (sujet zéro 2027). Le PCA doit être administrateur ; la perte du mandat d'administrateur met fin à la présidence ; la révocation de la direction générale relève du CA.",
+      "Application : l'AG du 20 juin pouvait révoquer M. Ferrand sans inscription à l'ordre du jour.",
+      "Conclusion : la révocation est régulière ; M. Ferrand perd sa qualité de président ; il ne peut pas obtenir l'indemnité statutaire, sauf à prouver un abus."
+     ],
+     "bareme": "1 pt ad nutum, 0,5 pt PDG, 0,5 pt indemnité."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : le cumul des fonctions de membre du directoire et de membre du conseil de surveillance est interdit dans une même SA. Les membres du directoire sont nommés par le conseil de surveillance.",
+      "Conclusion : Mme Roux doit d'abord quitter le conseil de surveillance ; elle pourra alors être nommée au directoire par le conseil de surveillance."
+     ],
+     "bareme": "1 pt cumul, 1 pt nomination."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : si les capitaux propres deviennent inférieurs à la moitié du capital, le directoire consulte les actionnaires dans les 4 mois de l'approbation des comptes ; s'ils écartent la dissolution, la société doit, dans les deux exercices suivants, reconstituer ses capitaux propres à au moins la moitié du capital ou réduire son capital d'au moins les pertes non imputables sur les réserves, avec mention au RCS ; sinon, dissolution judiciaire à la demande de toute personne (délai de 6 mois possible).",
+      "Application : 150 000 € < 200 000 € (moitié de 400 000 €).",
+      "Conclusion : le directoire doit convoquer l'AGE avant le 15 septembre ; si la poursuite est votée, régularisation dans le délai."
+     ],
+     "bareme": "1 pt règle, 1 pt calcul, 1 pt conclusion."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : les actionnaires représentant au moins 5 % du capital peuvent poser des questions écrites sur une ou plusieurs opérations de gestion ; faute de réponse satisfaisante dans le mois, ils demandent en justice un expert chargé d'un rapport sur ces opérations.",
+      "Application et conclusion : avec 6 % et sans réponse depuis six semaines, l'actionnaire peut demander en justice une expertise de gestion sur le contrat de sous-traitance."
+     ],
+     "bareme": "1 pt règle, 1 pt application."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/so-07-g1-sujet.pdf",
+    "corrige": "docs/so-07-g1-corrige.pdf"
+   },
+   "chapitres": [
+    "so-07"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Seuils mis à jour : CAC obligatoire au-delà de 2 des 3 seuils (5 M€ de bilan, 10 M€ de CA HT, 50 salariés) ; dispense de rapport de gestion pour les petites entreprises (2 des 3 seuils non dépassés : 7,5 M€ de bilan, 15 M€ de CA, 50 salariés).",
+   "raison": "Le cours donnait 4 M€ / 8 M€ / 50 salariés. Seuils relevés par le décret n° 2024-152 du 28 février 2024 (exercices ouverts depuis le 1er janvier 2024), retenus aussi par le corrigé officiel 2025."
+  },
+  {
+   "texte": "Cumul administrateur / contrat de travail : le cours dispense de l'antériorité si moins de 250 personnes ET CA ≤ 50 M€ OU bilan ≤ 43 M€ ; le corrigé Tifenbach exige de ne dépasser « aucun » des trois seuils.",
+   "raison": "Formulations différentes : la fiche reprend celle du cours ; le résultat de Tifenbach est le même."
+  },
+  {
+   "texte": "Rémunérations des personnes les mieux payées : 10 ou 5 personnes selon un effectif de 200 salariés (tableau du V.A.2) ou de 250 salariés (V.A.4).",
+   "raison": "Contradiction interne du cours, à vérifier."
+  },
+  {
+   "texte": "Application Mirre (question 3) : le corrigé conclut à un « vote favorable des membres du conseil d'administration ».",
+   "raison": "En SA moderne, le directoire est nommé par le conseil de surveillance (coquille)."
+  },
+  {
+   "texte": "Corrigé Tifenbach : la définition de la cooptation facultative reprend mot pour mot celle de la cooptation obligatoire.",
+   "raison": "Coquille ; la fiche suit la partie théorique."
+  },
+  {
+   "texte": "Le cours écrit « majoration du montant minimal des actions » et « droit préférentiel de prescription ».",
+   "raison": "Lire « montant nominal » et « droit préférentiel de souscription »."
+  },
+  {
+   "texte": "La responsabilité des membres du directoire (IV.C) mentionne le président du conseil d'administration, et les pouvoirs du CS parlent du « CA » pour la mise en conformité des statuts.",
+   "raison": "Copier-coller de la partie SA classique."
+  },
+  {
+   "texte": "Majorité de l'AGO : le tableau du cours parle de « majorité absolue des actionnaires présents ou représentés ».",
+   "raison": "Depuis la loi du 19 juillet 2019 (et le corrigé 2021), la majorité se calcule sur les voix exprimées ; la fiche le précise."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-07-fiche.pdf",
+  "tombe": "docs/so-07-tombe.pdf",
+  "sujet": "docs/so-07-sujet.pdf",
+  "corrige": "docs/so-07-corrige.pdf"
+ }
+}

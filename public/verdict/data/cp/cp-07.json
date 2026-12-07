@@ -1,0 +1,709 @@
+{
+ "id": "cp-07",
+ "matiere": "cp",
+ "num": "7",
+ "titre": "Les événements postérieurs à la clôture",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 7 - Compta appro (scan 4 p.) + PROVISIONS EPC Corrigé, Provisions – Copie – Copie 1, DST dossier 2",
+  "pages": 4
+ },
+ "inventaire": {
+  "definitions": [
+   "EPC",
+   "date d'arrêté",
+   "catégorie 1",
+   "catégorie 2"
+  ],
+  "regles": [
+   "4 mois, avant AGO",
+   "ajuster si lien et connu avant l'arrêté",
+   "pas d'obligation après l'arrêté",
+   "interdiction pour catégorie 2",
+   "annexe si significatif ou continuité",
+   "rapport de gestion si important",
+   "incidence non mesurable : annexe",
+   "prudence : défavorables seulement",
+   "indépendance des exercices",
+   "IFRS"
+  ],
+  "articles": [
+   "L 123-20",
+   "313-5 PCG",
+   "L 232-1"
+  ],
+  "chiffres": [
+   "4 mois",
+   "30/06"
+  ],
+  "formules": [
+   "dépréciation sur HT"
+  ],
+  "exemples": [
+   "jugement salarié",
+   "produit interdit",
+   "facture 20 000",
+   "KOA",
+   "TIPHON",
+   "AUX BEAUX FRUITS",
+   "ALPHATECH A-B-C",
+   "DST GAMMA"
+  ],
+  "pieges": [
+   "TVA non récupérable avant certificat",
+   "après arrêté",
+   "appel"
+  ]
+ },
+ "ecritures": [
+  {
+   "partie": "I. Définitions et textes",
+   "titre": "Règle · Chronologie et date d'arrêté",
+   "lignes": [],
+   "justification": "Début de l'exercice (1/1/N), clôture (31/12/N), arrêté des comptes (ex. 30/04/N+1), approbation par l'AGO (30/06/N+1 au plus tard), clôture suivante. La date d'arrêté (ou d'établissement) des comptes est fixée par les organes compétents (gérant, président, DG, PDG, CA, directoire), en général dans les 4 mois de la clôture et obligatoirement avant l'AGO. EPC entre clôture et arrêté : comptes ajustables ; après l'arrêté : non ajustables.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2023-d4-q3"
+   ]
+  },
+  {
+   "partie": "I. Définitions et textes",
+   "titre": "Règle · Les trois textes",
+   "lignes": [],
+   "justification": "Art. L 123-20 C. com. : il est tenu compte des risques et pertes intervenus au cours de l'exercice ou d'un exercice antérieur, même connus entre la clôture et l'établissement des comptes. Art. 313-5 PCG : le résultat tient compte des risques et pertes nés au cours de l'exercice ou d'un exercice antérieur, même connus entre la clôture et l'établissement des comptes. Art. L 232-1 C. com. : le rapport de gestion expose la situation de l'exercice, son évolution prévisible et les événements importants survenus entre la clôture et la date où il est établi.",
+   "source": "p. 1-2"
+  },
+  {
+   "partie": "II. Les deux catégories et leur traitement",
+   "titre": "Règle · Catégorie 1 : lien direct et prépondérant avec une situation existant à la clôture",
+   "lignes": [],
+   "justification": "Événements intervenus ou connus après la clôture mais résultant d'une situation née avant : ils complètent l'appréciation des actifs et passifs à la clôture. Exemples : jugement du 1er trimestre sur une affaire en cours (indemnités définitives d'un salarié licencié) ; produit en stock interdit à la vente par les autorités. Entre clôture et arrêté : les comptes doivent être ajustés (provision, charge à payer ou dette ; dépréciation) + rapport de gestion si important. Exception : incidence financière non mesurable : pas d'écriture, information en annexe. Après l'arrêté : pas d'obligation d'ajuster (L 123-20 ne l'impose que si l'événement est connu avant l'arrêté).",
+   "source": "p. 1-2",
+   "tombe": [
+    "cp-2023-d4-q3"
+   ]
+  },
+  {
+   "partie": "II. Les deux catégories et leur traitement",
+   "titre": "Règle · Catégorie 2 : sans lien avec la situation à la clôture",
+   "lignes": [],
+   "justification": "Situation née après la clôture : sinistre (incendie, inondation), litige dont la cause est postérieure, contrôle fiscal après la clôture, évolution significative des cours de bourse ou des taux de change, dévaluation, expropriation. Interdiction d'ajuster les comptes (l'événement concerne le nouvel exercice). Information en annexe s'il est significatif ou s'il remet en cause la continuité de l'exploitation ; description dans le rapport de gestion s'il est important. Bonus IFRS : ajustement si la continuité d'exploitation est remise en cause.",
+   "source": "p. 1-2",
+   "tombe": [
+    "cp-2023-d4-q3"
+   ]
+  },
+  {
+   "partie": "II. Les deux catégories et leur traitement",
+   "titre": "Ajustement : complément de provision pour litige",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions d'exploitation",
+     "montant": "nouveau montant − provision"
+    },
+    {
+     "sens": "C",
+     "compte": "1511",
+     "intitule": "Provisions pour litiges",
+     "montant": "nouveau montant − provision"
+    }
+   ],
+   "justification": "Jugement connu avant l'arrêté sur un litige né avant la clôture. ALPHATECH : 82 000 − 75 000 = 7 000 € ; AUX BEAUX FRUITS : 45 000 − 40 000 = 5 000 €. En N+1 : dette constatée et reprise de la provision ; en cas d'appel, la provision reste au bilan de N.",
+   "source": "PROVISIONS EPC Corrigé ; Copie 1",
+   "tombe": [
+    "cp-2023-d4-q3"
+   ]
+  },
+  {
+   "partie": "II. Les deux catégories et leur traitement",
+   "titre": "Ajustement : dépréciation d'une créance",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "416",
+     "intitule": "Clients douteux",
+     "montant": "créance TTC"
+    },
+    {
+     "sens": "C",
+     "compte": "411",
+     "intitule": "Clients",
+     "montant": "créance TTC"
+    },
+    {
+     "sens": "D",
+     "compte": "68174",
+     "intitule": "Dotations aux dépréciations des créances",
+     "montant": "créance HT × % de risque"
+    },
+    {
+     "sens": "C",
+     "compte": "491",
+     "intitule": "Dépréciations des comptes clients",
+     "montant": "créance HT × % de risque"
+    }
+   ],
+   "justification": "Liquidation du client connue après la clôture, difficultés nées avant : dépréciation au 31/12/N sur le HT (la TVA n'est pas récupérable tant que le liquidateur n'a pas délivré le certificat d'irrécouvrabilité).",
+   "source": "TIPHON ; ALPHATECH A"
+  },
+  {
+   "partie": "II. Les deux catégories et leur traitement",
+   "titre": "Créance devenue irrécouvrable en N+1",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "654",
+     "intitule": "Pertes sur créances irrécouvrables",
+     "montant": "créance HT"
+    },
+    {
+     "sens": "D",
+     "compte": "44571",
+     "intitule": "État – TVA collectée",
+     "montant": "TVA"
+    },
+    {
+     "sens": "C",
+     "compte": "416",
+     "intitule": "Clients douteux",
+     "montant": "créance TTC"
+    }
+   ],
+   "justification": "À réception du certificat d'irrécouvrabilité du liquidateur, en N+1 (après l'arrêté) : la TVA collectée est récupérée. TIPHON 01/08/N+1 : 654 80 000 ; 44571 16 000 ; 416 96 000.",
+   "source": "TIPHON"
+  },
+  {
+   "partie": "III. Liens avec les principes",
+   "titre": "Règle · Indépendance des exercices et prudence",
+   "lignes": [],
+   "justification": "Indépendance : toutes les charges d'un exercice lui sont rattachées même connues après la clôture (matières livrées en décembre N, facture de 20 000 € reçue en janvier N+1 : charge à payer en N). Prudence : seuls les éléments postérieurs défavorables sont pris en compte ; les produits probables ne le sont pas ; une réduction de charges probable doit être constatée (reprise). IFRS : tous les événements, favorables ou défavorables.",
+   "source": "p. 2"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "TIPHON · Liquidation d'un client (cas 1)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "416",
+     "intitule": "Clients douteux",
+     "montant": "96 000"
+    },
+    {
+     "sens": "C",
+     "compte": "411",
+     "intitule": "Client TIMO",
+     "montant": "96 000"
+    },
+    {
+     "sens": "D",
+     "compte": "68174",
+     "intitule": "Dotations aux dépréciations des créances",
+     "montant": "80 000"
+    },
+    {
+     "sens": "C",
+     "compte": "491",
+     "intitule": "Dépréciations des comptes clients",
+     "montant": "80 000"
+    }
+   ],
+   "justification": "Créance de novembre N, liquidation connue le 10/03/N+1, arrêté le 01/04/N+1 : EPC lié à N, dépréciation à 100 % du HT (96 000 ÷ 1,2). Annexe : pas obligatoire (comptes ajustés). Rapport de gestion : oui, montant important et client important. Le 1/8/N+1 : certificat d'irrécouvrabilité, 654 / 44571 / 416.",
+   "source": "PROVISIONS EPC Corrigé"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "AUX BEAUX FRUITS · Jugement plus lourd (cas 2)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions d'exploitation",
+     "montant": "5 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1511",
+     "intitule": "Provisions pour litiges",
+     "montant": "5 000"
+    }
+   ],
+   "justification": "Chute d'un client en juin N ; provision de 40 000 € ; jugement du 15/03/N+1 : 45 000 € ; arrêté 30/04/N+1 : ajustement de 5 000 €. Montant non significatif pour une grande chaîne : ni annexe ni rapport de gestion obligatoires.",
+   "source": "PROVISIONS EPC Corrigé"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "ALPHATECH · Situations A, B, C",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "416",
+     "intitule": "Client douteux",
+     "montant": "42 000"
+    },
+    {
+     "sens": "C",
+     "compte": "411",
+     "intitule": "Client",
+     "montant": "42 000"
+    },
+    {
+     "sens": "D",
+     "compte": "68174",
+     "intitule": "Dotations aux dépréciations",
+     "montant": "35 000"
+    },
+    {
+     "sens": "C",
+     "compte": "491",
+     "intitule": "Dépréciations des clients",
+     "montant": "35 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions",
+     "montant": "7 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1511",
+     "intitule": "Provisions pour litiges",
+     "montant": "7 000"
+    }
+   ],
+   "justification": "A : le comptable a passé la perte en N+1 (654 35 000, 44571 7 000 / 416) : faux, les difficultés existaient au 31/12/N : on ajuste N par une dépréciation de 35 000 € (HT) ; la TVA n'est pas récupérable avant le certificat. B : incendie du 25/01/N+1 (VNC 800 000 €) sans lien : aucun ajustement, information en annexe (significatif). C : jugement du 10/02/N+1 (82 000 €) avant l'arrêté du 20/02 : provision portée de 75 000 à 82 000 €.",
+   "source": "Provisions – Copie – Copie 1"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "DST ALPHA SERVICES · Client GAMMA et incendie",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "68174",
+     "intitule": "Dotations aux dépréciations des créances",
+     "montant": "10 000"
+    },
+    {
+     "sens": "C",
+     "compte": "491",
+     "intitule": "Dépréciations des comptes clients",
+     "montant": "10 000"
+    }
+   ],
+   "justification": "GAMMA : créance 20 000 € HT dépréciée à 50 % ; liquidation le 10/02/N+1, arrêté le 15/03 : complément pour porter le risque à 100 %. Incendie du 20/02/N+1 (stock 30 000 €, assuré à 80 %) : aucun ajustement, note en annexe.",
+   "source": "DST dossier 2"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "Règle · KOA · Six événements du 1er trimestre N+1",
+   "lignes": [],
+   "justification": "Arrêté le 04/04/N+1. 1) Client à 72 000 € TTC déprécié à 50 % ; en février N+1, recouvrement estimé à 20 % : EPC lié à N, dépréciation portée à 80 % du HT. 2) Contrôle fiscal de fin N provisionné 50 000 € ; rectification de 130 000 € acceptée le 13/03/N+1 : EPC lié, ajustement à 130 000 €. 3) Incendie du 6/2/N+1 d'un bâtiment désaffecté (VNC 285 000 €, non assuré) : EPC sans lien, pas d'ajustement ; annexe si significatif ; rapport de gestion. 4) Frais accessoires d'un matériel acquis fin N, connus en janvier N+1 : lien avec N, coût d'acquisition ajusté. 5) Stock évalué 150 000 € vendu 120 000 € le 2/2/N+1 dans un contexte de récession déjà présent à la clôture. 6) Litige provisionné 20 000 € ; jugement du 15/05/N+1 (30 000 €), après l'arrêté : pas d'obligation d'ajuster N.",
+   "source": "p. 3-4"
+  }
+ ],
+ "cartes": [
+  {
+   "id": "cp-07-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Événement postérieur à la clôture ?",
+   "verso": "Événement survenu ou connu entre la clôture et l'arrêté des comptes (puis jusqu'à l'AGO).",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2023-d4-q3"
+   ]
+  },
+  {
+   "id": "cp-07-c02",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Délai habituel de l'arrêté des comptes ?",
+   "verso": "Dans les 4 mois de la clôture, obligatoirement avant l'AGO (30/06 au plus tard).",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-07-c03",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qui arrête les comptes ?",
+   "verso": "Les organes compétents : gérant, président, DG, PDG, CA, directoire.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-07-c04",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Critère de la catégorie 1 ?",
+   "verso": "Lien direct et prépondérant avec une situation existant à la clôture.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2023-d4-q3"
+   ]
+  },
+  {
+   "id": "cp-07-c05",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Catégorie 1 connue avant l'arrêté : traitement ?",
+   "verso": "Ajuster les comptes de N (provision, charge à payer, dette, dépréciation).",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2023-d4-q3"
+   ]
+  },
+  {
+   "id": "cp-07-c06",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Catégorie 2 : traitement ?",
+   "verso": "Interdiction d'ajuster ; annexe si significatif ; rapport de gestion si important.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2023-d4-q3"
+   ]
+  },
+  {
+   "id": "cp-07-c07",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Catégorie 1 connue après l'arrêté ?",
+   "verso": "Pas d'obligation d'ajuster les comptes.",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-07-c08",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Cinq exemples de catégorie 2 ?",
+   "verso": "Sinistre, litige né après la clôture, contrôle fiscal postérieur, cours de bourse ou change, expropriation.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-07-c09",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Article du code de commerce sur la prise en compte des risques connus après la clôture ?",
+   "verso": "L 123-20.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-07-c10",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Article sur le rapport de gestion ?",
+   "verso": "L 232-1 C. com. : événements importants entre clôture et établissement.",
+   "source": "p. 1-2"
+  },
+  {
+   "id": "cp-07-c11",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Article du PCG sur les EPC ?",
+   "verso": "313-5.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-07-c12",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Incidence financière non mesurable d'un EPC lié ?",
+   "verso": "Pas d'écriture, information en annexe.",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-07-c13",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "EPC et continuité d'exploitation ?",
+   "verso": "Information obligatoire en annexe (même sans lien).",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-07-c14",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Produit probable révélé après la clôture ?",
+   "verso": "Non pris en compte (prudence).",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-07-c15",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Facture reçue en janvier N+1 pour une livraison de décembre N ?",
+   "verso": "Charge à payer en N (indépendance des exercices).",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-07-c16",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "TVA d'une créance dont le client est mis en liquidation après la clôture ?",
+   "verso": "Non récupérable avant le certificat d'irrécouvrabilité : dépréciation sur le HT.",
+   "source": "TIPHON"
+  },
+  {
+   "id": "cp-07-c17",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Jugement après la clôture, l'entreprise fait appel ?",
+   "verso": "La provision ajustée reste au bilan de N.",
+   "source": "Copie 1"
+  },
+  {
+   "id": "cp-07-c18",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "IFRS et EPC ?",
+   "verso": "Tous les événements, favorables ou défavorables ; ajustement si continuité en cause.",
+   "source": "p. 2"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "EPC : lien avec une situation existant à la clôture → ajustement ; sinon information en annexe (sinistre, condamnation)",
+   "question": "Dossier de travail sur les événements postérieurs à la clôture.",
+   "annee": 2023,
+   "dossier": 4,
+   "numero": "4.3",
+   "ref": "cp-2023-d4-q3",
+   "fois": 1
+  }
+ ],
+ "points_cles": [
+  {
+   "texte": "Clôture → arrêté (≤ 4 mois, avant l'AGO) → AGO (30/06) : ajustement possible seulement avant l'arrêté."
+  },
+  {
+   "texte": "Lien direct et prépondérant avec la situation à la clôture : ajuster ; sinon : ne pas ajuster."
+  },
+  {
+   "texte": "Sans lien : annexe si significatif ou si continuité en cause ; rapport de gestion si important."
+  },
+  {
+   "texte": "Textes : L 123-20 et L 232-1 C. com. ; art. 313-5 PCG."
+  },
+  {
+   "texte": "Prudence : seuls les événements défavorables ; produits probables exclus."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Définitions, textes et catégories",
+   "parties": "p. 1-2"
+  },
+  {
+   "titre": "Cas KOA, TIPHON, AUX BEAUX FRUITS, ALPHATECH",
+   "parties": "p. 3-4 + exercices"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "cp-07-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Les événements de début d'année de la SA Lumen",
+   "duree": 180,
+   "documents": "Liste des comptes du plan comptable général, à l'exclusion de toute autre information. Calculatrice autorisée (session 2027).",
+   "consignes": "Le sujet comporte des dossiers indépendants. Toute information calculée doit être justifiée. Les écritures comptables doivent comporter les numéros et les noms des comptes et un libellé. Si le sujet vous conduit à formuler une hypothèse, mentionnez-la explicitement.",
+   "chapitres": [
+    "cp-07"
+   ],
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Le cadre",
+     "points": 4,
+     "contexte": "La SA Lumen clôture le 31/12/N. Son conseil d'administration arrête les comptes le 20/03/N+1 ; l'AGO se réunit le 15/06/N+1.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 1.5,
+       "texte": "Définir un événement postérieur à la clôture et situer les dates clés."
+      },
+      {
+       "num": "1.2",
+       "points": 1.5,
+       "texte": "Présenter les deux catégories d'événements postérieurs et leur traitement."
+      },
+      {
+       "num": "1.3",
+       "points": 1,
+       "texte": "Citer les textes qui fondent ces règles."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Les événements",
+     "points": 12,
+     "contexte": "a) Le client Delta doit 54 000 € TTC (vente d'octobre N) ; la créance était dépréciée de 40 % au 31/12/N ; le 12/02/N+1, Delta est mis en liquidation judiciaire, ses difficultés étant connues depuis octobre N ; aucun recouvrement n'est attendu. b) Le 5/02/N+1, une inondation détruit un stock de 70 000 €, non assuré, montant significatif pour Lumen. c) Un litige avec un salarié licencié en N était provisionné pour 25 000 € ; le 1/03/N+1, le conseil de prud'hommes condamne Lumen à 33 000 € ; elle ne fait pas appel et paie le 15/04/N+1. d) La facture d'électricité de décembre N (2 400 € HT, TVA 20 %) est reçue le 15/01/N+1. e) Dans un autre litige né en N et provisionné 10 000 €, le jugement du 30/04/N+1 condamne Lumen à 14 000 €. f) En février N+1, le cours des actions cotées détenues par Lumen baisse de 25 %.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 2,
+       "texte": "Situation a : qualifier, comptabiliser au 31/12/N, puis indiquer l'écriture à la réception du certificat d'irrécouvrabilité en N+1."
+      },
+      {
+       "num": "2.2",
+       "points": 2,
+       "texte": "Situation b : qualifier et indiquer l'information à donner."
+      },
+      {
+       "num": "2.3",
+       "points": 2,
+       "texte": "Situation c : qualifier et passer les écritures de N et de N+1."
+      },
+      {
+       "num": "2.4",
+       "points": 2,
+       "texte": "Situation d : traitement et écriture."
+      },
+      {
+       "num": "2.5",
+       "points": 2,
+       "texte": "Situation e : traitement."
+      },
+      {
+       "num": "2.6",
+       "points": 2,
+       "texte": "Situation f : traitement."
+      }
+     ]
+    },
+    {
+     "num": 3,
+     "titre": "Analyse",
+     "points": 4,
+     "contexte": "Le 25/02/N+1, le tribunal de première instance a donné raison à Lumen dans un litige contre un fournisseur né en N : une indemnité de 15 000 € lui est accordée ; le fournisseur peut encore faire appel.",
+     "questions": [
+      {
+       "num": "3.1",
+       "points": 2,
+       "texte": "Expliquer le lien entre les événements postérieurs et les principes d'indépendance des exercices et de prudence."
+      },
+      {
+       "num": "3.2",
+       "points": 2,
+       "texte": "L'indemnité de 15 000 € peut-elle être comptabilisée en N ? Justifier."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Un EPC est un événement survenu ou connu entre la date de clôture (31/12/N) et la date d'arrêté des comptes (20/03/N+1, fixée par le conseil d'administration, en général dans les 4 mois de la clôture et obligatoirement avant l'AGO). Entre l'arrêté et l'AGO du 15/06/N+1, les comptes ne sont plus ajustés."
+     ],
+     "bareme": "1,5"
+    },
+    "1.2": {
+     "texte": [
+      "Catégorie 1 : lien direct et prépondérant avec une situation existant à la clôture : connue avant l'arrêté, elle impose d'ajuster les comptes (sauf incidence non mesurable : annexe).",
+      "Catégorie 2 : situation née après la clôture : interdiction d'ajuster ; annexe si significatif ou continuité menacée ; rapport de gestion si important."
+     ],
+     "bareme": "0,75 + 0,75"
+    },
+    "1.3": {
+     "texte": [
+      "Art. L 123-20 du code de commerce et art. 313-5 du PCG (risques et pertes connus entre la clôture et l'établissement des comptes) ; art. L 232-1 du code de commerce (rapport de gestion)."
+     ],
+     "bareme": "1"
+    },
+    "2.1": {
+     "texte": [
+      "La créance et les difficultés existaient au 31/12/N : EPC de catégorie 1 connu avant l'arrêté : ajustement. Créance HT 54 000 ÷ 1,2 = 45 000 € ; dépréciation nécessaire 100 % = 45 000 € ; déjà 40 % = 18 000 € ; complément 27 000 €.",
+      "31/12/N : 68174 Dotations aux dépréciations des créances au débit, 491 au crédit, 27 000 € (la créance est déjà en 416).",
+      "N+1, certificat reçu : 654 Pertes sur créances irrécouvrables 45 000 et 44571 TVA collectée 9 000 au débit, 416 54 000 au crédit ; reprise de la dépréciation : 491 au débit, 7817 au crédit, 45 000 €."
+     ],
+     "bareme": "0,5 qualification, 0,75 N, 0,75 N+1."
+    },
+    "2.2": {
+     "texte": [
+      "L'inondation est née après la clôture : catégorie 2, interdiction d'ajuster les comptes de N. Montant significatif : information en annexe (nature, incidence estimée 70 000 €, absence d'assurance) et description dans le rapport de gestion ; si l'activité était menacée, l'annexe devrait le dire."
+     ],
+     "bareme": "2"
+    },
+    "2.3": {
+     "texte": [
+      "Litige né en N, jugement connu avant l'arrêté : catégorie 1, la provision est portée au montant de la condamnation.",
+      "31/12/N : 6815 au débit, 1511 au crédit, 8 000 € (33 000 − 25 000).",
+      "N+1 : charge de l'indemnité (le cours utilise 648 pour un salarié) au débit, 4286 au crédit, 33 000 € ; 15/04 : 4286 / 512, 33 000 € ; reprise : 1511 / 7815, 33 000 €."
+     ],
+     "bareme": "0,5 + 0,5 + 1"
+    },
+    "2.4": {
+     "texte": [
+      "La charge est née en N (consommation de décembre) : indépendance des exercices, charge à payer.",
+      "31/12/N : 6061 Fournitures non stockables 2 400 et 44586 TVA sur factures non parvenues 480 au débit ; 4081 Fournisseurs – factures non parvenues 2 880 au crédit."
+     ],
+     "bareme": "1 + 1"
+    },
+    "2.5": {
+     "texte": [
+      "Le litige existait à la clôture, mais le jugement est connu le 30/04/N+1, après l'arrêté du 20/03 : pas d'obligation d'ajuster les comptes de N ; la provision reste à 10 000 € et l'écart de 4 000 € pèsera sur N+1."
+     ],
+     "bareme": "2"
+    },
+    "2.6": {
+     "texte": [
+      "La baisse des cours est une évolution postérieure à la clôture : catégorie 2, pas d'ajustement de N. Information en annexe si elle est significative, rapport de gestion si importante."
+     ],
+     "bareme": "2"
+    },
+    "3.1": {
+     "texte": [
+      "Indépendance des exercices : un risque ou une charge nés en N sont rattachés à N même s'ils sont connus après la clôture (cas a, c, d).",
+      "Prudence : seuls les événements postérieurs défavorables sont pris en compte ; les produits probables ne le sont pas (en IFRS, tous les événements)."
+     ],
+     "bareme": "1 + 1"
+    },
+    "3.2": {
+     "texte": [
+      "L'indemnité est un produit seulement probable (appel possible) : le principe de prudence interdit de le comptabiliser en N. Il sera constaté quand il sera acquis ; une information en annexe est possible s'il est significatif."
+     ],
+     "bareme": "2"
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "KOA, corrigé manuscrit (p. 4) cas 3 : « ce n'est pas un EPC car c'est en N+1 ».",
+   "raison": "L'incendie du 6/2/N+1 est bien un EPC (entre clôture et arrêté), de catégorie 2 : pas d'ajustement, annexe si significatif."
+  },
+  {
+   "texte": "KOA cas 5 : réponse manuscrite « pas de lien direct » pour le stock vendu 120 000 € au lieu de 150 000 €.",
+   "raison": "Douteux : l'énoncé dit que la récession existait à la clôture ; la vente révèle alors la valeur du stock au 31/12/N (catégorie 1, dépréciation de 30 000 €). À faire confirmer par le prof."
+  },
+  {
+   "texte": "KOA cas 6 : réponse manuscrite « oui, lien direct, pris en compte en N » pour un jugement du 15/05/N+1.",
+   "raison": "Le jugement intervient après l'arrêté du 04/04/N+1 : pas d'obligation d'ajuster (renvoi (3) du cours)."
+  },
+  {
+   "texte": "KOA : réponses « annexe : non car déjà ajusté » et « rapport de gestion : oui » données à tous les cas sans distinguer l'importance.",
+   "raison": "Le rapport de gestion n'est requis que pour les événements importants."
+  },
+  {
+   "texte": "TIPHON (cas 1, N+1) : l'écriture 654 / 44571 / 416 n'est pas suivie de la reprise de la dépréciation de 80 000 €.",
+   "raison": "Sans reprise (491 / 7817), la dépréciation resterait au bilan alors que la créance est soldée."
+  },
+  {
+   "texte": "DST ALPHA SERVICES : règles citées comme art. 513-4 et 831-1 4° du PCG.",
+   "raison": "Le cours cite l'art. 313-5 du PCG : numéros différents."
+  },
+  {
+   "texte": "Corrigé TIPHON : libellé « Commande machine en-cours » sous l'écriture de perte.",
+   "raison": "Coquille de libellé."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/cp-07-fiche.pdf",
+  "tombe": "docs/cp-07-tombe.pdf",
+  "sujet": "docs/cp-07-sujet.pdf",
+  "corrige": "docs/cp-07-corrige.pdf"
+ }
+}

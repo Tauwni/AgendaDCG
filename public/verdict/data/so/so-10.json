@@ -1,0 +1,1230 @@
+{
+ "id": "so-10",
+ "matiere": "so",
+ "num": "10",
+ "titre": "La SNC",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 10 : la SNC (partie théorique avec applications corrigées, partie pratique applications 1 à 7)"
+ },
+ "inventaire": {
+  "definitions": [
+   "SNC [b1]"
+  ],
+  "regles": [
+   "Capacité, objet [b2,b3]",
+   "Associés, capital, apports [b6]",
+   "Forme, nullité [b7]",
+   "Gérant : nomination, cumul [b8,b9]",
+   "Pouvoirs [b10,b11]",
+   "Cessation, révocation [b13,b14]",
+   "Responsabilité [b17]",
+   "Comptes, dépôt, communication [b19,b20,b21]",
+   "Décisions, unanimité, CAC [b22,b23,b24]",
+   "Dettes [b25]",
+   "Cession, nantissement [b27,b28]",
+   "Transformation, dissolution [b32,b33]"
+  ],
+  "exemples": [
+   "Qui peut être associé [b4,b5]",
+   "CPH [b12,b15]",
+   "Allome [b16]",
+   "Protect [b18]",
+   "Perrault [b26]",
+   "Vêtements alpins [b29]",
+   "Surf In [b30]",
+   "Saran [b31]",
+   "Alloz [b34]",
+   "Paul et Virginie [b35]"
+  ],
+  "pieges": [
+   "Révocation statutaire [b36]",
+   "Objet social [b37]",
+   "Mise en demeure [b38]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": []
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "Présentation",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "Société en nom collectif",
+      "texte": "Société de personnes par excellence : la personnalité des associés compte plus que les capitaux. Les associés répondent indéfiniment et solidairement des dettes sociales. La SNC peut offrir des titres financiers au public sous certaines conditions.",
+      "source": "intro"
+     }
+    ]
+   },
+   {
+    "titre": "I. La constitution",
+    "blocs": [
+     {
+      "id": "b2",
+      "type": "regle",
+      "titre": "Conditions générales",
+      "texte": "Les trois conditions de validité des contrats. Associés : capacité commerciale exigée (chapitre 2). SNC commerciale par la forme, quel que soit son objet, réel et licite.",
+      "source": "I.A.1"
+     },
+     {
+      "id": "b3",
+      "type": "liste",
+      "titre": "Ne peuvent pas être associés",
+      "items": [
+       "Mineurs non émancipés ; majeurs sous tutelle ou curatelle (le mineur émancipé peut l'être depuis la loi de 2010 s'il a obtenu en justice la capacité de faire le commerce)",
+       "Étrangers sans carte de séjour, sauf cas particuliers (ressortissants de l'UE)",
+       "Personnes condamnées à certaines peines ou ayant subi une faillite personnelle",
+       "Professions incompatibles avec le commerce : fonctionnaires, avocats, officiers ministériels, architectes, experts-comptables, CAC, personnels de justice",
+       "Sociétés civiles"
+      ],
+      "source": "application corrigée I"
+     },
+     {
+      "id": "b4",
+      "type": "exemple",
+      "titre": "Application corrigée · qui peut être associé ?",
+      "texte": "Peuvent être associés : André (majeur sous sauvegarde de justice), Martine (italienne), Marie-Thérèse (secrétaire médicale), Alexandre (mineur émancipé, s'il a obtenu en justice la capacité commerciale), la SARL Z. Ne peuvent pas l'être : Cyril (expert-comptable), Cécile (faillite personnelle), la SCI Y (société civile).",
+      "source": "I"
+     },
+     {
+      "id": "b5",
+      "type": "exemple",
+      "titre": "Application 1 (pratique) · la famille Faber",
+      "texte": "Jean Faber veut s'associer en famille : Charles (18 ans) peut être associé ; pas Anne (avocate : incompatibilité), Éva (14 ans : mineure non émancipée) ni Régine (sous tutelle).",
+      "source": "pratique, application 1"
+     },
+     {
+      "id": "b6",
+      "type": "regle",
+      "titre": "Associés et capital",
+      "texte": "2 associés minimum, pas de maximum, personnes physiques ou morales. Capital librement fixé, divisé en parts sociales égales (nominal et répartition libres). Parts non représentables par des titres négociables : émission contraire nulle (ordonnance du 21 octobre 2019). Apports en numéraire, en nature et en industrie ; libération fixée par les statuts. Bénéfices répartis proportionnellement ou non aux apports, sauf clause léonine.",
+      "source": "I.A.2",
+      "tombe": [
+       "so-2026-d2-q2-1"
+      ]
+     },
+     {
+      "id": "b7",
+      "type": "regle",
+      "titre": "Conditions de forme",
+      "texte": "Statuts écrits avec les mentions légales et l'identification des associés ; publicité habituelle. L'inaccomplissement de la publicité entraîne en principe la nullité de la société, qui peut être couverte par une régularisation.",
+      "source": "I.B"
+     }
+    ]
+   },
+   {
+    "titre": "II. Le gérant",
+    "blocs": [
+     {
+      "id": "b8",
+      "type": "regle",
+      "titre": "Nomination",
+      "texte": "Selon la loi, tous les associés sont gérants. Les statuts peuvent prévoir un ou plusieurs gérants, associés ou non, personnes physiques ou morales, désignés dans les statuts ou par acte séparé. Gérant associé : capacité commerciale ; non associé : capacité civile. Pas de limite d'âge ; cumul de mandats possible (sauf clause). Nomination à l'unanimité sauf clause contraire, publiée.",
+      "source": "II.A"
+     },
+     {
+      "id": "b9",
+      "type": "conditions",
+      "titre": "Cumul mandat et contrat de travail",
+      "items": [
+       "Seul le gérant non associé",
+       "Emploi effectif",
+       "Rémunération et fonctions distinctes",
+       "Lien de subordination"
+      ],
+      "source": "II.A"
+     },
+     {
+      "id": "b10",
+      "type": "tableau",
+      "titre": "Pouvoirs du gérant",
+      "colonnes": [
+       "Gérance",
+       "Entre associés",
+       "Envers les tiers"
+      ],
+      "lignes": [
+       [
+        "Unique",
+        "Pouvoirs fixés par les statuts, qui peuvent soumettre certains actes à l'autorisation des associés ; agir dans l'intérêt social",
+        "Société engagée seulement par les actes entrant dans l'objet social ; clauses limitatives inopposables aux tiers"
+       ],
+       [
+        "Collégiale",
+        "Statuts muets : chaque gérant peut faire séparément tout acte de gestion dans l'intérêt social et peut s'opposer, avant sa conclusion, à une opération d'un autre gérant (opposition précise et non équivoque, qui dégage sa responsabilité) ; ce principe s'applique même si les statuts fixent les pouvoirs de chacun",
+        "Chaque gérant engage la société pour les actes entrant dans l'objet social ; l'opposition est sans effet envers les tiers, sauf s'il est établi qu'ils en ont eu connaissance"
+       ]
+      ],
+      "source": "II.B et application 2",
+      "tombe": [
+       "so-2026-d2-q2-1"
+      ]
+     },
+     {
+      "id": "b11",
+      "type": "regle",
+      "titre": "Acte hors objet social",
+      "texte": "Les associés peuvent autoriser à l'unanimité le gérant à conclure un acte dépassant l'objet social, qui doit rester conforme à l'intérêt social. Les associés ne répondent pas des engagements pris par le gérant hors objet social.",
+      "source": "application 2 et application statuts"
+     },
+     {
+      "id": "b12",
+      "type": "exemple",
+      "titre": "Application 2 · SNC CPH (questions 1)",
+      "texte": "SNC CPH (6 associés, location de yachts ; Aurélie et Jean-Paul gérants associés statutaires) : Jean-Paul vend un entrepôt malgré l'opposition d'Aurélie, inconnue de l'acquéreur. La société est engagée si l'acte entre dans l'objet social ; l'opposition d'Aurélie lui permet d'échapper à la responsabilité que la société pourrait engager contre Jean-Paul.",
+      "source": "application 2"
+     },
+     {
+      "id": "b13",
+      "type": "liste",
+      "titre": "Cessation des fonctions",
+      "texte": "La cessation des fonctions est publiée au RCS.",
+      "items": [
+       "Arrivée du terme",
+       "Décès",
+       "Incapacité, interdiction de gérer ou incompatibilité (gérant associé)",
+       "Révocation"
+      ],
+      "source": "II.C"
+     },
+     {
+      "id": "b14",
+      "type": "tableau",
+      "titre": "Révocation du gérant",
+      "texte": "Justes motifs (violation des lois et règlements, des statuts, faute de gestion), sinon dommages-intérêts ; révocation judiciaire possible pour cause légitime.",
+      "colonnes": [
+       "Gérant",
+       "Majorité",
+       "Effet"
+      ],
+      "lignes": [
+       [
+        "Associé statutaire",
+        "Unanimité des autres associés",
+        "Dissolution, sauf clause de continuation ou décision unanime des autres associés de continuer ; droit de retrait du gérant révoqué"
+       ],
+       [
+        "Associé non statutaire",
+        "Unanimité des autres associés ou majorité prévue par les statuts",
+        "Pas de dissolution"
+       ],
+       [
+        "Non associé (statutaire ou non)",
+        "Conditions statutaires, à défaut unanimité",
+        "Pas de dissolution"
+       ]
+      ],
+      "source": "II.C et application 2",
+      "tombe": [
+       "so-2026-d2-q2-2"
+      ]
+     },
+     {
+      "id": "b15",
+      "type": "exemple",
+      "titre": "Application 2 · SNC CPH (questions 2 à 6)",
+      "texte": "SNC CPH : Jean-Paul, associé gérant statutaire, est révoqué pour justes motifs à l'unanimité des autres associés ; cause de dissolution sauf clause ou décision unanime de continuer (prise ici). Clarisse, non associée, peut être nommée gérante (clause l'autorisant, capacité civile, vote à l'unanimité) et cumuler un contrat de travail (ses fonctions de publicité étant distinctes de la gérance) ; Jean-Jacques, mis sous tutelle, perd la capacité commerciale : cause de dissolution sauf continuation ; Philippe, sans agrément unanime, reste prisonnier de ses parts.",
+      "source": "application 2"
+     },
+     {
+      "id": "b16",
+      "type": "exemple",
+      "titre": "Application 2 (pratique) · SNC Allome (application du cours)",
+      "texte": "SNC Allome (Alex, Loïc, Mélanie veulent que la fin des fonctions du gérant se décide avec l'accord de tous) : a) Mélanie gérante statutaire : révocation à l'unanimité des autres associés (Mélanie ne vote pas) et dissolution sauf continuation ; b) Mélanie nommée par acte séparé : unanimité des autres ou majorité statutaire, que les statuts peuvent fixer à l'unanimité ; pas de dissolution ; c) Max Bernier, non associé : conditions statutaires, sinon unanimité ; pas de dissolution.",
+      "source": "pratique, application 2"
+     },
+     {
+      "id": "b17",
+      "type": "regle",
+      "titre": "Responsabilité du gérant",
+      "texte": "Civile, pour les mêmes causes qu'en SARL : faute de gestion, violation des statuts, infraction aux lois et règlements ; action individuelle (personnelle) et action sociale, ouverte à un ou plusieurs associés sans condition de détention du capital. Pénale : certaines infractions spécifiques ; pour le reste, la société est responsable sauf si le gérant est auteur ou complice.",
+      "source": "II.D"
+     },
+     {
+      "id": "b18",
+      "type": "exemple",
+      "titre": "Application 6 (pratique) · SNC Protect (application du cours)",
+      "texte": "SNC Protect (Albert et René, 50 parts chacun, cèdent 5 parts chacun à Kévin, nommé gérant par acte séparé, 2 000 € par mois) : Kévin, associé, ne peut pas conclure de contrat de travail. Il achète 42 000 € de matériel de surveillance numérique : l'achat entre dans l'objet (« toutes prestations de surveillance et de sécurité ») et engage la société. Clause possible : « Tout acte d'un montant supérieur à 20 000 € doit être autorisé préalablement par l'unanimité des associés » ; inopposable aux tiers, sa violation est un juste motif de révocation (gérant associé non statutaire : unanimité des autres ou 2/3 des parts selon l'article 10) et peut engager sa responsabilité.",
+      "source": "pratique, application 6"
+     }
+    ]
+   },
+   {
+    "titre": "III. Les associés en nom",
+    "blocs": [
+     {
+      "id": "b19",
+      "type": "regle",
+      "titre": "Approbation des comptes",
+      "texte": "Rapport de gestion et comptes établis par le gérant, approuvés par l'assemblée dans les 6 mois de la clôture. Documents, texte des résolutions et rapport du CAC communiqués aux associés non gérants au moins 15 jours avant, sinon délibérations annulables. Pas de rapport de gestion si 2 des 3 seuils ne sont pas dépassés : 7,5 M€ de bilan, 15 M€ de CA net, 50 salariés (loi du 10 août 2018 ; seuils relevés par le décret du 28 février 2024, le cours donnait 4 M€ et 8 M€).",
+      "source": "III.A.1"
+     },
+     {
+      "id": "b20",
+      "type": "conditions",
+      "titre": "Dépôt des comptes au greffe : seulement si",
+      "texte": "Dépôt dans le mois de l'approbation (2 mois par voie électronique) ; rapport de gestion tenu à la disposition de toute personne qui le demande.",
+      "items": [
+       "Tous les associés sont des SARL ou des sociétés par actions",
+       "Ou tous sont des SNC ou SCS dont le capital est détenu par des SARL ou des sociétés par actions"
+      ],
+      "source": "III.A.1"
+     },
+     {
+      "id": "b21",
+      "type": "regle",
+      "titre": "Droit de communication permanent",
+      "texte": "Les associés non gérants peuvent, deux fois par an, consulter les livres et documents sociaux et poser des questions écrites sur la gestion, auxquelles il est répondu par écrit.",
+      "source": "III.A.2"
+     },
+     {
+      "id": "b22",
+      "type": "regle",
+      "titre": "Modes de décision",
+      "texte": "Les statuts peuvent prévoir la consultation écrite ou l'acte signé de tous. Assemblée obligatoire pour l'approbation des comptes et quand un associé la demande. Convocation selon les statuts, sinon par le gérant ou un associé, réunion 15 jours après. Une voix par part en principe ; représentation par un autre associé si les statuts le permettent.",
+      "source": "III.B.1 et 2"
+     },
+     {
+      "id": "b23",
+      "type": "liste",
+      "titre": "Unanimité obligatoire",
+      "items": [
+       "Cession de parts sociales",
+       "Révocation d'un gérant associé quand tous les associés sont gérants",
+       "Révocation d'un gérant associé statutaire",
+       "Continuation après ces révocations",
+       "Continuation après la perte de la capacité commerciale d'un associé",
+       "Transformation en SAS"
+      ],
+      "source": "III.B.2"
+     },
+     {
+      "id": "b24",
+      "type": "regle",
+      "titre": "Commissaire aux comptes",
+      "texte": "Facultatif ; obligatoire au-delà des seuils. Nommé aux conditions statutaires, sinon à l'unanimité ; participe aux assemblées. Désignation en justice à la demande d'un associé ; obligatoire, pour 3 exercices, sur demande motivée d'associés représentant au moins 1/3 du capital (loi du 19 juillet 2019).",
+      "source": "III.B.3"
+     },
+     {
+      "id": "b25",
+      "type": "regle",
+      "titre": "Obligation aux dettes",
+      "texte": "Associés tenus indéfiniment et solidairement du passif social. Le créancier doit d'abord avoir vainement mis en demeure la société par acte extrajudiciaire. Le nouvel associé répond du passif existant à son entrée (sauf clause contraire) et du passif futur ; l'associé qui part reste tenu du passif existant au jour de son retrait, pas de celui né après sa radiation au RCS. Contribution définitive fixée par les statuts, à défaut au prorata du capital détenu.",
+      "source": "III.C",
+      "tombe": [
+       "so-2026-d2-q2-1"
+      ]
+     },
+     {
+      "id": "b26",
+      "type": "exemple",
+      "titre": "Application 3 (pratique) · Imprimerie Perrault (application du cours)",
+      "texte": "SNC Imprimerie Perrault (capital 7 500 € ; Vincent, Pierre et Louise 2 500 € chacun ; gérant tiers) : la société Conte, créancière de 64 000 €, doit mettre en demeure la société par acte extrajudiciaire ; restée vaine, elle peut réclamer les 64 000 € à n'importe quel associé, en pratique Vincent, seul solvable ; Vincent se retournera contre Pierre et Louise pour leur part (statuts, sinon prorata du capital : 1/3 chacun).",
+      "source": "pratique, application 3"
+     },
+     {
+      "id": "b27",
+      "type": "etapes",
+      "titre": "Cession des parts",
+      "etapes": [
+       "Consentement de tous les associés, quel que soit le cessionnaire ; clause contraire réputée non écrite ; sans agrément, l'associé est « prisonnier de ses titres »",
+       "Acte écrit",
+       "Signification à la société, ou dépôt d'un original au siège contre attestation du gérant",
+       "Publication des statuts modifiés au RCS (ordonnance du 31 juillet 2014), possible par voie électronique",
+       "Si le gérant ne publie pas 8 jours après une mise en demeure : le cédant ou le cessionnaire dépose l'acte au RCS contre récépissé et saisit le président du tribunal de commerce ; cession opposable aux tiers à titre conservatoire (décret du 18 mai 2015)"
+      ],
+      "source": "III.D et application 2",
+      "tombe": [
+       "so-2026-d2-q2-3"
+      ]
+     },
+     {
+      "id": "b28",
+      "type": "regle",
+      "titre": "Nantissement des parts",
+      "texte": "Mêmes formes qu'en SARL, mais agrément à l'unanimité.",
+      "source": "III.D"
+     },
+     {
+      "id": "b29",
+      "type": "exemple",
+      "titre": "Application corrigée 1 · Les vêtements alpins",
+      "texte": "Projet de statuts « Les vêtements alpins » (capital 25 000 € : Gaël 13 000 €, Fanny 8 000 € + industrie, Anatole 4 000 €) : clauses illégales : art. 5 (dissolution anticipée par le gérant : elle appartient aux associés) ; art. 11 (cession libre ou aux 3/4 : unanimité quel que soit le cessionnaire) ; art. 12 (annulation des parts du défunt sans remboursement : les héritiers doivent être indemnisés) ; art. 18 (engagements hors objet social : les associés ne répondent que des dettes sociales, entrant dans l'objet) ; art. 25 (gérant associé révocable à l'unanimité des autres associés, sans lui).",
+      "source": "application 1"
+     },
+     {
+      "id": "b30",
+      "type": "exemple",
+      "titre": "Application 5 (pratique) · Surf In (application du cours)",
+      "texte": "Projet de statuts Surf In (Bob gérant statutaire, capital 12 000 €) : non conformes : art. 9 (augmentation décidée par le gérant : décision des associés) ; art. 14 (dettes limitées aux apports : responsabilité indéfinie et solidaire) ; art. 18 (gérant associé statutaire révocable à la majorité : unanimité des autres associés) ; art. 19 (société engagée par « tous » les actes : seulement ceux de l'objet social) ; art. 22 (consultation écrite pour tout : assemblée obligatoire pour les comptes et à la demande d'un associé).",
+      "source": "pratique, application 5"
+     },
+     {
+      "id": "b31",
+      "type": "exemple",
+      "titre": "Application 7 (pratique) · frères Saran (application du cours)",
+      "texte": "Alain et Éric Saran : la SNC répond à leurs exigences (tous associés gérants par défaut, consultation écrite ou acte possibles sauf comptes et demande d'un associé, cession à l'unanimité, clause de continuation avec les héritiers). Risque : responsabilité indéfinie et solidaire ; après mise en demeure vaine de la société, un créancier pourra saisir les biens personnels d'Alain, dont les appartements du couple.",
+      "source": "pratique, application 7"
+     }
+    ]
+   },
+   {
+    "titre": "IV et V. Transformation, dissolution",
+    "blocs": [
+     {
+      "id": "b32",
+      "type": "tableau",
+      "titre": "Transformation",
+      "colonnes": [
+       "Vers",
+       "Conditions"
+      ],
+      "lignes": [
+       [
+        "Principe",
+        "Unanimité, sauf clause contraire"
+       ],
+       [
+        "SA",
+        "2 ou 7 actionnaires, capital 37 000 € ; commissaire à la transformation désigné en justice (évalue l'actif, atteste capitaux propres ≥ capital) ; parts → actions ; les apporteurs en industrie quittent la société"
+       ],
+       [
+        "SARL",
+        "2 à 100 associés"
+       ],
+       [
+        "SCA",
+        "4 associés, 37 000 €"
+       ]
+      ],
+      "source": "IV"
+     },
+     {
+      "id": "b33",
+      "type": "tableau",
+      "titre": "Causes propres de dissolution",
+      "colonnes": [
+       "Cause",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Perte de la capacité commerciale d'un associé",
+        "Dissolution, sauf clause ou décision unanime de continuer : transformation en une forme sans capacité commerciale (SARL, SA…, ou SCS, SCA pour une catégorie d'associés), cession de ses parts ou remboursement de leur valeur"
+       ],
+       [
+        "Révocation du gérant associé statutaire",
+        "Dissolution, sauf clause ou décision unanime des autres associés au moment de la révocation"
+       ],
+       [
+        "Décès d'un associé",
+        "Dissolution, sauf clause de continuation (avec les survivants, tous ou certains héritiers, le conjoint survivant). Héritiers sans capacité commerciale : transformation en société en commandite dans l'année du décès (le mineur devient commanditaire)"
+       ]
+      ],
+      "source": "V",
+      "tombe": [
+       "so-2026-d2-q2-3"
+      ]
+     },
+     {
+      "id": "b34",
+      "type": "exemple",
+      "titre": "Application corrigée · SNC Alloz",
+      "texte": "SNC Alloz : M. Salados décède ; son fils Pierre, 17 ans, est désigné associé par les statuts. Pas de dissolution grâce à la clause ; pas de transformation si Pierre obtient l'émancipation et la capacité commerciale, sinon transformation en commandite dans l'année.",
+      "source": "V"
+     },
+     {
+      "id": "b35",
+      "type": "exemple",
+      "titre": "Application 4 (pratique) · Paul et Virginie Loisirs (application du cours)",
+      "texte": "SNC Paul et Virginie Loisirs (6 000 €, 60 parts : Paul 25, Virginie 25, Pierre Santo 10 ; clause de continuation avec le conjoint et les héritiers) : au décès de Paul, la société continue avec Virginie, Pierre et Lucas (15 ans) ; Lucas n'a pas la capacité commerciale : transformation en société en commandite dans l'année, Lucas commanditaire.",
+      "source": "pratique, application 4"
+     },
+     {
+      "id": "b36",
+      "type": "piege",
+      "texte": "Le gérant associé statutaire ne vote pas sa propre révocation : unanimité des AUTRES associés ; et sa révocation dissout la société, sauf continuation.",
+      "source": "II.C",
+      "tombe": [
+       "so-2026-d2-q2-2"
+      ]
+     },
+     {
+      "id": "b37",
+      "type": "piege",
+      "texte": "En SNC, la société n'est engagée envers les tiers que par les actes entrant dans l'objet social (contrairement à la SARL et à la SAS).",
+      "source": "II.B",
+      "tombe": [
+       "so-2026-d2-q2-1"
+      ]
+     },
+     {
+      "id": "b38",
+      "type": "piege",
+      "texte": "Le créancier ne peut pas poursuivre directement un associé : mise en demeure préalable et vaine de la société par acte extrajudiciaire.",
+      "source": "III.C",
+      "tombe": [
+       "so-2026-d2-q2-1"
+      ]
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Associés",
+    "valeur": "2 minimum, pas de maximum",
+    "source": "I"
+   },
+   {
+    "libelle": "Capital",
+    "valeur": "libre, parts égales non négociables",
+    "source": "I"
+   },
+   {
+    "libelle": "Approbation des comptes",
+    "valeur": "6 mois après la clôture",
+    "source": "III.A"
+   },
+   {
+    "libelle": "Communication avant l'AG",
+    "valeur": "15 jours",
+    "source": "III.A"
+   },
+   {
+    "libelle": "Communication permanente",
+    "valeur": "2 fois par an",
+    "source": "III.A"
+   },
+   {
+    "libelle": "Dépôt des comptes",
+    "valeur": "1 mois (2 mois par voie électronique)",
+    "source": "III.A"
+   },
+   {
+    "libelle": "Dispense de rapport de gestion",
+    "valeur": "2 des 3 non dépassés : 7,5 M€, 15 M€, 50 salariés (décret 2024)",
+    "source": "III.A"
+   },
+   {
+    "libelle": "Réunion sur convocation",
+    "valeur": "15 jours après",
+    "source": "III.B"
+   },
+   {
+    "libelle": "CAC sur demande motivée",
+    "valeur": "≥ 1/3 du capital, 3 exercices",
+    "source": "III.B"
+   },
+   {
+    "libelle": "Mise en demeure du gérant pour publier la cession",
+    "valeur": "8 jours",
+    "source": "III.D"
+   },
+   {
+    "libelle": "Transformation de la SNC",
+    "valeur": "unanimité sauf clause",
+    "source": "IV"
+   },
+   {
+    "libelle": "Transformation en commandite (héritier incapable)",
+    "valeur": "1 an après le décès",
+    "source": "V.C"
+   },
+   {
+    "libelle": "Transformation en SA / SCA / SARL",
+    "valeur": "2 ou 7 et 37 000 € / 4 et 37 000 € / 2 à 100",
+    "source": "IV"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-10-c01",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Responsabilité des associés de SNC ?",
+   "verso": "Indéfinie et solidaire des dettes sociales.",
+   "source": "intro",
+   "tombe": [
+    "so-2026-d2-q2-1"
+   ]
+  },
+  {
+   "id": "so-10-c02",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Préalable aux poursuites contre un associé ?",
+   "verso": "Mise en demeure vaine de la société par acte extrajudiciaire.",
+   "source": "III.C"
+  },
+  {
+   "id": "so-10-c03",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Capacité exigée d'un associé de SNC ?",
+   "verso": "Capacité commerciale.",
+   "source": "I.A"
+  },
+  {
+   "id": "so-10-c04",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Un expert-comptable peut-il être associé de SNC ?",
+   "verso": "Non, profession incompatible avec le commerce.",
+   "source": "I"
+  },
+  {
+   "id": "so-10-c05",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Une société civile peut-elle être associée de SNC ?",
+   "verso": "Non.",
+   "source": "I"
+  },
+  {
+   "id": "so-10-c06",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Qui est gérant si les statuts sont muets ?",
+   "verso": "Tous les associés.",
+   "source": "II.A"
+  },
+  {
+   "id": "so-10-c07",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Capacité du gérant non associé ?",
+   "verso": "Capacité civile.",
+   "source": "II.A"
+  },
+  {
+   "id": "so-10-c08",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "La SNC est-elle engagée hors objet social ?",
+   "verso": "Non : seulement par les actes entrant dans l'objet social.",
+   "source": "II.B",
+   "tombe": [
+    "so-2026-d2-q2-1"
+   ]
+  },
+  {
+   "id": "so-10-c09",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Opposition d'un cogérant : effet envers les tiers ?",
+   "verso": "Aucun, sauf s'ils en avaient connaissance.",
+   "source": "II.B"
+  },
+  {
+   "id": "so-10-c10",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Révocation du gérant associé statutaire ?",
+   "verso": "Unanimité des autres associés ; dissolution sauf continuation ; droit de retrait.",
+   "source": "II.C",
+   "tombe": [
+    "so-2026-d2-q2-2"
+   ]
+  },
+  {
+   "id": "so-10-c11",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Révocation du gérant associé non statutaire ?",
+   "verso": "Unanimité des autres ou majorité statutaire ; pas de dissolution.",
+   "source": "II.C",
+   "tombe": [
+    "so-2026-d2-q2-2"
+   ]
+  },
+  {
+   "id": "so-10-c12",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Révocation du gérant non associé ?",
+   "verso": "Conditions statutaires, sinon unanimité.",
+   "source": "II.C",
+   "tombe": [
+    "so-2026-d2-q2-2"
+   ]
+  },
+  {
+   "id": "so-10-c13",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Cumul gérance et contrat de travail ?",
+   "verso": "Gérant non associé seulement, conditions habituelles.",
+   "source": "II.A"
+  },
+  {
+   "id": "so-10-c14",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Cession de parts de SNC ?",
+   "verso": "Unanimité, quel que soit le cessionnaire ; sinon associé prisonnier.",
+   "source": "III.D"
+  },
+  {
+   "id": "so-10-c15",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Assemblée obligatoire quand ?",
+   "verso": "Approbation des comptes et demande d'un associé.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-10-c16",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Décès d'un associé ?",
+   "verso": "Dissolution sauf clause de continuation.",
+   "source": "V.C"
+  },
+  {
+   "id": "so-10-c17",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Héritier sans capacité commerciale ?",
+   "verso": "Transformation en commandite dans l'année.",
+   "source": "V.C"
+  },
+  {
+   "id": "so-10-c18",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Perte de la capacité commerciale d'un associé ?",
+   "verso": "Dissolution sauf clause ou unanimité : transformation, cession ou remboursement.",
+   "source": "V.A"
+  },
+  {
+   "id": "so-10-c19",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Associé sortant : quel passif ?",
+   "verso": "Celui existant au jour de son retrait, pas celui né après sa radiation.",
+   "source": "III.C"
+  },
+  {
+   "id": "so-10-c20",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Nouvel associé : quel passif ?",
+   "verso": "Passif existant à son entrée (sauf clause) et futur.",
+   "source": "III.C"
+  },
+  {
+   "id": "so-10-c21",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Droit de communication permanent ?",
+   "verso": "2 fois par an, questions écrites.",
+   "source": "III.A"
+  },
+  {
+   "id": "so-10-c22",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Communication avant l'assemblée annuelle ?",
+   "verso": "15 jours avant ; sinon annulation possible.",
+   "source": "III.A"
+  },
+  {
+   "id": "so-10-c23",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Transformation de la SNC ?",
+   "verso": "Unanimité sauf clause ; en SA : commissaire à la transformation.",
+   "source": "IV"
+  },
+  {
+   "id": "so-10-c24",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Dépôt des comptes au greffe ?",
+   "verso": "Seulement si tous les associés sont des SARL ou sociétés par actions (ou SNC/SCS détenues par elles).",
+   "source": "III.A"
+  },
+  {
+   "id": "so-10-c25",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Parts de SNC négociables ?",
+   "verso": "Non ; émission contraire nulle (ord. 21 oct. 2019).",
+   "source": "I.A"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "SNC : 2 associés au moins, dettes solidaires après mise en demeure, gérant engageant la société dans l'objet social",
+   "question": "Corriger une note sur la SNC (un seul associé, dettes conjointes, actes hors objet social).",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "so-2026-d2-q2-1",
+   "fois": 1
+  },
+  {
+   "regle": "Révocation du gérant associé : unanimité des autres associés ; à défaut, révocation judiciaire pour cause légitime",
+   "question": "L'associée peut-elle révoquer seule le gérant associé de la SNC ? Solution alternative.",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.2",
+   "ref": "so-2026-d2-q2-2",
+   "fois": 1
+  },
+  {
+   "regle": "Issue en cas de blocage : dissolution pour justes motifs ou cession des parts à l'unanimité",
+   "question": "Issue prévisible pour la SNC si la révocation est impossible.",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.3",
+   "ref": "so-2026-d2-q2-3",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "SNC : société de personnes, associés commerçants tenus indéfiniment et solidairement, après mise en demeure vaine de la société."
+  },
+  {
+   "texte": "Gérant : tous les associés par défaut ; société engagée seulement dans l'objet social."
+  },
+  {
+   "texte": "Révocation : distinguer gérant associé statutaire (unanimité des autres, dissolution), associé non statutaire, non associé."
+  },
+  {
+   "texte": "Unanimité : cession de parts, révocations, continuation, transformation."
+  },
+  {
+   "texte": "Dissolution : décès, perte de la capacité commerciale, révocation du gérant statutaire, sauf continuation."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Constitution de la SNC et associés",
+   "parties": "I et III.C"
+  },
+  {
+   "titre": "Le gérant : pouvoirs, révocation",
+   "parties": "II"
+  },
+  {
+   "titre": "Décisions, cession, dissolution",
+   "parties": "III.A à V"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-10-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 10 · La SNC",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "La SNC Les Pressoirs de la Marne",
+     "points": 11,
+     "contexte": "La SNC Les Pressoirs de la Marne (cidrerie, capital 30 000 €, 300 parts : Bruno Lefort 150, Sonia Lefort 90, Kader Amrani 60) a pour objet « la fabrication et la vente de cidre et de jus de fruits ». Bruno et Sonia sont cogérants désignés dans les statuts. Bruno a acheté un bateau de promenade de 45 000 € pour organiser des croisières touristiques ; Sonia s'y était opposée par écrit auprès de Bruno, sans prévenir le vendeur. Kader veut révoquer Bruno, mais Sonia refuse de voter la révocation (document 3). La SNC ne peut pas payer une dette de 80 000 € envers la Banque de Brie.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "La société est-elle engagée par l'achat du bateau ?"
+      },
+      {
+       "num": "1.2",
+       "points": 4,
+       "texte": "Kader peut-il révoquer Bruno sans Sonia ? Quelles solutions lui restent-elles, et quelles seraient les conséquences d'une révocation ?"
+      },
+      {
+       "num": "1.3",
+       "points": 4,
+       "texte": "Comment la Banque de Brie peut-elle obtenir paiement ? Que pourra faire l'associé qui aura payé ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Extrait des statuts de la SNC Les Pressoirs de la Marne",
+       "lignes": [
+        [
+         "Article 2 · Objet",
+         "« La fabrication et la vente de cidre et de jus de fruits. »"
+        ],
+        [
+         "Article 7 · Capital",
+         "30 000 €, 300 parts : Bruno Lefort 150, Sonia Lefort 90, Kader Amrani 60"
+        ],
+        [
+         "Article 12 · Gérance",
+         "Bruno Lefort et Sonia Lefort sont nommés cogérants."
+        ]
+       ]
+      },
+      {
+       "titre": "Document 2 · Courrier de Sonia à Bruno",
+       "lignes": [
+        [
+         "Texte",
+         "« Je m'oppose formellement à l'achat du bateau de promenade : cela n'a rien à voir avec notre cidrerie. »"
+        ]
+       ]
+      },
+      {
+       "titre": "Document 3 · Message de Sonia à Kader",
+       "lignes": [
+        [
+         "Texte",
+         "« Bruno reste mon mari : je ne voterai pas sa révocation. »"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "La vie des associés",
+     "points": 9,
+     "contexte": "Kader souhaite céder ses parts à son cousin ; Bruno s'y oppose. Les statuts prévoient en outre que toutes les décisions sont prises par consultation écrite. Sonia, qui vient d'être nommée notaire, demande ce que devient la société. Les statuts ne prévoient aucune clause en cas de décès.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 3,
+       "texte": "Kader peut-il céder ses parts malgré l'opposition de Bruno ?"
+      },
+      {
+       "num": "2.2",
+       "points": 2,
+       "texte": "La clause sur la consultation écrite est-elle valable ?"
+      },
+      {
+       "num": "2.3",
+       "points": 4,
+       "texte": "Quelles sont les conséquences de la nomination de Sonia comme notaire ? Et si Kader décédait ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 4 · Extrait des statuts",
+       "lignes": [
+        [
+         "Article 18 · Décisions",
+         "« Toutes les décisions collectives sont prises par consultation écrite. »"
+        ],
+        [
+         "Décès d'un associé",
+         "Aucune clause"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Problème : un cogérant de SNC engage-t-il la société par un acte étranger à l'objet social, malgré l'opposition de l'autre ?",
+      "Règle : chaque gérant engage la société par les actes entrant dans l'objet social ; l'opposition d'un cogérant est sans effet envers les tiers, sauf s'ils en ont eu connaissance ; les associés ne répondent pas des engagements pris hors objet social, sauf autorisation unanime.",
+      "Application : l'achat d'un bateau pour des croisières est étranger à l'objet (cidre et jus de fruits) ; aucun accord unanime.",
+      "Conclusion : la société n'est pas engagée ; l'opposition de Sonia, inconnue du vendeur, n'aurait de toute façon rien changé envers lui mais la protège en cas d'action en responsabilité."
+     ],
+     "bareme": "1 pt objet social, 1 pt opposition, 1 pt conclusion."
+    },
+    "1.2": {
+     "texte": [
+      "Problème : un associé peut-il révoquer seul le gérant associé statutaire de la SNC et, à défaut, quelles voies lui restent ouvertes ?",
+      "Règle : le gérant associé statutaire est révoqué à l'unanimité des autres associés, pour justes motifs (violation des lois, des statuts, faute de gestion), sinon dommages-intérêts ; sa révocation entraîne la dissolution, sauf clause de continuation ou décision unanime des autres associés, et il dispose d'un droit de retrait. Une révocation judiciaire pour cause légitime peut être demandée. En cas de mésentente paralysant la société, tout associé peut demander la dissolution pour justes motifs (art. 1844-7, 5° C. civ.).",
+      "Application : les autres associés sont Sonia et Kader ; Sonia refuse (document 3), l'unanimité manque. L'achat d'un bateau étranger à l'objet social (document 1) constitue pourtant une faute, donc une cause légitime.",
+      "Conclusion : Kader ne peut pas révoquer Bruno seul ; il peut demander au tribunal sa révocation pour cause légitime, ou, si la mésentente bloque la société, sa dissolution pour justes motifs. Une révocation dissoudrait la SNC sauf clause ou décision unanime de continuer, Bruno pouvant se retirer."
+     ],
+     "bareme": "1 pt unanimité des autres associés, 1 pt application (refus de Sonia), 1 pt voies judiciaires, 1 pt conséquences."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : les associés répondent indéfiniment et solidairement des dettes sociales, après mise en demeure vaine de la société par acte extrajudiciaire ; la contribution définitive est fixée par les statuts, sinon au prorata du capital.",
+      "Application : la banque met en demeure la SNC ; à défaut de paiement, elle peut réclamer les 80 000 € à n'importe quel associé.",
+      "Conclusion : l'associé qui paie se retourne contre les autres : à défaut de clause, Bruno 40 000 € (50 %), Sonia 24 000 € (30 %), Kader 16 000 € (20 %)."
+     ],
+     "bareme": "1 pt solidarité, 1 pt mise en demeure, 2 pts contribution."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : la cession de parts de SNC exige le consentement de tous les associés, quel que soit le cessionnaire ; toute clause contraire est réputée non écrite ; sans agrément, l'associé est prisonnier de ses titres.",
+      "Conclusion : Kader ne peut pas céder à son cousin sans l'accord de Bruno : il reste prisonnier de ses parts."
+     ],
+     "bareme": "2 pts règle, 1 pt conclusion."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : les statuts peuvent prévoir la consultation écrite, mais l'assemblée est obligatoire pour l'approbation des comptes et quand un associé la demande.",
+      "Conclusion : la clause n'est pas valable en tant qu'elle s'applique à toutes les décisions."
+     ],
+     "bareme": "1 pt règle, 1 pt conclusion."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : la perte de la capacité commerciale d'un associé (dont une incompatibilité, comme celle des officiers ministériels) est une cause de dissolution, sauf clause ou décision unanime de continuer : transformation, cession de ses parts ou remboursement. Le décès d'un associé dissout la société, sauf clause de continuation.",
+      "Application : Sonia, notaire, devient incompatible ; les statuts ne prévoient pas de continuation en cas de décès.",
+      "Conclusion : la société est dissoute sauf si les associés décident à l'unanimité de continuer (rachat ou cession des parts de Sonia, ou transformation) ; le décès de Kader la dissoudrait faute de clause."
+     ],
+     "bareme": "1 pt incompatibilité, 1 pt solutions, 1 pt décès, 1 pt conclusion."
+    }
+   },
+   "chapitres": [
+    "so-10"
+   ]
+  },
+  {
+   "id": "so-10-g1",
+   "invente": true,
+   "titre": "Sujet inventé · Gros sujet 3 h · SNC",
+   "duree": 180,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Sujet complet au format de l'épreuve 2027 (sujet zéro) : 2 dossiers indépendants, base documentaire. La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Soin de la présentation, de l'expression et de l'orthographe.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Conseiller la SNC Transports Morin Frères",
+     "points": 12,
+     "contexte": "La SNC Transports Morin Frères, créée en 2009 à Lagny-sur-Marne, assure le transport de marchandises par camion. Ses statuts figurent au document 1. Vous êtes collaborateur du cabinet qui l'accompagne.\n\nLouis Morin, gérant statutaire, a signé seul un contrat de location de six camions frigorifiques pour 70 000 € par an, malgré l'article 12. Mathieu Morin, cogérant nommé en 2018 par une décision des associés, s'y était opposé par courriel envoyé à Louis et au loueur. Par ailleurs, Louis a acheté pour la société une parcelle agricole afin d'y élever des chevaux.\n\nLa société doit 150 000 € à la société Gazole Express (document 2). Clémence Roux, associée entrée en 2022, refuse de payer une dette de 2020. Hélène Morin, sortie en 2021 (radiée au RCS en mars 2021), est aussi sollicitée pour une dette née en juin 2021. Enfin, Mathieu envisage de devenir salarié de la société comme chef de parc.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 2.5,
+       "texte": "La société est-elle engagée par le contrat de location des camions ?"
+      },
+      {
+       "num": "1.2",
+       "points": 1.5,
+       "texte": "Qu'en est-il de l'achat de la parcelle agricole ?"
+      },
+      {
+       "num": "1.3",
+       "points": 2.5,
+       "texte": "Selon quelles modalités Louis, puis Mathieu, pourraient-ils être révoqués ? Avec quelles conséquences ?"
+      },
+      {
+       "num": "1.4",
+       "points": 3,
+       "texte": "Présenter la procédure que Gazole Express doit suivre et la situation de Clémence et d'Hélène."
+      },
+      {
+       "num": "1.5",
+       "points": 1.5,
+       "texte": "Mathieu peut-il conclure un contrat de travail avec la SNC ?"
+      },
+      {
+       "num": "1.6",
+       "points": 1,
+       "texte": "Les associés non gérants peuvent-ils consulter les documents sociaux en cours d'année ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Extraits des statuts de la SNC Transports Morin Frères",
+       "lignes": [
+        [
+         "Art. 2 · Objet",
+         "Le transport routier de marchandises et toutes opérations s'y rattachant directement."
+        ],
+        [
+         "Art. 7 · Capital",
+         "60 000 €, divisé en 600 parts de 100 € : Louis Morin 240, Mathieu Morin 180, Clémence Roux 120, Arthur Morin 60."
+        ],
+        [
+         "Art. 11 · Gérance",
+         "Louis Morin est nommé gérant pour une durée illimitée. Les associés peuvent nommer d'autres gérants. Un gérant associé non statutaire est révocable à la majorité des 2/3 des parts."
+        ],
+        [
+         "Art. 12 · Pouvoirs",
+         "Tout engagement supérieur à 50 000 € requiert l'accord préalable de tous les gérants."
+        ],
+        [
+         "Art. 20 · Décès",
+         "En cas de décès d'un associé, la société continue avec ses héritiers."
+        ]
+       ]
+      },
+      {
+       "titre": "Document 2 · Échéancier de la dette Gazole Express",
+       "lignes": [
+        [
+         "Juin 2020",
+         "40 000 €"
+        ],
+        [
+         "Juin 2021",
+         "30 000 €"
+        ],
+        [
+         "Janvier 2024",
+         "80 000 €"
+        ]
+       ],
+       "colonnes": [
+        "Naissance de la dette",
+        "Montant"
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Les associés face aux événements",
+     "points": 8,
+     "contexte": "En 2026, Arthur Morin veut céder ses parts à un ami ; Louis y est opposé. Clémence Roux est placée sous curatelle. Puis Louis décède ; son seul héritier est son fils Noé, 16 ans. Les associés se demandent aussi s'ils peuvent transformer la SNC en SARL ou en SA.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 2,
+       "texte": "Arthur peut-il céder ses parts ? Quelles formalités en cas d'accord ?"
+      },
+      {
+       "num": "2.2",
+       "points": 2,
+       "texte": "Quelles sont les conséquences de la mise sous curatelle de Clémence ?"
+      },
+      {
+       "num": "2.3",
+       "points": 2,
+       "texte": "Quelles sont les conséquences du décès de Louis ?"
+      },
+      {
+       "num": "2.4",
+       "points": 2,
+       "texte": "À quelles conditions la SNC peut-elle être transformée en SARL ou en SA ?"
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Problème : la société est-elle engagée par un acte d'un cogérant contraire aux statuts et malgré l'opposition de l'autre ?",
+      "Règle : chaque gérant engage la société par les actes entrant dans l'objet social ; les clauses limitant ses pouvoirs sont inopposables aux tiers ; l'opposition d'un cogérant est sans effet envers les tiers sauf s'il est établi qu'ils en ont eu connaissance.",
+      "Application : la location de camions entre dans l'objet (transport routier). L'article 12 est inopposable au loueur, mais Mathieu l'a informé de son opposition par courriel.",
+      "Conclusion : le loueur ayant eu connaissance de l'opposition, celle-ci lui est opposable : la société n'est pas engagée. Louis a violé les statuts (juste motif de révocation, responsabilité)."
+     ],
+     "bareme": "1 pt objet, 1 pt opposition connue, 0,5 pt conclusion."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : la société n'est engagée que par les actes entrant dans l'objet social, sauf autorisation unanime des associés ; les associés ne répondent pas des engagements pris hors objet.",
+      "Conclusion : l'élevage de chevaux est étranger au transport routier : la société n'est pas engagée ; Louis en répond personnellement."
+     ],
+     "bareme": "1,5 pt."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : le gérant associé statutaire est révoqué à l'unanimité des autres associés, pour justes motifs ; la révocation dissout la société, sauf clause ou décision unanime de continuer ; droit de retrait. Le gérant associé non statutaire est révoqué à l'unanimité des autres ou à la majorité statutaire ; pas de dissolution. Révocation sans juste motif : dommages-intérêts ; révocation judiciaire pour cause légitime. Publicité au RCS.",
+      "Application : Louis (art. 11) est statutaire : accord de Mathieu, Clémence et Arthur ; la violation de l'article 12 est un juste motif. Mathieu, nommé en 2018, est associé non statutaire : 2/3 des parts (400 sur 600) ; sans Mathieu (180), les autres n'ont que 420 parts sur 600, soit 70 %.",
+      "Conclusion : Louis peut être révoqué à l'unanimité des trois autres, la société étant dissoute faute de clause sauf décision unanime de continuer ; Mathieu peut être révoqué aux 2/3, sans dissolution."
+     ],
+     "bareme": "1 pt Louis, 1 pt Mathieu, 0,5 pt dissolution."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : les associés répondent indéfiniment et solidairement après mise en demeure vaine de la société par acte extrajudiciaire. Le nouvel associé répond du passif existant à son entrée (sauf clause) et futur ; l'associé sortant reste tenu du passif existant au jour de son retrait, pas de celui né après sa radiation.",
+      "Application : Gazole Express met d'abord en demeure la SNC. Clémence, entrée en 2022, répond des 150 000 €, y compris la dette de 2020. Hélène, radiée en mars 2021, répond de la dette de juin 2020 (40 000 €), pas de celles de juin 2021 et 2024.",
+      "Conclusion : après mise en demeure vaine, Gazole Express peut poursuivre chaque associé actuel pour 150 000 € et Hélène pour 40 000 € ; l'associé qui paie se retourne contre les autres selon les statuts, à défaut au prorata du capital."
+     ],
+     "bareme": "1 pt procédure, 1 pt Clémence, 1 pt Hélène."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : seul le gérant non associé peut cumuler son mandat avec un contrat de travail.",
+      "Conclusion : Mathieu, associé, ne peut pas être salarié tout en restant gérant."
+     ],
+     "bareme": "1,5 pt."
+    },
+    "1.6": {
+     "texte": [
+      "Règle et conclusion : les associés non gérants peuvent, deux fois par an, consulter les livres et documents sociaux et poser des questions écrites, auxquelles il est répondu par écrit."
+     ],
+     "bareme": "1 pt."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : cession à l'unanimité quel que soit le cessionnaire ; à défaut, l'associé est prisonnier de ses titres. Formalités : acte écrit, signification à la société ou dépôt d'un original au siège, publication des statuts modifiés au RCS ; si le gérant ne publie pas dans les 8 jours d'une mise en demeure, dépôt de l'acte au RCS et saisine du président du tribunal de commerce.",
+      "Conclusion : Louis s'opposant, Arthur ne peut pas céder ; en cas d'accord, respecter ces formalités."
+     ],
+     "bareme": "1 pt unanimité, 1 pt formalités."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : la perte de la capacité commerciale d'un associé (curatelle) dissout la SNC, sauf clause ou décision unanime de continuer : transformation, cession des parts ou remboursement de leur valeur.",
+      "Conclusion : les associés doivent décider à l'unanimité de continuer, en rachetant ou faisant céder les parts de Clémence, ou en transformant la société ; sinon elle est dissoute."
+     ],
+     "bareme": "1 pt règle, 1 pt solutions."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : le décès d'un associé dissout la SNC, sauf clause de continuation ; si l'héritier n'a pas la capacité commerciale, la société doit être transformée dans l'année en société en commandite, le mineur devenant commanditaire. La mort du gérant met fin à ses fonctions.",
+      "Application : l'article 20 prévoit la continuation avec les héritiers ; Noé a 16 ans.",
+      "Conclusion : pas de dissolution, mais transformation en commandite dans l'année, sauf si Noé est émancipé et obtient la capacité commerciale ; il faudra nommer un nouveau gérant."
+     ],
+     "bareme": "1 pt continuation, 1 pt commandite."
+    },
+    "2.4": {
+     "texte": [
+      "Règle : transformation à l'unanimité sauf clause contraire. En SARL : 2 à 100 associés. En SA : 2 ou 7 actionnaires, 37 000 € de capital, commissaire à la transformation désigné en justice (évaluation de l'actif, capitaux propres ≥ capital), parts converties en actions, départ des apporteurs en industrie.",
+      "Application : capital de 60 000 € et au moins 2 associés.",
+      "Conclusion : les deux transformations sont possibles à l'unanimité, avec un commissaire à la transformation pour la SA."
+     ],
+     "bareme": "1 pt SARL, 1 pt SA."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/so-10-g1-sujet.pdf",
+    "corrige": "docs/so-10-g1-corrige.pdf"
+   },
+   "chapitres": [
+    "so-10"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Les applications 1 à 7 de la partie pratique n'ont pas de corrigé dans le cours.",
+   "raison": "Les exemples correspondants sont résolus par application des règles du cours et marqués « application du cours » : à comparer avec la correction du prof."
+  },
+  {
+   "texte": "Application 6, question 1 : régime fiscal et social de la rémunération du gérant de SNC.",
+   "raison": "Non traité dans le chapitre : laissé de côté."
+  },
+  {
+   "texte": "Application 7 : Alain est marié sans contrat ; l'incidence du régime matrimonial sur le gage des créanciers n'est pas traitée dans le chapitre.",
+   "raison": "Seul le risque général (biens personnels exposés) est indiqué."
+  },
+  {
+   "texte": "Application 5, art. 17 : clause de rachat des parts en cas de refus d'agrément.",
+   "raison": "Le cours dit seulement que l'associé non agréé reste prisonnier de ses titres : la validité d'une telle clause n'est pas tranchée."
+  },
+  {
+   "texte": "Seuils mis à jour : CAC obligatoire au-delà de 2 des 3 seuils (5 M€ de bilan, 10 M€ de CA HT, 50 salariés) ; dispense de rapport de gestion pour les petites entreprises (2 des 3 seuils non dépassés : 7,5 M€ de bilan, 15 M€ de CA, 50 salariés).",
+   "raison": "Le cours donnait 4 M€ / 8 M€ / 50 salariés. Seuils relevés par le décret n° 2024-152 du 28 février 2024 (exercices ouverts depuis le 1er janvier 2024), retenus aussi par le corrigé officiel 2025."
+  },
+  {
+   "texte": "Application corrigée 1 : « 2500 parts sociales de de euros » (nominal manquant) et « 314 » pour 3/4.",
+   "raison": "Coquilles : 2 500 parts de 10 €."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-10-fiche.pdf",
+  "tombe": "docs/so-10-tombe.pdf",
+  "sujet": "docs/so-10-sujet.pdf",
+  "corrige": "docs/so-10-corrige.pdf"
+ }
+}

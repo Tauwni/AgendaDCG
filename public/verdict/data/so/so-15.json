@@ -1,0 +1,716 @@
+{
+ "id": "so-15",
+ "matiere": "so",
+ "num": "15",
+ "titre": "La coopérative",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitres 13-14-15 (document commun), partie 3 : la coopérative ; partie pratique, applications 4 (Éthiquable) et 5 (La Matinale des jardins)"
+ },
+ "inventaire": {
+  "definitions": [
+   "Coopérative [b1]",
+   "SCOP, SCIC [b8,b14]"
+  ],
+  "regles": [
+   "Principes [b2]",
+   "Membres, capital [b3,b4]",
+   "Dirigeants, décisions, droits [b5,b6,b7]",
+   "SCOP [b9,b10,b11,b12,b13]",
+   "SCIC [b15]"
+  ],
+  "exemples": [
+   "Éthiquable [b16]",
+   "Matinale des jardins [b17]"
+  ],
+  "pieges": [
+   "Ni dividende ni boni [b18]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": []
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "Présentation",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "Société coopérative",
+      "texte": "Société constituée par des personnes volontairement réunies pour satisfaire leurs besoins économiques ou sociaux par leur effort commun. Activité civile ou commerciale, dans toutes les branches, sous différentes formes. Recherche de produits ou services meilleurs et moins chers pour les adhérents plutôt que du profit : pas de dividendes, mais des ristournes calculées sur les opérations de chacun.",
+      "source": "intro",
+      "tombe": [
+       "so-2022-d4-q4-1"
+      ]
+     },
+     {
+      "id": "b2",
+      "type": "liste",
+      "titre": "Les cinq principes coopératifs (application 4)",
+      "texte": "Affectio cooperatis : affectio societatis renforcé, volonté partagée de collaborer activement à la réussite de la coopérative.",
+      "items": [
+       "Double qualité : associé et client, fournisseur ou salarié",
+       "Gestion démocratique : « un homme, une voix »",
+       "Porte ouverte : entrée et sortie faciles",
+       "But non lucratif : service rendu avant profit",
+       "Impartageabilité des réserves"
+      ],
+      "source": "application 4",
+      "tombe": [
+       "so-2022-d4-q4-1"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "I. Règles communes",
+    "blocs": [
+     {
+      "id": "b3",
+      "type": "regle",
+      "titre": "Les membres",
+      "texte": "Les coopérateurs sont à la fois associés (apport) et fournisseurs ou clients (ils apportent leur clientèle ou une partie de leur activité). Par dérogation : coopérateurs non associés dans certaines coopératives ; associés non coopérateurs admis par les statuts, simples apporteurs de capitaux ne bénéficiant pas des services. Exclusion possible aux conditions statutaires.",
+      "source": "I.A.1"
+     },
+     {
+      "id": "b4",
+      "type": "regle",
+      "titre": "Le capital",
+      "texte": "Capital variable, pour faciliter l'entrée et le retrait des adhérents (en présence d'associés non coopérateurs, il est divisé en deux fractions). Forme SA : 18 500 €, actions nominatives (numéraire ou nature). Forme SARL : pas de minimum, parts sociales. Parts obligatoirement nominatives ; numéraire libéré d'au moins 1/4 à la souscription, solde dans les 5 ans (corrigé de l'application 5). Publicité de droit commun.",
+      "source": "I.A.2 et application 5",
+      "tombe": [
+       "so-2022-d4-q4-2"
+      ]
+     },
+     {
+      "id": "b5",
+      "type": "regle",
+      "titre": "Les dirigeants",
+      "texte": "Gérants ou administrateurs selon la forme ; ils représentent la coopérative ; mandat de 6 ans maximum ; nommés et révoqués par l'AG ; pouvoirs fixés par les statuts ; responsabilité civile et pénale de la forme choisie (envers les tiers : faute séparable des fonctions ; envers les associés : faute de gestion, violation des lois ou des statuts). Fonctions en principe gratuites, rémunération possible fixée par l'AG.",
+      "source": "I.B.1 et application 5"
+     },
+     {
+      "id": "b6",
+      "type": "regle",
+      "titre": "Décisions collectives",
+      "texte": "Droit d'information selon la forme. AG obligatoire pour l'approbation des comptes, la nomination et la révocation des dirigeants, la désignation des CAC ; consultation par correspondance possible pour le reste. Principe démocratique « un homme, une voix », aménageable par les statuts, qui fixent quorum et majorité.",
+      "source": "I.B.2.a"
+     },
+     {
+      "id": "b7",
+      "type": "regle",
+      "titre": "Droits et obligations des membres",
+      "texte": "Droit de retrait ; intérêt statutaire au plus égal au taux moyen de rendement des obligations des sociétés privées (Sapin II, 9 décembre 2016 : moyenne sur 3 ans de ce taux, majorée de 2 points) ; ristourne sur les opérations. Dividende interdit. Responsabilité au passif selon la forme. Coopératives sous 2 des 3 seuils (350 000 € de bilan, 700 000 € de CA, 10 salariés) : comptes non publiés.",
+      "source": "I.B.2.b et application 5"
+     }
+    ]
+   },
+   {
+    "titre": "II. SCOP et SCIC",
+    "blocs": [
+     {
+      "id": "b8",
+      "type": "definition",
+      "titre": "SCOP (loi du 19 juillet 1978)",
+      "texte": "Société formée par des travailleurs de toutes catégories associés pour exercer en commun leur profession, gérée directement ou par des mandataires choisis parmi eux. Les salariés associés détiennent au moins 51 % du capital et 65 % des droits de vote.",
+      "source": "II.A"
+     },
+     {
+      "id": "b9",
+      "type": "tableau",
+      "titre": "Constitution de la SCOP",
+      "texte": "Un sociétaire ne peut détenir plus que le maximum statutaire, au plus la moitié du capital.",
+      "colonnes": [
+       "Forme",
+       "Règles"
+      ],
+      "lignes": [
+       [
+        "SA",
+        "7 associés salariés minimum, capital 18 500 € ; numéraire libéré d'au moins 1/4, solde dans les 3 ans"
+       ],
+       [
+        "SARL",
+        "2 à 100 associés salariés ; capital intégralement libéré ; au moins 2 parts de 15 € minimum (capital minimum 30 €)"
+       ],
+       [
+        "SAS",
+        "2 associés salariés minimum ; capital intégralement libéré ; 2 parts de 15 € minimum"
+       ]
+      ],
+      "source": "II.A.1"
+     },
+     {
+      "id": "b10",
+      "type": "tableau",
+      "titre": "Dirigeants de la SCOP",
+      "colonnes": [
+       "Forme",
+       "Organes"
+      ],
+      "lignes": [
+       [
+        "SARL",
+        "Gérant associé ou non, nommé par l'AG pour 4 ans renouvelables, non membre du conseil de surveillance ; conseil de surveillance (3 à 9 membres nommés par l'AG) obligatoire au-delà de 20 associés, rapport à l'AG sur la gestion"
+       ],
+       [
+        "SA classique",
+        "Président du CA et CA"
+       ],
+       [
+        "SA moderne",
+        "Directoire contrôlé par un conseil de surveillance"
+       ]
+      ],
+      "source": "II.A.2.a"
+     },
+     {
+      "id": "b11",
+      "type": "regle",
+      "titre": "Répartition des excédents de la SCOP",
+      "texte": "Réserve légale de 15 % des excédents nets jusqu'à atteindre le plus haut montant du capital ; participation d'au moins 25 % aux salariés, associés ou non ; intérêts sur capital fixés par les statuts, au plus 25 % des excédents.",
+      "source": "II.A.2.b"
+     },
+     {
+      "id": "b12",
+      "type": "regle",
+      "titre": "Contrat de travail et qualité d'associé (loi du 22 mars 2012)",
+      "texte": "Sauf clause contraire, la rupture du contrat de travail fait perdre la qualité d'associé, et la renonciation à la qualité d'associé rompt le contrat. Sans dérogation possible : mise à la retraite, licenciement économique ou invalidité ne font pas perdre la qualité d'associé.",
+      "source": "II.A.2.b"
+     },
+     {
+      "id": "b13",
+      "type": "regle",
+      "titre": "SCOP d'amorçage (loi du 31 juillet 2014)",
+      "texte": "Facilite la transmission d'une entreprise par sa transformation en SCOP : les associés non coopérateurs peuvent détenir plus de 50 % du capital pendant 7 ans au plus.",
+      "source": "II.A.2.b"
+     },
+     {
+      "id": "b14",
+      "type": "definition",
+      "titre": "SCIC (loi du 17 juillet 2001)",
+      "texte": "Production ou fourniture de biens et services d'intérêt collectif à caractère social ; elle peut agir sans limite au profit de non-membres, qui n'ont pas à le devenir.",
+      "source": "II.B"
+     },
+     {
+      "id": "b15",
+      "type": "tableau",
+      "titre": "Constitution de la SCIC",
+      "texte": "Multisociétariat : au moins 3 catégories d'associés : salariés et usagers (obligatoires sauf exceptions), bénévoles, collectivités publiques (20 % au plus), toute personne contribuant à l'activité. Agrément préfectoral supprimé. Dirigeants : organes de la forme choisie, ni salariés ni associés obligatoirement. Excédents : réserve légale de 15 %, réserve statutaire de 50 % du solde, le reste en intérêts sur capital.",
+      "colonnes": [
+       "Forme",
+       "Règles"
+      ],
+      "lignes": [
+       [
+        "SA",
+        "3 associés (personnes physiques ou morales), 18 500 €, CAC obligatoire"
+       ],
+       [
+        "SARL",
+        "3 associés salariés minimum, 100 maximum ; capital libre ; CAC comme la SARL"
+       ],
+       [
+        "SAS",
+        "3 associés ; capital libre ; CAC comme la SAS"
+       ]
+      ],
+      "source": "II.B"
+     }
+    ]
+   },
+   {
+    "titre": "Applications",
+    "blocs": [
+     {
+      "id": "b16",
+      "type": "exemple",
+      "titre": "Application 4 · Éthiquable",
+      "texte": "Scop Éthiquable (produits bio équitables, 85 salariés dont 50 sociétaires ; adhésion après 2 ans d'ancienneté, cooptation en AG) : double qualité vérifiée ; gestion démocratique (une personne, une voix, grandes décisions en AG) ; porte ouverte non vérifiable ; but non lucratif (excédents en trois parts : entreprise, sociétaires, salariés) ; réserves impartageables (plus de 50 % mis en réserve). Audit et révision coopérative ne font pas double emploi : l'audit porte sur la sincérité des comptes, la révision (annuelle sans CAC, tous les 5 ans sinon, par des réviseurs agréés par le ministère du Travail) sur le respect des règles coopératives et la gestion. Capital de chaque associé figé à sa valeur d'acquisition : pas de plus-value au départ.",
+      "source": "application 4",
+      "tombe": [
+       "so-2022-d4-q4-1"
+      ]
+     },
+     {
+      "id": "b17",
+      "type": "exemple",
+      "titre": "Application 5 · La Matinale des jardins",
+      "texte": "Projet de statuts « La Matinale des jardins » (maraîchers bio de la Somme) : a) capital variable ouvert aux non-coopérateurs : valide ; b) parts de 25 € libérées à la souscription : valide ; c) dividende + intérêt fixé librement : invalide (dividende interdit, intérêt plafonné) ; d) CA élu pour 1 an : valide (6 ans maximum) ; voix proportionnelles au capital : valide mais contraire à l'esprit coopératif ; e) rémunération des administrateurs : possible, mais fixée par l'AG ; f) responsabilité limitée aux fautes détachables : invalide ; g) partage du boni : invalide (versé à d'autres coopératives ou entreprises de l'ESS). La variabilité du capital ne doit pas inquiéter le banquier : elle facilite entrées et sorties, et les réserves sont impartageables.",
+      "source": "application 5",
+      "tombe": [
+       "so-2022-d4-q4-2"
+      ]
+     },
+     {
+      "id": "b18",
+      "type": "piege",
+      "texte": "En coopérative : ni dividende, ni partage des réserves, ni partage du boni ; seulement intérêt plafonné et ristournes.",
+      "source": "intro et application 5"
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Capital minimum (forme SA)",
+    "valeur": "18 500 €",
+    "source": "I.A"
+   },
+   {
+    "libelle": "Mandat des dirigeants",
+    "valeur": "6 ans maximum",
+    "source": "I.B"
+   },
+   {
+    "libelle": "Comptes non publiés",
+    "valeur": "sous 2 des 3 : 350 000 €, 700 000 €, 10 salariés",
+    "source": "I.B"
+   },
+   {
+    "libelle": "SCOP : salariés associés",
+    "valeur": "≥ 51 % du capital et 65 % des votes",
+    "source": "II.A"
+   },
+   {
+    "libelle": "SCOP SA",
+    "valeur": "7 associés, 18 500 €, 1/4 libéré, solde en 3 ans",
+    "source": "II.A"
+   },
+   {
+    "libelle": "SCOP SARL / SAS",
+    "valeur": "2 (à 100) associés, 2 parts de 15 € (30 €)",
+    "source": "II.A"
+   },
+   {
+    "libelle": "Détention maximale d'un sociétaire SCOP",
+    "valeur": "moitié du capital",
+    "source": "II.A"
+   },
+   {
+    "libelle": "Gérant de SCOP SARL",
+    "valeur": "4 ans",
+    "source": "II.A"
+   },
+   {
+    "libelle": "Conseil de surveillance SCOP SARL",
+    "valeur": "> 20 associés ; 3 à 9 membres",
+    "source": "II.A"
+   },
+   {
+    "libelle": "SCOP : réserve / participation / intérêts",
+    "valeur": "15 % / ≥ 25 % / ≤ 25 %",
+    "source": "II.A"
+   },
+   {
+    "libelle": "SCOP d'amorçage",
+    "valeur": "> 50 % aux non-coopérateurs, 7 ans max",
+    "source": "II.A"
+   },
+   {
+    "libelle": "SCIC",
+    "valeur": "3 associés ; collectivités ≤ 20 % ; réserves 15 % + 50 %",
+    "source": "II.B"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-15-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Coopérative ?",
+   "verso": "Personnes réunies pour satisfaire leurs besoins par l'effort commun.",
+   "source": "intro",
+   "tombe": [
+    "so-2022-d4-q4-1"
+   ]
+  },
+  {
+   "id": "so-15-c02",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Coopérateurs : dividendes ?",
+   "verso": "Non : ristournes selon leurs opérations et intérêt plafonné.",
+   "source": "intro"
+  },
+  {
+   "id": "so-15-c03",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Principe de double qualité ?",
+   "verso": "Associé + client, fournisseur ou salarié.",
+   "source": "application 4",
+   "tombe": [
+    "so-2022-d4-q4-1"
+   ]
+  },
+  {
+   "id": "so-15-c04",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Cinq principes coopératifs ?",
+   "verso": "Double qualité, démocratie, porte ouverte, but non lucratif, réserves impartageables.",
+   "source": "application 4",
+   "tombe": [
+    "so-2022-d4-q4-1"
+   ]
+  },
+  {
+   "id": "so-15-c05",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Pourquoi un capital variable ?",
+   "verso": "Faciliter l'entrée et la sortie des adhérents sans modifier les statuts.",
+   "source": "I.A",
+   "tombe": [
+    "so-2022-d4-q4-2"
+   ]
+  },
+  {
+   "id": "so-15-c06",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Associé non coopérateur ?",
+   "verso": "Simple apporteur de capitaux, ne bénéficie pas des services.",
+   "source": "I.A"
+  },
+  {
+   "id": "so-15-c07",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Capital minimum d'une coopérative SA ?",
+   "verso": "18 500 €.",
+   "source": "I.A"
+  },
+  {
+   "id": "so-15-c08",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Mandat maximal des dirigeants ?",
+   "verso": "6 ans.",
+   "source": "I.B"
+  },
+  {
+   "id": "so-15-c09",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Décisions obligatoirement en AG ?",
+   "verso": "Comptes, nomination/révocation des dirigeants, CAC.",
+   "source": "I.B"
+  },
+  {
+   "id": "so-15-c10",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "SCOP : part des salariés associés ?",
+   "verso": "≥ 51 % du capital et 65 % des votes.",
+   "source": "II.A"
+  },
+  {
+   "id": "so-15-c11",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "SCOP SA : conditions ?",
+   "verso": "7 associés salariés, 18 500 €, 1/4 libéré (solde 3 ans).",
+   "source": "II.A"
+  },
+  {
+   "id": "so-15-c12",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "SCOP SARL ou SAS : capital minimum ?",
+   "verso": "30 € (2 parts de 15 €), libéré intégralement.",
+   "source": "II.A"
+  },
+  {
+   "id": "so-15-c13",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "SCOP : excédents ?",
+   "verso": "Réserve légale 15 %, participation ≥ 25 %, intérêts ≤ 25 %.",
+   "source": "II.A"
+  },
+  {
+   "id": "so-15-c14",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Licenciement économique d'un associé de SCOP ?",
+   "verso": "Ne lui fait pas perdre la qualité d'associé.",
+   "source": "II.A"
+  },
+  {
+   "id": "so-15-c15",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "SCOP d'amorçage ?",
+   "verso": "Non-coopérateurs > 50 % du capital pendant 7 ans max (transmission).",
+   "source": "II.A"
+  },
+  {
+   "id": "so-15-c16",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "SCIC : multisociétariat ?",
+   "verso": "Au moins 3 catégories, dont salariés et usagers.",
+   "source": "II.B"
+  },
+  {
+   "id": "so-15-c17",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "SCIC : part des collectivités publiques ?",
+   "verso": "20 % maximum.",
+   "source": "II.B"
+  },
+  {
+   "id": "so-15-c18",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Boni de liquidation d'une coopérative ?",
+   "verso": "Non partagé : versé à d'autres coopératives ou entreprises de l'ESS.",
+   "source": "application 5"
+  },
+  {
+   "id": "so-15-c19",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Audit et révision coopérative ?",
+   "verso": "Audit = sincérité des comptes ; révision = respect des règles coopératives.",
+   "source": "application 4"
+  },
+  {
+   "id": "so-15-c20",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Dispense de publicité des comptes ?",
+   "verso": "Sous 2 des 3 : 350 000 €, 700 000 €, 10 salariés.",
+   "source": "I.B"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Justifier l'appartenance d'une coopérative à l'ESS",
+   "question": "Justifier l'appartenance d'une société coopérative à l'ESS.",
+   "annee": 2022,
+   "dossier": 4,
+   "numero": "4.1",
+   "ref": "so-2022-d4-q4-1",
+   "fois": 1
+  },
+  {
+   "regle": "Intérêt de la clause de variabilité du capital",
+   "question": "Intérêt de la clause de variabilité du capital.",
+   "annee": 2022,
+   "dossier": 4,
+   "numero": "4.2",
+   "ref": "so-2022-d4-q4-2",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "Coopérative : besoins des membres, ristournes, un homme une voix, capital variable."
+  },
+  {
+   "texte": "Coopérateur = associé + client, fournisseur ou salarié ; associés non coopérateurs possibles."
+  },
+  {
+   "texte": "SCOP : salariés ≥ 51 % du capital et 65 % des votes ; réserves 15 %, participation 25 %."
+  },
+  {
+   "texte": "SCIC : intérêt collectif, multisociétariat (3 catégories), collectivités ≤ 20 %."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Règles communes aux coopératives",
+   "parties": "I"
+  },
+  {
+   "titre": "SCOP et SCIC",
+   "parties": "II"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-15-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 15 · La coopérative",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "La Scop Menuiserie du Grand Morin",
+     "points": 12,
+     "contexte": "Les 9 salariés de la SARL Menuiserie du Grand Morin veulent reprendre l'entreprise de leur patron, Gérard, qui part à la retraite, en la transformant en SCOP. Gérard garderait 60 % du capital au départ. Les salariés hésitent entre la forme SARL et la forme SA.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Présenter la SCOP et la place des salariés dans son capital."
+      },
+      {
+       "num": "1.2",
+       "points": 3,
+       "texte": "Gérard peut-il conserver 60 % du capital ?"
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Comparer les conditions de constitution d'une SCOP SARL et d'une SCOP SA."
+      },
+      {
+       "num": "1.4",
+       "points": 3,
+       "texte": "Un associé salarié licencié pour motif économique perdra-t-il sa qualité d'associé ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Projet de reprise",
+       "lignes": [
+        [
+         "Salariés repreneurs",
+         "9"
+        ],
+        [
+         "Part de Gérard au départ",
+         "60 % du capital"
+        ],
+        [
+         "Formes envisagées",
+         "SCOP SARL ou SCOP SA"
+        ]
+       ],
+       "colonnes": [
+        "Élément",
+        "Projet"
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "La répartition des excédents",
+     "points": 8,
+     "contexte": "La SCOP réalise 100 000 € d'excédents nets. Un associé propose de verser un dividende proportionnel au capital et de partager les réserves en cas de départ.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 4,
+       "texte": "Comment les excédents doivent-ils être répartis ?"
+      },
+      {
+       "num": "2.2",
+       "points": 4,
+       "texte": "Les propositions de l'associé sont-elles conformes au droit coopératif ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 2 · Proposition d'un associé",
+       "lignes": [
+        [
+         "Excédents nets",
+         "100 000 €"
+        ],
+        [
+         "Proposition 1",
+         "Dividende proportionnel au capital"
+        ],
+        [
+         "Proposition 2",
+         "Partage des réserves en cas de départ"
+        ]
+       ],
+       "colonnes": [
+        "Rubrique",
+        "Contenu"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : la SCOP (loi du 19 juillet 1978) réunit des travailleurs associés pour exercer en commun leur profession ; les salariés associés détiennent au moins 51 % du capital et 65 % des droits de vote ; « un homme, une voix »."
+     ],
+     "bareme": "3 pts."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : la SCOP d'amorçage (loi du 31 juillet 2014) facilite la transmission d'une entreprise par sa transformation en SCOP : les associés non coopérateurs peuvent détenir plus de 50 % du capital pendant 7 ans au plus.",
+      "Conclusion : Gérard peut garder 60 % dans une SCOP d'amorçage, pour 7 ans maximum ; les salariés devront ensuite devenir majoritaires."
+     ],
+     "bareme": "2 pts règle, 1 pt conclusion."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : SCOP SARL : 2 à 100 associés salariés, capital intégralement libéré, au moins 2 parts de 15 € ; gérant nommé par l'AG pour 4 ans ; conseil de surveillance au-delà de 20 associés. SCOP SA : 7 associés salariés minimum, 18 500 €, numéraire libéré d'1/4, solde dans les 3 ans.",
+      "Conclusion : avec 9 salariés, les deux formes sont possibles ; la SARL est plus légère (pas de capital minimum significatif)."
+     ],
+     "bareme": "1 pt SARL, 1 pt SA, 1 pt conclusion."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : sauf clause contraire, la rupture du contrat de travail fait perdre la qualité d'associé (loi du 22 mars 2012) ; mais, sans dérogation possible, la retraite, le licenciement économique ou l'invalidité ne la font pas perdre.",
+      "Conclusion : l'associé licencié pour motif économique reste associé."
+     ],
+     "bareme": "2 pts règle, 1 pt conclusion."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : réserve légale de 15 % jusqu'à atteindre le plus haut montant du capital, participation d'au moins 25 % aux salariés associés ou non, intérêts sur capital fixés par les statuts, au plus 25 %.",
+      "Application : réserve légale 15 000 € ; participation au moins 25 000 € ; intérêts au plus 25 000 € ; le solde (au moins 35 000 €) selon les statuts, en réserves impartageables."
+     ],
+     "bareme": "2 pts règle, 2 pts calcul."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : en coopérative, les coopérateurs ne perçoivent pas de dividendes mais des ristournes et un intérêt plafonné ; les réserves sont impartageables et le capital du partant est remboursé à sa valeur, sans plus-value.",
+      "Conclusion : les deux propositions sont contraires au droit coopératif."
+     ],
+     "bareme": "2 pts dividende, 2 pts réserves."
+    }
+   },
+   "chapitres": [
+    "so-15"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Le document Éthiquable (site de l'entreprise) donne : part de l'entreprise ≥ 16 %, part des sociétaires ≤ 33 %, associés extérieurs jusqu'à 49 % du capital et 35 % des votes.",
+   "raison": "Le cours dit : réserve légale 15 %, intérêts ≤ 25 %, salariés ≥ 51 % du capital et 65 % des votes ; la fiche suit le cours."
+  },
+  {
+   "texte": "Intérêt statutaire : le cours le plafonne au « taux moyen de rendement des obligations des sociétés privées » ; le corrigé de l'application 5 ajoute la majoration de 2 points (Sapin II).",
+   "raison": "Les deux sont repris ; la version Sapin II est la plus récente."
+  },
+  {
+   "texte": "Libération du numéraire : solde dans les 5 ans (corrigé de l'application 5, règle générale) mais 3 ans pour la SCOP SA (théorie).",
+   "raison": "Pas contradictoire : règle propre aux SCOP SA."
+  },
+  {
+   "texte": "SCIC SARL : le cours exige « trois associés salariés au minimum ».",
+   "raison": "Formulation à vérifier : les autres formes parlent de 3 associés personnes physiques ou morales."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-15-fiche.pdf",
+  "tombe": "docs/so-15-tombe.pdf",
+  "sujet": "docs/so-15-sujet.pdf",
+  "corrige": "docs/so-15-corrige.pdf"
+ }
+}

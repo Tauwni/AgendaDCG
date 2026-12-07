@@ -1,0 +1,681 @@
+{
+ "id": "so-18",
+ "matiere": "so",
+ "num": "18",
+ "titre": "Les sociétés civiles à statut particulier",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 18 : SC de droit commun (rappel), SCM, SCP, SCI (partie théorique et partie pratique corrigée, applications 1 à 4)"
+ },
+ "inventaire": {
+  "definitions": [
+   "Société civile [b1]"
+  ],
+  "regles": [
+   "SC : constitution, gérant, pouvoirs [b2,b3,b4]",
+   "SC : conventions, actions [b5,b6]",
+   "SC : associés, vie sociale, exclusion [b7,b8,b9]",
+   "SCM [b11,b12,b13]",
+   "SCP [b15,b16,b17,b18]",
+   "SCI [b20,b21]"
+  ],
+  "exemples": [
+   "Écrivains associés [b10]",
+   "Marins-pêcheurs [b14]",
+   "SCP d'avocats [b19]",
+   "SCI [b22]"
+  ],
+  "pieges": [
+   "Conjointe / solidaire [b23]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": []
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "Présentation",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "Société civile (art. 1845 al. 2 C. civ.)",
+      "texte": "Relèvent des sociétés civiles celles auxquelles la loi n'attribue aucun autre caractère à raison de leur forme, de leur nature ou de leur objet. Elles représentent 50 % des sociétés, gèrent souvent un patrimoine (immobilier) et se trouvent surtout dans l'agricole et le libéral. SC de droit commun, SCI, SCP, SCM : souplesse, fort intuitu personae, responsabilité indéfinie et conjointe.",
+      "article": "C. civ., art. 1845",
+      "source": "intro"
+     }
+    ]
+   },
+   {
+    "titre": "I. La société civile de droit commun (compléments au chapitre 11)",
+    "blocs": [
+     {
+      "id": "b2",
+      "type": "regle",
+      "titre": "Constitution",
+      "texte": "Objet civil : artisanal, agricole, extractif, immobilier (achat de terrains pour revendre après construction, location), libéral, création intellectuelle, groupements coopératifs, mutualistes, associatifs. 2 associés au moins, sans maximum ; capacité des mineurs et majeurs protégés : règles des associés de SARL. Pas de capital minimum ; libération selon les statuts ; industrie hors capital ; capital variable possible ; parts égales (parts inégales maintenues pour les sociétés d'avant le 1er juillet 1978) ; pas d'offre au public. Statuts écrits (copie certifiée à chaque associé si acte sous signature privée) ; publicité des sociétés commerciales.",
+      "source": "I.A"
+     },
+     {
+      "id": "b3",
+      "type": "regle",
+      "titre": "Gérant",
+      "texte": "Une ou plusieurs personnes physiques ou morales, associées ou non, nommées par les statuts, par acte distinct signé de tous, ou par les associés représentant plus de la moitié des parts ; à défaut de précision, pour la durée de la société. Révocation par les associés représentant plus de la moitié des parts (art. 1851 al. 1 C. civ.), le gérant associé votant ; possible même si les statuts n'en disent rien.",
+      "article": "C. civ., art. 1851",
+      "source": "I.B.1 et application 2"
+     },
+     {
+      "id": "b4",
+      "type": "tableau",
+      "titre": "Pouvoirs du gérant",
+      "colonnes": [
+       "Rapports",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Avec les associés",
+        "Tous actes de gestion que demande l'intérêt de la société ; plusieurs gérants exercent indistinctement tous les pouvoirs ; chacun peut s'opposer à l'acte d'un autre avant sa conclusion"
+       ],
+       [
+        "Avec les tiers",
+        "Société engagée par les actes entrant dans l'objet social, licites et conclus en son nom par son représentant légal ; chaque gérant engage la société ; opposition possible avant la conclusion"
+       ]
+      ],
+      "source": "I.B.1"
+     },
+     {
+      "id": "b5",
+      "type": "regle",
+      "titre": "Conventions et responsabilités",
+      "texte": "Conventions réglementées (sociétés civiles à activité économique) : conventions non libres entre la société et son gérant, ou avec une personne morale dont un associé indéfiniment responsable, un gérant ou un actionnaire de plus de 10 % est gérant de la société civile. Responsabilité civile individuelle du gérant envers la société et les tiers (lois et règlements, statuts, fautes de gestion). Pénale : pas d'infraction spécifique, droit commun (abus de confiance, escroquerie, faux, recel).",
+      "source": "I.B.1"
+     },
+     {
+      "id": "b6",
+      "type": "tableau",
+      "titre": "Actions contre le gérant",
+      "colonnes": [
+       "Action",
+       "Conditions"
+      ],
+      "lignes": [
+       [
+        "Individuelle d'un associé",
+        "Faute causant un préjudice distinct de celui de la société"
+       ],
+       [
+        "Individuelle d'un tiers",
+        "Faute séparable des fonctions et personnellement imputable (intentionnelle, d'une particulière gravité, incompatible avec l'exercice normal des fonctions)"
+       ],
+       [
+        "Sociale",
+        "Un ou plusieurs associés agissent pour la société ; dommages-intérêts alloués à la société"
+       ]
+      ],
+      "source": "I.B.1"
+     },
+     {
+      "id": "b7",
+      "type": "regle",
+      "titre": "Associés",
+      "texte": "Information au moins annuelle : communication des documents, questions écrites (réponse dans le mois), rapport écrit de gestion. Une voix par associé, sauf statuts (vote proportionnel aux parts). Décisions excédant les pouvoirs du gérant : unanimité en principe, majorité possible ; en assemblée, ou consultation écrite ou acte si les statuts le permettent. Droit de rester associé et de se retirer. Bénéfices et pertes au prorata du capital, sauf clause ; exclusion totale réputée non écrite. Cession : accord de tous, règle supplétive (majorité simple, agrément par le gérant, cessions familiales libres) ; agrément toujours exigé pour les tiers étrangers. Dettes indéfinies et conjointes, après poursuite préalable et vaine de la société.",
+      "source": "I.B.2"
+     },
+     {
+      "id": "b8",
+      "type": "regle",
+      "titre": "Vie sociale",
+      "texte": "CAC seulement si activité économique (production, transformation, distribution, services) et taille suffisante. Décès : pas de dissolution, continuation avec héritiers et légataires (sauf statuts : dissolution, survivants, conjoint, personne désignée) ; les évincés sont remboursés, les nouveaux répondent des dettes. Transmission à une personne morale : agrément (sauf clause). Transformation régulière : pas de personne morale nouvelle (art. 1844-3 C. civ.). Dissolution : causes communes et décès d'un associé.",
+      "article": "C. civ., art. 1844-3",
+      "source": "I.C"
+     },
+     {
+      "id": "b9",
+      "type": "regle",
+      "titre": "Exclusion d'un associé (application 2)",
+      "texte": "Possible en société civile, vu l'intuitu personae (mésentente, faute de gestion) : motifs, procédure (audition de l'intéressé) et indemnisation (rachat par un acquéreur agréé ou par la société avec réduction du capital).",
+      "source": "application 2"
+     },
+     {
+      "id": "b10",
+      "type": "exemple",
+      "titre": "Application 2 · Les écrivains associés",
+      "texte": "Les écrivains associés (Axel Luigi et Léo Ramadier ; scénarios de fêtes ; capital 1 000 € en parts de 25 €, puis 3 000 € avec 6 auteurs) : constitution valable (objet civil, pas de minimum, 2 associés) ; clause d'exclusion possible ; Léo révocable par les associés représentant plus de la moitié des parts malgré le silence des statuts ; modification des statuts à l'unanimité si les statuts sont muets ; clause type : exclusion pour condamnation, violation des règles, concurrence, à la majorité des parts, intéressé entendu et votant, parts rachetées par un acquéreur agréé ou la société ; pérennité : prévoir la continuation avec les survivants au lieu de la dissolution au décès.",
+      "source": "application 2"
+     }
+    ]
+   },
+   {
+    "titre": "II. La société civile de moyens (SCM)",
+    "blocs": [
+     {
+      "id": "b11",
+      "type": "regle",
+      "titre": "Objet et constitution",
+      "texte": "Faciliter l'activité professionnelle des associés par la mise en commun de moyens matériels (locaux…) ; ni bénéfices partagés ni clientèle commune ; charges réparties selon les statuts. 2 associés au moins (personnes physiques capables ou morales), capital libre en parts, apports en numéraire ou nature. Statuts, JAL, RCS, BODACC.",
+      "source": "II"
+     },
+     {
+      "id": "b12",
+      "type": "regle",
+      "titre": "Gérance",
+      "texte": "Un ou plusieurs gérants, personnes physiques ou morales, associés ou non (pas de mineur non émancipé ni de majeur sous tutelle ou curatelle) ; nommés par les statuts, acte séparé ou AG à la majorité absolue ; durée statutaire, sinon durée de la société. Fin : terme, décès, démission, incapacité, révocation à la majorité absolue (sauf clause) pour justes motifs (sinon dommages-intérêts) ou judiciaire pour cause légitime ; le gérant associé révoqué peut se retirer ; pas de dissolution (sauf clause) ; publicité. Pouvoirs statutaires, sinon actes de gestion dans l'intérêt social ; envers les tiers, dans l'objet social. Responsabilité comme en SNC.",
+      "source": "II.A"
+     },
+     {
+      "id": "b13",
+      "type": "regle",
+      "titre": "Associés",
+      "texte": "Décisions en assemblée à la majorité statutaire, sinon unanimité. CAC et conventions : comme la société civile. Dettes : « solidairement et conjointement » (cours) ; la société n'est pas solidaire des actes professionnels des associés. Cession : projet notifié à chaque associé et à la société ; agrément pour un tiers, écartable par les statuts pour un associé ou le conjoint ; unanimité sauf clause (majorité simple possible). Décès : continuation avec les héritiers sauf clause d'agrément.",
+      "source": "II.B"
+     },
+     {
+      "id": "b14",
+      "type": "exemple",
+      "titre": "Application 1 · Marins-pêcheurs",
+      "texte": "Trois marins-pêcheurs de Concarneau ne peuvent pas créer de SCM : elle est réservée, selon le corrigé, aux personnes exerçant des professions libérales, qui s'y regroupent pour réduire leurs frais tout en restant indépendantes.",
+      "source": "application 1"
+     }
+    ]
+   },
+   {
+    "titre": "III. La société civile professionnelle (SCP)",
+    "blocs": [
+     {
+      "id": "b15",
+      "type": "regle",
+      "titre": "Constitution",
+      "texte": "Permet à des personnes physiques exerçant une profession libérale réglementée (avocats, CAC, géomètres-experts, infirmiers, ergothérapeutes…) d'exercer en commun. 2 associés au moins (maximum pour certaines professions), personnes physiques remplissant les conditions d'exercice ; exclusivité sauf texte contraire. Pas de capital minimum ; numéraire libéré en totalité, nature et industrie ; parts sociales. Agrément de l'autorité compétente avant la constitution, puis statuts, JAL, RCS, BODACC le plus souvent.",
+      "source": "III.A",
+      "tombe": [
+       "so-nc24-d3-q3-1",
+       "so-z27-d2-q3-1"
+      ]
+     },
+     {
+      "id": "b16",
+      "type": "regle",
+      "titre": "Gérance",
+      "texte": "Tous les associés sont gérants, sauf clause. Nomination, révocation et durée selon les statuts (sinon durée de la société). Pouvoirs statutaires, sinon actes strictement nécessaires à l'intérêt de la société ; envers les tiers, dans l'objet social. Responsabilité comme en SNC ; fin du mandat comme en SCM.",
+      "source": "III.B.1"
+     },
+     {
+      "id": "b17",
+      "type": "regle",
+      "titre": "Associés",
+      "texte": "Décisions en assemblée : en général majorité des voix des présents ou représentés (ordinaires) et 3/4 de tous les associés (extraordinaires, ex. : modification des statuts) ; à défaut, unanimité. Dettes sociales : « solidairement et conjointement » ; actes professionnels : seul l'associé concerné répond, indéfiniment, la société étant solidaire. CAC et conventions comme la société civile.",
+      "source": "III.B.2",
+      "tombe": [
+       "so-nc24-d3-q3-2",
+       "so-z27-d2-q3-1"
+      ]
+     },
+     {
+      "id": "b18",
+      "type": "regle",
+      "titre": "Parts sociales",
+      "texte": "Cession obligatoire dans les 6 mois en cas de peine disciplinaire ou judiciaire interdisant l'exercice ou d'incapacité ; à défaut, rachat par la société ou par un acquéreur dans les 6 mois. Projet notifié à chaque associé et à la société ; cession libre entre associés ; à un tiers, agrément des associés représentant au moins 3/4 des voix (unanimité possible). Décès : l'héritier ne devient pas associé, il peut seulement céder les parts.",
+      "source": "III.B.2"
+     },
+     {
+      "id": "b19",
+      "type": "exemple",
+      "titre": "Application 4 · SCP d'avocats",
+      "texte": "SCP d'avocats (avis paru dans la Gazette Nord-Pas-de-Calais) : la SCP permet à des personnes physiques d'une même profession réglementée d'exercer en commun ; l'avis annonce un changement de dénomination et la nomination d'un cogérant ; le gérant est forcément avocat (associés exerçant dans la société) ; décision à la majorité extraordinaire car elle modifie les statuts ; en cas de mauvais conseil, seul l'avocat fautif répond, la SCP étant solidaire avec lui.",
+      "source": "application 4",
+      "tombe": [
+       "so-nc24-d3-q3-1",
+       "so-nc24-d3-q3-2"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "IV. La société civile immobilière (SCI)",
+    "blocs": [
+     {
+      "id": "b20",
+      "type": "liste",
+      "titre": "Types de SCI",
+      "items": [
+       "De location : construire ou acquérir des immeubles pour les louer ou les mettre gratuitement à disposition des associés",
+       "D'attribution : construire ou acquérir un bien puis le diviser entre les associés",
+       "De construction-vente : construire pour revendre",
+       "D'attribution en jouissance à temps partagé : parts donnant droit à la jouissance d'un bien pendant une période"
+      ],
+      "source": "IV.A"
+     },
+     {
+      "id": "b21",
+      "type": "regle",
+      "titre": "Constitution et fonctionnement",
+      "texte": "Régime de la société civile de droit commun. 2 associés au moins, sans maximum ; capital libre en parts ; mineurs non émancipés et majeurs protégés associés par leur représentant. Un ou plusieurs gérants (personnes physiques ou morales, associés ou non) nommés par les statuts, acte séparé ou décision des associés ; pouvoirs les plus étendus dans l'intérêt social, société engagée dans la limite de l'objet ; statuts limitant souvent ses pouvoirs ; révocation et responsabilité des sociétés civiles. Décisions en assemblée aux conditions statutaires, sinon unanimité (consultation écrite ou acte possibles). Dettes « solidairement et conjointement ». Cession : projet notifié ; libre aux ascendants et descendants ; agrément écartable pour associés et conjoint ; unanimité pour un tiers. Droit de retrait ; à défaut d'unanimité pour la cession, le juge peut être saisi. Décès : continuation avec les héritiers sauf clause d'agrément.",
+      "source": "IV.B et C"
+     },
+     {
+      "id": "b22",
+      "type": "exemple",
+      "titre": "Application 3 · SCI",
+      "texte": "Article « Cinq bonnes raisons de créer une SCI » : statuts sur mesure (liberté sur la gérance, personne morale possible, vote par tête ou proportionnel) ; usages : donation aux enfants en gardant le contrôle (nue-propriété donnée, usufruit conservé), sécurité du concubin survivant (démembrement croisé), maison de famille gardée, transmission d'un gros patrimoine à moindre coût. Raynald Frioul (sécurité informatique, deux enfants dont un handicapé) peut isoler l'immeuble de sa société dans une SCI : protégé des difficultés de l'exploitation, mais associés tenus indéfiniment et conjointement. Inconvénients : coûts (statuts, comptabilité, AG), blocages (gérant grabataire), IFI éventuel.",
+      "source": "application 3"
+     },
+     {
+      "id": "b23",
+      "type": "piege",
+      "texte": "Société civile : dettes conjointes (chacun sa part) ; le cours écrit pourtant « solidairement et conjointement » pour la SCM, la SCP et la SCI : retenir la règle générale de la conjointe, sauf actes professionnels en SCP (société solidaire).",
+      "source": "intro et II à IV"
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Part des sociétés civiles",
+    "valeur": "50 % des sociétés",
+    "source": "intro"
+   },
+   {
+    "libelle": "Parts inégales",
+    "valeur": "sociétés d'avant le 1er juillet 1978",
+    "source": "I.A"
+   },
+   {
+    "libelle": "Nomination/révocation du gérant de SC",
+    "valeur": "plus de la moitié des parts",
+    "source": "I.B"
+   },
+   {
+    "libelle": "Réponse aux questions écrites",
+    "valeur": "1 mois",
+    "source": "I.B"
+   },
+   {
+    "libelle": "Décisions extraordinaires en SCP",
+    "valeur": "3/4 de tous les associés",
+    "source": "III.B"
+   },
+   {
+    "libelle": "Agrément SCP (tiers)",
+    "valeur": "≥ 3/4 des voix",
+    "source": "III.B"
+   },
+   {
+    "libelle": "Cession forcée en SCP",
+    "valeur": "6 mois, puis rachat en 6 mois",
+    "source": "III.B"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-18-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Société civile (art. 1845) ?",
+   "verso": "Celle que la loi ne qualifie pas autrement par sa forme, sa nature ou son objet.",
+   "source": "intro"
+  },
+  {
+   "id": "so-18-c02",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Révocation du gérant de SC sans clause ?",
+   "verso": "Associés représentant plus de la moitié des parts (art. 1851), gérant votant.",
+   "source": "application 2"
+  },
+  {
+   "id": "so-18-c03",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Le gérant de SC engage-t-il la société hors objet ?",
+   "verso": "Non : seulement dans l'objet, acte licite, au nom de la société.",
+   "source": "I.B"
+  },
+  {
+   "id": "so-18-c04",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Action d'un tiers contre le gérant ?",
+   "verso": "Faute séparable des fonctions, personnellement imputable.",
+   "source": "I.B"
+  },
+  {
+   "id": "so-18-c05",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Exclusion d'un associé de SC ?",
+   "verso": "Possible (intuitu personae) : motifs, procédure, indemnisation.",
+   "source": "application 2"
+  },
+  {
+   "id": "so-18-c06",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Décès d'un associé de SC (statuts muets) ?",
+   "verso": "Continuation avec les héritiers.",
+   "source": "I.C"
+  },
+  {
+   "id": "so-18-c07",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Objet de la SCM ?",
+   "verso": "Mettre en commun des moyens ; ni bénéfices ni clientèle partagés.",
+   "source": "II"
+  },
+  {
+   "id": "so-18-c08",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "La SCM est-elle solidaire des actes professionnels ?",
+   "verso": "Non.",
+   "source": "II.B"
+  },
+  {
+   "id": "so-18-c09",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Qui peut être associé de SCP ?",
+   "verso": "Personnes physiques exerçant la profession réglementée.",
+   "source": "III.A",
+   "tombe": [
+    "so-nc24-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-18-c10",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Préalable à la constitution d'une SCP ?",
+   "verso": "Agrément de l'autorité compétente.",
+   "source": "III.A",
+   "tombe": [
+    "so-nc24-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-18-c11",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Gérant de SCP (statuts muets) ?",
+   "verso": "Tous les associés.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-18-c12",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Faute professionnelle d'un associé de SCP ?",
+   "verso": "Il répond indéfiniment ; la SCP est solidaire.",
+   "source": "III.B",
+   "tombe": [
+    "so-nc24-d3-q3-2",
+    "so-z27-d2-q3-1"
+   ]
+  },
+  {
+   "id": "so-18-c13",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Agrément d'une cession de parts de SCP à un tiers ?",
+   "verso": "≥ 3/4 des voix.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-18-c14",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Héritier d'un associé de SCP ?",
+   "verso": "Ne devient pas associé ; peut céder les parts.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-18-c15",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Associé de SCP interdit d'exercer ?",
+   "verso": "Cession en 6 mois, sinon rachat en 6 mois.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-18-c16",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Types de SCI ?",
+   "verso": "Location, attribution, construction-vente, jouissance à temps partagé.",
+   "source": "IV.A"
+  },
+  {
+   "id": "so-18-c17",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Cession de parts de SCI à un descendant ?",
+   "verso": "Sans agrément.",
+   "source": "IV.C"
+  },
+  {
+   "id": "so-18-c18",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Intérêt d'une SCI pour un chef d'entreprise ?",
+   "verso": "Isoler l'immeuble des risques de l'exploitation.",
+   "source": "application 3"
+  },
+  {
+   "id": "so-18-c19",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Transformation d'une SC ?",
+   "verso": "Pas de personne morale nouvelle (art. 1844-3).",
+   "source": "I.C"
+  },
+  {
+   "id": "so-18-c20",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Inconvénients de la SCI ?",
+   "verso": "Coûts, blocages, IFI éventuel, dettes indéfinies.",
+   "source": "application 3"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "SCP pour des avocats : possible et utile ?",
+   "question": "La SCP est-elle envisageable pour des avocats ? Utilité.",
+   "annee": "2024 (Nouvelle-Calédonie)",
+   "dossier": 3,
+   "numero": "3.1",
+   "ref": "so-nc24-d3-q3-1",
+   "fois": 1
+  },
+  {
+   "regle": "Responsabilité de l'associé de SCP après sa retraite",
+   "question": "L'associé de SCP reste-t-il responsable après son départ en retraite ?",
+   "annee": "2024 (Nouvelle-Calédonie)",
+   "dossier": 3,
+   "numero": "3.2",
+   "ref": "so-nc24-d3-q3-2",
+   "fois": 1
+  },
+  {
+   "regle": "SCP ou SELAS pour deux avocats (sujet zéro)",
+   "question": "Choisir entre SCP et SELAS pour deux avocats, à court et long terme (argumentation sans cas pratique).",
+   "annee": "2027 (sujet zéro)",
+   "dossier": 2,
+   "numero": "3.1",
+   "ref": "so-z27-d2-q3-1",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "Sociétés civiles : intuitu personae, souplesse, dettes indéfinies et conjointes après poursuite de la société."
+  },
+  {
+   "texte": "SCM : moyens communs, ni bénéfices ni clientèle ; société non solidaire des actes professionnels."
+  },
+  {
+   "texte": "SCP : professionnels personnes physiques, agrément préalable, tous gérants, 3/4 pour les tiers ; société solidaire des fautes professionnelles."
+  },
+  {
+   "texte": "SCI : gestion et transmission d'un patrimoine immobilier ; unanimité pour les tiers."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Société civile : compléments",
+   "parties": "I"
+  },
+  {
+   "titre": "SCM, SCP, SCI",
+   "parties": "II à IV"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-18-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 18 · Sociétés civiles à statut particulier",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Les professionnels de la rue Gambetta",
+     "points": 20,
+     "contexte": "À Lagny-sur-Marne, deux avocats, Me Roux et Me Bensaïd, veulent exercer ensemble en SCP. Dans le même immeuble, trois médecins veulent partager le secrétariat et le matériel. Enfin, les parents de Me Roux veulent créer une SCI avec leurs deux enfants pour leur transmettre l'immeuble.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 4,
+       "texte": "Présenter la constitution de la SCP envisagée par les avocats."
+      },
+      {
+       "num": "1.2",
+       "points": 4,
+       "texte": "Me Roux commet une faute dans un dossier. Qui en répond ? Et s'il part à la retraite ?"
+      },
+      {
+       "num": "1.3",
+       "points": 4,
+       "texte": "Quelle structure pour les médecins ? Partageront-ils leurs bénéfices ?"
+      },
+      {
+       "num": "1.4",
+       "points": 4,
+       "texte": "Comment fonctionnera la SCI familiale (gérance, décisions, cession à un descendant) ?"
+      },
+      {
+       "num": "1.5",
+       "points": 4,
+       "texte": "Les parents décèdent ; les statuts sont muets. La SCI est-elle dissoute ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Les projets de la rue Gambetta",
+       "lignes": [
+        [
+         "Me Roux et Me Bensaïd",
+         "Exercer ensemble la profession d'avocat"
+        ],
+        [
+         "Trois médecins",
+         "Partager secrétariat et matériel"
+        ],
+        [
+         "Parents de Me Roux",
+         "SCI avec leurs deux enfants pour transmettre l'immeuble"
+        ]
+       ],
+       "colonnes": [
+        "Qui",
+        "Projet"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : la SCP permet à des personnes physiques exerçant une profession libérale réglementée d'exercer en commun ; 2 associés au moins ; agrément de l'autorité compétente avant la constitution ; pas de capital minimum, numéraire libéré en totalité ; statuts, JAL, RCS ; tous les associés gérants sauf clause.",
+      "Conclusion : les deux avocats peuvent constituer une SCP après agrément."
+     ],
+     "bareme": "2 pts conditions, 2 pts formalités."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : pour ses actes professionnels, seul l'associé concerné répond, indéfiniment ; la SCP est solidairement responsable avec lui.",
+      "Conclusion : le client peut agir contre Me Roux et la SCP ; Me Bensaïd n'est pas personnellement tenu. Le départ à la retraite ne libère pas Me Roux de la responsabilité de ses actes passés (annale NC 2024)."
+     ],
+     "bareme": "2 pts règle, 1 pt application, 1 pt retraite."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : la SCM permet de mettre en commun des moyens matériels pour faciliter l'activité des associés, sans partage des bénéfices ni de la clientèle ; charges réparties selon les statuts ; la société n'est pas solidaire des actes professionnels.",
+      "Conclusion : SCM ; chaque médecin garde sa clientèle et ses honoraires."
+     ],
+     "bareme": "2 pts règle, 2 pts conclusion."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : la SCI suit le droit commun des sociétés civiles : gérant nommé par les statuts, un acte séparé ou les associés, pouvoirs dans l'intérêt social et l'objet ; décisions aux conditions statutaires, sinon à l'unanimité ; cession libre aux ascendants et descendants, agrément unanime pour un tiers.",
+      "Conclusion : les parents peuvent garder la gérance ; une cession entre parents et enfants se fera sans agrément."
+     ],
+     "bareme": "2 pts règle, 2 pts application."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : dans le silence des statuts, le décès d'un associé n'entraîne pas la dissolution ; la société continue avec les héritiers et légataires.",
+      "Conclusion : la SCI continue avec les enfants, héritiers."
+     ],
+     "bareme": "2 pts règle, 2 pts conclusion."
+    }
+   },
+   "chapitres": [
+    "so-18"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Gérant de société civile : ce chapitre dit nomination et révocation par plus de la moitié des PARTS (art. 1851), le chapitre 11 « à la majorité absolue ».",
+   "raison": "Compatible si la majorité absolue s'entend des parts ; à confirmer."
+  },
+  {
+   "texte": "SCM, SCP, SCI : le cours écrit « responsables solidairement et conjointement des dettes sociales ».",
+   "raison": "Contradictoire (conjointe ≠ solidaire) ; la règle générale de la société civile est l'obligation indéfinie et conjointe."
+  },
+  {
+   "texte": "SCM : la théorie la présente comme ouverte à tout professionnel ; le corrigé de l'application 1 la réserve aux professions libérales.",
+   "raison": "La fiche reprend les deux ; à vérifier."
+  },
+  {
+   "texte": "Application 4 (SCP d'avocats) : seul le corrigé figure dans les documents, pas l'énoncé ni l'avis de la Gazette.",
+   "raison": "Exemple repris à partir du corrigé."
+  },
+  {
+   "texte": "SCI de construction-vente : le cours mélange avec la jouissance à temps partagé (« revente de jouissance à temps partagé ou de multipropriété »).",
+   "raison": "Reformulé : construire pour revendre."
+  },
+  {
+   "texte": "Application 3 : les aspects fiscaux (IFI, plus-values, IR) viennent d'un article de presse, pas du cours.",
+   "raison": "Mentionnés seulement dans l'exemple."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-18-fiche.pdf",
+  "tombe": "docs/so-18-tombe.pdf",
+  "sujet": "docs/so-18-sujet.pdf",
+  "corrige": "docs/so-18-corrige.pdf"
+ }
+}

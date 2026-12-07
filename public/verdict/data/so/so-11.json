@@ -1,0 +1,890 @@
+{
+ "id": "so-11",
+ "matiere": "so",
+ "num": "11",
+ "titre": "La société civile",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 11 : la société civile de droit commun (partie théorique et application corrigée Mirra)"
+ },
+ "inventaire": {
+  "definitions": [
+   "Société civile [b1]"
+  ],
+  "regles": [
+   "Constitution [b2]",
+   "Gérant [b3,b4,b5,b6,b7]",
+   "Décisions, communication, retrait [b8,b9,b10]",
+   "CAC, conventions [b11,b12]",
+   "Dettes [b13,b14]",
+   "Cession, nantissement [b15,b16]",
+   "Dissolution [b17]"
+  ],
+  "exemples": [
+   "Mirra [b18]"
+  ],
+  "pieges": [
+   "Conjointe / solidaire [b19]",
+   "Cumul [b20]",
+   "Agrément [b21]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": []
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "Présentation et constitution",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "Société civile",
+      "texte": "Société exerçant une activité agricole, d'extraction, intellectuelle, libérale, immobilière ou artisanale. Régie par le Code civil, qui laisse une grande place à la liberté contractuelle. Responsabilité des associés indéfinie et conjointe. Dirigée par un ou plusieurs gérants.",
+      "source": "intro"
+     },
+     {
+      "id": "b2",
+      "type": "regle",
+      "titre": "Conditions de fond et de forme",
+      "texte": "2 associés minimum, personnes physiques (capacité civile) ou morales. Pas de capital minimum ; capital variable possible. Formalités de publicité habituelles.",
+      "source": "I.A"
+     }
+    ]
+   },
+   {
+    "titre": "I.B.1. Le gérant",
+    "blocs": [
+     {
+      "id": "b3",
+      "type": "regle",
+      "titre": "Nomination",
+      "texte": "Associé ou non, personne physique ou morale ; mineurs non émancipés et majeurs sous tutelle ou curatelle exclus. Nommé par les statuts, par acte séparé ou par décision des associés à la majorité absolue (sauf clause contraire) ; nomination publiée. Durée fixée par les statuts, sinon durée de la société. Pas de limite d'âge ; cumul de gérances possible (sauf clause).",
+      "source": "I.B.1.a"
+     },
+     {
+      "id": "b4",
+      "type": "conditions",
+      "titre": "Cumul mandat et contrat de travail",
+      "texte": "Le contrat de travail est une convention réglementée si la société a une activité économique.",
+      "items": [
+       "Gérant associé ou non",
+       "Emploi effectif",
+       "Rémunération et fonctions distinctes",
+       "Lien de subordination"
+      ],
+      "source": "I.B.1.b"
+     },
+     {
+      "id": "b5",
+      "type": "regle",
+      "titre": "Pouvoirs et rémunération",
+      "texte": "Pouvoirs : mêmes règles que la SNC. Entre associés : pouvoirs fixés par les statuts (qui peuvent soumettre certains actes à autorisation), sinon tous actes de gestion dans l'intérêt de la société. Envers les tiers : société engagée par les actes entrant dans l'objet social ; clauses limitatives inopposables aux tiers. Compte rendu de gestion aux associés au moins une fois par an. Rémunération : rien dans la loi, les statuts la fixent ou non.",
+      "source": "I.B.1.c et d, application Q4"
+     },
+     {
+      "id": "b6",
+      "type": "liste",
+      "titre": "Cessation des fonctions",
+      "texte": "Publiée au registre. Société sans gérant : tout associé peut réunir les associés ou, à défaut, demander au président du tribunal, sur requête, un mandataire chargé de le faire (loi du 19 juillet 2019).",
+      "items": [
+       "Arrivée du terme ; décès",
+       "Incapacité ou interdiction de gérer",
+       "Démission : n'a pas à être acceptée, ne peut être rétractée ; dommages-intérêts si elle est sans juste motif et cause un préjudice",
+       "Révocation à la majorité absolue (sauf clause), pour justes motifs sous peine de dommages-intérêts ; révocation judiciaire pour cause légitime à la demande de tout associé ; le gérant associé révoqué peut se retirer et obtenir le remboursement de ses droits"
+      ],
+      "source": "I.B.1.e"
+     },
+     {
+      "id": "b7",
+      "type": "regle",
+      "titre": "Responsabilité",
+      "texte": "Civile et pénale : comme le gérant de SNC (faute de gestion, violation des statuts, infraction ; action individuelle et action sociale).",
+      "source": "I.B.1.f"
+     }
+    ]
+   },
+   {
+    "titre": "I.B.2. Les associés",
+    "blocs": [
+     {
+      "id": "b8",
+      "type": "regle",
+      "titre": "Décisions collectives",
+      "texte": "En assemblée, à l'unanimité sauf clause contraire ; les statuts peuvent prévoir la consultation écrite ou l'acte signé de tous.",
+      "source": "I.B.2.a"
+     },
+     {
+      "id": "b9",
+      "type": "regle",
+      "titre": "Droit de communication",
+      "texte": "Au moins une fois par an : communication des livres et documents sociaux et questions écrites sur la gestion ; réponse écrite du gérant dans le mois.",
+      "source": "I.B.2.b"
+     },
+     {
+      "id": "b10",
+      "type": "regle",
+      "titre": "Droit de retrait",
+      "texte": "Retrait total ou partiel aux conditions statutaires, sinon avec l'autorisation unanime des autres associés, ou par décision de justice pour justes motifs. Remboursement de la valeur des droits sociaux.",
+      "source": "I.B.2.b"
+     },
+     {
+      "id": "b11",
+      "type": "regle",
+      "titre": "Commissaire aux comptes",
+      "texte": "Facultatif ; obligatoire si la société a une activité économique et dépasse les seuils (chapitre 3). Activité économique : production, transformation, distribution, prestations de services industrielles, commerciales, artisanales ou agricoles. Nommé aux conditions statutaires, sinon à l'unanimité.",
+      "source": "I.B.2.b"
+     },
+     {
+      "id": "b12",
+      "type": "regle",
+      "titre": "Conventions contrôlées (société à activité économique)",
+      "texte": "Conventions entre la société et son gérant, ou entre la société et une personne morale dont un associé indéfiniment responsable, gérant, administrateur, DG, DGD, membre du directoire ou du conseil de surveillance, ou actionnaire de plus de 10 % des droits de vote est simultanément gérant de la société civile. Non approuvée par l'assemblée, la convention produit ses effets.",
+      "source": "I.B.2.b"
+     },
+     {
+      "id": "b13",
+      "type": "regle",
+      "titre": "Obligation aux dettes",
+      "texte": "Indéfinie (patrimoine personnel) et conjointe (chacun à proportion de sa part du capital), après mise en demeure vaine de la société par un créancier. Les statuts ne peuvent dispenser un associé de l'obligation aux dettes ; à l'unanimité, les associés peuvent fixer une contribution différente de la proportionnalité.",
+      "source": "application Q1"
+     },
+     {
+      "id": "b14",
+      "type": "regle",
+      "titre": "Dettes de l'associé qui se retire",
+      "texte": "Il reste tenu des dettes devenues exigibles avant son retrait, pas de celles contractées avant la publicité du retrait mais non encore exigibles, sauf s'il a garanti personnellement les engagements de la société (caution).",
+      "source": "application Q3"
+     }
+    ]
+   },
+   {
+    "titre": "I.B.2.c. Cession et nantissement des parts",
+    "blocs": [
+     {
+      "id": "b15",
+      "type": "etapes",
+      "titre": "Cession des parts",
+      "etapes": [
+       "Agrément de tous les associés, que le cessionnaire soit associé, conjoint ou tiers ; les statuts peuvent prévoir autrement (ex. : agrément du gérant). Cessions aux ascendants et descendants libres, sauf clause contraire",
+       "Notification du projet à la société et à chaque associé (sauf agrément par le seul gérant)",
+       "Refus : rachat par les associés au prorata de leurs parts (sauf clause), ou par un tiers désigné à l'unanimité des autres (ou selon les statuts), ou rachat par la société pour annulation",
+       "Sans offre d'achat dans les 6 mois (1 mois à 1 an selon les statuts) : agrément acquis, sauf dissolution anticipée décidée dans ce délai ; le cédant peut renoncer pendant ce délai",
+       "Acte écrit et publication au RCS, possible par voie électronique (loi du 19 juillet 2019)"
+      ],
+      "source": "I.B.2.c"
+     },
+     {
+      "id": "b16",
+      "type": "regle",
+      "titre": "Nantissement des parts",
+      "texte": "Par acte authentique ou sous signature privée, publié ; consentement des associés comme pour la cession.",
+      "source": "I.B.2.c"
+     }
+    ]
+   },
+   {
+    "titre": "I.B.3. Dissolution et application",
+    "blocs": [
+     {
+      "id": "b17",
+      "type": "regle",
+      "titre": "Dissolution et liquidation",
+      "texte": "Règles communes (chapitre 3). Les statuts peuvent prévoir que le décès d'un associé dissout la société.",
+      "source": "I.B.3"
+     },
+     {
+      "id": "b18",
+      "type": "exemple",
+      "titre": "Application corrigée · Mirra",
+      "texte": "Société civile Mirra (loue ses bâtiments à la SARL Bel ; mêmes associés : M. Raine, salarié de Mirra, M. Claude et Mme Claire ; M. Prunier gérant des deux) : Q1 Mme Claire ne peut pas limiter son obligation aux dettes, seulement voir sa contribution modifiée à l'unanimité. Q2 Retrait de M. Claude, refusé par M. Raine, statuts muets : il doit agir en justice pour justes motifs. Q3 M. Claude, caution de l'emprunt CréditPlus, reste tenu malgré son retrait, ce qui peut rassurer M. Raine. Q4 Les œuvres d'art pour le bureau de M. Raine sont hors objet social : société non engagée ; M. Prunier peut être révoqué (violation des statuts) et voir sa responsabilité engagée.",
+      "source": "application"
+     },
+     {
+      "id": "b19",
+      "type": "piege",
+      "texte": "Société civile : dettes indéfinies mais CONJOINTES (chacun sa part), alors qu'en SNC elles sont solidaires.",
+      "source": "intro et application"
+     },
+     {
+      "id": "b20",
+      "type": "piege",
+      "texte": "En société civile, même le gérant associé peut cumuler un contrat de travail (en SNC, seul le gérant non associé).",
+      "source": "I.B.1.b"
+     },
+     {
+      "id": "b21",
+      "type": "piege",
+      "texte": "Agrément : principe de l'unanimité même pour les cessions entre associés, mais cessions libres aux ascendants et descendants.",
+      "source": "I.B.2.c"
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Associés",
+    "valeur": "2 minimum",
+    "source": "I.A"
+   },
+   {
+    "libelle": "Capital",
+    "valeur": "pas de minimum, variable possible",
+    "source": "I.A"
+   },
+   {
+    "libelle": "Nomination et révocation du gérant",
+    "valeur": "majorité absolue (sauf clause)",
+    "source": "I.B.1"
+   },
+   {
+    "libelle": "Compte rendu de gestion",
+    "valeur": "au moins 1 fois par an",
+    "source": "I.B.1"
+   },
+   {
+    "libelle": "Communication",
+    "valeur": "au moins 1 fois par an, réponse en 1 mois",
+    "source": "I.B.2"
+   },
+   {
+    "libelle": "Décisions collectives",
+    "valeur": "unanimité sauf clause",
+    "source": "I.B.2"
+   },
+   {
+    "libelle": "Agrément",
+    "valeur": "tous les associés (sauf clause)",
+    "source": "I.B.2.c"
+   },
+   {
+    "libelle": "Délai d'offre après refus",
+    "valeur": "6 mois (entre 1 mois et 1 an par les statuts)",
+    "source": "I.B.2.c"
+   },
+   {
+    "libelle": "Seuil des conventions contrôlées",
+    "valeur": "actionnaire > 10 % des droits de vote",
+    "source": "I.B.2.b"
+   },
+   {
+    "libelle": "Mandataire en l'absence de gérant",
+    "valeur": "loi du 19 juillet 2019",
+    "source": "I.B.1.e"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-11-c01",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Activités des sociétés civiles ?",
+   "verso": "Agriculture, extraction, intellectuelles, libérales, immobilier, artisanat.",
+   "source": "intro"
+  },
+  {
+   "id": "so-11-c02",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Obligation aux dettes des associés de société civile ?",
+   "verso": "Indéfinie et conjointe, au prorata du capital.",
+   "source": "intro"
+  },
+  {
+   "id": "so-11-c03",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Poursuivre un associé de société civile ?",
+   "verso": "Mise en demeure vaine de la société au préalable.",
+   "source": "application"
+  },
+  {
+   "id": "so-11-c04",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Les statuts peuvent-ils dispenser un associé des dettes ?",
+   "verso": "Non ; l'unanimité peut seulement modifier la contribution.",
+   "source": "application"
+  },
+  {
+   "id": "so-11-c05",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Nomination et révocation du gérant ?",
+   "verso": "Majorité absolue, sauf clause.",
+   "source": "I.B.1"
+  },
+  {
+   "id": "so-11-c06",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Durée du mandat si les statuts sont muets ?",
+   "verso": "La durée de la société.",
+   "source": "I.B.1"
+  },
+  {
+   "id": "so-11-c07",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Le gérant associé peut-il être salarié ?",
+   "verso": "Oui, aux conditions habituelles (convention réglementée si activité économique).",
+   "source": "I.B.1"
+  },
+  {
+   "id": "so-11-c08",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Démission du gérant ?",
+   "verso": "Sans acceptation, irrévocable ; dommages-intérêts si sans juste motif et préjudiciable.",
+   "source": "I.B.1"
+  },
+  {
+   "id": "so-11-c09",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Gérant associé révoqué ?",
+   "verso": "Peut se retirer avec remboursement de ses droits.",
+   "source": "I.B.1"
+  },
+  {
+   "id": "so-11-c10",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Société sans gérant ?",
+   "verso": "Tout associé réunit les associés, ou mandataire désigné par le président du tribunal.",
+   "source": "I.B.1"
+  },
+  {
+   "id": "so-11-c11",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Décisions collectives ?",
+   "verso": "Unanimité sauf clause ; consultation écrite ou acte possibles.",
+   "source": "I.B.2"
+  },
+  {
+   "id": "so-11-c12",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Droit de communication ?",
+   "verso": "Au moins 1 fois par an ; réponse écrite en 1 mois.",
+   "source": "I.B.2"
+  },
+  {
+   "id": "so-11-c13",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Retrait d'un associé ?",
+   "verso": "Statuts, sinon unanimité des autres, ou justice pour justes motifs.",
+   "source": "I.B.2"
+  },
+  {
+   "id": "so-11-c14",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Associé retrayant : quelles dettes ?",
+   "verso": "Celles exigibles avant son retrait (et celles qu'il a cautionnées).",
+   "source": "application"
+  },
+  {
+   "id": "so-11-c15",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "CAC obligatoire en société civile ?",
+   "verso": "Activité économique et dépassement des seuils.",
+   "source": "I.B.2"
+  },
+  {
+   "id": "so-11-c16",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Agrément des cessions ?",
+   "verso": "Tous les associés (sauf clause) ; libres aux ascendants et descendants.",
+   "source": "I.B.2.c"
+  },
+  {
+   "id": "so-11-c17",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Délai d'offre après refus d'agrément ?",
+   "verso": "6 mois (1 mois à 1 an), sinon agrément acquis.",
+   "source": "I.B.2.c"
+  },
+  {
+   "id": "so-11-c18",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Convention non approuvée ?",
+   "verso": "Produit ses effets.",
+   "source": "I.B.2.b"
+  },
+  {
+   "id": "so-11-c19",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Décès d'un associé ?",
+   "verso": "Pas de dissolution, sauf clause statutaire.",
+   "source": "I.B.3"
+  }
+ ],
+ "deja_tombe": [],
+ "deja_tombe_statut": "Rien de ce chapitre n'est tombé aux sujets officiels du Projet (2020 à 2026, Nouvelle-Calédonie 2024, sujet zéro 2027 ; 2019 écartée car antérieure à la réforme).",
+ "points_cles": [
+  {
+   "texte": "Société civile : Code civil, liberté contractuelle, dettes indéfinies et conjointes."
+  },
+  {
+   "texte": "Gérant : nommé et révoqué à la majorité absolue ; engage la société dans l'objet social ; peut être salarié même associé."
+  },
+  {
+   "texte": "Associés : unanimité sauf clause, communication annuelle, droit de retrait."
+  },
+  {
+   "texte": "Cession : agrément de tous (sauf clause), libre en ligne directe ; 6 mois pour proposer un rachat."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Constitution et gérant",
+   "parties": "I.A et I.B.1"
+  },
+  {
+   "titre": "Associés, cession, dissolution",
+   "parties": "I.B.2 et I.B.3"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-11-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 11 · La société civile",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "La SC Cabinet Orée",
+     "points": 10,
+     "contexte": "La société civile Cabinet Orée (architectes ; capital 40 000 €, 400 parts : Inès 200, Victor 120, Sami 80) est gérée par Inès. Elle doit 30 000 € à un fournisseur. Les statuts sont muets sur la révocation du gérant et sur le retrait. Inès a acheté au nom de la société un bateau de plaisance.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 4,
+       "texte": "Le fournisseur peut-il réclamer les 30 000 € à Victor ? Pour quel montant ?"
+      },
+      {
+       "num": "1.2",
+       "points": 3,
+       "texte": "La société est-elle engagée par l'achat du bateau ? Comment révoquer Inès ?"
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Sami veut quitter la société ; Inès et Victor refusent. Que peut-il faire ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Répartition du capital de la SC Cabinet Orée",
+       "lignes": [
+        [
+         "Inès (gérante)",
+         "200",
+         "50 %"
+        ],
+        [
+         "Victor",
+         "120",
+         "30 %"
+        ],
+        [
+         "Sami",
+         "80",
+         "20 %"
+        ]
+       ],
+       "colonnes": [
+        "Associé",
+        "Parts",
+        "%"
+       ]
+      },
+      {
+       "titre": "Document 2 · Relance du fournisseur",
+       "lignes": [
+        [
+         "Montant dû",
+         "30 000 €"
+        ],
+        [
+         "Demande",
+         "Paiement par Victor, « associé solvable »"
+        ]
+       ],
+       "colonnes": [
+        "Rubrique",
+        "Contenu"
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Les parts sociales",
+     "points": 10,
+     "contexte": "Victor veut céder ses parts, d'une part 60 parts à sa fille, d'autre part 60 parts à un confrère, Hugo. Inès refuse l'entrée de Hugo. Inès, gérante, voudrait aussi signer avec la société un contrat de travail de dessinatrice.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 2,
+       "texte": "La cession à sa fille est-elle soumise à agrément ?"
+      },
+      {
+       "num": "2.2",
+       "points": 5,
+       "texte": "Quelle procédure s'applique à la cession à Hugo ?"
+      },
+      {
+       "num": "2.3",
+       "points": 3,
+       "texte": "Inès peut-elle cumuler sa gérance avec un contrat de travail ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 3 · Projets de cession de Victor",
+       "lignes": [
+        [
+         "Sa fille",
+         "60 parts"
+        ],
+        [
+         "Hugo, confrère architecte",
+         "60 parts"
+        ]
+       ],
+       "colonnes": [
+        "Cessionnaire",
+        "Parts"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : les associés de société civile répondent indéfiniment mais conjointement des dettes sociales, chacun à proportion de sa part du capital, après mise en demeure vaine de la société.",
+      "Application : Victor détient 120 parts sur 400, soit 30 %.",
+      "Conclusion : après mise en demeure vaine de la société, le fournisseur peut réclamer à Victor 9 000 € (30 % de 30 000 €), pas la totalité."
+     ],
+     "bareme": "1 pt règle, 1 pt mise en demeure, 2 pts calcul."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : le gérant engage la société par les actes entrant dans l'objet social ; hors objet, la société n'est pas engagée. Révocation à la majorité absolue (sauf clause), pour justes motifs, sinon dommages-intérêts ; révocation judiciaire pour cause légitime à la demande de tout associé.",
+      "Application : un bateau de plaisance est étranger à l'architecture.",
+      "Conclusion : la société n'est pas engagée ; Victor et Sami (200 parts) n'atteignent pas la majorité absolue si elle se calcule en parts : Inès votant, ils devront demander une révocation judiciaire pour cause légitime (hypothèse : majorité calculée en parts)."
+     ],
+     "bareme": "1 pt objet, 1 pt révocation, 1 pt conclusion."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : l'associé peut se retirer aux conditions statutaires, sinon avec l'autorisation unanime des autres, ou par décision de justice pour justes motifs ; il obtient le remboursement de ses droits et reste tenu des dettes exigibles avant son retrait.",
+      "Conclusion : Sami doit agir en justice en prouvant un juste motif ; il sera remboursé de la valeur de ses parts."
+     ],
+     "bareme": "1 pt règle, 1 pt justice, 1 pt effets."
+    },
+    "2.1": {
+     "texte": [
+      "Règle et conclusion : les cessions aux ascendants et descendants ne sont pas soumises à agrément, sauf clause contraire : la cession à sa fille est libre."
+     ],
+     "bareme": "2 pts."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : agrément de tous les associés ; projet notifié à la société et à chaque associé. En cas de refus, rachat par les associés au prorata, ou par un tiers désigné à l'unanimité des autres, ou par la société pour annulation. Sans offre dans les 6 mois, l'agrément est acquis, sauf dissolution anticipée décidée dans ce délai ; le cédant peut renoncer. Cession écrite et publiée au RCS.",
+      "Application : Inès refuse.",
+      "Conclusion : Inès (et Sami) ou un tiers ou la société doivent racheter les parts dans les 6 mois ; à défaut, Victor pourra céder à Hugo."
+     ],
+     "bareme": "2 pts procédure, 2 pts refus, 1 pt conclusion."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : en société civile, le gérant, associé ou non, peut cumuler son mandat avec un contrat de travail : emploi effectif, rémunération et fonctions distinctes, lien de subordination. Si la société a une activité économique, ce contrat est une convention réglementée soumise aux associés.",
+      "Application : Inès est gérante et détient la moitié du capital (200 parts sur 400) : la subordination sera difficile à établir ; les fonctions de dessinatrice doivent être distinctes de la gérance.",
+      "Conclusion : le cumul est permis en principe, mais il suppose un vrai lien de subordination, douteux ici ; le contrat devra être approuvé par les associés si la société a une activité économique."
+     ],
+     "bareme": "1 pt règle, 1 pt subordination, 1 pt convention."
+    }
+   },
+   "chapitres": [
+    "so-11"
+   ]
+  },
+  {
+   "id": "so-11-g1",
+   "invente": true,
+   "titre": "Sujet inventé · Gros sujet 3 h · Sociétés civiles et SEL",
+   "duree": 180,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Sujet complet au format de l'épreuve 2027 (sujet zéro) : 2 dossiers indépendants, base documentaire. La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Soin de la présentation, de l'expression et de l'orthographe.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "La SCI familiale Les Tilleuls",
+     "points": 11,
+     "contexte": "La SCI Les Tilleuls (Meaux), au capital de 10 000 € divisé en 100 parts, loue deux immeubles. Ses associés figurent au document 1. Hugo Garnier en est le gérant, nommé par les statuts. Les statuts ne disent rien de la révocation du gérant, du retrait, de l'agrément ni du décès d'un associé. En mars, Hugo a acheté au nom de la SCI une voiture de sport qu'il utilise seul. La SCI ne rembourse plus un prêt de 60 000 € consenti par la Banque de la Brie (document 2).",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 2,
+       "texte": "La SCI est-elle engagée par l'achat de la voiture ? Quels risques pour Hugo ?"
+      },
+      {
+       "num": "1.2",
+       "points": 2.5,
+       "texte": "Bernard et Lucie veulent révoquer Hugo. Dans quelles conditions et avec quelles conséquences ?"
+      },
+      {
+       "num": "1.3",
+       "points": 2,
+       "texte": "La banque peut-elle réclamer 60 000 € à Sandra Petit ? À quelles conditions ?"
+      },
+      {
+       "num": "1.4",
+       "points": 2,
+       "texte": "Sandra veut céder ses parts à son neveu et Lucie 5 parts à sa fille. Quelle procédure ?"
+      },
+      {
+       "num": "1.5",
+       "points": 1.5,
+       "texte": "Bernard décède : la SCI est-elle dissoute ?"
+      },
+      {
+       "num": "1.6",
+       "points": 1,
+       "texte": "Sandra peut-elle se retirer de la SCI ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Associés de la SCI Les Tilleuls",
+       "lignes": [
+        [
+         "Bernard Garnier",
+         "40 parts"
+        ],
+        [
+         "Lucie Garnier (sa fille)",
+         "30 parts"
+        ],
+        [
+         "Hugo Garnier (son fils, gérant)",
+         "20 parts"
+        ],
+        [
+         "Sandra Petit (amie de la famille)",
+         "10 parts"
+        ]
+       ],
+       "colonnes": [
+        "Associé",
+        "Parts"
+       ]
+      },
+      {
+       "titre": "Document 2 · Courrier de la Banque de la Brie",
+       "lignes": [
+        [
+         "Prêt",
+         "60 000 € restant dû"
+        ],
+        [
+         "Mise en demeure de la SCI",
+         "envoyée le 2 mai, restée sans effet"
+        ],
+        [
+         "Demande",
+         "paiement de la totalité par Mme Petit"
+        ]
+       ],
+       "colonnes": [
+        "Élément",
+        "Contenu"
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Des avocats s'associent",
+     "points": 9,
+     "contexte": "Rachid Benali, Elsa Morel et Paul Tessier, avocats à Meaux, veulent exercer ensemble. Ils hésitent entre une SCP et une SELAS. S'ils choisissent la SELAS, le capital serait de 10 000 € (document 3). Une amie notaire, Me Agnès Royer, propose de prendre 60 % du capital pour financer les locaux.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 3,
+       "texte": "Comparer la SCP et la SELAS sur la constitution, la responsabilité et la gérance, et conseiller les avocats."
+      },
+      {
+       "num": "2.2",
+       "points": 2,
+       "texte": "Me Royer peut-elle détenir 60 % du capital de la SELAS ?"
+      },
+      {
+       "num": "2.3",
+       "points": 2,
+       "texte": "Paul veut prêter 10 000 € à la SELAS en compte courant. Est-ce possible ? Quand pourra-t-il être remboursé ?"
+      },
+      {
+       "num": "2.4",
+       "points": 2,
+       "texte": "Elsa veut céder ses actions à un confrère extérieur. Quelle majorité d'agrément ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 3 · Projet de répartition du capital de la SELAS",
+       "lignes": [
+        [
+         "Rachid Benali",
+         "5 000 € (50 %)"
+        ],
+        [
+         "Elsa Morel",
+         "3 000 € (30 %)"
+        ],
+        [
+         "Paul Tessier",
+         "2 000 € (20 %)"
+        ]
+       ],
+       "colonnes": [
+        "Associé",
+        "Capital"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Faits : Hugo, gérant, achète au nom de la SCI une voiture de sport pour son usage personnel.",
+      "Règle : envers les tiers, la société civile est engagée par les actes du gérant entrant dans l'objet social (I.B.1, chapitre 11) ; les clauses limitatives sont inopposables aux tiers. Le gérant répond envers la société et les tiers de la violation des statuts et de ses fautes de gestion (action individuelle ou action sociale).",
+      "Application : l'achat d'une voiture à usage personnel n'entre pas dans l'objet d'une SCI de location (comme les œuvres d'art de l'application Mirra).",
+      "Conclusion : la SCI n'est pas engagée ; Hugo s'expose à une révocation et à une action en responsabilité."
+     ],
+     "bareme": "1 pt objet social, 1 pt responsabilité."
+    },
+    "1.2": {
+     "texte": [
+      "Faits : statuts muets ; Bernard (40 parts) et Lucie (30 parts) veulent révoquer Hugo (20 parts).",
+      "Règle : le gérant est révoqué par les associés représentant plus de la moitié des parts (art. 1851 al. 1 C. civ.), même si les statuts n'en disent rien, le gérant associé votant ; sans juste motif, il obtient des dommages-intérêts ; révocation judiciaire possible pour cause légitime à la demande de tout associé ; le gérant associé révoqué peut se retirer et se faire rembourser ses droits ; la révocation est publiée.",
+      "Application : 40 + 30 = 70 parts sur 100, soit plus de la moitié ; l'achat hors objet social est un juste motif.",
+      "Conclusion : Hugo peut être révoqué sans indemnité ; il pourra choisir de se retirer de la SCI."
+     ],
+     "bareme": "1 pt majorité, 1 pt juste motif, 0,5 pt retrait."
+    },
+    "1.3": {
+     "texte": [
+      "Faits : la SCI doit 60 000 € ; la mise en demeure est restée vaine ; Sandra détient 10 parts sur 100.",
+      "Règle : les associés de société civile répondent des dettes sociales indéfiniment mais conjointement, à proportion de leur part dans le capital, après mise en demeure vaine de la société ; les statuts ne peuvent les en dispenser.",
+      "Application : 60 000 € × 10 / 100 = 6 000 €.",
+      "Conclusion : la banque ne peut réclamer à Sandra que 6 000 €, et non 60 000 €."
+     ],
+     "bareme": "1 pt règle, 0,5 pt mise en demeure, 0,5 pt calcul."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : la cession de parts exige l'agrément de tous les associés (sauf clause) ; les cessions aux ascendants et descendants sont libres sauf clause contraire. Le projet est notifié à la société et à chaque associé. En cas de refus, les associés rachètent au prorata de leurs parts, ou un tiers désigné, ou la société rachète pour annuler ; sans offre dans les 6 mois, l'agrément est acquis.",
+      "Application : le neveu de Sandra est un tiers ; la fille de Lucie est sa descendante.",
+      "Conclusion : Sandra doit obtenir l'agrément unanime des trois autres associés ; Lucie cède librement à sa fille."
+     ],
+     "bareme": "1 pt Sandra, 1 pt Lucie."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : le décès d'un associé ne dissout pas la société civile : elle continue avec les héritiers et légataires, sauf clause prévoyant la dissolution, la continuation entre survivants ou l'agrément ; les nouveaux associés répondent des dettes.",
+      "Conclusion : statuts muets, la SCI continue avec les héritiers de Bernard."
+     ],
+     "bareme": "1,5 pt."
+    },
+    "1.6": {
+     "texte": [
+      "Règle : le retrait se fait aux conditions des statuts, sinon avec l'autorisation unanime des autres associés, ou par décision de justice pour justes motifs ; l'associé est remboursé de la valeur de ses droits et reste tenu des dettes exigibles avant son retrait.",
+      "Conclusion : statuts muets, Sandra doit obtenir l'accord de tous les autres associés ou agir en justice."
+     ],
+     "bareme": "1 pt."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : la SCP regroupe des personnes physiques exerçant une même profession réglementée, avec agrément préalable, sans capital minimum ; tous les associés sont gérants sauf clause ; ils répondent indéfiniment des dettes sociales. La SELAS est une société commerciale par la forme à objet civil, sans capital minimum, immatriculée après inscription à l'ordre ; les associés ne répondent des dettes sociales qu'à hauteur de leurs apports ; ses dirigeants sont des professionnels exerçant dans la société. Dans les deux, l'associé répond seul, sur tout son patrimoine, de ses actes professionnels, la société étant solidaire.",
+      "Application : les trois avocats veulent associer un financeur extérieur (Me Royer), possible en SELAS mais pas en SCP, réservée aux professionnels exerçant.",
+      "Conclusion : la SELAS est conseillée : responsabilité limitée pour les dettes sociales et ouverture du capital."
+     ],
+     "bareme": "1 pt SCP, 1 pt SELAS, 1 pt conseil."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : depuis la loi Macron du 6 août 2015, pour les professions juridiques ou judiciaires, la majorité du capital peut appartenir à des professionnels d'une autre profession juridique ou judiciaire ; seule contrainte : au moins un associé professionnel en exercice dans la société.",
+      "Application : Me Royer est notaire (profession juridique) ; les trois avocats restent associés.",
+      "Conclusion : elle peut détenir 60 % ; les dirigeants devront toutefois être des avocats exerçant dans la société."
+     ],
+     "bareme": "1 pt règle, 1 pt application."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : le compte courant d'un associé exerçant dans la SEL est plafonné à 3 fois sa participation au capital ; préavis de remboursement de 6 mois (1 an pour les autres associés).",
+      "Application : 2 000 € × 3 = 6 000 € < 10 000 €.",
+      "Conclusion : Paul ne peut apporter que 6 000 € en compte courant, remboursables avec un préavis de 6 mois."
+     ],
+     "bareme": "1 pt plafond, 0,5 pt calcul, 0,5 pt préavis."
+    },
+    "2.4": {
+     "texte": [
+      "Règle : en SELAS, la cession à un tiers est agréée par les 2/3 des actionnaires exerçant la profession ; la loi Macron permet aux statuts de renforcer cette majorité.",
+      "Application : actionnaires exerçant : Rachid, Elsa, Paul (et non Me Royer) ; 2/3 de 3 = 2.",
+      "Conclusion : la cession doit être agréée par deux des trois avocats, sauf majorité statutaire plus forte."
+     ],
+     "bareme": "1 pt règle, 1 pt application."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/so-11-g1-sujet.pdf",
+    "corrige": "docs/so-11-g1-corrige.pdf"
+   },
+   "chapitres": [
+    "so-11"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Application Mirra, Q4 : le corrigé dit que le gérant non associé est révoqué « aux conditions statutaires ou à défaut à l'unanimité ».",
+   "raison": "La théorie du chapitre prévoit la majorité absolue (sauf clause) : contradiction (règle de la SNC reprise par erreur ?). La fiche suit la théorie."
+  },
+  {
+   "texte": "Pouvoirs du gérant : le cours renvoie à la SNC (« mêmes règles »).",
+   "raison": "Développés dans la fiche avec le corrigé de l'application Q4."
+  },
+  {
+   "texte": "Le cours parle de publication de la cessation des fonctions « au registre du commerce ».",
+   "raison": "La société civile est immatriculée au RCS : sans incidence."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-11-fiche.pdf",
+  "tombe": "docs/so-11-tombe.pdf",
+  "sujet": "docs/so-11-sujet.pdf",
+  "corrige": "docs/so-11-corrige.pdf"
+ }
+}

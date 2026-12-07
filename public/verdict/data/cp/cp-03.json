@@ -1,0 +1,817 @@
+{
+ "id": "cp-03",
+ "matiere": "cp",
+ "num": "3",
+ "titre": "La réduction et l'amortissement du capital",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 3 - Reduction capital 2027 VERSION PROF.pdf",
+  "pages": 7
+ },
+ "inventaire": {
+  "definitions": [
+   "capital gage des créanciers",
+   "réduction motivée par des pertes",
+   "coup d'accordéon",
+   "capital excessif",
+   "rachat pour annulation",
+   "amortissement du capital",
+   "actions de jouissance",
+   "actions de capital"
+  ],
+  "regles": [
+   "réserves puis capital",
+   "moitié du capital : AGE 4 mois, 2 ans + 2 ans, dissolution",
+   "reconstitution : bénéfices, réévaluation libre, augmentation",
+   "prix ≥ VN",
+   "écart prix − VN sur 1068",
+   "amortissement : AGO si statuts sinon AGE, perte du premier dividende, avance sur liquidation"
+  ],
+  "articles": [],
+  "chiffres": [
+   "moitié du capital",
+   "4 mois",
+   "2 ans",
+   "2 ans supplémentaires"
+  ],
+  "formules": [
+   "nouvelle VN = capital réduit ÷ actions",
+   "part de chaque associé"
+  ],
+  "exemples": [
+   "Donbaz",
+   "RISTAF",
+   "Application 1 (4 000 actions de 1 000 €)",
+   "GARAT"
+  ],
+  "pieges": [
+   "capitaux propres inchangés",
+   "garder la réserve légale possible"
+  ]
+ },
+ "ecritures": [
+  {
+   "partie": "I. Réduction motivée par des pertes",
+   "titre": "Règle · Pourquoi réduire le capital",
+   "lignes": [],
+   "justification": "Le capital est l'investissement initial des associés, au passif, gage des créanciers ; les associés récupèrent leurs apports au partage de l'actif à la dissolution. Deux grandes raisons de le réduire : des pertes, ou un motif sans pertes (capital excessif, rachat des parts d'un associé).",
+   "source": "p. 1"
+  },
+  {
+   "partie": "I. Réduction motivée par des pertes",
+   "titre": "Règle · Cas classique : éponger des pertes",
+   "lignes": [],
+   "justification": "Quand les pertes sont importantes et que les réserves ne suffisent pas, on réduit le capital : il reflète mieux la réalité économique et le gage des créanciers. Ordre : d'abord les réserves (libres, puis éventuellement la réserve légale), ensuite le capital. Les associés supportent les pertes. Technique : réduire le nombre de parts ou la valeur nominale.",
+   "source": "p. 1-2",
+   "tombe": [
+    "cp-2022-d1-q2",
+    "cp-2022-d1-q3"
+   ]
+  },
+  {
+   "partie": "I. Réduction motivée par des pertes",
+   "titre": "Règle · Capitaux propres inférieurs à la moitié du capital",
+   "lignes": [],
+   "justification": "Les associés doivent tenir une AGE dans les 4 mois de l'AGO qui constate les pertes. Elle décide la dissolution, ou la poursuite avec régularisation obligatoire : reconstituer les capitaux propres (bénéfices, réévaluation libre des immobilisations, augmentation de capital) dans un délai de 2 ans ; à défaut, délai supplémentaire de 2 ans pour réduire le capital ; à défaut encore, la société encourt la dissolution.",
+   "source": "p. 1"
+  },
+  {
+   "partie": "I. Réduction motivée par des pertes",
+   "titre": "Règle · Le coup d'accordéon",
+   "lignes": [],
+   "justification": "En cas de grosses pertes, un nouvel associé apporte des fonds mais exige d'abord d'assainir la situation : réduction du capital (on éponge les pertes), puis augmentation de capital à son profit, dans un délai court. Le prix d'émission ne peut jamais être inférieur à la valeur nominale.",
+   "source": "p. 1 et 6-7"
+  },
+  {
+   "partie": "I. Réduction motivée par des pertes",
+   "titre": "Affectation de la perte en report à nouveau débiteur",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "119",
+     "intitule": "Report à nouveau (solde débiteur)",
+     "montant": "perte de l'exercice"
+    },
+    {
+     "sens": "C",
+     "compte": "129",
+     "intitule": "Résultat de l'exercice (perte)",
+     "montant": "perte de l'exercice"
+    }
+   ],
+   "justification": "Préalable : la perte de l'exercice passe en report à nouveau débiteur. Exemple Donbaz : 20 000 €.",
+   "source": "p. 2"
+  },
+  {
+   "partie": "I. Réduction motivée par des pertes",
+   "titre": "Apurement des pertes sur les réserves et le capital",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "1061",
+     "intitule": "Réserve légale",
+     "montant": "selon décision"
+    },
+    {
+     "sens": "D",
+     "compte": "1068",
+     "intitule": "Autres réserves",
+     "montant": "réserves libres"
+    },
+    {
+     "sens": "D",
+     "compte": "101",
+     "intitule": "Capital",
+     "montant": "solde des pertes"
+    },
+    {
+     "sens": "C",
+     "compte": "119",
+     "intitule": "Report à nouveau (solde débiteur)",
+     "montant": "total des pertes"
+    }
+   ],
+   "justification": "Exemple Donbaz : 10 000 + 20 000 + 30 000 = 60 000 € ; capital 100 000 → 70 000 €, capitaux propres inchangés (70 000 €). On peut aussi garder la réserve légale et n'utiliser que les réserves libres (capital 60 000 €). La réserve légale épuisée est à reconstituer.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2022-d1-q2",
+    "cp-2022-d1-q3"
+   ]
+  },
+  {
+   "partie": "II. Réduction non motivée par des pertes",
+   "titre": "Réduction pour capital excessif",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "101",
+     "intitule": "Capital",
+     "montant": "montant réduit"
+    },
+    {
+     "sens": "C",
+     "compte": "4567",
+     "intitule": "Associés – capital à rembourser",
+     "montant": "montant réduit"
+    },
+    {
+     "sens": "D",
+     "compte": "4567",
+     "intitule": "Associés – capital à rembourser",
+     "montant": "montant réduit"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "montant réduit"
+    }
+   ],
+   "justification": "Capital trop élevé pour une activité réduite : on rembourse les associés.",
+   "source": "p. 1"
+  },
+  {
+   "partie": "II. Réduction non motivée par des pertes",
+   "titre": "Rachat des titres d'un associé pour annulation",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "277",
+     "intitule": "Actions propres (2771 Parts propres)",
+     "montant": "prix de rachat"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "prix de rachat"
+    },
+    {
+     "sens": "D",
+     "compte": "101",
+     "intitule": "Capital",
+     "montant": "nombre × VN"
+    },
+    {
+     "sens": "D",
+     "compte": "1068",
+     "intitule": "Autres réserves",
+     "montant": "prix − VN"
+    },
+    {
+     "sens": "C",
+     "compte": "277",
+     "intitule": "Actions propres",
+     "montant": "prix de rachat"
+    }
+   ],
+   "justification": "Un associé veut partir : la société rachète ses titres puis les annule en réduisant le capital. Si le prix de rachat dépasse la VN, la différence est prélevée sur les réserves. Exemple RISTAF : 100 parts de D rachetées 138 € : 2771 13 800 ; puis 101 10 000 et 1068 3 800.",
+   "source": "p. 2-3"
+  },
+  {
+   "partie": "III. Amortissement du capital",
+   "titre": "Règle · Amortissement du capital : définition",
+   "lignes": [],
+   "justification": "Rembourser, à égalité entre tous les actionnaires, tout ou partie de la valeur nominale de leurs actions, en prélevant sur les bénéfices ou réserves distribuables et non sur le capital : le capital n'est pas modifié et le gage des créanciers reste le même. Actions amorties = actions de jouissance ; actions non amorties émises ensuite = actions de capital. Décision de l'AGO si les statuts le prévoient, sinon de l'AGE. Les actionnaires perdent le droit au premier dividende mais gardent tous les autres avantages. Remboursement à titre d'avance sur le partage de l'actif net à la liquidation.",
+   "source": "p. 5"
+  },
+  {
+   "partie": "III. Amortissement du capital",
+   "titre": "Amortissement du capital",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "1068",
+     "intitule": "Autres réserves",
+     "montant": "montant amorti"
+    },
+    {
+     "sens": "C",
+     "compte": "4567",
+     "intitule": "Associés – capital à rembourser",
+     "montant": "montant amorti"
+    },
+    {
+     "sens": "D",
+     "compte": "101",
+     "intitule": "Capital",
+     "montant": "capital total"
+    },
+    {
+     "sens": "C",
+     "compte": "10131",
+     "intitule": "Capital non amorti",
+     "montant": "capital − montant amorti"
+    },
+    {
+     "sens": "C",
+     "compte": "10132",
+     "intitule": "Capital amorti",
+     "montant": "montant amorti"
+    }
+   ],
+   "justification": "Mise en remboursement par prélèvement sur les réserves, puis reclassement du capital. Application 1 : 4 000 actions de 1 000 € amorties du quart : 250 × 4 000 = 1 000 000 € ; capital 4 000 000 € = 3 000 000 non amorti + 1 000 000 amorti. Le paiement suit (4567/512).",
+   "source": "p. 5"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "TOP EXO 2 RISTAF · Coup d'accordéon",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "119",
+     "intitule": "Report à nouveau",
+     "montant": "86 200"
+    },
+    {
+     "sens": "C",
+     "compte": "129",
+     "intitule": "Résultat de l'exercice",
+     "montant": "86 200"
+    },
+    {
+     "sens": "D",
+     "compte": "1068",
+     "intitule": "Autres réserves",
+     "montant": "46 200"
+    },
+    {
+     "sens": "C",
+     "compte": "119",
+     "intitule": "Report à nouveau",
+     "montant": "46 200"
+    },
+    {
+     "sens": "D",
+     "compte": "101",
+     "intitule": "Capital",
+     "montant": "70 000"
+    },
+    {
+     "sens": "C",
+     "compte": "119",
+     "intitule": "Report à nouveau",
+     "montant": "70 000"
+    },
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "80 000"
+    },
+    {
+     "sens": "C",
+     "compte": "101",
+     "intitule": "Capital",
+     "montant": "80 000"
+    }
+   ],
+   "justification": "Au 31/12/N+1, capitaux propres 30 000 € pour un capital de 90 000 € : sous la moitié du capital, la situation ne peut rester en l'état. L'investisseur exige d'éponger toutes les pertes (116 200 €) avant d'apporter 80 000 € : coup d'accordéon. Capital 90 000 → 20 000 € puis 100 000 € ; capitaux propres 110 000 € > moitié du capital.",
+   "source": "p. 3-4"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "Application 3 GARAT · Coup d'accordéon par compensation",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "119",
+     "intitule": "Report à nouveau",
+     "montant": "18 000"
+    },
+    {
+     "sens": "C",
+     "compte": "129",
+     "intitule": "Résultat de l'exercice",
+     "montant": "18 000"
+    },
+    {
+     "sens": "D",
+     "compte": "101",
+     "intitule": "Capital",
+     "montant": "55 000"
+    },
+    {
+     "sens": "C",
+     "compte": "119",
+     "intitule": "Report à nouveau",
+     "montant": "55 000"
+    },
+    {
+     "sens": "D",
+     "compte": "401",
+     "intitule": "Fournisseur DONAV",
+     "montant": "85 014"
+    },
+    {
+     "sens": "C",
+     "compte": "101",
+     "intitule": "Capital",
+     "montant": "85 014"
+    }
+   ],
+   "justification": "Capitaux propres 45 000 € < moitié du capital (50 000 €) : situation illégale (AGE, dissolution ou régularisation sous 2 ans). 2 500 actions de 40 € ; on réduit la VN pour absorber 55 000 € de pertes : VN = 45 000 ÷ 2 500 = 18 € (baisse de 22 €). DONAV apporte 85 014 € de créance au prix de la VN (la société ne vaut pas plus) : 4 723 actions ; capital 130 014 € ; DONAV détient 4 723 ÷ 7 223 = 65,40 %.",
+   "source": "p. 6-7"
+  }
+ ],
+ "cartes": [
+  {
+   "id": "cp-03-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Deux grands motifs de réduction de capital ?",
+   "verso": "Des pertes ; ou sans pertes (capital excessif, rachat des titres d'un associé).",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-03-c02",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Dans quel ordre éponge-t-on les pertes ?",
+   "verso": "D'abord les réserves, ensuite le capital.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2022-d1-q2"
+   ]
+  },
+  {
+   "id": "cp-03-c03",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Écriture d'apurement des pertes par le capital ?",
+   "verso": "101 Capital (et réserves) au débit ; 119 Report à nouveau au crédit.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2022-d1-q2"
+   ]
+  },
+  {
+   "id": "cp-03-c04",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Effet d'une réduction pour pertes sur les capitaux propres ?",
+   "verso": "Aucun : seule leur composition change.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2022-d1-q3"
+   ]
+  },
+  {
+   "id": "cp-03-c05",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Capitaux propres < moitié du capital : délai pour réunir l'AGE ?",
+   "verso": "4 mois après l'AGO qui constate les pertes.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-03-c06",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Délai de reconstitution des capitaux propres ?",
+   "verso": "2 ans, puis 2 ans supplémentaires pour réduire le capital ; sinon dissolution encourue.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-03-c07",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Trois façons de reconstituer les capitaux propres ?",
+   "verso": "Réaliser des bénéfices, réévaluer librement les immobilisations, augmenter le capital.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-03-c08",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Coup d'accordéon ?",
+   "verso": "Réduction du capital pour éponger les pertes, puis augmentation au profit d'un nouvel associé, dans un délai court.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-03-c09",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Comptes d'une réduction pour capital excessif ?",
+   "verso": "101 / 4567 Associés – capital à rembourser, puis 4567 / 512.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-03-c10",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Rachat pour annulation : écart prix − VN ?",
+   "verso": "Débité en 1068 Autres réserves.",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-03-c11",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Amortissement du capital ?",
+   "verso": "Rembourser tout ou partie du nominal à égalité, en prélevant sur les réserves : le capital ne change pas.",
+   "source": "p. 5"
+  },
+  {
+   "id": "cp-03-c12",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Comptes du reclassement après amortissement du capital ?",
+   "verso": "101 au débit ; 10131 Capital non amorti et 10132 Capital amorti au crédit.",
+   "source": "p. 5"
+  },
+  {
+   "id": "cp-03-c13",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Actions de jouissance ?",
+   "verso": "Les actions amorties ; elles perdent le droit au premier dividende.",
+   "source": "p. 5"
+  },
+  {
+   "id": "cp-03-c14",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Qui décide l'amortissement du capital ?",
+   "verso": "L'AGO si les statuts le prévoient, sinon l'AGE.",
+   "source": "p. 5"
+  },
+  {
+   "id": "cp-03-c15",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Nouvelle VN après réduction par la valeur nominale ?",
+   "verso": "Capital réduit ÷ nombre d'actions (GARAT : 45 000 ÷ 2 500 = 18 €).",
+   "source": "p. 6-7"
+  },
+  {
+   "id": "cp-03-c16",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Vrai ou faux : l'amortissement du capital réduit le gage des créanciers.",
+   "verso": "Faux : le capital n'est pas réduit.",
+   "source": "p. 5"
+  },
+  {
+   "id": "cp-03-c17",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Vrai ou faux : dans un coup d'accordéon, on peut émettre sous la valeur nominale.",
+   "verso": "Faux : jamais sous la VN ; GARAT émet au nominal.",
+   "source": "p. 7"
+  },
+  {
+   "id": "cp-03-c18",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Deux techniques pour réduire le capital ?",
+   "verso": "Réduire le nombre de parts, ou réduire la valeur nominale.",
+   "source": "p. 3 et 7"
+  },
+  {
+   "id": "cp-03-c19",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Rachat des parts d'un associé : compte ?",
+   "verso": "277 Actions propres (2771 Parts propres), puis annulation.",
+   "source": "p. 2-3"
+  },
+  {
+   "id": "cp-03-c20",
+   "niveau": "bonus",
+   "type": "formule",
+   "recto": "Contrôle obtenu par DONAV après compensation ?",
+   "verso": "4 723 ÷ 7 223 = 65,40 % : majorité du capital.",
+   "source": "p. 7"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Réduction de capital motivée par des pertes : évaluation et écriture",
+   "question": "Évaluer et comptabiliser les opérations relatives à la réduction de capital.",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "cp-2022-d1-q2",
+   "fois": 1
+  },
+  {
+   "regle": "Effet d'une réduction pour pertes sur les capitaux propres",
+   "question": "Analyser les conséquences de la réduction de capital sur les capitaux propres.",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "cp-2022-d1-q3",
+   "fois": 1
+  }
+ ],
+ "points_cles": [
+  {
+   "texte": "Pertes : 129 → 119, puis réserves et capital au débit, 119 au crédit ; capitaux propres inchangés."
+  },
+  {
+   "texte": "Capitaux propres < moitié du capital : AGE sous 4 mois, reconstitution sous 2 ans + 2 ans, sinon dissolution."
+  },
+  {
+   "texte": "Coup d'accordéon : réduction puis augmentation, jamais d'émission sous la VN."
+  },
+  {
+   "texte": "Sans pertes : 101/4567 puis 4567/512 ; rachat : 277/512 puis 101 + 1068 / 277."
+  },
+  {
+   "texte": "Amortissement du capital : 1068/4567 puis 101 / 10131 + 10132 ; capital inchangé, actions de jouissance sans premier dividende."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Réduction motivée par des pertes et seuil de la moitié du capital",
+   "parties": "Partie 1 (p. 1-2, Donbaz)"
+  },
+  {
+   "titre": "Rachat de parts et coup d'accordéon",
+   "parties": "p. 2-4 (RISTAF) et p. 6-7 (GARAT)"
+  },
+  {
+   "titre": "Amortissement du capital",
+   "parties": "Partie 2 (p. 5)"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "cp-03-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Les difficultés de la SA Ondine",
+   "duree": 180,
+   "documents": "Liste des comptes du plan comptable général, à l'exclusion de toute autre information. Calculatrice autorisée (session 2027).",
+   "consignes": "Le sujet comporte des dossiers indépendants. Toute information calculée doit être justifiée. Les écritures comptables doivent comporter les numéros et les noms des comptes et un libellé. Si le sujet vous conduit à formuler une hypothèse, mentionnez-la explicitement.",
+   "chapitres": [
+    "cp-03"
+   ],
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Pertes et réduction de capital",
+     "points": 9,
+     "contexte": "La SA Ondine (5 000 actions de 50 €) présente au 31/12/N : capital 250 000 €, réserve légale 12 000 €, autres réserves 18 000 €, report à nouveau débiteur 70 000 €, résultat (perte) 80 000 €. L'AGO d'approbation se tient le 15 avril N+1.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 1.5,
+       "texte": "Calculer les capitaux propres et indiquer si la situation est régulière ; préciser les obligations des actionnaires et les délais."
+      },
+      {
+       "num": "1.2",
+       "points": 1,
+       "texte": "Comptabiliser l'affectation de la perte N."
+      },
+      {
+       "num": "1.3",
+       "points": 2.5,
+       "texte": "L'AGE décide d'éponger toutes les pertes en utilisant d'abord toutes les réserves, puis le capital par réduction de la valeur nominale. Comptabiliser, calculer la nouvelle VN et présenter les capitaux propres."
+      },
+      {
+       "num": "1.4",
+       "points": 2,
+       "texte": "Analyser l'effet de l'opération sur les capitaux propres, sur les actionnaires et sur les créanciers."
+      },
+      {
+       "num": "1.5",
+       "points": 2,
+       "texte": "Expliquer pourquoi la société aurait pu choisir de conserver la réserve légale et calculer le capital dans ce cas."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Coup d'accordéon",
+     "points": 6,
+     "contexte": "Après l'opération du dossier 1, le fonds Marée propose d'entrer au capital en apportant 120 000 € en numéraire, à condition d'en obtenir la majorité. Les actions sont émises à la nouvelle valeur nominale et libérées intégralement.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 1.5,
+       "texte": "Qualifier l'opération d'ensemble et expliquer pourquoi l'investisseur exige d'abord la réduction."
+      },
+      {
+       "num": "2.2",
+       "points": 1.5,
+       "texte": "Justifier le prix d'émission retenu."
+      },
+      {
+       "num": "2.3",
+       "points": 3,
+       "texte": "Comptabiliser l'augmentation, présenter les capitaux propres et calculer le pourcentage du fonds Marée."
+      }
+     ]
+    },
+    {
+     "num": 3,
+     "titre": "Rachat et amortissement du capital",
+     "points": 5,
+     "contexte": "Une autre société, la SA Galet (2 000 actions de 100 €, autres réserves 300 000 €), rachète le 1er juin N les 200 actions d'un actionnaire sortant au prix de 160 € et les annule. Le 1er octobre N, elle décide d'amortir le capital restant de 20 € par action par prélèvement sur les autres réserves ; le paiement a lieu le 15 octobre.",
+     "questions": [
+      {
+       "num": "3.1",
+       "points": 2,
+       "texte": "Comptabiliser le rachat et l'annulation des actions."
+      },
+      {
+       "num": "3.2",
+       "points": 2,
+       "texte": "Comptabiliser l'amortissement du capital et son paiement."
+      },
+      {
+       "num": "3.3",
+       "points": 1,
+       "texte": "Expliquer en quoi l'amortissement du capital diffère d'une réduction de capital pour les actionnaires et les créanciers."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Capitaux propres = 250 000 + 12 000 + 18 000 − 70 000 − 80 000 = 130 000 €. Moitié du capital : 125 000 €. 130 000 > 125 000 : la situation est régulière, mais très dégradée.",
+      "Si les capitaux propres devenaient inférieurs à la moitié du capital, une AGE devrait se tenir dans les 4 mois de l'AGO qui constate les pertes pour décider la dissolution ou la poursuite ; en cas de poursuite, reconstitution sous 2 ans, puis 2 ans supplémentaires pour réduire le capital, à défaut dissolution encourue."
+     ],
+     "bareme": "0,5 calcul, 1 règle."
+    },
+    "1.2": {
+     "texte": [
+      "15/4/N+1 : 119 Report à nouveau (débiteur) au débit, 129 Résultat de l'exercice (perte) au crédit, 80 000 €. Le report à nouveau débiteur passe à 150 000 €."
+     ],
+     "bareme": "1"
+    },
+    "1.3": {
+     "calculs": [
+      {
+       "titre": "Apurement",
+       "colonnes": [
+        "Élément",
+        "Montant"
+       ],
+       "lignes": [
+        [
+         "Pertes à éponger",
+         "150 000"
+        ],
+        [
+         "Réserve légale",
+         "12 000"
+        ],
+        [
+         "Autres réserves",
+         "18 000"
+        ],
+        [
+         "Réduction du capital",
+         "120 000"
+        ],
+        [
+         "Capital après",
+         "130 000"
+        ],
+        [
+         "Nouvelle VN (130 000 ÷ 5 000)",
+         "26 €"
+        ]
+       ]
+      }
+     ],
+     "texte": [
+      "1061 Réserve légale 12 000 €, 1068 Autres réserves 18 000 €, 101 Capital 120 000 € au débit ; 119 Report à nouveau 150 000 € au crédit.",
+      "Capitaux propres après : capital 130 000 € (5 000 actions de 26 €), réserves 0, report à nouveau 0 : total 130 000 €."
+     ],
+     "bareme": "1 écriture, 1 calculs, 0,5 présentation."
+    },
+    "1.4": {
+     "texte": [
+      "Les capitaux propres restent de 130 000 € : la réduction pour pertes ne change que leur composition.",
+      "Les actionnaires supportent les pertes : chaque action passe de 50 € à 26 € de nominal ; leur poids relatif ne change pas (réduction proportionnelle).",
+      "Pour les créanciers, le capital (leur gage) baisse à 130 000 € mais reflète enfin la réalité économique ; la réserve légale devra être reconstituée."
+     ],
+     "bareme": "0,5 + 0,75 + 0,75"
+    },
+    "1.5": {
+     "texte": [
+      "Le cours admet de n'utiliser que les réserves libres et de maintenir la réserve légale, qui reste une protection pour les créanciers et n'aura pas à être reconstituée.",
+      "Capital dans ce cas : pertes 150 000 − autres réserves 18 000 = 132 000 € imputés sur le capital ; capital 250 000 − 132 000 = 118 000 € (VN 23,60 €) ; capitaux propres 118 000 + 12 000 = 130 000 €."
+     ],
+     "bareme": "1 + 1"
+    },
+    "2.1": {
+     "texte": [
+      "Réduction du capital pour éponger les pertes puis augmentation au profit d'un nouvel associé dans un délai court : c'est un coup d'accordéon.",
+      "L'investisseur refuse de financer les pertes passées : elles doivent être supportées par les actionnaires en place avant son entrée."
+     ],
+     "bareme": "0,75 + 0,75"
+    },
+    "2.2": {
+     "texte": [
+      "Après la réduction, la société vaut 130 000 € pour 5 000 actions, soit 26 € : la valeur réelle égale la nouvelle VN. Le prix d'émission ne peut jamais être inférieur à la VN : il est donc fixé à 26 €, sans prime."
+     ],
+     "bareme": "1,5"
+    },
+    "2.3": {
+     "texte": [
+      "Nombre d'actions : 120 000 ÷ 26 = 4 615,38 : 4 615 actions pour 119 990 € (hypothèse : le fonds apporte 119 990 €).",
+      "512 Banque au débit, 4563 au crédit, 119 990 € ; puis 4563 au débit, 1013 Capital souscrit – appelé, versé au crédit, 119 990 €.",
+      "Capitaux propres : capital 249 990 € (9 615 actions de 26 €).",
+      "Contrôle du fonds : 4 615 ÷ 9 615 = 48 % : il n'obtient pas la majorité. Pour la dépasser, il lui faudrait plus de 5 000 actions, soit plus de 130 000 € d'apport."
+     ],
+     "bareme": "1 calcul, 1 écritures, 1 analyse."
+    },
+    "3.1": {
+     "texte": [
+      "1/6/N : 277 Actions propres au débit, 512 Banque au crédit, 200 × 160 = 32 000 €.",
+      "Annulation : 101 Capital 20 000 € (200 × 100) et 1068 Autres réserves 12 000 € (200 × 60) au débit ; 277 32 000 € au crédit. Le prix dépasse la VN : l'écart est pris sur les réserves."
+     ],
+     "bareme": "1 + 1"
+    },
+    "3.2": {
+     "texte": [
+      "Il reste 1 800 actions ; montant amorti 1 800 × 20 = 36 000 €.",
+      "1/10/N : 1068 Autres réserves au débit, 4567 Associés – capital à rembourser au crédit, 36 000 €.",
+      "Reclassement : 101 Capital 180 000 € au débit ; 10131 Capital non amorti 144 000 € et 10132 Capital amorti 36 000 € au crédit.",
+      "15/10/N : 4567 au débit, 512 au crédit, 36 000 €."
+     ],
+     "bareme": "0,5 par écriture + 0,5 calcul."
+    },
+    "3.3": {
+     "texte": [
+      "Amortissement du capital : remboursement prélevé sur les réserves, le capital reste de 180 000 € ; le gage des créanciers ne change pas. Les actions deviennent des actions de jouissance qui perdent le droit au premier dividende mais gardent les autres droits ; c'est une avance sur le partage de l'actif à la liquidation. Une réduction de capital diminue au contraire le capital lui-même."
+     ],
+     "bareme": "1"
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "Application 3 GARAT : « la VN ne peut jamais être inférieure à la VN » ; il faut lire « le prix d'émission ne peut jamais être inférieur à la VN ».",
+   "raison": "Lapsus dans le cours."
+  },
+  {
+   "texte": "TOP EXO 2 RISTAF, questions 1, 2, 5 et 9 : pas de réponse rédigée dans le cours.",
+   "raison": "Réponses à construire avec les règles du cours."
+  },
+  {
+   "texte": "Application 3 GARAT : le fournisseur est appelé DONAV puis DONVAN.",
+   "raison": "Coquille de nom."
+  },
+  {
+   "texte": "GARAT : augmentation par compensation passée directement 401/101, alors que le chapitre 2 passe par le 4563 (deux écritures).",
+   "raison": "Raccourci du corrigé ; les deux présentations aboutissent au même solde."
+  },
+  {
+   "texte": "Le titre du cours numérote « Application 1 » puis « Application 3 » (pas d'application 2).",
+   "raison": "Numérotation du cours."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/cp-03-fiche.pdf",
+  "tombe": "docs/cp-03-tombe.pdf",
+  "sujet": "docs/cp-03-sujet.pdf",
+  "corrige": "docs/cp-03-corrige.pdf"
+ }
+}

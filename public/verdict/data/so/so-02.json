@@ -1,0 +1,1241 @@
+{
+ "id": "so-02",
+ "matiere": "so",
+ "num": "2",
+ "titre": "La société-contrat",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 2 : la société contrat (partie théorique et partie pratique corrigée)",
+  "pages": 20
+ },
+ "inventaire": {
+  "definitions": [
+   "Société, art. 1832 [b1]",
+   "Contrat / institution [b2]",
+   "Intérêt social classique/moderne [b3]",
+   "Abus de droit [b6]",
+   "Capacité [b12]",
+   "Affectio societatis [b15]",
+   "Apport en nature [b21]",
+   "Apport en industrie [b25]",
+   "Capital, capital variable, capitaux propres [b30,b31,b32]"
+  ],
+  "regles": [
+   "Art. 1833 PACTE [b4]",
+   "Dirigeant et intérêt social [b5]",
+   "Abus de majorité/minorité et sanction [b7,b8]",
+   "Art. 1128, vices [b10,b11]",
+   "Mineurs, majeurs protégés [b13]",
+   "Objet social [b14]",
+   "Associés : nombre, PM, droit public [b16]",
+   "Capacité commerciale [b17]",
+   "Étrangers [b18]",
+   "Apports : souscription/libération, dépôt [b19,b20]",
+   "Modalités apport en nature [b22]",
+   "Évaluation, commissaire aux apports [b23,b24]",
+   "Régimes matrimoniaux, biens communs [b26,b27,b28]",
+   "Entreprise commune [b35]",
+   "Partage du résultat, clause léonine, dividendes [b36]",
+   "Contribution aux pertes / obligation aux dettes [b37,b38]",
+   "Nullités : causes et effets [b40,b41,b42]"
+  ],
+  "exemples": [
+   "Abus de majorité 2020 [b9]",
+   "Bioskin, Deshorts [b29,b34]",
+   "Spirul'IN [b33]",
+   "SCM Tex [b39]",
+   "Food&Co [b43]",
+   "Application 1 [b44]"
+  ],
+  "pieges": [
+   "Capital ≠ capitaux propres [b32]",
+   "Dol en SARL [b45]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": []
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "I. Définition et nature juridique de la société",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "La société (art. 1832 C. civ.)",
+      "texte": "« La société est instituée par deux ou plusieurs personnes qui conviennent par un contrat d'affecter à une entreprise commune des biens ou leur industrie en vue de partager le bénéfice ou de profiter de l'économie qui pourra en résulter. Elle peut être instituée, dans les cas prévus par la loi, par l'acte de volonté d'une seule personne. Les associés s'engagent à contribuer aux pertes. » La société est à la fois un contrat qui donne naissance à une personne morale et une institution encadrée par des règles légales impératives ; elle est représentée auprès des tiers par son dirigeant, mandaté à cet effet.",
+      "article": "Art. 1832 C. civ.",
+      "source": "I"
+     },
+     {
+      "id": "b2",
+      "type": "tableau",
+      "titre": "Contrat ou institution ?",
+      "texte": "Aucune conception ne l'emporte : la société relève des deux.",
+      "colonnes": [
+       "Conception",
+       "Idée",
+       "Conséquence"
+      ],
+      "lignes": [
+       [
+        "Contractuelle",
+        "La société n'existe que par la volonté de ses fondateurs : un contrat (ou un acte unilatéral s'il n'y a qu'un associé)",
+        "Soumise aux conditions de formation de tous les contrats"
+       ],
+       [
+        "Institutionnelle",
+        "Personne morale autonome, distincte des associés, avec un intérêt collectif",
+        "Règles légales impératives sur la constitution, le fonctionnement, la dissolution"
+       ]
+      ],
+      "source": "II"
+     }
+    ]
+   },
+   {
+    "titre": "II. L'intérêt social",
+    "blocs": [
+     {
+      "id": "b3",
+      "type": "tableau",
+      "titre": "Deux conceptions de l'intérêt social",
+      "colonnes": [
+       "",
+       "Classique",
+       "Moderne (l'emporte aujourd'hui)"
+      ],
+      "lignes": [
+       [
+        "Lien",
+        "Approche contractuelle",
+        "Approche institutionnelle"
+       ],
+       [
+        "Contenu",
+        "Se confond avec l'intérêt des associés (valeur des titres, dividendes), parfois contre le devenir de la société",
+        "Intérêt propre de la société, qui intègre des intérêts divergents (salariés, associés, clients, banques) et assure la pérennité de la personne morale"
+       ]
+      ],
+      "source": "III.A"
+     },
+     {
+      "id": "b4",
+      "type": "regle",
+      "titre": "Loi PACTE et intérêt social",
+      "texte": "Depuis la loi PACTE du 22 mai 2019, l'intérêt social figure dans le Code civil (art. 1833), sans y être défini : la société est gérée dans son intérêt social, en prenant en compte les enjeux sociaux et environnementaux de son activité.",
+      "article": "Art. 1833 C. civ.",
+      "source": "III.A et IV.C"
+     },
+     {
+      "id": "b5",
+      "type": "regle",
+      "titre": "Le dirigeant et l'intérêt social",
+      "texte": "Le dirigeant doit respecter l'objet social (activité prévue par les statuts) et l'intérêt social. Une décision contraire à l'intérêt social est une faute de gestion, qui constitue un juste motif de révocation par les associés.",
+      "source": "III.B"
+     },
+     {
+      "id": "b6",
+      "type": "definition",
+      "titre": "Abus de droit",
+      "texte": "Usage excessif d'un droit qui nuit aux droits d'autrui. Entre associés : vote en assemblée contraire à l'intérêt social, qui porte préjudice à la société.",
+      "source": "III.C.1",
+      "tombe": [
+       "so-2023-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b7",
+      "type": "tableau",
+      "titre": "Abus de majorité et abus de minorité",
+      "colonnes": [
+       "",
+       "Abus de majorité",
+       "Abus de minorité"
+      ],
+      "lignes": [
+       [
+        "Auteur",
+        "Les associés majoritaires en capital",
+        "Les associés minoritaires"
+       ],
+       [
+        "Comportement",
+        "Imposent par leur vote une décision qui les favorise au détriment des minoritaires",
+        "Bloquent le vote d'une décision"
+       ],
+       [
+        "Exemple du cours",
+        "Priver les minoritaires de toute répartition du bénéfice sur plusieurs exercices",
+        "Voter contre une augmentation de capital nécessaire à la continuité de l'exploitation"
+       ]
+      ],
+      "source": "III.C.1",
+      "tombe": [
+       "so-2023-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b8",
+      "type": "regle",
+      "titre": "Sanction par le juge",
+      "texte": "Le juge recherche si l'intérêt social a été méconnu et si la société a subi un préjudice du fait du vote. Selon l'abus, il peut annuler la délibération, nommer un mandataire chargé de voter à la place de l'associé fautif, etc.",
+      "source": "III.C.2",
+      "tombe": [
+       "so-2023-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b9",
+      "type": "exemple",
+      "titre": "Abus de majorité tombé à l'examen",
+      "texte": "Annale 2023 (Cass. com., 15 janvier 2020) : la rémunération des deux gérants majoritaires passe de 28 000 € à près de 105 000 € chacun alors que le résultat tombe de 164 374 € à 375 €, sans investissement et en supprimant les dividendes habituels (165 000 €) : la décision peut être un abus de majorité si elle est contraire à l'intérêt social et prise dans l'unique but de favoriser les majoritaires.",
+      "tombe": [
+       "so-2023-d1-q1-3"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "III. Les conditions générales de validité du contrat de société",
+    "blocs": [
+     {
+      "id": "b10",
+      "type": "regle",
+      "titre": "Les trois conditions (art. 1128 C. civ.)",
+      "texte": "Sont nécessaires à la validité d'un contrat : 1° le consentement des parties ; 2° leur capacité de contracter ; 3° un contenu licite et certain.",
+      "article": "Art. 1128 C. civ.",
+      "source": "IV"
+     },
+     {
+      "id": "b11",
+      "type": "liste",
+      "titre": "Les vices du consentement (art. 1130 C. civ.)",
+      "texte": "Le consentement doit être éclairé, libre et sincère.",
+      "items": [
+       "Erreur : sur la personne des associés (identité physique ou civile, qualités substantielles comme l'honorabilité), sur la forme de la société, sur les apports ou sur la nature du contrat.",
+       "Dol, conditions cumulatives : manœuvres, mensonges ou dissimulation intentionnelle d'informations ; intention délibérée de tromper ; sur des éléments déterminants pour le cocontractant ; dans le but de provoquer son consentement.",
+       "Violence (rare en droit des sociétés) : contrainte physique, morale ou économique pour provoquer le consentement."
+      ],
+      "article": "Art. 1130 C. civ.",
+      "source": "IV.A"
+     },
+     {
+      "id": "b12",
+      "type": "definition",
+      "titre": "Capacité juridique",
+      "texte": "Aptitude d'une personne physique ou morale à être titulaire de droits et à les exercer. Les mineurs et majeurs protégés doivent être représentés pour constituer une société et certaines sociétés leur sont interdites.",
+      "source": "IV.B"
+     },
+     {
+      "id": "b13",
+      "type": "tableau",
+      "titre": "Mineurs et majeurs protégés",
+      "texte": "Quatre régimes de protection des majeurs depuis l'ordonnance du 15 octobre 2015.",
+      "colonnes": [
+       "Personne",
+       "Régime",
+       "Peut-elle être associée ?"
+      ],
+      "lignes": [
+       [
+        "Mineur non émancipé (moins de 18 ans)",
+        "Administration légale ou tutelle",
+        "Seulement par son représentant légal"
+       ],
+       [
+        "Mineur émancipé (16 ans révolus, décision du juge des tutelles)",
+        "Pleine capacité civile, plus sous autorité parentale",
+        "Oui, sans être représenté"
+       ],
+       [
+        "Habilitation familiale",
+        "Un proche (descendant, ascendant, frère, sœur, concubin, partenaire de PACS) est autorisé par le juge à représenter la personne, en général ou pour certains actes",
+        "Par son représentant"
+       ],
+       [
+        "Sauvegarde de justice",
+        "Conserve l'exercice de ses droits (sauf mandat ou mandataire désigné en justice)",
+        "Oui, dans toute forme de société"
+       ],
+       [
+        "Curatelle",
+        "Assisté plutôt que représenté ; assistance obligatoire pour l'apport d'un fonds de commerce, d'un immeuble ou d'instruments financiers non cotés, et pour tout apport qui modifie le contenu ou la valeur du patrimoine",
+        "Par son représentant (selon le cours)"
+       ],
+       [
+        "Tutelle",
+        "Représenté de manière continue ; le juge peut autoriser certains actes",
+        "Par son représentant"
+       ]
+      ],
+      "source": "IV.B.1 et 2"
+     },
+     {
+      "id": "b14",
+      "type": "regle",
+      "titre": "Un contenu licite et certain : l'objet social",
+      "texte": "Le contrat précise l'activité de la société (objet social). Il doit être déterminé, réalisable, exister, être licite (conforme à l'ordre public et aux bonnes mœurs) et constitué dans l'intérêt commun des associés. L'objet social détermine en principe l'étendue des pouvoirs des dirigeants.",
+      "source": "IV.C"
+     }
+    ]
+   },
+   {
+    "titre": "IV. Les éléments constitutifs du contrat de société",
+    "blocs": [
+     {
+      "id": "b15",
+      "type": "definition",
+      "titre": "Affectio societatis",
+      "texte": "« La volonté des associés de collaborer sur un pied d'égalité à l'œuvre commune » : le juge la recherche pour constater l'existence d'une société. L'art. 1832 C. civ. énonce cinq éléments constitutifs : des associés, des apports, une entreprise commune, le partage du résultat, la contribution aux pertes.",
+      "source": "V"
+     },
+     {
+      "id": "b16",
+      "type": "conditions",
+      "titre": "1. Des associés",
+      "items": [
+       "Deux ou plusieurs personnes ; sociétés unipersonnelles possibles (EURL, SASU). Minimum selon la forme : 2 en SARL, 4 en SCA.",
+       "Personnes physiques ou morales ; une personne morale associée nomme un représentant permanent (personne physique).",
+       "Sociétés civiles : associées dans les SARL, sociétés par actions, SCS et SCA (comme commanditaires). Sociétés commerciales : associées dans toutes les sociétés (sauf activités particulières). Une EURL peut être associée unique d'une autre EURL. Associations : associées dans toute société si cela sert leur objet.",
+       "État : associé possible. Communes, départements, régions : seulement dans des sociétés d'économie mixte locales, sauf dérogation. Établissement public : possible si son objet est compatible."
+      ],
+      "source": "V.A.1 et 2"
+     },
+     {
+      "id": "b17",
+      "type": "liste",
+      "titre": "Capacité commerciale exigée (SNC, SCS, commandités de SCA) : qui ne l'a pas ?",
+      "items": [
+       "Mineurs non émancipés.",
+       "Majeurs sous curatelle ou tutelle.",
+       "Professions incompatibles : avocat, commissaire-priseur, huissier, notaire, administrateur et mandataire judiciaires, expert-comptable (le corrigé ajoute fonctionnaire et commissaire aux comptes).",
+       "Personnes frappées d'interdiction : peine complémentaire d'interdiction d'exercer une activité commerciale, de diriger, gérer ou contrôler une entreprise ou une société commerciale, après condamnation définitive pour crime ou certains délits.",
+       "Mineur émancipé : peut obtenir la capacité commerciale sur autorisation du juge des tutelles depuis la loi du 15 juin 2010 ; il peut alors être associé de toute société, sinon le régime du mineur non émancipé s'applique."
+      ],
+      "source": "V.A.3"
+     },
+     {
+      "id": "b18",
+      "type": "regle",
+      "titre": "Étrangers (loi de 2006 sur l'immigration)",
+      "texte": "Quand la capacité commerciale est exigée : l'étranger qui ne réside pas en France fait une déclaration au préfet du département où il exerce pour la première fois ; celui qui réside en France doit avoir une carte de séjour temporaire (ou de résident) autorisant une activité professionnelle. Exceptions : ressortissants de l'EEE, Andorre, Monaco, Liechtenstein, Islande, Norvège, Algérie (simple enregistrement en mairie) et titulaires d'une carte de résident.",
+      "source": "V.A.3.c"
+     },
+     {
+      "id": "b19",
+      "type": "regle",
+      "titre": "2. L'obligation d'effectuer un apport",
+      "texte": "Chaque associé doit faire un apport réel (non fictif). Il souscrit d'abord (s'engage à apporter), puis libère (réalise l'apport). Trois types : numéraire, nature, industrie.",
+      "source": "V.B"
+     },
+     {
+      "id": "b20",
+      "type": "tableau",
+      "titre": "La libération des apports en numéraire",
+      "texte": "Dépôt des fonds à la Caisse des dépôts, chez un notaire ou sur un compte bancaire dans les 8 jours de leur réception ; retrait sur présentation du certificat du greffier constatant l'immatriculation au RCS.",
+      "colonnes": [
+       "Forme",
+       "Libération minimale",
+       "Solde"
+      ],
+      "lignes": [
+       [
+        "SNC, SCS, société civile",
+        "Librement organisée par les statuts",
+        "Sur appel de la gérance"
+       ],
+       [
+        "SARL",
+        "1/5 du montant des apports en numéraire",
+        "Dans les 5 ans de l'immatriculation au RCS, sur appel de la gérance"
+       ],
+       [
+        "SA",
+        "1/2 du nominal des actions en numéraire",
+        "Dans les 5 ans de l'immatriculation, sur appel du CA ou du directoire"
+       ]
+      ],
+      "source": "V.B.1"
+     },
+     {
+      "id": "b21",
+      "type": "definition",
+      "titre": "Apport en nature",
+      "texte": "Apport d'un bien autre que de l'argent, susceptible d'une évaluation financière : meuble corporel (ex. : une machine), meuble incorporel (ex. : un brevet), immeuble (ex. : terrain, bâtiment). Il est intégralement libéré dès la constitution.",
+      "source": "V.B.2.a"
+     },
+     {
+      "id": "b22",
+      "type": "tableau",
+      "titre": "Les modalités de l'apport en nature",
+      "colonnes": [
+       "Modalité",
+       "Régime"
+      ],
+      "lignes": [
+       [
+        "Pleine propriété",
+        "Propriété transférée à la société au jour de son immatriculation ; d'ici là l'apporteur conserve le bien. Il doit la garantie d'éviction et des vices cachés. Publicité pour certains biens (immeuble : acte authentique publié au service de la publicité foncière, « conservation des hypothèques » dans le cours)."
+       ],
+       [
+        "Jouissance",
+        "Bien mis à disposition pour une durée ; l'apporteur reste propriétaire et supporte en principe les risques de perte ou de détérioration."
+       ],
+       [
+        "Usufruit",
+        "L'associé apporte l'usufruit (usus et fructus) et garde la nue-propriété (abusus) ; il reçoit des droits sociaux en pleine propriété."
+       ]
+      ],
+      "source": "V.B.2.b"
+     },
+     {
+      "id": "b23",
+      "type": "regle",
+      "titre": "L'évaluation des apports en nature",
+      "texte": "Les associés fixent librement la valeur (l'apporteur ne vote pas). Risque de surévaluation, contraire à l'égalité entre associés et au gage des créanciers. Commissaire aux apports obligatoire de façon systématique en SA et SCA, sous conditions en SARL et SAS. Les associés peuvent, à l'unanimité, écarter l'évaluation du commissaire : ils sont alors solidairement responsables pendant 5 ans envers les tiers de la valeur attribuée, et s'exposent à des sanctions pénales.",
+      "source": "V.B.2.c",
+      "tombe": [
+       "so-2022-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b24",
+      "type": "conditions",
+      "titre": "Dispense de commissaire aux apports (SAS, SARL ; corrigé)",
+      "items": [
+       "Décision unanime des associés",
+       "Aucun apport en nature d'une valeur supérieure à 30 000 €",
+       "Et valeur totale des apports en nature inférieure ou égale à la moitié du capital"
+      ],
+      "source": "partie pratique, applications 1 et 3",
+      "tombe": [
+       "so-2022-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b25",
+      "type": "definition",
+      "titre": "Apport en industrie",
+      "texte": "Apport de connaissances techniques, de travail ou de services. Interdit dans certaines sociétés (ex. : SA ; dans la SCA pour les commanditaires). Il ne forme pas le capital mais donne des titres ouvrant droit aux bénéfices et à l'actif net et obligeant à contribuer aux pertes. Sauf clause contraire, la part de l'apporteur en industrie est égale à celle de l'associé qui a le moins apporté. Il vote aux décisions collectives. Ses parts sont intransmissibles (annulées à son décès), incessibles et ne peuvent pas être nanties.",
+      "source": "V.B.3"
+     },
+     {
+      "id": "b26",
+      "type": "tableau",
+      "titre": "Les régimes matrimoniaux",
+      "texte": "Chaque époux peut être associé de toute société s'il ne porte pas atteinte à l'intérêt familial.",
+      "colonnes": [
+       "Régime",
+       "Nature",
+       "Apport en société"
+      ],
+      "lignes": [
+       [
+        "Séparation de biens",
+        "Conventionnel : chaque bien appartient à l'époux qui l'acquiert",
+        "Libre"
+       ],
+       [
+        "Communauté réduite aux acquêts",
+        "Légal (sans contrat de mariage) : biens propres (avant le mariage, dons et legs) et biens communs (acquis à titre onéreux pendant le mariage)",
+        "Biens propres : libre. Biens communs : pas libre"
+       ],
+       [
+        "Participation aux acquêts",
+        "Conventionnel : séparation pendant le mariage ; à la dissolution, les acquêts sont partagés par moitié",
+        "Libre"
+       ],
+       [
+        "Communauté universelle",
+        "Conventionnel : tous les biens sont communs",
+        "Pas libre"
+       ]
+      ],
+      "source": "V.B.4.a",
+      "tombe": [
+       "so-2023-d3-q3-1"
+      ]
+     },
+     {
+      "id": "b27",
+      "type": "regle",
+      "titre": "Apporter un bien commun",
+      "texte": "Bien professionnel ou détenu individuellement : apport en principe libre. Fonds de commerce, immeuble, parts sociales : autorisation du conjoint, à peine de nullité de l'apport. Autres biens communs apportés à une société à parts sociales (SARL, SNC, SCS) : l'époux apporteur doit avertir son conjoint et le justifier dans l'acte, à peine de nullité. Sociétés par actions : pas d'obligation d'information. Action en nullité : 2 ans à compter du jour où le conjoint a connaissance de l'acte, et au plus tard 2 ans après la dissolution de la communauté (art. 1427 C. civ.).",
+      "article": "Art. 1832-2 et 1427 C. civ. (cités dans le corrigé)",
+      "source": "V.B.4.a",
+      "tombe": [
+       "so-2023-d3-q3-1"
+      ]
+     },
+     {
+      "id": "b28",
+      "type": "tableau",
+      "titre": "Conséquences de l'apport d'un bien commun sur la qualité d'associé",
+      "colonnes": [
+       "Société",
+       "Un seul époux apporte",
+       "Les deux époux apportent"
+      ],
+      "lignes": [
+       [
+        "À parts sociales",
+        "L'autre époux peut revendiquer la qualité d'associé pour la moitié des parts. Au moment de l'apport : l'agrément de l'apporteur vaut agrément pour lui. Plus tard, en cours de vie sociale : les clauses d'agrément lui sont opposables (l'époux associé ne vote pas). S'il a renoncé, il ne peut plus revendiquer.",
+        "Chacun est associé pour la moitié des parts"
+       ],
+       [
+        "Par actions",
+        "Seul l'apporteur est associé, pas de revendication ; les dividendes restent des biens communs",
+        "Chacun est associé (actions en indivision)"
+       ]
+      ],
+      "source": "V.B.4.b et corrigé",
+      "tombe": [
+       "so-2023-d3-q3-1"
+      ]
+     },
+     {
+      "id": "b29",
+      "type": "exemple",
+      "texte": "SARL Bioskin : Anne Paude, mariée sous le régime légal, apporte 10 000 € communs en 2006 après avoir informé son mari, sans son accord. L'accord n'était pas requis (simple information) et l'action est prescrite : pas de nullité. Son mari peut revendiquer 50 des 100 parts, mais il doit être agréé par Liria Balkan et Redouane Markaf (100 parts chacun), qui soutiennent Anne : le risque est faible. SNC Deshorts : Henri apporte des marchandises communes sans informer Hélène : sa nullité est prescrite (plus de 2 ans), mais elle peut revendiquer la qualité d'associé tant qu'ils sont mariés.",
+      "source": "partie pratique, applications 2 et 4",
+      "tombe": [
+       "so-2023-d3-q3-1"
+      ]
+     },
+     {
+      "id": "b30",
+      "type": "regle",
+      "titre": "Le capital social",
+      "texte": "Formé des apports en numéraire et en nature ; mention obligatoire des statuts ; il peut être augmenté ou réduit. Divisé en parts sociales ou en actions attribuées en contrepartie des apports, qui mesurent le pouvoir de décision.",
+      "source": "V.B.5"
+     },
+     {
+      "id": "b31",
+      "type": "regle",
+      "titre": "Le capital variable",
+      "texte": "Il peut augmenter ou diminuer à tout moment si les statuts le prévoient ; ils fixent un plancher (minimum en dessous duquel il ne peut être réduit) et un plafond (au-delà, une AGE doit décider l'augmentation). Intérêt : aucune formalité tant qu'on reste entre ces limites. Les SA ne peuvent pas être à capital variable, sauf SICAV et coopératives.",
+      "source": "V.B.5"
+     },
+     {
+      "id": "b32",
+      "type": "piege",
+      "texte": "Ne pas confondre capital social et capitaux propres. Capitaux propres = capital social + réserves + report à nouveau + bénéfice de l'exercice (ou − pertes).",
+      "source": "V.B.5"
+     },
+     {
+      "id": "b33",
+      "type": "exemple",
+      "texte": "Spirul'IN (SAS) : Tony apporte des instruments (2 000 €) et 2 000 € ; Hakim un local reçu par succession (10 000 €) ; Sarah, mineure, 1 000 € par son tuteur Hakim ; Louise son travail (5 000 €, apport en industrie admis en SAS si les statuts le prévoient). Capital = 2 000 + 2 000 + 10 000 + 1 000 = 15 000 € (l'industrie n'entre pas dans le capital). Bénéfices sans clause : Tony 4 000/20 000 = 20 %, Hakim 50 %, Sarah 5 %, Louise 25 %. Apports en nature = 12 000 € > moitié du capital (7 500 €) : commissaire aux apports obligatoire. La volonté ne suffit pas : il faut l'immatriculation.",
+      "source": "partie pratique, application 3",
+      "tombe": [
+       "so-2022-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b34",
+      "type": "exemple",
+      "texte": "SNC Deshorts à la constitution (parts de 100 €) : Marc, véhicule = 80 parts (8 000 €) ; Henri, marchandises = 100 parts (10 000 €), plus 40 parts d'industrie. Bilan : immobilisations 10 000 + marchandises 8 000 = 18 000 ; capital 18 000 (le corrigé inverse les montants du véhicule et des marchandises).",
+      "source": "partie pratique, application 4"
+     },
+     {
+      "id": "b35",
+      "type": "regle",
+      "titre": "3. Une entreprise commune",
+      "texte": "Elle concerne l'objet du contrat, l'activité choisie par les associés, qui doit prendre en compte ses enjeux sociaux et environnementaux.",
+      "source": "V.C"
+     },
+     {
+      "id": "b36",
+      "type": "regle",
+      "titre": "4. Le partage du résultat",
+      "texte": "Partage du bénéfice ou réalisation d'économies, selon les statuts ; à défaut, proportionnellement à la part dans le capital. Clause léonine interdite : bénéfices ou économies réservés à un seul associé, ou un associé totalement écarté. Les bénéfices distribués sont des dividendes (rémunération des capitaux investis) ; la distribution n'est pas systématique : l'assemblée peut mettre en réserve.",
+      "source": "V.D"
+     },
+     {
+      "id": "b37",
+      "type": "regle",
+      "titre": "5. La contribution aux pertes",
+      "texte": "Rapports des associés avec la société, à la liquidation, quand l'actif ne suffit pas à payer les créanciers. Sociétés de capitaux : limitée aux apports ; sociétés de personnes : illimitée (jusque dans le patrimoine personnel). Clauses léonines interdites (écarter un associé des pertes ou lui faire supporter toutes les pertes). Les associés ne peuvent pas décider une contribution immédiate aux pertes sans accord unanime : les pertes vont en report à nouveau négatif.",
+      "source": "V.E et application 5"
+     },
+     {
+      "id": "b38",
+      "type": "tableau",
+      "titre": "Contribution aux pertes ≠ obligation aux dettes",
+      "colonnes": [
+       "",
+       "Contribution aux pertes",
+       "Obligation aux dettes sociales"
+      ],
+      "lignes": [
+       [
+        "Rapports",
+        "Associés / société",
+        "Associés / tiers créanciers"
+       ],
+       [
+        "Quand",
+        "À la liquidation",
+        "Quand la société, mise en demeure en vain, ne paie pas"
+       ],
+       [
+        "Étendue",
+        "Limitée ou illimitée selon la forme",
+        "Indéfinie dans certaines sociétés : biens personnels saisissables"
+       ],
+       [
+        "Modalité",
+        "",
+        "Solidaire (un associé peut être poursuivi pour le tout, puis recours contre les autres : action récursoire) ou conjointe (chacun selon sa part du capital)"
+       ]
+      ],
+      "source": "V.E"
+     },
+     {
+      "id": "b39",
+      "type": "exemple",
+      "titre": "Exemple corrigé du cours",
+      "texte": "SCM Tex, capital 10 000 € : A 80 %, B 20 % ; dette de 15 000 € impayée après mise en demeure. Associés de SCM tenus indéfiniment et conjointement : le créancier doit diviser ses recours. A paie 12 000 €, B 3 000 €.",
+      "source": "V.E"
+     }
+    ]
+   },
+   {
+    "titre": "V. Les nullités",
+    "blocs": [
+     {
+      "id": "b40",
+      "type": "tableau",
+      "titre": "Nullité pour non-respect des conditions générales",
+      "colonnes": [
+       "Cause",
+       "Nature et régime",
+       "Sociétés concernées"
+      ],
+      "lignes": [
+       [
+        "Défaut ou vice du consentement, incapacité",
+        "Nullité relative : protège un intérêt particulier ; seule la personne protégée agit ; confirmation possible (ex. : par le représentant légal d'un mineur). Prescription 3 ans à compter du jour où la nullité est encourue.",
+        "Pas les SARL ni les sociétés par actions, sauf si tous les associés fondateurs sont atteints"
+       ],
+       [
+        "Défaut d'objet, objet illicite ou immoral",
+        "Nullité absolue : protège l'intérêt général ; toute personne ayant un intérêt légitime (ex. : un créancier) et le ministère public peuvent agir ; pas de confirmation. Prescription 3 ans.",
+        "Toutes les sociétés"
+       ]
+      ],
+      "source": "VI.A.1"
+     },
+     {
+      "id": "b41",
+      "type": "liste",
+      "titre": "Autres causes de nullité",
+      "items": [
+       "Moins de deux associés : toutes les sociétés sauf SASU et EURL ; prescription 3 ans.",
+       "Apport fictif, absence d'affectio societatis : uniquement SNC et SCS ; prescription 3 ans. Le défaut d'intérêt commun est aussi sanctionné par la nullité.",
+       "Disposition expresse de la loi : défaut de formalités de publicité, uniquement SNC et SCS.",
+       "Fraude (origine jurisprudentielle) : tous les associés doivent y avoir participé ; pas pour les SARL et sociétés par actions."
+      ],
+      "source": "VI.A.2 à 4"
+     },
+     {
+      "id": "b42",
+      "type": "regle",
+      "titre": "Les effets de la nullité",
+      "texte": "Régularisation possible de toutes les nullités (sauf objet illicite ou immoral) jusqu'au jugement ; le tribunal peut accorder un délai. Pas d'effet rétroactif : la nullité ne joue que pour l'avenir. Les engagements pris par les dirigeants sont maintenus (sauf pour l'incapable ou la victime d'un vice). Les créanciers sont payés, le liquidateur rembourse le capital, l'actif net est partagé comme les bénéfices ; l'incapable ou la victime d'un vice peut reprendre son apport.",
+      "source": "VI.B"
+     },
+     {
+      "id": "b43",
+      "type": "exemple",
+      "texte": "SARL Food&Co : Olivier invoque le dol de son coassocié. En SARL, seules l'illicéité de l'objet et l'incapacité de tous les fondateurs entraînent la nullité : pas d'annulation. En SNC, le dol aurait pu conduire à la nullité (de même l'absence d'affectio societatis, si elle existe dès la constitution). Délai de 3 ans non expiré (société créée il y a 2 ans). Sur les pertes de 2 000 € : rien à payer à l'approbation des comptes, report à nouveau déficitaire, pas de dividende, comptes publiés.",
+      "source": "partie pratique, application 5"
+     },
+     {
+      "id": "b44",
+      "type": "exemple",
+      "texte": "Application 1 : sept futurs associés dont un expert-comptable (incompatibilité), un mineur émancipé sans capacité commerciale et une personne interdite de commerce : pas de société de personnes. Un apport en industrie (M. Starz) exclut la SA ; restent la SAS, la SARL ou la SCA (l'apporteur en industrie y serait commandité). Apport d'un local de 200 000 € : commissaire aux apports.",
+      "source": "partie pratique, application 1"
+     },
+     {
+      "id": "b45",
+      "type": "piege",
+      "texte": "En SARL et dans les sociétés par actions, ni le dol ni l'absence d'affectio societatis n'entraînent la nullité de la société.",
+      "source": "application 5"
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Associés minimum SARL / SCA",
+    "valeur": "2 / 4",
+    "source": "V.A.1"
+   },
+   {
+    "libelle": "Mineur émancipé",
+    "valeur": "16 ans révolus",
+    "source": "IV.B.1"
+   },
+   {
+    "libelle": "Libération numéraire SARL",
+    "valeur": "1/5 à la souscription, solde dans les 5 ans",
+    "source": "V.B.1"
+   },
+   {
+    "libelle": "Libération numéraire SA",
+    "valeur": "1/2 du nominal, solde dans les 5 ans",
+    "source": "V.B.1"
+   },
+   {
+    "libelle": "Dépôt des fonds",
+    "valeur": "dans les 8 jours de leur réception",
+    "source": "V.B.1"
+   },
+   {
+    "libelle": "Dispense de commissaire aux apports (SARL, SAS)",
+    "valeur": "aucun apport > 30 000 € et total ≤ 1/2 du capital, unanimité",
+    "source": "pratique"
+   },
+   {
+    "libelle": "Responsabilité si évaluation du commissaire écartée",
+    "valeur": "solidaire, 5 ans",
+    "source": "V.B.2.c"
+   },
+   {
+    "libelle": "Nullité de l'apport d'un bien commun",
+    "valeur": "2 ans dès la connaissance, au plus tard 2 ans après la dissolution de la communauté",
+    "source": "V.B.4"
+   },
+   {
+    "libelle": "Prescription de l'action en nullité de la société",
+    "valeur": "3 ans à compter du jour où elle est encourue",
+    "source": "VI.A"
+   },
+   {
+    "libelle": "Majeurs protégés",
+    "valeur": "4 régimes depuis l'ordonnance du 15 octobre 2015",
+    "source": "IV.B.2"
+   },
+   {
+    "libelle": "Capacité commerciale du mineur émancipé",
+    "valeur": "loi du 15 juin 2010",
+    "source": "V.A.3.b"
+   },
+   {
+    "libelle": "Loi PACTE",
+    "valeur": "22 mai 2019 (art. 1833 C. civ.)",
+    "source": "III.A"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-02-c01",
+   "niveau": "noyau",
+   "type": "article",
+   "recto": "Quel article définit la société ?",
+   "verso": "L'article 1832 du Code civil.",
+   "source": "I"
+  },
+  {
+   "id": "so-02-c02",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Quels sont les 5 éléments constitutifs de la société selon l'art. 1832 ?",
+   "verso": "Des associés, des apports, une entreprise commune, le partage du résultat, la contribution aux pertes.",
+   "source": "V"
+  },
+  {
+   "id": "so-02-c03",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Définition de l'affectio societatis ?",
+   "verso": "La volonté des associés de collaborer sur un pied d'égalité à l'œuvre commune.",
+   "source": "V"
+  },
+  {
+   "id": "so-02-c04",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Conception moderne de l'intérêt social ?",
+   "verso": "Intérêt propre de la société, intégrant salariés, associés, clients, banques, et visant sa pérennité.",
+   "source": "III.A"
+  },
+  {
+   "id": "so-02-c05",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qu'est-ce qu'un abus de majorité ?",
+   "verso": "Une décision imposée par les majoritaires, contraire à l'intérêt social, qui les favorise au détriment des minoritaires.",
+   "source": "III.C",
+   "tombe": [
+    "so-2023-d1-q1-3"
+   ]
+  },
+  {
+   "id": "so-02-c06",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Exemple d'abus de minorité ?",
+   "verso": "Voter contre une augmentation de capital nécessaire à la continuité de l'exploitation.",
+   "source": "III.C",
+   "tombe": [
+    "so-2023-d1-q1-3"
+   ]
+  },
+  {
+   "id": "so-02-c07",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Que peut faire le juge face à un abus de minorité ?",
+   "verso": "Nommer un mandataire chargé de voter à la place de l'associé fautif (ou annuler la délibération selon l'abus).",
+   "source": "III.C.2",
+   "tombe": [
+    "so-2023-d1-q1-3"
+   ]
+  },
+  {
+   "id": "so-02-c08",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Un dirigeant agit contre l'intérêt social : conséquence ?",
+   "verso": "C'est une faute de gestion, juste motif de révocation.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-02-c09",
+   "niveau": "noyau",
+   "type": "article",
+   "recto": "Quelles sont les 3 conditions de validité d'un contrat (art. 1128) ?",
+   "verso": "Consentement, capacité, contenu licite et certain.",
+   "source": "IV"
+  },
+  {
+   "id": "so-02-c10",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Conditions du dol ?",
+   "verso": "Manœuvres, mensonges ou dissimulation intentionnelle ; intention de tromper ; sur un élément déterminant ; pour obtenir le consentement.",
+   "source": "IV.A"
+  },
+  {
+   "id": "so-02-c11",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Libération minimale des apports en numéraire en SARL et en SA ?",
+   "verso": "SARL : 1/5 ; SA : 1/2 du nominal ; solde dans les 5 ans de l'immatriculation.",
+   "source": "V.B.1"
+  },
+  {
+   "id": "so-02-c12",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Dans quel délai déposer les fonds reçus ?",
+   "verso": "Dans les 8 jours de leur réception.",
+   "source": "V.B.1"
+  },
+  {
+   "id": "so-02-c13",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Quand peut-on se passer d'un commissaire aux apports en SARL ou SAS ?",
+   "verso": "À l'unanimité, si aucun apport en nature ne dépasse 30 000 € et si leur total ne dépasse pas la moitié du capital.",
+   "source": "pratique",
+   "tombe": [
+    "so-2022-d1-q1-3"
+   ]
+  },
+  {
+   "id": "so-02-c14",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "L'apport en industrie entre-t-il dans le capital ?",
+   "verso": "Non, mais il donne des titres ouvrant droit aux bénéfices et obligeant aux pertes.",
+   "source": "V.B.3"
+  },
+  {
+   "id": "so-02-c15",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Part de l'apporteur en industrie si les statuts sont muets ?",
+   "verso": "Celle de l'associé qui a le moins apporté.",
+   "source": "V.B.3"
+  },
+  {
+   "id": "so-02-c16",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Apport de biens communs à une SARL : accord ou information du conjoint ?",
+   "verso": "Information, justifiée dans l'acte, à peine de nullité (accord seulement pour fonds de commerce, immeuble, parts sociales).",
+   "source": "V.B.4",
+   "tombe": [
+    "so-2023-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-02-c17",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Délai de l'action en nullité d'un apport de biens communs ?",
+   "verso": "2 ans dès que le conjoint a connaissance de l'acte, au plus tard 2 ans après la dissolution de la communauté.",
+   "source": "V.B.4",
+   "tombe": [
+    "so-2023-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-02-c18",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Le conjoint de l'apporteur de biens communs à une SARL peut-il devenir associé ?",
+   "verso": "Oui, en revendiquant la moitié des parts ; s'il le fait après l'apport, les clauses d'agrément lui sont opposables.",
+   "source": "V.B.4.b",
+   "tombe": [
+    "so-2023-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-02-c19",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : capital social et capitaux propres, c'est la même chose.",
+   "verso": "Faux : capitaux propres = capital + réserves + report à nouveau ± résultat.",
+   "source": "V.B.5"
+  },
+  {
+   "id": "so-02-c20",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qu'est-ce qu'une clause léonine ?",
+   "verso": "Une clause qui attribue tout le bénéfice à un associé, en exclut un, ou fait supporter toutes les pertes à un seul ou l'en exonère.",
+   "source": "V.D"
+  },
+  {
+   "id": "so-02-c21",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Obligation aux dettes solidaire ou conjointe ?",
+   "verso": "Solidaire : un associé peut être poursuivi pour le tout ; conjointe : chacun selon sa part du capital.",
+   "source": "V.E"
+  },
+  {
+   "id": "so-02-c22",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Prescription de l'action en nullité de la société ?",
+   "verso": "3 ans à compter du jour où la nullité est encourue.",
+   "source": "VI.A"
+  },
+  {
+   "id": "so-02-c23",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : le dol permet d'annuler une SARL.",
+   "verso": "Faux : en SARL, seules l'illicéité de l'objet et l'incapacité de tous les fondateurs.",
+   "source": "application 5"
+  },
+  {
+   "id": "so-02-c24",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "La nullité d'une société est-elle rétroactive ?",
+   "verso": "Non : elle ne joue que pour l'avenir.",
+   "source": "VI.B"
+  },
+  {
+   "id": "so-02-c25",
+   "niveau": "bonus",
+   "type": "condition",
+   "recto": "Qui n'a pas la capacité commerciale ?",
+   "verso": "Mineurs non émancipés, majeurs en curatelle ou tutelle, professions incompatibles, personnes interdites.",
+   "source": "V.A.3"
+  },
+  {
+   "id": "so-02-c26",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Une SA peut-elle être à capital variable ?",
+   "verso": "Non, sauf SICAV et coopératives.",
+   "source": "V.B.5"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Abus de majorité : décision contraire à l'intérêt social prise dans l'unique dessein de favoriser les majoritaires",
+   "question": "Augmentation de la rémunération du gérant majoritaire : abus de majorité ? (Cass. com. 15 janv. 2020)",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "so-2023-d1-q1-3",
+   "fois": 1
+  },
+  {
+   "regle": "Apport de biens communs : information du conjoint (art. 1832-2 C. civ.), nullité, revendication de la qualité d'associé",
+   "question": "Procédure pour apporter des biens communs ; risques en cas de non-respect.",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.1",
+   "ref": "so-2023-d3-q3-1",
+   "fois": 1
+  },
+  {
+   "regle": "Évaluation des apports en nature : commissaire aux apports et cas de dispense",
+   "question": "L'apport en nature aurait-il dû être évalué par un commissaire aux apports ?",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "so-2022-d1-q1-3",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "Art. 1832 C. civ. : 5 éléments constitutifs ; contrat et institution à la fois."
+  },
+  {
+   "texte": "Intérêt social moderne (art. 1833, loi PACTE) ; abus de majorité / minorité sanctionnés par le juge (annulation, mandataire)."
+  },
+  {
+   "texte": "Art. 1128 et 1130 C. civ. : consentement sans vice, capacité, contenu licite et certain ; mineurs et majeurs protégés."
+  },
+  {
+   "texte": "Apports : numéraire (SARL 1/5, SA 1/2, solde en 5 ans), nature (commissaire aux apports : 30 000 € et moitié du capital), industrie (hors capital)."
+  },
+  {
+   "texte": "Biens communs : information du conjoint (accord pour fonds, immeuble, parts), nullité en 2 ans, revendication de la moitié des parts."
+  },
+  {
+   "texte": "Partage des bénéfices sans clause léonine ; contribution aux pertes ≠ obligation aux dettes (solidaire ou conjointe)."
+  },
+  {
+   "texte": "Nullités : relatives ou absolues, 3 ans, régularisables, sans effet rétroactif ; en SARL et société par actions, causes très limitées."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Définition, nature, intérêt social et abus",
+   "parties": "I à III"
+  },
+  {
+   "titre": "Validité du contrat : consentement, capacité, objet",
+   "parties": "IV"
+  },
+  {
+   "titre": "Associés et apports (dont régimes matrimoniaux)",
+   "parties": "V.A et V.B"
+  },
+  {
+   "titre": "Capital, résultat, pertes et nullités",
+   "parties": "V.B.5 à VI"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-02-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 2 · La société-contrat",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Constituer la SARL Atelier Brie",
+     "points": 11,
+     "contexte": "Karim, Justine et Maëlle créent la SARL Atelier Brie, qui fabriquera des meubles en bois recyclé à Meaux. Karim, marié sans contrat de mariage, apporte 12 000 € prélevés sur le compte joint du couple ; il n'en a rien dit à son épouse Sonia. Justine apporte une raboteuse et une scie à ruban estimées ensemble à 24 000 € et 6 000 € en numéraire. Maëlle, ébéniste, n'a pas d'argent : elle propose d'apporter son savoir-faire. Les statuts prévoient que Karim recevra 90 % des bénéfices « en raison de son rôle de gérant ». Les associés comptent libérer 1 000 € seulement sur les 18 000 € en numéraire.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 2,
+       "texte": "Qualifier chacun des apports et déterminer le montant du capital social."
+      },
+      {
+       "num": "1.2",
+       "points": 2,
+       "texte": "Vérifier si l'apport de la machine de Justine doit être évalué par un commissaire aux apports."
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Analyser la régularité de l'apport de Karim et ses conséquences pour Sonia."
+      },
+      {
+       "num": "1.4",
+       "points": 2,
+       "texte": "Apprécier la clause sur la répartition des bénéfices."
+      },
+      {
+       "num": "1.5",
+       "points": 2,
+       "texte": "Indiquer si la libération prévue des apports en numéraire est régulière."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Un vote contesté",
+     "points": 9,
+     "contexte": "Dix ans plus tard, Karim et Justine détiennent ensemble 80 % des parts de l'Atelier Brie. Depuis trois exercices, malgré des bénéfices réguliers (document 1), l'assemblée met tout le résultat en réserve sans projet d'investissement, alors que la rémunération des deux gérants a triplé. Maëlle, minoritaire, envisage d'agir en justice. De son côté, elle a refusé de voter une augmentation de capital que la banque exige pour accorder un prêt indispensable à la poursuite de l'activité.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 4,
+       "texte": "Apprécier si la décision de mise en réserve peut être contestée par Maëlle."
+      },
+      {
+       "num": "2.2",
+       "points": 3,
+       "texte": "Analyser le refus de Maëlle de voter l'augmentation de capital et la réponse possible du juge."
+      },
+      {
+       "num": "2.3",
+       "points": 2,
+       "texte": "Expliquer pourquoi Maëlle ne pourrait pas obtenir l'annulation de la société en invoquant aujourd'hui une erreur sur la personne de Karim lors de la constitution (la méthodologie du cas pratique n'est pas exigée)."
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Résultats et décisions de l'Atelier Brie",
+       "lignes": [
+        [
+         "N-2",
+         "85 000 €",
+         "Mise en réserve totale",
+         "60 000 €"
+        ],
+        [
+         "N-1",
+         "90 000 €",
+         "Mise en réserve totale",
+         "120 000 €"
+        ],
+        [
+         "N",
+         "88 000 €",
+         "Mise en réserve totale",
+         "180 000 €"
+        ]
+       ],
+       "colonnes": [
+        "Exercice",
+        "Bénéfice",
+        "Décision d'affectation",
+        "Rémunération totale des 2 gérants"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : l'apport en numéraire est un apport d'argent ; l'apport en nature, celui d'un bien autre que l'argent susceptible d'évaluation ; l'apport en industrie, celui de connaissances ou de travail. Le capital est formé des seuls apports en numéraire et en nature.",
+      "Application : Karim (12 000 €) et Justine (6 000 €) font des apports en numéraire ; Justine fait aussi un apport en nature (machines, 24 000 €) ; Maëlle fait un apport en industrie, admis en SARL, qui n'entre pas dans le capital.",
+      "Conclusion : capital = 12 000 + 6 000 + 24 000 = 42 000 €."
+     ],
+     "bareme": "1 pt qualification, 1 pt capital."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : en SARL, le commissaire aux apports peut être écarté à l'unanimité si aucun apport en nature ne dépasse 30 000 € et si leur total ne dépasse pas la moitié du capital.",
+      "Application : l'apport de Justine vaut 24 000 € (≤ 30 000 €) mais il représente 24 000 / 42 000, soit plus de la moitié du capital (21 000 €).",
+      "Conclusion : le commissaire aux apports est obligatoire."
+     ],
+     "bareme": "1 pt règle (2 conditions), 1 pt application."
+    },
+    "1.3": {
+     "texte": [
+      "Problème : un époux marié sous le régime légal peut-il apporter seul des fonds communs à une SARL ?",
+      "Règle : les sommes acquises pendant le mariage sous le régime légal sont des biens communs. Pour apporter un bien commun (autre qu'un fonds, un immeuble ou des parts) à une société à parts sociales, l'époux doit avertir son conjoint et le justifier dans l'acte (art. 1832-2 C. civ.), à peine de nullité ; l'action se prescrit par 2 ans à compter de la connaissance de l'acte (art. 1427 C. civ.). Le conjoint peut revendiquer la qualité d'associé pour la moitié des parts ; au moment de l'apport, l'agrément de l'apporteur vaut pour lui, plus tard les clauses d'agrément lui sont opposables.",
+      "Application : les 12 000 € du compte joint sont communs ; la SARL émet des parts sociales ; Karim n'a pas informé Sonia.",
+      "Conclusion : Sonia peut demander la nullité de l'apport dans les 2 ans où elle en a connaissance, ou revendiquer la qualité d'associée pour la moitié des parts reçues par Karim."
+     ],
+     "bareme": "1 pt bien commun, 1 pt information et nullité, 1 pt revendication."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : les statuts répartissent librement les bénéfices, mais la clause léonine est interdite : un associé ne peut pas recevoir tout le bénéfice ni un autre en être totalement exclu.",
+      "Application : 90 % à Karim n'exclut ni Justine ni Maëlle et ne lui attribue pas la totalité du bénéfice.",
+      "Conclusion : la clause n'est pas léonine ; elle est valable, même si elle est très favorable à Karim (rien ne l'oblige à suivre les apports)."
+     ],
+     "bareme": "1 pt règle, 1 pt application."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : en SARL, au moins 1/5 des apports en numéraire est libéré à la souscription, le solde dans les 5 ans de l'immatriculation, sur appel de la gérance ; les fonds sont déposés dans les 8 jours.",
+      "Application : 1/5 de 18 000 € = 3 600 € ; 1 000 € ne suffit pas.",
+      "Conclusion : la libération prévue est irrégulière ; il faut libérer au moins 3 600 €."
+     ],
+     "bareme": "1 pt règle, 1 pt calcul et conclusion."
+    },
+    "2.1": {
+     "texte": [
+      "Problème : la mise en réserve systématique des bénéfices, alors que la rémunération des gérants majoritaires triple, est-elle un abus de majorité ?",
+      "Règle : il y a abus de majorité quand les majoritaires imposent une décision contraire à l'intérêt social, dans l'unique dessein de se favoriser au détriment des minoritaires. Le juge vérifie l'atteinte à l'intérêt social ; il peut annuler la délibération. La jurisprudence citée par les annales retient l'abus quand la rémunération des gérants explose alors que les dividendes sont supprimés sans politique d'investissement.",
+      "Application : Karim et Justine (80 %) privent Maëlle de dividendes depuis trois exercices sans projet d'investissement, tandis que leur rémunération passe de 60 000 € à 180 000 € : les bénéfices sont captés par les seuls gérants majoritaires.",
+      "Conclusion : Maëlle peut demander l'annulation des délibérations pour abus de majorité, et des dommages-intérêts."
+     ],
+     "bareme": "1 pt problème, 1 pt définition, 1 pt application, 1 pt sanction."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : l'abus de minorité consiste pour un minoritaire à bloquer une décision essentielle à la société, contrairement à l'intérêt social (ex. : voter contre une augmentation de capital nécessaire à la continuité de l'exploitation). Le juge peut nommer un mandataire chargé de voter à la place de l'associé.",
+      "Application : l'augmentation de capital conditionne un prêt indispensable à la poursuite de l'activité ; le refus de Maëlle peut la bloquer.",
+      "Conclusion : son refus peut être un abus de minorité ; le juge peut désigner un mandataire qui votera à sa place."
+     ],
+     "bareme": "1 pt règle, 1 pt application, 1 pt sanction."
+    },
+    "2.3": {
+     "texte": [
+      "En SARL, la nullité de la société ne peut résulter d'un vice du consentement que si tous les associés fondateurs en ont été atteints ; seule l'illicéité de l'objet (et l'incapacité de tous les fondateurs) peut l'entraîner.",
+      "De plus, l'action en nullité se prescrit par 3 ans à compter du jour où la nullité est encourue : la constitution date de dix ans, l'action serait prescrite."
+     ],
+     "bareme": "1 pt cause, 1 pt prescription."
+    }
+   },
+   "chapitres": [
+    "so-02"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Le cours range les règles d'apport des biens communs (autorisation, information) sous la communauté universelle.",
+   "raison": "Ces règles visent l'apport de biens communs, donc avant tout le régime légal de la communauté réduite aux acquêts (c'est d'ailleurs le cas de l'application 2). La fiche les présente pour tous les biens communs."
+  },
+  {
+   "texte": "Délai de l'action en nullité de l'apport d'un bien commun : le corrigé de l'application 2 écrit d'abord « trois ans après la dissolution de la communauté ».",
+   "raison": "La partie théorique et la suite du même corrigé indiquent deux ans (art. 1427 C. civ.). La fiche retient deux ans."
+  },
+  {
+   "texte": "Le cours parle de publication à la « Conservation des hypothèques ».",
+   "raison": "Ce service s'appelle aujourd'hui le service de la publicité foncière."
+  },
+  {
+   "texte": "Majeur sous curatelle : le cours dit à la fois qu'il est « assisté plutôt que représenté » et qu'il ne peut entrer dans une société que par son représentant.",
+   "raison": "Contradiction interne du cours : à vérifier avec le professeur."
+  },
+  {
+   "texte": "Application 4 (SNC Deshorts) : le bilan du corrigé place 10 000 € en immobilisations et 8 000 € en marchandises.",
+   "raison": "D'après l'énoncé, le véhicule vaut 8 000 € (80 parts) et les marchandises 10 000 € (100 parts) : le total de 18 000 € est juste, la répartition paraît inversée."
+  },
+  {
+   "texte": "Étrangers : l'Algérie figure dans la liste des exceptions du cours.",
+   "raison": "Point surprenant, à vérifier avec le professeur."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-02-fiche.pdf",
+  "tombe": "docs/so-02-tombe.pdf",
+  "sujet": "docs/so-02-sujet.pdf",
+  "corrige": "docs/so-02-corrige.pdf"
+ }
+}

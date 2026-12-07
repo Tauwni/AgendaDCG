@@ -1,0 +1,1644 @@
+{
+ "id": "so-08",
+ "matiere": "so",
+ "num": "8",
+ "titre": "La SAS",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 8 : la SAS pluripersonnelle (partie théorique, applications corrigées 1 à 6, application d'après sujet d'examen et application SAS Garon)"
+ },
+ "inventaire": {
+  "definitions": [
+   "SAS, pas d'offre au public [b1,b2]"
+  ],
+  "regles": [
+   "Validité, associés, capital [b3,b4]",
+   "Apports [b5]",
+   "Forme [b7]",
+   "Organes, nomination, cumul [b8,b9,b10]",
+   "Pouvoirs [b11,b12]",
+   "Rapport de gestion, rémunération [b14,b15]",
+   "Cessation, révocation, responsabilité [b16,b17,b18]",
+   "Décisions collectives [b20,b21]",
+   "Augmentation de capital [b24]",
+   "CAC [b26]",
+   "Conventions, expertise [b27,b31]",
+   "Clauses statutaires [b32,b33,b34]",
+   "Transformation, dissolution [b38,b39]"
+  ],
+  "exemples": [
+   "Fiesta & Co (capital, clause) [b6]",
+   "H5C [b13]",
+   "Garon [b19,b30,b37]",
+   "Application 1 [b22]",
+   "Loisirs Cuir [b23,b36]",
+   "Promtour [b25]",
+   "Aubrale [b28]",
+   "Mariage de Stéphane [b29]",
+   "Clause d'exclusion d'examen [b35]"
+  ],
+  "pieges": [
+   "Limitation de pouvoirs [b40]",
+   "Décisions imposées [b41]",
+   "Moitié / quart [b42]",
+   "Conditions anormales [b43]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": []
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "Présentation de la SAS",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "Société par actions simplifiée",
+      "texte": "Société de capitaux créée en 1994, d'une grande souplesse : liberté statutaire, avec seulement quelques règles imposées par la loi. Les associés (terme préféré à « actionnaires ») ne supportent les pertes qu'à concurrence de leurs apports.",
+      "source": "intro",
+      "tombe": [
+       "so-2024-d1-q1-4"
+      ]
+     },
+     {
+      "id": "b2",
+      "type": "regle",
+      "titre": "Pas d'offre au public",
+      "texte": "La SAS ne peut pas faire d'offre au public de titres financiers ni être admise aux négociations sur un marché réglementé. Elle peut toutefois faire certaines offres (art. L. 411-2 et L. 411-2-1 2° et 3° CMF).",
+      "article": "L. 411-2 CMF",
+      "source": "intro"
+     }
+    ]
+   },
+   {
+    "titre": "I. La constitution",
+    "blocs": [
+     {
+      "id": "b3",
+      "type": "regle",
+      "titre": "Conditions générales de validité",
+      "texte": "Consentement non vicié, capacité, contenu licite et certain. Capacité civile suffisante (comme en SA). Objet licite, mention obligatoire des statuts. SAS commerciale par la forme, que son objet soit civil ou commercial.",
+      "source": "I.A"
+     },
+     {
+      "id": "b4",
+      "type": "regle",
+      "titre": "Associés et capital",
+      "texte": "2 associés au moins, personnes physiques ou morales, pas de maximum. Pas de capital minimum : le montant, aussi modique soit-il, est indiqué dans les statuts et intégralement souscrit ; il est divisé en actions.",
+      "source": "I.B.1 et 2"
+     },
+     {
+      "id": "b5",
+      "type": "tableau",
+      "titre": "Les apports",
+      "colonnes": [
+       "Apport",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Numéraire",
+        "Libération d'au moins la moitié du nominal à la constitution ; le surplus en une ou plusieurs fois, sur appel du dirigeant, dans les 5 ans de l'immatriculation au RCS"
+       ],
+       [
+        "Nature",
+        "Libérés intégralement dès l'émission ; évalués en principe par un commissaire aux apports. Dispense par décision unanime des futurs associés (loi Sapin II 2016, décret du 25 avril 2017) si, cumulativement, aucun apport en nature ne dépasse 30 000 € et leur total ne dépasse pas la moitié du capital. Sans commissaire, ou si la valeur retenue diffère de la sienne, les associés sont solidairement responsables envers les tiers de la valeur retenue pendant 5 ans"
+       ],
+       [
+        "Industrie",
+        "Possibles : les statuts fixent les conditions de souscription et de répartition des actions et leurs droits ; les statuts fixent aussi un délai pour leur évaluation par un commissaire aux apports. Ces actions sont inaliénables et ne concourent pas à la formation du capital"
+       ]
+      ],
+      "source": "I.B.3 et application 4"
+     },
+     {
+      "id": "b6",
+      "type": "exemple",
+      "titre": "Application 4 · Fiesta & Co",
+      "texte": "SAS Fiesta & Co (Ylias, Stéphane, Léo, organisation d'événements) : Ylias apporte 1 000 € en numéraire, Stéphane un ordinateur et des logiciels évalués 800 €, Léo son expérience et son carnet d'adresses (500 €). Capital = 1 800 € (pas de minimum) ; Ylias libère immédiatement 500 € ; l'apport de Stéphane (800 €) ne dépasse ni 30 000 € ni la moitié du capital : pas de commissaire aux apports obligatoire ; l'apport de Léo est en industrie : prévu par les statuts et évalué dans le délai choisi. Clause de répartition : 180 actions de 10 € (100 à Ylias, 80 à Stéphane) ; 50 actions émises en rémunération de l'industrie de Léo, hors capital. La répartition ne doit pas être léonine (sinon clause réputée non écrite).",
+      "source": "application 4"
+     },
+     {
+      "id": "b7",
+      "type": "liste",
+      "titre": "Conditions de forme (formalités classiques)",
+      "items": [
+       "Signature des statuts",
+       "Enregistrement à la recette des impôts",
+       "Avis dans un JAL",
+       "Immatriculation au RCS",
+       "Insertion au BODACC"
+      ],
+      "source": "I et tableau « L'essentiel »"
+     }
+    ]
+   },
+   {
+    "titre": "II.A. Les dirigeants",
+    "blocs": [
+     {
+      "id": "b8",
+      "type": "regle",
+      "titre": "Les organes de direction",
+      "texte": "La loi impose un président, qui représente la société. Il peut être assisté d'un ou plusieurs directeurs généraux (DG) ou directeurs généraux délégués (DGD), dont les pouvoirs sont fixés par les statuts. Les statuts peuvent créer d'autres organes (comité de direction, conseil d'administration, conseil de surveillance) en fixant nomination, cessation et attributions.",
+      "article": "L. 227-6 C. com.",
+      "source": "II.A.1",
+      "tombe": [
+       "so-2020-d1-q1-1",
+       "so-2024-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b9",
+      "type": "regle",
+      "titre": "Nomination",
+      "texte": "Dirigeants personnes physiques ou morales (sauf clause contraire), associés ou non. Pas d'incompatibilité ni d'interdiction de gérer ; mineurs non émancipés et majeurs sous tutelle ou curatelle exclus. Les statuts peuvent exiger des qualités ; ils fixent librement les modalités de nomination, l'âge (pas de limite sauf clause), la durée du mandat et la rémunération. Nomination publiée aux conditions habituelles.",
+      "source": "II.A.2.a et tableau"
+     },
+     {
+      "id": "b10",
+      "type": "conditions",
+      "titre": "Cumul mandat social et contrat de travail",
+      "texte": "Cumul de mandats dans plusieurs SAS : illimité (sauf clause). Le cumul avec un contrat de travail est possible aux conditions habituelles ; le tableau du cours le soumet à la procédure des conventions réglementées.",
+      "items": [
+       "Emploi effectif",
+       "Fonctions techniques distinctes du mandat",
+       "Lien de subordination : le dirigeant ne doit donc pas être associé majoritaire"
+      ],
+      "source": "II.A.2.b",
+      "tombe": [
+       "so-2024-d2-q2-3"
+      ]
+     },
+     {
+      "id": "b11",
+      "type": "regle",
+      "titre": "Pouvoirs du président",
+      "texte": "Il représente la société envers les tiers, dans la limite de l'objet social et sous réserve des pouvoirs que la loi attribue aux assemblées ; il est investi des pouvoirs les plus étendus pour agir en toutes circonstances au nom de la société et agit dans l'intérêt social. Les statuts peuvent limiter ses pouvoirs. Envers les tiers : société engagée même par les actes hors objet social, sauf mauvaise foi du tiers ; clauses limitatives inopposables aux tiers.",
+      "article": "L. 227-6 C. com.",
+      "source": "II.A.3.a et application 3",
+      "tombe": [
+       "so-2020-d1-q1-1",
+       "so-2024-d1-q1-1",
+       "so-2020-d1-q1-4"
+      ]
+     },
+     {
+      "id": "b12",
+      "type": "regle",
+      "titre": "Pouvoirs des DG et DGD",
+      "texte": "Fixés par les statuts ; ils peuvent recevoir un pouvoir de représentation identique à celui du président : la SAS a alors plusieurs représentants légaux, à condition que ces dirigeants soient mentionnés au RCS.",
+      "source": "II.A.3.b et application 3",
+      "tombe": [
+       "so-2020-d1-q1-1",
+       "so-2024-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b13",
+      "type": "exemple",
+      "titre": "Application 3 · H5C",
+      "texte": "H5C, SARL transformée en SAS le 9 novembre 2018 (capital 5 000 €, 500 actions de 50 €, conseil en patrimoine) : transformation à l'unanimité des associés ; Laure Dubus, présidente pour une durée indéterminée, est représentante légale ; Antoine Dubus, DG, a les mêmes pouvoirs car les statuts le prévoient et il est mentionné au RCS ; la clause soumettant les transferts entre associés à l'agrément préalable du président est une clause d'agrément (organe compétent : le président).",
+      "source": "application 3"
+     },
+     {
+      "id": "b14",
+      "type": "regle",
+      "titre": "Rapport de gestion",
+      "texte": "Depuis la loi du 10 août 2018 (État au service d'une société de confiance), pas de rapport de gestion obligatoire quand 2 des 3 seuils ne sont pas dépassés : 7,5 M€ de total bilan, 15 M€ de CA HT, 50 salariés en moyenne (seuils des petites entreprises relevés par le décret du 28 février 2024 ; le cours donnait 4 M€ et 8 M€).",
+      "source": "II.A.3.a"
+     },
+     {
+      "id": "b15",
+      "type": "regle",
+      "titre": "Rémunération",
+      "texte": "Modalités fixées par les statuts. Le cours soumet sa fixation au régime des conventions réglementées.",
+      "source": "II.A.4"
+     },
+     {
+      "id": "b16",
+      "type": "liste",
+      "titre": "Cessation des fonctions",
+      "items": [
+       "Événement personnel (décès, empêchement)",
+       "Arrivée du terme",
+       "Perte d'une qualité exigée par les statuts (ex. : qualité d'associé)",
+       "Incapacité ou interdiction de gérer",
+       "Transformation en une autre forme",
+       "Démission",
+       "Révocation, aux conditions statutaires"
+      ],
+      "source": "II.A.5 et application Garon",
+      "tombe": [
+       "so-2022-d3-q3-3",
+       "so-2024-d2-q2-1"
+      ]
+     },
+     {
+      "id": "b17",
+      "type": "regle",
+      "titre": "Révocation",
+      "texte": "Possible à tout moment, même hors ordre du jour. Juste motif exigé ou non selon les statuts. Une révocation abusive (sans respect des droits de la défense), injurieuse ou vexatoire ouvre droit à des dommages-intérêts.",
+      "source": "II.A.5",
+      "tombe": [
+       "so-2022-d3-q3-3",
+       "so-2024-d2-q2-1"
+      ]
+     },
+     {
+      "id": "b18",
+      "type": "regle",
+      "titre": "Responsabilité",
+      "texte": "Civile, fiscale et pénale, dans les mêmes conditions de fond et de forme qu'un administrateur de SA (chapitre 7).",
+      "source": "II.A.6",
+      "tombe": [
+       "so-2020-d1-q1-2",
+       "so-2020-d1-q1-3",
+       "so-2022-d3-q3-2"
+      ]
+     },
+     {
+      "id": "b19",
+      "type": "exemple",
+      "titre": "Application Garon · question 2",
+      "texte": "SAS Garon (fromages) : la clause qui fait perdre automatiquement la présidence avec la qualité d'actionnaire est valable, les statuts fixant librement les causes de cessation.",
+      "source": "application Garon"
+     }
+    ]
+   },
+   {
+    "titre": "II.B. Les associés",
+    "blocs": [
+     {
+      "id": "b20",
+      "type": "regle",
+      "titre": "Liberté statutaire des décisions",
+      "texte": "Les statuts fixent librement le type de consultation et ses modalités, la périodicité et le lieu des réunions, les documents d'information, le quorum et la majorité (pas plus exigeants que pour la SA). Droit de veto possible au profit d'un ou plusieurs associés ; voix non forcément proportionnelles au capital ; tout associé a le droit de participer aux décisions.",
+      "source": "II.B.1",
+      "tombe": [
+       "so-2020-d1-q1-5"
+      ]
+     },
+     {
+      "id": "b21",
+      "type": "liste",
+      "titre": "Décisions collectives imposées par la loi (sanctions pénales)",
+      "texte": "Hors de ces cas, une décision collective n'est requise que si les statuts la prévoient : la loi ne dit rien des autres modifications statutaires. Les comptes sont publiés comme en SA.",
+      "items": [
+       "Approbation des comptes et affectation du résultat",
+       "Approbation des conventions réglementées",
+       "Nomination du CAC",
+       "Modification du capital",
+       "Transformation en une autre société",
+       "Dissolution"
+      ],
+      "source": "II.B.1 et application 6",
+      "tombe": [
+       "so-2020-d1-q1-5",
+       "so-2024-d2-q2-2"
+      ]
+     },
+     {
+      "id": "b22",
+      "type": "tableau",
+      "titre": "Application 1 · qui décide ?",
+      "colonnes": [
+       "Décision",
+       "Organe et conditions"
+      ],
+      "lignes": [
+       [
+        "Achat de marchandises, embauche d'un salarié",
+        "Représentant légal : le président, ou le DG si les statuts le prévoient et qu'il est publié"
+       ],
+       [
+        "Nomination d'un CAC, mise en réserve des bénéfices",
+        "Associés, aux conditions statutaires, sinon de l'AGO de SA"
+       ],
+       [
+        "Augmentation de capital par apports nouveaux",
+        "Associés, aux conditions statutaires, sinon de l'AGE de SA"
+       ],
+       [
+        "Insertion d'une clause d'inaliénabilité",
+        "Associés, à l'unanimité"
+       ]
+      ],
+      "source": "application 1"
+     },
+     {
+      "id": "b23",
+      "type": "exemple",
+      "titre": "Application 6 · Loisirs Cuir",
+      "texte": "SAS Loisirs Cuir (Lille, capital 40 000 €, 400 actions de 100 € : Martine Dubois, présidente, 200 ; Gaspard, Garance et David Dubois 50 chacun ; SARL ADEE 50). L'article 10 réserve aux associés les modifications statutaires « sauf transfert du siège » : Martine peut transférer seule le siège dans une commune voisine. L'article 11 exige l'unanimité pour insérer une clause d'agrément : les 5 associés doivent être d'accord.",
+      "source": "application 6"
+     },
+     {
+      "id": "b24",
+      "type": "etapes",
+      "titre": "Augmentation de capital en numéraire (règles de la SA)",
+      "etapes": [
+       "Capital ancien intégralement libéré, à peine de nullité",
+       "Décision collective des associés aux conditions statutaires (vote : règles de la SA), sur rapport du président sur les motifs et la marche des affaires ; délégation possible au président pour fixer les conditions, constater la réalisation et mettre à jour les statuts",
+       "Prime d'émission possible ; DPS des associés proportionnel à leurs actions, exercé, cédé ou non ; suppression possible au profit de personnes désignées (rapport spécial du CAC s'il existe)",
+       "Agrément du nouvel associé si une clause le prévoit",
+       "Fonds déposés dans les 8 jours ; actions libérées d'au moins un quart à la souscription, solde dans les 5 ans",
+       "Mise à jour des statuts, publicité, enregistrement, CFE"
+      ],
+      "source": "application 5",
+      "tombe": [
+       "so-2024-d2-q2-2"
+      ]
+     },
+     {
+      "id": "b25",
+      "type": "exemple",
+      "titre": "Application 5 · Promtour",
+      "texte": "Fiesta & Co, CA 2 000 000 €, 18 salariés : pas de CAC obligatoire (2 seuils sur 3 non dépassés, pas de groupe). Entrée de la SA Promtour pour 5 000 € : procédure ci-dessus ; dilution, les trois amis perdent la majorité (capital de 1 800 €).",
+      "source": "application 5"
+     }
+    ]
+   },
+   {
+    "titre": "II.B.2 et II.C. Le commissaire aux comptes",
+    "blocs": [
+     {
+      "id": "b26",
+      "type": "conditions",
+      "titre": "CAC obligatoire",
+      "texte": "Nomination facultative pour les SAS constituées après le 1er janvier 2009 ; l'AGO peut toujours désigner un ou plusieurs CAC.",
+      "items": [
+       "Dépassement, à la clôture, de 2 des 3 seuils : 5 M€ de total bilan, 10 M€ de CA HT, 50 salariés en moyenne (décret du 28 février 2024 ; le tableau « L'essentiel » du cours donnait 4 M€ et 8 M€)",
+       "SAS qui contrôle une ou plusieurs sociétés ou est contrôlée par elles",
+       "Décision de justice à la demande d'associés représentant au moins 1/10 du capital",
+       "Demande motivée d'associés représentant au moins 1/3 du capital (loi du 19 juillet 2019) : mandat de 3 exercices"
+      ],
+      "source": "II.B.2 et II.C",
+      "tombe": [
+       "so-2020-d1-q1-6"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "II.B.3. Les conventions",
+    "blocs": [
+     {
+      "id": "b27",
+      "type": "tableau",
+      "titre": "Les trois catégories",
+      "colonnes": [
+       "Catégorie",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Libres",
+        "Opérations courantes conclues à des conditions normales (comme en SA) : aucune procédure"
+       ],
+       [
+        "Réglementées",
+        "Conclues directement ou par personne interposée entre la SAS et son président, un autre dirigeant, un associé disposant de plus de 10 % des droits de vote ou, si c'est une société, la société qui la contrôle. Le CAC, ou à défaut le président, présente un rapport aux associés, qui statuent. Non approuvées, elles produisent leurs effets ; les conséquences dommageables pour la société restent à la charge de l'intéressé et éventuellement du président et des autres dirigeants"
+       ],
+       [
+        "Interdites",
+        "Comme en SA : emprunts, découverts, cautions ou avals au profit des dirigeants personnes physiques, de leurs conjoints, ascendants, descendants ou personnes interposées ; nullité absolue"
+       ]
+      ],
+      "article": "L. 227-10 C. com.",
+      "source": "II.B.3",
+      "tombe": [
+       "so-2024-d1-q1-2"
+      ]
+     },
+     {
+      "id": "b28",
+      "type": "exemple",
+      "titre": "Application 2 · Aubrale",
+      "texte": "SAS Aubrale (lingerie ; Louise présidente, Loïc DG) : avance de 10 000 € au fils de Louise pour ses études = convention interdite (interposition présumée du descendant), nullité absolue ; achat par Louise de deux articles pour elle = convention libre (courante, conditions normales) ; achat par Loïc de 150 pièces pour les revendre = convention réglementée (courante mais conditions anormales : quantités).",
+      "source": "application 2",
+      "tombe": [
+       "so-2024-d1-q1-2"
+      ]
+     },
+     {
+      "id": "b29",
+      "type": "exemple",
+      "titre": "Application 5 · le mariage",
+      "texte": "Fiesta & Co : devis de 20 000 € pour le mariage de Stéphane (plus de 100 personnes), remise de 20 % accordée par Léo, président. Stéphane détient plus de 10 % : convention réglementée, la remise rendant les conditions anormales ; contrôle par les associés.",
+      "source": "application 5",
+      "tombe": [
+       "so-2024-d1-q1-2"
+      ]
+     },
+     {
+      "id": "b30",
+      "type": "exemple",
+      "titre": "Application Garon · question 3",
+      "texte": "SAS Garon : le contrat d'exploitation par la société d'un brevet de son président, M. Moulain, est une convention réglementée (rapport, vote des associés).",
+      "source": "application Garon"
+     },
+     {
+      "id": "b31",
+      "type": "regle",
+      "titre": "Expertise de gestion",
+      "texte": "Mêmes règles qu'en SA. Les associés ont aussi droit à l'information, à la communication, à la procédure d'alerte et aux droits pécuniaires ; leur responsabilité est limitée aux apports.",
+      "source": "II.B.4 et tableau",
+      "tombe": [
+       "so-2024-d1-q1-4"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "II.B.5. Les clauses statutaires sur les titres",
+    "blocs": [
+     {
+      "id": "b32",
+      "type": "tableau",
+      "titre": "Les clauses",
+      "colonnes": [
+       "Clause",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Agrément",
+        "Cessions à des associés ou à des tiers (aussi en cas de succession) ; agrément donné par les dirigeants, l'assemblée, un groupe d'associés ou un associé déterminé, majoritaire ou non ; les statuts désignent l'organe. En cas de refus, la société rachète les actions puis les cède ou les annule dans les 6 mois"
+       ],
+       [
+        "Inaliénabilité",
+        "Rend inaliénables tout ou partie des titres, pour 10 ans au plus (renouvelables), pour tous, certains ou un seul associé ; inscrite dans les statuts, adoptée à l'unanimité, conditions précises"
+       ],
+       [
+        "Exclusion",
+        "Oblige l'associé à céder ses titres et à partir ; motifs (ex. : mésentente, condamnation pénale) et modalités fixés par les statuts"
+       ],
+       [
+        "Changement de contrôle",
+        "Oblige l'associé personne morale à informer la SAS des changements de son contrôle ; la SAS peut suspendre ses droits de vote ou l'exclure"
+       ],
+       [
+        "Autres",
+        "Retrait, suspension des droits de vote, obligation de céder ses titres"
+       ]
+      ],
+      "source": "II.B.5 et tableau"
+     },
+     {
+      "id": "b33",
+      "type": "regle",
+      "titre": "Modification de ces clauses",
+      "texte": "Unanimité des associés, sauf la clause d'agrément (ordonnance du 4 mai 2017) et la clause d'exclusion (loi de juillet 2019) : leur adoption ou modification se fait aux conditions et formes prévues par les statuts.",
+      "source": "II.B.5",
+      "tombe": [
+       "so-2020-d1-q1-5"
+      ]
+     },
+     {
+      "id": "b34",
+      "type": "conditions",
+      "titre": "Validité d'une clause d'exclusion",
+      "items": [
+       "Inscrite dans les statuts",
+       "Adoptée ou modifiée aux conditions statutaires",
+       "Motifs et modalités de l'exclusion prévus"
+      ],
+      "source": "application 6"
+     },
+     {
+      "id": "b35",
+      "type": "exemple",
+      "titre": "Application d'après sujet d'examen",
+      "texte": "Article 11 d'une SAS (d'après sujet d'examen) : exclusion à la majorité des 2/3 des autres actionnaires pour violation des statuts, condamnation pénale entraînant une interdiction de gérer ou absence aux décisions depuis plus de 3 ans ; information par LRAR, réponse sous 15 jours, audition possible ; rachat par les autres actionnaires ou la société (prix amiable, par expert commun ou par le tribunal), annulation des titres rachetés par la société dans les 3 mois ; droit de vote suspendu jusqu'au rachat ; article modifiable aux 2/3. La clause est valable : les statuts peuvent prévoir l'exclusion et les modalités de modification de la clause.",
+      "source": "application corrigée"
+     },
+     {
+      "id": "b36",
+      "type": "exemple",
+      "titre": "Application 6 · Loisirs Cuir",
+      "texte": "Loisirs Cuir : Martine a arrêté des comptes avec des créances fictives et sans les provisions et amortissements nécessaires ; l'article 16 (exclusion du président associé pour faute de gestion, violation des statuts et des lois, atteinte aux intérêts ou à l'image ; majorité des voix des présents ; cession en 40 jours aux autres associés au prorata) peut s'appliquer, l'infraction pénale pouvant justifier l'exclusion. Inaliénabilité des actions de la SARL ADEE jusqu'en 2040 : plus de 10 ans, possible seulement en limitant la durée. Modèle de clause d'agrément : majorité des voix sans celles du cédant ; demande au président par LRAR (nombre d'actions, prix, acquéreur) ; réponse dans 2 mois, sinon agrément acquis ; refus : rachat dans 1 mois, sinon agrément acquis ; actions rachetées cédées ou annulées dans 6 mois ; prix amiable ou par expert ; cession irrégulière nulle et juste motif d'exclusion.",
+      "source": "application 6"
+     },
+     {
+      "id": "b37",
+      "type": "exemple",
+      "titre": "Application Garon · questions 1 et 4",
+      "texte": "SAS Garon : la clause qui confie l'agrément à M. Charout, actionnaire principal, est valable. L'augmentation de capital au profit d'une société laitière de Bourgogne-Franche-Comté relève des associés (statuts, sinon règles de la SA) ; le corrigé exige l'unanimité pour modifier la clause d'agrément.",
+      "source": "application Garon"
+     }
+    ]
+   },
+   {
+    "titre": "III. Transformation et dissolution",
+    "blocs": [
+     {
+      "id": "b38",
+      "type": "tableau",
+      "titre": "Transformation",
+      "colonnes": [
+       "Vers",
+       "Conditions"
+      ],
+      "lignes": [
+       [
+        "Toute forme",
+        "Rapport d'un CAC attestant que les capitaux propres sont au moins égaux au capital"
+       ],
+       [
+        "SA",
+        "Respecter le nombre d'actionnaires (2, ou 7 avec offre au public) et le capital minimum de 37 000 €"
+       ],
+       [
+        "SARL",
+        "3/4 du capital pour les sociétés constituées avant août 2005, 2/3 après ; respecter le maximum d'associés"
+       ],
+       [
+        "SARL vers SAS",
+        "Unanimité des associés de la SARL (place prépondérante des statuts)"
+       ]
+      ],
+      "source": "III.A et application 3",
+      "tombe": [
+       "so-2022-d3-q3-1"
+      ]
+     },
+     {
+      "id": "b39",
+      "type": "regle",
+      "titre": "Dissolution",
+      "texte": "Règles communes (chapitre 3). Capitaux propres inférieurs à la moitié du capital : mêmes règles qu'en SA (chapitre 7).",
+      "source": "III.B"
+     }
+    ]
+   },
+   {
+    "titre": "Pièges",
+    "blocs": [
+     {
+      "id": "b40",
+      "type": "piege",
+      "texte": "Limiter les pouvoirs du président dans les statuts est permis, mais la limite ne protège pas la société envers les tiers : elle est inopposable, même pour un acte hors objet social (sauf mauvaise foi du tiers).",
+      "source": "II.A.3",
+      "tombe": [
+       "so-2020-d1-q1-1",
+       "so-2024-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b41",
+      "type": "piege",
+      "texte": "La SAS n'est pas libre pour tout : approbation des comptes, conventions réglementées, CAC, capital, transformation et dissolution passent obligatoirement par une décision collective, avec quorum et majorité jamais plus exigeants qu'en SA.",
+      "source": "II.B.1"
+     },
+     {
+      "id": "b42",
+      "type": "piege",
+      "texte": "Libération : moitié du numéraire à la constitution, mais un quart seulement lors d'une augmentation de capital.",
+      "source": "I.B.3 et application 5"
+     },
+     {
+      "id": "b43",
+      "type": "piege",
+      "texte": "Une convention courante devient réglementée dès que ses conditions sont anormales (remise de 20 %, quantités anormales).",
+      "source": "applications 2 et 5",
+      "tombe": [
+       "so-2024-d1-q1-2"
+      ]
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Associés",
+    "valeur": "2 minimum, pas de maximum",
+    "source": "I.B"
+   },
+   {
+    "libelle": "Capital",
+    "valeur": "pas de minimum",
+    "source": "I.B"
+   },
+   {
+    "libelle": "Libération du numéraire à la constitution",
+    "valeur": "moitié, solde en 5 ans",
+    "source": "I.B"
+   },
+   {
+    "libelle": "Libération lors d'une augmentation",
+    "valeur": "1/4, solde en 5 ans ; dépôt des fonds en 8 jours",
+    "source": "application 5"
+   },
+   {
+    "libelle": "Dispense de commissaire aux apports",
+    "valeur": "unanimité ; aucun apport > 30 000 € et total ≤ moitié du capital",
+    "source": "I.B"
+   },
+   {
+    "libelle": "Responsabilité sur la valeur des apports",
+    "valeur": "5 ans, solidaire",
+    "source": "I.B"
+   },
+   {
+    "libelle": "Rapport de gestion non requis",
+    "valeur": "2 des 3 non dépassés : 7,5 M€, 15 M€, 50 salariés (décret 2024)",
+    "source": "II.A"
+   },
+   {
+    "libelle": "CAC obligatoire",
+    "valeur": "2 des 3 : 5 M€ bilan, 10 M€ CA HT, 50 salariés (décret 2024)",
+    "source": "II.B"
+   },
+   {
+    "libelle": "CAC en justice",
+    "valeur": "associés ≥ 1/10 du capital",
+    "source": "II.B"
+   },
+   {
+    "libelle": "CAC sur demande motivée",
+    "valeur": "associés ≥ 1/3 du capital, 3 exercices (loi du 19 juillet 2019)",
+    "source": "II.B"
+   },
+   {
+    "libelle": "CAC facultatif",
+    "valeur": "SAS constituées après le 1er janvier 2009",
+    "source": "II.C"
+   },
+   {
+    "libelle": "Convention réglementée",
+    "valeur": "associé > 10 % des droits de vote",
+    "source": "II.B.3"
+   },
+   {
+    "libelle": "Inaliénabilité",
+    "valeur": "10 ans maximum, renouvelables",
+    "source": "II.B.5"
+   },
+   {
+    "libelle": "Actions rachetées après refus d'agrément",
+    "valeur": "cédées ou annulées dans 6 mois",
+    "source": "application 6"
+   },
+   {
+    "libelle": "Clause d'agrément / exclusion",
+    "valeur": "modifiables aux conditions statutaires depuis le 4 mai 2017 / juillet 2019",
+    "source": "II.B.5"
+   },
+   {
+    "libelle": "Transformation en SA",
+    "valeur": "2 ou 7 actionnaires, 37 000 €",
+    "source": "III.A"
+   },
+   {
+    "libelle": "Transformation en SARL",
+    "valeur": "3/4 (avant août 2005) ou 2/3 (après)",
+    "source": "III.A"
+   },
+   {
+    "libelle": "Création de la SAS",
+    "valeur": "1994",
+    "source": "intro"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-08-c01",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Le président de SAS engage-t-il la société hors objet social ?",
+   "verso": "Oui, sauf mauvaise foi du tiers.",
+   "source": "II.A.3",
+   "tombe": [
+    "so-2020-d1-q1-1",
+    "so-2024-d1-q1-1"
+   ]
+  },
+  {
+   "id": "so-08-c02",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Une limitation statutaire des pouvoirs du président est-elle opposable aux tiers ?",
+   "verso": "Non, inopposable.",
+   "source": "II.A.3",
+   "tombe": [
+    "so-2020-d1-q1-1",
+    "so-2024-d1-q1-1",
+    "so-2020-d1-q1-4"
+   ]
+  },
+  {
+   "id": "so-08-c03",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Quand un DG de SAS représente-t-il la société ?",
+   "verso": "Si les statuts lui donnent ce pouvoir et qu'il est mentionné au RCS.",
+   "source": "II.A.3",
+   "tombe": [
+    "so-2020-d1-q1-1",
+    "so-2024-d1-q1-1"
+   ]
+  },
+  {
+   "id": "so-08-c04",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Convention réglementée en SAS : avec qui ?",
+   "verso": "Président, autre dirigeant, associé > 10 % des droits de vote (ou société qui le contrôle).",
+   "source": "II.B.3",
+   "tombe": [
+    "so-2024-d1-q1-2"
+   ]
+  },
+  {
+   "id": "so-08-c05",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Procédure d'une convention réglementée en SAS ?",
+   "verso": "Rapport du CAC (sinon du président) ; les associés statuent.",
+   "source": "II.B.3",
+   "tombe": [
+    "so-2024-d1-q1-2"
+   ]
+  },
+  {
+   "id": "so-08-c06",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Convention réglementée non approuvée ?",
+   "verso": "Produit ses effets ; l'intéressé (et les dirigeants) supporte les conséquences dommageables.",
+   "source": "II.B.3",
+   "tombe": [
+    "so-2024-d1-q1-2"
+   ]
+  },
+  {
+   "id": "so-08-c07",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Révocation du président de SAS ?",
+   "verso": "Aux conditions statutaires, à tout moment ; abusive (sans droits de la défense) : dommages-intérêts.",
+   "source": "II.A.5",
+   "tombe": [
+    "so-2022-d3-q3-3",
+    "so-2024-d2-q2-1"
+   ]
+  },
+  {
+   "id": "so-08-c08",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "CAC obligatoire en SAS ?",
+   "verso": "2 des 3 : 5 M€ bilan, 10 M€ CA HT, 50 salariés ; ou groupe.",
+   "source": "II.B.2",
+   "tombe": [
+    "so-2020-d1-q1-6"
+   ]
+  },
+  {
+   "id": "so-08-c09",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Associés pouvant exiger un CAC sur demande motivée ?",
+   "verso": "≥ 1/3 du capital, mandat de 3 exercices.",
+   "source": "II.B.2",
+   "tombe": [
+    "so-2020-d1-q1-6"
+   ]
+  },
+  {
+   "id": "so-08-c10",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Décisions collectives imposées par la loi ?",
+   "verso": "Comptes et résultat, conventions, CAC, capital, transformation, dissolution.",
+   "source": "II.B.1",
+   "tombe": [
+    "so-2020-d1-q1-5"
+   ]
+  },
+  {
+   "id": "so-08-c11",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Limite à la liberté sur quorum et majorité ?",
+   "verso": "Pas plus exigeants que pour la SA.",
+   "source": "II.B.1",
+   "tombe": [
+    "so-2020-d1-q1-5"
+   ]
+  },
+  {
+   "id": "so-08-c12",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Augmentation de capital en numéraire : préalable ?",
+   "verso": "Capital ancien intégralement libéré ; libération d'1/4 à la souscription.",
+   "source": "application 5",
+   "tombe": [
+    "so-2024-d2-q2-2"
+   ]
+  },
+  {
+   "id": "so-08-c13",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Cumul mandat et contrat de travail en SAS ?",
+   "verso": "Emploi effectif, fonctions distinctes, subordination (pas majoritaire).",
+   "source": "II.A.2",
+   "tombe": [
+    "so-2024-d2-q2-3"
+   ]
+  },
+  {
+   "id": "so-08-c14",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Transformation SARL → SAS ?",
+   "verso": "Unanimité des associés de la SARL.",
+   "source": "application 3",
+   "tombe": [
+    "so-2022-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-08-c15",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Responsabilité des associés de SAS ?",
+   "verso": "Limitée à leurs apports.",
+   "source": "intro",
+   "tombe": [
+    "so-2024-d1-q1-4"
+   ]
+  },
+  {
+   "id": "so-08-c16",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Capital minimum de la SAS ?",
+   "verso": "Aucun.",
+   "source": "I.B"
+  },
+  {
+   "id": "so-08-c17",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Dispense de commissaire aux apports en SAS ?",
+   "verso": "Unanimité ; aucun apport > 30 000 € et total ≤ 1/2 du capital.",
+   "source": "I.B.3"
+  },
+  {
+   "id": "so-08-c18",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Apport en industrie en SAS ?",
+   "verso": "Possible ; actions inaliénables, hors capital.",
+   "source": "I.B.3"
+  },
+  {
+   "id": "so-08-c19",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Qui peut donner l'agrément en SAS ?",
+   "verso": "Dirigeants, assemblée, groupe d'associés ou un associé déterminé.",
+   "source": "II.B.5"
+  },
+  {
+   "id": "so-08-c20",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Durée maximale de l'inaliénabilité ?",
+   "verso": "10 ans, renouvelables ; adoptée à l'unanimité.",
+   "source": "II.B.5"
+  },
+  {
+   "id": "so-08-c21",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Clauses modifiables aux conditions statutaires ?",
+   "verso": "Agrément (2017) et exclusion (2019) ; les autres à l'unanimité.",
+   "source": "II.B.5"
+  },
+  {
+   "id": "so-08-c22",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Validité d'une clause d'exclusion ?",
+   "verso": "Dans les statuts, adoptée aux conditions statutaires, motifs et modalités prévus.",
+   "source": "application 6"
+  },
+  {
+   "id": "so-08-c23",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Convention interdite en SAS ?",
+   "verso": "Prêt, découvert, caution au dirigeant personne physique ou à ses proches : nullité absolue.",
+   "source": "II.B.3"
+  },
+  {
+   "id": "so-08-c24",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Transformation d'une SAS : préalable ?",
+   "verso": "Rapport d'un CAC : capitaux propres ≥ capital.",
+   "source": "III.A"
+  },
+  {
+   "id": "so-08-c25",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Transformation SAS → SARL : majorité ?",
+   "verso": "3/4 du capital (avant août 2005) ou 2/3 (après).",
+   "source": "III.A"
+  },
+  {
+   "id": "so-08-c26",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Dispense de rapport de gestion ?",
+   "verso": "2 des 3 non dépassés : 7,5 M€, 15 M€, 50 salariés.",
+   "source": "II.A.3"
+  },
+  {
+   "id": "so-08-c27",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Clause de changement de contrôle ?",
+   "verso": "L'associé PM informe ; suspension des votes ou exclusion.",
+   "source": "II.B.5"
+  },
+  {
+   "id": "so-08-c28",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Organes facultatifs de la SAS ?",
+   "verso": "DG, DGD, comité de direction, conseil… prévus par les statuts.",
+   "source": "II.A.1"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Responsabilité du dirigeant de SAS (faute, abus de biens sociaux)",
+   "question": "Repérer les éléments constitutifs de l'abus de biens sociaux commis par le DG d'une SAS (voyages de l'épouse aux frais de la société).",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "so-2020-d1-q1-2",
+   "fois": 3
+  },
+  {
+   "regle": "Responsabilité du dirigeant de SAS (faute, abus de biens sociaux)",
+   "question": "Conditions de réparation du préjudice subi par la SAS du fait de son ancien DG.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "so-2020-d1-q1-3",
+   "fois": 3
+  },
+  {
+   "regle": "Responsabilité du dirigeant de SAS (faute, abus de biens sociaux)",
+   "question": "Fondement de la responsabilité de la présidente de SAS (oubli d'assurance).",
+   "annee": 2022,
+   "dossier": 3,
+   "numero": "3.2",
+   "ref": "so-2022-d3-q3-2",
+   "fois": 3
+  },
+  {
+   "regle": "Pouvoirs du président (et du DG) envers les tiers, limites statutaires inopposables",
+   "question": "SAS : étendue des pouvoirs du président et du directeur général à l'égard des tiers.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "so-2020-d1-q1-1",
+   "fois": 2
+  },
+  {
+   "regle": "Pouvoirs du président (et du DG) envers les tiers, limites statutaires inopposables",
+   "question": "La SAS est-elle engagée par le contrat de travail signé par son président ?",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "so-2024-d1-q1-1",
+   "fois": 2
+  },
+  {
+   "regle": "Fin du mandat et révocation du président",
+   "question": "Le mandat de la présidente de SAS a-t-il été renouvelé tacitement ? (Cass. com. 17 mars 2021)",
+   "annee": 2022,
+   "dossier": 3,
+   "numero": "3.3",
+   "ref": "so-2022-d3-q3-3",
+   "fois": 2
+  },
+  {
+   "regle": "Fin du mandat et révocation du président",
+   "question": "Le président de SAS pouvait-il être révoqué ainsi (sans être entendu, hors ordre du jour) ?",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "so-2024-d2-q2-1",
+   "fois": 2
+  },
+  {
+   "regle": "Modifier les statuts / rédiger une clause de limitation",
+   "question": "Conditions pour modifier une clause des statuts d'une SAS.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "so-2020-d1-q1-5",
+   "fois": 2
+  },
+  {
+   "regle": "Modifier les statuts / rédiger une clause de limitation",
+   "question": "Rédiger la clause statutaire limitant les pouvoirs du futur DG de SAS (accord unanime au-delà de 50 000 €).",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "so-2020-d1-q1-4",
+   "fois": 2
+  },
+  {
+   "regle": "Conventions réglementées ou libres avec le président",
+   "question": "Procédure pour une convention entre la SAS et son président (pose d'un chauffe-eau à prix réduit).",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "so-2024-d1-q1-2",
+   "fois": 1
+  },
+  {
+   "regle": "CAC obligatoire ?",
+   "question": "La SAS doit-elle désigner un commissaire aux comptes ?",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.6",
+   "ref": "so-2020-d1-q1-6",
+   "fois": 1
+  },
+  {
+   "regle": "Augmentation de capital en SAS",
+   "question": "Conditions d'une augmentation de capital en numéraire dans une SAS.",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.2",
+   "ref": "so-2024-d2-q2-2",
+   "fois": 1
+  },
+  {
+   "regle": "Cumul mandat et contrat de travail",
+   "question": "Cumul d'un mandat social et d'un contrat de travail dans une SAS.",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.3",
+   "ref": "so-2024-d2-q2-3",
+   "fois": 1
+  },
+  {
+   "regle": "Transformation d'une SARL en SAS",
+   "question": "Conditions de fond et de forme pour transformer une SARL en SAS.",
+   "annee": 2022,
+   "dossier": 3,
+   "numero": "3.1",
+   "ref": "so-2022-d3-q3-1",
+   "fois": 1
+  },
+  {
+   "regle": "Responsabilité des associés limitée aux apports",
+   "question": "Les associés de SAS doivent-ils payer des pénalités URSSAF de la société ?",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "so-2024-d1-q1-4",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "La SAS = liberté statutaire ; la loi impose un président et quelques décisions collectives."
+  },
+  {
+   "texte": "Président : société engagée même hors objet social ; limitations statutaires inopposables aux tiers."
+  },
+  {
+   "texte": "Conventions réglementées : dirigeants et associés > 10 % ; rapport du CAC ou du président ; vote des associés."
+  },
+  {
+   "texte": "CAC : seuils, groupe, 1/10 en justice, 1/3 sur demande motivée."
+  },
+  {
+   "texte": "Clauses : agrément, inaliénabilité (10 ans, unanimité), exclusion ; agrément et exclusion modifiables selon les statuts."
+  },
+  {
+   "texte": "Transformation : rapport du CAC ; SARL → SAS à l'unanimité."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Constitution et apports de la SAS",
+   "parties": "I"
+  },
+  {
+   "titre": "Président, DG, pouvoirs, révocation",
+   "parties": "II.A"
+  },
+  {
+   "titre": "Décisions des associés, CAC, conventions",
+   "parties": "II.B"
+  },
+  {
+   "titre": "Clauses statutaires, transformation",
+   "parties": "II.B.5 et III"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-08-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 8 · La SAS",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "La SAS Brie Bocal",
+     "points": 11,
+     "contexte": "La SAS Brie Bocal, créée en 2021 à Meaux, fabrique des conserves artisanales. Capital : 30 000 €, 3 000 actions de 10 €. Associés : Camille Royer, présidente (1 500 actions), Hugo Bastien, directeur général (900 actions) et la SARL Ferme du Grand Morin (600 actions). L'article 15 des statuts exige l'autorisation préalable des associés pour tout achat de matériel de plus de 20 000 €. Dernier exercice : bilan 3,2 M€, CA HT 6,5 M€, 42 salariés.\n\nEn septembre, Camille a acheté seule une autoclave de 34 000 € à la société Inox Pro. En octobre, la SAS a vendu 2 000 bocaux à la SARL Ferme du Grand Morin avec une remise de 25 %, alors que la remise habituelle des clients professionnels est de 5 %.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "La SAS est-elle engagée par l'achat de l'autoclave ? Quels risques court Camille ?"
+      },
+      {
+       "num": "1.2",
+       "points": 4,
+       "texte": "Qualifier la vente consentie à la SARL Ferme du Grand Morin et indiquer la procédure à suivre."
+      },
+      {
+       "num": "1.3",
+       "points": 2,
+       "texte": "La SAS doit-elle désigner un commissaire aux comptes ?"
+      },
+      {
+       "num": "1.4",
+       "points": 2,
+       "texte": "Hugo, DG, peut-il signer seul un contrat avec un client ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Extrait des statuts de la SAS Brie Bocal",
+       "lignes": [
+        [
+         "Article 15",
+         "« Tout achat de matériel d'un montant supérieur à 20 000 € est soumis à l'autorisation préalable des associés. »"
+        ]
+       ]
+      },
+      {
+       "titre": "Document 2 · Données du dernier exercice",
+       "lignes": [
+        [
+         "Total du bilan",
+         "3,2 M€"
+        ],
+        [
+         "CA HT",
+         "6,5 M€"
+        ],
+        [
+         "Effectif",
+         "42 salariés"
+        ]
+       ],
+       "colonnes": [
+        "Critère",
+        "Valeur"
+       ]
+      },
+      {
+       "titre": "Document 3 · Facture de vente n° 2026-118",
+       "lignes": [
+        [
+         "Client",
+         "SARL Ferme du Grand Morin (associée, 600 actions)"
+        ],
+        [
+         "Objet",
+         "2 000 bocaux"
+        ],
+        [
+         "Remise",
+         "25 % (remise habituelle des clients professionnels : 5 %)"
+        ]
+       ],
+       "colonnes": [
+        "Rubrique",
+        "Contenu"
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "L'évolution du capital",
+     "points": 9,
+     "contexte": "Les associés veulent faire entrer un nouvel associé, la société Saveurs d'Île-de-France, par une augmentation de capital en numéraire de 12 000 €. Le capital initial avait été libéré de moitié en 2021. Camille souhaite aussi rendre les actions de Hugo inaliénables pendant 12 ans et modifier la clause d'agrément, que les statuts permettent de modifier à la majorité des 2/3 des voix. La SARL Ferme du Grand Morin s'oppose aux deux projets.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 4,
+       "texte": "Présenter les conditions de l'augmentation de capital envisagée."
+      },
+      {
+       "num": "2.2",
+       "points": 3,
+       "texte": "La clause d'inaliénabilité peut-elle être adoptée ?"
+      },
+      {
+       "num": "2.3",
+       "points": 2,
+       "texte": "La clause d'agrément peut-elle être modifiée malgré l'opposition de la SARL ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 4 · Répartition du capital",
+       "lignes": [
+        [
+         "Camille Royer (présidente)",
+         "1 500"
+        ],
+        [
+         "Hugo Bastien (DG)",
+         "900"
+        ],
+        [
+         "SARL Ferme du Grand Morin",
+         "600"
+        ],
+        [
+         "Total",
+         "3 000 actions de 10 €"
+        ]
+       ],
+       "colonnes": [
+        "Associé",
+        "Actions"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Problème : la société est-elle engagée par un acte du président qui dépasse une limitation statutaire ?",
+      "Règle : le président représente la SAS envers les tiers avec les pouvoirs les plus étendus ; les clauses statutaires limitant ses pouvoirs sont inopposables aux tiers (art. L. 227-6 C. com.). La violation des statuts engage la responsabilité civile du dirigeant (faute, préjudice, lien de causalité), comme un administrateur de SA, et peut justifier sa révocation aux conditions statutaires.",
+      "Application : l'achat (34 000 €) dépasse le seuil de l'article 15 (20 000 €) sans autorisation ; Inox Pro est un tiers.",
+      "Conclusion : la SAS est engagée ; Camille a commis une faute : sa responsabilité peut être engagée si la société subit un préjudice, et elle peut être révoquée."
+     ],
+     "bareme": "1 pt inopposabilité, 1 pt responsabilité, 1 pt conclusion."
+    },
+    "1.2": {
+     "texte": [
+      "Problème : la vente à prix réduit à un associé de la SAS est-elle une convention réglementée ?",
+      "Règle : est réglementée la convention conclue, directement ou par personne interposée, entre la SAS et son président, un dirigeant ou un associé disposant de plus de 10 % des droits de vote (art. L. 227-10 C. com.). La convention courante conclue à des conditions normales est libre. Le CAC, ou à défaut le président, présente un rapport aux associés, qui statuent ; non approuvée, elle produit ses effets, mais l'intéressé et éventuellement les dirigeants supportent les conséquences dommageables.",
+      "Application : la SARL détient 600 actions sur 3 000, soit 20 % (> 10 %). La vente de bocaux est courante, mais la remise de 25 % au lieu de 5 % rend les conditions anormales.",
+      "Conclusion : convention réglementée ; Camille, faute de CAC, présentera un rapport aux associés qui statueront ; à défaut d'approbation, la SARL et éventuellement Camille supporteront le préjudice."
+     ],
+     "bareme": "1 pt qualification, 1 pt seuil, 1 pt procédure, 1 pt sanction."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : une SAS doit désigner un CAC si elle dépasse 2 des 3 seuils (5 M€ de bilan, 10 M€ de CA HT, 50 salariés, décret du 28 février 2024), si elle contrôle ou est contrôlée par une société, sur décision de justice à la demande d'associés détenant 1/10 du capital ou sur demande motivée d'associés détenant 1/3.",
+      "Application : 3,2 M€, 6,5 M€ et 42 salariés : aucun seuil n'est dépassé. Rien n'indique de lien de contrôle.",
+      "Conclusion : pas de CAC obligatoire, sauf demande d'associés (la SARL, 20 %, pourrait la faire)."
+     ],
+     "bareme": "1 pt règle, 1 pt application."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : les pouvoirs des DG sont fixés par les statuts ; ils peuvent avoir le même pouvoir de représentation que le président s'ils sont mentionnés au RCS.",
+      "Conclusion : Hugo peut signer seul si les statuts lui donnent le pouvoir de représentation et s'il est inscrit au RCS ; sinon seul le président engage la société."
+     ],
+     "bareme": "2 pts."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : l'augmentation de capital est une décision collective obligatoire, prise aux conditions statutaires (à défaut règles de la SA), sur rapport du président ; le capital ancien doit être intégralement libéré, à peine de nullité ; les associés ont un DPS proportionnel, que l'assemblée peut supprimer au profit d'une personne désignée (rapport spécial du CAC s'il existe) ; les fonds sont déposés dans les 8 jours ; les actions sont libérées d'au moins 1/4, le solde dans les 5 ans ; agrément si une clause le prévoit ; mise à jour des statuts et publicité.",
+      "Application : le capital de 2021 n'était libéré que de moitié ; l'augmentation est réservée à Saveurs d'Île-de-France.",
+      "Conclusion : il faut d'abord appeler le solde (15 000 €), puis voter l'augmentation avec suppression du DPS au profit du nouvel associé, déposer les fonds et faire les formalités."
+     ],
+     "bareme": "1 pt libération, 1 pt décision, 1 pt DPS, 1 pt formalités."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : la clause d'inaliénabilité, inscrite dans les statuts, est adoptée à l'unanimité ; elle ne peut excéder 10 ans (renouvelables) et peut ne viser qu'un associé.",
+      "Application : la SARL s'oppose et la durée prévue est de 12 ans.",
+      "Conclusion : la clause ne peut pas être adoptée en l'état : il faut l'accord de tous et une durée de 10 ans au plus."
+     ],
+     "bareme": "1 pt unanimité, 1 pt durée, 1 pt conclusion."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : depuis l'ordonnance du 4 mai 2017, la clause d'agrément est adoptée ou modifiée dans les conditions prévues par les statuts, et non plus à l'unanimité.",
+      "Application : les statuts prévoient les 2/3 des voix ; Camille et Hugo réunissent 2 400 voix sur 3 000, soit 80 % (si les voix suivent le capital).",
+      "Conclusion : la modification est possible malgré l'opposition de la SARL."
+     ],
+     "bareme": "1 pt règle, 1 pt application."
+    }
+   },
+   "chapitres": [
+    "so-08"
+   ]
+  },
+  {
+   "id": "so-08-g1",
+   "invente": true,
+   "titre": "Sujet inventé · Gros sujet 3 h · SAS et SASU",
+   "duree": 180,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Sujet complet au format de l'épreuve 2027 (sujet zéro) : 2 dossiers indépendants, base documentaire. La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Soin de la présentation, de l'expression et de l'orthographe.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Accompagner la SAS Atelier Lumen",
+     "points": 13,
+     "contexte": "La SAS Atelier Lumen, créée en 2016 à Chelles, conçoit des luminaires pour les hôtels. Son capital et ses statuts figurent au document 1, ses chiffres au document 2. Vous êtes collaborateur du cabinet qui tient sa comptabilité.\n\nLe président, Marc Ollier, a signé seul en février un contrat de sous-traitance de 90 000 € avec la société Verrerie du Nord, sans l'autorisation prévue par l'article 14. En avril, il a fait payer par la société ses billets d'avion personnels pour des vacances aux Antilles (6 200 €). Le 20 juin, lors de l'assemblée annuelle, Nina Ferraz, associée, a proposé au vote, sans que la question figure à l'ordre du jour, la révocation de Marc, qui a été votée à la majorité prévue sans qu'il ait pu s'expliquer.\n\nPar ailleurs, la société loue un entrepôt à la SCI Ferraz, dont Nina est gérante, pour un loyer conforme au marché. Elle envisage enfin de faire entrer la société Lux Invest au capital par une augmentation de capital en numéraire de 60 000 €. Sacha Duval, salarié responsable de la production depuis 2018, va être nommé directeur général.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 2,
+       "texte": "La société est-elle engagée par le contrat signé avec Verrerie du Nord ?"
+      },
+      {
+       "num": "1.2",
+       "points": 2.5,
+       "texte": "Quelle infraction Marc a-t-il pu commettre en avril ? Comment la société peut-elle obtenir réparation ?"
+      },
+      {
+       "num": "1.3",
+       "points": 2.5,
+       "texte": "La révocation de Marc est-elle régulière ? En vous appuyant sur le document 3, quelles en sont les conséquences ?"
+      },
+      {
+       "num": "1.4",
+       "points": 1.5,
+       "texte": "Le bail de l'entrepôt est-il soumis à une procédure particulière ?"
+      },
+      {
+       "num": "1.5",
+       "points": 1.5,
+       "texte": "La société doit-elle désigner un commissaire aux comptes ?"
+      },
+      {
+       "num": "1.6",
+       "points": 1.5,
+       "texte": "Présenter les conditions de l'augmentation de capital au profit de Lux Invest."
+      },
+      {
+       "num": "1.7",
+       "points": 1.5,
+       "texte": "Sacha peut-il devenir DG en gardant son contrat de travail ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Extraits des statuts de la SAS Atelier Lumen",
+       "lignes": [
+        [
+         "Art. 6 · Capital",
+         "120 000 €, divisé en 12 000 actions de 10 €, intégralement libérées : Marc Ollier 4 800 actions, Nina Ferraz 3 600, Paul Ferraz 2 400, Élise Morin 1 200."
+        ],
+        [
+         "Art. 14 · Président",
+         "Le président est nommé et révoqué par décision collective à la majorité des voix. Tout engagement supérieur à 50 000 € doit être autorisé préalablement par les associés à la majorité des voix."
+        ],
+        [
+         "Art. 17 · Directeur général",
+         "Le président peut être assisté d'un directeur général, qui dispose des mêmes pouvoirs de représentation."
+        ],
+        [
+         "Art. 21 · Cessions",
+         "Les cessions d'actions à des tiers sont soumises à l'agrément des associés à la majorité des 2/3 des voix."
+        ]
+       ]
+      },
+      {
+       "titre": "Document 2 · Données du dernier exercice",
+       "lignes": [
+        [
+         "Total du bilan",
+         "5 400 000 €"
+        ],
+        [
+         "Chiffre d'affaires HT",
+         "9 600 000 €"
+        ],
+        [
+         "Effectif moyen",
+         "47 salariés"
+        ]
+       ],
+       "colonnes": [
+        "Critère",
+        "Valeur"
+       ]
+      },
+      {
+       "titre": "Document 3 · Règles du cours sur la révocation du président de SAS",
+       "lignes": [
+        [
+         "Conditions",
+         "La révocation se fait aux conditions statutaires, à tout moment, même hors ordre du jour ; le juste motif est exigé ou non selon les statuts."
+        ],
+        [
+         "Sanction",
+         "Une révocation abusive (sans respect des droits de la défense), injurieuse ou vexatoire ouvre droit à des dommages-intérêts."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Créer la SASU Vélo Brie",
+     "points": 7,
+     "contexte": "Karim Haddad veut créer seul une société de réparation de vélos à Torcy. Il apporterait du matériel évalué 18 000 € et 30 000 € en numéraire. Il hésite à être président lui-même ou à confier la présidence à son amie Lou, mécanicienne salariée de la future société. Il veut aussi louer à la société un local qui lui appartient. Plus tard, il envisage de vendre la société à sa holding, la SAS Haddad Participations, puis de dissoudre la SASU.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 2,
+       "texte": "Un commissaire aux apports doit-il évaluer le matériel ? Quelles formalités de publicité sont allégées ?"
+      },
+      {
+       "num": "2.2",
+       "points": 2,
+       "texte": "Lou peut-elle être présidente et rester salariée ? Karim pourrait-il cumuler présidence et contrat de travail ?"
+      },
+      {
+       "num": "2.3",
+       "points": 1.5,
+       "texte": "Quelle formalité pour le bail du local ? Comment les comptes seront-ils approuvés si Karim est président ?"
+      },
+      {
+       "num": "2.4",
+       "points": 1.5,
+       "texte": "Quelles seraient les conséquences de la dissolution si la holding devient associée unique ?"
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Problème : la société est-elle engagée par un acte du président qui viole une limitation statutaire ?",
+      "Règle : le président de SAS représente la société envers les tiers avec les pouvoirs les plus étendus, dans la limite de l'objet social ; la société est engagée même par ses actes hors objet social, sauf mauvaise foi du tiers ; les clauses limitatives de pouvoirs sont inopposables aux tiers (art. L. 227-6 C. com.).",
+      "Application : le contrat (90 000 €) dépasse le seuil de 50 000 € de l'article 14 sans autorisation ; Verrerie du Nord est un tiers.",
+      "Conclusion : la SAS est engagée ; Marc a violé les statuts, ce qui peut engager sa responsabilité et justifier sa révocation."
+     ],
+     "bareme": "1 pt règle, 1 pt application."
+    },
+    "1.2": {
+     "texte": [
+      "Problème : l'usage des fonds sociaux pour des dépenses personnelles est-il un abus de biens sociaux ?",
+      "Règle : les dirigeants de SAS ont la même responsabilité civile et pénale qu'un administrateur de SA. L'abus de biens sociaux (chapitre 22) suppose un usage des biens de la société contraire à son intérêt, à des fins personnelles, de mauvaise foi. La responsabilité civile suppose une faute, un préjudice et un lien de causalité ; l'action sociale est exercée par les dirigeants (ut universi) ou par les associés (ut singuli), et la société peut se constituer partie civile.",
+      "Application : 6 200 € de billets de vacances personnelles payés par la société : usage contraire à l'intérêt social, intérêt personnel, mauvaise foi présumée.",
+      "Conclusion : Marc a pu commettre un abus de biens sociaux ; la société peut lui demander réparation (action sociale ou constitution de partie civile)."
+     ],
+     "bareme": "1 pt éléments de l'infraction, 1 pt action en réparation, 0,5 pt conclusion."
+    },
+    "1.3": {
+     "texte": [
+      "Problème : le président peut-il être révoqué hors ordre du jour et sans avoir pu s'expliquer ?",
+      "Règle (document 3) : révocation aux conditions statutaires, à tout moment, même hors ordre du jour ; mais elle ne doit pas être abusive : le non-respect des droits de la défense ouvre droit à des dommages-intérêts.",
+      "Application : l'article 14 prévoit la majorité des voix, atteinte ; l'absence à l'ordre du jour n'invalide pas la révocation ; Marc n'a pas pu s'expliquer.",
+      "Conclusion : la révocation est acquise, mais Marc peut obtenir des dommages-intérêts pour révocation abusive."
+     ],
+     "bareme": "1 pt règle, 1 pt application, 0,5 pt conclusion."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : est réglementée la convention entre la SAS et un associé disposant de plus de 10 % des droits de vote, directement ou par personne interposée ; la convention courante conclue à des conditions normales est libre.",
+      "Application : Nina détient 30 % et la SCI est interposée ; mais le loyer est conforme au marché et le bail d'un entrepôt est une opération courante.",
+      "Conclusion : convention libre, aucune procédure ; si le loyer était anormal, rapport aux associés et vote."
+     ],
+     "bareme": "1 pt règle, 0,5 pt conclusion."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : CAC obligatoire en cas de dépassement de 2 des 3 seuils : 5 M€ de bilan, 10 M€ de CA HT, 50 salariés (décret du 28 février 2024).",
+      "Application : bilan 5,4 M€ (> 5 M€), CA 9,6 M€ (< 10 M€), 47 salariés (< 50) : un seul seuil dépassé.",
+      "Conclusion : pas de CAC obligatoire au titre des seuils (sauf lien de contrôle ou demande d'associés)."
+     ],
+     "bareme": "1 pt règle, 0,5 pt application."
+    },
+    "1.6": {
+     "texte": [
+      "Règle : décision collective aux conditions statutaires (sinon règles de la SA), rapport du président ; capital ancien intégralement libéré ; DPS supprimé au profit d'une personne désignée (rapport du CAC s'il existe) ; libération d'au moins 1/4 et dépôt des fonds en 8 jours ; agrément du tiers si les statuts le prévoient ; publicité.",
+      "Application : le capital est libéré ; Lux Invest est un tiers, soumis à l'article 21 (2/3 des voix).",
+      "Conclusion : l'augmentation est possible après vote, suppression du DPS et agrément de Lux Invest."
+     ],
+     "bareme": "1 pt conditions, 0,5 pt agrément."
+    },
+    "1.7": {
+     "texte": [
+      "Règle : cumul possible si l'emploi est effectif, les fonctions techniques distinctes du mandat et le lien de subordination maintenu (le dirigeant ne doit pas être associé majoritaire).",
+      "Application : Sacha n'est pas associé ; responsable de production depuis 2018, il doit garder des fonctions techniques distinctes de la direction générale.",
+      "Conclusion : cumul possible à ces conditions."
+     ],
+     "bareme": "1 pt règle, 0,5 pt application."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : en SASU, l'apport en nature est en principe évalué par un commissaire aux apports ; dispense si aucun apport en nature ne dépasse 30 000 € et si leur total ne dépasse pas la moitié du capital. L'avis au BODACC n'est pas requis quand l'associé unique, personne physique, est aussi président.",
+      "Application : capital 48 000 € ; matériel 18 000 € < 30 000 € et < 24 000 € (moitié du capital).",
+      "Conclusion : pas de commissaire aux apports obligatoire ; si Karim est président, pas d'avis au BODACC."
+     ],
+     "bareme": "1 pt apports, 1 pt BODACC."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : l'associé unique exerce la présidence ou la confie à un tiers, personne physique ou morale. Le cumul d'un mandat social avec un contrat de travail n'est possible que pour le président non associé : emploi effectif, rémunération et fonctions distinctes, subordination.",
+      "Application : Lou est un tiers, mécanicienne ; Karim serait associé unique.",
+      "Conclusion : Lou peut être présidente et garder son contrat si ses fonctions de mécanicienne restent distinctes et subordonnées ; Karim, associé unique, ne pourrait pas cumuler."
+     ],
+     "bareme": "1 pt Lou, 1 pt Karim."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : en SASU, les conventions entre la société et son président ou son associé unique sont seulement mentionnées au registre des décisions. Si l'associé unique, personne physique, est président, le dépôt au RCS dans les 6 mois de la clôture des comptes annuels signés vaut approbation.",
+      "Conclusion : le bail sera mentionné au registre ; Karim, président, approuvera les comptes par leur dépôt au greffe dans les 6 mois."
+     ],
+     "bareme": "1 pt bail, 0,5 pt comptes."
+    },
+    "2.4": {
+     "texte": [
+      "Règle : si l'associé unique est une personne morale, la dissolution n'est pas suivie de liquidation : l'associé unique reçoit tout le patrimoine de la société, en l'absence d'opposition des créanciers sociaux dans les 30 jours de la publication de la dissolution.",
+      "Conclusion : la holding recevra le patrimoine de Vélo Brie sans liquidation, sauf opposition des créanciers dans les 30 jours."
+     ],
+     "bareme": "1,5 pt."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/so-08-g1-sujet.pdf",
+    "corrige": "docs/so-08-g1-corrige.pdf"
+   },
+   "chapitres": [
+    "so-08"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Seuils mis à jour : CAC obligatoire au-delà de 2 des 3 seuils (5 M€ de bilan, 10 M€ de CA HT, 50 salariés) ; dispense de rapport de gestion pour les petites entreprises (2 des 3 seuils non dépassés : 7,5 M€ de bilan, 15 M€ de CA, 50 salariés).",
+   "raison": "Le cours donnait 4 M€ / 8 M€ / 50 salariés. Seuils relevés par le décret n° 2024-152 du 28 février 2024 (exercices ouverts depuis le 1er janvier 2024), retenus aussi par le corrigé officiel 2025."
+  },
+  {
+   "texte": "Dispense du commissaire aux apports : le cours écrit « se dispenser de désigner un commissaire aux comptes ».",
+   "raison": "Coquille : il s'agit du commissaire aux apports (corrigé de l'application 4)."
+  },
+  {
+   "texte": "Clause d'exclusion : le cours date la réforme de la « loi du 21 juillet 2019 », mais la loi de simplification citée ailleurs est du 19 juillet 2019.",
+   "raison": "Date à vérifier ; la fiche écrit « loi de juillet 2019 »."
+  },
+  {
+   "texte": "Application Garon, question 4 : le corrigé exige l'unanimité pour modifier la clause d'agrément.",
+   "raison": "Contradiction avec la théorie (conditions statutaires depuis l'ordonnance du 4 mai 2017) ; la fiche suit la théorie."
+  },
+  {
+   "texte": "Rémunération et cumul : le cours soumet la fixation de la rémunération et le contrat de travail du dirigeant au régime des conventions réglementées.",
+   "raison": "Reporté tel quel ; à confirmer avec le prof."
+  },
+  {
+   "texte": "Application 4 : la clause de répartition attribue 100 actions à Ylias « numérotées de 1 à 99 » et 80 à Stéphane « de 100 à 180 ».",
+   "raison": "Numérotation incohérente (1 à 100, puis 101 à 180) ; le capital de 1 800 € est bien 180 × 10 €."
+  },
+  {
+   "texte": "Libération : moitié du nominal à la constitution (théorie), un quart lors d'une augmentation de capital (application 5).",
+   "raison": "Pas une erreur : deux moments différents, comme en SA."
+  },
+  {
+   "texte": "Corrigés tronqués (Garon Q2 et Q3) et passage dupliqué dans la clause d'agrément de Loisirs Cuir.",
+   "raison": "Complétés avec la théorie du cours."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-08-fiche.pdf",
+  "tombe": "docs/so-08-tombe.pdf",
+  "sujet": "docs/so-08-sujet.pdf",
+  "corrige": "docs/so-08-corrige.pdf"
+ }
+}

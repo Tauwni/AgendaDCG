@@ -1,0 +1,1071 @@
+{
+ "id": "so-01",
+ "matiere": "so",
+ "num": "1",
+ "titre": "La notion de société",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 1 : la notion de société (partie théorique et partie pratique corrigée)",
+  "pages": 9
+ },
+ "inventaire": {
+  "definitions": [
+   "Personne morale [b1]",
+   "Société civile / commerciale, de capitaux / de personnes, hybride [b3]",
+   "Association, syndicat, congrégation, fondation [b4]",
+   "Groupements publics [b5]",
+   "SEM, GIP [b6]",
+   "Sources informelles [b10]",
+   "Entrepreneur individuel [b16]"
+  ],
+  "regles": [
+   "But lucratif / non lucratif [b2]",
+   "Directives et règlements européens [b8]",
+   "Sources formelles [b9]",
+   "Loi, règlement, ordonnance [b11]",
+   "Ordonnance du 18 sept. 2000 [b14]",
+   "EI classique et EIRL [b17,b18]",
+   "Raisons du passage en société [b20]",
+   "Choix selon les attentes [b22]",
+   "Apport ou cession du fonds [b25]",
+   "Requalification association/société [b26]"
+  ],
+  "chiffres": [
+   "Dates des lois [b13,b15]",
+   "150 articles, 1 800 articles [b14]"
+  ],
+  "exemples": [
+   "Croix-Rouge, CFDT, Fondation Abbé-Pierre, Orano, SETE [b4,b5,b6]",
+   "Loi Macron / ordonnance 2016 [b12]",
+   "Camille, Amandine, Hugo, Gaspard et Martin, Johanna [b24]",
+   "Arrêt du 2 mars 1982 [b26]"
+  ],
+  "pieges": [
+   "Association et bénéfices [b7]",
+   "Dénomination ne lie pas le juge [b27]"
+  ],
+  "methodes": [
+   "Questions avant le choix [b23]",
+   "Avantages/inconvénients EI et société [b19,b21]",
+   "Analyse d'arrêt [b28]"
+  ],
+  "articles": [],
+  "formules": []
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "I. Les catégories de groupements",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "Personne morale",
+      "texte": "Groupement doté d'une existence juridique indépendante de ceux qui l'ont constitué : il est titulaire de droits et d'obligations. Deux grandes catégories : les groupements privés (droit civil ou droit des affaires) et les groupements publics (droit administratif).",
+      "source": "I"
+     },
+     {
+      "id": "b2",
+      "type": "regle",
+      "titre": "But lucratif ou non lucratif",
+      "texte": "Les personnes morales de droit privé se classent selon le but de leur activité. But purement lucratif (partager les bénéfices de l'action commune ou réaliser des économies) : c'est nécessairement une société (ex. : SA). But totalement désintéressé, sans partage de bénéfices ni réalisation d'économies : personne morale à but non lucratif (ex. : association).",
+      "source": "I.A.1"
+     },
+     {
+      "id": "b3",
+      "type": "tableau",
+      "titre": "Les personnes morales de droit privé à but lucratif : les sociétés",
+      "colonnes": [
+       "Catégorie",
+       "Définition",
+       "Exemples"
+      ],
+      "lignes": [
+       [
+        "Sociétés civiles",
+        "Activité civile, opérations à caractère civil uniquement",
+        "Société civile de moyens"
+       ],
+       [
+        "Sociétés commerciales",
+        "Activité commerciale ou industrielle, régies par le Code de commerce",
+        "SA, SARL"
+       ],
+       [
+        "dont sociétés de capitaux",
+        "Seul le capital apporté compte",
+        "SA, SAS"
+       ],
+       [
+        "dont sociétés de personnes",
+        "La personne des associés compte plus que le capital",
+        "SNC"
+       ],
+       [
+        "Société hybride",
+        "Appartient aux deux catégories",
+        "SARL"
+       ]
+      ],
+      "source": "I.A.2.a"
+     },
+     {
+      "id": "b4",
+      "type": "liste",
+      "titre": "Les personnes morales de droit privé à but non lucratif",
+      "texte": "Elles participent à la vie économique sans rechercher le profit et se fixent d'autres objectifs (ex. : l'intérêt général).",
+      "items": [
+       "Associations : peuvent réaliser des bénéfices mais ne peuvent pas les partager entre leurs membres ; les bénéfices sont réinvestis dans l'activité (ex. : la Croix-Rouge).",
+       "Syndicats : défendent les intérêts professionnels de leurs membres (ex. : la CFDT).",
+       "Congrégations : ensemble des ordres et instituts religieux.",
+       "Fondations : une ou plusieurs personnes physiques ou morales consacrent, par dons, donations ou legs, des biens ou droits mobiliers ou immobiliers à une action culturelle, pédagogique, scientifique ou de bienfaisance (ex. : Fondation Abbé-Pierre)."
+      ],
+      "source": "I.A.2.b"
+     },
+     {
+      "id": "b5",
+      "type": "liste",
+      "titre": "Les groupements publics",
+      "texte": "But exclusif : la satisfaction de l'intérêt général. Une personne morale de droit privé peut toutefois être chargée d'une mission de service public.",
+      "items": [
+       "Collectivités publiques : mission de service public, droit administratif (ex. : les départements).",
+       "Établissements publics : services publics à autonomie financière (ex. : lycées, hôpitaux).",
+       "Entreprises publiques : capital appartenant à l'État (ex. : Orano)."
+      ],
+      "source": "I.B"
+     },
+     {
+      "id": "b6",
+      "type": "liste",
+      "titre": "Les groupements mixtes (aménagement, services, immobilier)",
+      "items": [
+       "Société d'économie mixte : forme de société commerciale associant des apports publics et privés, les apports publics étant par principe majoritaires (ex. : SETE, Société d'exploitation de la Tour Eiffel).",
+       "Groupement d'intérêt public (loi du 17 mai 2011) : entre personnes morales de droit public, ou entre l'une d'elles et des personnes morales de droit privé, pour exercer ensemble des activités d'intérêt général à but non lucratif en mettant en commun les moyens nécessaires."
+      ],
+      "source": "I.C"
+     },
+     {
+      "id": "b7",
+      "type": "piege",
+      "texte": "Une association peut réaliser des bénéfices : ce qui lui est interdit, c'est de les partager entre ses membres."
+     }
+    ]
+   },
+   {
+    "titre": "II. Les sources du droit des sociétés",
+    "blocs": [
+     {
+      "id": "b8",
+      "type": "regle",
+      "titre": "Sources externes : le droit européen",
+      "texte": "Le traité de Rome du 25 mars 1957 fixe l'objectif de liberté d'établissement des sociétés dans le marché commun. Les directives harmonisent les législations nationales ; des règlements européens créent des formes juridiques uniques communes à tous les États membres. Les sources externes sont donc principalement des directives.",
+      "source": "II.A"
+     },
+     {
+      "id": "b9",
+      "type": "tableau",
+      "titre": "Sources internes formelles",
+      "colonnes": [
+       "Source",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Code civil",
+        "Dispositions générales applicables à toutes les sociétés, société civile, société en participation"
+       ],
+       [
+        "Code de commerce (livre II)",
+        "Dispositions communes et spécifiques aux sociétés commerciales : SARL, SA, SNC, SCS, SCA, SAS, GIE ; dispositions pénales ; commissaires aux comptes"
+       ],
+       [
+        "Code monétaire et financier",
+        "Valeurs mobilières, marchés financiers, opérations boursières des sociétés cotées sur un marché réglementé, dispositions pénales"
+       ],
+       [
+        "Code rural et maritime",
+        "Sociétés agricoles"
+       ],
+       [
+        "Lois spécifiques",
+        "Loi de 1901 (associations), loi du 10 septembre 1947 (coopératives), loi du 31 décembre 1990, modifiée en 1993 et 1999 (sociétés d'exercice libéral)"
+       ],
+       [
+        "Ordonnances",
+        "Ex. : ordonnance du 10 septembre 2015 modifiant le nombre minimum d'actionnaires de la SA sans offre au public"
+       ]
+      ],
+      "source": "II.B.1"
+     },
+     {
+      "id": "b10",
+      "type": "definition",
+      "titre": "Sources internes informelles",
+      "texte": "La jurisprudence (ensemble des décisions rendues par les juridictions sur des affaires similaires) et la doctrine (opinions des juristes spécialisés).",
+      "source": "II.B.2"
+     },
+     {
+      "id": "b11",
+      "type": "tableau",
+      "titre": "Loi, règlement, ordonnance (rappel du corrigé)",
+      "colonnes": [
+       "Norme",
+       "Auteur",
+       "Article de la Constitution"
+      ],
+      "lignes": [
+       [
+        "Loi",
+        "Votée par le Parlement (Assemblée nationale et Sénat) dans les domaines qui lui sont réservés",
+        "Art. 34"
+       ],
+       [
+        "Règlement",
+        "Adopté par le Gouvernement dans tous les autres domaines",
+        "Art. 37"
+       ],
+       [
+        "Ordonnance",
+        "Prise par le Gouvernement dans le domaine de la loi, sur habilitation du Parlement, puis ratifiée par lui",
+        "Art. 38"
+       ]
+      ],
+      "source": "partie pratique, application 2"
+     },
+     {
+      "id": "b12",
+      "type": "exemple",
+      "texte": "La loi Macron du 6 août 2015 (art. 65) habilite le Gouvernement à faciliter par ordonnance les sociétés d'exercice en commun de plusieurs professions (avocat, notaire, expert-comptable…) : c'est l'ordonnance du 31 mars 2016. Besoin économique : offrir en un même lieu une gamme complète de prestations, mutualiser les charges pour des prix plus attractifs, faire face à la concurrence internationale (interprofessionnalité).",
+      "source": "partie pratique, application 2"
+     }
+    ]
+   },
+   {
+    "titre": "III. L'évolution du droit des sociétés",
+    "blocs": [
+     {
+      "id": "b13",
+      "type": "tableau",
+      "titre": "Du Code civil au XXe siècle",
+      "texte": "Les lois du XXe siècle n'ont pas été incorporées au Code de commerce : elles amélioraient les dispositions existantes ou créaient de nouvelles formes sociales.",
+      "colonnes": [
+       "Date",
+       "Texte"
+      ],
+      "lignes": [
+       [
+        "1804",
+        "Code civil : principes généraux des sociétés civiles et commerciales"
+       ],
+       [
+        "1807",
+        "Code de commerce : dispositions sur les sociétés commerciales (SNC, SA, société en commandite)"
+       ],
+       [
+        "24 juillet 1867",
+        "Loi sur les sociétés anonymes (remplacée par la loi du 24 juillet 1966)"
+       ],
+       [
+        "7 mars 1925",
+        "Loi créant la SARL"
+       ],
+       [
+        "23 septembre 1967",
+        "Ordonnance créant le GIE"
+       ],
+       [
+        "1994 et 1999",
+        "Lois créant la SAS (1994) et la SASU (1999)"
+       ]
+      ],
+      "source": "III.A"
+     },
+     {
+      "id": "b14",
+      "type": "regle",
+      "titre": "L'ordonnance du 18 septembre 2000 : le nouveau Code de commerce",
+      "texte": "Constat au début des années 1990 : seuls 150 articles de l'ancien Code s'appliquaient encore et les textes autonomes étaient trop nombreux. L'ordonnance refond le code et rassemble les dispositions dispersées : le nouveau Code de commerce compte environ 1 800 articles répartis en neuf livres.",
+      "source": "III.B.1"
+     },
+     {
+      "id": "b15",
+      "type": "tableau",
+      "titre": "Les textes depuis 2000",
+      "colonnes": [
+       "Date",
+       "Texte"
+      ],
+      "lignes": [
+       [
+        "2001",
+        "Loi NRE (nouvelles régulations économiques), sur les SA"
+       ],
+       [
+        "2003",
+        "Loi de sécurité financière ; loi pour l'initiative économique (Dutreil I)"
+       ],
+       [
+        "2004",
+        "Ordonnance de simplification du droit et des formalités"
+       ],
+       [
+        "2005",
+        "Loi en faveur des PME (Dutreil II), sur la SARL"
+       ],
+       [
+        "2008",
+        "Loi de modernisation de l'économie : SA, SAS, actions de préférence"
+       ],
+       [
+        "15 juin 2010",
+        "Loi sur l'EIRL"
+       ],
+       [
+        "17 mai 2011",
+        "Loi de simplification et d'amélioration de la qualité du droit"
+       ],
+       [
+        "22 mars 2012",
+        "Loi Warsmann (simplification du droit)"
+       ],
+       [
+        "2 janvier et 20 décembre 2014",
+        "Lois de simplification de la vie des entreprises"
+       ],
+       [
+        "6 août 2015",
+        "Loi Macron (croissance, activité, égalité des chances économiques)"
+       ],
+       [
+        "9 décembre 2016",
+        "Loi Sapin II (transparence, lutte contre la corruption)"
+       ],
+       [
+        "25 avril 2017",
+        "Décret de simplification du droit des sociétés et statut de l'EIRL"
+       ],
+       [
+        "4 mai 2017",
+        "Ordonnance facilitant la prise de décision et la participation des actionnaires"
+       ],
+       [
+        "12 juillet 2017",
+        "Ordonnance simplifiant les obligations d'information des sociétés"
+       ],
+       [
+        "19 juillet 2017 et 9 août 2017",
+        "Ordonnance et décret sur la publication d'informations non financières (grandes entreprises et groupes)"
+       ],
+       [
+        "28 février 2018",
+        "Décret sur la participation des associés aux décisions collectives (SA, SARL)"
+       ],
+       [
+        "22 mai 2019",
+        "Loi PACTE (plan d'action pour la croissance et la transformation des entreprises)"
+       ],
+       [
+        "19 juillet 2019",
+        "Loi Soilihi (simplification, clarification et actualisation du droit des sociétés)"
+       ]
+      ],
+      "source": "III.B.2"
+     }
+    ]
+   },
+   {
+    "titre": "IV. Le choix d'une structure juridique pour l'entrepreneur",
+    "blocs": [
+     {
+      "id": "b16",
+      "type": "definition",
+      "titre": "Entrepreneur individuel",
+      "texte": "Personne qui exerce son activité sans créer de structure juridique : elle est propriétaire de son entreprise et détient seule le pouvoir. L'entreprise individuelle n'a pas de personnalité morale.",
+      "source": "IV"
+     },
+     {
+      "id": "b17",
+      "type": "tableau",
+      "titre": "Les deux statuts de l'entrepreneur (depuis 2010, selon le cours)",
+      "colonnes": [
+       "",
+       "Entrepreneur individuel classique",
+       "Entrepreneur individuel à responsabilité limitée (EIRL, 2010)"
+      ],
+      "lignes": [
+       [
+        "Patrimoine",
+        "Confusion des patrimoines personnel et professionnel : tous les biens répondent de toutes les dettes",
+        "Patrimoine scindé : personnel et professionnel (patrimoine d'affectation)"
+       ],
+       [
+        "Protection",
+        "Quelques aménagements (ex. : résidence principale insaisissable)",
+        "Responsabilité limitée aux biens affectés à l'activité"
+       ],
+       [
+        "But",
+        "",
+        "Encourager la création en protégeant le patrimoine en cas de faillite"
+       ]
+      ],
+      "source": "IV.A",
+      "tombe": [
+       "so-2022-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b18",
+      "type": "retenir",
+      "texte": "Corrigé (application 3) : l'EIRL n'est plus ouverte aux nouveaux entrepreneurs depuis la mi-2022 ; les EIRL déjà en activité continuent. Elle supposait la rédaction et la publication d'une déclaration d'affectation. La résidence principale de l'entrepreneur inscrit au RCS est insaisissable de droit par ses créanciers professionnels.",
+      "source": "partie pratique, application 3"
+     },
+     {
+      "id": "b19",
+      "type": "liste",
+      "titre": "Avantages et inconvénients de l'entreprise individuelle",
+      "items": [
+       "Avantages : seul propriétaire et dirigeant, aucun compte à rendre à des associés ; création simple (formulaire unique P0) et fonctionnement léger (pas d'assemblée), donc coûts réduits ; sous certains seuils de CA, obligations comptables allégées et régime fiscal simplifié.",
+       "Inconvénients : patrimoine personnel engagé (malgré certaines protections) ; capitaux limités, qui peuvent ne pas rassurer les partenaires ; financement difficile des investissements ; imposition obligatoirement à l'IR."
+      ],
+      "source": "partie pratique, application 3",
+      "tombe": [
+       "so-2022-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b20",
+      "type": "liste",
+      "titre": "Pourquoi passer en société",
+      "items": [
+       "Patrimoine : protéger le patrimoine personnel, limiter sa responsabilité financière ou la partager.",
+       "Protection sociale : certaines formes permettent le statut d'assimilé salarié (ex. : SAS), plus sécurisant que celui de travailleur non salarié.",
+       "Fiscalité : choix de l'imposition (taux progressif ou fixe) ; l'entrepreneur est imposé sur les dividendes perçus et non plus sur les bénéfices ; la rémunération du dirigeant est déductible ; les bénéfices non distribués ne sont pas taxés (à l'IR).",
+       "Financement : le passage en société élargit les possibilités de financement internes et externes.",
+       "Transmission : une entreprise individuelle ne peut pas être répartie entre plusieurs héritiers, contrairement aux titres d'une société."
+      ],
+      "source": "IV.B",
+      "tombe": [
+       "so-2022-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b21",
+      "type": "liste",
+      "titre": "Avantages et inconvénients de la société (corrigé)",
+      "items": [
+       "Avantages : mutualiser biens et compétences ; responsabilité pouvant être limitée aux apports ; personne morale dotée d'un patrimoine propre, donc crédibilité et financements importants (ex. : marchés financiers) ; choix du statut social et fiscal (IS pour la société, IR pour le salaire éventuel) ; rémunération en dividendes ou en salaire si le cumul avec un contrat de travail est permis.",
+       "Inconvénients : formalités de constitution (statuts) et de fonctionnement (assemblées), donc lourdeur, coûts et besoin de conseil ; contraintes financières (ex. : capital minimum en SA)."
+      ],
+      "source": "partie pratique, application 3"
+     },
+     {
+      "id": "b22",
+      "type": "tableau",
+      "titre": "Choisir la forme selon les attentes de l'entrepreneur",
+      "colonnes": [
+       "Critère",
+       "Attente",
+       "Formes envisageables"
+      ],
+      "lignes": [
+       [
+        "Bénéfices ou économies",
+        "S'associer pour mettre en commun des moyens et développer sa propre activité",
+        "GIE, société civile de moyens"
+       ],
+       [
+        "Exercice du pouvoir, seul",
+        "Rester seul associé et dirigeant, ou confier la direction à un tiers en gardant le pouvoir d'imposer ses décisions",
+        "EURL, SASU, SELARLU, SELASU (professions libérales)"
+       ],
+       [
+        "Exercice du pouvoir, à plusieurs",
+        "Garder la maîtrise des décisions importantes",
+        "SARL, SA, SAS"
+       ],
+       [
+        "",
+        "Répartition égale du pouvoir",
+        "SNC"
+       ],
+       [
+        "Responsabilité",
+        "Limitée aux apports",
+        "SARL, SA, SAS"
+       ],
+       [
+        "",
+        "Attaché à la personne des associés, accepte de contribuer aux pertes au-delà de l'apport",
+        "SNC"
+       ],
+       [
+        "Souplesse de fonctionnement",
+        "Aménager le fonctionnement à sa guise",
+        "SAS"
+       ],
+       [
+        "Entrée au capital",
+        "Contrôler l'entrée de nouveaux associés",
+        "SARL, SNC"
+       ],
+       [
+        "Financement à la constitution",
+        "Les associés font des apports",
+        "Sociétés pluripersonnelles (SARL, SA, SAS, SNC…)"
+       ],
+       [
+        "Financement en cours de vie : limité",
+        "Emprunts bancaires, crédit-bail",
+        "SNC"
+       ],
+       [
+        "Financement : facilité",
+        "Emprunts bancaires, obligataires",
+        "SARL"
+       ],
+       [
+        "Financement : très facilité",
+        "Emprunts, obligations, marchés financiers, offre au public",
+        "SA"
+       ]
+      ],
+      "source": "IV.C",
+      "tombe": [
+       "so-2022-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b23",
+      "type": "liste",
+      "titre": "Questions à se poser avant de choisir (corrigé)",
+      "texte": "Activité civile : société civile. Aucun but lucratif : association, fondation, congrégation.",
+      "items": [
+       "But de profit ?",
+       "Activité commerciale ou civile ?",
+       "Capital détenu seul ou partagé ?",
+       "Patrimoine personnel à protéger ?",
+       "Responsabilité envers les tiers à limiter ?",
+       "Identité des apporteurs importante ?"
+      ],
+      "source": "partie pratique, application 1"
+     },
+     {
+      "id": "b24",
+      "type": "exemple",
+      "texte": "Camille, 22 ans, vente en ligne de couches lavables, peu de patrimoine, peu d'investissements : entreprise individuelle. Amandine, garagiste depuis 20 ans, gros investissements, amis prêts à investir : SA ou SARL. Hugo, jeune diplômé en droit, veut exercer la profession d'avocat avec un ami : SCP (le corrigé cite aussi la SNC). Gaspard et Martin, promotion du DCG sans but lucratif : association. Johanna, diagnostiqueuse immobilière propriétaire de sa résidence principale : entreprise individuelle (résidence insaisissable de droit) ; puis société quand elle veut mutualiser matériel et frais avec Éric.",
+      "source": "partie pratique, applications 1 et 3"
+     },
+     {
+      "id": "b25",
+      "type": "regle",
+      "titre": "Passage de l'entreprise individuelle à la société",
+      "texte": "Le fonds de commerce de l'entrepreneur peut être apporté à la société (apport en nature, rémunéré par des parts sociales ou des actions ; depuis la loi Sapin II, pas de commissaire aux apports pour la mise en société d'une entreprise individuelle) ou cédé à la société.",
+      "source": "IV.D"
+     }
+    ]
+   },
+   {
+    "titre": "V. Distinguer une société d'une association",
+    "blocs": [
+     {
+      "id": "b26",
+      "type": "regle",
+      "titre": "Requalification d'une association en société (Cass. com., 2 mars 1982)",
+      "texte": "Le juge restitue au contrat sa véritable qualification, même contre la dénomination choisie par les parties. Un groupement baptisé association est une société s'il réunit les éléments du contrat de société : des associés, des apports, la volonté de partager les bénéfices et de contribuer aux pertes (but lucratif), et l'affectio societatis, qui peut résulter de l'acte et du comportement des parties avant et après l'acte.",
+      "source": "partie pratique, application 4"
+     },
+     {
+      "id": "b27",
+      "type": "piege",
+      "texte": "Le nom donné au groupement ne lie pas le juge : c'est la présence d'un partage de bénéfices (ou d'économies) qui distingue la société de l'association."
+     },
+     {
+      "id": "b28",
+      "type": "etapes",
+      "titre": "Méthode d'analyse d'un arrêt (attendue en UE2)",
+      "etapes": [
+       "Faits",
+       "Parties",
+       "Procédure (1re instance, appel, cassation)",
+       "Moyens du pourvoi",
+       "Problème de droit",
+       "Solution de la Cour et sa portée, reformulée et non paraphrasée"
+      ],
+      "source": "partie pratique, application 4"
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Ancien Code de commerce : articles encore applicables début 1990",
+    "valeur": "150",
+    "source": "III.B"
+   },
+   {
+    "libelle": "Nouveau Code de commerce (ordonnance du 18 sept. 2000)",
+    "valeur": "environ 1 800 articles, 9 livres",
+    "source": "III.B.1"
+   },
+   {
+    "libelle": "Traité de Rome",
+    "valeur": "25 mars 1957",
+    "source": "II.A"
+   },
+   {
+    "libelle": "Création de la SARL",
+    "valeur": "loi du 7 mars 1925",
+    "source": "III.A"
+   },
+   {
+    "libelle": "Création du GIE",
+    "valeur": "ordonnance du 23 septembre 1967",
+    "source": "III.A"
+   },
+   {
+    "libelle": "Création de la SAS / SASU",
+    "valeur": "1994 / 1999",
+    "source": "III.A"
+   },
+   {
+    "libelle": "Loi sur les SA",
+    "valeur": "24 juillet 1867, puis 24 juillet 1966",
+    "source": "III.A"
+   },
+   {
+    "libelle": "Création de l'EIRL / fin pour les nouveaux",
+    "valeur": "loi du 15 juin 2010 / mi-2022",
+    "source": "IV.A et corrigé"
+   },
+   {
+    "libelle": "Groupement d'intérêt public",
+    "valeur": "loi du 17 mai 2011",
+    "source": "I.C"
+   },
+   {
+    "libelle": "Loi PACTE / loi Soilihi",
+    "valeur": "22 mai 2019 / 19 juillet 2019",
+    "source": "III.B.2"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-01-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qu'est-ce qu'une personne morale ?",
+   "verso": "Un groupement doté d'une existence juridique propre, distincte de ses membres, titulaire de droits et d'obligations.",
+   "source": "I"
+  },
+  {
+   "id": "so-01-c02",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Quel critère distingue une société d'une association ?",
+   "verso": "Le but : la société vise le partage des bénéfices ou la réalisation d'économies ; l'association exclut tout partage.",
+   "source": "I.A.1"
+  },
+  {
+   "id": "so-01-c03",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : une association ne peut pas réaliser de bénéfices.",
+   "verso": "Faux. Elle peut en réaliser mais ne peut pas les partager entre ses membres : ils sont réinvestis dans l'activité.",
+   "source": "I.A.2.b"
+  },
+  {
+   "id": "so-01-c04",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Société de capitaux ou de personnes : laquelle privilégie la personne des associés ?",
+   "verso": "La société de personnes (ex. : SNC). Dans la société de capitaux (SA, SAS), seul compte le capital apporté.",
+   "source": "I.A.2.a"
+  },
+  {
+   "id": "so-01-c05",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Pourquoi dit-on que la SARL est une société hybride ?",
+   "verso": "Elle emprunte à la fois aux sociétés de capitaux et aux sociétés de personnes.",
+   "source": "I.A.2.a"
+  },
+  {
+   "id": "so-01-c06",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qu'est-ce qu'une fondation ?",
+   "verso": "L'affectation, par dons, donations ou legs, de biens ou de droits à une action culturelle, pédagogique, scientifique ou de bienfaisance.",
+   "source": "I.A.2.b"
+  },
+  {
+   "id": "so-01-c07",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qu'est-ce qu'une société d'économie mixte ?",
+   "verso": "Une société commerciale associant apports publics et privés, les apports publics étant en principe majoritaires (ex. : SETE).",
+   "source": "I.C"
+  },
+  {
+   "id": "so-01-c08",
+   "niveau": "noyau",
+   "type": "article",
+   "recto": "Quel code régit les SARL, SA, SAS, SNC, SCA et GIE ?",
+   "verso": "Le Code de commerce, livre II (avec les dispositions pénales et les règles sur les commissaires aux comptes).",
+   "source": "II.B.1"
+  },
+  {
+   "id": "so-01-c09",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Quelles sont les sources informelles du droit des sociétés ?",
+   "verso": "La jurisprudence et la doctrine.",
+   "source": "II.B.2"
+  },
+  {
+   "id": "so-01-c10",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Loi, règlement, ordonnance : quel article de la Constitution pour l'ordonnance ?",
+   "verso": "L'article 38 (loi : art. 34 ; règlement : art. 37).",
+   "source": "pratique, appl. 2"
+  },
+  {
+   "id": "so-01-c11",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Quelle loi a créé la SARL ?",
+   "verso": "La loi du 7 mars 1925.",
+   "source": "III.A"
+  },
+  {
+   "id": "so-01-c12",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Quand ont été créées la SAS et la SASU ?",
+   "verso": "La SAS en 1994, la SASU en 1999.",
+   "source": "III.A"
+  },
+  {
+   "id": "so-01-c13",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Quel texte a créé le GIE ?",
+   "verso": "L'ordonnance du 23 septembre 1967.",
+   "source": "III.A"
+  },
+  {
+   "id": "so-01-c14",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Quel texte a refondu le Code de commerce ?",
+   "verso": "L'ordonnance du 18 septembre 2000 (environ 1 800 articles, 9 livres).",
+   "source": "III.B.1"
+  },
+  {
+   "id": "so-01-c15",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Quel est le principal risque de l'entreprise individuelle classique ?",
+   "verso": "L'entrepreneur engage son patrimoine personnel : tous ses biens répondent de toutes ses dettes (sauf protections comme la résidence principale).",
+   "source": "IV.A",
+   "tombe": [
+    "so-2022-d1-q1-1"
+   ]
+  },
+  {
+   "id": "so-01-c16",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Citez trois raisons de passer de l'entreprise individuelle à la société.",
+   "verso": "Protéger son patrimoine, accéder au statut d'assimilé salarié, faciliter le financement (aussi : fiscalité, transmission).",
+   "source": "IV.B",
+   "tombe": [
+    "so-2022-d1-q1-1"
+   ]
+  },
+  {
+   "id": "so-01-c17",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Quelles formes pour un entrepreneur seul qui veut garder le pouvoir ?",
+   "verso": "EURL, SASU (SELARLU, SELASU pour les professions libérales).",
+   "source": "IV.C",
+   "tombe": [
+    "so-2022-d1-q1-1"
+   ]
+  },
+  {
+   "id": "so-01-c18",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Quelle forme si l'on veut aménager librement le fonctionnement ?",
+   "verso": "La SAS.",
+   "source": "IV.C"
+  },
+  {
+   "id": "so-01-c19",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Quelles formes permettent de contrôler l'entrée de nouveaux associés ?",
+   "verso": "La SARL et la SNC.",
+   "source": "IV.C"
+  },
+  {
+   "id": "so-01-c20",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Mettre en commun des moyens pour développer sa propre activité : quelles structures ?",
+   "verso": "Le GIE ou la société civile de moyens.",
+   "source": "IV.C"
+  },
+  {
+   "id": "so-01-c21",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Faut-il un commissaire aux apports pour mettre une entreprise individuelle en société ?",
+   "verso": "Non, depuis la loi Sapin II.",
+   "source": "IV.D"
+  },
+  {
+   "id": "so-01-c22",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Selon l'arrêt du 2 mars 1982, à quelles conditions une « association » est-elle requalifiée en société ?",
+   "verso": "Associés, apports, volonté de partager bénéfices et pertes, affectio societatis.",
+   "source": "pratique, appl. 4"
+  },
+  {
+   "id": "so-01-c23",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Vrai ou faux : le juge est lié par le nom donné au groupement par les parties.",
+   "verso": "Faux : il restitue au contrat sa véritable qualification.",
+   "source": "pratique, appl. 4"
+  },
+  {
+   "id": "so-01-c24",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "L'EIRL peut-elle encore être créée ?",
+   "verso": "Non, plus depuis la mi-2022 ; les EIRL existantes continuent (corrigé du cours).",
+   "source": "pratique, appl. 3"
+  },
+  {
+   "id": "so-01-c25",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Qu'est-ce qu'un groupement d'intérêt public ?",
+   "verso": "Un groupement (loi du 17 mai 2011) de personnes publiques, éventuellement avec des personnes privées, pour une activité d'intérêt général non lucrative.",
+   "source": "I.C"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Choisir une structure pour entreprendre seul : entreprise individuelle, EURL ou SASU",
+   "question": "Formes possibles pour entreprendre seule et forme la plus adaptée.",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "so-2022-d1-q1-1",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "Société = but lucratif (bénéfices ou économies) ; association = pas de partage des bénéfices."
+  },
+  {
+   "texte": "Sociétés civiles / commerciales ; de capitaux (SA, SAS) / de personnes (SNC) ; SARL hybride."
+  },
+  {
+   "texte": "Sources : directives et règlements européens ; Code civil, Code de commerce (livre II), Code monétaire et financier, Code rural, lois spéciales, ordonnances ; jurisprudence et doctrine."
+  },
+  {
+   "texte": "Dates clés : 1807, 1867/1966 (SA), 1925 (SARL), 1967 (GIE), 1994/1999 (SAS/SASU), 2000 (nouveau Code), 2019 (PACTE, Soilihi)."
+  },
+  {
+   "texte": "EI : patrimoine engagé ; passer en société pour le patrimoine, le statut social, la fiscalité, le financement, la transmission."
+  },
+  {
+   "texte": "Savoir choisir une forme selon le pouvoir, la responsabilité, la souplesse, l'entrée au capital et le financement."
+  },
+  {
+   "texte": "Requalification : le juge cherche associés, apports, partage des bénéfices et des pertes, affectio societatis."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Les groupements et les sources",
+   "parties": "I et II"
+  },
+  {
+   "titre": "L'évolution du droit des sociétés",
+   "parties": "III"
+  },
+  {
+   "titre": "Choisir une structure ; société ou association",
+   "parties": "IV et V"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-01-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 1 · Choisir sa structure",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Choisir une structure pour entreprendre",
+     "points": 12,
+     "contexte": "Inès, 34 ans, cuisinière, veut ouvrir seule un service de traiteur à Meaux. Elle est propriétaire de son appartement, qui est sa résidence principale, et dispose de 15 000 € d'économies. L'activité demande peu d'investissements au départ. Deux ans plus tard, son ancien collègue Bastien et sa sœur Léa proposent d'investir chacun 40 000 € pour ouvrir un restaurant avec elle. Inès veut garder la maîtrise des décisions importantes, limiter sa responsabilité et pouvoir contrôler l'arrivée de futurs associés (document 1).",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 4,
+       "texte": "Présenter à Inès les avantages et les inconvénients de l'entreprise individuelle pour son activité de traiteur, puis conclure sur son intérêt."
+      },
+      {
+       "num": "1.2",
+       "points": 3,
+       "texte": "Expliquer à Inès en quoi le passage en société est adapté au projet de restaurant."
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Proposer à Inès, Bastien et Léa une forme sociale adaptée à leurs attentes, en écartant au moins deux autres formes."
+      },
+      {
+       "num": "1.4",
+       "points": 2,
+       "texte": "Indiquer comment le fonds de commerce de traiteur d'Inès peut entrer dans la future société (la méthodologie du cas pratique n'est pas exigée)."
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Les attentes des futurs associés",
+       "lignes": [
+        [
+         "Inès",
+         "Garder la maîtrise des décisions importantes ; ne pas risquer son appartement"
+        ],
+        [
+         "Bastien",
+         "Investir 40 000 € sans diriger ; ne pas perdre plus que sa mise"
+        ],
+        [
+         "Léa",
+         "Pouvoir s'opposer à l'entrée d'un inconnu au capital"
+        ]
+       ],
+       "colonnes": [
+        "Associé",
+        "Attente exprimée"
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Une association ou une société ?",
+     "points": 8,
+     "contexte": "Les Gourmets du Pays de Meaux est une association déclarée créée par cinq restaurateurs. Les statuts prévoient que chacun apporte 5 000 €, que les membres se répartissent chaque année le résultat de l'activité de traiteur commune et qu'ils supportent les pertes à parts égales. Après une dispute, l'un d'eux réclame sa part du bénéfice de l'année ; les autres répondent qu'une association ne partage pas ses bénéfices. Document 2 : arrêt de la Cour de cassation, chambre commerciale, 2 mars 1982 (le juge requalifie en société un groupement dont l'acte prévoyait les apports, la participation aux bénéfices et aux pertes, et dont l'affectio societatis résultait de l'acte et du comportement des parties).",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 3,
+       "texte": "Reformuler le raisonnement et la portée de l'arrêt du 2 mars 1982 (la méthodologie du cas pratique n'est pas exigée)."
+      },
+      {
+       "num": "2.2",
+       "points": 5,
+       "texte": "Qualifier le groupement Les Gourmets du Pays de Meaux et en tirer les conséquences pour la demande du membre."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Problème : l'entreprise individuelle convient-elle à Inès, qui veut exercer seule avec peu d'investissements ?",
+      "Règle : l'entrepreneur individuel exerce sans créer de personne juridique distincte. Avantages : il est seul propriétaire et dirigeant, sans compte à rendre à des associés ; la création est simple (formulaire unique) et le fonctionnement léger (pas d'assemblée) ; sous certains seuils, ses obligations comptables et son régime fiscal sont allégés. Inconvénients : il engage son patrimoine personnel (confusion des patrimoines), même si sa résidence principale est insaisissable de droit par ses créanciers professionnels ; ses capitaux sont limités et rassurent peu les partenaires ; il est imposé à l'IR.",
+      "Application : Inès exerce seule une activité commerciale lucrative, avec peu d'investissements ; son principal bien, sa résidence principale, est protégé de ses créanciers professionnels.",
+      "Conclusion : l'entreprise individuelle est adaptée au démarrage de l'activité de traiteur."
+     ],
+     "bareme": "1 pt règle avantages, 1 pt inconvénients, 1 pt résidence principale, 1 pt application et conclusion."
+    },
+    "1.2": {
+     "texte": [
+      "Problème : le projet de restaurant justifie-t-il de passer en société ?",
+      "Règle : la société est le contrat par lequel plusieurs personnes affectent des biens ou leur industrie à une entreprise commune pour partager le bénéfice ou profiter de l'économie (art. 1832 C. civ.). Elle permet de mutualiser biens et compétences, de limiter la responsabilité aux apports dans certaines formes, et crée une personne morale dotée d'un patrimoine propre qui facilite le financement.",
+      "Application : le restaurant suppose de réunir 80 000 € apportés par Bastien et Léa, qui veulent partager le résultat ; Inès veut protéger son patrimoine.",
+      "Conclusion : la société est adaptée, car elle réunit les apports des trois associés et protège leur patrimoine personnel."
+     ],
+     "bareme": "1 pt règle, 1 pt avantages, 1 pt application."
+    },
+    "1.3": {
+     "texte": [
+      "Problème : quelle forme répond à la fois à la maîtrise du pouvoir, à la limitation de la responsabilité et au contrôle de l'entrée au capital ?",
+      "Règle : la SARL, la SA et la SAS limitent la responsabilité aux apports et permettent de garder la maîtrise des décisions importantes ; la SARL et la SNC permettent de contrôler l'entrée de nouveaux associés ; dans la SNC, les associés contribuent aux pertes au-delà de leurs apports ; la SA est faite pour les financements très importants et le recours aux marchés.",
+      "Application : la SNC est écartée car Bastien ne veut pas perdre plus que sa mise ; la SA est disproportionnée pour un restaurant financé par trois personnes. La SARL limite la responsabilité, permet à Inès de garder la maîtrise des décisions importantes (en étant gérante et en gardant la majorité si elle apporte davantage) et contrôle l'entrée de nouveaux associés, comme le souhaite Léa.",
+      "Conclusion : la SARL est la forme la plus adaptée (la SAS est défendable, avec une clause d'agrément statutaire)."
+     ],
+     "bareme": "1 pt règle, 1 pt formes écartées, 1 pt conclusion justifiée."
+    },
+    "1.4": {
+     "texte": [
+      "Le fonds peut être apporté à la société : c'est un apport en nature, rémunéré par des parts sociales ; depuis la loi Sapin II, la mise en société d'une entreprise individuelle ne nécessite pas de commissaire aux apports.",
+      "Il peut aussi être cédé (vendu) à la société, qui en paie le prix."
+     ],
+     "bareme": "1 pt apport en nature et contrepartie, 1 pt cession."
+    },
+    "2.1": {
+     "texte": [
+      "Faits : un groupement présenté comme une association préparait l'exploitation d'une carrière ; l'acte fixait les apports en nature et en espèces et la participation aux bénéfices et aux pertes.",
+      "Problème : un groupement nommé association peut-il être qualifié de société ?",
+      "Solution : la Cour de cassation approuve la cour d'appel d'avoir restitué au contrat sa véritable qualification de société, car il réunissait les éléments du contrat de société : apports, but lucratif avec partage des bénéfices et des pertes, affectio societatis tiré de l'acte et du comportement des parties.",
+      "Portée : le juge n'est pas lié par la dénomination choisie par les parties ; c'est la réunion des éléments constitutifs de la société qui commande la qualification."
+     ],
+     "bareme": "1 pt faits et problème, 1 pt solution, 1 pt portée."
+    },
+    "2.2": {
+     "texte": [
+      "Problème : un groupement déclaré comme association, mais dont les membres partagent le résultat, est-il une société ?",
+      "Règle : la société suppose des apports, la volonté de partager les bénéfices ou de profiter des économies et de contribuer aux pertes, et l'affectio societatis ; l'association ne peut pas partager ses bénéfices entre ses membres. Le juge requalifie le groupement selon sa réalité (Cass. com., 2 mars 1982).",
+      "Application : chaque membre apporte 5 000 €, les statuts prévoient la répartition annuelle du résultat et la contribution aux pertes à parts égales, et les cinq restaurateurs exploitent ensemble une activité de traiteur : tous les éléments du contrat de société sont réunis.",
+      "Conclusion : le groupement doit être requalifié en société ; le membre peut réclamer sa part des bénéfices selon les statuts, et l'argument « une association ne partage pas ses bénéfices » ne tient pas."
+     ],
+     "bareme": "1 pt problème, 2 pts règle, 1 pt application, 1 pt conclusion."
+    }
+   },
+   "chapitres": [
+    "so-01"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Le cours présente l'EIRL comme l'un des « deux statuts possibles » de l'entrepreneur.",
+   "raison": "Depuis la loi du 14 février 2022 (en vigueur le 15 mai 2022), l'EIRL ne peut plus être créée et l'entrepreneur individuel bénéficie d'une séparation automatique de ses patrimoines personnel et professionnel. Le corrigé du cours le mentionne en partie ; la partie théorique n'est pas à jour."
+  },
+  {
+   "texte": "Liste des textes s'arrêtant en 2019.",
+   "raison": "Des réformes plus récentes existent (loi de 2022 sur l'entrepreneur individuel, réforme des formalités avec le guichet unique en 2023) : elles ne figurent pas dans ce chapitre du cours."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-01-fiche.pdf",
+  "tombe": "docs/so-01-tombe.pdf",
+  "sujet": "docs/so-01-sujet.pdf",
+  "corrige": "docs/so-01-corrige.pdf"
+ }
+}

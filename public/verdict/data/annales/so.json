@@ -1,0 +1,1446 @@
+{
+ "matiere": "so",
+ "maj": "2026-12-05",
+ "sessions": [
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "autres": [
+  "Nouvelle-Calédonie 2024 (sujet et corrigé)",
+  "Sujet zéro 2027 et son corrigé commenté",
+  "Guide pédagogique officiel 2027"
+ ],
+ "manquantes": [],
+ "note": "Les sujets 2021 (sujet), 2024, Nouvelle-Calédonie 2024 et 2025 sont des scans : l'index a été fait à partir des corrigés. Le sujet zéro 2027 reprend en grande partie le sujet Nouvelle-Calédonie 2024. Format 2027 : 3 h, 2 dossiers indépendants, base documentaire enrichie, aucun document autorisé. Session 2026 : sujet et proposition de corrigé indicatif (Compta Online, non officiels sur le corrigé) déposés par Tony ; pas de barème par question. Session 2019 écartée à la demande de Tony : antérieure à la réforme du programme.",
+ "questions": [
+  {
+   "id": "so-2020-d1-q1-1",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "SAS : étendue des pouvoirs du président et du directeur général à l'égard des tiers.",
+   "regles": [
+    "Pouvoirs du président de SAS (L. 227-6)",
+    "DG de SAS : pouvoirs de direction si les statuts le prévoient",
+    "Limitations statutaires inopposables aux tiers"
+   ],
+   "chapitres": [
+    "so-08"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2020-d1-q1-2",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Repérer les éléments constitutifs de l'abus de biens sociaux commis par le DG d'une SAS (voyages de l'épouse aux frais de la société).",
+   "regles": [
+    "Abus de biens sociaux : éléments légal, matériel, moral"
+   ],
+   "chapitres": [
+    "so-22",
+    "so-08"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2020-d1-q1-3",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Conditions de réparation du préjudice subi par la SAS du fait de son ancien DG.",
+   "regles": [
+    "Responsabilité civile du dirigeant : faute, préjudice, lien de causalité",
+    "Action sociale (ut universi / ut singuli)",
+    "Constitution de partie civile"
+   ],
+   "chapitres": [
+    "so-08",
+    "so-22",
+    "so-03"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2020-d1-q1-4",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Rédiger la clause statutaire limitant les pouvoirs du futur DG de SAS (accord unanime au-delà de 50 000 €).",
+   "regles": [
+    "Liberté statutaire de la SAS",
+    "Clause de limitation des pouvoirs du DG"
+   ],
+   "chapitres": [
+    "so-08"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2020-d1-q1-5",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Conditions pour modifier une clause des statuts d'une SAS.",
+   "regles": [
+    "Décisions collectives de la SAS selon les statuts",
+    "Majorité statutaire, unanimité imposée par la loi dans certains cas"
+   ],
+   "chapitres": [
+    "so-08"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2020-d1-q1-6",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.6",
+   "question": "La SAS doit-elle désigner un commissaire aux comptes ?",
+   "regles": [
+    "Seuils de désignation obligatoire du CAC"
+   ],
+   "chapitres": [
+    "so-08",
+    "so-03"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2020-d2-q2-1",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Caractériser la cessation des paiements ; incidence de la mise en vente d'un bien non encore vendu (Cass. com. 15 févr. 2011).",
+   "regles": [
+    "Cessation des paiements : actif disponible / passif exigible (L. 631-1)",
+    "Un bien non encore vendu n'est pas un actif disponible"
+   ],
+   "chapitres": [
+    "so-21"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2020-d2-q2-2",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Rôle de l'administrateur judiciaire désigné avec une mission d'assistance dans un redressement judiciaire.",
+   "regles": [
+    "Organes de la procédure : administrateur judiciaire, mandataire judiciaire"
+   ],
+   "chapitres": [
+    "so-21"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2020-d2-q2-3",
+   "annee": 2020,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Modalités de recouvrement d'une créance d'un fournisseur sur une société en redressement judiciaire.",
+   "regles": [
+    "Déclaration des créances au mandataire judiciaire",
+    "Arrêt des poursuites individuelles"
+   ],
+   "chapitres": [
+    "so-21"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2020-d3-q3-1",
+   "annee": 2020,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Type d'actions de préférence à émettre pour que les associés en place gardent le pouvoir de décision.",
+   "regles": [
+    "Actions de préférence (L. 228-11) : actions sans droit de vote"
+   ],
+   "chapitres": [
+    "so-12"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2020-d3-q3-2",
+   "annee": 2020,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Pertinence du maintien du DPS lors d'une augmentation de capital réservée à un investisseur.",
+   "regles": [
+    "Droit préférentiel de souscription et sa suppression (L. 225-132)"
+   ],
+   "chapitres": [
+    "so-12",
+    "so-07"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2020-d3-q3-3",
+   "annee": 2020,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Impacts financiers et organisationnels d'un emprunt obligataire pour une SAS.",
+   "regles": [
+    "Obligations : droits des obligataires, masse, représentant de la masse"
+   ],
+   "chapitres": [
+    "so-12"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2021-d1-q1-1",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Rédiger la clause des statuts de SA sur la majorité en assemblée conformément à la loi de 2019 (voix exprimées).",
+   "regles": [
+    "Majorité calculée sur les voix exprimées (abstentions non comptées)"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2021-d1-q1-2",
+   "annee": 2021,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Conditions pour modifier les statuts d'une SA.",
+   "regles": [
+    "Compétence de l'AGE",
+    "Quorum 1/4 puis 1/5, majorité des 2/3",
+    "Délégation au CA pour mise en conformité"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2021-d2-q2-1",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Le CA doit-il remplacer un administrateur démissionnaire (cooptation) ?",
+   "regles": [
+    "Cooptation obligatoire, facultative ou interdite",
+    "Ratification par la prochaine AGO"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2021-d2-q2-2",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Les mandats d'une personne font-ils obstacle à sa nomination comme administrateur ?",
+   "regles": [
+    "Cumul des mandats d'administrateur (L. 225-21)",
+    "Plafond global de 5 mandats (L. 225-94-1)"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2021-d2-q2-3",
+   "annee": 2021,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Limite d'âge pour devenir administrateur.",
+   "regles": [
+    "À défaut de clause, pas plus d'un tiers des administrateurs de plus de 70 ans"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2021-d3-q3-1",
+   "annee": 2021,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Comment le CA prendra la décision d'acquisition ; effet de l'opposition d'un administrateur.",
+   "regles": [
+    "Quorum de la moitié, majorité des présents ou représentés",
+    "Voix prépondérante du président"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2021-d3-q3-2",
+   "annee": 2021,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "La SA peut-elle acquérir des actions soumises à une clause de préemption ?",
+   "regles": [
+    "Clause de préemption"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2021-d4-q4-1",
+   "annee": 2021,
+   "dossier": 4,
+   "numero": "4.1",
+   "question": "Les associés minoritaires peuvent-ils obtenir la dissolution judiciaire pour justes motifs ?",
+   "regles": [
+    "Dissolution pour justes motifs (1844-7, 5°) : mésentente + paralysie"
+   ],
+   "chapitres": [
+    "so-03"
+   ],
+   "calculs": [],
+   "session": "dossier au choix"
+  },
+  {
+   "id": "so-2021-d4-q4-2",
+   "annee": 2021,
+   "dossier": 4,
+   "numero": "4.2",
+   "question": "Schématiser les étapes après la décision de dissolution d'une SARL ; qui représente la société.",
+   "regles": [
+    "Liquidation : liquidateur, réalisation de l'actif, apurement du passif, clôture, partage"
+   ],
+   "chapitres": [
+    "so-03"
+   ],
+   "calculs": [],
+   "session": "dossier au choix"
+  },
+  {
+   "id": "so-2021-d5-q5-1",
+   "annee": 2021,
+   "dossier": 5,
+   "numero": "5.1",
+   "question": "Le DG pouvait-il seul engager la SA comme caution ?",
+   "regles": [
+    "Cautions, avals et garanties : autorisation préalable du CA",
+    "Engagement inopposable à la société à défaut"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": [],
+   "session": "dossier au choix"
+  },
+  {
+   "id": "so-2021-d5-q5-2",
+   "annee": 2021,
+   "dossier": 5,
+   "numero": "5.2",
+   "question": "La responsabilité civile du DG peut-elle être engagée par les actionnaires ?",
+   "regles": [
+    "Responsabilité civile des dirigeants de SA",
+    "Action individuelle (préjudice personnel distinct) et action ut singuli"
+   ],
+   "chapitres": [
+    "so-07",
+    "so-03"
+   ],
+   "calculs": [],
+   "session": "dossier au choix"
+  },
+  {
+   "id": "so-2022-d1-q1-1",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Formes possibles pour entreprendre seule et forme la plus adaptée.",
+   "regles": [
+    "Entreprise individuelle",
+    "EURL",
+    "SASU"
+   ],
+   "chapitres": [
+    "so-06",
+    "so-09",
+    "so-01"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2022-d1-q1-2",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Rédiger l'avis de constitution d'une SARL (annonce légale).",
+   "regles": [
+    "Mentions de l'avis de constitution",
+    "Formalités de publicité"
+   ],
+   "chapitres": [
+    "so-03",
+    "so-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2022-d1-q1-3",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "L'apport en nature aurait-il dû être évalué par un commissaire aux apports ?",
+   "regles": [
+    "Commissaire aux apports en SARL : dispense si aucun apport > 30 000 € et total ≤ moitié du capital"
+   ],
+   "chapitres": [
+    "so-05",
+    "so-02"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2022-d1-q1-4",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Les faits (apport surévalué) sont-ils constitutifs d'une infraction ?",
+   "regles": [
+    "Délit de surévaluation frauduleuse des apports en nature"
+   ],
+   "chapitres": [
+    "so-22",
+    "so-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2022-d2-q2-1",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "La SARL est-elle engagée par la commande d'une cogérante dépassant une limitation statutaire ?",
+   "regles": [
+    "Pouvoirs du gérant envers les tiers (L. 223-18)",
+    "Limitations statutaires inopposables aux tiers"
+   ],
+   "chapitres": [
+    "so-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2022-d2-q2-2",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Conséquences de l'opposition d'une cogérante.",
+   "regles": [
+    "Opposition d'un cogérant sans effet à l'égard des tiers sauf connaissance"
+   ],
+   "chapitres": [
+    "so-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2022-d2-q2-3",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Les associés peuvent-ils révoquer la gérante ?",
+   "regles": [
+    "Révocation du gérant de SARL : majorité absolue des parts, juste motif sinon dommages-intérêts"
+   ],
+   "chapitres": [
+    "so-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2022-d3-q3-1",
+   "annee": 2022,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Conditions de fond et de forme pour transformer une SARL en SAS.",
+   "regles": [
+    "Transformation de SARL en SAS : unanimité, rapport d'un commissaire à la transformation, publicité"
+   ],
+   "chapitres": [
+    "so-05",
+    "so-08"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2022-d3-q3-2",
+   "annee": 2022,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Fondement de la responsabilité de la présidente de SAS (oubli d'assurance).",
+   "regles": [
+    "Responsabilité civile du président : faute de gestion"
+   ],
+   "chapitres": [
+    "so-08"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2022-d3-q3-3",
+   "annee": 2022,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Le mandat de la présidente de SAS a-t-il été renouvelé tacitement ? (Cass. com. 17 mars 2021)",
+   "regles": [
+    "Arrivée du terme : cessation de plein droit, pas de reconduction tacite, dirigeant de fait"
+   ],
+   "chapitres": [
+    "so-08"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2022-d4-q4-1",
+   "annee": 2022,
+   "dossier": 4,
+   "numero": "4.1",
+   "question": "Justifier l'appartenance d'une société coopérative à l'ESS.",
+   "regles": [
+    "Conditions de l'ESS (loi du 31 juillet 2014)"
+   ],
+   "chapitres": [
+    "so-13"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2022-d4-q4-2",
+   "annee": 2022,
+   "dossier": 4,
+   "numero": "4.2",
+   "question": "Intérêt de la clause de variabilité du capital.",
+   "regles": [
+    "Capital variable : entrées et sorties sans modification statutaire"
+   ],
+   "chapitres": [
+    "so-13"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2023-d1-q1-1",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Un associé minoritaire de SARL peut-il obtenir une expertise de gestion ?",
+   "regles": [
+    "Expertise de gestion en SARL : associés représentant au moins 10 % du capital"
+   ],
+   "chapitres": [
+    "so-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2023-d1-q1-2",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Procédure pour conclure une convention entre la SARL et une SA dont un associé est administrateur.",
+   "regles": [
+    "Conventions réglementées en SARL (L. 223-19)"
+   ],
+   "chapitres": [
+    "so-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2023-d1-q1-3",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Augmentation de la rémunération du gérant majoritaire : abus de majorité ? (Cass. com. 15 janv. 2020)",
+   "regles": [
+    "Abus de majorité : contraire à l'intérêt social et dans l'unique dessein de favoriser les majoritaires"
+   ],
+   "chapitres": [
+    "so-02",
+    "so-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2023-d2-q2-1",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Pertinence du mandat ad hoc.",
+   "regles": [
+    "Mandat ad hoc : procédure confidentielle, entreprise pas en cessation des paiements"
+   ],
+   "chapitres": [
+    "so-21"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2023-d2-q2-2",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Caractériser l'état de cessation des paiements.",
+   "regles": [
+    "Cessation des paiements : actif disponible / passif exigible"
+   ],
+   "chapitres": [
+    "so-21"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2023-d2-q2-3",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Homologation de l'accord de conciliation et intérêt pour la banque.",
+   "regles": [
+    "Conciliation : constatation ou homologation, privilège de conciliation (new money)"
+   ],
+   "chapitres": [
+    "so-21"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2023-d3-q3-1",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Procédure pour apporter des biens communs ; risques en cas de non-respect.",
+   "regles": [
+    "Apport de biens communs : information du conjoint (1832-2 C. civ.), revendication de la qualité d'associé",
+    "Nullité de l'apport"
+   ],
+   "chapitres": [
+    "so-02"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2023-d3-q3-2",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Rédiger la clause d'agrément de nouveaux associés en SARL selon la majorité légale.",
+   "regles": [
+    "Cession de parts à des tiers : agrément à la majorité des associés représentant au moins la moitié des parts"
+   ],
+   "chapitres": [
+    "so-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2023-d3-q3-3",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "L'achat de serveurs avant immatriculation peut-il être mis à la charge de la société ?",
+   "regles": [
+    "Actes accomplis pendant la période de formation : reprise (mandat, état annexé, décision après immatriculation)"
+   ],
+   "chapitres": [
+    "so-03"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2023-d3-q3-4",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.4",
+   "question": "Conséquences d'un démarrage d'activité sans immatriculation.",
+   "regles": [
+    "Société en formation / société créée de fait : pas de personnalité morale, responsabilité des associés"
+   ],
+   "chapitres": [
+    "so-03",
+    "so-04"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2023-d3-q3-5",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.5",
+   "question": "Schématiser le processus menant à la personnalité morale.",
+   "regles": [
+    "Formalités de constitution : statuts, dépôt des fonds, annonce légale, guichet unique, immatriculation au RCS"
+   ],
+   "chapitres": [
+    "so-03"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2024-d1-q1-1",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "La SAS est-elle engagée par le contrat de travail signé par son président ?",
+   "regles": [
+    "Pouvoirs du président de SAS envers les tiers, même hors objet social",
+    "Limitations statutaires inopposables"
+   ],
+   "chapitres": [
+    "so-08"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2024-d1-q1-2",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Procédure pour une convention entre la SAS et son président (pose d'un chauffe-eau à prix réduit).",
+   "regles": [
+    "Conventions réglementées en SAS (L. 227-10)",
+    "Conventions libres : opérations courantes à des conditions normales"
+   ],
+   "chapitres": [
+    "so-08"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2024-d1-q1-3",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Les faits sont-ils constitutifs d'un abus de biens sociaux ?",
+   "regles": [
+    "Abus de biens sociaux : éléments légal, matériel, moral"
+   ],
+   "chapitres": [
+    "so-22"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2024-d1-q1-4",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Les associés de SAS doivent-ils payer des pénalités URSSAF de la société ?",
+   "regles": [
+    "Responsabilité des associés de SAS limitée aux apports (L. 227-1)"
+   ],
+   "chapitres": [
+    "so-08"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2024-d2-q2-1",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Le président de SAS pouvait-il être révoqué ainsi (sans être entendu, hors ordre du jour) ?",
+   "regles": [
+    "Révocation du président de SAS selon les statuts",
+    "Principe du contradictoire (Cass. com. 11 oct. 2023)",
+    "Incidents de séance"
+   ],
+   "chapitres": [
+    "so-08"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2024-d2-q2-2",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Conditions d'une augmentation de capital en numéraire dans une SAS.",
+   "regles": [
+    "Décision collective selon les statuts",
+    "Capital ancien entièrement libéré, libération d'un quart à la souscription",
+    "Augmentation réservée aux salariés",
+    "Publicité, DPS"
+   ],
+   "chapitres": [
+    "so-08",
+    "so-12"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2024-d2-q2-3",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Cumul d'un mandat social et d'un contrat de travail dans une SAS.",
+   "regles": [
+    "Cumul : emploi effectif, fonctions distinctes, lien de subordination"
+   ],
+   "chapitres": [
+    "so-08",
+    "so-03"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2024-d3-q3-1",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Modalités de transformation d'une SAS en SCA.",
+   "regles": [
+    "Transformation : unanimité de ceux qui deviennent commandités, rapport CAC, 1 commandité et 3 commanditaires, capital 37 000 €"
+   ],
+   "chapitres": [
+    "so-16"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2024-d3-q3-2",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Conséquences de la transformation en SCA pour l'associée qui devient commandité-gérante.",
+   "regles": [
+    "Commandité : responsabilité indéfinie et solidaire, qualité de commerçant, pas de contrat de travail"
+   ],
+   "chapitres": [
+    "so-16"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2024-d3-q3-3",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Schématiser la gouvernance d'une SCA.",
+   "regles": [
+    "Commandités, commanditaires, gérant, conseil de surveillance"
+   ],
+   "chapitres": [
+    "so-16"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2024-d3-q3-4",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.4",
+   "question": "Avantages et inconvénients de la SCA.",
+   "regles": [
+    "Protection du gérant, anti-OPA, responsabilité illimitée des commandités, lourdeur"
+   ],
+   "chapitres": [
+    "so-16"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-nc24-d1-q1-1",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Le PDG respecte-t-il le cumul des mandats de directeur général ? (SAS et sociétés étrangères non comptées)",
+   "regles": [
+    "Cumul des mandats de DG (L. 225-54-1)"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie 2024"
+  },
+  {
+   "id": "so-nc24-d1-q1-2",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Pourquoi une convention de sous-location figure dans le rapport du CAC sur les conventions réglementées.",
+   "regles": [
+    "Conventions réglementées en SA (L. 225-38) : dirigeant commun, conditions non normales"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie 2024"
+  },
+  {
+   "id": "so-nc24-d1-q1-3",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Les actionnaires peuvent-ils révoquer le PDG ?",
+   "regles": [
+    "Révocation ad nutum des administrateurs par l'AGO ; fin du mandat de PDG"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie 2024"
+  },
+  {
+   "id": "so-nc24-d1-q1-4",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Validité d'un conseil d'administration réduit à trois membres.",
+   "regles": [
+    "CA : 3 à 18 membres ; minimum statutaire"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie 2024"
+  },
+  {
+   "id": "so-nc24-d1-q1-5",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Remplacement du commissaire aux comptes.",
+   "regles": [
+    "CAC nommé par l'AGO pour 6 exercices"
+   ],
+   "chapitres": [
+    "so-07",
+    "so-03"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie 2024"
+  },
+  {
+   "id": "so-nc24-d2-q2-1",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Organe ayant décidé l'augmentation de capital et organe de la future augmentation.",
+   "regles": [
+    "Compétence de l'AGE, délégation au CA"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie 2024"
+  },
+  {
+   "id": "so-nc24-d2-q2-2",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Pourquoi le DPS a été supprimé.",
+   "regles": [
+    "DPS et sa suppression (placement privé)"
+   ],
+   "chapitres": [
+    "so-07",
+    "so-12"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie 2024"
+  },
+  {
+   "id": "so-nc24-d2-q2-3",
+   "annee": 2024,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Les faits reprochés au dirigeant sont-ils un abus de biens sociaux ?",
+   "regles": [
+    "Abus de biens sociaux"
+   ],
+   "chapitres": [
+    "so-22"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie 2024"
+  },
+  {
+   "id": "so-nc24-d3-q3-1",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "La SCP est-elle envisageable pour des avocats ? Utilité.",
+   "regles": [
+    "SCP : profession libérale réglementée autorisée par décret"
+   ],
+   "chapitres": [
+    "so-18"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie 2024"
+  },
+  {
+   "id": "so-nc24-d3-q3-2",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "L'associé de SCP reste-t-il responsable après son départ en retraite ?",
+   "regles": [
+    "Responsabilité de l'associé de SCP pour ses actes professionnels, solidarité de la SCP"
+   ],
+   "chapitres": [
+    "so-18"
+   ],
+   "calculs": [],
+   "session": "Nouvelle-Calédonie 2024"
+  },
+  {
+   "id": "so-2025-d1-q1-1",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Modalités de modification des statuts d'une SA (insertion d'une raison d'être).",
+   "regles": [
+    "AGE : quorum 1/4 puis 1/5, majorité des 2/3 des voix exprimées, publicité"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2025-d1-q1-2",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Le recours au CAC est-il obligatoire pour la SA ?",
+   "regles": [
+    "Seuils : 5 M€ de bilan, 10 M€ de CA HT, 50 salariés (2 sur 3)"
+   ],
+   "chapitres": [
+    "so-07",
+    "so-03"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2025-d1-q1-3",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Composition du CA : représentation équilibrée femmes-hommes.",
+   "regles": [
+    "Minimum de 40 % de chaque sexe (ou écart ≤ 2 si 8 membres au plus) ; nominations nulles"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2025-d1-q1-4",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Conditions d'âge pour devenir administrateur.",
+   "regles": [
+    "Limite statutaire ; à défaut un tiers au plus de plus de 70 ans"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2025-d1-q1-5",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Un administrateur peut-il devenir salarié de la SA ?",
+   "regles": [
+    "Cumul mandat d'administrateur / contrat de travail : contrat antérieur sauf PME, 1/3 des administrateurs"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2025-d1-q1-6",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.6",
+   "question": "La SA peut-elle se porter caution du prêt personnel d'un administrateur ?",
+   "regles": [
+    "Conventions interdites (L. 225-43) : nullité"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2025-d2-q2-1",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Le gérant de SARL pouvait-il transférer le siège social ?",
+   "regles": [
+    "Transfert du siège par le gérant sur le territoire français, ratification des associés"
+   ],
+   "chapitres": [
+    "so-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2025-d2-q2-2",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "Procédure lorsque les capitaux propres deviennent inférieurs à la moitié du capital.",
+   "regles": [
+    "Consultation dans les 4 mois, régularisation avant la fin du 2e exercice, nouveau délai de 2 ans"
+   ],
+   "chapitres": [
+    "so-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2025-d2-q2-3",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Caractériser l'infraction (minorer les provisions pour présenter de bons résultats).",
+   "regles": [
+    "Présentation de comptes ne donnant pas une image fidèle"
+   ],
+   "chapitres": [
+    "so-22",
+    "so-05"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2025-d3-q3-1",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Le GIE est-il adapté au projet ?",
+   "regles": [
+    "Objet du GIE : prolonger l'activité de ses membres, avec ou sans capital, 2 membres au moins"
+   ],
+   "chapitres": [
+    "so-20"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2025-d3-q3-2",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Que peuvent faire les membres des bénéfices du GIE ?",
+   "regles": [
+    "Partage ou mise en réserve des bénéfices (Cass. 19 janv. 2016)"
+   ],
+   "chapitres": [
+    "so-20"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2026-d1-q1-1",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "La présidente du directoire peut-elle rester seule membre du directoire (SA au capital de 400 000 €) ?",
+   "regles": [
+    "Directoire : 2 à 5 membres (7 si cotée) ; directeur général unique seulement si capital < 150 000 €"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2026-d1-q1-2",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Le président du conseil de surveillance peut-il engager la SA par un contrat de collaboration ?",
+   "regles": [
+    "Conseil de surveillance : contrôle permanent, pas de gestion ; représentation par le président du directoire"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2026-d1-q1-3",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Abus de biens sociaux ou abus de confiance pour un salarié qui détourne des marchandises ?",
+   "regles": [
+    "ABS réservé aux dirigeants de SA, SARL, SAS, SCA : exclu pour un salarié",
+    "Abus de confiance (art. 314-1 C. pén.) : remise préalable à charge de rendre ou d'en faire un usage déterminé, détournement, préjudice, intention ; le corrigé admet aussi la qualification de vol si les biens n'ont pas été remis"
+   ],
+   "chapitres": [
+    "so-22"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2026-d1-q1-4",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Un membre du conseil de surveillance peut-il devenir salarié de la SA ?",
+   "regles": [
+    "Cumul mandat de membre du conseil de surveillance et contrat de travail : emploi effectif, salariés ≤ 1/3 des membres"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2026-d1-q1-5",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Procédure de conclusion du contrat de travail d'un membre du conseil de surveillance.",
+   "regles": [
+    "Convention réglementée en SA moderne : autorisation préalable du conseil de surveillance (l'intéressé ne vote pas), rapport spécial (du CAC ; sans CAC, du président du CS), approbation de l'AGO sans les voix de l'intéressé"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2026-d2-q2-1",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.1",
+   "question": "Corriger une note sur la SNC (un seul associé, dettes conjointes, actes hors objet social).",
+   "regles": [
+    "SNC : 2 associés au moins, commerçants",
+    "Responsabilité indéfinie et solidaire après mise en demeure vaine",
+    "Gérant de SNC : n'engage la société que dans l'objet social"
+   ],
+   "chapitres": [
+    "so-10"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2026-d2-q2-2",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.2",
+   "question": "L'associée peut-elle révoquer seule le gérant associé de la SNC ? Solution alternative.",
+   "regles": [
+    "Révocation du gérant associé non statutaire : unanimité des autres associés (CA Paris 12 sept. 1995 : au moins deux autres associés)",
+    "Révocation judiciaire pour cause légitime, administrateur provisoire (CA Paris 6 août 2019)"
+   ],
+   "chapitres": [
+    "so-10"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2026-d2-q2-3",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.3",
+   "question": "Issue prévisible pour la SNC si la révocation est impossible.",
+   "regles": [
+    "Dissolution judiciaire pour justes motifs (mésentente paralysant la société)",
+    "Cession des parts de SNC à l'unanimité"
+   ],
+   "chapitres": [
+    "so-10",
+    "so-03"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2026-d3-q3-1",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.1",
+   "question": "Les conditions d'ouverture d'un redressement judiciaire sont-elles remplies (SARL de restauration) ?",
+   "regles": [
+    "Cessation des paiements (art. L. 631-1) ; redressement possible",
+    "Demande dans les 45 jours (art. L. 631-4), sinon interdiction de gérer"
+   ],
+   "chapitres": [
+    "so-21"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2026-d3-q3-2",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.2",
+   "question": "Rôle du mandataire judiciaire désigné (annonce BODACC).",
+   "regles": [
+    "Mandataire judiciaire : représente les créanciers, vérifie les créances ; déclaration dans les 2 mois de la publication au BODACC"
+   ],
+   "chapitres": [
+    "so-21"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-2026-d3-q3-3",
+   "annee": 2026,
+   "dossier": 3,
+   "numero": "3.3",
+   "question": "Effets de l'ouverture du redressement sur une créance antérieure et une créance née pendant la période d'observation.",
+   "regles": [
+    "Gel du passif : les créances nées avant le jugement d'ouverture (fait générateur, peu importe l'échéance) ne peuvent être payées et sont déclarées",
+    "Créances nées après le jugement, utiles à la poursuite de l'activité : payées à l'échéance"
+   ],
+   "chapitres": [
+    "so-21"
+   ],
+   "calculs": []
+  },
+  {
+   "id": "so-z27-d1-q1-1",
+   "annee": 2027,
+   "dossier": 1,
+   "numero": "1.1",
+   "question": "Cumul des mandats de directeur général (reprise du sujet Nouvelle-Calédonie 2024).",
+   "regles": [
+    "Cumul des mandats de DG"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro 2027 (officiel, pas une session)"
+  },
+  {
+   "id": "so-z27-d1-q1-2",
+   "annee": 2027,
+   "dossier": 1,
+   "numero": "1.2",
+   "question": "Convention de sous-location dans le rapport spécial du CAC.",
+   "regles": [
+    "Conventions réglementées en SA"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro 2027 (officiel, pas une session)"
+  },
+  {
+   "id": "so-z27-d1-q1-3",
+   "annee": 2027,
+   "dossier": 1,
+   "numero": "1.3",
+   "question": "Le PDG révoqué pourra-t-il toucher les indemnités prévues par les statuts ? (révocation ad nutum d'ordre public)",
+   "regles": [
+    "Révocation ad nutum du PDG (L. 225-47) : clause statutaire contraire inefficace"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro 2027 (officiel, pas une session)"
+  },
+  {
+   "id": "so-z27-d1-q1-4",
+   "annee": 2027,
+   "dossier": 1,
+   "numero": "1.4",
+   "question": "Organe ayant décidé l'augmentation de capital et organe de la future augmentation.",
+   "regles": [
+    "Compétence de l'AGE, délégation au CA"
+   ],
+   "chapitres": [
+    "so-07"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro 2027 (officiel, pas une session)"
+  },
+  {
+   "id": "so-z27-d1-q1-5",
+   "annee": 2027,
+   "dossier": 1,
+   "numero": "1.5",
+   "question": "Pourquoi supprimer le DPS malgré son importance.",
+   "regles": [
+    "DPS et sa suppression"
+   ],
+   "chapitres": [
+    "so-07",
+    "so-12"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro 2027 (officiel, pas une session)"
+  },
+  {
+   "id": "so-z27-d1-q1-6",
+   "annee": 2027,
+   "dossier": 1,
+   "numero": "1.6",
+   "question": "Les faits reprochés au dirigeant sont-ils une infraction ? (méthode du droit pénal)",
+   "regles": [
+    "Abus de biens sociaux : éléments légal, matériel, moral"
+   ],
+   "chapitres": [
+    "so-22"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro 2027 (officiel, pas une session)"
+  },
+  {
+   "id": "so-z27-d2-q3-1",
+   "annee": 2027,
+   "dossier": 2,
+   "numero": "3.1",
+   "question": "Choisir entre SCP et SELAS pour deux avocats, à court et long terme (argumentation sans cas pratique).",
+   "regles": [
+    "SCP",
+    "SELAS",
+    "Interprofessionnalité"
+   ],
+   "chapitres": [
+    "so-18",
+    "so-17"
+   ],
+   "calculs": [],
+   "session": "Sujet zéro 2027 (officiel, pas une session)"
+  }
+ ]
+}

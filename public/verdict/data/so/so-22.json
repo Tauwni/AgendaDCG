@@ -1,0 +1,1453 @@
+{
+ "id": "so-22",
+ "matiere": "so",
+ "num": "22",
+ "titre": "Le droit pénal des groupements d'affaires",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 22 : droit pénal général et procédure pénale (partie 1), droit pénal spécial des affaires et des sociétés (partie 2), applications corrigées et partie pratique (applications 1 à 13)"
+ },
+ "inventaire": {
+  "definitions": [
+   "Droit pénal [b1]",
+   "Plainte avec constitution de partie civile [b10]"
+  ],
+  "regles": [
+   "Classification [b2]",
+   "Éléments constitutifs [b3]",
+   "Auteur, délégation [b4,b5]",
+   "Complicité [b6]",
+   "Peines [b7]",
+   "Actions [b9]",
+   "Ministère public [b11]",
+   "Instruction, juridictions [b12]",
+   "Abus de confiance [b16]",
+   "Escroquerie [b17]",
+   "Faux [b18]",
+   "Recel [b19]",
+   "ABS [b20]",
+   "Dividendes fictifs [b21]",
+   "Comptes infidèles [b22]",
+   "Surévaluation [b23]",
+   "CAC [b24]"
+  ],
+  "exemples": [
+   "Cumul [b8]",
+   "Truent [b13]",
+   "CONFI-FRUITS [b14]",
+   "Paclerc, Tissot [b25]",
+   "Duflanc, Calva, Hamel, Vittet [b26]",
+   "Pratique 1 à 5 [b27]",
+   "Pratique 6 à 13 [b28]"
+  ],
+  "pieges": [
+   "Personne morale [b15]",
+   "ABS et groupements [b29]",
+   "Méthode [b30]",
+   "Amende SA/SARL [b31]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": []
+ },
+ "sous_chapitres": [
+  {
+   "id": "so-22a",
+   "num": "22a",
+   "titre": "Droit pénal général et procédure pénale",
+   "parties": "Partie 1"
+  },
+  {
+   "id": "so-22b",
+   "num": "22b",
+   "titre": "Les infractions des affaires et des sociétés",
+   "parties": "Partie 2"
+  }
+ ],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "22a · Présentation et infraction",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "sous": "so-22a",
+      "titre": "Droit pénal",
+      "texte": "Ensemble des règles qui sanctionnent les infractions (actions ou omissions interdites et punissables). Droit pénal général : notion d'infraction, éléments, classification, personnes responsables, peines. Droit pénal spécial : chaque infraction et sa peine, certaines visant les personnes morales et leurs dirigeants. Le risque pénal touche aussi experts-comptables, CAC, banquiers.",
+      "source": "partie 1, intro"
+     },
+     {
+      "id": "b2",
+      "type": "tableau",
+      "sous": "so-22a",
+      "titre": "Classification des infractions (ordre croissant de gravité)",
+      "texte": "La classification, fondée sur les peines, détermine prescription, nature de la peine et juridiction (en principe celle du lieu de l'infraction).",
+      "colonnes": [
+       "Infraction",
+       "Peine principale (personne physique)",
+       "Prescription de l'action publique",
+       "Juridiction"
+      ],
+      "lignes": [
+       [
+        "Contravention",
+        "Amende seulement",
+        "1 an",
+        "Tribunal de police"
+       ],
+       [
+        "Délit",
+        "Emprisonnement (jusqu'à 10 ans) et amende",
+        "6 ans",
+        "Tribunal correctionnel"
+       ],
+       [
+        "Crime",
+        "Réclusion (droit commun) ou détention criminelle (politique), de 10 ans à la perpétuité",
+        "20 ans",
+        "Cour d'assises"
+       ]
+      ],
+      "source": "I, II.C, III.A et D"
+     },
+     {
+      "id": "b3",
+      "type": "conditions",
+      "sous": "so-22a",
+      "titre": "Les trois éléments constitutifs",
+      "items": [
+       "Élément légal : pas d'infraction sans texte (art. 111-3 C. pén.) ; à l'examen, citer le code (Code pénal ou Code de commerce) et l'article",
+       "Élément matériel : faits précis ; infraction consommée, ou tentée (exécution commencée, interrompue involontairement) : tentative toujours punissable pour les crimes, parfois pour les délits, jamais pour les contraventions",
+       "Élément moral : faute intentionnelle (conscience de l'interdit, parfois mauvaise foi) ou non intentionnelle (imprudence, négligence, manquement à une obligation de prudence ou de sécurité)"
+      ],
+      "article": "C. pén., art. 111-3",
+      "source": "I",
+      "tombe": [
+       "so-2020-d1-q1-2",
+       "so-2024-d1-q1-3",
+       "so-nc24-d2-q2-3",
+       "so-z27-d1-q1-6"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "22a · II. Auteur, complice, peine",
+    "blocs": [
+     {
+      "id": "b4",
+      "type": "regle",
+      "sous": "so-22a",
+      "titre": "L'auteur",
+      "texte": "Celui qui commet ou tente l'infraction (coauteurs possibles). Dans les groupements : le dirigeant, de droit ou de fait, et/ou la personne morale ; la plupart des textes du Code de commerce visent les dirigeants. Personne morale responsable si l'infraction est commise pour son compte, par ses organes ou représentants, et a servi ses intérêts (ex. : escroquerie) ; pas pour l'infraction d'un salarié sans délégation (CONFI-FRUITS).",
+      "source": "II.A et application corrigée"
+     },
+     {
+      "id": "b5",
+      "type": "conditions",
+      "sous": "so-22a",
+      "titre": "Délégation de pouvoirs (exonération du dirigeant)",
+      "items": [
+       "Dirigeant n'ayant pas personnellement pris part à l'infraction",
+       "Délégataire doté de la compétence, de l'autorité et des moyens nécessaires",
+       "Délégation écrite ou orale, précise et acceptée"
+      ],
+      "source": "II.A"
+     },
+     {
+      "id": "b6",
+      "type": "conditions",
+      "sous": "so-22a",
+      "titre": "La complicité",
+      "texte": "Le complice encourt les mêmes peines que l'auteur.",
+      "items": [
+       "Fait principal pénalement punissable",
+       "Acte matériel de complicité : aide ou assistance qui facilite la préparation ou la consommation, ou provocation (don, promesse, menace, ordre, abus d'autorité ou de pouvoir), ou instructions",
+       "Participation intentionnelle (sciemment)"
+      ],
+      "source": "II.B"
+     },
+     {
+      "id": "b7",
+      "type": "regle",
+      "sous": "so-22a",
+      "titre": "Les peines",
+      "texte": "Pas de peine sans texte. Principales : selon l'infraction. Personne morale : amende de 1 000 000 € au plus pour un crime ; pour un délit ou une contravention, quintuple de l'amende des personnes physiques. Complémentaires (facultatives ou obligatoires, prévues par le texte : affichage, interdiction d'exercer, dissolution d'une personne morale). Alternatives (dispositions générales) : substituées aux peines principales pour les délits et contraventions de 5e classe. Pas de cumul des peines de même nature pour crimes et délits : une seule, dans la limite du maximum le plus élevé.",
+      "source": "II.C"
+     },
+     {
+      "id": "b8",
+      "type": "exemple",
+      "sous": "so-22a",
+      "titre": "Cumul des peines",
+      "texte": "Abus de confiance (3 ans, 375 000 €) et abus de pouvoir et de voix (5 ans, 300 000 €) : le juge ne peut retenir que 5 ans d'emprisonnement et 375 000 € d'amende.",
+      "source": "II.C.3"
+     }
+    ]
+   },
+   {
+    "titre": "22a · III. Procédure pénale",
+    "blocs": [
+     {
+      "id": "b9",
+      "type": "tableau",
+      "sous": "so-22a",
+      "titre": "Action publique et action civile",
+      "colonnes": [
+       "",
+       "Action publique",
+       "Action civile"
+      ],
+      "lignes": [
+       [
+        "But",
+        "Application d'une peine ou mesure de sûreté, au nom de la société, devant une juridiction pénale",
+        "Réparation du dommage causé par l'infraction"
+       ],
+       [
+        "Mise en mouvement",
+        "Ministère public (le procureur reçoit les plaintes, poursuit ou classe sans suite) ; victime : plainte au commissariat, à la gendarmerie ou au parquet, ou plainte avec constitution de partie civile au juge d'instruction du tribunal judiciaire",
+        "Devant le juge pénal : citation directe (action publique pas encore exercée) ou constitution de partie civile par intervention ; devant le juge civil : assignation"
+       ],
+       [
+        "Titulaires",
+        "Ministère public ; administrations habilitées (ex. : fisc)",
+        "Victime ou ses héritiers ; tout groupement ayant intérêt (association)"
+       ],
+       [
+        "Extinction",
+        "Prescription, transaction, chose jugée ; décès de la personne poursuivie, amnistie, abrogation de la loi pénale, retrait de plainte",
+        "Prescription, transaction, chose jugée ; décès de la victime et de ses héritiers, désistement, acquiescement"
+       ]
+      ],
+      "source": "III.A",
+      "tombe": [
+       "so-2020-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b10",
+      "type": "definition",
+      "sous": "so-22a",
+      "titre": "Plainte avec constitution de partie civile",
+      "texte": "Acte par lequel la victime saisit une juridiction d'instruction (juge d'instruction) ou de jugement (tribunal correctionnel) pour obtenir réparation ; la juridiction statue sur l'infraction et sur les dommages-intérêts. Différente de la plainte simple adressée au procureur.",
+      "source": "application corrigée (CONFI-FRUITS)",
+      "tombe": [
+       "so-2020-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b11",
+      "type": "liste",
+      "sous": "so-22a",
+      "titre": "Ministère public : alternatives et poursuites",
+      "items": [
+       "Composition pénale : contraventions et délits punis de moins de 5 ans ; reconnaissance des faits",
+       "Médiation pénale : organisée par le procureur avec l'accord des parties (réparation, fin du trouble, reclassement)",
+       "Avertissement : dispense de citation si comparution volontaire",
+       "Citation directe (aussi par la victime) : acte d'huissier saisissant la juridiction de jugement (contraventions et délits)",
+       "Convocation par procès-verbal : comparution devant le tribunal correctionnel entre 10 jours et 2 mois",
+       "Comparution immédiate : charges suffisantes, jugement sur-le-champ",
+       "Reconnaissance préalable de culpabilité : peine proposée par le procureur, plafonnée, infractions punies de 5 ans",
+       "Réquisitoire introductif : saisit le juge d'instruction"
+      ],
+      "source": "III.B"
+     },
+     {
+      "id": "b12",
+      "type": "regle",
+      "sous": "so-22a",
+      "titre": "Instruction préparatoire",
+      "texte": "Après enquête, instruction pour certains délits et obligatoirement pour les crimes, par le juge d'instruction : établir l'infraction et des charges suffisantes. Pouvoirs d'enquête (auditions, témoins, mandats, commission rogatoire aux OPJ) et judiciaires (mise en examen). Perquisition entre 6 h et 21 h (poursuite possible la nuit si commencée avant 21 h). Garde à vue (crime ou délit grave) : 24 h en principe, prolongeable ; information immédiate dans une langue comprise (durée, infraction, médecin, avocat, droit de se taire) ; puis liberté ou défèrement. Chambre de l'instruction (section de la cour d'appel) : contrôle l'instruction, appels contre le juge d'instruction.",
+      "source": "III.C"
+     },
+     {
+      "id": "b13",
+      "type": "exemple",
+      "sous": "so-22a",
+      "titre": "Application corrigée · Situation 1 (Truent)",
+      "texte": "M. Truent, trésorier d'une association, prend 5 000 € (sur 7 000 € d'urgence) dans le coffre à deux clés pour payer ses dettes, avec la clé que lui donne le président, informé : Truent auteur d'abus de confiance, le président complice (aide en connaissance de cause).",
+      "source": "application corrigée partie 1"
+     },
+     {
+      "id": "b14",
+      "type": "exemple",
+      "sous": "so-22a",
+      "titre": "Application corrigée · Situation 2 (CONFI-FRUITS)",
+      "texte": "CONFI-FRUITS (Axel Dorin ; Justin Sadou en CDD détourne des fruits confits ; plus de la moitié des boîtes du comité d'entreprise de la SA Raymond trop légères, décembre 2009) : plainte avec constitution de partie civile envisagée par le CE ; la société n'est pas pénalement responsable : le salarié n'est ni organe ni représentant et n'a pas de délégation.",
+      "source": "application corrigée partie 1",
+      "tombe": [
+       "so-2020-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b15",
+      "type": "piege",
+      "sous": "so-22a",
+      "texte": "La personne morale ne répond que des infractions commises pour son compte par ses organes ou représentants (ou un délégataire), jamais de celles d'un simple salarié agissant pour lui-même.",
+      "source": "II.A"
+     }
+    ]
+   },
+   {
+    "titre": "22b · I. Infractions générales",
+    "blocs": [
+     {
+      "id": "b16",
+      "type": "tableau",
+      "sous": "so-22b",
+      "titre": "Abus de confiance (art. 314-1 C. pén.)",
+      "colonnes": [
+       "Élément",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Légal",
+        "Art. 314-1 C. pén. ; tentative non punissable"
+       ],
+       [
+        "Matériel",
+        "Détourner, au préjudice d'autrui, des fonds, valeurs ou un bien quelconque remis et acceptés à charge de les rendre, représenter ou en faire un usage déterminé : 1) remise préalable, d'un commun accord, à titre précaire ; 2) détournement (appropriation, destruction, usage abusif) ; 3) préjudice matériel ou moral"
+       ],
+       [
+        "Moral",
+        "Intentionnel, mauvaise foi"
+       ],
+       [
+        "Peine",
+        "3 ans et 375 000 € ; aggravé (appel au public pour son propre compte) : 7 ans et 750 000 € ; par un professionnel recevant des fonds (notaire, mandataire judiciaire) : 10 ans et 1 500 000 € ; personne morale : quintuple ; peines complémentaires : art. 314-10 et 314-11, art. 131-39 (personnes morales)"
+       ],
+       [
+        "Prescription",
+        "Court du détournement, ou de sa découverte (protection de la victime)"
+       ]
+      ],
+      "article": "C. pén., art. 314-1",
+      "source": "partie 2, I.A",
+      "tombe": [
+       "so-2026-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b17",
+      "type": "tableau",
+      "sous": "so-22b",
+      "titre": "Escroquerie (art. 313-1 C. pén.)",
+      "colonnes": [
+       "Élément",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Légal",
+        "Art. 313-1 C. pén. ; tentative punissable"
+       ],
+       [
+        "Matériel",
+        "Tromper une personne physique ou morale par usage d'un faux nom ou d'une fausse qualité (mensonge déterminant), abus d'une qualité vraie (titre, fonction inspirant confiance) ou manœuvres frauduleuses (mise en scène, faux, intervention d'un tiers), et la déterminer à remettre des fonds, valeurs ou un bien, fournir un service ou consentir un acte opérant obligation ou décharge"
+       ],
+       [
+        "Moral",
+        "Intentionnel, mauvaise foi"
+       ],
+       [
+        "Peine",
+        "5 ans et 375 000 € (quintuple pour les personnes morales) ; aggravée : 7 ans et 750 000 € ; peines complémentaires comme l'abus de confiance"
+       ],
+       [
+        "Prescription",
+        "Court de la remise ou de la fourniture du service"
+       ]
+      ],
+      "article": "C. pén., art. 313-1",
+      "source": "partie 2, I.B"
+     },
+     {
+      "id": "b18",
+      "type": "tableau",
+      "sous": "so-22b",
+      "titre": "Faux et usage de faux (art. 441-1 C. pén.)",
+      "colonnes": [
+       "Élément",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Légal",
+        "Art. 441-1 C. pén. ; tentative punissable"
+       ],
+       [
+        "Matériel du faux",
+        "Altération frauduleuse de la vérité, matérielle (mots supprimés) ou intellectuelle (faux diplôme), dans un écrit ou un support ayant une portée juridique (constate un droit, une identité, une qualité ou fonde une action), de nature à causer un préjudice matériel ou moral"
+       ],
+       [
+        "Matériel de l'usage",
+        "Utiliser le faux ; à étudier séparément : celui qui fait le faux et l'utilise commet deux délits"
+       ],
+       [
+        "Moral",
+        "Intentionnel, mauvaise foi"
+       ],
+       [
+        "Peine (faux = usage)",
+        "Simple : 3 ans et 45 000 € (quintuple pour les personnes morales) ; document délivré par l'administration : 5 ans et 75 000 € ; par un dépositaire de l'autorité publique ou chargé de service public : 7 ans et 100 000 € ; écriture authentique : 10 ans et 150 000 € ; complémentaires : art. 441-10"
+       ],
+       [
+        "Prescription",
+        "Court de la réalisation du faux, ou de son usage si les délits sont distincts"
+       ]
+      ],
+      "article": "C. pén., art. 441-1",
+      "source": "partie 2, I.C"
+     },
+     {
+      "id": "b19",
+      "type": "tableau",
+      "sous": "so-22b",
+      "titre": "Recel (art. 321-1 C. pén.)",
+      "colonnes": [
+       "Élément",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Légal",
+        "Art. 321-1 C. pén. ; tentative punissable"
+       ],
+       [
+        "Matériel",
+        "Dissimuler, détenir, transmettre une chose ou servir d'intermédiaire, en sachant qu'elle provient d'un crime ou d'un délit (abus de biens, escroquerie…), ou bénéficier en connaissance de cause du produit d'un crime ou délit. Formes : dissimulation, détention (durée indifférente), transmission, intermédiation (simple relais), profit. Objet : fonds, biens, documents d'information ; consistance matérielle"
+       ],
+       [
+        "Moral",
+        "Intentionnel, mauvaise foi : connaître l'origine délictueuse"
+       ],
+       [
+        "Peine",
+        "Simple : 5 ans et 375 000 € (quintuple pour les personnes morales) ; habituel : 10 ans et 375 000 € ; complémentaires : art. 321-9 et 321-10, art. 131-39"
+       ]
+      ],
+      "article": "C. pén., art. 321-1",
+      "source": "partie 2, I.D"
+     }
+    ]
+   },
+   {
+    "titre": "22b · II. Infractions propres aux sociétés",
+    "blocs": [
+     {
+      "id": "b20",
+      "type": "tableau",
+      "sous": "so-22b",
+      "titre": "Abus de biens sociaux et du crédit de la société",
+      "colonnes": [
+       "Élément",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Légal",
+        "C. com. : SA (art. L. 242-6, 3° et L. 242-30), SARL (art. L. 241-3, 4°), SCA (art. L. 243-1), SAS (art. L. 244-5) ; pas les autres groupements (SNC, société civile, association : abus de confiance)"
+       ],
+       [
+        "Personnes",
+        "SA : président, administrateurs, DG, membres du directoire et du conseil de surveillance ; SARL et SCA : gérants ; SAS : président et autres dirigeants"
+       ],
+       [
+        "Matériel",
+        "Usage des biens ou du crédit de la société contraire à son intérêt, à des fins personnelles ou pour favoriser une entreprise où ils sont intéressés, causant un préjudice matériel ou moral"
+       ],
+       [
+        "Moral",
+        "Intentionnel, mauvaise foi (savoir l'acte contraire à l'intérêt social) ; l'approbation unanime des associés n'exonère pas"
+       ],
+       [
+        "Peine",
+        "5 ans et 375 000 €"
+       ],
+       [
+        "Prescription",
+        "3 ans à compter de la présentation des comptes annuels aux associés ; en cas de dissimulation, à compter de la constatation du délit"
+       ]
+      ],
+      "source": "partie 2, II.A",
+      "tombe": [
+       "so-2020-d1-q1-2",
+       "so-2024-d1-q1-3",
+       "so-nc24-d2-q2-3",
+       "so-z27-d1-q1-6"
+      ]
+     },
+     {
+      "id": "b21",
+      "type": "tableau",
+      "sous": "so-22b",
+      "titre": "Distribution de dividendes fictifs",
+      "colonnes": [
+       "Élément",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Légal",
+        "SA (art. L. 242-6, 1° et L. 242-30), SARL (art. L. 241-3, 2°), SCA (art. L. 243-1), SAS (art. L. 244-1)"
+       ],
+       [
+        "Matériel",
+        "Gérants (SARL, SCA) ou président, administrateurs, DG, membres du directoire (SA, SAS) répartissant des dividendes fictifs (sommes non disponibles), sans inventaire ou avec des inventaires frauduleux ; consommé par la mise à disposition des sommes (point de départ de la prescription)"
+       ],
+       [
+        "Moral",
+        "Intentionnel, mauvaise foi"
+       ],
+       [
+        "Peine",
+        "5 ans et 375 000 €"
+       ]
+      ],
+      "source": "partie 2, II.B"
+     },
+     {
+      "id": "b22",
+      "type": "tableau",
+      "sous": "so-22b",
+      "titre": "Comptes annuels ne donnant pas une image fidèle",
+      "colonnes": [
+       "Élément",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Légal",
+        "SA (art. L. 242-6, 2° et L. 242-30), SARL (art. L. 241-3, 3°), SCA (art. L. 243-1), SAS (art. L. 244-1)"
+       ],
+       [
+        "Matériel",
+        "SARL : présentation seulement, par le gérant, aux associés ; SA, SAS, SCA : présentation et publication par les dirigeants ; comptes ne donnant pas une image fidèle du résultat, de la situation financière et du patrimoine, même sans dividendes, pour dissimuler la véritable situation ; présentation consommée dès la mise à disposition des comptes"
+       ],
+       [
+        "Moral",
+        "Intentionnel : volonté délibérée de dissimuler"
+       ],
+       [
+        "Peine",
+        "5 ans et 375 000 €"
+       ]
+      ],
+      "source": "partie 2, II.C",
+      "tombe": [
+       "so-2025-d2-q2-3"
+      ]
+     },
+     {
+      "id": "b23",
+      "type": "tableau",
+      "sous": "so-22b",
+      "titre": "Surévaluation des apports en nature",
+      "colonnes": [
+       "",
+       "SA",
+       "SARL"
+      ],
+      "lignes": [
+       [
+        "Légal",
+        "C. com., art. L. 242-2",
+        "C. com., art. L. 241-3, 1°"
+       ],
+       [
+        "Matériel",
+        "Faire attribuer frauduleusement à un apport en nature une évaluation supérieure à sa valeur réelle (toute personne)",
+        "Idem"
+       ],
+       [
+        "Moral",
+        "Intentionnel, mauvaise foi",
+        "Idem"
+       ],
+       [
+        "Peine",
+        "5 ans et 9 000 €",
+        "5 ans et 375 000 €"
+       ]
+      ],
+      "source": "partie 2, II.D",
+      "tombe": [
+       "so-2022-d1-q1-4"
+      ]
+     },
+     {
+      "id": "b24",
+      "type": "tableau",
+      "sous": "so-22b",
+      "titre": "Infractions liées au contrôle du CAC",
+      "colonnes": [
+       "Infraction",
+       "Peine"
+      ],
+      "lignes": [
+       [
+        "Non-respect des incompatibilités (dirigeant devenant CAC de la société dirigée ou d'une société liée), intentionnel",
+        "6 mois et 7 500 €"
+       ],
+       [
+        "Usage du titre ou exercice sans inscription par la commission régionale, sans serment, ou malgré interdiction ou suspension",
+        "1 an et 15 000 €"
+       ],
+       [
+        "Violation du secret professionnel par le CAC, intentionnelle",
+        "1 an et 15 000 €"
+       ],
+       [
+        "Non-révélation au procureur de faits délictueux (délibérés et significatifs) découverts dans la mission, ou informations mensongères ; le CAC signale aussi irrégularités et inexactitudes à l'AG",
+        "5 ans et 75 000 €"
+       ],
+       [
+        "Entrave du dirigeant aux vérifications du CAC (le secret professionnel ne lui est pas opposable)",
+        "5 ans et 75 000 €"
+       ],
+       [
+        "Non-convocation du CAC aux assemblées d'approbation des comptes (art. L. 820-4 C. com.)",
+        "2 ans et 30 000 €"
+       ]
+      ],
+      "source": "partie 2, II.E"
+     }
+    ]
+   },
+   {
+    "titre": "22b · Applications corrigées",
+    "blocs": [
+     {
+      "id": "b25",
+      "type": "exemple",
+      "sous": "so-22b",
+      "titre": "Paclerc, Tissot, Marc-Antoine",
+      "texte": "M. Paclerc, président de l'association « les enfants pauvres », achète chez QueenJouet, avec le chéquier de l'association, des jouets pour trois orphelinats et pour ses propres enfants : abus de confiance (pas d'abus de biens sociaux dans une association). M. Tissot, gérant de la SARL VSP (plâtrerie), vend un lève-plaque et deux échafaudages loués à la SARL BATI'LOC : abus de confiance ; il fait faire gratuitement par la SARL des travaux dans la résidence secondaire de son cousin en Ardèche : abus de biens sociaux, et recel (profit) du cousin informé. Marc-Antoine brûle la voiture de son auto-école pour toucher l'assurance : escroquerie par manœuvres frauduleuses, 5 ans et 375 000 €.",
+      "source": "application corrigée partie 2"
+     },
+     {
+      "id": "b26",
+      "type": "exemple",
+      "sous": "so-22b",
+      "titre": "Duflanc, Calva, Hamel, Vittet",
+      "texte": "SARL Duflanc : Audrey et Margot apportent 15 000 € chacune (énoncé ambigu) ; Emma apporte un brevet évalué par un commissaire aux apports en cachant son nantissement : surévaluation des apports (art. L. 241-3, 1°, 5 ans, 375 000 €). M. Calva, DG de la SA Dosse, s'est créé un poste de responsable qualité payé 8 000 € sans travail effectif : abus de biens sociaux (art. L. 242-6, 3°). SA Hamel (comptes 2003 gardant des titres cédés et des créances irrécouvrables, AG du 10 juin 2004) : comptes infidèles constitués à la présentation ; le CAC signale à l'AG et révèle au procureur, sinon 5 ans et 75 000 €. M. Vittet, gérant de la SARL Automust : comptes infidèles approuvés, dividendes votés mais pas mis à disposition : dividendes fictifs non encore constitués.",
+      "source": "application partie 2",
+      "tombe": [
+       "so-2022-d1-q1-4",
+       "so-2020-d1-q1-2",
+       "so-2024-d1-q1-3",
+       "so-nc24-d2-q2-3",
+       "so-z27-d1-q1-6",
+       "so-2025-d2-q2-3"
+      ]
+     },
+     {
+      "id": "b27",
+      "type": "exemple",
+      "sous": "so-22b",
+      "titre": "Partie pratique · applications 1 à 5",
+      "texte": "Réponses proposées (partie pratique sans corrigé). 1 Xavier truque la caisse pour échapper au fisc : manœuvres frauduleuses (escroquerie, 5 ans et 375 000 €) ; Lydie, absente et ignorante, non punissable. 2 Valérie, gérante de SNC, fait payer le ravalement de sa maison : pas d'abus de biens sociaux en SNC ; abus de confiance (fonds remis pour un usage déterminé, détournés, préjudice, mauvaise foi). 3 Le faussaire commet le faux et Liam, qui fournit sciemment son diplôme, en est complice ; Kilian commet l'usage de faux ; diplôme délivré par l'administration : 5 ans et 75 000 € chacun. 4 Marc (fausse qualité de président d'une association inexistante, faux documents, 30 000 €) : escroquerie ; Émile, qui ignorait l'origine des fonds, n'est pas receleur. 5 a) Maéva : escroquerie (fausse qualité) ; b) Katoumi : faux, et complicité d'escroquerie ; les bénéficiaires : usage de faux et escroquerie ; c) le gérant de société civile : abus de confiance ; Édith : recel (profit) ; d) Jacques : recel-intermédiation sans détenir les documents ; e) Karim : faux (signature imitée) et usage de faux ; f) Caroline : recel (détention, profit) si elle connaît l'origine.",
+      "source": "partie pratique"
+     },
+     {
+      "id": "b28",
+      "type": "exemple",
+      "sous": "so-22b",
+      "titre": "Partie pratique · applications 6 à 13",
+      "texte": "6 M. Carven, président de l'association Vitamine, paie ses courses avec la carte de l'association : abus de confiance. 7 Michelin (1,6 M€ ; faux directeur financier d'un fournisseur, compte en République tchèque) et la Niortaise (270 000 € en bitcoins via KryptoFX) : fausse qualité ou manœuvres, tromperie déterminante, remise de fonds, préjudice : escroquerie. 8 Rémunération excessive du gérant, ordinateur donné au fils du DG, carte professionnelle pour des amis : abus des biens ; caution d'un emprunt d'un ami par la SARL : abus du crédit. 9 SARL Bouch'rie (abats valorisés au prix des pièces nobles, créances douteuses non dépréciées, comptes approuvés en juin) : présentation de comptes infidèles par les deux cogérants. 10 Éric Grisard, CAC de la SA Domotik, conseille la société contre honoraires et épouse Valérie, administratrice et salariée : non-respect des incompatibilités (6 mois et 7 500 €) s'il est intentionnel. 11 SAS Altermoov (fonds de 100 000 € évalué sans la sûreté connue de Théo Leduc et du CAA Daniel Lecomte) : surévaluation des apports (Théo, Daniel coauteur ou complice) ; compte courant débiteur masqué et bilan majoré : comptes infidèles et escroquerie envers la banque (prêt de 50 000 €) ; dividendes limités au bénéfice distribuable : pas de dividendes fictifs. 12 Bitcoins : apport en nature (pas une monnaie ayant cours légal), à évaluer par un commissaire aux apports ; risque de surévaluation. 13 Réparation du 4x4 du DG James (7 000 €) payée par la SA : abus de biens sociaux, que le CAC Octopus doit révéler au procureur.",
+      "source": "partie pratique",
+      "tombe": [
+       "so-2020-d1-q1-2",
+       "so-2024-d1-q1-3",
+       "so-nc24-d2-q2-3",
+       "so-z27-d1-q1-6"
+      ]
+     },
+     {
+      "id": "b29",
+      "type": "piege",
+      "sous": "so-22b",
+      "texte": "Abus de biens sociaux : seulement SA, SARL, SAS, SCA. Dans une SNC, une société civile ou une association, le dirigeant qui détourne commet un abus de confiance.",
+      "source": "partie 2, II.A et applications",
+      "tombe": [
+       "so-2026-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b30",
+      "type": "piege",
+      "sous": "so-22b",
+      "texte": "Méthode attendue : élément légal (code et article), élément matériel (chaque condition appliquée aux faits), élément moral, puis peine.",
+      "source": "partie 1, I.A",
+      "tombe": [
+       "so-2020-d1-q1-2",
+       "so-2024-d1-q1-3",
+       "so-nc24-d2-q2-3",
+       "so-z27-d1-q1-6"
+      ]
+     },
+     {
+      "id": "b31",
+      "type": "piege",
+      "sous": "so-22b",
+      "texte": "Surévaluation des apports : 9 000 € d'amende en SA mais 375 000 € en SARL (5 ans dans les deux cas).",
+      "source": "partie 2, II.D",
+      "tombe": [
+       "so-2022-d1-q1-4"
+      ]
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Prescription",
+    "valeur": "crimes 20 ans, délits 6 ans, contraventions 1 an",
+    "source": "III.A"
+   },
+   {
+    "libelle": "Amende maximale d'une personne morale (crime)",
+    "valeur": "1 000 000 €",
+    "source": "II.C"
+   },
+   {
+    "libelle": "Amende d'une personne morale (délit, contravention)",
+    "valeur": "5 × celle des personnes physiques",
+    "source": "II.C"
+   },
+   {
+    "libelle": "Délit : emprisonnement",
+    "valeur": "jusqu'à 10 ans",
+    "source": "II.C"
+   },
+   {
+    "libelle": "Crime",
+    "valeur": "10 ans à la perpétuité",
+    "source": "II.C"
+   },
+   {
+    "libelle": "Composition pénale",
+    "valeur": "délits punis de moins de 5 ans",
+    "source": "III.B"
+   },
+   {
+    "libelle": "Convocation par PV",
+    "valeur": "10 jours à 2 mois",
+    "source": "III.B"
+   },
+   {
+    "libelle": "Perquisition",
+    "valeur": "6 h à 21 h",
+    "source": "III.C"
+   },
+   {
+    "libelle": "Garde à vue",
+    "valeur": "24 h en principe",
+    "source": "III.C"
+   },
+   {
+    "libelle": "Abus de confiance",
+    "valeur": "3 ans, 375 000 € ; 7 ans, 750 000 € ; 10 ans, 1 500 000 €",
+    "source": "I.A"
+   },
+   {
+    "libelle": "Escroquerie",
+    "valeur": "5 ans, 375 000 € ; aggravée 7 ans, 750 000 €",
+    "source": "I.B"
+   },
+   {
+    "libelle": "Faux",
+    "valeur": "3 ans, 45 000 € ; 5 ans, 75 000 € ; 7 ans, 100 000 € ; 10 ans, 150 000 €",
+    "source": "I.C"
+   },
+   {
+    "libelle": "Recel",
+    "valeur": "5 ans, 375 000 € ; habituel 10 ans, 375 000 €",
+    "source": "I.D"
+   },
+   {
+    "libelle": "ABS, dividendes fictifs, comptes infidèles",
+    "valeur": "5 ans, 375 000 €",
+    "source": "II.A à C"
+   },
+   {
+    "libelle": "Prescription de l'ABS",
+    "valeur": "3 ans dès la présentation des comptes",
+    "source": "II.A"
+   },
+   {
+    "libelle": "Surévaluation des apports",
+    "valeur": "SA : 5 ans, 9 000 € ; SARL : 5 ans, 375 000 €",
+    "source": "II.D"
+   },
+   {
+    "libelle": "Incompatibilités du CAC",
+    "valeur": "6 mois, 7 500 €",
+    "source": "II.E"
+   },
+   {
+    "libelle": "Exercice illégal, secret professionnel",
+    "valeur": "1 an, 15 000 €",
+    "source": "II.E"
+   },
+   {
+    "libelle": "Non-révélation, informations mensongères, entrave",
+    "valeur": "5 ans, 75 000 €",
+    "source": "II.E"
+   },
+   {
+    "libelle": "Non-convocation du CAC",
+    "valeur": "2 ans, 30 000 €",
+    "source": "II.E"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-22-c01",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Classement des infractions ?",
+   "verso": "Contraventions, délits, crimes (gravité croissante).",
+   "source": "I",
+   "sous": "so-22a"
+  },
+  {
+   "id": "so-22-c02",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Trois éléments d'une infraction ?",
+   "verso": "Légal, matériel, moral.",
+   "source": "I",
+   "sous": "so-22a",
+   "tombe": [
+    "so-2020-d1-q1-2",
+    "so-2024-d1-q1-3",
+    "so-nc24-d2-q2-3",
+    "so-z27-d1-q1-6"
+   ]
+  },
+  {
+   "id": "so-22-c03",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Principe de légalité ?",
+   "verso": "Pas d'infraction sans texte (art. 111-3 C. pén.).",
+   "source": "I",
+   "sous": "so-22a"
+  },
+  {
+   "id": "so-22-c04",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Tentative punissable ?",
+   "verso": "Toujours pour les crimes, parfois pour les délits, jamais pour les contraventions.",
+   "source": "I",
+   "sous": "so-22a"
+  },
+  {
+   "id": "so-22-c05",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Responsabilité pénale de la personne morale ?",
+   "verso": "Infraction commise pour son compte par un organe ou représentant.",
+   "source": "II.A",
+   "sous": "so-22a"
+  },
+  {
+   "id": "so-22-c06",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Délégation de pouvoirs exonératoire ?",
+   "verso": "Délégataire compétent, avec autorité et moyens ; précise et acceptée.",
+   "source": "II.A",
+   "sous": "so-22a"
+  },
+  {
+   "id": "so-22-c07",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Conditions de la complicité ?",
+   "verso": "Fait principal punissable, acte matériel, intention.",
+   "source": "II.B",
+   "sous": "so-22a"
+  },
+  {
+   "id": "so-22-c08",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Peine du complice ?",
+   "verso": "La même que l'auteur.",
+   "source": "II.B",
+   "sous": "so-22a"
+  },
+  {
+   "id": "so-22-c09",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Amende d'une personne morale pour un délit ?",
+   "verso": "5 fois celle d'une personne physique.",
+   "source": "II.C",
+   "sous": "so-22a"
+  },
+  {
+   "id": "so-22-c10",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Prescription de l'action publique ?",
+   "verso": "Crimes 20 ans, délits 6 ans, contraventions 1 an.",
+   "source": "III.A",
+   "sous": "so-22a"
+  },
+  {
+   "id": "so-22-c11",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Plainte avec constitution de partie civile ?",
+   "verso": "La victime saisit le juge pénal et demande réparation.",
+   "source": "III.A",
+   "sous": "so-22a",
+   "tombe": [
+    "so-2020-d1-q1-3"
+   ]
+  },
+  {
+   "id": "so-22-c12",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Juridiction des délits ?",
+   "verso": "Tribunal correctionnel.",
+   "source": "III.D",
+   "sous": "so-22a"
+  },
+  {
+   "id": "so-22-c13",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Heures de perquisition ?",
+   "verso": "De 6 h à 21 h.",
+   "source": "III.C",
+   "sous": "so-22a"
+  },
+  {
+   "id": "so-22-c14",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Éléments matériels de l'abus de confiance ?",
+   "verso": "Remise précaire, détournement, préjudice.",
+   "source": "I.A",
+   "sous": "so-22b",
+   "tombe": [
+    "so-2026-d1-q1-3"
+   ]
+  },
+  {
+   "id": "so-22-c15",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Peine de l'abus de confiance ?",
+   "verso": "3 ans et 375 000 €.",
+   "source": "I.A",
+   "sous": "so-22b",
+   "tombe": [
+    "so-2026-d1-q1-3"
+   ]
+  },
+  {
+   "id": "so-22-c16",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Moyens de l'escroquerie ?",
+   "verso": "Faux nom ou fausse qualité, abus de qualité vraie, manœuvres frauduleuses.",
+   "source": "I.B",
+   "sous": "so-22b"
+  },
+  {
+   "id": "so-22-c17",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Peine de l'escroquerie ?",
+   "verso": "5 ans et 375 000 €.",
+   "source": "I.B",
+   "sous": "so-22b"
+  },
+  {
+   "id": "so-22-c18",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Peine du faux simple ?",
+   "verso": "3 ans et 45 000 € (même peine pour l'usage).",
+   "source": "I.C",
+   "sous": "so-22b"
+  },
+  {
+   "id": "so-22-c19",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Faux puis usage par la même personne ?",
+   "verso": "Deux délits.",
+   "source": "I.C",
+   "sous": "so-22b"
+  },
+  {
+   "id": "so-22-c20",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Recel : élément moral ?",
+   "verso": "Connaître l'origine délictueuse de la chose.",
+   "source": "I.D",
+   "sous": "so-22b"
+  },
+  {
+   "id": "so-22-c21",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Sociétés visées par l'ABS ?",
+   "verso": "SA, SARL, SAS, SCA.",
+   "source": "II.A",
+   "sous": "so-22b",
+   "tombe": [
+    "so-2020-d1-q1-2",
+    "so-2024-d1-q1-3",
+    "so-nc24-d2-q2-3",
+    "so-z27-d1-q1-6"
+   ]
+  },
+  {
+   "id": "so-22-c22",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "L'approbation unanime des associés efface-t-elle l'ABS ?",
+   "verso": "Non.",
+   "source": "II.A",
+   "sous": "so-22b",
+   "tombe": [
+    "so-2020-d1-q1-2",
+    "so-2024-d1-q1-3",
+    "so-nc24-d2-q2-3",
+    "so-z27-d1-q1-6"
+   ]
+  },
+  {
+   "id": "so-22-c23",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Peine de l'ABS ?",
+   "verso": "5 ans et 375 000 €.",
+   "source": "II.A",
+   "sous": "so-22b",
+   "tombe": [
+    "so-2020-d1-q1-2",
+    "so-2024-d1-q1-3",
+    "so-nc24-d2-q2-3",
+    "so-z27-d1-q1-6"
+   ]
+  },
+  {
+   "id": "so-22-c24",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Quand les dividendes fictifs sont-ils consommés ?",
+   "verso": "À la mise à disposition des sommes.",
+   "source": "II.B",
+   "sous": "so-22b"
+  },
+  {
+   "id": "so-22-c25",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Comptes infidèles en SARL ?",
+   "verso": "Délit de présentation seulement, consommé à la mise à disposition.",
+   "source": "II.C",
+   "sous": "so-22b",
+   "tombe": [
+    "so-2025-d2-q2-3"
+   ]
+  },
+  {
+   "id": "so-22-c26",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Surévaluation des apports en SARL ?",
+   "verso": "5 ans et 375 000 € (SA : 5 ans et 9 000 €).",
+   "source": "II.D",
+   "sous": "so-22b",
+   "tombe": [
+    "so-2022-d1-q1-4"
+   ]
+  },
+  {
+   "id": "so-22-c27",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Non-révélation de faits délictueux par le CAC ?",
+   "verso": "5 ans et 75 000 €.",
+   "source": "II.E",
+   "sous": "so-22b"
+  },
+  {
+   "id": "so-22-c28",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Gérant de SNC qui détourne des fonds ?",
+   "verso": "Abus de confiance (pas d'ABS).",
+   "source": "application 2",
+   "sous": "so-22b",
+   "tombe": [
+    "so-2026-d1-q1-3"
+   ]
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Abus de biens sociaux : éléments légal, matériel, moral",
+   "question": "Repérer les éléments constitutifs de l'abus de biens sociaux commis par le DG d'une SAS (voyages de l'épouse aux frais de la société).",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "so-2020-d1-q1-2",
+   "fois": 4
+  },
+  {
+   "regle": "Abus de biens sociaux : éléments légal, matériel, moral",
+   "question": "Les faits sont-ils constitutifs d'un abus de biens sociaux ?",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "so-2024-d1-q1-3",
+   "fois": 4
+  },
+  {
+   "regle": "Abus de biens sociaux : éléments légal, matériel, moral",
+   "question": "Les faits reprochés au dirigeant sont-ils un abus de biens sociaux ?",
+   "annee": "2024 (Nouvelle-Calédonie)",
+   "dossier": 2,
+   "numero": "2.3",
+   "ref": "so-nc24-d2-q2-3",
+   "fois": 4
+  },
+  {
+   "regle": "Abus de biens sociaux : éléments légal, matériel, moral",
+   "question": "Les faits reprochés au dirigeant sont-ils une infraction ? (méthode du droit pénal)",
+   "annee": "2027 (sujet zéro)",
+   "dossier": 1,
+   "numero": "1.6",
+   "ref": "so-z27-d1-q1-6",
+   "fois": 4
+  },
+  {
+   "regle": "Réparation du préjudice : constitution de partie civile",
+   "question": "Conditions de réparation du préjudice subi par la SAS du fait de son ancien DG.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "so-2020-d1-q1-3",
+   "fois": 1
+  },
+  {
+   "regle": "Surévaluation frauduleuse des apports en nature",
+   "question": "Les faits (apport surévalué) sont-ils constitutifs d'une infraction ?",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "so-2022-d1-q1-4",
+   "fois": 1
+  },
+  {
+   "regle": "Présentation de comptes ne donnant pas une image fidèle",
+   "question": "Caractériser l'infraction (minorer les provisions pour présenter de bons résultats).",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.3",
+   "ref": "so-2025-d2-q2-3",
+   "fois": 1
+  },
+  {
+   "regle": "Salarié qui détourne des biens : abus de confiance, pas d'abus de biens sociaux",
+   "question": "Abus de biens sociaux ou abus de confiance pour un salarié qui détourne des marchandises ?",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "so-2026-d1-q1-3",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "Infraction : élément légal (code + article), matériel, moral ; contravention, délit, crime.",
+   "sous": "so-22a"
+  },
+  {
+   "texte": "Personne morale responsable des infractions de ses organes pour son compte ; complice puni comme l'auteur.",
+   "sous": "so-22a"
+  },
+  {
+   "texte": "Action publique (parquet) et action civile (victime, partie civile) ; prescription 20/6/1 ans.",
+   "sous": "so-22a"
+  },
+  {
+   "texte": "Abus de confiance 3 ans ; escroquerie, recel, ABS, dividendes fictifs, comptes infidèles : 5 ans et 375 000 €.",
+   "sous": "so-22b"
+  },
+  {
+   "texte": "ABS seulement en SA, SARL, SAS, SCA ; ailleurs, abus de confiance.",
+   "sous": "so-22b"
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Infraction, auteur, complice, peine",
+   "parties": "Partie 1, I et II",
+   "sous": "so-22a"
+  },
+  {
+   "titre": "Procédure pénale",
+   "parties": "Partie 1, III",
+   "sous": "so-22a"
+  },
+  {
+   "titre": "Abus de confiance, escroquerie, faux, recel",
+   "parties": "Partie 2, I",
+   "sous": "so-22b"
+  },
+  {
+   "titre": "ABS, dividendes fictifs, comptes, apports, CAC",
+   "parties": "Partie 2, II",
+   "sous": "so-22b"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-22-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 22 · Le droit pénal des groupements d'affaires",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "La SAS Brie Fer",
+     "points": 10,
+     "contexte": "Romain Petit, président de la SAS Brie Fer (ferronnerie, Melun), a délégué par écrit la sécurité du chantier à Inès, cheffe d'atelier formée, dotée d'un budget et d'une autorité sur les équipes. Un ouvrier est blessé faute de protection. Par ailleurs, la société a remporté un marché public en produisant une fausse attestation d'assurance établie par son comptable, Hugo, sur ordre de Romain.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 2.5,
+       "texte": "Romain peut-il échapper à des poursuites pour l'accident ?"
+      },
+      {
+       "num": "1.2",
+       "points": 2.5,
+       "texte": "Qualifier les comportements de Hugo et de Romain pour l'attestation."
+      },
+      {
+       "num": "1.3",
+       "points": 2,
+       "texte": "La SAS Brie Fer peut-elle être poursuivie ? Quelle amende encourt-elle ?"
+      },
+      {
+       "num": "1.4",
+       "points": 3,
+       "texte": "Le concurrent évincé veut obtenir réparation devant le juge pénal : comment ? Dans quel délai l'action publique se prescrit-elle ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Délégation de pouvoirs signée par Romain Petit",
+       "lignes": [
+        [
+         "Délégataire",
+         "Inès, cheffe d'atelier"
+        ],
+        [
+         "Domaine",
+         "Sécurité du chantier"
+        ],
+        [
+         "Moyens",
+         "Formation, budget dédié, autorité sur les équipes"
+        ]
+       ],
+       "colonnes": [
+        "Rubrique",
+        "Contenu"
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Les dérives du gérant de la SARL Coulommiers Bois",
+     "points": 10,
+     "contexte": "Marc Lenoir, gérant de la SARL Coulommiers Bois, fait payer par la société la cuisine de sa maison (18 000 €) et la fait passer en charges. Les associés, informés, approuvent unanimement les comptes. Sa compagne, qui sait que la cuisine a été payée par la société, en profite. Le CAC découvre les faits. Il découvre aussi que Kévin, magasinier salarié, revend pour son propre compte des chutes de métal que la société lui avait confiées pour les stocker (document 2).",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 4,
+       "texte": "Marc a-t-il commis une infraction ? (méthode du droit pénal)"
+      },
+      {
+       "num": "2.2",
+       "points": 1,
+       "texte": "L'approbation des associés change-t-elle la situation ?"
+      },
+      {
+       "num": "2.3",
+       "points": 2,
+       "texte": "La compagne de Marc encourt-elle une sanction ?"
+      },
+      {
+       "num": "2.4",
+       "points": 1,
+       "texte": "Que doit faire le CAC ?"
+      },
+      {
+       "num": "2.5",
+       "points": 2,
+       "texte": "Kévin a-t-il commis un abus de biens sociaux ? Qualifiez son comportement."
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 2 · Note du commissaire aux comptes",
+       "lignes": [
+        [
+         "Constat 1",
+         "Facture de cuisine de 18 000 € pour la maison du gérant, payée par la SARL et comptabilisée en charges"
+        ],
+        [
+         "Constat 2",
+         "Comptes approuvés à l'unanimité des associés, informés"
+        ],
+        [
+         "Constat 3",
+         "Chutes de métal confiées au magasinier salarié, revendues pour son compte"
+        ]
+       ],
+       "colonnes": [
+        "Point",
+        "Constat"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : le dirigeant qui n'a pas personnellement pris part à l'infraction s'exonère s'il prouve une délégation de pouvoirs, écrite ou orale, précise et acceptée, à une personne dotée de la compétence, de l'autorité et des moyens nécessaires.",
+      "Application : délégation écrite à Inès, formée, avec budget et autorité.",
+      "Conclusion : Romain peut s'exonérer ; Inès pourrait répondre de l'infraction non intentionnelle (négligence, manquement de sécurité)."
+     ],
+     "bareme": "1,5 pt règle, 1 pt application."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : le faux (art. 441-1 C. pén.) est l'altération frauduleuse de la vérité dans un support ayant une portée juridique, de nature à causer un préjudice ; l'usage de faux est un délit distinct ; 3 ans et 45 000 € ; est complice celui qui provoque l'infraction par ordre ou abus d'autorité, puni comme l'auteur ; l'obtention d'un marché par un faux constitue aussi des manœuvres frauduleuses (escroquerie, 5 ans et 375 000 €).",
+      "Application : Hugo établit l'attestation : auteur du faux ; Romain l'ordonne (complice du faux) et l'utilise pour obtenir le marché (usage de faux, escroquerie).",
+      "Conclusion : Hugo, auteur du faux ; Romain, complice du faux, auteur de l'usage de faux et de l'escroquerie."
+     ],
+     "bareme": "1 pt Hugo, 1,5 pt Romain."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : la personne morale répond des infractions commises pour son compte par ses organes ou représentants ; amende : quintuple de celle des personnes physiques.",
+      "Application : Romain, président, agit pour obtenir le marché au profit de la SAS.",
+      "Conclusion : la SAS peut être poursuivie ; pour l'escroquerie, amende de 5 × 375 000 = 1 875 000 €, plus des peines complémentaires (art. 131-39)."
+     ],
+     "bareme": "1 pt règle, 1 pt calcul."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : la victime peut déposer une plainte avec constitution de partie civile auprès du juge d'instruction, citer directement l'auteur devant le tribunal correctionnel, ou intervenir si l'action publique est déjà engagée ; la juridiction statue sur l'infraction et sur les dommages-intérêts. Prescription de l'action publique : 6 ans pour un délit ; l'escroquerie court de la remise ou de la fourniture du service.",
+      "Conclusion : le concurrent se constitue partie civile ou cite directement Romain et la SAS ; délai de 6 ans."
+     ],
+     "bareme": "2 pts voies, 1 pt prescription."
+    },
+    "2.1": {
+     "texte": [
+      "Élément légal : abus de biens sociaux, art. L. 241-3, 4° C. com. (SARL).",
+      "Élément matériel : le gérant fait de la trésorerie de la société un usage contraire à son intérêt (18 000 € pour sa cuisine), à des fins personnelles, au préjudice de la société.",
+      "Élément moral : il sait l'acte contraire à l'intérêt social (dépense dissimulée en charges) : mauvaise foi.",
+      "Conclusion : délit constitué : 5 ans et 375 000 € ; prescription de 3 ans à compter de la présentation des comptes, retardée en cas de dissimulation. La passation en charges peut aussi constituer une présentation de comptes infidèles."
+     ],
+     "bareme": "1 pt par élément, 1 pt peine."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : l'approbation unanime des associés n'exonère pas le dirigeant de l'abus de biens sociaux.",
+      "Conclusion : elle ne change rien à la responsabilité pénale de Marc."
+     ],
+     "bareme": "1 pt."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : le recel (art. 321-1 C. pén.) consiste notamment à bénéficier, en connaissance de cause, du produit d'un délit ; 5 ans et 375 000 €.",
+      "Application : elle profite de la cuisine en sachant qu'elle a été payée par la société.",
+      "Conclusion : recel-profit d'abus de biens sociaux."
+     ],
+     "bareme": "1 pt règle, 1 pt application."
+    },
+    "2.4": {
+     "texte": [
+      "Règle : le CAC signale à l'AG les irrégularités et révèle au procureur de la République les faits délictueux (délibérés et significatifs) ; sinon délit de non-révélation, 5 ans et 75 000 €.",
+      "Conclusion : il informe l'AG et le procureur."
+     ],
+     "bareme": "1 pt."
+    },
+    "2.5": {
+     "texte": [
+      "Problème : un salarié qui détourne des biens de la société commet-il un abus de biens sociaux ?",
+      "Règle : l'abus de biens sociaux ne peut être commis que par les dirigeants de SA, SARL, SAS et SCA. L'abus de confiance (art. 314-1 C. pén.) suppose une remise préalable, d'un commun accord et à titre précaire, d'un bien à charge de le rendre, de le représenter ou d'en faire un usage déterminé, un détournement, un préjudice et une intention (mauvaise foi) ; 3 ans et 375 000 €.",
+      "Application : Kévin n'est pas dirigeant ; les chutes de métal lui ont été remises pour les stocker, il les revend pour son compte, au préjudice de la société, en connaissance de cause.",
+      "Conclusion : pas d'abus de biens sociaux, mais un abus de confiance, puni de 3 ans d'emprisonnement et 375 000 € d'amende."
+     ],
+     "bareme": "0,5 pt ABS exclu, 1 pt éléments, 0,5 pt conclusion."
+    }
+   },
+   "chapitres": [
+    "so-22"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Faux : « article L. 441-1 du Code pénal ».",
+   "raison": "Coquille : art. 441-1 C. pén. (sans L)."
+  },
+  {
+   "texte": "Abus de confiance des personnes morales : « puni pour les personnes physiques d'une amende quintuple » ; « entrave à l'exercice de la mission du CA » ; en-têtes « UE 3 » et « Chapitre 21 ».",
+   "raison": "Coquilles (personnes morales ; CAC ; UE 2, chapitre 22)."
+  },
+  {
+   "texte": "Prescription de l'ABS : 3 ans dans le cours, alors que le tableau de procédure donne 6 ans pour les délits.",
+   "raison": "Contradiction : le délai de 6 ans (loi de 2017) paraît s'appliquer ; à vérifier."
+  },
+  {
+   "texte": "Application Duflanc : on demande l'infraction de « Florent », le corrigé vise Emma ; les apports d'Audrey et Margot sont ambigus.",
+   "raison": "Coquilles de l'énoncé."
+  },
+  {
+   "texte": "La partie pratique (applications 1 à 13) n'a pas de corrigé.",
+   "raison": "Réponses proposées en appliquant le cours, à vérifier, notamment l'application 10 (le cours ne détaille que l'incompatibilité du dirigeant devenu CAC) et l'application 11 (le cours ne donne la surévaluation que pour la SA et la SARL)."
+  },
+  {
+   "texte": "Reconnaissance préalable de culpabilité limitée aux infractions punies de 5 ans ; composition pénale « moins de 5 ans ».",
+   "raison": "Règles reprises telles quelles ; peuvent avoir évolué."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-22-fiche.pdf",
+  "tombe": "docs/so-22-tombe.pdf",
+  "sujet": "docs/so-22-sujet.pdf",
+  "corrige": "docs/so-22-corrige.pdf"
+ }
+}

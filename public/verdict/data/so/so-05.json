@@ -1,0 +1,1785 @@
+{
+ "id": "so-05",
+ "matiere": "so",
+ "num": "5",
+ "titre": "La SARL",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 5 : la SARL (partie théorique et partie pratique corrigée, dont extraits des sujets 2022 et 2023)"
+ },
+ "inventaire": {
+  "definitions": [
+   "SARL, commerciale par la forme [b1]",
+   "Transformation [b34]"
+  ],
+  "regles": [
+   "Capacité, associés, bien commun [b2,b3]",
+   "Capital, parts [b4]",
+   "Apports, commissaire aux apports [b5,b6]",
+   "Forme, statuts [b8]",
+   "Gérant : conditions, nomination [b9,b10]",
+   "Cumul [b11]",
+   "Pouvoirs, cogérance [b12]",
+   "Rémunération [b15]",
+   "Cessation, révocation [b17,b18]",
+   "Responsabilité [b19]",
+   "Droits permanents [b20]",
+   "Conventions [b22]",
+   "Approbation des comptes, obligations, rapport de gestion [b24]",
+   "Décisions collectives [b25]",
+   "Siège [b27]",
+   "Cession, agrément, DIPS [b29]",
+   "Nantissement [b31]",
+   "Capital : augmentation, réduction [b32]",
+   "Transformation [b35]",
+   "Dissolution, réunion, capitaux propres [b37,b38,b39]"
+  ],
+  "exemples": [
+   "Jeanne/Olivier/Paul, Mon Beau Bijou [b7]",
+   "Infoserv, Tolino, SK Mobility [b13,b14]",
+   "Med Équipement [b16,b21]",
+   "Agritec, DIAMS [b23]",
+   "Monde de Charlie [b26]",
+   "Bioskin [b28]",
+   "Hexa [b30]",
+   "Merlin [b33,b40]",
+   "DIAMS transformation [b36]",
+   "Eusebe [b40]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": [],
+  "pieges": []
+ },
+ "sous_chapitres": [
+  {
+   "id": "so-05a",
+   "num": "5a",
+   "titre": "Constituer une SARL",
+   "parties": "I"
+  },
+  {
+   "id": "so-05b",
+   "num": "5b",
+   "titre": "Le fonctionnement de la SARL",
+   "parties": "II"
+  },
+  {
+   "id": "so-05c",
+   "num": "5c",
+   "titre": "Transformation et dissolution de la SARL",
+   "parties": "III et IV"
+  }
+ ],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "5a · I.A Les conditions de fond",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "retenir",
+      "sous": "so-05a",
+      "texte": "Créée en France par la loi du 7 mars 1925, d'origine allemande, la SARL est la forme la plus utilisée ; la responsabilité des associés est limitée à leurs apports. Elle est commerciale par la forme, quel que soit son objet (civil ou commercial).",
+      "source": "intro et I.A.1"
+     },
+     {
+      "id": "b2",
+      "type": "regle",
+      "sous": "so-05a",
+      "titre": "Conditions générales et capacité",
+      "texte": "Consentement non vicié, capacité, contenu licite et certain. La capacité exigée des associés est la capacité juridique (pas commerciale) : mineurs et majeurs incapables peuvent être associés si les parts sont souscrites en leur nom par leur représentant légal. Peuvent aussi être associés : les étrangers et les personnes frappées d'interdiction ou d'incompatibilité.",
+      "source": "I.A.1"
+     },
+     {
+      "id": "b3",
+      "type": "regle",
+      "sous": "so-05a",
+      "titre": "Les associés",
+      "texte": "De 2 à 100 associés, personnes physiques ou morales. Au-delà de 100 : 1 an pour régulariser, sinon dissolution. Apport d'un bien commun : l'apporteur est associé, sauf si le conjoint revendique la qualité d'associé pour la moitié des parts ; revendication au moment de l'apport : l'acceptation de l'apporteur vaut agrément du conjoint ; postérieurement : le conjoint est soumis aux clauses d'agrément, l'apporteur ne vote pas.",
+      "source": "I.A.2.a"
+     },
+     {
+      "id": "b4",
+      "type": "regle",
+      "sous": "so-05a",
+      "titre": "Le capital social",
+      "texte": "Mention obligatoire des statuts, montant libre (minimum : 1 100 000 € sociétés financières, 1 900 000 € prestataires de services d'investissement, 5 000 000 € banques). Capital variable possible. Divisé en parts sociales égales, nominal et répartition fixés par les statuts ; les parts ne peuvent pas être des titres négociables, à peine de nullité de l'émission (ord. 21 oct. 2019).",
+      "source": "I.A.2.b"
+     },
+     {
+      "id": "b5",
+      "type": "tableau",
+      "sous": "so-05a",
+      "titre": "Les apports en SARL",
+      "texte": "Bénéfices proportionnels ou non aux apports (sauf clause léonine), pertes à concurrence des apports.",
+      "colonnes": [
+       "Apport",
+       "Règles"
+      ],
+      "lignes": [
+       [
+        "Numéraire",
+        "Souscription totale, libération d'au moins 1/5 ; solde dans les 5 ans de l'immatriculation, en une ou plusieurs fois, sur appel de la gérance. Pas d'immatriculation dans les 6 mois du premier dépôt : les apporteurs peuvent retirer les fonds. Appel non fait en 5 ans : tout intéressé peut demander en justice la condamnation du gérant ou un mandataire chargé de l'appel"
+       ],
+       [
+        "Nature",
+        "Souscription et libération intégrales à la signature des statuts ; évaluation au vu du rapport d'un commissaire aux apports annexé aux statuts, nommé à l'unanimité des futurs associés ou, à défaut, par le président du TC sur requête. Valeur différente possible ; l'apporteur ne vote pas ; si la valeur retenue est supérieure à celle du commissaire, les associés en répondent solidairement envers les tiers pendant 5 ans"
+       ],
+       [
+        "Industrie",
+        "Parts d'industrie, hors capital ; les statuts fixent les conditions, le nombre de parts et les droits aux bénéfices et au boni"
+       ]
+      ],
+      "source": "I.A.2.c"
+     },
+     {
+      "id": "b6",
+      "type": "conditions",
+      "sous": "so-05a",
+      "titre": "Dispense de commissaire aux apports (unanimité)",
+      "items": [
+       "Aucun apport en nature ne dépasse 30 000 €",
+       "Et la valeur totale des apports en nature ne dépasse pas la moitié du capital"
+      ],
+      "source": "I.A.2.c",
+      "tombe": [
+       "so-2022-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b7",
+      "type": "exemple",
+      "sous": "so-05a",
+      "texte": "Jeanne (10 000 €) et Olivier (8 500 €) en numéraire, Paul du matériel (8 000 €) : capital 26 500 €. Aucun apport en nature > 30 000 € et 8 000 € < moitié du capital : pas de commissaire aux apports obligatoire. Mon Beau Bijou : Camille (savoir-faire) = industrie, hors capital ; Chloé 10 000 € = numéraire, 2 000 € au moins tout de suite, 8 000 € dans les 5 ans ; Iris, matériel 4 500 € = nature, sans commissaire (unanimité) : capital 14 500 €.",
+      "source": "I.A.2.c et cas 2",
+      "tombe": [
+       "so-2022-d1-q1-3"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "5a · I.B Les conditions de forme",
+    "blocs": [
+     {
+      "id": "b8",
+      "type": "regle",
+      "sous": "so-05a",
+      "titre": "Statuts et publicité",
+      "texte": "Statuts écrits (sous signature privée ou notariés) signés par tous les associés, enregistrés dans le mois de leur signature et déposés en 2 exemplaires au greffe. Ils précisent impérativement le capital et la répartition des parts ; ils peuvent prévoir des clauses limitatives ou de répartition des pouvoirs des gérants, des clauses d'agrément (entre associés, conjoints, descendants, ascendants), les modes et la périodicité des consultations, les dates d'exercice. Publicité de constitution : voir chapitre 3 (avis dans un JAL, immatriculation, BODACC).",
+      "source": "I.B",
+      "tombe": [
+       "so-2022-d1-q1-2"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "5b · II.A La gérance",
+    "blocs": [
+     {
+      "id": "b9",
+      "type": "regle",
+      "sous": "so-05b",
+      "titre": "Conditions pour être gérant",
+      "texte": "Un ou plusieurs gérants (cogérance), mandats renouvelables. Obligatoirement une personne physique, associée ou non. Pas de mineur non émancipé ni de majeur sous habilitation familiale, curatelle ou tutelle ; pas d'interdiction de gérer ni d'incompatibilité. Étranger hors UE : carte de séjour ou de résident. Sauf statuts : pas de limite d'âge, cumul de gérances possible.",
+      "source": "II.A.1.a"
+     },
+     {
+      "id": "b10",
+      "type": "regle",
+      "sous": "so-05b",
+      "titre": "Nomination",
+      "texte": "Dans les statuts ou par un acte postérieur (assemblée ou consultation écrite) : associés représentant plus de la moitié des parts ; à défaut, et sauf clause contraire, seconde consultation à la majorité des votes émis, quel que soit le nombre de votants. Publiée pour être opposable aux tiers.",
+      "source": "II.A.1.b"
+     },
+     {
+      "id": "b11",
+      "type": "conditions",
+      "sous": "so-05b",
+      "titre": "Cumul gérance et contrat de travail",
+      "texte": "Le contrat de travail est une convention réglementée. Tolino : Paul, gérant sans fonction technique ni emploi effectif, ne peut pas conclure de contrat de travail.",
+      "items": [
+       "Emploi salarié effectif",
+       "Fonctions techniques et rémunération distinctes de celles du mandat",
+       "Subordination : exclut le gérant associé majoritaire (on compte aussi les parts du conjoint et des enfants mineurs non émancipés ; en gérance collégiale, toutes les parts des gérants associés)"
+      ],
+      "source": "II.A.1.c et cas Tolino"
+     },
+     {
+      "id": "b12",
+      "type": "tableau",
+      "sous": "so-05b",
+      "titre": "Les pouvoirs du gérant",
+      "texte": "Le gérant rédige chaque année un rapport de gestion (situation, évolution, événements importants, perspectives).",
+      "colonnes": [
+       "",
+       "Avec les associés",
+       "Avec les tiers"
+      ],
+      "lignes": [
+       [
+        "Gérance unique",
+        "Tous actes de gestion dans l'intérêt social si les statuts ne fixent rien ; clauses limitatives possibles",
+        "Pouvoirs les plus étendus pour agir en toutes circonstances au nom de la société (sous réserve des pouvoirs des associés) ; société engagée même hors objet social, sauf tiers de mauvaise foi ; clauses limitatives inopposables"
+       ],
+       [
+        "Gérance collégiale",
+        "Chaque gérant fait seul tous les actes de gestion ; chacun peut s'opposer à une opération d'un autre avant sa conclusion pour dégager sa responsabilité",
+        "L'opposition est sans effet envers les tiers, sauf s'ils en ont eu connaissance (la société n'est alors pas engagée)"
+       ]
+      ],
+      "article": "Art. L. 223-18 C. com. (corrigé 2022)",
+      "source": "II.A.2.a",
+      "tombe": [
+       "so-2022-d2-q2-1",
+       "so-2022-d2-q2-2"
+      ]
+     },
+     {
+      "id": "b13",
+      "type": "exemple",
+      "sous": "so-05b",
+      "texte": "Infoserv (gérant non associé, siège à Lille, clause : achat d'immeuble soumis aux associés à plus de la moitié des parts) : embauche d'un informaticien = gestion courante ; achat de bureaux à Bordeaux sans autorisation = la société est engagée (clause inopposable) mais le gérant engage sa responsabilité s'il y a préjudice et peut être révoqué ; transfert du siège possible par le gérant mais à faire ratifier, les associés y étant opposés il ne sera pas validé ; cours de pilotage hors objet : société engagée envers l'école de bonne foi, responsabilité et révocation possibles.",
+      "source": "cas 3",
+      "tombe": [
+       "so-2022-d2-q2-1"
+      ]
+     },
+     {
+      "id": "b14",
+      "type": "exemple",
+      "sous": "so-05b",
+      "texte": "Tolino : Luc et Paul, cogérants, engagent chacun seul la société ; Paul peut s'opposer à l'achat d'échafaudages (15 000 €) à Lémar avant la signature, sans effet sauf si Lémar connaît son opposition (ex. : courrier) ; clause statutaire (décision extraordinaire) imposant aux gérants d'agir ensemble : inopposable aux tiers et source de blocage. SK Mobility (sujet 2022) : la cogérante achète un VTT de 12 500 € malgré une clause à 10 000 € : société engagée ; l'opposition de Louise Oréo, notifiée à sa seule cogérante, dégage sa responsabilité ; révocation possible pour violation des statuts par les trois autres associés (75 %).",
+      "source": "cas Tolino et sujet 2022",
+      "tombe": [
+       "so-2022-d2-q2-1",
+       "so-2022-d2-q2-2",
+       "so-2022-d2-q2-3"
+      ]
+     },
+     {
+      "id": "b15",
+      "type": "regle",
+      "sous": "so-05b",
+      "titre": "La rémunération du gérant",
+      "texte": "Fonctions gratuites ou rémunérées. Rémunération fixée par les statuts ou par les associés (AGO), le gérant associé votant ; fixe, proportionnelle aux bénéfices ou au CA, ou combinée ; avantages en nature, remboursements de frais, rémunérations exceptionnelles. Ce n'est pas une convention réglementée. Le juge ne peut pas fixer la rémunération à la place des associés, même si le refus est abusif (Cass. com., 31 mars 2009, société Alexandre). Une augmentation contraire à l'intérêt social, dans l'unique but de favoriser les majoritaires, est un abus de majorité (Cass. com., 15 janv. 2020).",
+      "source": "II.A.2.b, application 2, sujet 2023",
+      "tombe": [
+       "so-2023-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b16",
+      "type": "exemple",
+      "sous": "so-05b",
+      "texte": "Med Équipement (sujet 2023) : Patrick Vertou, gérant majoritaire (2 600 parts sur 5 000), veut +2 000 € par mois alors que la société enregistre des pertes : il peut l'obtenir en AGO, mais la décision risque d'être annulée pour abus de majorité. Arrêt de 2020 : rémunération par gérant passée de 28 000 € à près de 105 000 €, résultat de 164 374 € à 375 €, fin des dividendes (165 000 €).",
+      "source": "sujet 2023",
+      "tombe": [
+       "so-2023-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b17",
+      "type": "regle",
+      "sous": "so-05b",
+      "titre": "Cessation des fonctions",
+      "texte": "Terme ; décès (assemblée convoquée sous 8 jours par tout associé ou le CAC) ; incapacité, interdiction, incompatibilité ; révocation à tout moment, aux conditions de la nomination, le gérant associé votant ; sans juste motif, dommages-intérêts ; révocation judiciaire pour cause légitime à la demande de tout associé ; publiée. Démission à tout moment, notifiée par LRAR à chaque associé et à la société, sans acceptation, rétractation sans effet ; sans juste motif, dommages-intérêts si préjudice. Loi du 19 juillet 2019 : société sans gérant ou gérant unique en tutelle : le CAC ou tout associé convoque l'assemblée (délai ramené à 8 jours).",
+      "source": "II.A.3",
+      "tombe": [
+       "so-2022-d2-q2-3"
+      ]
+     },
+     {
+      "id": "b18",
+      "type": "regle",
+      "sous": "so-05b",
+      "titre": "Révocation du gérant majoritaire",
+      "texte": "Juste motif : violation des lois et règlements, violation des statuts, faute de gestion. Le gérant associé majoritaire peut bloquer sa révocation ; les minoritaires peuvent alors demander la révocation en justice pour cause légitime (en référé en cas d'urgence, ordonnance du président du TC). Les statuts peuvent prévoir une majorité plus forte, sans aller jusqu'à l'unanimité.",
+      "source": "application 3 (DIAMS)",
+      "tombe": [
+       "so-2022-d2-q2-3"
+      ]
+     },
+     {
+      "id": "b19",
+      "type": "conditions",
+      "sous": "so-05b",
+      "titre": "Responsabilité civile du gérant",
+      "texte": "Responsabilité individuelle ou solidaire envers la société ou les tiers. Action individuelle (préjudice personnel d'un associé) ; action sociale (préjudice de la société) ut singuli par un associé ou par des associés détenant au moins 1/10 du capital. Pénal : infractions spécifiques (abus de biens sociaux) ; sinon la société répond, sauf si le gérant est auteur ou complice.",
+      "items": [
+       "Une faute : infraction aux lois et règlements des SARL, violation des statuts (ex. : clause limitative), faute de gestion",
+       "Un dommage",
+       "Un lien de causalité"
+      ],
+      "source": "II.A.4"
+     }
+    ]
+   },
+   {
+    "titre": "5b · II.B Les associés",
+    "blocs": [
+     {
+      "id": "b20",
+      "type": "tableau",
+      "sous": "so-05b",
+      "titre": "Les droits permanents des associés",
+      "colonnes": [
+       "Droit",
+       "Conditions"
+      ],
+      "lignes": [
+       [
+        "Communication permanente",
+        "Bilans, comptes de résultat, annexes, rapports et PV d'assemblées des 3 derniers exercices"
+       ],
+       [
+        "Demander une assemblée",
+        "Associés détenant la moitié des parts, ou 1/10 des parts s'ils représentent 1/10 des associés ; tout associé : mandataire en justice"
+       ],
+       [
+        "Ordre du jour",
+        "1/20 des parts : points ou projets de résolutions (ord. 4 mai 2017), demande motivée par LRAR ou courriel avec AR au moins 25 jours avant l'assemblée (décret 28 févr. 2018) ; clause contraire réputée non écrite"
+       ],
+       [
+        "Alerte",
+        "Tout associé non gérant, 2 fois par exercice, questions écrites sur les faits compromettant la continuité ; réponse communiquée au CAC"
+       ],
+       [
+        "Expertise de gestion",
+        "Associés représentant au moins 1/10 du capital, seuls ou groupés : expert désigné par le président du TC en la forme des référés, sur une ou plusieurs opérations de gestion"
+       ],
+       [
+        "Commissaire aux comptes",
+        "Nomination libre ; obligatoire au-delà des seuils ; demandée en justice par 1/10 du capital ; obligatoire pour 3 exercices sur demande motivée d'associés détenant 1/3 du capital (loi 19 juill. 2019)"
+       ]
+      ],
+      "source": "II.B.1.a",
+      "tombe": [
+       "so-2023-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b21",
+      "type": "exemple",
+      "sous": "so-05b",
+      "texte": "Med Équipement : Rémi Le Quintrec (800 parts sur 5 000, soit 16 %) peut demander une expertise de gestion, mais sur une ou plusieurs opérations précises, pas sur toute la situation financière. Tolino : Marc, associé inquiet de la sous-activité, peut poser par écrit deux questions par exercice aux gérants, qui répondent par écrit.",
+      "source": "sujet 2023 et cas Tolino",
+      "tombe": [
+       "so-2023-d1-q1-1"
+      ]
+     },
+     {
+      "id": "b22",
+      "type": "tableau",
+      "sous": "so-05b",
+      "titre": "Les conventions passées avec la SARL",
+      "colonnes": [
+       "Type",
+       "Définition",
+       "Régime"
+      ],
+      "lignes": [
+       [
+        "Libres",
+        "Opérations courantes conclues à des conditions normales",
+        "Aucune procédure"
+       ],
+       [
+        "Réglementées",
+        "Entre la SARL et un associé ou le gérant ; ou une société dont un associé indéfiniment responsable, gérant, administrateur, DG, membre du directoire ou du conseil de surveillance est aussi gérant ou associé de la SARL (et personne interposée)",
+        "Rapport du gérant ou du CAC ; vote préalable si gérant non associé et pas de CAC, sinon vote postérieur ; l'intéressé ne vote pas et ses parts ne comptent pas ; non approuvée, la convention produit ses effets, ses conséquences restent à la charge du gérant et de l'associé contractant"
+       ],
+       [
+        "Interdites",
+        "Pour les gérants ou associés personnes physiques, les représentants légaux des personnes morales associées, leurs conjoints, ascendants, descendants : emprunter à la société, se faire consentir un découvert, se faire cautionner ou avaliser",
+        "Nullité absolue (prescription 30 ans)"
+       ]
+      ],
+      "article": "Art. L. 223-19 et L. 223-21 C. com.",
+      "source": "II.B.1.a",
+      "tombe": [
+       "so-2023-d1-q1-2"
+      ]
+     },
+     {
+      "id": "b23",
+      "type": "exemple",
+      "sous": "so-05b",
+      "texte": "Agritec (CA > 8,5 M€, 60 salariés, donc CAC) : bail avec la SCI dont le gérant est aussi gérant de la SARL = réglementée, contrôle a posteriori ; débroussailleuse vendue à un associé au tarif clientèle = libre ; contrat de travail avec l'épouse d'un associé = ni réglementée ni interdite ; prêt de 20 000 € au gérant = interdite, nullité absolue, juste motif de révocation. DIAMS : caution de la société pour le prêt des époux associés interdite, nantissement de leurs parts possible ; achat de l'entrepôt d'un associé (170 000 €) = réglementée, vote postérieur. Med Équipement : contrat avec la SA dont Paul est administrateur, à conditions moins bonnes que le marché = réglementée, vote des associés sans Paul.",
+      "source": "cas Agritec, application 3, sujet 2023",
+      "tombe": [
+       "so-2023-d1-q1-2"
+      ]
+     },
+     {
+      "id": "b24",
+      "type": "regle",
+      "sous": "so-05b",
+      "titre": "L'approbation des comptes",
+      "texte": "Dans les 6 mois de la clôture (prolongation par le président du TC sur requête), obligatoirement en assemblée. Documents communiqués 15 jours avant, à peine de nullité ; questions écrites à compter de la communication, réponse en assemblée. Émission d'obligations nominatives possible si la SARL a un CAC et 3 exercices de 12 mois approuvés ; pas d'offre au public, sauf investisseurs qualifiés ou cercle restreint (art. L. 223-11). Dépôt des comptes au greffe dans le mois (2 mois par voie électronique). Dispense de rapport de gestion (loi du 10 août 2018) si 2 des 3 seuils ne sont pas dépassés : bilan 7,5 M€, CA 15 M€, 50 salariés (décret du 28 février 2024 ; le cours donnait 4 M€ et 8 M€).",
+      "source": "II.B.1.b"
+     },
+     {
+      "id": "b25",
+      "type": "tableau",
+      "sous": "so-05b",
+      "titre": "Les décisions collectives",
+      "texte": "Loi du 19 juillet 2019 : les décisions violant les règles de majorité peuvent être annulées à la demande de tout intéressé. Assemblée irrégulièrement convoquée : annulable, sauf si tous les associés étaient présents ou représentés.",
+      "colonnes": [
+       "Point",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Mode",
+        "En assemblée ; les statuts peuvent prévoir la consultation écrite ou un acte unanime, sauf pour l'approbation des comptes"
+       ],
+       [
+        "Convocation",
+        "LRAR 15 jours au moins avant, par le gérant ou, à défaut, le CAC ; visioconférence possible si les statuts le prévoient"
+       ],
+       [
+        "Voix et représentation",
+        "Une voix par part ; représentation par le conjoint ou un autre associé (sauf s'ils ne sont que deux), ou une autre personne si les statuts le permettent"
+       ],
+       [
+        "AGO",
+        "Pas de quorum ; 1re consultation : plus de la moitié des parts ; 2e : majorité des votes émis"
+       ],
+       [
+        "AGE (sociétés après août 2005)",
+        "Quorum 1/4 des parts (1re) puis 1/5 (2e) ; majorité des 2/3 des parts des présents ou représentés"
+       ],
+       [
+        "AGE (sociétés avant août 2005)",
+        "Pas de quorum ; 3/4 des parts, sauf décision unanime d'appliquer les règles postérieures à 2005"
+       ],
+       [
+        "Unanimité",
+        "Changement de nationalité"
+       ]
+      ],
+      "source": "II.B.2"
+     },
+     {
+      "id": "b26",
+      "type": "exemple",
+      "sous": "so-05b",
+      "texte": "Le Monde de Charlie (150 parts ; Irma, 50 parts, absente). Approbation des comptes (AGO) : 1re consultation 76 parts (150/2 + 1) ; 2e consultation (150 − 50)/2 + 1 = 51. Modification de l'objet (AGE) : présents 100 parts > 1/4, quorum atteint ; majorité (150 − 50) × 2/3 = 67 parts.",
+      "source": "cas 1"
+     },
+     {
+      "id": "b27",
+      "type": "regle",
+      "sous": "so-05b",
+      "titre": "Le transfert du siège social",
+      "texte": "En principe modification statutaire (AGE). Depuis la loi du 20 décembre 2014 (et du 6 août 2015), décidé par les associés représentant plus de la moitié des parts (majorité de l'AGO). Le gérant peut aussi le transférer seul sur tout le territoire français, sous réserve de ratification par les associés (majorité absolue en 1re consultation, relative en 2e).",
+      "source": "II.B.2 et exemple Bioskin",
+      "tombe": [
+       "so-2025-d2-q2-1"
+      ]
+     },
+     {
+      "id": "b28",
+      "type": "exemple",
+      "sous": "so-05b",
+      "texte": "Bioskin : Anne Paude, gérante, en instance de divorce, veut déplacer le siège fixé au domicile conjugal : elle peut le décider seule, même sans modification des statuts, et le faire ratifier à la prochaine assemblée.",
+      "source": "exemple d'après un sujet d'examen",
+      "tombe": [
+       "so-2025-d2-q2-1"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "5b · II.C Les opérations sur le capital",
+    "blocs": [
+     {
+      "id": "b29",
+      "type": "etapes",
+      "sous": "so-05b",
+      "titre": "La cession de parts à un tiers",
+      "texte": "SARL de moins de 250 salariés, cession de plus de 50 % du capital : droit d'information préalable des salariés (DIPS), amende civile jusqu'à 2 % du prix.",
+      "etapes": [
+       "Libre envers un associé, le conjoint, un ascendant ou descendant (les statuts peuvent prévoir un agrément, pas plus exigeant que pour les tiers)",
+       "Projet notifié à la société et à chaque associé (acte extrajudiciaire ou LRAR) ; le gérant convoque ou consulte dans les 8 jours",
+       "Agrément exprès : majorité des associés représentant au moins la moitié des parts (statuts : majorité plus forte possible)",
+       "Refus : les associés doivent, dans les 3 mois, acheter ou faire acheter les parts (prolongation judiciaire de 6 mois au plus), ou la société les rachète et réduit son capital ; associé détenant ses parts depuis moins de 2 ans : prisonnier de ses titres, sauf succession, liquidation de communauté, donation à conjoint, ascendant ou descendant",
+       "Silence de 3 mois après la dernière notification : agrément tacite ; parts non rachetées dans les 3 mois : l'associé peut céder (autorisation par déchéance)",
+       "Acte sous signature privée ou notarié, notifié à la société (huissier ou dépôt au siège), enregistré ; statuts modifiés déposés au RCS. Si le gérant ne publie pas 8 jours après mise en demeure : dépôt de l'acte au RCS par le cédant ou le cessionnaire, qui saisit le président du tribunal ; cession opposable à titre conservatoire (décret 18 mai 2015)"
+      ],
+      "source": "II.C.1",
+      "tombe": [
+       "so-2023-d3-q3-2"
+      ]
+     },
+     {
+      "id": "b30",
+      "type": "exemple",
+      "sous": "so-05b",
+      "texte": "Hexa (100 parts : Ayoub 45, Arman 15, Béraud 25, Bart 10, Erb 5). Bart cède à Ayoub : libre (Ayoub passe à 55). Héritier de Béraud : transmission libre, puis cession à un ami soumise à agrément, rachat en cas de refus. Arman cède à sa sœur : tiers, agrément (exprès ou tacite après 3 mois). Ayoub cède à la SA Yzo contre l'avis de 3 associés : 2 associés sur 5 et 60 parts, agrément refusé ; ses parts, détenues depuis plus de 2 ans, doivent être rachetées. DIAMS : les époux Boulanger (4 500 parts sur 7 000) peuvent bloquer la cession de M. Achour à son cousin.",
+      "source": "cas Hexa et application 3",
+      "tombe": [
+       "so-2023-d3-q3-2"
+      ]
+     },
+     {
+      "id": "b31",
+      "type": "regle",
+      "sous": "so-05b",
+      "titre": "Le nantissement des parts",
+      "texte": "Mêmes conditions de forme et d'autorisation que la cession. L'autorisation vaut agrément du cessionnaire en cas de vente forcée ; si le projet n'est pas approuvé, le nantissement peut avoir lieu, mais le cessionnaire devra être agréé en cas de vente forcée.",
+      "source": "II.C.2"
+     },
+     {
+      "id": "b32",
+      "type": "tableau",
+      "sous": "so-05b",
+      "titre": "Augmentation et réduction de capital",
+      "colonnes": [
+       "Opération",
+       "Règles"
+      ],
+      "lignes": [
+       [
+        "Principe",
+        "Décidées en AGE et publiées"
+       ],
+       [
+        "Augmentation en numéraire",
+        "Capital existant entièrement libéré ; nouveau capital libéré d'1/5 au moins"
+       ],
+       [
+        "Augmentation en nature",
+        "Commissaire aux apports nommé en justice, rapport déposé au greffe"
+       ],
+       [
+        "Incorporation de réserves",
+        "Associés représentant au moins la moitié des parts : une AGO suffit ; hausse du nominal ou parts gratuites"
+       ],
+       [
+        "Au profit d'un tiers",
+        "Agrément comme pour une cession"
+       ],
+       [
+        "Réduction",
+        "Baisse du nombre ou du nominal des parts ; projet communiqué au CAC 45 jours avant ; opposition des créanciers dans le mois du dépôt au greffe (sauf réduction motivée par des pertes) : le tribunal rejette, ordonne le remboursement ou des garanties"
+       ]
+      ],
+      "source": "II.C.3"
+     },
+     {
+      "id": "b33",
+      "type": "exemple",
+      "sous": "so-05b",
+      "texte": "Merlin (CA 9 M€, 60 salariés, comptes approuvés) : emprunt bancaire = décision du gérant ; emprunt obligataire = associés (majorité des parts), possible car CAC et 3 exercices approuvés ; incorporation de réserves = associés à la majorité des parts, sans endettement ni nouvel apport.",
+      "source": "cas Merlin"
+     }
+    ]
+   },
+   {
+    "titre": "5c · III. La transformation de la SARL",
+    "blocs": [
+     {
+      "id": "b34",
+      "type": "definition",
+      "sous": "so-05c",
+      "titre": "Transformation",
+      "texte": "Changement de forme juridique sans création d'une nouvelle personne morale, décidé aux conditions des modifications statutaires.",
+      "source": "III"
+     },
+     {
+      "id": "b35",
+      "type": "tableau",
+      "sous": "so-05c",
+      "titre": "Conditions de la transformation",
+      "colonnes": [
+       "Point",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Rapport préalable",
+        "Dans tous les cas, à peine de nullité : rapport d'un CAC, nommé à l'unanimité ou par le président du TC sur requête de la gérance (le CAC en place peut le faire)"
+       ],
+       [
+        "En SNC, SCS, SCA ou SAS",
+        "Unanimité ; capacité commerciale des associés en nom et commandités ; nombre d'associés de la nouvelle forme"
+       ],
+       [
+        "En SA",
+        "Majorité des parts si les capitaux propres du dernier bilan dépassent 750 000 € (sinon conditions de l'AGE) ; capital de 37 000 €, pas d'apport en industrie ; 2 actionnaires, ou 7 avec offre au public"
+       ],
+       [
+        "Effets",
+        "Nouveaux statuts et nouveaux organes ; CAC maintenus si la nouvelle forme l'exige ; publicité (JAL, RCS, BODACC) pour l'opposabilité"
+       ]
+      ],
+      "source": "III.A et B, application 3",
+      "tombe": [
+       "so-2022-d3-q3-1"
+      ]
+     },
+     {
+      "id": "b36",
+      "type": "exemple",
+      "sous": "so-05c",
+      "texte": "DIAMS en SA : rapport du CAC, AGE (quorum 1/4 puis 1/5, majorité 2/3) ou majorité simple si capitaux propres > 750 000 € ; capital de 70 000 € suffisant ; CAC désormais obligatoire ; Mme Boulanger perd son mandat de gérante mais peut espérer un mandat de direction. Tolino en SAS : unanimité, rapport d'un CAC sur la situation (désigné par le gérant) et commissaire à la transformation désigné par les associés pour évaluer les actifs, nouveaux statuts.",
+      "source": "application 3 et cas Tolino",
+      "tombe": [
+       "so-2022-d3-q3-1"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "5c · IV. La dissolution de la SARL",
+    "blocs": [
+     {
+      "id": "b37",
+      "type": "regle",
+      "sous": "so-05c",
+      "titre": "Causes",
+      "texte": "Causes communes à toutes les sociétés (chapitre 3) ; contribution aux pertes limitée aux apports. Pas de dissolution pour un événement personnel d'un associé (faillite personnelle, interdiction de gérer, incapacité). Le décès d'un associé ne dissout la SARL que si les statuts le prévoient. Plus de 100 associés : régularisation dans l'année, sinon dissolution.",
+      "source": "IV"
+     },
+     {
+      "id": "b38",
+      "type": "regle",
+      "sous": "so-05c",
+      "titre": "Réunion des parts en une main",
+      "texte": "La SARL devient unipersonnelle (EURL). Si l'associé unique dissout : personne morale = transmission universelle du patrimoine, opposition des créanciers dans les 30 jours de la publication dans un JAL ; personne physique = liquidation.",
+      "source": "IV.A"
+     },
+     {
+      "id": "b39",
+      "type": "etapes",
+      "sous": "so-05c",
+      "titre": "Capitaux propres inférieurs à la moitié du capital",
+      "etapes": [
+       "Le gérant (ou le CAC) consulte les associés dans les 4 mois de l'approbation des comptes",
+       "Les associés décident la dissolution ou la poursuite",
+       "Poursuite : régulariser (reconstituer les capitaux propres ou réduire le capital) au plus tard à la clôture du 2e exercice suivant celui de la constatation des pertes",
+       "Sans délibération régulière ou sans régularisation : dissolution judiciaire à la demande de tout intéressé, le tribunal pouvant accorder 6 mois"
+      ],
+      "source": "IV.B",
+      "tombe": [
+       "so-2025-d2-q2-2"
+      ]
+     },
+     {
+      "id": "b40",
+      "type": "exemple",
+      "sous": "so-05c",
+      "texte": "Eusebe (capital 34 000 €, capitaux propres 15 000 €) : pertes constatées le 29 juin 2018, poursuite votée le 2 octobre 2018 ; exercice clos le 31 décembre 2018, régularisation jusqu'au 31 décembre 2020. Merlin : capitaux propres au tiers du capital, associés non réunis un an et demi après : tout intéressé peut demander la dissolution judiciaire.",
+      "source": "application 1 et cas Merlin",
+      "tombe": [
+       "so-2025-d2-q2-2"
+      ]
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Associés",
+    "valeur": "2 à 100 (au-delà : 1 an pour régulariser)",
+    "source": "I.A"
+   },
+   {
+    "libelle": "Libération du numéraire",
+    "valeur": "1/5, solde dans les 5 ans",
+    "source": "I.A"
+   },
+   {
+    "libelle": "Retrait des fonds",
+    "valeur": "pas d'immatriculation dans les 6 mois",
+    "source": "I.A"
+   },
+   {
+    "libelle": "Dispense de commissaire aux apports",
+    "valeur": "aucun apport > 30 000 €, total ≤ 1/2 du capital, unanimité",
+    "source": "I.A"
+   },
+   {
+    "libelle": "Responsabilité en cas de surévaluation",
+    "valeur": "solidaire, 5 ans",
+    "source": "I.A"
+   },
+   {
+    "libelle": "Capital minimum particulier",
+    "valeur": "1,1 M€ financières ; 1,9 M€ PSI ; 5 M€ banques",
+    "source": "I.A"
+   },
+   {
+    "libelle": "Enregistrement des statuts",
+    "valeur": "dans le mois ; 2 exemplaires au greffe",
+    "source": "I.B"
+   },
+   {
+    "libelle": "Remplacement du gérant décédé ou absent",
+    "valeur": "assemblée convoquée sous 8 jours",
+    "source": "II.A.3"
+   },
+   {
+    "libelle": "Action sociale collective",
+    "valeur": "1/10 du capital",
+    "source": "II.A.4"
+   },
+   {
+    "libelle": "Demande d'assemblée",
+    "valeur": "1/2 des parts, ou 1/10 des parts et 1/10 des associés",
+    "source": "II.B"
+   },
+   {
+    "libelle": "Points à l'ordre du jour",
+    "valeur": "1/20 des parts, 25 jours avant",
+    "source": "II.B"
+   },
+   {
+    "libelle": "Alerte",
+    "valeur": "2 fois par exercice",
+    "source": "II.B"
+   },
+   {
+    "libelle": "Expertise de gestion ; CAC en justice",
+    "valeur": "1/10 du capital",
+    "source": "II.B"
+   },
+   {
+    "libelle": "CAC sur demande motivée",
+    "valeur": "1/3 du capital, 3 exercices",
+    "source": "II.B"
+   },
+   {
+    "libelle": "Conventions interdites",
+    "valeur": "nullité absolue, 30 ans",
+    "source": "II.B"
+   },
+   {
+    "libelle": "Approbation des comptes",
+    "valeur": "6 mois ; documents 15 jours avant ; dépôt 1 mois (2 en ligne)",
+    "source": "II.B"
+   },
+   {
+    "libelle": "Obligations",
+    "valeur": "CAC + 3 exercices de 12 mois approuvés",
+    "source": "II.B"
+   },
+   {
+    "libelle": "Dispense de rapport de gestion",
+    "valeur": "2 des 3 non dépassés : 7,5 M€, 15 M€, 50 salariés (décret 2024)",
+    "source": "II.B"
+   },
+   {
+    "libelle": "CAC obligatoire",
+    "valeur": "2 des 3 : 5 M€ bilan, 10 M€ CA, 50 salariés (décret 2024)",
+    "source": "II.B"
+   },
+   {
+    "libelle": "Convocation",
+    "valeur": "LRAR 15 jours avant",
+    "source": "II.B"
+   },
+   {
+    "libelle": "AGO",
+    "valeur": "> 1/2 des parts, puis majorité des votes émis",
+    "source": "II.B"
+   },
+   {
+    "libelle": "AGE après 2005",
+    "valeur": "quorum 1/4 puis 1/5 ; 2/3 des parts présentes ou représentées",
+    "source": "II.B"
+   },
+   {
+    "libelle": "AGE avant 2005",
+    "valeur": "3/4 des parts",
+    "source": "II.B"
+   },
+   {
+    "libelle": "Agrément",
+    "valeur": "majorité des associés et au moins 1/2 des parts ; convocation 8 jours ; réponse 3 mois ; rachat 3 mois (+6 mois)",
+    "source": "II.C"
+   },
+   {
+    "libelle": "Parts détenues depuis moins de",
+    "valeur": "2 ans : pas de rachat forcé",
+    "source": "II.C"
+   },
+   {
+    "libelle": "DIPS",
+    "valeur": "< 250 salariés, > 50 % du capital, amende 2 %",
+    "source": "II.C"
+   },
+   {
+    "libelle": "Réduction de capital",
+    "valeur": "CAC 45 jours avant ; opposition 1 mois",
+    "source": "II.C"
+   },
+   {
+    "libelle": "Transformation en SA à la majorité",
+    "valeur": "capitaux propres > 750 000 €",
+    "source": "III"
+   },
+   {
+    "libelle": "Capitaux propres < 1/2 du capital",
+    "valeur": "consultation 4 mois ; régularisation fin du 2e exercice ; délai judiciaire 6 mois",
+    "source": "IV"
+   },
+   {
+    "libelle": "Opposition en cas de TUP",
+    "valeur": "30 jours",
+    "source": "IV"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-05-c01",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Nombre d'associés d'une SARL ?",
+   "verso": "De 2 à 100 ; au-delà, 1 an pour régulariser.",
+   "source": "I.A",
+   "sous": "so-05a"
+  },
+  {
+   "id": "so-05-c02",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Quelle capacité pour être associé de SARL ?",
+   "verso": "La capacité juridique (pas commerciale) : un mineur peut l'être par son représentant.",
+   "source": "I.A",
+   "sous": "so-05a"
+  },
+  {
+   "id": "so-05-c03",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Libération des apports en numéraire en SARL ?",
+   "verso": "1/5 au moins, solde dans les 5 ans de l'immatriculation.",
+   "source": "I.A",
+   "sous": "so-05a"
+  },
+  {
+   "id": "so-05-c04",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Dispense de commissaire aux apports en SARL ?",
+   "verso": "Unanimité, aucun apport > 30 000 € et total ≤ moitié du capital.",
+   "source": "I.A",
+   "sous": "so-05a",
+   "tombe": [
+    "so-2022-d1-q1-3"
+   ]
+  },
+  {
+   "id": "so-05-c05",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Valeur retenue supérieure à celle du commissaire aux apports ?",
+   "verso": "Associés solidairement responsables envers les tiers pendant 5 ans.",
+   "source": "I.A",
+   "sous": "so-05a"
+  },
+  {
+   "id": "so-05-c06",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Le gérant de SARL peut-il être une personne morale ?",
+   "verso": "Non : personne physique, associée ou non.",
+   "source": "II.A",
+   "sous": "so-05b"
+  },
+  {
+   "id": "so-05-c07",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Majorité pour nommer ou révoquer le gérant ?",
+   "verso": "Plus de la moitié des parts, puis majorité des votes émis en 2e consultation.",
+   "source": "II.A",
+   "sous": "so-05b",
+   "tombe": [
+    "so-2022-d2-q2-3"
+   ]
+  },
+  {
+   "id": "so-05-c08",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Acte hors objet social du gérant : la SARL est-elle engagée ?",
+   "verso": "Oui, sauf tiers de mauvaise foi ; clause limitative inopposable.",
+   "source": "II.A.2",
+   "sous": "so-05b",
+   "tombe": [
+    "so-2022-d2-q2-1"
+   ]
+  },
+  {
+   "id": "so-05-c09",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Effet de l'opposition d'un cogérant ?",
+   "verso": "Aucun envers les tiers sauf s'ils la connaissaient ; elle dégage sa responsabilité.",
+   "source": "II.A.2",
+   "sous": "so-05b",
+   "tombe": [
+    "so-2022-d2-q2-2"
+   ]
+  },
+  {
+   "id": "so-05-c10",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Gérant majoritaire qui bloque sa révocation ?",
+   "verso": "Révocation judiciaire pour cause légitime à la demande d'un associé.",
+   "source": "application 3",
+   "sous": "so-05b",
+   "tombe": [
+    "so-2022-d2-q2-3"
+   ]
+  },
+  {
+   "id": "so-05-c11",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Le juge peut-il fixer la rémunération du gérant ?",
+   "verso": "Non (Cass. com., 31 mars 2009) ; il peut annuler pour abus de majorité.",
+   "source": "application 2",
+   "sous": "so-05b",
+   "tombe": [
+    "so-2023-d1-q1-3"
+   ]
+  },
+  {
+   "id": "so-05-c12",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Seuil de l'expertise de gestion en SARL ?",
+   "verso": "1/10 du capital, sur une ou plusieurs opérations de gestion.",
+   "source": "II.B",
+   "sous": "so-05b",
+   "tombe": [
+    "so-2023-d1-q1-1"
+   ]
+  },
+  {
+   "id": "so-05-c13",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Seuil pour inscrire un point à l'ordre du jour ?",
+   "verso": "1/20 des parts, 25 jours avant l'assemblée.",
+   "source": "II.B",
+   "sous": "so-05b"
+  },
+  {
+   "id": "so-05-c14",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Quand le vote sur une convention réglementée est-il préalable ?",
+   "verso": "Gérant non associé et pas de CAC ; sinon vote postérieur.",
+   "source": "II.B",
+   "sous": "so-05b",
+   "tombe": [
+    "so-2023-d1-q1-2"
+   ]
+  },
+  {
+   "id": "so-05-c15",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Convention réglementée non approuvée ?",
+   "verso": "Elle produit ses effets ; le gérant et l'associé en supportent les conséquences.",
+   "source": "II.B",
+   "sous": "so-05b",
+   "tombe": [
+    "so-2023-d1-q1-2"
+   ]
+  },
+  {
+   "id": "so-05-c16",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Conventions interdites en SARL ?",
+   "verso": "Emprunt, découvert, caution ou aval au profit des gérants ou associés personnes physiques et proches : nullité absolue.",
+   "source": "II.B",
+   "sous": "so-05b"
+  },
+  {
+   "id": "so-05-c17",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Majorité et quorum de l'AGE (SARL après 2005) ?",
+   "verso": "Quorum 1/4 puis 1/5 ; 2/3 des parts des présents ou représentés.",
+   "source": "II.B",
+   "sous": "so-05b"
+  },
+  {
+   "id": "so-05-c18",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Délai d'approbation des comptes ?",
+   "verso": "6 mois après la clôture ; documents 15 jours avant.",
+   "source": "II.B",
+   "sous": "so-05b"
+  },
+  {
+   "id": "so-05-c19",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Le gérant peut-il transférer le siège ?",
+   "verso": "Oui, sur tout le territoire français, sous réserve de ratification des associés.",
+   "source": "II.B",
+   "sous": "so-05b",
+   "tombe": [
+    "so-2025-d2-q2-1"
+   ]
+  },
+  {
+   "id": "so-05-c20",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Majorité d'agrément d'un cessionnaire tiers ?",
+   "verso": "Majorité des associés représentant au moins la moitié des parts.",
+   "source": "II.C",
+   "sous": "so-05b",
+   "tombe": [
+    "so-2023-d3-q3-2"
+   ]
+  },
+  {
+   "id": "so-05-c21",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Refus d'agrément : délai de rachat ?",
+   "verso": "3 mois, prolongeable de 6 mois maximum en justice.",
+   "source": "II.C",
+   "sous": "so-05b",
+   "tombe": [
+    "so-2023-d3-q3-2"
+   ]
+  },
+  {
+   "id": "so-05-c22",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Associé qui détient ses parts depuis moins de 2 ans et essuie un refus ?",
+   "verso": "Il reste prisonnier de ses titres (sauf succession, communauté, donation familiale).",
+   "source": "II.C",
+   "sous": "so-05b"
+  },
+  {
+   "id": "so-05-c23",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Cession de parts au conjoint, ascendant ou descendant ?",
+   "verso": "Libre, sauf clause d'agrément pas plus exigeante que pour les tiers.",
+   "source": "II.C",
+   "sous": "so-05b"
+  },
+  {
+   "id": "so-05-c24",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Augmentation de capital par incorporation de réserves ?",
+   "verso": "Associés représentant au moins la moitié des parts (AGO suffisante).",
+   "source": "II.C",
+   "sous": "so-05b"
+  },
+  {
+   "id": "so-05-c25",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Transformer une SARL en SAS ?",
+   "verso": "Unanimité, rapport d'un CAC, publicité.",
+   "source": "III",
+   "sous": "so-05c",
+   "tombe": [
+    "so-2022-d3-q3-1"
+   ]
+  },
+  {
+   "id": "so-05-c26",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Transformation en SA à la majorité des parts ?",
+   "verso": "Si les capitaux propres dépassent 750 000 €.",
+   "source": "III",
+   "sous": "so-05c"
+  },
+  {
+   "id": "so-05-c27",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Capitaux propres < moitié du capital : délais ?",
+   "verso": "Consultation dans les 4 mois ; régularisation à la clôture du 2e exercice suivant.",
+   "source": "IV",
+   "sous": "so-05c",
+   "tombe": [
+    "so-2025-d2-q2-2"
+   ]
+  },
+  {
+   "id": "so-05-c28",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Le décès d'un associé dissout-il la SARL ?",
+   "verso": "Non, sauf clause des statuts.",
+   "source": "IV",
+   "sous": "so-05c"
+  },
+  {
+   "id": "so-05-c29",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Réunion des parts entre les mains d'une personne morale qui dissout ?",
+   "verso": "Transmission universelle du patrimoine, opposition des créanciers 30 jours.",
+   "source": "IV.A",
+   "sous": "so-05c"
+  },
+  {
+   "id": "so-05-c30",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Un gérant associé majoritaire peut-il cumuler un contrat de travail ?",
+   "verso": "Non : la subordination est exclue (on compte aussi les parts du conjoint et des enfants mineurs).",
+   "source": "II.A.1.c"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Pouvoirs du gérant envers les tiers : clause limitative inopposable",
+   "question": "La SARL est-elle engagée par la commande d'une cogérante dépassant une limitation statutaire ?",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "so-2022-d2-q2-1",
+   "fois": 1
+  },
+  {
+   "regle": "Cogérance : opposition d'un cogérant",
+   "question": "Conséquences de l'opposition d'une cogérante.",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.2",
+   "ref": "so-2022-d2-q2-2",
+   "fois": 1
+  },
+  {
+   "regle": "Révocation du gérant de SARL",
+   "question": "Les associés peuvent-ils révoquer la gérante ?",
+   "annee": 2022,
+   "dossier": 2,
+   "numero": "2.3",
+   "ref": "so-2022-d2-q2-3",
+   "fois": 1
+  },
+  {
+   "regle": "Commissaire aux apports et dispense",
+   "question": "L'apport en nature aurait-il dû être évalué par un commissaire aux apports ?",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "so-2022-d1-q1-3",
+   "fois": 1
+  },
+  {
+   "regle": "Avis de constitution d'une SARL",
+   "question": "Rédiger l'avis de constitution d'une SARL (annonce légale).",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "so-2022-d1-q1-2",
+   "fois": 1
+  },
+  {
+   "regle": "Transformation de la SARL en SAS",
+   "question": "Conditions de fond et de forme pour transformer une SARL en SAS.",
+   "annee": 2022,
+   "dossier": 3,
+   "numero": "3.1",
+   "ref": "so-2022-d3-q3-1",
+   "fois": 1
+  },
+  {
+   "regle": "Expertise de gestion (1/10 du capital)",
+   "question": "Un associé minoritaire de SARL peut-il obtenir une expertise de gestion ?",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "so-2023-d1-q1-1",
+   "fois": 1
+  },
+  {
+   "regle": "Conventions réglementées (L. 223-19)",
+   "question": "Procédure pour conclure une convention entre la SARL et une SA dont un associé est administrateur.",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "so-2023-d1-q1-2",
+   "fois": 1
+  },
+  {
+   "regle": "Rémunération du gérant majoritaire et abus de majorité",
+   "question": "Augmentation de la rémunération du gérant majoritaire : abus de majorité ? (Cass. com. 15 janv. 2020)",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "so-2023-d1-q1-3",
+   "fois": 1
+  },
+  {
+   "regle": "Clause d'agrément des cessions de parts à des tiers",
+   "question": "Rédiger la clause d'agrément de nouveaux associés en SARL selon la majorité légale.",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.2",
+   "ref": "so-2023-d3-q3-2",
+   "fois": 1
+  },
+  {
+   "regle": "Transfert du siège social par le gérant",
+   "question": "Le gérant de SARL pouvait-il transférer le siège social ?",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "so-2025-d2-q2-1",
+   "fois": 1
+  },
+  {
+   "regle": "Capitaux propres inférieurs à la moitié du capital",
+   "question": "Procédure lorsque les capitaux propres deviennent inférieurs à la moitié du capital.",
+   "annee": 2025,
+   "dossier": 2,
+   "numero": "2.2",
+   "ref": "so-2025-d2-q2-2",
+   "fois": 1
+  }
+ ],
+ "deja_tombe_statut": "",
+ "points_cles": [
+  {
+   "texte": "SARL : 2 à 100 associés, capacité juridique, capital libre, parts non négociables.",
+   "sous": "so-05a"
+  },
+  {
+   "texte": "Apports : numéraire 1/5 puis 5 ans ; nature, commissaire sauf 30 000 € et 1/2 du capital ; industrie hors capital.",
+   "sous": "so-05a"
+  },
+  {
+   "texte": "Gérant personne physique, nommé et révoqué à plus de la moitié des parts ; pouvoirs illimités envers les tiers, clauses inopposables.",
+   "sous": "so-05b"
+  },
+  {
+   "texte": "Cogérance : chacun engage la société ; opposition sans effet envers les tiers qui l'ignorent.",
+   "sous": "so-05b"
+  },
+  {
+   "texte": "Droits des associés : expertise 1/10, alerte, ordre du jour 1/20, conventions réglementées / interdites.",
+   "sous": "so-05b"
+  },
+  {
+   "texte": "Décisions : AGO plus de 1/2 puis votes émis ; AGE quorum 1/4-1/5 et 2/3 ; siège transférable par le gérant.",
+   "sous": "so-05b"
+  },
+  {
+   "texte": "Cession aux tiers : agrément à la double majorité, 3 mois, rachat.",
+   "sous": "so-05b"
+  },
+  {
+   "texte": "Transformation : rapport du CAC, unanimité (SAS, SNC), majorité si capitaux propres > 750 000 € (SA).",
+   "sous": "so-05c"
+  },
+  {
+   "texte": "Capitaux propres < 1/2 : 4 mois pour consulter, régularisation à la fin du 2e exercice.",
+   "sous": "so-05c"
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Constitution de la SARL",
+   "parties": "I",
+   "sous": "so-05a"
+  },
+  {
+   "titre": "Le gérant : statut, pouvoirs, rémunération, révocation",
+   "parties": "II.A",
+   "sous": "so-05b"
+  },
+  {
+   "titre": "Les associés : droits, conventions, décisions",
+   "parties": "II.B",
+   "sous": "so-05b"
+  },
+  {
+   "titre": "Cession de parts et opérations sur le capital",
+   "parties": "II.C",
+   "sous": "so-05b"
+  },
+  {
+   "titre": "Transformation et dissolution",
+   "parties": "III et IV",
+   "sous": "so-05c"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-05-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 5 · La SARL",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "La SARL Bulle de Savon",
+     "points": 11,
+     "contexte": "Agathe, Bruno et Chloé ont créé en 2019 la SARL Bulle de Savon (savonnerie artisanale, siège à Meaux), au capital de 40 000 € divisé en 400 parts : Agathe 220, Bruno 120, Chloé 60. Agathe est gérante. Les statuts lui interdisent tout achat de plus de 8 000 € sans l'accord des associés. Elle vient d'acheter une machine de découpe de 11 000 € sans consulter personne. Elle envisage aussi que la société lui prête 15 000 € pour ses travaux personnels et de louer à la société un entrepôt qui lui appartient. Elle voudrait enfin signer avec la société un contrat de travail de responsable de fabrication. La société n'a pas de commissaire aux comptes.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "La société est-elle engagée par l'achat de la machine ? Quelles conséquences pour Agathe ?"
+      },
+      {
+       "num": "1.2",
+       "points": 3,
+       "texte": "Qualifier le prêt et la location envisagés et en préciser le régime."
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Bruno et Chloé peuvent-ils révoquer Agathe ? Agathe peut-elle conclure le contrat de travail envisagé ?"
+      },
+      {
+       "num": "1.4",
+       "points": 2,
+       "texte": "Chloé, qui doute de l'achat de la machine, peut-elle obtenir la désignation d'un expert ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Répartition du capital de la SARL Bulle de Savon",
+       "lignes": [
+        [
+         "Agathe (gérante)",
+         "220",
+         "55 %"
+        ],
+        [
+         "Bruno",
+         "120",
+         "30 %"
+        ],
+        [
+         "Chloé",
+         "60",
+         "15 %"
+        ],
+        [
+         "Total",
+         "400",
+         "100 %"
+        ]
+       ],
+       "colonnes": [
+        "Associé",
+        "Parts",
+        "%"
+       ]
+      },
+      {
+       "titre": "Document 2 · Extrait des statuts",
+       "lignes": [
+        [
+         "Article 14 · Pouvoirs de la gérance",
+         "« Tout achat d'un montant supérieur à 8 000 € est soumis à l'accord préalable des associés. »"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Cession et difficultés",
+     "points": 9,
+     "contexte": "Bruno veut céder ses 120 parts à son ami Damien. Agathe y est opposée ; Chloé est favorable. Deux ans plus tard, les comptes approuvés le 20 juin font apparaître des capitaux propres de 15 000 €. Les associés envisagent aussi de transformer la société en SAS.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 4,
+       "texte": "Décrire la procédure d'agrément et indiquer l'issue probable du projet de Bruno."
+      },
+      {
+       "num": "2.2",
+       "points": 3,
+       "texte": "Quelles obligations résultent du montant des capitaux propres ?"
+      },
+      {
+       "num": "2.3",
+       "points": 2,
+       "texte": "À quelles conditions la transformation en SAS est-elle possible ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 3 · Extrait des comptes approuvés le 20 juin",
+       "lignes": [
+        [
+         "Capital social",
+         "40 000 €"
+        ],
+        [
+         "Capitaux propres",
+         "15 000 €"
+        ]
+       ],
+       "colonnes": [
+        "Poste",
+        "Montant"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Problème : une clause limitative de pouvoirs est-elle opposable au vendeur ?",
+      "Règle : le gérant de SARL a, envers les tiers, les pouvoirs les plus étendus ; la société est engagée même hors objet social (sauf tiers de mauvaise foi) et les clauses limitatives sont inopposables aux tiers (art. L. 223-18 C. com.). Leur violation est un juste motif de révocation et peut engager la responsabilité du gérant (faute, préjudice, lien de causalité).",
+      "Application : la machine (11 000 €) dépasse le plafond statutaire (8 000 €) mais le vendeur n'a pas à le subir.",
+      "Conclusion : la SARL doit payer ; Agathe a violé les statuts et s'expose à la révocation et, si la société subit un préjudice, à une action en responsabilité."
+     ],
+     "bareme": "1 pt règle, 1 pt engagement, 1 pt conséquences."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : il est interdit au gérant de contracter un emprunt auprès de la société, à peine de nullité absolue (prescription 30 ans). La convention passée entre la SARL et son gérant est réglementée : rapport du gérant, vote des associés, l'intéressé ne votant pas ; vote préalable seulement si le gérant n'est pas associé et qu'il n'y a pas de CAC, sinon vote postérieur ; non approuvée, elle produit ses effets, à charge pour le gérant d'en supporter les conséquences.",
+      "Application : le prêt de 15 000 € est une convention interdite. La location de l'entrepôt d'Agathe, gérante associée, est réglementée ; Agathe étant associée, le vote est postérieur ; elle ne vote pas.",
+      "Conclusion : le prêt est impossible ; la location peut être conclue puis soumise à l'approbation de Bruno et Chloé."
+     ],
+     "bareme": "1 pt prêt, 1 pt bail réglementé, 1 pt procédure."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : le gérant est révoqué par les associés représentant plus de la moitié des parts (2e consultation : majorité des votes émis) ; le gérant associé vote. La violation des statuts est un juste motif. Si le gérant majoritaire bloque, tout associé peut demander la révocation en justice pour cause légitime.",
+      "Application : Agathe détient 220 parts sur 400 : Bruno et Chloé (180) ne peuvent pas atteindre la majorité.",
+      "Conclusion : ils doivent demander la révocation judiciaire, en invoquant la violation de la clause limitative.",
+      "Règle (contrat de travail) : le gérant ne peut cumuler un contrat de travail que s'il occupe un emploi effectif, avec des fonctions techniques et une rémunération distinctes, dans un lien de subordination ; ce lien est exclu pour le gérant associé majoritaire (on compte aussi les parts de son conjoint et de ses enfants mineurs non émancipés). Le contrat serait en outre une convention réglementée.",
+      "Application : Agathe détient 220 parts sur 400, soit 55 % (document 1) : elle est gérante majoritaire.",
+      "Conclusion : faute de subordination possible, elle ne peut pas conclure de contrat de travail avec la SARL."
+     ],
+     "bareme": "1 pt révocation, 0,5 pt application, 1 pt conditions du cumul, 0,5 pt conclusion."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : les associés représentant au moins 1/10 du capital, seuls ou groupés, peuvent demander en justice un expert chargé d'un rapport sur une ou plusieurs opérations de gestion.",
+      "Application et conclusion : Chloé détient 60 parts sur 400, soit 15 % : elle peut demander une expertise sur l'achat de la machine."
+     ],
+     "bareme": "1 pt règle, 1 pt application."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : la cession à un tiers suppose l'agrément de la majorité des associés représentant au moins la moitié des parts. Le projet est notifié à la société et à chaque associé ; le gérant consulte dans les 8 jours ; silence de 3 mois : agrément tacite. En cas de refus, les associés doivent acheter ou faire acheter les parts dans les 3 mois (prolongeable de 6 mois), sinon le cédant peut céder ; un associé qui a ses parts depuis moins de 2 ans n'a pas ce droit.",
+      "Application : pour l'agrément, Bruno (qui vote) et Chloé sont 2 associés sur 3, mais ne détiennent que 180 parts sur 400 : la condition de parts n'est pas remplie, l'agrément est refusé. Bruno est associé depuis 2019 (plus de 2 ans).",
+      "Conclusion : les associés (ou la société) devront racheter ses parts dans les 3 mois ; à défaut, Bruno pourra céder à Damien."
+     ],
+     "bareme": "1 pt procédure, 1 pt majorité, 1 pt application, 1 pt issue."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : si les capitaux propres deviennent inférieurs à la moitié du capital, le gérant doit consulter les associés dans les 4 mois de l'approbation des comptes sur la dissolution ; s'ils la refusent, la situation doit être régularisée au plus tard à la clôture du 2e exercice suivant celui de la constatation ; sinon, tout intéressé peut demander la dissolution en justice (délai de 6 mois possible).",
+      "Application : 15 000 € < 20 000 € (moitié de 40 000 €).",
+      "Conclusion : Agathe doit consulter les associés avant le 20 octobre ; en cas de poursuite, reconstitution des capitaux propres ou réduction du capital dans le délai."
+     ],
+     "bareme": "1 pt règle, 1 pt calcul, 1 pt conclusion."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : la transformation, qui ne crée pas de nouvelle personne morale, doit être précédée, à peine de nullité, du rapport d'un CAC ; la transformation en SAS exige l'unanimité ; nouveaux statuts, nouveaux organes, publicité (JAL, RCS, BODACC).",
+      "Conclusion : les trois associés doivent être d'accord ; à défaut d'accord d'Agathe, de Bruno ou de Chloé, la transformation est impossible."
+     ],
+     "bareme": "0,5 pt rapport, 1 pt unanimité, 0,5 pt formalités."
+    }
+   },
+   "chapitres": [
+    "so-05"
+   ]
+  },
+  {
+   "id": "so-05-g1",
+   "invente": true,
+   "titre": "Sujet inventé · Gros sujet 3 h · SARL et EURL",
+   "duree": 180,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Sujet complet au format de l'épreuve 2027 (sujet zéro) : 2 dossiers indépendants, base documentaire. La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Soin de la présentation, de l'expression et de l'orthographe.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Accompagner la SARL Les Ateliers Marnais",
+     "points": 12,
+     "contexte": "La SARL Les Ateliers Marnais, créée en 2011 à Meaux, fabrique des menuiseries en bois. Son capital de 60 000 € est divisé en 600 parts de 100 € (document 1). Elle est dirigée par deux cogérants, Julien Fabre et Sarah Mendès. Les chiffres du dernier exercice figurent au document 2. Vous êtes collaborateur du cabinet d'expertise comptable qui suit la société depuis sa création.\n\nEn mars, Julien a signé seul l'achat d'une raboteuse numérique de 38 000 € auprès de la société Toolmax. Sarah, hostile à cet achat, l'avait écrit à Julien par courriel la veille, sans en informer Toolmax. Par ailleurs, la société loue depuis janvier un hangar appartenant à la SCI Fabre Immo, dont Julien est le gérant ; le loyer est 30 % supérieur aux prix du marché (document 3). Enfin, l'assemblée du 15 juin a porté la rémunération de chacun des cogérants de 3 000 € à 7 500 € par mois, grâce aux voix de Julien et de Sarah, alors que la société n'a versé aucun dividende depuis trois ans (document 4). Léon Bercy, associé minoritaire, est furieux.\n\nLéon envisage de céder ses parts à son neveu Hugo. Les cogérants y sont opposés.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 2,
+       "texte": "Déterminer si la société est engagée par l'achat de la raboteuse et les conséquences de l'opposition de Sarah."
+      },
+      {
+       "num": "1.2",
+       "points": 2,
+       "texte": "Préciser si Julien pouvait conclure seul cet achat au regard des statuts et les risques qu'il encourt."
+      },
+      {
+       "num": "1.3",
+       "points": 2.5,
+       "texte": "Qualifier le bail conclu avec la SCI Fabre Immo et indiquer la procédure à suivre ; préciser qui doit établir le rapport sur cette convention."
+      },
+      {
+       "num": "1.4",
+       "points": 2.5,
+       "texte": "En vous appuyant sur le document 4, apprécier si Léon peut contester la décision du 15 juin."
+      },
+      {
+       "num": "1.5",
+       "points": 1,
+       "texte": "Léon peut-il obtenir la désignation d'un expert sur le bail du hangar ?"
+      },
+      {
+       "num": "1.6",
+       "points": 2,
+       "texte": "Présenter la procédure qui s'appliquera au projet de cession de Léon et son issue probable."
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Extraits des statuts de la SARL Les Ateliers Marnais",
+       "lignes": [
+        [
+         "Art. 7 · Capital",
+         "60 000 €, divisé en 600 parts de 100 € : Julien Fabre 250 parts, Sarah Mendès 200 parts, Léon Bercy 90 parts, Inès Fabre (sœur de Julien) 60 parts."
+        ],
+        [
+         "Art. 14 · Gérance",
+         "La société est gérée par deux cogérants, Julien Fabre et Sarah Mendès, nommés sans limitation de durée. Tout investissement d'un montant supérieur à 25 000 € doit être autorisé préalablement par les associés statuant à la majorité des parts sociales."
+        ],
+        [
+         "Art. 18 · Cessions",
+         "Les cessions de parts à des tiers sont soumises à l'agrément des associés dans les conditions prévues par la loi."
+        ]
+       ]
+      },
+      {
+       "titre": "Document 2 · Données du dernier exercice",
+       "lignes": [
+        [
+         "Total du bilan",
+         "4 600 000 €"
+        ],
+        [
+         "Chiffre d'affaires hors taxes",
+         "11 200 000 €"
+        ],
+        [
+         "Effectif moyen",
+         "58 salariés"
+        ],
+        [
+         "Résultat net",
+         "42 000 € (contre 310 000 € deux ans plus tôt)"
+        ]
+       ],
+       "colonnes": [
+        "Critère",
+        "Valeur"
+       ]
+      },
+      {
+       "titre": "Document 3 · Courriel de Léon Bercy au cabinet",
+       "lignes": [
+        [
+         "Objet : hangar",
+         "« Le hangar de la SCI de Julien nous coûte 6 500 € par mois alors que les hangars voisins se louent 5 000 €. Personne ne nous a rien dit. »"
+        ]
+       ]
+      },
+      {
+       "titre": "Document 4 · Cass. com., 15 janvier 2020 (extrait étudié en cours)",
+       "lignes": [
+        [
+         "Faits",
+         "Dans une SARL, après le décès d'un des trois cogérants associés, les deux cogérants restants votent la hausse de leur rémunération moyenne de 28 000 € à près de 105 000 € ; le résultat passe de 164 374 € à 375 €, sans politique d'investissement, et la distribution habituelle de dividendes (près de 165 000 €) cesse."
+        ],
+        [
+         "Solution",
+         "La cour d'appel ne pouvait pas écarter l'abus de majorité sans rechercher si la décision avait été prise contrairement à l'intérêt social et dans l'unique but de favoriser les associés cogérants."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Accompagner Nadia Kessler dans la création de son EURL",
+     "points": 8,
+     "contexte": "Nadia Kessler, fleuriste à Lagny-sur-Marne en entreprise individuelle depuis 2016, veut exercer en société seule. Elle apporterait son fonds de commerce, inscrit à son dernier bilan pour 45 000 €, et 5 000 € en numéraire. Elle souhaite confier la gestion quotidienne à Tom, son salarié depuis six ans (chef d'atelier), et rester simple associée. Elle demande aussi comment seront approuvés les comptes et ce que deviendra la société si elle décède : elle a deux enfants, dont Lina qui travaille déjà dans la boutique.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 2,
+       "texte": "Indiquer si un commissaire aux apports doit évaluer le fonds de commerce."
+      },
+      {
+       "num": "2.2",
+       "points": 2,
+       "texte": "Tom peut-il être nommé gérant et conserver son contrat de travail ?"
+      },
+      {
+       "num": "2.3",
+       "points": 2,
+       "texte": "Expliquer comment les comptes seront approuvés et comment Nadia pourra plus tard céder ses parts."
+      },
+      {
+       "num": "2.4",
+       "points": 2,
+       "texte": "Exposer les conséquences du décès de Nadia et la solution qui permettrait à Lina de reprendre seule la société."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Problème : un cogérant peut-il engager seul la SARL malgré l'opposition de l'autre ?",
+      "Règle : chaque gérant a les pouvoirs les plus étendus pour agir au nom de la société (art. L. 223-18 C. com.). L'opposition d'un gérant aux actes d'un autre est sans effet à l'égard des tiers, sauf s'il est établi qu'ils en ont eu connaissance ; elle permet à son auteur de dégager sa responsabilité.",
+      "Application : Toolmax n'a pas été informée du désaccord de Sarah, exprimé seulement à Julien.",
+      "Conclusion : la société est engagée ; Sarah, qui s'est opposée avant la conclusion, a dégagé sa responsabilité personnelle pour cet acte."
+     ],
+     "bareme": "1 pt engagement, 1 pt opposition."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : les clauses statutaires limitant les pouvoirs du gérant sont inopposables aux tiers ; leur violation est un juste motif de révocation (révocation à plus de la moitié des parts, le gérant associé votant) et peut engager la responsabilité civile du gérant (faute, préjudice, lien de causalité).",
+      "Application : l'achat (38 000 €) dépasse le seuil de l'article 14 (25 000 €) sans autorisation des associés.",
+      "Conclusion : Julien a violé les statuts ; il peut être révoqué (Sarah, Léon et Inès réunissent 350 parts sur 600) et, si l'achat cause un préjudice à la société, condamné à le réparer."
+     ],
+     "bareme": "1 pt règle, 1 pt application."
+    },
+    "1.3": {
+     "texte": [
+      "Problème : le bail conclu avec une société dont le gérant est aussi gérant de la SARL est-il une convention réglementée ?",
+      "Règle : est réglementée la convention entre la SARL et une société dont un associé indéfiniment responsable, gérant, administrateur, DG, membre du directoire ou du conseil de surveillance est simultanément gérant ou associé de la SARL ; une convention portant sur une opération courante conclue à des conditions normales est libre. Le gérant ou, s'il existe, le CAC présente un rapport à l'assemblée ; le vote est postérieur (sauf gérant non associé sans CAC) ; l'intéressé ne vote pas et ses parts ne comptent pas ; non approuvée, la convention produit ses effets, ses conséquences préjudiciables restant à la charge du gérant.",
+      "Application : Julien est gérant de la SCI et de la SARL ; le loyer est supérieur de 30 % au marché : conditions anormales, la convention est réglementée. La SARL dépasse 2 des 3 seuils (bilan 4,6 M€ < 5 M€, mais CA 11,2 M€ > 10 M€ et 58 > 50 salariés) : elle doit avoir un CAC, qui établira le rapport.",
+      "Conclusion : la convention doit être soumise à l'approbation de l'assemblée sur rapport du CAC, sans les voix de Julien ; à défaut d'approbation, Julien supportera le préjudice subi."
+     ],
+     "bareme": "1 pt qualification, 1 pt procédure, 0,5 pt CAC."
+    },
+    "1.4": {
+     "texte": [
+      "Problème : la hausse de rémunération des cogérants majoritaires est-elle un abus de majorité ?",
+      "Règle : la rémunération du gérant est fixée par les associés en AGO, le gérant associé votant ; mais une décision contraire à l'intérêt social et prise dans l'unique dessein de favoriser les majoritaires au détriment des minoritaires est un abus de majorité, sanctionné par la nullité et des dommages-intérêts (Cass. com., 15 janvier 2020, document 4). Le juge ne peut pas fixer lui-même la rémunération (Cass. com., 31 mars 2009).",
+      "Application : Julien et Sarah (450 parts) multiplient leur rémunération par 2,5 alors que le résultat a chuté de 310 000 € à 42 000 € et qu'aucun dividende n'est versé depuis trois ans : les bénéfices sont captés par les cogérants, au détriment de l'intérêt social et des minoritaires.",
+      "Conclusion : Léon peut demander l'annulation de la décision du 15 juin et des dommages-intérêts ; le juge ne pourra pas fixer une autre rémunération."
+     ],
+     "bareme": "0,5 pt problème, 1 pt règle, 0,5 pt application, 0,5 pt conclusion."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : seuls les associés représentant au moins 1/10 du capital, seuls ou groupés, peuvent demander une expertise de gestion sur une ou plusieurs opérations.",
+      "Application et conclusion : Léon détient 90 parts sur 600, soit 15 % : il peut demander un expert sur le bail du hangar, opération précise."
+     ],
+     "bareme": "1 pt."
+    },
+    "1.6": {
+     "texte": [
+      "Règle : la cession à un tiers est soumise à l'agrément de la majorité des associés représentant au moins la moitié des parts. Le projet est notifié à la société et à chaque associé ; le gérant consulte dans les 8 jours ; sans réponse dans les 3 mois, l'agrément est acquis. En cas de refus, les associés doivent acquérir ou faire acquérir les parts dans les 3 mois (prolongeables de 6 mois en justice) ou la société les rachète et réduit son capital ; sinon la cession initiale peut avoir lieu. L'associé qui détient ses parts depuis moins de 2 ans n'a pas ce droit.",
+      "Application : Hugo, neveu, est un tiers (seuls conjoint, ascendants, descendants et associés échappent à l'agrément légal). Julien et Sarah (450 parts, 2 associés sur 4) s'y opposent : la majorité en nombre et en parts ne peut être atteinte. Léon, associé depuis plus de 2 ans, a droit au rachat.",
+      "Conclusion : l'agrément sera refusé ; ses parts devront être rachetées dans les 3 mois, faute de quoi il pourra céder à Hugo."
+     ],
+     "bareme": "1 pt procédure, 1 pt application."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : en principe, l'apport en nature est évalué par un commissaire aux apports, sauf décision unanime si aucun apport en nature ne dépasse 30 000 € et si leur total ne dépasse pas la moitié du capital. Depuis la loi Sapin II (9 décembre 2016), le commissaire n'est pas nécessaire quand l'associé unique, personne physique, entrepreneur individuel avant la constitution, apporte des éléments figurant à son dernier bilan.",
+      "Application : le fonds (45 000 €) dépasse 30 000 € et la moitié du capital (50 000 €), mais il figure au dernier bilan de l'entreprise individuelle de Nadia, associée unique personne physique.",
+      "Conclusion : la désignation d'un commissaire aux apports n'est pas nécessaire."
+     ],
+     "bareme": "1 pt règle, 1 pt application."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : le gérant d'EURL peut être l'associé unique ou un tiers, personne physique. Seul le gérant non associé peut cumuler son mandat avec un contrat de travail : emploi effectif, fonctions techniques distinctes de la gérance, lien de subordination.",
+      "Application : Tom est un tiers et salarié depuis six ans comme chef d'atelier ; il restera subordonné à Nadia pour ses fonctions techniques.",
+      "Conclusion : Tom peut être gérant et garder son contrat de travail si ses fonctions de chef d'atelier restent effectives et distinctes de la gérance. Envers les tiers, il aura les pouvoirs les plus étendus, les limites statutaires leur étant inopposables."
+     ],
+     "bareme": "1 pt règle, 1 pt application."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : l'associé unique décide seul de ce qui relève des associés de SARL, dont l'approbation des comptes. S'il est aussi gérant, le dépôt au RCS dans les 6 mois des comptes signés vaut approbation ; s'il n'est pas gérant, il a les droits de communication d'un associé de SARL et approuve les comptes par décision consignée dans le registre. L'associé unique cède librement ses parts, sans agrément, par acte sous signature privée ou notarié.",
+      "Application : Nadia n'est pas gérante.",
+      "Conclusion : Tom lui communiquera les comptes, qu'elle approuvera seule dans les 6 mois de la clôture ; elle pourra céder ses parts à qui elle veut."
+     ],
+     "bareme": "1 pt approbation, 1 pt cession."
+    },
+    "2.4": {
+     "texte": [
+      "Règle : le décès de l'associé unique ne dissout pas l'EURL, sauf clause contraire : elle continue avec les héritiers ; s'ils sont plusieurs, ils sont indivisaires et la société devient une SARL pluripersonnelle. L'héritier impliqué dans l'entreprise peut demander l'attribution préférentielle des parts, à l'amiable ou en justice, en indemnisant les autres héritiers.",
+      "Application : Lina travaille déjà dans la boutique, ce qui montre son implication et sa capacité à poursuivre l'activité.",
+      "Conclusion : la société continuera avec les deux enfants ; Lina pourra obtenir l'attribution préférentielle des parts, au besoin en justice, à charge d'indemniser son frère ou sa sœur."
+     ],
+     "bareme": "1 pt règle, 1 pt application."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/so-05-g1-sujet.pdf",
+    "corrige": "docs/so-05-g1-corrige.pdf"
+   },
+   "chapitres": [
+    "so-05"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Le tableau des apports dit que les associés peuvent ne pas désigner « un commissaire aux comptes » quand les apports en nature sont faibles.",
+   "raison": "Il s'agit du commissaire aux apports (coquille du cours)."
+  },
+  {
+   "texte": "Seuils mis à jour : CAC obligatoire au-delà de 2 des 3 seuils (5 M€ de bilan, 10 M€ de CA HT, 50 salariés) ; dispense de rapport de gestion pour les petites entreprises (2 des 3 seuils non dépassés : 7,5 M€ de bilan, 15 M€ de CA, 50 salariés).",
+   "raison": "Le cours donnait 4 M€ / 8 M€ / 50 salariés. Seuils relevés par le décret n° 2024-152 du 28 février 2024 (exercices ouverts depuis le 1er janvier 2024), retenus aussi par le corrigé officiel 2025."
+  },
+  {
+   "texte": "Hexa, situation 4 : le corrigé exige une double majorité « 51/100 » parts et « 3 associés sur 5 ».",
+   "raison": "Le cours dit « au moins la moitié des parts » : 50 parts suffiraient. Le résultat du cas (60 parts mais 2 associés sur 5 : refus) ne change pas."
+  },
+  {
+   "texte": "Transformation : le cours fait nommer le CAC à l'unanimité ou par le président du TC ; le corrigé Tolino le fait désigner par le gérant et ajoute un commissaire à la transformation désigné par les associés pour une société par actions.",
+   "raison": "Les deux versions coexistent dans le cours ; la fiche donne les deux."
+  },
+  {
+   "texte": "Cas Monde de Charlie : le corrigé écrit « majorité de plus de 12/3 des PS » pour l'AGE.",
+   "raison": "Coquille pour 2/3."
+  },
+  {
+   "texte": "Capitaux propres inférieurs à la moitié du capital : le corrigé 2025 évoque un nouveau délai de 2 ans.",
+   "raison": "Le cours ne présente que la régularisation à la clôture du 2e exercice ; à vérifier avec le professeur (réforme récente possible)."
+  },
+  {
+   "texte": "Capital minimum particulier des sociétés financières, PSI et banques (1,1 M€, 1,9 M€, 5 M€).",
+   "raison": "Montants donnés par le cours, non vérifiés ; peuvent avoir changé."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-05-fiche.pdf",
+  "tombe": "docs/so-05-tombe.pdf",
+  "sujet": "docs/so-05-sujet.pdf",
+  "corrige": "docs/so-05-corrige.pdf"
+ }
+}

@@ -1,0 +1,755 @@
+{
+ "id": "so-14",
+ "matiere": "so",
+ "num": "14",
+ "titre": "L'association",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitres 13-14-15 (document commun), partie 2 : l'association ; applications corrigées « Nos amis les chats » et Insertplus ; partie pratique, applications 1 et 3"
+ },
+ "inventaire": {
+  "definitions": [
+   "Association [b1]"
+  ],
+  "regles": [
+   "Types [b2]",
+   "Fond, membres, apports [b3,b4,b5,b6]",
+   "Statuts, déclaration [b7,b8]",
+   "Organes, dirigeants [b11,b12,b14,b15]",
+   "Rémunération [b13]",
+   "AG [b16]",
+   "Comptes, CAC, conventions [b17,b18,b19]",
+   "Dissolution [b20,b21]"
+  ],
+  "exemples": [
+   "Asso'DCG [b9]",
+   "Gymnamique [b10,b24]",
+   "Nos amis les chats [b22]",
+   "Insertplus [b23]"
+  ],
+  "pieges": [
+   "Excédents [b25]"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": []
+ },
+ "sous_chapitres": [],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "Définition et types d'associations",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "titre": "Association (loi du 1er juillet 1901, art. 1)",
+      "texte": "« Convention par laquelle deux ou plusieurs personnes mettent en commun, d'une façon permanente, leurs connaissances ou leur activité dans un but autre que de partager des bénéfices. » Elle se distingue des sociétés par son but non lucratif. Liberté d'adhérer et liberté de l'association de choisir ses membres. Perte de la qualité de membre : non-renouvellement de l'adhésion, démission, exclusion, dissolution.",
+      "article": "Loi du 1er juillet 1901, art. 1",
+      "source": "intro"
+     },
+     {
+      "id": "b2",
+      "type": "tableau",
+      "titre": "Les types d'associations",
+      "colonnes": [
+       "Type",
+       "Régime"
+      ],
+      "lignes": [
+       [
+        "Non déclarée",
+        "Formée librement, sans autorisation ni déclaration ; pas de personnalité morale"
+       ],
+       [
+        "Déclarée (la plus répandue)",
+        "Déclaration au représentant de l'État du département du siège, insertion au JO sur récépissé ; peut agir en justice, recevoir des dons, acquérir à titre onéreux, percevoir des cotisations, gérer son local"
+       ],
+       [
+        "Reconnue d'utilité publique (RUP)",
+        "Association déclarée reconnue par décret en Conseil d'État après au moins 3 ans de fonctionnement (pas de période probatoire si ses ressources prévisibles sur 3 ans assurent son équilibre) ; retrait par décret ; immeubles limités à ceux nécessaires à son but ; donations et legs sur autorisation préfectorale ; demande signée par les délégués de l'AG, décret du ministère de l'Intérieur après avis du Conseil d'État"
+       ],
+       [
+        "Agréée",
+        "Agrément de certains ministères : objet d'intérêt général, fonctionnement démocratique, transparence financière (circulaire de 2010) ; ex. : centres de gestion agréés"
+       ]
+      ],
+      "source": "I et II.B"
+     }
+    ]
+   },
+   {
+    "titre": "II. Constitution",
+    "blocs": [
+     {
+      "id": "b3",
+      "type": "regle",
+      "titre": "Conditions de fond",
+      "texte": "Consentement réel et non vicié. Toute personne peut être membre ; mineur non émancipé et majeur sous tutelle ou curatelle représentés si l'adhésion a une conséquence pécuniaire importante. Activité libre, licite, inscrite dans les statuts.",
+      "source": "II.A.1"
+     },
+     {
+      "id": "b4",
+      "type": "tableau",
+      "titre": "Les membres",
+      "texte": "Personnes physiques ou morales.",
+      "colonnes": [
+       "Catégorie",
+       "Caractéristique"
+      ],
+      "lignes": [
+       [
+        "Fondateurs",
+        "Présents à la constitution, au moins deux"
+       ],
+       [
+        "Adhérents",
+        "Paient une cotisation pour bénéficier des services"
+       ],
+       [
+        "Actifs",
+        "Participent aux activités, paient une cotisation"
+       ],
+       [
+        "D'honneur",
+        "Pas de cotisation"
+       ],
+       [
+        "Bienfaiteurs",
+        "Dons dépassant de loin les cotisations"
+       ]
+      ],
+      "source": "II.A.2.a"
+     },
+     {
+      "id": "b5",
+      "type": "regle",
+      "titre": "Apports",
+      "texte": "Numéraire et nature possibles, non obligatoires, sans contrepartie en droits sociaux. Immeubles : seulement ceux strictement nécessaires au but. Pas de reprise de l'apport, sauf clause statutaire.",
+      "source": "II.A.2.b"
+     },
+     {
+      "id": "b6",
+      "type": "regle",
+      "titre": "Identification",
+      "texte": "Dénomination libre. Siège au domicile d'un membre ou d'un tiers, ou dans un local acquis ou loué.",
+      "source": "II.A.3"
+     },
+     {
+      "id": "b7",
+      "type": "liste",
+      "titre": "Mentions des statuts",
+      "texte": "Rédaction libre dans le respect de l'ordre public et des bonnes mœurs ; statuts signés par les membres et enregistrés aux impôts si des biens ont été apportés. AG constitutive non obligatoire (sauf cas particuliers, RUP). Règlement intérieur conseillé : modifiable sans déclaration ni publication.",
+      "items": [
+       "Nom, siège, objet",
+       "Durée, limitée ou non (si illimitée, l'adhérent peut démissionner à tout moment)",
+       "Composition (catégories de membres), conditions d'adhésion et de radiation",
+       "Organisation : nomination, pouvoirs et cessation des organes, bureau, convocation et tenue des AG",
+       "Ressources financières et humaines",
+       "Organisation financière et comptable",
+       "Règles de modification des statuts et de dissolution"
+      ],
+      "source": "II.B.1 et 2"
+     },
+     {
+      "id": "b8",
+      "type": "etapes",
+      "titre": "Déclaration et publication",
+      "etapes": [
+       "Déclaration écrite (papier ou électronique) au représentant de l'État du département du siège, par les personnes chargées de la direction : nom, objet, siège, liste des membres du bureau et du CA, deux exemplaires des statuts datés et signés, justificatif du siège",
+       "Récépissé délivré dans les 5 jours",
+       "Avis au JO (JOAFE) dans le mois de la déclaration : date de la déclaration, préfecture, nom, objet et siège ; la personnalité juridique n'est acquise qu'après déclaration"
+      ],
+      "source": "II.B.3 et 4"
+     },
+     {
+      "id": "b9",
+      "type": "exemple",
+      "titre": "Application 1 (pratique) · Asso'DCG",
+      "texte": "Asso'DCG (étudiants de DCG 2 d'un lycée lyonnais) : Léo, se disant président, veut ouvrir un compte. Le banquier vérifiera sa qualité et ses pouvoirs et refusera probablement sans : statuts certifiés conformes, récépissé de déclaration, avis au JO, extrait du PV d'AG désignant les responsables du compte, pièces d'identité et de domicile.",
+      "source": "pratique, application 1"
+     },
+     {
+      "id": "b10",
+      "type": "exemple",
+      "titre": "Application 3 (pratique) · Gymnamique, question 1",
+      "texte": "Oriane Delgado et ses amies (course, machines dans la grange) peuvent créer une association : mise en commun de biens et d'activités non lucratives.",
+      "source": "pratique, application 3"
+     }
+    ]
+   },
+   {
+    "titre": "III. Fonctionnement",
+    "blocs": [
+     {
+      "id": "b11",
+      "type": "regle",
+      "titre": "Liberté statutaire",
+      "texte": "Les statuts organisent librement gestion et représentation ; au moins un représentant personne physique. En pratique : simple bureau (président, secrétaire, trésorier) ou CA et bureau. Les statuts fixent les organes, les conditions d'accès et de cessation, la désignation (cooptation, élection), les pouvoirs et les règles d'AG. Exception : statuts types approuvés par le Conseil d'État, avec CA (ou comité directeur) et bureau obligatoires.",
+      "source": "III.A"
+     },
+     {
+      "id": "b12",
+      "type": "regle",
+      "titre": "Les dirigeants",
+      "texte": "Personnes physiques obligatoirement, membres ou tiers (membres obligatoirement dans une RUP). Statuts : capacité (direction interdite au majeur sous tutelle), ancienneté, qualités. Cumul avec un contrat de travail possible sauf clause. Simple bureau : membres désignés par l'AG. CA et bureau : nombre et durée fixés par les statuts, administrateurs élus par l'AG (cooptation possible) ; le CA désigne parmi ses membres le président, le secrétaire et le trésorier.",
+      "source": "III.B.1"
+     },
+     {
+      "id": "b13",
+      "type": "conditions",
+      "titre": "Rémunération des dirigeants (gestion désintéressée, art. 261-7-1°-d CGI)",
+      "items": [
+       "Principe : fonctions gratuites (ne pas confondre avec le contrat de travail)",
+       "Ressources suffisantes : 1 dirigeant si ressources > 200 000 €, 2 si > 500 000 €, 3 si > 1 000 000 € (moyenne des 3 exercices clos précédents, hors fonds publics, constatée par un CAC)",
+       "Prévue explicitement par les statuts et décidée à la majorité des 2/3 de l'organe délibérant (transparence financière)",
+       "Élection régulière et périodique des dirigeants",
+       "Contrôle par l'AG (rapport du représentant légal ou du CAC) ; mention en annexe des comptes",
+       "Fonctions effectives, proportionnelle au temps, comparable au marché ; plafond : 3 fois le plafond de la sécurité sociale (L. 241-3 CSS)"
+      ],
+      "source": "III.B.2"
+     },
+     {
+      "id": "b14",
+      "type": "regle",
+      "titre": "Pouvoirs",
+      "texte": "Fixés librement par les statuts, qui peuvent réserver des décisions à l'AG ; mandat d'agir au nom de l'association (représentation et décision). Avec CA et bureau : le CA assure la bonne marche selon les décisions de l'AG ; le président représente l'association (contrats, justice) dans le respect de l'objet et des limites statutaires ; le secrétaire gère l'administratif ; le trésorier la comptabilité.",
+      "source": "III.B.3"
+     },
+     {
+      "id": "b15",
+      "type": "liste",
+      "titre": "Cessation des fonctions",
+      "texte": "Le nouveau dirigeant informe la préfecture ou sous-préfecture ; pas de publication au JO. Responsabilité civile, pénale ou fiscale.",
+      "items": [
+       "Arrivée du terme",
+       "Événement personnel (décès…)",
+       "Démission volontaire : expresse, non motivée, ne peut être refusée",
+       "Démission forcée : interdiction de gérer, incompatibilité, cause statutaire (limite d'âge)",
+       "Révocation : non motivée mais ni intempestive ni vexatoire (dommages-intérêts) ; inscrite à l'ordre du jour sauf incident de séance"
+      ],
+      "source": "III.B.4"
+     },
+     {
+      "id": "b16",
+      "type": "regle",
+      "titre": "L'assemblée générale",
+      "texte": "Les statuts fixent convocation, ordre du jour, documents, quorum, majorité, nombre de voix (à défaut une voix par membre), procuration, présidence et PV. En pratique : unanimité pour modifier le contrat d'association, majorité simple pour le reste. Compétence habituelle : nommer le président ou les administrateurs, modifier les statuts, dissoudre et décider la dévolution des biens.",
+      "source": "III.C"
+     }
+    ]
+   },
+   {
+    "titre": "IV. Contrôle",
+    "blocs": [
+     {
+      "id": "b17",
+      "type": "conditions",
+      "titre": "Comptes annuels obligatoires",
+      "texte": "La loi de 1901 n'impose rien. Autres documents : prévisionnels si CA > 18 M€ et plus de 300 salariés ; compte d'emploi annuel des ressources si appel à la générosité (dépôt en préfecture) ; compte rendu financier pour une subvention affectée de l'État.",
+      "items": [
+       "Activité économique et dépassement de 2 des 3 seuils : 50 salariés, 3,1 M€ de CA, 1,55 M€ de bilan",
+       "Subventions ou appel à la générosité publique > 153 000 € par an",
+       "Émission de valeurs mobilières",
+       "RUP (comptes déposés au préfet et au ministère)"
+      ],
+      "source": "IV.A"
+     },
+     {
+      "id": "b18",
+      "type": "conditions",
+      "titre": "CAC obligatoire (6 exercices, nommé par l'AG ou le CA)",
+      "texte": "Il certifie bilan et compte de résultat et fait un rapport à l'AG.",
+      "items": [
+       "Activité économique et dépassement des seuils",
+       "Subventions publiques ou dons du public > 153 000 € par an",
+       "Rémunération d'un ou plusieurs dirigeants"
+      ],
+      "source": "IV.B"
+     },
+     {
+      "id": "b19",
+      "type": "regle",
+      "titre": "Conventions réglementées",
+      "texte": "Association à activité économique ou subventionnée à plus de 153 000 € : le représentant légal ou le CAC présente à l'organe délibérant (ou joint aux documents des adhérents) un rapport sur les conventions entre l'association et un administrateur ou mandataire social, ou une personne morale dont un associé indéfiniment responsable, gérant, administrateur, DG, DGD, membre du directoire ou du conseil de surveillance, ou actionnaire > 10 % est simultanément administrateur ou mandataire de l'association. L'organe statue ; non approuvée, la convention produit ses effets.",
+      "source": "IV.C"
+     }
+    ]
+   },
+   {
+    "titre": "V. Dissolution",
+    "blocs": [
+     {
+      "id": "b20",
+      "type": "regle",
+      "titre": "Causes",
+      "texte": "Volontaire, selon les statuts ; statutaires (terme, réalisation ou extinction de l'objet) ; judiciaire (objet illicite ; peine en cas de responsabilité pénale) ; administrative dans les cas prévus par la loi.",
+      "source": "V.A"
+     },
+     {
+      "id": "b21",
+      "type": "regle",
+      "titre": "Conséquences",
+      "texte": "Personnalité maintenue pour la liquidation ; liquidateur nommé par l'AG (selon les statuts), sinon par le juge : inventaire, recouvrement, paiement des dettes, défense de l'association ; rapport recommandé. Reprise des apports si prévue ou décidée. Boni de liquidation : interdit de le répartir entre les membres ; dévolu selon les statuts ou la décision des membres, en pratique à une association d'objet voisin pouvant recevoir des dons. Publicité non imposée mais recommandée (déclaration en préfecture, JO). Les membres ne paient pas les dettes sur leurs biens personnels.",
+      "source": "V.B et pratique"
+     },
+     {
+      "id": "b22",
+      "type": "exemple",
+      "titre": "Application corrigée · Nos amis les chats",
+      "texte": "Statuts « Nos amis les chats » (Verdun) : traits propres à l'association : catégories de membres et cotisation au lieu d'apports (art. 4), admission par agrément du bureau et radiation pour non-paiement de cotisation (art. 5 et 6), excédents réinvestis dans le projet associatif (art. 7), CA et trésorier (art. 8), rapport moral (art. 10), dévolution de l'actif à une association de protection animale (art. 13).",
+      "source": "application corrigée 1"
+     },
+     {
+      "id": "b23",
+      "type": "exemple",
+      "titre": "Application corrigée · Insertplus",
+      "texte": "Insertplus (RUP depuis un an ; Valentine, Virginie, Mélodie) : Mélodie, présidente, ne peut pas être rémunérée, les statuts n'en disant rien. M. Lens peut faire une donation (association RUP) et apporter un soutien matériel sans contrepartie (mécénat). Ressources : internes (apports, cotisations, droits d'entrée) et externes (dons manuels, quêtes sur autorisation, donations et legs pour les RUP, subventions, mécénat).",
+      "source": "application corrigée 2"
+     },
+     {
+      "id": "b24",
+      "type": "exemple",
+      "titre": "Application 3 (pratique) · Gymnamique, questions 2 et 3",
+      "texte": "Club Gymnamique (droit d'entrée + prix des prestations, ouverture de fait aux non-membres, professeurs indépendants, aucune charge fiscale et sociale, bénéfices utilisés pour des week-ends des fondatrices) : gestion non désintéressée (bénéfices distribués) ; paracommercialisme (activité commerciale sans le dire et sans les charges correspondantes = concurrence déloyale) sanctionnable.",
+      "source": "pratique, application 3"
+     },
+     {
+      "id": "b25",
+      "type": "piege",
+      "texte": "Une association peut réaliser des excédents, mais ne peut jamais les partager entre ses membres, ni en cours de vie ni à la dissolution.",
+      "source": "V.B et application 3"
+     }
+    ]
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Membres fondateurs",
+    "valeur": "2 au moins",
+    "source": "II.A"
+   },
+   {
+    "libelle": "Récépissé",
+    "valeur": "5 jours",
+    "source": "II.B"
+   },
+   {
+    "libelle": "Publication au JO",
+    "valeur": "dans le mois",
+    "source": "II.B"
+   },
+   {
+    "libelle": "RUP",
+    "valeur": "3 ans de fonctionnement",
+    "source": "I.C"
+   },
+   {
+    "libelle": "Rémunération de 1 / 2 / 3 dirigeants",
+    "valeur": "ressources > 200 000 € / 500 000 € / 1 M€",
+    "source": "III.B"
+   },
+   {
+    "libelle": "Vote de la rémunération",
+    "valeur": "2/3 des membres",
+    "source": "III.B"
+   },
+   {
+    "libelle": "Plafond de rémunération",
+    "valeur": "3 × plafond de la sécurité sociale",
+    "source": "III.B"
+   },
+   {
+    "libelle": "Comptes annuels (activité économique)",
+    "valeur": "2 des 3 : 50 salariés, 3,1 M€, 1,55 M€",
+    "source": "IV.A"
+   },
+   {
+    "libelle": "Subventions / dons",
+    "valeur": "> 153 000 € par an",
+    "source": "IV.A"
+   },
+   {
+    "libelle": "Documents prévisionnels",
+    "valeur": "CA > 18 M€ et > 300 salariés",
+    "source": "IV.A"
+   },
+   {
+    "libelle": "Mandat du CAC",
+    "valeur": "6 exercices",
+    "source": "IV.B"
+   }
+  ]
+ },
+ "ecritures": [],
+ "formules": [],
+ "cartes": [
+  {
+   "id": "so-14-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Association (loi 1901) ?",
+   "verso": "Mise en commun permanente de connaissances ou d'activité, dans un but autre que le partage des bénéfices.",
+   "source": "intro"
+  },
+  {
+   "id": "so-14-c02",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Association non déclarée : personnalité morale ?",
+   "verso": "Non.",
+   "source": "I.A"
+  },
+  {
+   "id": "so-14-c03",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Où déclarer une association ?",
+   "verso": "Auprès du représentant de l'État du département du siège.",
+   "source": "II.B"
+  },
+  {
+   "id": "so-14-c04",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Délai du récépissé ? de la publication au JO ?",
+   "verso": "5 jours ; dans le mois.",
+   "source": "II.B"
+  },
+  {
+   "id": "so-14-c05",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Reconnaissance d'utilité publique ?",
+   "verso": "Décret en Conseil d'État après 3 ans (sauf ressources suffisantes).",
+   "source": "I.C"
+  },
+  {
+   "id": "so-14-c06",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Apport d'immeuble à une association ?",
+   "verso": "Seulement s'il est strictement nécessaire au but.",
+   "source": "II.A"
+  },
+  {
+   "id": "so-14-c07",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "L'apporteur peut-il reprendre son apport ?",
+   "verso": "Seulement si une clause le prévoit.",
+   "source": "II.A"
+  },
+  {
+   "id": "so-14-c08",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Dirigeant d'association : qui ?",
+   "verso": "Personne physique, membre ou tiers (membre si RUP).",
+   "source": "III.B"
+  },
+  {
+   "id": "so-14-c09",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Dirigeant salarié ?",
+   "verso": "Cumul possible sauf clause.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-14-c10",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Rémunérer 1, 2, 3 dirigeants ?",
+   "verso": "Ressources > 200 000 €, 500 000 €, 1 M€.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-14-c11",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Autres conditions de la rémunération ?",
+   "verso": "Statuts + vote aux 2/3, élection périodique, contrôle de l'AG, fonctions effectives, plafond 3 PASS.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-14-c12",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Révocation d'un dirigeant ?",
+   "verso": "Non motivée, ni vexatoire ; à l'ordre du jour sauf incident de séance.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-14-c13",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Changement de dirigeant : formalité ?",
+   "verso": "Information de la préfecture ; pas de JO.",
+   "source": "III.B"
+  },
+  {
+   "id": "so-14-c14",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Vote en AG à défaut de clause ?",
+   "verso": "Une voix par membre.",
+   "source": "III.C"
+  },
+  {
+   "id": "so-14-c15",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "CAC obligatoire en association ?",
+   "verso": "Activité économique et seuils, subventions/dons > 153 000 €, dirigeants rémunérés.",
+   "source": "IV.B"
+  },
+  {
+   "id": "so-14-c16",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Durée du mandat du CAC ?",
+   "verso": "6 exercices.",
+   "source": "IV.B"
+  },
+  {
+   "id": "so-14-c17",
+   "niveau": "noyau",
+   "type": "regle",
+   "recto": "Boni de liquidation ?",
+   "verso": "Jamais partagé entre membres : dévolu (association d'objet voisin).",
+   "source": "V.B"
+  },
+  {
+   "id": "so-14-c18",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Paracommercialisme ?",
+   "verso": "Activité commerciale déguisée sans les charges : concurrence déloyale.",
+   "source": "application 3"
+  },
+  {
+   "id": "so-14-c19",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Dettes de l'association et membres ?",
+   "verso": "Les membres n'en répondent pas sur leurs biens.",
+   "source": "pratique"
+  },
+  {
+   "id": "so-14-c20",
+   "niveau": "bonus",
+   "type": "regle",
+   "recto": "Ressources externes d'une association ?",
+   "verso": "Dons manuels, quêtes, donations et legs (RUP), subventions, mécénat.",
+   "source": "application"
+  }
+ ],
+ "deja_tombe": [],
+ "deja_tombe_statut": "Rien de ce chapitre n'est tombé aux sujets officiels du Projet (2020 à 2026, Nouvelle-Calédonie 2024, sujet zéro 2027 ; 2019 écartée car antérieure à la réforme).",
+ "points_cles": [
+  {
+   "texte": "Association : but non lucratif ; personnalité morale par la déclaration en préfecture et l'avis au JO."
+  },
+  {
+   "texte": "Déclarée, RUP (décret, 3 ans), agréée : capacités croissantes."
+  },
+  {
+   "texte": "Dirigeants bénévoles par principe ; rémunération sous conditions de ressources, statuts, vote aux 2/3 et CAC."
+  },
+  {
+   "texte": "Contrôle : comptes et CAC au-delà des seuils ou des 153 000 € de fonds publics ou de dons."
+  },
+  {
+   "texte": "Dissolution : boni dévolu, jamais partagé."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Types et constitution",
+   "parties": "I et II"
+  },
+  {
+   "titre": "Dirigeants, AG, contrôle, dissolution",
+   "parties": "III à V"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "so-14-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Ch. 14 · L'association",
+   "duree": 60,
+   "documents": "Aucun document personnel ni aucun matériel ne sont autorisés. Tout usage d'une calculatrice ou d'un code est interdit.",
+   "consignes": "Petit sujet d'entraînement sur un seul chapitre (environ 1 h). La méthodologie du cas pratique est exigée pour chaque question sauf mention contraire : problème de droit, règle avec l'article, application aux faits, conclusion. Si l'énoncé vous conduit à formuler une hypothèse, mentionnez-la. Comme à l'épreuve 2027, exploitez la base documentaire (annexes) de chaque dossier.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "L'association Jardins partagés de Coulommiers",
+     "points": 10,
+     "contexte": "Cinq habitants de Coulommiers veulent créer une association pour gérer des jardins partagés. L'un d'eux apporterait un terrain ; un autre, sous curatelle, souhaite adhérer. Ils se demandent quand l'association pourra signer le bail de son local et ouvrir un compte.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Quelles formalités donnent la personnalité morale à l'association ? Dans quels délais ?"
+      },
+      {
+       "num": "1.2",
+       "points": 4,
+       "texte": "L'apport du terrain et l'adhésion de la personne sous curatelle sont-ils possibles ? L'apporteur pourra-t-il reprendre son terrain ?"
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Le président pourra-t-il ouvrir seul un compte bancaire ? Que demandera la banque ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 1 · Les fondateurs",
+       "lignes": [
+        [
+         "Membre 1",
+         "Apporterait un terrain"
+        ],
+        [
+         "Membre 2",
+         "Sous curatelle"
+        ],
+        [
+         "Membres 3 à 5",
+         "Sans particularité"
+        ]
+       ],
+       "colonnes": [
+        "Fondateur",
+        "Situation"
+       ]
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Le développement",
+     "points": 10,
+     "contexte": "Dix ans plus tard, l'association reçoit 180 000 € de subventions par an ; ses ressources moyennes sont de 260 000 €. Le président, Marc, voudrait être rémunéré ; les statuts n'en disent rien. Le trésorier propose, à la dissolution future, de partager le boni entre les membres.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 5,
+       "texte": "Marc peut-il être rémunéré ? À quelles conditions ?"
+      },
+      {
+       "num": "2.2",
+       "points": 2,
+       "texte": "L'association doit-elle nommer un CAC ?"
+      },
+      {
+       "num": "2.3",
+       "points": 3,
+       "texte": "La proposition du trésorier est-elle valable ?"
+      }
+     ],
+     "annexes": [
+      {
+       "titre": "Document 2 · Ressources annuelles de l'association",
+       "lignes": [
+        [
+         "Subventions publiques",
+         "180 000 €"
+        ],
+        [
+         "Ressources moyennes (3 derniers exercices)",
+         "260 000 €"
+        ]
+       ],
+       "colonnes": [
+        "Poste",
+        "Montant"
+       ]
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : l'association n'acquiert la personnalité juridique que par sa déclaration au représentant de l'État du département du siège (nom, objet, siège, liste du bureau et du CA, deux exemplaires des statuts, justificatif du siège) ; récépissé dans les 5 jours ; avis au JO dans le mois.",
+      "Conclusion : tant qu'elle n'est pas déclarée, l'association ne peut pas signer de bail ; après déclaration et publication, elle le peut."
+     ],
+     "bareme": "2 pts formalités, 1 pt délais."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : les apports en nature sont possibles ; un immeuble ne peut être apporté que s'il est strictement nécessaire au but ; l'apporteur ne reprend son apport que si une clause le prévoit. Toute personne peut adhérer ; le majeur sous curatelle est représenté si l'adhésion a une conséquence pécuniaire importante.",
+      "Application : le terrain est nécessaire aux jardins partagés.",
+      "Conclusion : apport et adhésion possibles ; prévoir une clause de reprise pour que l'apporteur récupère le terrain à la dissolution."
+     ],
+     "bareme": "1 pt apport, 1 pt reprise, 1 pt adhésion, 1 pt conclusion."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : les pouvoirs des dirigeants sont fixés par les statuts ; le tiers doit vérifier la qualité et les pouvoirs du représentant.",
+      "Conclusion : la banque demandera les statuts certifiés, le récépissé, l'avis au JO, le PV désignant les responsables du compte et leurs pièces d'identité."
+     ],
+     "bareme": "1 pt règle, 2 pts pièces."
+    },
+    "2.1": {
+     "texte": [
+      "Règle : la gestion doit être désintéressée ; rémunération possible pour 1 dirigeant si les ressources dépassent 200 000 € en moyenne sur 3 exercices (hors fonds publics, constatées par un CAC), si les statuts la prévoient et qu'elle est votée aux 2/3, avec élection périodique, contrôle de l'AG, fonctions effectives, plafond de 3 fois le plafond de la sécurité sociale.",
+      "Application : 260 000 € de ressources dont 180 000 € de subventions : hors fonds publics, il reste 80 000 € < 200 000 € ; les statuts sont muets.",
+      "Conclusion : Marc ne peut pas être rémunéré en l'état."
+     ],
+     "bareme": "2 pts règle, 2 pts calcul, 1 pt conclusion."
+    },
+    "2.2": {
+     "texte": [
+      "Règle : CAC obligatoire si les subventions publiques dépassent 153 000 € par an.",
+      "Conclusion : 180 000 € > 153 000 € : CAC obligatoire, nommé pour 6 exercices."
+     ],
+     "bareme": "2 pts."
+    },
+    "2.3": {
+     "texte": [
+      "Règle : le boni de liquidation ne peut pas être réparti entre les membres ; il est dévolu selon les statuts ou la décision des membres, en pratique à une association d'objet voisin.",
+      "Conclusion : la proposition est contraire au but non lucratif ; seule la reprise des apports prévue par les statuts est possible."
+     ],
+     "bareme": "2 pts règle, 1 pt conclusion."
+    }
+   },
+   "chapitres": [
+    "so-14"
+   ]
+  }
+ ],
+ "calculs": [],
+ "signalements": [
+  {
+   "texte": "Plafond de rémunération des dirigeants : la théorie (art. 261 CGI) dit 3 fois le plafond de la sécurité sociale, le corrigé Insertplus ajoute « les trois quarts du SMIC ».",
+   "raison": "Les 3/4 du SMIC correspondent à la tolérance pour les associations sans condition de ressources : à vérifier avec le prof."
+  },
+  {
+   "texte": "Seuils de ressources (200 000 €, 500 000 €, 1 M€) et seuils comptables (153 000 €, 3,1 M€, 1,55 M€).",
+   "raison": "Montants fiscaux susceptibles d'évoluer : à vérifier."
+  },
+  {
+   "texte": "RUP : la théorie parle d'un « décret pris en Conseil d'État », l'encadré « Attention » d'un décret du ministère de l'Intérieur après avis du Conseil d'État.",
+   "raison": "Les deux formulations sont reprises."
+  },
+  {
+   "texte": "Application 3 (Gymnamique) : texte du corrigé partiellement illisible (lignes coupées).",
+   "raison": "Complété avec la règle du cours (gestion désintéressée, paracommercialisme)."
+  },
+  {
+   "texte": "Durée illimitée : la phrase du cours sur les statuts est coupée (« l'adhérent peut démissionner à tout moment les moyens dont elle dispose… »).",
+   "raison": "Reprise sous la forme : l'adhérent peut démissionner à tout moment."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/so-14-fiche.pdf",
+  "tombe": "docs/so-14-tombe.pdf",
+  "sujet": "docs/so-14-sujet.pdf",
+  "corrige": "docs/so-14-corrige.pdf"
+ }
+}

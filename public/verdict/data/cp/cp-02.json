@@ -1,0 +1,1414 @@
+{
+ "id": "cp-02",
+ "matiere": "cp",
+ "num": "2",
+ "titre": "L'augmentation de capital",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 2 - L'augmentation de capital PROF 2027.pdf + TOP EXO DOUBLE AUGMENTATION (ROMEO) corrigé",
+  "pages": 19
+ },
+ "inventaire": {
+  "definitions": [
+   "augmentation en numéraire",
+   "DPS",
+   "prix d'émission",
+   "prime d'émission",
+   "augmentation en nature",
+   "prime d'apport",
+   "compensation de créances",
+   "incorporation de réserves",
+   "DA",
+   "parité"
+  ],
+  "regles": [
+   "capital ancien libéré",
+   "AGE",
+   "PE entre VN et valeur réelle",
+   "25 % nominal + 100 % prime, solde 5 ans",
+   "compte bloqué + certificat du dépositaire",
+   "frais : 3 méthodes, pas de référence, 2013 5 ans, dividendes",
+   "souscripteur : compte de titres + 9 en 3e position",
+   "nature : CAA, libération immédiate, pas de DPS",
+   "compensation : certaine liquide exigible, arrêté de compte CAC, JAL",
+   "incorporation : réserve légale > 10 %, AGO, pas de CAC",
+   "DPS seulement SA/SAS"
+  ],
+  "articles": [],
+  "chiffres": [
+   "25 %",
+   "100 % prime",
+   "5 ans",
+   "30 000 €",
+   "moitié du capital",
+   "10 % du capital",
+   "99 % des cas DPS supprimé"
+  ],
+  "formules": [
+   "PE = VN + prime",
+   "valeur après",
+   "DS = avant − après",
+   "parité × DS + PE = valeur après",
+   "DA",
+   "frais imputés nets d'IS"
+  ],
+  "exemples": [
+   "DCG27",
+   "SARL machine 18 000",
+   "DETER",
+   "INCORPO",
+   "SIMULTEX",
+   "SUKA",
+   "JLV",
+   "MORDOR",
+   "ROMEO"
+  ],
+  "pieges": [
+   "capital en valeur nominale",
+   "pas de DPS en nature",
+   "permanence des méthodes"
+  ]
+ },
+ "ecritures": [
+  {
+   "partie": "I. Augmentation en numéraire",
+   "titre": "Règle · Définition et conditions préalables",
+   "lignes": [],
+   "justification": "Émettre de nouvelles actions (ou parts) contre de l'argent frais apporté par les associés existants ou de nouveaux investisseurs : le moyen le plus classique de financer la croissance. Deux conditions : le capital initial doit être intégralement libéré (interdit sinon, contrairement à l'apport en nature) ; décision de l'AGE (modification des statuts).",
+   "source": "p. 1 et 3"
+  },
+  {
+   "partie": "I. Augmentation en numéraire",
+   "titre": "Règle · Le droit préférentiel de souscription (DPS ou DS)",
+   "lignes": [],
+   "justification": "Chaque associé existant a un DPS proportionnel à son nombre de parts : il peut souscrire en priorité aux nouvelles actions pour ne pas être dilué (perte de pouvoir et de patrimoine). Il peut l'exercer, le vendre à un tiers ou y renoncer (augmentation réservée à un investisseur précis). Le DPS n'existe légalement que dans les sociétés par actions (SA, SAS) ; en SARL, les statuts peuvent prévoir une clause qui l'imite. Valeur du DS = perte de valeur de l'action ancienne.",
+   "source": "p. 1 et 4",
+   "tombe": [
+    "cp-2023-d2-q4"
+   ]
+  },
+  {
+   "partie": "I. Augmentation en numéraire",
+   "titre": "Règle · Prix d'émission et prime d'émission",
+   "lignes": [],
+   "justification": "Prix d'émission (PE) = valeur nominale + prime d'émission ; prime d'émission = PE − VN. Le PE est compris entre la valeur nominale et la valeur réelle (interdit sous la VN) pour ne pas léser les anciens associés. Règle d'or : le capital s'exprime toujours en valeur nominale.",
+   "source": "p. 1 et 5",
+   "tombe": [
+    "cp-2023-d2-q1"
+   ]
+  },
+  {
+   "partie": "I. Augmentation en numéraire",
+   "titre": "Règle · Valeur après augmentation, parité et valeur du DS",
+   "lignes": [],
+   "justification": "Valeur après = (valeur avant + nombre d'actions nouvelles × PE) ÷ nombre total d'actions. DS = valeur avant − valeur après. Parité = actions anciennes ÷ actions nouvelles ; actions souscrites = DS détenus ÷ parité. Autre méthode : parité × DS + PE = valeur après. Exemple DCG27 : (210 000 + 5 000 × 15) ÷ 15 000 = 19 € ; DS = 21 − 19 = 2 € ; parité 2 ; 2 DS + 15 = 19.",
+   "source": "p. 3-5",
+   "tombe": [
+    "cp-2023-d2-q4"
+   ]
+  },
+  {
+   "partie": "I. Augmentation en numéraire",
+   "titre": "Règle · Dilution et neutralité",
+   "lignes": [],
+   "justification": "Sans utiliser ses DS, l'ancien actionnaire perd du patrimoine (Jordan : 5 000 × 21 = 105 000 € avant, 5 000 × 19 = 95 000 € après, perte 10 000 €) et du pouvoir (50 % → 33 %). En souscrivant avec tous ses DS (2 500 actions), patrimoine = 7 500 × 19 − 2 500 × 15 = 105 000 € et pouvoir 50 % : rien n'est perdu. En vendant ses DS (5 000 × 2 = 10 000 €), il récupère sa perte de patrimoine mais perd du pouvoir. Un nouvel actionnaire paie PE + parité × DS : Karina, 400 actions : 400 × 15 + 800 × 2 = 7 600 €, soit 19 € l'action.",
+   "source": "p. 3-5"
+  },
+  {
+   "partie": "I. Augmentation en numéraire",
+   "titre": "Règle · Libération en cas d'augmentation",
+   "lignes": [],
+   "justification": "SA et SAS : au moins 1/4 (25 %) du nominal à la souscription + 100 % de la prime d'émission ; le solde dans les 5 ans. SARL : au moins 1/4 du nominal (en pratique 100 % de la prime) ; le solde dans les 5 ans. Les fonds sont consignés sur un compte bloqué (banque ou notaire) qui délivre un certificat du dépositaire, indispensable pour l'enregistrement au greffe. Exemple DCG27 : 25 % × 10 = 2,5 € + prime 5 € = 7,5 € encaissés par action ; 7,5 € différés.",
+   "source": "p. 1 et 5",
+   "tombe": [
+    "cp-2020-d3-q2"
+   ]
+  },
+  {
+   "partie": "I. Augmentation en numéraire",
+   "titre": "Étape 1 · Encaissement (minimum légal + prime)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "minimum légal + prime"
+    },
+    {
+     "sens": "C",
+     "compte": "4563",
+     "intitule": "Actionnaires – versements reçus sur augmentation de capital",
+     "montant": "même montant"
+    }
+   ],
+   "justification": "On encaisse le quart du nominal et toute la prime. Exemple DCG27 : 7,5 × 5 000 = 37 500 €.",
+   "source": "p. 2 et 5",
+   "tombe": [
+    "cp-2020-d3-q2",
+    "cp-2023-d2-q2"
+   ]
+  },
+  {
+   "partie": "I. Augmentation en numéraire",
+   "titre": "Étape 2 · Constatation de l'augmentation",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "4563",
+     "intitule": "Actionnaires – versements reçus sur augmentation de capital",
+     "montant": "37 500"
+    },
+    {
+     "sens": "C",
+     "compte": "1013",
+     "intitule": "Capital souscrit – appelé, versé",
+     "montant": "12 500 (2,5 × 5 000)"
+    },
+    {
+     "sens": "C",
+     "compte": "1041",
+     "intitule": "Primes d'émission",
+     "montant": "25 000 (5 × 5 000)"
+    }
+   ],
+   "justification": "Le capital versé est au nominal ; la prime va en 1041.",
+   "source": "p. 2 et 5",
+   "tombe": [
+    "cp-2020-d3-q2",
+    "cp-2023-d2-q2"
+   ]
+  },
+  {
+   "partie": "I. Augmentation en numéraire",
+   "titre": "Étape 3 · Capital non appelé",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "109",
+     "intitule": "Actionnaires – capital souscrit non appelé",
+     "montant": "37 500 (7,5 × 5 000)"
+    },
+    {
+     "sens": "C",
+     "compte": "1011",
+     "intitule": "Capital souscrit – non appelé",
+     "montant": "37 500"
+    }
+   ],
+   "justification": "Les 3/4 du nominal restent à appeler (dans les 5 ans).",
+   "source": "p. 2 et 5",
+   "tombe": [
+    "cp-2023-d2-q1"
+   ]
+  },
+  {
+   "partie": "I. Augmentation en numéraire",
+   "titre": "Appel ultérieur d'un quart",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "45621",
+     "intitule": "Actionnaires – capital souscrit appelé, non versé",
+     "montant": "quart appelé"
+    },
+    {
+     "sens": "C",
+     "compte": "109",
+     "intitule": "Actionnaires – capital souscrit non appelé",
+     "montant": "quart appelé"
+    },
+    {
+     "sens": "D",
+     "compte": "1011",
+     "intitule": "Capital souscrit – non appelé",
+     "montant": "quart appelé"
+    },
+    {
+     "sens": "C",
+     "compte": "1012",
+     "intitule": "Capital souscrit – appelé, non versé",
+     "montant": "quart appelé"
+    }
+   ],
+   "justification": "Exemple JLV : appel du 2e quart 50 000 × 25 = 1 250 000 €. Le versement suit (512/45621 puis 1012/1013), comme au chapitre 1.",
+   "source": "p. 14"
+  },
+  {
+   "partie": "I. Augmentation en numéraire",
+   "titre": "Règle · Étape 4 · Frais d'augmentation de capital : trois méthodes",
+   "lignes": [],
+   "justification": "En charges (le bénéfice distribuable baisse d'un coup) ; à l'actif en 2013 Frais d'augmentation de capital, amortis linéairement sur 5 ans maximum, sans distribution de dividendes tant qu'ils ne sont pas amortis, sauf réserves libres au moins égales aux frais non amortis ; ou imputés sur la prime d'émission nets d'impôt (pas de passage par le résultat, bénéfice distribuable préservé). Aucune méthode de référence ; les sociétés privilégient souvent l'imputation sur la prime. Changer ensuite de méthode est interdit par la permanence des méthodes.",
+   "source": "p. 2, 5, 16 et exercice ROMEO",
+   "tombe": [
+    "cp-2020-d3-q1",
+    "cp-2023-d2-q3"
+   ]
+  },
+  {
+   "partie": "I. Augmentation en numéraire",
+   "titre": "Frais en charges",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "6…",
+     "intitule": "Charge correspondante (623 publicité, 627 services bancaires, 6226 honoraires)",
+     "montant": "HT"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "TVA déductible sur ABS",
+     "montant": "TVA"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "TTC"
+    }
+   ],
+   "justification": "Méthode qui réduit d'un coup le bénéfice de l'exercice.",
+   "source": "p. 2 et 5"
+  },
+  {
+   "partie": "I. Augmentation en numéraire",
+   "titre": "Frais à l'actif puis amortis",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "2013",
+     "intitule": "Frais d'augmentation de capital",
+     "montant": "HT"
+    },
+    {
+     "sens": "D",
+     "compte": "44562",
+     "intitule": "TVA déductible sur immobilisations",
+     "montant": "TVA"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "TTC"
+    },
+    {
+     "sens": "D",
+     "compte": "681",
+     "intitule": "Dotations aux amortissements",
+     "montant": "HT ÷ durée"
+    },
+    {
+     "sens": "C",
+     "compte": "28013",
+     "intitule": "Amortissements des frais d'augmentation de capital",
+     "montant": "HT ÷ durée"
+    }
+   ],
+   "justification": "Exemple ROMEO : 5 000 € HT de publicité, TVA 1 000 € ; dotation 1 000 € en N et en N+1 (5 ans). VNC fin N+1 = 3 000 € ; réserves libres > 200 000 € : dividendes possibles.",
+   "source": "p. 2 et ROMEO",
+   "tombe": [
+    "cp-2023-d2-q3"
+   ]
+  },
+  {
+   "partie": "I. Augmentation en numéraire",
+   "titre": "Frais imputés sur la prime d'émission (nets d'impôt)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "1041",
+     "intitule": "Primes d'émission",
+     "montant": "HT × (1 − taux d'IS)"
+    },
+    {
+     "sens": "D",
+     "compte": "695",
+     "intitule": "Impôts sur les bénéfices",
+     "montant": "HT × taux d'IS"
+    },
+    {
+     "sens": "D",
+     "compte": "44566",
+     "intitule": "TVA déductible sur ABS",
+     "montant": "TVA"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "TTC"
+    }
+   ],
+   "justification": "L'économie d'IS liée aux frais reste au compte de résultat (695 au débit en signe négatif de l'impôt), seule la part nette réduit la prime. Exemple DCG27 (IS 25 %) : 1041 1 500, 695 500, 44566 400, 512 2 400. Exemple JLV : 30 000 € HT → 1041 22 500, 695 7 500, 44566 6 000, 512 36 000. Exemple MORDOR (IS 15 %) : 2 000 € HT → 1041 1 700, 695 300, 44566 400, 512 2 400.",
+   "source": "p. 2, 5, 13 et 16",
+   "tombe": [
+    "cp-2020-d3-q2"
+   ]
+  },
+  {
+   "partie": "I. Augmentation en numéraire",
+   "titre": "Chez le souscripteur",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "261 / 273 / 503",
+     "intitule": "Titres (coût d'acquisition total)",
+     "montant": "PE × nombre + DS achetés"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "montant versé"
+    },
+    {
+     "sens": "C",
+     "compte": "2691 / 2793 / 509",
+     "intitule": "Versements restant à effectuer sur titres non libérés",
+     "montant": "partie non libérée"
+    }
+   ],
+   "justification": "Le souscripteur débite le compte de titres selon leur nature et crédite, pour la partie non encore payée, le même compte avec un 9 en troisième position. Exemple Karina Eurl (TIAP) : 273 7 600 ; 512 4 600 ; 2793 3 000 (400 × 7,5).",
+   "source": "p. 2 et 5"
+  },
+  {
+   "partie": "II. Augmentation en nature",
+   "titre": "Règle · Augmentation en nature : définition et conditions",
+   "lignes": [],
+   "justification": "Création de titres contre un bien non monétaire (matériel, incorporel, financier) ; l'apporteur reçoit des titres. AGE (montant, prix d'émission, renonciation au DPS). Évaluation obligatoire : SA/SAS/SASU, commissaire aux apports obligatoire quel que soit le montant ; SARL/EURL, dispense à l'unanimité seulement si aucun bien > 30 000 € et total des apports en nature ≤ moitié du capital (après augmentation). Libération immédiate et intégrale. Pas de DPS. Pas besoin que le capital ancien soit libéré. L'excédent de la valeur d'apport sur le nominal est une prime d'apport (1043), pas une prime d'émission.",
+   "source": "p. 6-7"
+  },
+  {
+   "partie": "II. Augmentation en nature",
+   "titre": "Comptabilisation de l'apport en nature",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "2…",
+     "intitule": "Bien apporté (ex. 2154 Matériel industriel)",
+     "montant": "valeur d'apport"
+    },
+    {
+     "sens": "C",
+     "compte": "1013",
+     "intitule": "Capital souscrit – appelé, versé",
+     "montant": "nombre × VN"
+    },
+    {
+     "sens": "C",
+     "compte": "1043",
+     "intitule": "Primes d'apport",
+     "montant": "nombre × (valeur réelle − VN)"
+    }
+   ],
+   "justification": "Exemple SARL (1 000 parts de 10 €, valeur 30 000 €) : machine de 18 000 € ; valeur réelle d'une part 30 € ; 600 parts créées ; capital + 6 000 € (16 000 € après) ; prime d'apport 12 000 €. CAA obligatoire : 18 000 € > moitié du capital (8 000 €).",
+   "source": "p. 6-7"
+  },
+  {
+   "partie": "III. Compensation de créances",
+   "titre": "Règle · Compensation de créances : définition et intérêt",
+   "lignes": [],
+   "justification": "La société transforme une dette (associé, banque, fournisseur) en titres : la dette s'éteint, les capitaux propres augmentent, sans sortie de trésorerie. Pour la société : assainir le bilan (entreprises en difficulté, start-up au compte courant lourd). Pour le créancier : devenir actionnaire (droits sur les bénéfices futurs). Assimilée à une augmentation en numéraire. DPS supprimé dans 99 % des cas (réservée à un créancier identifié).",
+   "source": "p. 7"
+  },
+  {
+   "partie": "III. Compensation de créances",
+   "titre": "Règle · Compensation de créances : conditions",
+   "lignes": [],
+   "justification": "La créance doit être certaine (pas de contestation), liquide (montant chiffré) et exigible (échéance arrivée ou renonciation au terme). AGE ; arrêté de compte certifié par le commissaire aux comptes (ou l'expert-comptable en SARL sans CAC) ; bulletin de souscription par compensation ; mise à jour des statuts, dépôt au greffe et avis dans un JAL. Exemple : compte courant d'associé de 50 000 € remboursable à tout moment.",
+   "source": "p. 7-8"
+  },
+  {
+   "partie": "III. Compensation de créances",
+   "titre": "Comptabilisation de la compensation",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "401 / 455 / 164",
+     "intitule": "Dette éteinte",
+     "montant": "montant de la créance"
+    },
+    {
+     "sens": "C",
+     "compte": "4563",
+     "intitule": "Actionnaires – versements reçus sur augmentation de capital",
+     "montant": "même montant"
+    },
+    {
+     "sens": "D",
+     "compte": "4563",
+     "intitule": "Actionnaires – versements reçus sur augmentation de capital",
+     "montant": "même montant"
+    },
+    {
+     "sens": "C",
+     "compte": "1013",
+     "intitule": "Capital souscrit – appelé, versé",
+     "montant": "nombre × VN"
+    },
+    {
+     "sens": "C",
+     "compte": "1041",
+     "intitule": "Primes d'émission",
+     "montant": "nombre × (PE − VN)"
+    }
+   ],
+   "justification": "Exemple DETER : dette fournisseur de 120 000 €, action valant 150 € (VN 100 €) : 800 actions ; 1013 80 000 € et 1041 40 000 €.",
+   "source": "p. 8"
+  },
+  {
+   "partie": "IV. Incorporation de réserves",
+   "titre": "Règle · Incorporation de réserves : principe",
+   "lignes": [],
+   "justification": "Opération interne : la société vire au capital des sommes déjà dans ses fonds propres (réserve légale disponible, réserves facultatives, report à nouveau créditeur, prime d'émission, écart de réévaluation). Aucun argent ni bien n'entre. Buts : rassurer les créanciers (le capital, gage des créanciers, devient indisponible), consolider l'image, gratifier les associés. Deux techniques : élévation de la valeur nominale, ou distribution d'actions gratuites. Aucune dilution (attribution au prorata). Conditions : réserves disponibles (la réserve légale seulement pour la fraction qui dépasse 10 % du capital) ; décision souvent en AGO ; libération instantanée ; pas de commissaire aux comptes.",
+   "source": "p. 9",
+   "tombe": [
+    "cp-2022-d1-q4"
+   ]
+  },
+  {
+   "partie": "IV. Incorporation de réserves",
+   "titre": "Règle · Le droit d'attribution (DA)",
+   "lignes": [],
+   "justification": "Chaque action ancienne donne un DA ; actions gratuites reçues = DA détenus ÷ parité. Les DA peuvent être vendus. DA = valeur avant − valeur après (ou parité × DA = valeur après). Exemple INCORPO : 80 000 actions à 180 € ; incorporation de 4 000 000 € = 40 000 actions ; valeur après = 14 400 000 ÷ 120 000 = 120 € ; DA = 60 € ; parité 2. ROBERT (8 000 actions, 10 %) reçoit 4 000 actions : 12 000 × 120 = 1 440 000 € = avant. DUBOIT vend 5 000 DA = 300 000 € (il récupère sa perte mais perd du pouvoir) ; RAMSELF obtient 2 500 actions à 120 € chacune.",
+   "source": "p. 9-10",
+   "tombe": [
+    "cp-2022-d1-q4",
+    "cp-2022-d1-q5"
+   ]
+  },
+  {
+   "partie": "IV. Incorporation de réserves",
+   "titre": "Comptabilisation de l'incorporation",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "1041",
+     "intitule": "Primes d'émission",
+     "montant": "600 000"
+    },
+    {
+     "sens": "D",
+     "compte": "105",
+     "intitule": "Écarts de réévaluation",
+     "montant": "300 000"
+    },
+    {
+     "sens": "D",
+     "compte": "1068",
+     "intitule": "Autres réserves",
+     "montant": "3 000 000"
+    },
+    {
+     "sens": "D",
+     "compte": "110",
+     "intitule": "Report à nouveau (solde créditeur)",
+     "montant": "100 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1013",
+     "intitule": "Capital souscrit – appelé, versé",
+     "montant": "4 000 000"
+    }
+   ],
+   "justification": "Exemple INCORPO (AGE du 1/6/N). Simple virement de compte à compte.",
+   "source": "p. 10",
+   "tombe": [
+    "cp-2023-d2-q2"
+   ]
+  },
+  {
+   "partie": "V. Cas particuliers (simultanée, successive)",
+   "titre": "Règle · Augmentations simultanées",
+   "lignes": [],
+   "justification": "Numéraire + incorporation décidées en même temps : toutes les actions sont intégralement libérées. Une seule valeur après ; perte = DS + DA. Exemple SIMULTEX : 60 000 actions à 180 € ; 30 000 actions à 120 € + 10 000 actions gratuites ; valeur après = 14 400 000 ÷ 100 000 = 144 € ; perte 36 € ; parité DS 2 : 2 DS + 120 = 144, DS = 12 € ; parité DA 6 : 6 DA = 144, DA = 24 €. M. SIM (18 000 actions) : 9 000 actions payantes + 3 000 gratuites = 30 000 actions ; pouvoir 30 % avant et après.",
+   "source": "p. 11"
+  },
+  {
+   "partie": "V. Cas particuliers (simultanée, successive)",
+   "titre": "Règle · Augmentations successives",
+   "lignes": [],
+   "justification": "Numéraire puis incorporation (ou l'inverse) : deux tableaux successifs. Exemple SUKA : après le numéraire, 14 400 000 ÷ 90 000 = 160 € ; DS = 20 € (parité 2) ; après l'incorporation, 14 400 000 ÷ 100 000 = 144 € ; DA = 16 € (parité 90 000 ÷ 10 000 = 9).",
+   "source": "p. 12"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "TOP EXO 1 · JLV SA (200 000 actions de 100 €, 50 000 nouvelles à 150 €)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "3 750 000 ((25 + 50) × 50 000)"
+    },
+    {
+     "sens": "C",
+     "compte": "4563",
+     "intitule": "Actionnaires – versements reçus sur augmentation de capital",
+     "montant": "3 750 000"
+    },
+    {
+     "sens": "D",
+     "compte": "4563",
+     "intitule": "Actionnaires – versements reçus sur augmentation de capital",
+     "montant": "3 750 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1013",
+     "intitule": "Capital souscrit – appelé, versé",
+     "montant": "1 250 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1041",
+     "intitule": "Primes d'émission",
+     "montant": "2 500 000"
+    },
+    {
+     "sens": "D",
+     "compte": "109",
+     "intitule": "Actionnaires – capital souscrit non appelé",
+     "montant": "3 750 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1011",
+     "intitule": "Capital souscrit – non appelé",
+     "montant": "3 750 000"
+    }
+   ],
+   "justification": "Augmentation 5 000 000 € ; prime 2 500 000 € (50 € par action, libérée en totalité). Valeur après = 43 500 000 ÷ 250 000 = 174 € ; DS = 6 € ; parité 4. MALAKOW (5 000 actions) : 1 250 actions pour 187 500 € ; patrimoine 6 250 × 174 − 187 500 = 900 000 € = avant ; pouvoir 2,5 %. VORACE : 12 000 DS × 6 + 3 000 × 150 = 522 000 € (174 € l'action). SLIM vend 800 DS (4 800 €), souscrit 50 actions (7 500 €) : 2 700 € décaissés.",
+   "source": "p. 13-14"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "TOP AUGMENTATION · SA MORDOR (2 000 actions de 100 €, 500 nouvelles à 110 €)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "17 500 ((25 + 10) × 500)"
+    },
+    {
+     "sens": "C",
+     "compte": "4563",
+     "intitule": "Actionnaires – versements reçus sur augmentation de capital",
+     "montant": "17 500"
+    },
+    {
+     "sens": "D",
+     "compte": "4563",
+     "intitule": "Actionnaires – versements reçus sur augmentation de capital",
+     "montant": "17 500"
+    },
+    {
+     "sens": "C",
+     "compte": "1013",
+     "intitule": "Capital souscrit – appelé, versé",
+     "montant": "12 500"
+    },
+    {
+     "sens": "C",
+     "compte": "1041",
+     "intitule": "Primes d'émission",
+     "montant": "5 000"
+    },
+    {
+     "sens": "D",
+     "compte": "109",
+     "intitule": "Actionnaires – capital souscrit non appelé",
+     "montant": "37 500"
+    },
+    {
+     "sens": "C",
+     "compte": "1011",
+     "intitule": "Capital souscrit – non appelé",
+     "montant": "37 500"
+    }
+   ],
+   "justification": "Valeur réelle 250 000 ÷ 2 000 = 125 € : 100 ≤ 110 ≤ 125. Valeur après 305 000 ÷ 2 500 = 122 € ; DS = 3 € (4 DS + 110 = 122). DUVA (300 actions) : 75 actions pour 8 250 € ; patrimoine 375 × 122 − 8 250 = 37 500 € ; pouvoir 15 %. OCTAVO vend 200 DS (600 €), souscrit 50 actions (5 500 €) : patrimoine 450 × 122 + 600 − 5 500 = 50 000 € inchangé, pouvoir 20 % → 18 %. Frais 2 000 € HT imputés sur la prime (IS 15 %).",
+   "source": "p. 15-16"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "Exercice ROMEO SA · augmentation simultanée et frais activés",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "300 000"
+    },
+    {
+     "sens": "C",
+     "compte": "4563",
+     "intitule": "Actionnaires – versements reçus sur augmentation de capital",
+     "montant": "300 000"
+    },
+    {
+     "sens": "D",
+     "compte": "4563",
+     "intitule": "Actionnaires – versements reçus sur augmentation de capital",
+     "montant": "300 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1013",
+     "intitule": "Capital souscrit – appelé, versé",
+     "montant": "200 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1041",
+     "intitule": "Primes d'émission",
+     "montant": "100 000"
+    },
+    {
+     "sens": "D",
+     "compte": "1068",
+     "intitule": "Autres réserves",
+     "montant": "100 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1013",
+     "intitule": "Capital souscrit – appelé, versé",
+     "montant": "100 000"
+    },
+    {
+     "sens": "D",
+     "compte": "2013",
+     "intitule": "Frais d'augmentation de capital",
+     "montant": "5 000"
+    },
+    {
+     "sens": "D",
+     "compte": "44562",
+     "intitule": "TVA déductible sur immobilisations",
+     "montant": "1 000"
+    },
+    {
+     "sens": "C",
+     "compte": "512",
+     "intitule": "Banque",
+     "montant": "6 000"
+    }
+   ],
+   "justification": "60 000 actions de 10 € à 25 € ; 10 000 actions gratuites (100 000 €) + 20 000 actions à 15 € libérées. Valeur après = 1 800 000 ÷ 90 000 = 20 € ; DS + DA = 5 € ; 3 DS + 15 = 20, DS = 1,67 € ; 6 DA = 20, DA = 3,33 €. MALAMO (3 000 actions) : 1 000 payantes + 500 gratuites = 4 500 actions ; 4 500 × 20 − 15 000 = 75 000 € et 5 % : aucune dilution. Capital après 900 000 € ; prime 100 000 €. Dotation 1 000 € en N et N+1 (681/28013). Passer ensuite à l'imputation sur la prime : interdit (permanence des méthodes).",
+   "source": "exercice corrigé"
+  }
+ ],
+ "cartes": [
+  {
+   "id": "cp-02-c01",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Deux conditions préalables à une augmentation en numéraire ?",
+   "verso": "Capital ancien intégralement libéré + décision de l'AGE.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-02-c02",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Prime d'émission ?",
+   "verso": "Prix d'émission − valeur nominale.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2023-d2-q1"
+   ]
+  },
+  {
+   "id": "cp-02-c03",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Entre quelles limites se situe le prix d'émission ?",
+   "verso": "Entre la valeur nominale (minimum) et la valeur réelle.",
+   "source": "p. 1 et 15"
+  },
+  {
+   "id": "cp-02-c04",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Libération minimale à la souscription d'une augmentation en numéraire (SA) ?",
+   "verso": "25 % du nominal + 100 % de la prime ; le solde dans les 5 ans.",
+   "source": "p. 1",
+   "tombe": [
+    "cp-2020-d3-q2"
+   ]
+  },
+  {
+   "id": "cp-02-c05",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Compte des versements reçus sur augmentation de capital ?",
+   "verso": "4563 Actionnaires – versements reçus sur augmentation de capital.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2023-d2-q2"
+   ]
+  },
+  {
+   "id": "cp-02-c06",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Valeur théorique du DS ?",
+   "verso": "Valeur avant − valeur après ; ou parité × DS + PE = valeur après.",
+   "source": "p. 3-5",
+   "tombe": [
+    "cp-2023-d2-q4"
+   ]
+  },
+  {
+   "id": "cp-02-c07",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Parité d'échange ?",
+   "verso": "Actions anciennes ÷ actions nouvelles (nombre de droits pour une action nouvelle).",
+   "source": "p. 5"
+  },
+  {
+   "id": "cp-02-c08",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Deux objectifs du DPS ?",
+   "verso": "Souscrire en priorité pour maintenir pouvoir et patrimoine ; ou vendre ses droits pour compenser la perte de valeur.",
+   "source": "p. 4",
+   "tombe": [
+    "cp-2023-d2-q4"
+   ]
+  },
+  {
+   "id": "cp-02-c09",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Trois traitements des frais d'augmentation de capital ?",
+   "verso": "Charges ; actif 2013 amorti sur 5 ans max ; imputation sur la prime d'émission nette d'impôt. Aucune n'est de référence.",
+   "source": "p. 2 et 16",
+   "tombe": [
+    "cp-2020-d3-q1",
+    "cp-2023-d2-q3"
+   ]
+  },
+  {
+   "id": "cp-02-c10",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Écriture des frais imputés sur la prime ?",
+   "verso": "1041 (HT net d'IS) + 695 (économie d'IS) + 44566 au débit ; 512 au crédit.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-2020-d3-q2"
+   ]
+  },
+  {
+   "id": "cp-02-c11",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Compte de la prime d'une augmentation en nature ?",
+   "verso": "1043 Primes d'apport (pas 1041).",
+   "source": "p. 6"
+  },
+  {
+   "id": "cp-02-c12",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Augmentation en nature dans une SA : CAA ?",
+   "verso": "Toujours obligatoire, quel que soit le montant.",
+   "source": "p. 6-7"
+  },
+  {
+   "id": "cp-02-c13",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Trois qualités de la créance compensée ?",
+   "verso": "Certaine, liquide et exigible.",
+   "source": "p. 7",
+   "tombe": [
+    "cp-2026-d2-q5"
+   ]
+  },
+  {
+   "id": "cp-02-c14",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qui certifie la créance compensée ?",
+   "verso": "Le commissaire aux comptes par un arrêté de compte (l'expert-comptable en SARL sans CAC).",
+   "source": "p. 8",
+   "tombe": [
+    "cp-2026-d2-q6"
+   ]
+  },
+  {
+   "id": "cp-02-c15",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Écriture d'une incorporation de réserves ?",
+   "verso": "1068 / 110 / 1041 / 105 au débit ; 1013 au crédit.",
+   "source": "p. 9-10",
+   "tombe": [
+    "cp-2023-d2-q2"
+   ]
+  },
+  {
+   "id": "cp-02-c16",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Quelle part de la réserve légale peut être incorporée ?",
+   "verso": "Seulement la fraction qui dépasse 10 % du capital.",
+   "source": "p. 9"
+  },
+  {
+   "id": "cp-02-c17",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Rôle du droit d'attribution (DA) ?",
+   "verso": "Recevoir des actions gratuites au prorata (DA ÷ parité) ; il peut être vendu.",
+   "source": "p. 9-10",
+   "tombe": [
+    "cp-2022-d1-q4",
+    "cp-2022-d1-q5"
+   ]
+  },
+  {
+   "id": "cp-02-c18",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Augmentation simultanée : perte de valeur de l'action ?",
+   "verso": "DS + DA = valeur avant − valeur après.",
+   "source": "p. 11"
+  },
+  {
+   "id": "cp-02-c19",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Vrai ou faux : il faut libérer le capital ancien avant une augmentation en nature.",
+   "verso": "Faux : cette condition ne vaut que pour l'augmentation en numéraire.",
+   "source": "p. 6"
+  },
+  {
+   "id": "cp-02-c20",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Vrai ou faux : l'augmentation en nature ouvre un DPS.",
+   "verso": "Faux : pas de DPS pour les apports en nature.",
+   "source": "p. 6-7"
+  },
+  {
+   "id": "cp-02-c21",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Vrai ou faux : l'incorporation de réserves dilue les associés.",
+   "verso": "Faux : l'attribution se fait au prorata ; aucune dilution.",
+   "source": "p. 9"
+  },
+  {
+   "id": "cp-02-c22",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Chez le souscripteur, partie non libérée des titres ?",
+   "verso": "Au crédit du compte de titres avec un 9 en 3e position (2691, 2793, 509).",
+   "source": "p. 2 et 5"
+  },
+  {
+   "id": "cp-02-c23",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Compensation de créances : assimilée à quel type d'augmentation ?",
+   "verso": "À une augmentation en numéraire (DPS presque toujours supprimé).",
+   "source": "p. 7",
+   "tombe": [
+    "cp-2026-d2-q5"
+   ]
+  },
+  {
+   "id": "cp-02-c24",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Le DPS existe-t-il en SARL ?",
+   "verso": "Pas légalement ; les statuts peuvent prévoir une clause qui l'imite.",
+   "source": "p. 4"
+  },
+  {
+   "id": "cp-02-c25",
+   "niveau": "bonus",
+   "type": "piege",
+   "recto": "Vrai ou faux : on peut passer de l'activation des frais à l'imputation sur la prime l'année suivante.",
+   "verso": "Faux : la permanence des méthodes l'interdit.",
+   "source": "ROMEO"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Écritures de l'augmentation en numéraire (4563, 1013, 1041, 109/1011) et des frais",
+   "question": "Comptabiliser toutes les opérations relatives à l'augmentation de capital de 2019.",
+   "annee": 2020,
+   "dossier": 3,
+   "numero": "3.2",
+   "ref": "cp-2020-d3-q2",
+   "fois": 3
+  },
+  {
+   "regle": "Écritures de l'augmentation en numéraire (4563, 1013, 1041, 109/1011) et des frais",
+   "question": "Reconstituer les écritures de deux augmentations de capital (numéraire et incorporation).",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.2",
+   "ref": "cp-2023-d2-q2",
+   "fois": 3
+  },
+  {
+   "regle": "Écritures de l'augmentation en numéraire (4563, 1013, 1041, 109/1011) et des frais",
+   "question": "Justifier les soldes des trois comptes de capital (nombre d'actions, valeur unitaire).",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "cp-2023-d2-q1",
+   "fois": 3
+  },
+  {
+   "regle": "Frais d'augmentation de capital : trois méthodes, aucune de référence, conséquences du choix",
+   "question": "Exposer les règles de comptabilisation des frais, justifier le choix et ses conséquences en matière de changement de méthode.",
+   "annee": 2020,
+   "dossier": 3,
+   "numero": "3.1",
+   "ref": "cp-2020-d3-q1",
+   "fois": 2
+  },
+  {
+   "regle": "Frais d'augmentation de capital : trois méthodes, aucune de référence, conséquences du choix",
+   "question": "Indiquer les conséquences du choix de la société quant à la comptabilisation des frais.",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.3",
+   "ref": "cp-2023-d2-q3",
+   "fois": 2
+  },
+  {
+   "regle": "Compensation de créances : assimilée au numéraire, pas de trésorerie, désendettement",
+   "question": "Nature et intérêt d'une augmentation par compensation d'une créance de 600 000 €.",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.5",
+   "ref": "cp-2026-d2-q5",
+   "fois": 2
+  },
+  {
+   "regle": "Compensation de créances : assimilée au numéraire, pas de trésorerie, désendettement",
+   "question": "Évaluer et comptabiliser l'augmentation (2 000 actions à 300 €, nominal 100 €).",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.6",
+   "ref": "cp-2026-d2-q6",
+   "fois": 2
+  },
+  {
+   "regle": "Droits d'attribution : rôle, nombre, actions gratuites reçues",
+   "question": "Expliquer le rôle des droits d'attribution et indiquer leur nombre.",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "cp-2022-d1-q4",
+   "fois": 1
+  },
+  {
+   "regle": "Droits d'attribution : rôle, nombre, actions gratuites reçues",
+   "question": "Nombre d'actions reçues par une actionnaire et conséquences sur son portefeuille.",
+   "annee": 2022,
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "cp-2022-d1-q5",
+   "fois": 1
+  },
+  {
+   "regle": "DPS : objectifs (préférence, compensation de la dilution)",
+   "question": "Expliquer deux objectifs des droits préférentiels de souscription.",
+   "annee": 2023,
+   "dossier": 2,
+   "numero": "2.4",
+   "ref": "cp-2023-d2-q4",
+   "fois": 1
+  }
+ ],
+ "points_cles": [
+  {
+   "texte": "Numéraire : capital ancien libéré + AGE ; 25 % du nominal + toute la prime à la souscription, le solde sous 5 ans."
+  },
+  {
+   "texte": "4 étapes : 512/4563 ; 4563/1013 + 1041 ; 109/1011 ; frais."
+  },
+  {
+   "texte": "Valeur après = valeur totale ÷ actions totales ; DS = avant − après ; parité = anciennes ÷ nouvelles."
+  },
+  {
+   "texte": "En utilisant tous ses droits, l'ancien actionnaire garde patrimoine et pouvoir ; en vendant, il garde son patrimoine mais perd du pouvoir."
+  },
+  {
+   "texte": "Frais : charges, 2013 (5 ans max, dividendes bloqués sauf réserves libres) ou 1041 net d'IS (695) ; aucune méthode de référence."
+  },
+  {
+   "texte": "Nature : CAA (SA toujours, SARL sauf dispense 30 000 € / moitié du capital), libération immédiate, pas de DPS, prime d'apport 1043."
+  },
+  {
+   "texte": "Compensation : créance certaine, liquide, exigible, certifiée ; 401/455/164 → 4563 → 1013 + 1041."
+  },
+  {
+   "texte": "Incorporation : virement de réserves vers 1013, DA = avant − après, aucune dilution, réserve légale au-delà de 10 % du capital."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Numéraire : conditions, DPS, prix d'émission et libération",
+   "parties": "p. 1-5 (cas DCG27)"
+  },
+  {
+   "titre": "Numéraire : écritures, frais et souscripteur",
+   "parties": "p. 2, 5 et TOP EXO 1 JLV"
+  },
+  {
+   "titre": "Nature et compensation de créances",
+   "parties": "p. 6-8 (cas SARL et DETER)"
+  },
+  {
+   "titre": "Incorporation de réserves et droits d'attribution",
+   "parties": "p. 9-10 (cas INCORPO)"
+  },
+  {
+   "titre": "Simultanée, successive et exercices de synthèse",
+   "parties": "p. 11-16, MORDOR et ROMEO"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "cp-02-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Les augmentations de capital de la SA Hélios Énergie",
+   "duree": 180,
+   "documents": "Liste des comptes du plan comptable général, à l'exclusion de toute autre information. Calculatrice autorisée (session 2027).",
+   "consignes": "Le sujet comporte des dossiers indépendants. Toute information calculée doit être justifiée. Les écritures comptables doivent comporter les numéros et les noms des comptes et un libellé. Si le sujet vous conduit à formuler une hypothèse, mentionnez-la explicitement.",
+   "chapitres": [
+    "cp-02"
+   ],
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Augmentation en numéraire",
+     "points": 9,
+     "contexte": "La SA Hélios Énergie (capital de 400 000 €, 40 000 actions de 10 €, entièrement libéré) décide en AGE du 2 mai N d'émettre 10 000 actions nouvelles au prix de 22 €, libérées du minimum légal. Les fonds sont reçus le 30 juin N. Les capitaux propres avant l'opération s'élèvent à 1 000 000 €. Frais : commission bancaire 6 000 € HT, publicité 2 000 € HT (TVA 20 %). La société veut préserver son bénéfice distribuable. Taux d'IS : 25 %. Mme Arnal détient 4 000 actions ; M. Bekri, qui n'est pas actionnaire, veut 500 actions.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 1,
+       "texte": "Vérifier que l'augmentation de capital peut être réalisée et que le prix d'émission est acceptable."
+      },
+      {
+       "num": "1.2",
+       "points": 2,
+       "texte": "Calculer la valeur de l'action après l'augmentation, la valeur du DPS par deux méthodes et la parité."
+      },
+      {
+       "num": "1.3",
+       "points": 2,
+       "texte": "Montrer que Mme Arnal ne perd ni patrimoine ni pouvoir si elle utilise tous ses droits ; indiquer ce qui se passerait si elle les vendait tous."
+      },
+      {
+       "num": "1.4",
+       "points": 1,
+       "texte": "Calculer le coût total des 500 actions pour M. Bekri."
+      },
+      {
+       "num": "1.5",
+       "points": 3,
+       "texte": "Comptabiliser les écritures de l'augmentation au 30 juin N, frais compris, selon la méthode qui préserve le bénéfice distribuable ; justifier le choix au regard des deux autres méthodes."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Augmentation par compensation et en nature",
+     "points": 5,
+     "contexte": "En septembre N, la SA doit 66 000 € à son fournisseur Silicium SARL, dette échue. L'AGE décide de lui attribuer des actions au prix de 22 € (DPS supprimé). Le commissaire aux comptes a établi un arrêté de compte. En novembre N, M. Durel apporte un brevet évalué 44 000 € contre des actions émises au même prix.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 1.5,
+       "texte": "Montrer que les conditions de l'augmentation par compensation sont réunies et dire à quel type d'augmentation elle est assimilée."
+      },
+      {
+       "num": "2.2",
+       "points": 1.5,
+       "texte": "Comptabiliser l'augmentation par compensation."
+      },
+      {
+       "num": "2.3",
+       "points": 2,
+       "texte": "Préciser les conditions propres à l'augmentation en nature (évaluation, libération, DPS) et la comptabiliser."
+      }
+     ]
+    },
+    {
+     "num": 3,
+     "titre": "Incorporation de réserves",
+     "points": 6,
+     "contexte": "Le 1er mars N+1, après les opérations précédentes (le capital compte alors 53 000 actions de 10 €), l'AGO décide d'incorporer au capital 106 000 € : 60 000 € de réserves facultatives, 30 000 € de prime d'émission et 16 000 € de report à nouveau créditeur, par distribution d'actions gratuites. La valeur de l'action avant l'opération est de 24 €. La réserve légale s'élève à 55 000 €.",
+     "questions": [
+      {
+       "num": "3.1",
+       "points": 1,
+       "texte": "Expliquer l'intérêt de l'opération pour la société et pour les actionnaires."
+      },
+      {
+       "num": "3.2",
+       "points": 2,
+       "texte": "Calculer le nombre d'actions gratuites, la parité, la valeur de l'action après l'opération et la valeur du droit d'attribution."
+      },
+      {
+       "num": "3.3",
+       "points": 1,
+       "texte": "Indiquer si la réserve légale aurait pu être incorporée et pour quel montant."
+      },
+      {
+       "num": "3.4",
+       "points": 2,
+       "texte": "Comptabiliser l'opération et analyser son effet sur les capitaux propres et sur la situation d'un actionnaire détenant 5 300 actions."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Conditions : le capital ancien est entièrement libéré et l'opération est décidée par l'AGE (modification des statuts) : l'augmentation en numéraire est possible.",
+      "Valeur réelle avant = 1 000 000 ÷ 40 000 = 25 €. Le prix d'émission (22 €) est compris entre la valeur nominale (10 €) et la valeur réelle (25 €) : il est acceptable et attire les souscripteurs."
+     ],
+     "bareme": "0,5 + 0,5"
+    },
+    "1.2": {
+     "calculs": [
+      {
+       "titre": "Valeur après augmentation",
+       "colonnes": [
+        "",
+        "Nombre",
+        "Valeur unitaire",
+        "Total"
+       ],
+       "lignes": [
+        [
+         "Avant",
+         "40 000",
+         "25",
+         "1 000 000"
+        ],
+        [
+         "Émission",
+         "10 000",
+         "22",
+         "220 000"
+        ],
+        [
+         "Après",
+         "50 000",
+         "24,40",
+         "1 220 000"
+        ]
+       ]
+      }
+     ],
+     "texte": [
+      "DS = 25 − 24,40 = 0,60 €.",
+      "Parité = 40 000 ÷ 10 000 = 4 : il faut 4 DS pour une action nouvelle. Deuxième méthode : 4 DS + 22 = 24,40, d'où DS = 2,40 ÷ 4 = 0,60 €."
+     ],
+     "bareme": "1 tableau, 0,5 par méthode."
+    },
+    "1.3": {
+     "texte": [
+      "Mme Arnal a 4 000 DS : elle souscrit 4 000 ÷ 4 = 1 000 actions pour 22 000 €.",
+      "Patrimoine avant : 4 000 × 25 = 100 000 €. Après : 5 000 × 24,40 − 22 000 = 100 000 €. Pouvoir : 4 000 ÷ 40 000 = 10 % avant ; 5 000 ÷ 50 000 = 10 % après. Aucune dilution.",
+      "Si elle vend ses 4 000 DS : elle encaisse 2 400 € ; patrimoine 4 000 × 24,40 + 2 400 = 100 000 € (maintenu) mais pouvoir 4 000 ÷ 50 000 = 8 % : dilution de pouvoir."
+     ],
+     "bareme": "1 pour la souscription, 1 pour la vente."
+    },
+    "1.4": {
+     "texte": [
+      "M. Bekri doit acheter 500 × 4 = 2 000 DS et payer le prix d'émission : 2 000 × 0,60 + 500 × 22 = 1 200 + 11 000 = 12 200 €, soit 24,40 € par action, la valeur après augmentation."
+     ],
+     "bareme": "1"
+    },
+    "1.5": {
+     "calculs": [
+      {
+       "titre": "Montants",
+       "colonnes": [
+        "Élément",
+        "Calcul",
+        "Montant"
+       ],
+       "lignes": [
+        [
+         "Encaissé",
+         "(25 % × 10 + 12) × 10 000",
+         "145 000"
+        ],
+        [
+         "Capital versé",
+         "2,5 × 10 000",
+         "25 000"
+        ],
+        [
+         "Prime d'émission",
+         "12 × 10 000",
+         "120 000"
+        ],
+        [
+         "Capital non appelé",
+         "7,5 × 10 000",
+         "75 000"
+        ],
+        [
+         "Frais HT",
+         "6 000 + 2 000",
+         "8 000"
+        ],
+        [
+         "Économie d'IS",
+         "8 000 × 25 %",
+         "2 000"
+        ]
+       ]
+      }
+     ],
+     "texte": [
+      "30/6/N : 512 Banque au débit, 4563 Actionnaires – versements reçus sur augmentation de capital au crédit, 145 000 € (quart du nominal + totalité de la prime).",
+      "30/6/N : 4563 145 000 € au débit ; 1013 Capital souscrit – appelé, versé 25 000 € et 1041 Primes d'émission 120 000 € au crédit.",
+      "30/6/N : 109 Actionnaires – capital souscrit non appelé au débit, 1011 Capital souscrit – non appelé au crédit, 75 000 €.",
+      "Frais : 1041 6 000 €, 695 Impôts sur les bénéfices 2 000 €, 44566 TVA déductible 1 600 € au débit ; 512 9 600 € au crédit.",
+      "Justification : en charges, les 8 000 € réduiraient le bénéfice ; à l'actif (2013), la distribution serait bloquée tant que les frais ne sont pas amortis, sauf réserves libres suffisantes. L'imputation sur la prime, nette d'impôt, évite le compte de résultat et préserve le bénéfice distribuable. Aucune méthode n'est de référence ; le choix devra être conservé (permanence des méthodes)."
+     ],
+     "bareme": "0,5 par écriture (4), 1 pour la justification."
+    },
+    "2.1": {
+     "texte": [
+      "La créance du fournisseur est certaine (pas de litige), liquide (66 000 €) et exigible (échue) ; l'AGE a décidé l'opération et supprimé le DPS ; le CAC a certifié la créance par un arrêté de compte. Les conditions sont réunies.",
+      "Une augmentation par compensation de créances est assimilée à une augmentation en numéraire."
+     ],
+     "bareme": "1 + 0,5"
+    },
+    "2.2": {
+     "texte": [
+      "Nombre d'actions : 66 000 ÷ 22 = 3 000 actions ; capital 3 000 × 10 = 30 000 € ; prime 3 000 × 12 = 36 000 €.",
+      "401 Silicium SARL au débit, 4563 au crédit, 66 000 €.",
+      "4563 66 000 € au débit ; 1013 30 000 € et 1041 36 000 € au crédit."
+     ],
+     "bareme": "0,5 calcul, 0,5 par écriture."
+    },
+    "2.3": {
+     "texte": [
+      "Conditions : décision de l'AGE ; commissaire aux apports obligatoire dans une SA, quel que soit le montant ; libération immédiate et intégrale ; pas de DPS ; pas besoin que le capital ancien soit libéré.",
+      "Nombre d'actions : 44 000 ÷ 22 = 2 000 ; capital 20 000 € ; prime d'apport 24 000 €.",
+      "205 Concessions et droits similaires, brevets 44 000 € au débit ; 1013 20 000 € et 1043 Primes d'apport 24 000 € au crédit (prime d'apport et non d'émission)."
+     ],
+     "bareme": "1 conditions, 1 écriture."
+    },
+    "3.1": {
+     "texte": [
+      "Pour la société : le capital, gage des créanciers, augmente et devient indisponible : image et crédibilité renforcées, sans sortie d'argent. Pour les actionnaires : ils reçoivent des actions gratuites au prorata, sans rien débourser et sans dilution."
+     ],
+     "bareme": "1"
+    },
+    "3.2": {
+     "calculs": [
+      {
+       "titre": "Valeur après incorporation",
+       "colonnes": [
+        "",
+        "Nombre",
+        "Valeur",
+        "Total"
+       ],
+       "lignes": [
+        [
+         "Avant",
+         "53 000",
+         "24",
+         "1 272 000"
+        ],
+        [
+         "Actions gratuites",
+         "10 600",
+         "0",
+         "0"
+        ],
+        [
+         "Après",
+         "63 600",
+         "20",
+         "1 272 000"
+        ]
+       ]
+      }
+     ],
+     "texte": [
+      "Actions gratuites : 106 000 ÷ 10 = 10 600 ; parité 53 000 ÷ 10 600 = 5 (5 DA pour une action gratuite).",
+      "Valeur après : 20 € ; DA = 24 − 20 = 4 € (vérification : 5 DA = 20 €)."
+     ],
+     "bareme": "0,5 nombre et parité, 1 tableau, 0,5 DA."
+    },
+    "3.3": {
+     "texte": [
+      "La réserve légale n'est incorporable que pour la fraction qui dépasse 10 % du capital. Capital avant l'opération : 530 000 € ; 10 % = 53 000 € ; réserve légale 55 000 € : seuls 2 000 € auraient pu être incorporés."
+     ],
+     "bareme": "1"
+    },
+    "3.4": {
+     "texte": [
+      "1/3/N+1 : 1068 Autres réserves 60 000 €, 1041 Primes d'émission 30 000 €, 110 Report à nouveau 16 000 € au débit ; 1013 Capital souscrit – appelé, versé 106 000 € au crédit.",
+      "Les capitaux propres totaux ne changent pas : seule leur composition change (capital 636 000 €).",
+      "Actionnaire de 5 300 actions : avant 5 300 × 24 = 127 200 € et 10 % ; il reçoit 1 060 actions : 6 360 × 20 = 127 200 € et 10 % : aucune dilution."
+     ],
+     "bareme": "1 écriture, 1 analyse."
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "Étape 4 des frais imputés sur la prime : le cours écrit « 44566 TAV déductible » (coquille pour TVA).",
+   "raison": "Simple faute de frappe."
+  },
+  {
+   "texte": "Cas DCG27 (question 10) : services bancaires notés « 62.-7 » ; le compte usuel est 627 Services bancaires et assimilés.",
+   "raison": "Numéro de compte mal saisi dans le cours."
+  },
+  {
+   "texte": "Cas DCG27, question 11 : TVA de 400 € sur 2 000 € de frais (soit 20 % des 2 000 €), alors que les 500 € d'honoraires d'avocat, la publicité et les commissions bancaires ne sont pas tous détaillés quant à la TVA ; IS de 25 % (500 €) implicite.",
+   "raison": "Taux d'IS et TVA non précisés dans l'énoncé du cas."
+  },
+  {
+   "texte": "Cas DCG27, question 7 : Fabienne « 1 000 » actions mais la somme de contrôle écrit 1 500 (7 500 + 2 600 + 3 000 + 1 500 + 400) en ajoutant la SARL TIM (500) ; le total de 15 000 est juste.",
+   "raison": "Présentation du contrôle ambiguë."
+  },
+  {
+   "texte": "Cas DCG27, question 4 : « vendre leurs DPS… maintient leur pouvoir mais dilue leur pouvoir » ; il faut lire : maintient leur patrimoine mais dilue leur pouvoir (comme le dit la suite).",
+   "raison": "Lapsus dans le cours."
+  },
+  {
+   "texte": "TOP EXO 1 JLV : écritures datées « 5/10/25 » (date du certificat) ; TOP MORDOR : écritures aussi datées « 5/10/25 » alors que l'opération est du 01/09/2026.",
+   "raison": "Date reprise d'un autre exercice."
+  },
+  {
+   "texte": "Cas SARL en nature : le cours écrit « 18 000 > moitié du capital 8 000 € » ; la moitié du capital après augmentation (16 000 €) est 8 000 € : juste, mais l'énoncé mentionne aussi « 1 000 parts » et « actions » indifféremment.",
+   "raison": "Vocabulaire parts / actions."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/cp-02-fiche.pdf",
+  "tombe": "docs/cp-02-tombe.pdf",
+  "sujet": "docs/cp-02-sujet.pdf",
+  "corrige": "docs/cp-02-corrige.pdf"
+ }
+}

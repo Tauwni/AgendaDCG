@@ -1,0 +1,5553 @@
+{
+ "id": "fs-05",
+ "matiere": "fs",
+ "num": "19 à 23",
+ "titre": "L'impôt sur le revenu (IR)",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitres 19 à 23 du cours (docx ; les fichiers du prof sont numérotés 20 à 24) + parties pratiques corrigées",
+  "pages": null
+ },
+ "inventaire": {
+  "definitions": [
+   "IR, 7 catégories",
+   "domicile fiscal",
+   "foyer fiscal",
+   "rattachement",
+   "quotient familial, TMI",
+   "revenu global, net, disponible",
+   "prélèvements sociaux",
+   "avantages en nature",
+   "BNC professionnels / non professionnels",
+   "déclaration contrôlée, micro-BNC",
+   "BA, micro-BA, DEP",
+   "revenus fonciers, micro-foncier",
+   "RCM, revenus distribués, distributions irrégulières",
+   "PFU, PFNL",
+   "plus-value immobilière, surtaxe",
+   "PV sur meubles",
+   "PV sur titres, abattements",
+   "charges déductibles",
+   "plafonnement QF",
+   "décote",
+   "réduction / crédit d'impôt",
+   "niches",
+   "CEHR",
+   "quotient",
+   "PAS, taux"
+  ],
+  "regles": [
+   "territorialité",
+   "exonération des détachés",
+   "événements familiaux",
+   "dérogations obligatoires et facultatives",
+   "parts et demi-parts",
+   "fait générateur",
+   "déficits catégoriels",
+   "exonérations TS",
+   "10 % ou frais réels",
+   "dirigeants",
+   "pensions et rentes",
+   "régimes BNC et BA",
+   "déficits BNC et BA",
+   "charges foncières",
+   "déficit foncier",
+   "PFU / option barème",
+   "exonérations PV immobilières",
+   "abattements de détention",
+   "imputation des MV",
+   "abattement dirigeant 500 000 €",
+   "ordre de liquidation",
+   "PAS : collecteur, acomptes, modulation, solde"
+  ],
+  "articles": [
+   "CGI art. 13",
+   "CGI art. 62"
+  ],
+  "chiffres": [
+   "183 jours, 2/3",
+   "21 / 25 ans",
+   "6 368 / 3 968 €",
+   "6 674 / 13 348 €",
+   "61 €",
+   "barème 0/11/30/41/45 % (deux versions)",
+   "9,7 % / 17,2 % / 6,8 %",
+   "7 500 €",
+   "10 % : 13 522 / 472 € ; pensions 3 912 / 394 €",
+   "72 600 € ; 34 %",
+   "85 800 / 365 000 € ; 87 %",
+   "DEP 27 000 à 41 400 €",
+   "119 675 €",
+   "15 000 € ; 30 % ; 20 €",
+   "10 700 €",
+   "12,8 % ; 125 % ; 40 %",
+   "50 000 / 75 000 €",
+   "7,5 % / 15 %",
+   "6 % / 4 % ; 1,65 / 1,60 / 9 %",
+   "19 % ; 36,2 % ; surtaxe 2 à 6 %",
+   "5 000 € ; 5 %",
+   "50 / 65 / 85 % ; 500 000 €",
+   "5 959 / 11 918 / 3 542 €",
+   "2 446 / 1 224 €",
+   "1 570 €",
+   "779 / 1 289 ; 45,25 % ; 1 720 / 2 847 €",
+   "réductions et crédits",
+   "10 000 €",
+   "250 000 / 500 000 € ; 3 / 4 %",
+   "60 jours, 10 %, 300 €"
+  ],
+  "formules": [
+   "QF = R / N",
+   "méthode additive / directe",
+   "frais réels",
+   "micro-BNC, micro-BA",
+   "DEP",
+   "micro-foncier / réel",
+   "déficit foncier",
+   "PFU / barème",
+   "PV immobilière brute et nette",
+   "surtaxe",
+   "PV sur meubles",
+   "PV sur titres",
+   "plafonnement QF",
+   "décote",
+   "quotient",
+   "CEHR"
+  ],
+  "exemples": [
+   "Outrème",
+   "Blick",
+   "Dimet",
+   "Grude",
+   "Lopez",
+   "Mallet",
+   "Allain",
+   "Sélib / Komun",
+   "Grant",
+   "Sarabi",
+   "Laden",
+   "Vot",
+   "Livron",
+   "Major",
+   "Benelli",
+   "Malory",
+   "Gagnerat",
+   "Phylaud",
+   "résidence secondaire 192 900 €",
+   "Prudan",
+   "Clovis",
+   "Favro",
+   "Marion",
+   "Callet",
+   "Luciol",
+   "Bertiot",
+   "Ledoux",
+   "Tavernier",
+   "Léonie / Jules",
+   "Boris"
+  ],
+  "pieges": [
+   "rattachement ou pension",
+   "enfant marié rattaché : abattement, pas de part",
+   "allocations réintégrées avec frais réels",
+   "location meublée = BIC",
+   "capital d'emprunt non déductible",
+   "intérêts et travaux faits soi-même exclus du prix d'acquisition",
+   "MV immobilière jamais imputable",
+   "option barème globale",
+   "PS sur le brut",
+   "ordre de liquidation"
+  ]
+ },
+ "sous_chapitres": [
+  {
+   "id": "fs-05a",
+   "num": "5a",
+   "titre": "Champ de l'IR, foyer fiscal et quotient familial",
+   "parties": [
+    "Ch. 19"
+   ]
+  },
+  {
+   "id": "fs-05b",
+   "num": "5b",
+   "titre": "Revenus d'activité : TS, BNC, BA",
+   "parties": [
+    "Ch. 20"
+   ]
+  },
+  {
+   "id": "fs-05c",
+   "num": "5c",
+   "titre": "Revenus du patrimoine : RF et RCM",
+   "parties": [
+    "Ch. 21"
+   ]
+  },
+  {
+   "id": "fs-05d",
+   "num": "5d",
+   "titre": "Plus-values des particuliers",
+   "parties": [
+    "Ch. 22"
+   ]
+  },
+  {
+   "id": "fs-05e",
+   "num": "5e",
+   "titre": "Liquidation et paiement de l'IR",
+   "parties": [
+    "Ch. 23"
+   ]
+  }
+ ],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "Ch. 19 · I. L'IR : définition et champ d'application",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "sous": "fs-05a",
+      "titre": "Impôt sur le revenu",
+      "texte": "Impôt annuel unique sur le revenu des personnes physiques ; il frappe le revenu net global (RNG) du foyer, total des revenus nets de 7 catégories : revenus fonciers (RF), BIC, bénéfices agricoles (BA), traitements et salaires, pensions et rentes (TS), BNC, revenus de capitaux mobiliers (RCM), plus-values de cession à titre onéreux.",
+      "source": "Ch. 19, I"
+     },
+     {
+      "id": "b2",
+      "type": "liste",
+      "sous": "fs-05a",
+      "titre": "Caractéristiques de l'IR",
+      "items": [
+       "Impôt d'État",
+       "Direct ou indirect selon l'application du prélèvement à la source (cas le plus fréquent)",
+       "Frappe les personnes physiques (isolés ou ménages)",
+       "Annuel, sur déclaration (ou validation tacite) ; année de référence = année civile",
+       "Général et global : tous les revenus, quelle que soit leur nature (sauf exonérations)",
+       "Progressif : taux d'autant plus élevé que le revenu est élevé",
+       "Sur des revenus nets : charges déductibles sous conditions",
+       "Personnel : tient compte de la situation familiale"
+      ],
+      "source": "Ch. 19, I"
+     },
+     {
+      "id": "b3",
+      "type": "regle",
+      "sous": "fs-05a",
+      "titre": "Personnes imposables",
+      "texte": "Sont imposables sur tous leurs revenus (français et étrangers) les personnes ayant leur domicile fiscal en France ; sur leurs seuls revenus de source française, les personnes domiciliées hors de France. Trois notions : territoire, domicile fiscal, origine du revenu.",
+      "source": "Ch. 19, II"
+     },
+     {
+      "id": "b4",
+      "type": "regle",
+      "sous": "fs-05a",
+      "titre": "Territoire",
+      "texte": "France continentale, Corse et îles du littoral, départements d'outre-mer (Guadeloupe, Martinique, Réunion, Guyane, Mayotte).",
+      "source": "Ch. 19, II.1"
+     },
+     {
+      "id": "b5",
+      "type": "tableau",
+      "sous": "fs-05a",
+      "titre": "Domicile fiscal en France : 4 critères non cumulatifs (un seul suffit), quelle que soit la nationalité",
+      "colonnes": [
+       "Nature",
+       "Critère"
+      ],
+      "lignes": [
+       [
+        "Personnel (dominant)",
+        "1. Foyer en France (résidence habituelle et permanente)"
+       ],
+       [
+        "Personnel (dominant)",
+        "2. Lieu de séjour principal en France (plus de 183 jours par an)"
+       ],
+       [
+        "Professionnel",
+        "3. Activité professionnelle, salariée ou non, exercée en France (sauf activité accessoire)"
+       ],
+       [
+        "Économique",
+        "4. Centre des intérêts économiques en France (siège des affaires, principaux investissements, administration des biens)"
+       ]
+      ],
+      "source": "Ch. 19, II.2"
+     },
+     {
+      "id": "b6",
+      "type": "piege",
+      "sous": "fs-05a",
+      "texte": "Les conventions internationales contre la double imposition ont une autorité supérieure à la loi française.",
+      "source": "Ch. 19, II.2"
+     },
+     {
+      "id": "b7",
+      "type": "exemple",
+      "sous": "fs-05a",
+      "titre": "Exemple Outrème",
+      "texte": "M. et Mme Outrème, Français, vivent en Nouvelle-Zélande où ils ont créé il y a 5 ans une entreprise d'import-export ; ils gardent un appartement à Paris (vacant depuis 18 mois) où ils ont passé 172 jours dans l'année ; ils résident habituellement dans leur villa néo-zélandaise avec leurs enfants. Jurisprudence : séjour principal et centre des intérêts économiques en Nouvelle-Zélande (172 jours < 183) ; leur foyer fiscal n'est pas en France.",
+      "source": "Ch. 19, II.2"
+     },
+     {
+      "id": "b8",
+      "type": "exemple",
+      "sous": "fs-05a",
+      "titre": "Application 1 (partie pratique) : Lopez",
+      "texte": "M. et Mme Lopez, Espagnols retraités : 5 mois dans leur propriété parisienne + 2 mois d'hôtels en France = 7 mois > 183 jours ; centre des intérêts économiques en France (20 000 € de loyers français, 26 000 € de pensions). Domicile fiscal en France : imposables sur tous leurs revenus. Loyers France et villa en Espagne (13 000 €) : revenus fonciers ; dividendes (8 000 €) : RCM ; droits sur brevets (5 000 €) : BNC ; pensions : TS.",
+      "source": "Ch. 19, pratique"
+     },
+     {
+      "id": "b9",
+      "type": "tableau",
+      "sous": "fs-05a",
+      "titre": "Origine des revenus",
+      "colonnes": [
+       "Situation",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Résident ayant des revenus étrangers",
+        "Imposable sur tous ses revenus ; exonérés : revenus imposés à l'étranger en vertu d'une convention ; salaires des salariés détachés par un employeur français si travail à l'étranger > 183 jours par an (ou activités de construction, prospection, recherche…) ou si l'impôt étranger > 2/3 de l'impôt français ; rémunérations officielles des diplomates et consuls"
+       ],
+       [
+        "Non-résident ayant des revenus français",
+        "Imposable sur ses seuls revenus de source française (sous réserve des conventions) ; déclaration dans un centre dédié ; retenue à la source par l'employeur ou le débiteur pour salaires, honoraires, activités artistiques ou sportives (taux selon nature et montant)"
+       ]
+      ],
+      "source": "Ch. 19, II.3"
+     },
+     {
+      "id": "b10",
+      "type": "exemple",
+      "sous": "fs-05a",
+      "titre": "Application 0 (partie pratique) : Grude",
+      "texte": "Application 0 : meublé loué à un étudiant → BIC ; appartement loué nu → revenus fonciers (et TS pour le fonctionnaire) ; avocate → BNC ; SAS de transport sans option → IS ; associé de SNC → BIC (quote-part) ; comptable salarié → TS ; achat-revente d'appartements → plus-values immobilières (cours) ; cordonnier, coiffeuse à domicile → BIC ; dividendes → RCM.",
+      "source": "Ch. 19, pratique"
+     }
+    ],
+    "source": "Ch. 19 (fichier prof : ch. 20), I et II"
+   },
+   {
+    "titre": "Ch. 19 · II. Le foyer fiscal",
+    "blocs": [
+     {
+      "id": "b11",
+      "type": "definition",
+      "sous": "fs-05a",
+      "titre": "Foyer fiscal",
+      "texte": "Ensemble des personnes inscrites sur une même déclaration : le contribuable, son conjoint marié ou pacsé, les personnes à charge (enfants célibataires de moins de 18 ans, enfants infirmes quel que soit leur âge, enfants recueillis dans les mêmes conditions). Situation appréciée au 1er janvier de l'année d'imposition.",
+      "source": "Ch. 19, III.1",
+      "tombe": [
+       "fs-2024nc-d3-q3.1",
+       "fs-2025-d3-q3.3",
+       "fs-sz-d2-q1"
+      ]
+     },
+     {
+      "id": "b12",
+      "type": "tableau",
+      "sous": "fs-05a",
+      "titre": "Changements de situation en cours d'année",
+      "colonnes": [
+       "Événement",
+       "Imposition"
+      ],
+      "lignes": [
+       [
+        "Mariage / Pacs",
+        "Au choix : imposition commune pour toute l'année, ou distincte (revenus personnels de chacun + quote-part des revenus communs)"
+       ],
+       [
+        "Divorce / rupture de Pacs",
+        "Déclarations distinctes des 2 conjoints pour toute l'année"
+       ],
+       [
+        "Décès d'un époux ou partenaire",
+        "Deux déclarations : commune du 01/01 au décès ; puis personnelle du survivant jusqu'au 31/12"
+       ],
+       [
+        "Majorité d'un enfant à charge ayant des revenus",
+        "Les parents déclarent ses revenus jusqu'à sa majorité (sauf imposition séparée demandée) ; l'enfant déclare seul ceux de sa majorité au 31/12"
+       ]
+      ],
+      "source": "Ch. 19, III.1",
+      "tombe": [
+       "fs-2024nc-d3-q3.1",
+       "fs-2025-d3-q3.3",
+       "fs-sz-d2-q1"
+      ]
+     },
+     {
+      "id": "b13",
+      "type": "regle",
+      "sous": "fs-05a",
+      "titre": "Enfants après séparation des parents",
+      "texte": "Les enfants mineurs sont à la charge du parent chez qui ils résident à titre principal ; l'autre parent peut déduire la pension alimentaire versée, imposable chez le parent qui la reçoit. En résidence alternée, la charge est présumée partagée.",
+      "source": "Ch. 19, III.1"
+     },
+     {
+      "id": "b14",
+      "type": "liste",
+      "sous": "fs-05a",
+      "titre": "Dérogations obligatoires : imposition distincte des époux ou partenaires",
+      "items": [
+       "Séparés de biens et ne vivant pas sous le même toit",
+       "En instance de divorce, autorisés à résider séparément",
+       "Abandon du foyer par l'un, chacun ayant des revenus propres"
+      ],
+      "source": "Ch. 19, III.2"
+     },
+     {
+      "id": "b15",
+      "type": "tableau",
+      "sous": "fs-05a",
+      "titre": "Dérogations facultatives (options)",
+      "colonnes": [
+       "Personne",
+       "Droit commun",
+       "Option et conséquences"
+      ],
+      "lignes": [
+       [
+        "Enfant mineur célibataire ayant des revenus ; enfant infirme majeur sans foyer distinct",
+        "À charge, imposé avec les parents",
+        "Imposition distincte sur demande des parents s'il a des revenus propres : il n'est plus à charge"
+       ],
+       [
+        "Enfant majeur célibataire de moins de 21 ans, ou de moins de 25 ans s'il est étudiant",
+        "Imposé séparément ; les parents peuvent lui verser une pension déductible chez eux, imposable chez lui : 6 368 € max (enfant hors du toit, justificatif obligatoire) ou 3 968 € en nature (logé, nourri sous le même toit)",
+        "Rattachement sur demande de l'enfant avec accord des parents : à charge (revenus ajoutés, compte dans les parts) ; pas de déduction de pension ; option annuelle et irrévocable"
+       ],
+       [
+        "Enfant marié, pacsé ou chargé de famille : moins de 21 ans, moins de 25 ans s'il étudie, ou infirme",
+        "Imposé séparément",
+        "Rattachement du ménage entier (global, annuel) : revenus ajoutés ; pas de déduction de pension ; pas de part en plus mais abattement de 6 674 € par personne rattachée (13 348 € pour le couple) sur le revenu global ; prorata en garde alternée"
+       ],
+       [
+        "Autre personne vivant sous le même toit et titulaire de la carte d'invalidité (parent ou non)",
+        "Imposée séparément",
+        "Rattachement possible : à charge, revenus ajoutés, compte dans le quotient familial"
+       ]
+      ],
+      "source": "Ch. 19, III.2",
+      "tombe": [
+       "fs-2021-d4-q4.1",
+       "fs-2023-d3-q3.1",
+       "fs-sz-d2-q1"
+      ]
+     },
+     {
+      "id": "b16",
+      "type": "piege",
+      "sous": "fs-05a",
+      "texte": "Rattachement OU pension alimentaire, jamais les deux. Un enfant marié rattaché ne donne pas de part : seulement un abattement par personne.",
+      "source": "Ch. 19, III.2",
+      "tombe": [
+       "fs-2021-d4-q4.1",
+       "fs-2023-d3-q3.1",
+       "fs-sz-d2-q1"
+      ]
+     },
+     {
+      "id": "b17",
+      "type": "exemple",
+      "sous": "fs-05a",
+      "titre": "Application 2 (partie pratique) : Mallet",
+      "texte": "Famille Mallet. Sans option, 3 foyers : les parents + Vincent (17 ans, moins de 18 ans au 1er janvier) ; Paul (23 ans, étudiant, marié) et son épouse ; Éléonore (20 ans, étudiante). Options : Paul (avec son ménage) et Éléonore, étudiants de moins de 25 ans, peuvent demander le rattachement. Catégories : rémunération de professeur 48 500 € → TS ; honoraires de conseil → BNC ; kiné 45 000 € → BNC ; salaire de Paul 1 300 × 12 = 15 600 € → TS ; pension d'Éléonore 1 200 × 12 = 14 400 € → TS (pensions) ; vente de toiles 2 500 € → BNC ; salaire de Vincent 2 000 € → TS.",
+      "source": "Ch. 19, pratique"
+     },
+     {
+      "id": "b18",
+      "type": "exemple",
+      "sous": "fs-05a",
+      "titre": "Application 3 (partie pratique) : Allain",
+      "texte": "Famille Allain. Sans option, 4 foyers : parents + Jérôme (16 ans) = 2,5 parts ; Isabelle (24 ans, étudiante) = 1 part ; Laurent (22 ans, intérimaire, non marié) avec ou sans son enfant = 1 ou 1,5 part ; sa concubine = 1,5 ou 1 part (l'enfant compte chez l'un ou l'autre). Option : Isabelle peut être rattachée (étudiante < 25 ans) → foyer des parents à 3 parts et ses revenus (4 500 €) ajoutés. Laurent (> 21 ans, non étudiant) ne peut pas être rattaché.",
+      "source": "Ch. 19, pratique"
+     }
+    ],
+    "source": "Ch. 19, III"
+   },
+   {
+    "titre": "Ch. 19 · III. Personnes modestes et nombre de parts",
+    "blocs": [
+     {
+      "id": "b19",
+      "type": "regle",
+      "sous": "fs-05a",
+      "titre": "Exonération des personnes modestes",
+      "texte": "Pas de paiement si l'IR est inférieur à 61 € hors crédits d'impôt (franchise : dispense de paiement, la personne reste imposable). Pas d'impôt si le revenu imposable n'excède pas la limite de la tranche à 0 %.",
+      "source": "Ch. 19, IV"
+     },
+     {
+      "id": "b20",
+      "type": "regle",
+      "sous": "fs-05a",
+      "titre": "Nombre de parts",
+      "texte": "Célibataire, divorcé ou veuf sans enfant : 1 part ; couple marié ou pacsé : 2 parts ; les 2 premières personnes à charge : 1/2 part chacune ; la 3e et les suivantes : 1 part chacune.",
+      "source": "Ch. 19, V",
+      "tombe": [
+       "fs-2021-d4-q4.1",
+       "fs-2023-d3-q3.1",
+       "fs-2024nc-d3-q3.1",
+       "fs-2025-d3-q3.3",
+       "fs-sz-d2-q1"
+      ]
+     },
+     {
+      "id": "b21",
+      "type": "tableau",
+      "sous": "fs-05a",
+      "titre": "Nombre de parts",
+      "colonnes": [
+       "Situation",
+       "0 à charge",
+       "1",
+       "2",
+       "3",
+       "4",
+       "Au-delà"
+      ],
+      "lignes": [
+       [
+        "Marié ou pacsé",
+        "2",
+        "2,5",
+        "3",
+        "4",
+        "5",
+        "+1 par personne"
+       ],
+       [
+        "Veuf",
+        "1",
+        "1,5",
+        "2",
+        "3",
+        "4",
+        "+1 par personne"
+       ],
+       [
+        "Célibataire ou divorcé",
+        "1",
+        "1,5",
+        "2",
+        "3",
+        "4",
+        "+1 par personne"
+       ]
+      ],
+      "source": "Ch. 19, V",
+      "tombe": [
+       "fs-2021-d4-q4.1",
+       "fs-2023-d3-q3.1",
+       "fs-2024nc-d3-q3.1",
+       "fs-2025-d3-q3.3",
+       "fs-sz-d2-q1"
+      ]
+     },
+     {
+      "id": "b22",
+      "type": "liste",
+      "sous": "fs-05a",
+      "titre": "Demi-part supplémentaire",
+      "items": [
+       "Personne du foyer titulaire de la carte d'invalidité ou d'ancien combattant",
+       "Contribuable vivant seul avec au moins une personne à charge (parent isolé)",
+       "En cas de séparation ou divorce, l'avantage est partagé entre les parents"
+      ],
+      "source": "Ch. 19, V",
+      "tombe": [
+       "fs-2021-d4-q4.1",
+       "fs-2023-d3-q3.1",
+       "fs-2024nc-d3-q3.1",
+       "fs-2025-d3-q3.3",
+       "fs-sz-d2-q1"
+      ]
+     }
+    ],
+    "source": "Ch. 19, IV et V"
+   },
+   {
+    "titre": "Ch. 19 · IV. Base d'imposition et revenu imposable",
+    "blocs": [
+     {
+      "id": "b23",
+      "type": "definition",
+      "sous": "fs-05a",
+      "titre": "Revenu global, net, disponible",
+      "texte": "Global : somme des revenus catégoriels (positifs ou négatifs) de tous les membres du foyer sur l'année civile, certains déficits n'étant reportables que sur la même catégorie. Net : déduction des dépenses engagées pour acquérir ou conserver le revenu (art. 13 CGI). Disponible : imposable dès que le bénéficiaire peut le percevoir (fait générateur = date de disponibilité).",
+      "source": "Ch. 19, VI.1"
+     },
+     {
+      "id": "b24",
+      "type": "regle",
+      "sous": "fs-05a",
+      "titre": "Fait générateur",
+      "texte": "Exceptions à la disponibilité : les BIC sont imposables dès qu'ils sont acquis (rattachés à l'exercice) ; les revenus mobiliers seulement après leur perception.",
+      "article": "CGI art. 13",
+      "source": "Ch. 19, VI.1"
+     },
+     {
+      "id": "b25",
+      "type": "exemple",
+      "sous": "fs-05a",
+      "titre": "Exemple Blick",
+      "texte": "M. Blick (2 400 €/mois + prime de fin d'année 1 000 €) n'a pas reçu son salaire de décembre ni la prime : imposables l'année suivante. Mme Blick (1 800 €/mois) a reçu son chèque le 28/12, remis en banque le 2/01 : imposable cette année (disponible). Loyer du 4e trimestre reçu le 10/01 : imposable l'année suivante.",
+      "source": "Ch. 19, VI.1"
+     },
+     {
+      "id": "b26",
+      "type": "regle",
+      "sous": "fs-05a",
+      "titre": "Déficits catégoriels",
+      "texte": "Le déficit d'un membre du foyer dans une catégorie s'impute d'abord sur les revenus de même nature des autres membres la même année, puis sur le revenu global (si la catégorie le permet), avant les charges déductibles. Le reliquat se reporte sur le revenu global des 6 années suivantes, puis est perdu.",
+      "source": "Ch. 19, VI.2",
+      "tombe": [
+       "fs-2024nc-d3-q3.1",
+       "fs-2024nc-d3-q3.2",
+       "fs-sz27-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b27",
+      "type": "exemple",
+      "sous": "fs-05a",
+      "titre": "Exemple Dimet",
+      "texte": "M. Dimet : bénéfice BIC 57 400 € ; Mme Dimet : déficit commercial 62 800 € ; BIC du foyer = 57 400 − 62 800 = − 5 400 €. Fils de 24 ans étudiant rattaché, salaire 15 000 € : imposable 15 000 − 5 400 = 9 600 €.",
+      "source": "Ch. 19, VI.2"
+     },
+     {
+      "id": "b28",
+      "type": "etapes",
+      "sous": "fs-05a",
+      "titre": "Synthèse : du revenu brut au revenu imposable",
+      "etapes": [
+       "1. Revenu net catégoriel = revenu brut − frais professionnels − abattements de la catégorie",
+       "2. Revenu brut global (RBG) = somme des revenus nets catégoriels (BIC + RCM + RF + BNC + BA + PV + TS…), après imputation des déficits",
+       "3. Revenu net global (RNG) = RBG − charges déductibles limitativement énumérées − déficits déductibles",
+       "4. Revenu net imposable (R) = RNG − abattements spécifiques (enfants mariés ou chargés de famille rattachés, personnes âgées ou invalides modestes)"
+      ],
+      "source": "Ch. 19, VI.2",
+      "tombe": [
+       "fs-2024nc-d3-q3.2",
+       "fs-sz27-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b29",
+      "type": "retenir",
+      "sous": "fs-05a",
+      "texte": "Le revenu imposable est « GFA » : global, familial, annuel.",
+      "source": "Ch. 19, VI.2"
+     }
+    ],
+    "source": "Ch. 19, VI"
+   },
+   {
+    "titre": "Ch. 19 · V. Calcul de l'impôt brut",
+    "blocs": [
+     {
+      "id": "b30",
+      "type": "formule",
+      "sous": "fs-05a",
+      "titre": "Quotient familial",
+      "formule": "QF = R / N",
+      "termes": [
+       [
+        "R",
+        "revenu net imposable"
+       ],
+       [
+        "N",
+        "nombre de parts"
+       ]
+      ],
+      "exemple": "Komun : 55 950 / 3 = 18 650 €",
+      "source": "Ch. 19, VII",
+      "tombe": [
+       "fs-2021-d4-q4.1",
+       "fs-2023-d3-q3.1",
+       "fs-2024nc-d3-q3.1",
+       "fs-2025-d3-q3.3",
+       "fs-sz-d2-q1"
+      ]
+     },
+     {
+      "id": "b31",
+      "type": "tableau",
+      "sous": "fs-05a",
+      "titre": "Barème du cours (présenté comme « barème 2024 sur les revenus 2023 »), pour 1 part",
+      "colonnes": [
+       "Tranche du QF",
+       "Taux"
+      ],
+      "lignes": [
+       [
+        "Jusqu'à 11 294 €",
+        "0 %"
+       ],
+       [
+        "De 11 294 € à 28 797 €",
+        "11 %"
+       ],
+       [
+        "De 28 797 € à 82 341 €",
+        "30 %"
+       ],
+       [
+        "De 82 341 € à 177 106 €",
+        "41 %"
+       ],
+       [
+        "Au-delà de 177 106 €",
+        "45 %"
+       ]
+      ],
+      "texte": "La colonne « calcul » du cours utilise les bornes d'un ancien barème (10 084 / 25 710 / 73 516 / 158 122), reprises dans la partie pratique : voir les points douteux.",
+      "source": "Ch. 19, VII"
+     },
+     {
+      "id": "b32",
+      "type": "definition",
+      "sous": "fs-05a",
+      "titre": "Taux marginal d'imposition (TMI)",
+      "texte": "Taux de la tranche la plus haute atteinte par le quotient familial. Tous les revenus ne sont pas imposés à ce taux.",
+      "source": "Ch. 19, VII"
+     },
+     {
+      "id": "b33",
+      "type": "etapes",
+      "sous": "fs-05a",
+      "titre": "Méthode additive",
+      "etapes": [
+       "1. Calculer le QF = R / N",
+       "2. Calculer l'impôt de chaque tranche jusqu'au QF (largeur de tranche × taux) et additionner",
+       "3. Multiplier le total par N",
+       "4. Arrondir à l'euro"
+      ],
+      "source": "Ch. 19, VII"
+     },
+     {
+      "id": "b34",
+      "type": "etapes",
+      "sous": "fs-05a",
+      "titre": "Méthode directe",
+      "etapes": [
+       "Appliquer la formule de la tranche du TMI fournie par l'administration : I = R × TMI − constante × N"
+      ],
+      "source": "Ch. 19, VII"
+     },
+     {
+      "id": "b35",
+      "type": "exemple",
+      "sous": "fs-05a",
+      "titre": "Application 4 (partie pratique) : Sélib",
+      "texte": "Barème de la partie pratique (0 % jusqu'à 10 084 € ; 11 % jusqu'à 25 710 € ; 30 % jusqu'à 73 516 €). M. Sélib, célibataire, R = 32 000 €, 1 part : (25 710 − 10 084) × 11 % = 15 626 × 11 % = 1 718,86 € ; (32 000 − 25 710) × 30 % = 6 290 × 30 % = 1 887 € ; IR = 3 605,86 € ≈ 3 606 € ; TMI 30 %. Directe : 32 000 × 0,30 − 5 994,14 × 1 = 3 605,86 €.",
+      "source": "Ch. 19, pratique"
+     },
+     {
+      "id": "b36",
+      "type": "exemple",
+      "sous": "fs-05a",
+      "titre": "Application 4 (partie pratique) : Komun",
+      "texte": "M. et Mme Komun, mariés, 2 enfants mineurs, R = 55 950 €, 3 parts, QF = 18 650 € : (18 650 − 10 084) × 11 % = 8 566 × 11 % = 942,26 € ; × 3 = 2 826,78 € ≈ 2 827 € ; TMI 11 %. Directe : 55 950 × 0,11 − 1 109,24 × 3 = 2 826,78 €.",
+      "source": "Ch. 19, pratique"
+     }
+    ],
+    "source": "Ch. 19, VII"
+   },
+   {
+    "titre": "Ch. 19 · VI. Prélèvements sociaux",
+    "blocs": [
+     {
+      "id": "b37",
+      "type": "definition",
+      "sous": "fs-05a",
+      "titre": "Prélèvements sociaux",
+      "texte": "Taxes obligatoires sur les revenus d'activité et de remplacement et sur les revenus du patrimoine et de placement, qui financent notamment la sécurité sociale et les retraites : CSG, CRDS, prélèvement de solidarité (PS), Casa, prélèvement social. Taux proportionnels ; nature de prélèvements fiscaux.",
+      "source": "Ch. 19, VIII"
+     },
+     {
+      "id": "b38",
+      "type": "regle",
+      "sous": "fs-05a",
+      "titre": "Champ, assiette, déductibilité",
+      "texte": "CSG et CRDS : sur l'ensemble des revenus (activité, remplacement, patrimoine). PS : en plus, uniquement sur les revenus du capital. Assiette en général = base de l'IR. Recouvrement le plus souvent par retenue à la source. Seule une fraction de la CSG (6,8 %) est, dans certains cas, déductible du revenu imposable ; le reste ne l'est pas.",
+      "source": "Ch. 19, VIII",
+      "tombe": [
+       "fs-2023-d3-q3.2"
+      ]
+     },
+     {
+      "id": "b39",
+      "type": "tableau",
+      "sous": "fs-05a",
+      "titre": "Taux des prélèvements sociaux",
+      "colonnes": [
+       "",
+       "Salaires et revenus non salariaux",
+       "Revenus de remplacement",
+       "Revenus du capital"
+      ],
+      "lignes": [
+       [
+        "CSG",
+        "9,2 %",
+        "Retraite, invalidité 8,3 % ; chômage 6,2 % (3,8 % ou 4,2 % sous conditions de ressources)",
+        "9,2 %"
+       ],
+       [
+        "CRDS",
+        "0,5 %",
+        "0,5 %",
+        "0,5 %"
+       ],
+       [
+        "PS",
+        "—",
+        "—",
+        "7,5 %"
+       ],
+       [
+        "Total",
+        "9,7 %",
+        "Entre 4,3 % et 8,8 %",
+        "17,2 %"
+       ]
+      ],
+      "source": "Ch. 19, VIII"
+     }
+    ],
+    "source": "Ch. 19, VIII"
+   },
+   {
+    "titre": "Ch. 20 · I. Traitements et salaires (TS)",
+    "blocs": [
+     {
+      "id": "b40",
+      "type": "regle",
+      "sous": "fs-05b",
+      "titre": "Principe",
+      "texte": "Les TS sont imposables quels que soient leur dénomination, leur mode de calcul (primes, commissions…), leur forme et leur mode de paiement (numéraire ou nature).",
+      "source": "Ch. 20, I.1"
+     },
+     {
+      "id": "b41",
+      "type": "liste",
+      "sous": "fs-05b",
+      "titre": "Revenus d'activité imposables en TS",
+      "items": [
+       "Rémunérations des salariés (lien de subordination : contrat de travail ou statut de fonctionnaire)",
+       "Salaire du conjoint de l'exploitant individuel, s'il est déductible du bénéfice et soumis à cotisations",
+       "Revenus des personnes privées d'emploi : chômage (ARE), indemnités journalières de maladie, maternité…",
+       "Rémunérations de certains dirigeants : président du CA et DG (SA classique), membres du directoire, gérants minoritaires et associés non gérants de SARL",
+       "Dirigeants de l'art. 62 du CGI : gérants majoritaires de SARL, associés de sociétés de personnes soumises à l'IS"
+      ],
+      "source": "Ch. 20, I.1",
+      "tombe": [
+       "fs-sz27-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b42",
+      "type": "definition",
+      "sous": "fs-05b",
+      "titre": "Avantages en nature",
+      "texte": "Biens ou services fournis par l'employeur gratuitement ou à prix inférieur à leur valeur réelle ; imposables comme le salaire. Repas : forfait de 5 € (salaires 2023). Logement : forfait selon la rémunération et le nombre de pièces, ou valeur cadastrale (option de l'employeur). Véhicule de fonction (usage privé) : dépenses réelles ou forfait (option de l'employeur).",
+      "source": "Ch. 20, I.1"
+     },
+     {
+      "id": "b43",
+      "type": "tableau",
+      "sous": "fs-05b",
+      "titre": "Revenus exonérés d'IR (restent en principe soumis aux prélèvements sociaux)",
+      "colonnes": [
+       "Revenu",
+       "Exonération",
+       "Observations"
+      ],
+      "lignes": [
+       [
+        "Heures supplémentaires (privé hors dirigeants, public)",
+        "Totale",
+        "7 500 € par an et par salarié"
+       ],
+       [
+        "Prestations familiales",
+        "Totale",
+        "Allocations familiales, de parent isolé, logement, complément familial, rentrée scolaire, APA, jeune enfant…"
+       ],
+       [
+        "Indemnités de sécurité sociale",
+        "Totale (longue maladie) ou partielle",
+        "Partielle : dans la limite du SMIC annuel (18 473 € revenus 2020 ; 18 655 € en 2021)"
+       ],
+       [
+        "Salaire des apprentis",
+        "Partielle",
+        "Limite du SMIC annuel (18 473 € en 2020 ; 19 744 € en 2022)"
+       ],
+       [
+        "Salaires de lycéens et étudiants",
+        "Totale",
+        "Stages obligatoires de moins de 3 mois ; jeunes de moins de 26 ans au 1er janvier : limite de 3 SMIC mensuels (4 618 € en 2020 ; 4 664 € en 2021)"
+       ],
+       [
+        "Allocations pour frais d'emploi",
+        "Totale",
+        "Non cumulées avec les frais réels, couvrant des dépenses d'emploi réellement supportées ; indemnités kilométriques imposables au-delà du barème 7 CV ; jamais pour les indemnités forfaitaires des dirigeants"
+       ],
+       [
+        "Participation, abondement PEE",
+        "Totale (blocage 5 ans) ; 50 % (blocage 3 ans)",
+        "Sous condition d'indisponibilité"
+       ],
+       [
+        "Indemnités de fin d'activité",
+        "Totale : licenciement dans un PSE (économique), dommages et intérêts pour licenciement abusif ; partielle : licenciement hors PSE et hors départ volontaire, mise à la retraite ou préretraite",
+        ""
+       ],
+       [
+        "Prime exceptionnelle de pouvoir d'achat",
+        "Totale",
+        "Dans la limite de 3 SMIC ; « en 2023, totalement imposable »"
+       ]
+      ],
+      "source": "Ch. 20, I.1",
+      "tombe": [
+       "fs-2025-d3-q3.1"
+      ]
+     },
+     {
+      "id": "b44",
+      "type": "tableau",
+      "sous": "fs-05b",
+      "titre": "Exonérations de CSG et de CRDS",
+      "colonnes": [
+       "Revenu",
+       "CSG",
+       "CRDS"
+      ],
+      "lignes": [
+       [
+        "Allocation aux adultes handicapés",
+        "Oui",
+        "Oui"
+       ],
+       [
+        "Allocation de veuvage",
+        "Oui",
+        "Oui"
+       ],
+       [
+        "Chômage et préretraite",
+        "Non",
+        "Oui sous conditions"
+       ],
+       [
+        "Allocations de logement",
+        "Non",
+        "Oui"
+       ],
+       [
+        "Bourses d'étudiants (sous conditions de ressources)",
+        "Oui",
+        "Oui"
+       ],
+       [
+        "Aides sociales",
+        "Oui",
+        "Oui"
+       ],
+       [
+        "Prestations familiales",
+        "Non",
+        "Oui"
+       ]
+      ],
+      "source": "Ch. 20, I.1"
+     },
+     {
+      "id": "b45",
+      "type": "regle",
+      "sous": "fs-05b",
+      "titre": "Assiette",
+      "texte": "Revenu net imposable TS = rémunérations non exonérées mises à disposition dans l'année (revenu brut) − cotisations sociales et autres charges déductibles − frais professionnels.",
+      "source": "Ch. 20, I.2",
+      "tombe": [
+       "fs-2021-d3-q3.1",
+       "fs-2024-d3-q3.1",
+       "fs-2024nc-d3-q3.2",
+       "fs-2025-d3-q3.1",
+       "fs-sz27-d2-q2.1"
+      ]
+     },
+     {
+      "id": "b46",
+      "type": "liste",
+      "sous": "fs-05b",
+      "titre": "Cotisations sociales (retraite, prévoyance)",
+      "items": [
+       "Régimes légalement obligatoires : entièrement déductibles (y compris rachats volontaires)",
+       "Régimes conventionnellement obligatoires, retraite supplémentaire et prévoyance complémentaire obligatoires : déductibles sous conditions et limites",
+       "Régimes facultatifs : en principe non déductibles"
+      ],
+      "source": "Ch. 20, I.2"
+     },
+     {
+      "id": "b47",
+      "type": "regle",
+      "sous": "fs-05b",
+      "titre": "CSG et CRDS sur les salaires",
+      "texte": "CSG et CRDS sont calculées sur 98,25 % du salaire brut (abattement de 1,75 % pour frais professionnels sur salaires et chômage ; montant total pour les autres éléments). Remboursements de frais exclus. CSG 9,2 % dont 2,4 % non déductibles ; CRDS 0,5 % non déductible. Retenues par l'employeur et reversées à l'Urssaf.",
+      "source": "Ch. 20, I.2"
+     },
+     {
+      "id": "b48",
+      "type": "regle",
+      "sous": "fs-05b",
+      "titre": "Intérêts d'emprunts (texte du cours)",
+      "texte": "Au régime réel, les intérêts d'emprunts contractés pour acheter un logement loué, et les frais d'emprunt, sont déductibles des revenus fonciers ; seules les sommes payées dans l'année et justifiées.",
+      "source": "Ch. 20, I.2"
+     },
+     {
+      "id": "b49",
+      "type": "regle",
+      "sous": "fs-05b",
+      "titre": "Frais professionnels : 10 % ou frais réels",
+      "texte": "Deux systèmes exclusifs, choix annuel et individuel. Par défaut, déduction forfaitaire de 10 % du revenu brut (après cotisations sociales et intérêts d'emprunts), plafonnée à 13 522 € et au minimum de 472 € (revenus 2022). Pensions de retraite et rentes : abattement de 10 % plafonné à 3 912 €, minimum 394 €. Sur option, frais réels justifiés (déplacements, repas, documentation, véhicule…) : les allocations forfaitaires et remboursements de frais deviennent alors imposables.",
+      "source": "Ch. 20, I.2",
+      "tombe": [
+       "fs-2021-d3-q3.1",
+       "fs-2024-d3-q3.1",
+       "fs-2024nc-d3-q3.2",
+       "fs-2025-d3-q3.1",
+       "fs-sz27-d2-q2.1"
+      ]
+     },
+     {
+      "id": "b50",
+      "type": "piege",
+      "sous": "fs-05b",
+      "texte": "Opter pour les frais réels oblige à réintégrer les allocations forfaitaires pour frais : comparer (salaire − 10 %) et (salaire + allocations − frais réels).",
+      "source": "Ch. 20, I.2",
+      "tombe": [
+       "fs-2021-d3-q3.1",
+       "fs-2024-d3-q3.1",
+       "fs-2024nc-d3-q3.2",
+       "fs-2025-d3-q3.1",
+       "fs-sz27-d2-q2.1"
+      ]
+     },
+     {
+      "id": "b51",
+      "type": "tableau",
+      "sous": "fs-05b",
+      "titre": "Barème kilométrique (véhicule personnel ; frais justifiés limités au barème 7 CV ; « ces montants changent tous les ans, ne pas apprendre par cœur »)",
+      "colonnes": [
+       "Puissance",
+       "Jusqu'à 5 000 km",
+       "5 001 à 20 000 km",
+       "Au-delà de 20 000 km"
+      ],
+      "lignes": [
+       [
+        "3 CV et moins",
+        "d × 0,456",
+        "d × 0,273 + 915",
+        "d × 0,318"
+       ],
+       [
+        "4 CV",
+        "d × 0,523",
+        "d × 0,294 + 1 147",
+        "d × 0,342"
+       ],
+       [
+        "5 CV",
+        "d × 0,548",
+        "d × 0,308 + 1 200",
+        "d × 0,368"
+       ],
+       [
+        "6 CV",
+        "d × 0,574",
+        "d × 0,323 + 1 256",
+        "d × 0,386"
+       ],
+       [
+        "7 CV et plus",
+        "d × 0,601",
+        "d × 0,340 + 1 301",
+        "d × 0,445"
+       ]
+      ],
+      "source": "Ch. 20, I.2"
+     },
+     {
+      "id": "b52",
+      "type": "exemple",
+      "sous": "fs-05b",
+      "titre": "Application 1 (partie pratique) : Grant",
+      "texte": "M. Grant : salaire 140 000 € ; intéressement 15 870 € placé sur le PEE (exonéré) ; allocation pour frais 800 €/mois. Mme Grant : salaire 27 392 € + chômage 16 230 € = 43 622 € imposables ; indemnité de licenciement 20 000 € dans un PSE et prestations familiales 2 788 € exonérées. Jours travaillés : 5 × (52 − 5) = 235 j ; km pro : 235 × 85 × 2 = 39 950 km. Frais réels : km 39 950 × 0,405 = 16 179,75 ; péages 235 × 2 × 4,5 = 2 115 ; repas 235 × (19 − 4,90) = 3 313,50 ; documentation 775 + 528 = 1 303 ; intérêts 1 750 × 39 950 / 48 000 = 1 456,51 ; total 24 368 €. Forfait : 140 000 − 12 652 (plafond) = 127 348 € ; réel : 140 000 − 24 368 + 9 600 = 125 232 € → frais réels. Mme : 43 622 − 4 362 = 39 260 €. TS du foyer : 164 492 € (le cours écrit ensuite 164 292 €).",
+      "source": "Ch. 20, pratique"
+     },
+     {
+      "id": "b53",
+      "type": "regle",
+      "sous": "fs-05b",
+      "titre": "Rémunération des dirigeants",
+      "texte": "Relèvent des TS : PDG et gérants minoritaires de SARL (salariés fiscalement, bien que mandataires), dirigeants de l'art. 62 (gérants majoritaires, associés de sociétés de personnes à l'IS). Frais des dirigeants : remboursements de frais réels justifiés exonérés s'ils ne sont pas déduits en frais professionnels ; indemnités et allocations forfaitaires toujours imposables. Les ex-jetons de présence sont soumis au PFU (ch. 21).",
+      "source": "Ch. 20, I.3",
+      "tombe": [
+       "fs-2024-d3-q3.1"
+      ]
+     },
+     {
+      "id": "b54",
+      "type": "regle",
+      "sous": "fs-05b",
+      "titre": "Pensions et rentes",
+      "texte": "Sont des TS : pensions de retraite et d'invalidité, pensions alimentaires obligatoires, rentes viagères et certaines rentes temporaires. Exceptions : pensions d'anciens combattants exonérées ; pensions et rentes à titre gratuit : abattement de 10 % (minimum 394 € par pension, maximum 3 858 € pour le foyer, revenus 2020) ; rentes viagères à titre onéreux : imposées sur une fraction selon l'âge du crédirentier (réduction de 30 % à 70 %).",
+      "source": "Ch. 20, I.4"
+     },
+     {
+      "id": "b55",
+      "type": "regle",
+      "sous": "fs-05b",
+      "titre": "Prélèvements sociaux sur les pensions",
+      "texte": "CSG et CRDS sur le montant brut des pensions, sauf : personnes exonérées d'IR, pensions militaires, pensions alimentaires légales ou judiciaires, revenus des jeunes (apprentis, stagiaires, boursiers).",
+      "source": "Ch. 20, I.4"
+     },
+     {
+      "id": "b56",
+      "type": "tableau",
+      "sous": "fs-05b",
+      "titre": "Taux sur les revenus de remplacement",
+      "colonnes": [
+       "",
+       "Déductible",
+       "Non déductible",
+       "Total"
+      ],
+      "lignes": [
+       [
+        "Pensions de retraite et d'invalidité : CSG",
+        "5,9 %",
+        "2,4 %",
+        "8,3 %"
+       ],
+       [
+        "CRDS",
+        "—",
+        "0,5 %",
+        "0,5 %"
+       ],
+       [
+        "Total pensions (cours : « 5,0 % »)",
+        "5,9 %",
+        "2,9 %",
+        "8,8 %"
+       ],
+       [
+        "Autres revenus : CSG",
+        "3,8 %",
+        "2,4 %",
+        "6,2 %"
+       ],
+       [
+        "CRDS",
+        "—",
+        "0,5 %",
+        "0,5 %"
+       ],
+       [
+        "Total autres",
+        "3,8 %",
+        "2,9 %",
+        "6,7 %"
+       ]
+      ],
+      "source": "Ch. 20, I.4"
+     },
+     {
+      "id": "b57",
+      "type": "exemple",
+      "sous": "fs-05b",
+      "titre": "Application 4 (partie pratique) : Livron",
+      "texte": "Mme Livron, 66 ans lors de la vente en viager (2019) : rente 6 565 € imposée sur 40 % = 2 626 €. Pensions : 2 248 × 12 = 26 976 € et 2 432 × 12 = 29 184 € = 56 160 € ; abattement 10 % plafonné à 3 858 € → 52 302 € ; + rente 2 626 = 54 928 € ; 2 parts ; IR = 54 928 × 0,30 − 5 994,14 × 2 = 4 490 €. Charles (apprenti) et Marisa : (19 870 + 10 200) − 10 % = 17 883 + 9 180 = 27 063 € ; 2,5 parts ; IR = 27 063 × 0,11 − 1 109,24 × 2,5 = 204 €. Rattachement du ménage : 54 928 + 27 063 − 3 × 5 959 = 64 114 € ; 2 parts ; IR = 7 246 €. Déclarations séparées (4 490 + 204 = 4 694 €) plus favorables de 2 552 €.",
+      "source": "Ch. 20, pratique"
+     }
+    ],
+    "source": "Ch. 20 (fichier prof : ch. 21), I"
+   },
+   {
+    "titre": "Ch. 20 · II. Bénéfices non commerciaux (BNC)",
+    "blocs": [
+     {
+      "id": "b58",
+      "type": "tableau",
+      "sous": "fs-05b",
+      "titre": "Activités BNC",
+      "colonnes": [
+       "Catégorie",
+       "Bénéfices"
+      ],
+      "lignes": [
+       [
+        "BNC professionnels",
+        "Professions libérales (avocats, peintres, sculpteurs, ingénieurs, conseils…) ; titulaires de charges et offices (greffiers, notaires…)"
+       ],
+       [
+        "BNC non professionnels",
+        "Activités non rattachables à une autre catégorie : agents commerciaux, gérants libres de succursales, prêtres, guérisseurs, cartomancie… ; profits occasionnels ; sous-location d'immeubles nus ; revenus qualifiés BNC par la loi (droits d'auteur, opérations de bourse, arbitres sportifs)"
+       ]
+      ],
+      "source": "Ch. 20, II.1",
+      "tombe": [
+       "fs-sz-d2-q2"
+      ]
+     },
+     {
+      "id": "b59",
+      "type": "piege",
+      "sous": "fs-05b",
+      "texte": "Restent en TS : médecins ou avocats salariés (subordination) ; écrivains et compositeurs dont les droits d'auteur sont intégralement déclarés par des tiers.",
+      "source": "Ch. 20, II.1"
+     },
+     {
+      "id": "b60",
+      "type": "regle",
+      "sous": "fs-05b",
+      "titre": "Territorialité",
+      "texte": "Domicilié en France : imposé sur tous ses BNC, français et étrangers (sauf convention). Domicilié hors de France : imposé seulement s'il exerce en France une activité non commerciale.",
+      "source": "Ch. 20, II.1"
+     },
+     {
+      "id": "b61",
+      "type": "regle",
+      "sous": "fs-05b",
+      "titre": "Régimes",
+      "texte": "Déclaration contrôlée si recettes > 72 600 € HT, ou sur option pour un régime réel de TVA, ou pour certaines professions (officiers publics ou ministériels). Micro-BNC dans les autres cas, sauf option. Règles particulières : sportifs, médecins conventionnés, auteurs, artistes.",
+      "source": "Ch. 20, II.1",
+      "tombe": [
+       "fs-2026-d3-q3.1",
+       "fs-2026-d3-q3.2",
+       "fs-sz-d2-q2",
+       "fs-sz-d2-q3",
+       "fs-sz27-d2-q2.1"
+      ]
+     },
+     {
+      "id": "b62",
+      "type": "regle",
+      "sous": "fs-05b",
+      "titre": "Déclaration contrôlée : bénéfice",
+      "texte": "Comptabilité de caisse : bénéfice = recettes encaissées dans l'année civile (honoraires, commissions, remboursements de frais, récompenses, produits de placements, intérêts de créances ; hors rétrocessions d'honoraires et allocations de frais non remboursés) − dépenses payées (fournitures, personnel, impôts, intérêts…) − amortissements (comme en BIC) des biens professionnels de plus de 500 €. Option pour la comptabilité d'engagement (1 an, reconduction tacite).",
+      "source": "Ch. 20, II.2",
+      "tombe": [
+       "fs-2026-d3-q3.1",
+       "fs-2026-d3-q3.2",
+       "fs-sz-d2-q2",
+       "fs-sz-d2-q3",
+       "fs-sz27-d2-q2.1"
+      ]
+     },
+     {
+      "id": "b63",
+      "type": "liste",
+      "sous": "fs-05b",
+      "titre": "Déclaration contrôlée : TVA, obligations, plus-values, déficits",
+      "items": [
+       "TVA : comptabilité HT ou TTC au choix ; en TTC, la TVA reversée et la TVA déductible sur immobilisations sont des charges ; en HT, aucune incidence",
+       "Livre-journal des recettes et dépenses + registre des immobilisations et amortissements",
+       "Actif professionnel comme en BIC, sans possibilité de garder les biens à revenus accessoires (5 ou 10 %)",
+       "Plus et moins-values : régime des BIC ; taux global 12,8 % + 17,2 % de prélèvements sociaux = 30 %",
+       "Déficits BNC professionnels : imputables sur le revenu global de l'année, excédent reporté 6 ans ; BNC non professionnels : seulement sur les BNC non professionnels de l'année et des 6 suivantes",
+       "Déclaration 2042 + 2035 avec annexes 2035 A et B, transmises par voie électronique"
+      ],
+      "source": "Ch. 20, II.2",
+      "tombe": [
+       "fs-2026-d3-q3.1",
+       "fs-2026-d3-q3.2",
+       "fs-sz-d2-q2",
+       "fs-sz-d2-q3",
+       "fs-sz27-d2-q2.1"
+      ]
+     },
+     {
+      "id": "b64",
+      "type": "tableau",
+      "sous": "fs-05b",
+      "titre": "Micro-BNC",
+      "colonnes": [
+       "Élément",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Conditions",
+        "Recettes annuelles inférieures à 72 600 €"
+       ],
+       [
+        "Imposition",
+        "Abattement forfaitaire de 34 % (minimum 305 €) sur les recettes brutes ; option possible pour le versement libératoire (auto-entrepreneur) : 2,2 % du CA mensuel ou trimestriel"
+       ],
+       [
+        "Obligations",
+        "Recettes brutes portées sur la déclaration de revenus ; document journalier des recettes"
+       ],
+       [
+        "Plus-values",
+        "Comme en déclaration contrôlée"
+       ],
+       [
+        "Option pour la déclaration contrôlée",
+        "2 ans, reconduite tacitement par 2 ans ; avant le 2e jour ouvré suivant le 1er mai de N+1"
+       ]
+      ],
+      "source": "Ch. 20, II.3",
+      "tombe": [
+       "fs-2026-d3-q3.1",
+       "fs-2026-d3-q3.2",
+       "fs-sz-d2-q2",
+       "fs-sz-d2-q3",
+       "fs-sz27-d2-q2.1"
+      ]
+     },
+     {
+      "id": "b65",
+      "type": "exemple",
+      "sous": "fs-05b",
+      "titre": "Application 1 (partie pratique) : Sarabi (BNC)",
+      "texte": "Mme Sarabi, vétérinaire : recettes 68 000 €, rétrocession 6 000 €. Micro-BNC (recettes N-1 < 72 600 €) : (68 000 − 6 000) × 66 % = 40 920 €. Déclaration contrôlée : 62 000 − 24 000 (charges) − 7 000 (local 140 000 / 20) − 2 562 (véhicule : plafond 18 300 × 20 % × 70 % pro ; la part au-delà n'est pas déductible) − 800 (« plus-value à CT 1 200 / 3 × 2/3 ») = 27 638 € ; option pour la déclaration contrôlée plus favorable.",
+      "source": "Ch. 20, pratique"
+     },
+     {
+      "id": "b66",
+      "type": "exemple",
+      "sous": "fs-05b",
+      "titre": "Application 2 (partie pratique) : Laden",
+      "texte": "M. Laden, dentiste : honoraires 98 000 € > 72 600 € → déclaration contrôlée ; BNC 98 000 − 45 000 = 53 000 €. Mme Laden (bonbons) : BIC réel 45 000 − 15 000 = 30 000 € (ou micro-BIC 45 000 × 29 % = 13 050 €). Loyers 450 × 12 × 70 % = 3 780 € (micro-foncier). RNG = 53 000 + 30 000 + 3 780 = 86 780 €. Avec 145 000 € de charges : déficit BNC professionnel − 47 000 € imputable sur le revenu global : − 47 000 + 30 000 + 3 780 = − 13 220 €, reporté sur l'année suivante.",
+      "source": "Ch. 20, pratique"
+     },
+     {
+      "id": "b67",
+      "type": "regle",
+      "sous": "fs-05b",
+      "titre": "Prélèvements sociaux sur les BNC",
+      "texte": "Revenus concernés : tous les revenus professionnels non salariés (indépendants ; BNC, BIC, BA ; commissions, droits d'auteur). Assiette au réel : base de la cotisation d'allocations familiales, avant déduction des cotisations personnelles, des déficits reportés et des moins-values à long terme (et avant la majoration de 25 % en cas de non-adhésion à un OGA). Au micro : recettes − 34 %. CSG 9,2 % dont 2,4 % non déductibles, CRDS 0,5 % non déductible ; recouvrement par l'Urssaf.",
+      "source": "Ch. 20, II.4"
+     }
+    ],
+    "source": "Ch. 20, II"
+   },
+   {
+    "titre": "Ch. 20 · III. Bénéfices agricoles (BA)",
+    "blocs": [
+     {
+      "id": "b68",
+      "type": "regle",
+      "sous": "fs-05b",
+      "titre": "Champ des BA",
+      "texte": "Exploitation de biens ruraux (culture, élevage, forêt…) : propriétaires exploitants, fermiers (le fermage est un revenu foncier pour le propriétaire), membres d'EARL, activités équestres, obtention de nouvelles variétés végétales. Relèvent des BIC : vente au détail en installation permanente, méthodes industrielles, transformation de produits achetés, activités accessoires commerciales ; elles restent en BA si elles sont accessoires (moins de 30 % du CA agricole et moins de 50 000 €).",
+      "source": "Ch. 20, III.1"
+     },
+     {
+      "id": "b69",
+      "type": "tableau",
+      "sous": "fs-05b",
+      "titre": "Régimes selon la moyenne triennale des recettes",
+      "colonnes": [
+       "Moyenne des recettes",
+       "Régime",
+       "Option"
+      ],
+      "lignes": [
+       [
+        "≤ 85 800 €",
+        "Micro-BA",
+        "Réel simplifié ou normal"
+       ],
+       [
+        "De 85 800 € à 365 000 €",
+        "Réel simplifié",
+        "Réel normal"
+       ],
+       [
+        "> 365 000 €",
+        "Réel normal",
+        "Aucune"
+       ]
+      ],
+      "texte": "Option pour 2 ans, reconduite tacitement sauf renonciation avant le 1er février suivant la période. Le cours écrit TTC dans le tableau, HT dans la synthèse ; l'application Vot divise par 1,2.",
+      "source": "Ch. 20, III.1"
+     },
+     {
+      "id": "b70",
+      "type": "tableau",
+      "sous": "fs-05b",
+      "titre": "Micro-BA",
+      "colonnes": [
+       "Élément",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Bénéfice",
+        "Moyenne triennale des recettes − abattement de 87 % (minimum 305 €), hors plus-values"
+       ],
+       [
+        "Plus-values",
+        "Régime des plus-values professionnelles des BIC"
+       ],
+       [
+        "Activités accessoires BIC ou BNC",
+        "Règles propres : abattement de 71 %, 50 % ou 34 %"
+       ],
+       [
+        "Déclaration",
+        "Recettes de l'année et des 2 précédentes + plus et moins-values sur la 2042 et 2042 C pro, avant le 14 mai"
+       ],
+       [
+        "Comptabilité",
+        "Détail journalier des recettes ; conservation des justificatifs"
+       ]
+      ],
+      "source": "Ch. 20, III.2"
+     },
+     {
+      "id": "b71",
+      "type": "regle",
+      "sous": "fs-05b",
+      "titre": "Régimes réels",
+      "texte": "Résultat comme en BIC (comptabilité d'engagement), avec des particularités d'actif (terres, animaux). Réel simplifié : évaluations simplifiées, comptabilité de trésorerie possible, déclaration 2139-SD ; réel normal : 2143-SD ; au plus tard le 2e jour ouvré suivant le 1er mai. OGA : mêmes effets qu'en BIC (plus de majoration en 2023). Régimes de faveur : abattement jeunes agriculteurs, déduction pour investissement, pour aléas. Retard ou défaut de déclaration : majoration de 10 %, intérêt de retard, évaluation d'office après mise en demeure.",
+      "source": "Ch. 20, III.3"
+     },
+     {
+      "id": "b72",
+      "type": "tableau",
+      "sous": "fs-05b",
+      "titre": "Déduction pour épargne de précaution (DEP), régime réel, par exercice de 12 mois",
+      "colonnes": [
+       "Bénéfice imposable",
+       "Plafond de la DEP"
+      ],
+      "lignes": [
+       [
+        "< 27 000 €",
+        "Montant du bénéfice"
+       ],
+       [
+        "27 000 € à 50 000 €",
+        "27 000 € + 30 % au-delà de 27 000 €"
+       ],
+       [
+        "50 000 € à 75 000 €",
+        "33 900 € + 20 % au-delà de 50 000 €"
+       ],
+       [
+        "75 000 € à 100 000 €",
+        "38 900 € + 10 % au-delà de 75 000 €"
+       ],
+       [
+        "> 100 000 €",
+        "41 400 €"
+       ]
+      ],
+      "texte": "Condition : épargne monétaire de 50 % à 100 % de la déduction. Utilisation dans les 10 exercices suivants pour des dépenses professionnelles, sans autre condition.",
+      "source": "Ch. 20, III.3"
+     },
+     {
+      "id": "b73",
+      "type": "regle",
+      "sous": "fs-05b",
+      "titre": "Déficits, crédits d'impôt, prélèvements sociaux",
+      "texte": "Déficits agricoles : d'abord sur les BA des autres membres du foyer ; puis sur les autres revenus nets du foyer si ceux-ci n'excèdent pas 119 675 € (revenus 2020), sinon seulement sur les BA des 6 années suivantes. Crédits d'impôt spécifiques (agriculture biologique, remplacement pour congés). Prélèvements sociaux : comme les BNC.",
+      "source": "Ch. 20, III.3",
+      "tombe": [
+       "fs-2024nc-d3-q3.1",
+       "fs-2024nc-d3-q3.2"
+      ]
+     },
+     {
+      "id": "b74",
+      "type": "exemple",
+      "sous": "fs-05b",
+      "titre": "Application 1 (partie pratique) : Sarabi (BA)",
+      "texte": "M. Sarabi, éleveur : moyenne triennale 79 000 € < 85 800 € → micro-BA : 79 000 × 13 % = 10 270 €. Option pour le réel intéressante s'il a des charges supérieures (déficit). RBG le plus favorable du couple : 28 038 + 10 270 = 38 308 € (chiffres du cours).",
+      "source": "Ch. 20, pratique"
+     },
+     {
+      "id": "b75",
+      "type": "exemple",
+      "sous": "fs-05b",
+      "titre": "Application 3 (partie pratique) : Vot",
+      "texte": "M. Vot, viticulteur : moyenne des recettes 2017-2019 : (380 000 + 340 000 + 355 000) / 1,2 / 3 = 298 611 € HT → réel simplifié ; résultat retenu par le cours 298 611 − 180 000 = 118 611 €. Mme Vot, infirmière : 26 000 €. Joëlle (20 ans, rattachable car moins de 21 ans) : 14 000 − 1 400 = 12 600 €. RNG 157 211 €. DEP : bénéfice > 100 000 € → 41 400 € ; 83 000 € déposés à la coopérative (plus de 50 %) → déduction de 41 400 €, à utiliser dans les 10 exercices. Prélèvements sociaux 9,7 % dont 6,8 % de CSG déductible.",
+      "source": "Ch. 20, pratique"
+     },
+     {
+      "id": "b76",
+      "type": "tableau",
+      "sous": "fs-05b",
+      "titre": "Synthèse des régimes BA",
+      "colonnes": [
+       "",
+       "Micro-BA",
+       "Réel simplifié",
+       "Réel normal"
+      ],
+      "lignes": [
+       [
+        "Seuil (moyenne triennale HT)",
+        "< 85 800 €",
+        "85 800 € à 365 000 €",
+        "> 365 000 €"
+       ],
+       [
+        "Bénéfice",
+        "Moyenne − 87 % (min. 305 €)",
+        "Comme en BIC",
+        "Comme en BIC"
+       ],
+       [
+        "À déclarer",
+        "Recettes des 3 dernières années + plus ou moins-values",
+        "Recettes de l'année (option engagement)",
+        "Recettes et dépenses de l'exercice"
+       ],
+       [
+        "Comptabilité",
+        "Livre journalier des recettes",
+        "Livre des recettes encaissées et dépenses payées ; créances et dettes à la clôture",
+        "Livre d'inventaire, livre-journal, pièces justificatives"
+       ],
+       [
+        "Déclaration",
+        "2042 et 2042 C pro avant le 14 mai",
+        "2042 + 2139-SD",
+        "2042 + 2143-SD"
+       ]
+      ],
+      "source": "Ch. 20, III"
+     }
+    ],
+    "source": "Ch. 20, III"
+   },
+   {
+    "titre": "Ch. 21 · I. Revenus fonciers (RF)",
+    "blocs": [
+     {
+      "id": "b77",
+      "type": "regle",
+      "sous": "fs-05c",
+      "titre": "Champ des revenus fonciers",
+      "texte": "Imposables : propriétaires d'immeubles ou de parts de sociétés immobilières. Revenus : propriétés bâties (locaux industriels, bureaux, appartements, maisons), non bâties (terrains, garages, parkings), droits accessoires (affichage, chasse…, même sur un immeuble dont le propriétaire se réserve la jouissance), parts de SCI ou SNC immobilières. Immeubles en France ou à l'étranger (sauf convention).",
+      "source": "Ch. 21, I.1"
+     },
+     {
+      "id": "b78",
+      "type": "piege",
+      "sous": "fs-05c",
+      "texte": "Ne sont pas des RF mais des BIC : locations accessoires d'immeubles inscrits au bilan d'une entreprise, locations d'établissements industriels ou commerciaux équipés, locations meublées (habitation ou professionnelles). Un revenu inclus dans le bénéfice d'une entreprise suit la catégorie de cette entreprise.",
+      "source": "Ch. 21, I.1"
+     },
+     {
+      "id": "b79",
+      "type": "tableau",
+      "sous": "fs-05c",
+      "titre": "Micro-foncier",
+      "colonnes": [
+       "Élément",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Conditions",
+        "Revenus fonciers bruts ≤ 15 000 € : de plein droit"
+       ],
+       [
+        "Calcul",
+        "Abattement de 30 % représentatif des charges, sans aucune autre déduction"
+       ],
+       [
+        "Déclaration",
+        "Montant brut sur la 2042"
+       ],
+       [
+        "Option pour le réel",
+        "Globale, pour 3 ans, puis renouvelée tacitement chaque année sauf dénonciation"
+       ]
+      ],
+      "source": "Ch. 21, I.2",
+      "tombe": [
+       "fs-2021-d3-q3.1",
+       "fs-2023-d3-q3.2",
+       "fs-2024nc-d3-q3.4",
+       "fs-2025-d3-q3.2"
+      ]
+     },
+     {
+      "id": "b80",
+      "type": "regle",
+      "sous": "fs-05c",
+      "titre": "Régime réel",
+      "texte": "Revenu net = recettes encaissées − charges payées dans l'année et limitativement énumérées. Recettes : loyers (hors TVA), recettes exceptionnelles (droits d'entrée, pas-de-porte, indemnités), recettes accessoires (chasse, publicité), dépenses du propriétaire mises à la charge du locataire, subventions de l'ANAH.",
+      "source": "Ch. 21, I.2",
+      "tombe": [
+       "fs-2021-d3-q3.1",
+       "fs-2023-d3-q3.2",
+       "fs-2024nc-d3-q3.4",
+       "fs-2025-d3-q3.2"
+      ]
+     },
+     {
+      "id": "b81",
+      "type": "tableau",
+      "sous": "fs-05c",
+      "titre": "Charges déductibles au réel",
+      "colonnes": [
+       "Charge",
+       "Observation"
+      ],
+      "lignes": [
+       [
+        "Réparation, entretien, amélioration",
+        "Sauf construction, reconstruction, agrandissement"
+       ],
+       [
+        "Frais d'administration et de gestion",
+        "Provisions de copropriété ; gardiens et concierges ; gérants, administrateurs de biens, agences ; chambres syndicales ; frais de procédure (avocat, notaire, huissier)"
+       ],
+       [
+        "Autres frais de gestion",
+        "Correspondance, déplacements, téléphone, enregistrement des baux : forfait de 20 € par bien loué, sans autre mode de déduction"
+       ],
+       [
+        "Primes d'assurance",
+        "Toutes, pour leur montant réel"
+       ],
+       [
+        "Charges récupérables non récupérées",
+        "Payées pour le locataire, non remboursées au 31/12 de l'année de son départ"
+       ],
+       [
+        "Taxes foncières et annexes",
+        "Part restant à la charge du propriétaire (hors TEOM récupérée sur le locataire)"
+       ],
+       [
+        "Intérêts d'emprunts",
+        "Pour acquérir, construire, réparer, améliorer, conserver l'immeuble"
+       ]
+      ],
+      "source": "Ch. 21, I.2",
+      "tombe": [
+       "fs-2021-d3-q3.1",
+       "fs-2023-d3-q3.2",
+       "fs-2024nc-d3-q3.4",
+       "fs-2025-d3-q3.2"
+      ]
+     },
+     {
+      "id": "b82",
+      "type": "regle",
+      "sous": "fs-05c",
+      "titre": "Déclaration et paiement",
+      "texte": "Revenus portés sur la 2042 (brut au micro, net au réel ; annexe 2044 au réel) ; soumis au prélèvement à la source (acompte calculé sur les revenus fonciers de l'année précédente, après déficits imputables).",
+      "source": "Ch. 21, I.2"
+     },
+     {
+      "id": "b83",
+      "type": "etapes",
+      "sous": "fs-05c",
+      "titre": "Déficit foncier",
+      "etapes": [
+       "1. Calculer le revenu de chaque immeuble, puis globaliser pour le foyer",
+       "2. Intérêts d'emprunt réputés couverts en priorité par les recettes : la part du déficit due aux intérêts non couverts s'impute seulement sur les RF des 10 années suivantes",
+       "3. Le reste du déficit (autres charges) s'impute sur le revenu global dans la limite de 10 700 € par an ; si le revenu global est insuffisant, report sur le revenu global des 6 années suivantes",
+       "4. La fraction au-delà de 10 700 € s'impute sur les RF des 10 années suivantes"
+      ],
+      "source": "Ch. 21, I.3",
+      "tombe": [
+       "fs-2021-d3-q3.1",
+       "fs-2023-d3-q3.2",
+       "fs-2024nc-d3-q3.4",
+       "fs-2025-d3-q3.2"
+      ]
+     },
+     {
+      "id": "b84",
+      "type": "regle",
+      "sous": "fs-05c",
+      "titre": "Prélèvements sociaux sur les RF",
+      "texte": "Assiette : revenu net imposable (après abattement au micro, net au réel). CSG 9,2 % + CRDS 0,5 % + prélèvement de solidarité 7,5 % = 17,2 % ; 6,8 % de CSG déductible (revenus au barème), l'année de son paiement (acomptes de l'année N : revenus N ; solde payé en N+1 : revenus N+1). Acompte mensuel ou trimestriel avec le prélèvement à la source, solde par voie de rôle sur l'avis d'IR.",
+      "source": "Ch. 21, I.4"
+     },
+     {
+      "id": "b85",
+      "type": "exemple",
+      "sous": "fs-05c",
+      "titre": "Application 1 (partie pratique) : Major (RF)",
+      "texte": "Mme Major (TMI 45 %), loyers 4 600 + 10 200 = 14 800 € ≤ 15 000 € → micro de plein droit. Micro : studio 4 600 × 70 % = 3 220 ; T2 10 200 × 70 % = 7 140 ; total 10 360 €. Réel : studio 4 600 − 950 − 20 = 3 630 ; T2 10 200 − 7 800 (travaux) − 408 (assurance) − 991 (taxe foncière 1 211 − TEOM 220) − 510 (gérance 5 %) − 20 = 471 ; total 4 101 € → option pour le réel, à condition que les charges dépassent 30 % sur 3 ans (option irrévocable 3 ans).",
+      "source": "Ch. 21, pratique"
+     },
+     {
+      "id": "b86",
+      "type": "exemple",
+      "sous": "fs-05c",
+      "titre": "Application 3 (partie pratique) : Malory",
+      "texte": "M. Malory, loyers 13 770 € → micro : 13 770 × 70 % = 9 639 €. Réel : travaux 6 930 (toit 3 790 + peinture 1 640 + porte blindée 1 500) ; huissier 120 ; charges de copropriété 782 ; assurances 394 (310 + 84) ; taxe foncière 680 (755 − 75 de TEOM) ; intérêts 3 521 (le capital de l'annuité n'est pas déductible) ; total 12 427 € ; revenu 1 343 € → option pour le réel.",
+      "source": "Ch. 21, pratique"
+     }
+    ],
+    "source": "Ch. 21 (fichier prof : ch. 22), I"
+   },
+   {
+    "titre": "Ch. 21 · II. Revenus de capitaux mobiliers (RCM)",
+    "blocs": [
+     {
+      "id": "b87",
+      "type": "tableau",
+      "sous": "fs-05c",
+      "titre": "Revenus mobiliers",
+      "colonnes": [
+       "Famille",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Revenus variables",
+        "Dividendes d'actions et parts de sociétés à l'IS ; revenus réputés distribués (rémunération des administrateurs, dépenses somptuaires…). Les distributions d'entités aux BIC (IR) n'en sont pas : le bénéfice est déjà imposé chez les associés"
+       ],
+       [
+        "Revenus fixes",
+        "Intérêts d'obligations, créances, dépôts, cautionnements, comptes courants (d'associés en totalité), fonds d'État"
+       ]
+      ],
+      "source": "Ch. 21, II.1",
+      "tombe": [
+       "fs-2021-d3-q3.1",
+       "fs-2023-d3-q3.2",
+       "fs-2024-d3-q3.2",
+       "fs-2024nc-d3-q3.2",
+       "fs-2024nc-d3-q3.3",
+       "fs-sz27-d2-q2.2"
+      ]
+     },
+     {
+      "id": "b88",
+      "type": "tableau",
+      "sous": "fs-05c",
+      "titre": "Produits exonérés",
+      "colonnes": [
+       "Exonération",
+       "Produits"
+      ],
+      "lignes": [
+       [
+        "IR et prélèvements sociaux",
+        "Livret A, livret jeune, LDDS, certains PEL (selon la date d'ouverture)"
+       ],
+       [
+        "IR seulement (PS dus)",
+        "CEL et PEL de moins de 12 ans, PEP, gains nets du PEA, produits de la participation…"
+       ]
+      ],
+      "source": "Ch. 21, II.1"
+     },
+     {
+      "id": "b89",
+      "type": "liste",
+      "sous": "fs-05c",
+      "titre": "Revenus distribués",
+      "items": [
+       "Tous les bénéfices ni mis en réserve ni incorporés au capital",
+       "Exclus : attributions gratuites d'actions, sommes déductibles pour la société (rémunération d'une fonction ou d'un service), remboursements d'apports",
+       "Distributions régulières : dividendes votés par l'AG d'une société à l'IS ayant son siège en France",
+       "Distributions irrégulières : sommes non prélevées sur les bénéfices ; distributions présumées (avances, prêts, acomptes aux associés, sauf preuve contraire) ; réintégrations (rémunérations excessives, dépenses somptuaires : chasse, pêche, résidences d'agrément, yachts ; intérêts excédentaires de comptes courants) ; revenus réputés distribués après contrôle, rémunérations occultes, participations à régime fiscal privilégié"
+      ],
+      "source": "Ch. 21, II.1"
+     },
+     {
+      "id": "b90",
+      "type": "regle",
+      "sous": "fs-05c",
+      "titre": "Principe : prélèvement forfaitaire unique (PFU)",
+      "texte": "Tous les RCM (hors exonérés) sont soumis au PFU sur leur montant brut : IR 12,8 % + prélèvements sociaux 17,2 % = 30 % (« flat tax »). Les distributions irrégulières sont imposées à l'IR sur 125 % de leur montant (PFU ou barème), sans majoration pour les PS. Aucune CSG déductible.",
+      "source": "Ch. 21, II.2",
+      "tombe": [
+       "fs-2021-d3-q3.1",
+       "fs-2023-d3-q3.2",
+       "fs-2024-d3-q3.2",
+       "fs-2024nc-d3-q3.2",
+       "fs-2024nc-d3-q3.3",
+       "fs-sz27-d2-q2.2"
+      ]
+     },
+     {
+      "id": "b91",
+      "type": "etapes",
+      "sous": "fs-05c",
+      "titre": "Recouvrement de l'IR sur les RCM",
+      "etapes": [
+       "Année N, au versement : prélèvement forfaitaire non libératoire (PFNL) de 12,8 % par l'établissement payeur, au plus tard le 15 du mois suivant, + PS de 17,2 % à la source",
+       "Année N+1 : liquidation au PFU (12,8 %) ou, sur option, au barème ; le PFNL s'impute ; l'excédent est restitué"
+      ],
+      "source": "Ch. 21, II.2",
+      "tombe": [
+       "fs-2021-d3-q3.1",
+       "fs-2023-d3-q3.2",
+       "fs-2024-d3-q3.2",
+       "fs-2024nc-d3-q3.2",
+       "fs-2024nc-d3-q3.3",
+       "fs-sz27-d2-q2.2"
+      ]
+     },
+     {
+      "id": "b92",
+      "type": "liste",
+      "sous": "fs-05c",
+      "titre": "Dispenses et exclusions du PFNL",
+      "items": [
+       "Dispense si le revenu fiscal de référence de l'avant-dernière année est inférieur à 50 000 € (célibataire, veuf, divorcé) ou 75 000 € (couple), demande avant le 30 novembre de l'année précédant le versement",
+       "Pas de PFNL sur les dividendes perçus par une entreprise, les revenus de titres d'un PEA, les revenus payés par une personne établie hors de France"
+      ],
+      "source": "Ch. 21, II.2"
+     },
+     {
+      "id": "b93",
+      "type": "regle",
+      "sous": "fs-05c",
+      "titre": "Option pour le barème progressif",
+      "texte": "Option globale (tous les revenus du foyer éligibles au PFU, y compris plus-values sur titres), annuelle, lors de la déclaration. À l'IR : abattement de 40 % sur les dividendes réguliers (sociétés françaises, UE ou pays conventionné ; sans plafond) ; déduction des frais d'encaissement, de garde, de location de coffre ; CSG déductible 6,8 % (année de perception). Les PS restent calculés sur le brut (avant abattement et frais) à 17,2 %. Le PFNL s'impute. Déficits (frais > revenus) : non imputables sur le revenu global, reportables 6 ans sur les revenus de même nature.",
+      "source": "Ch. 21, II.3",
+      "tombe": [
+       "fs-2021-d3-q3.1",
+       "fs-2023-d3-q3.2",
+       "fs-2024-d3-q3.2",
+       "fs-2024nc-d3-q3.2",
+       "fs-2024nc-d3-q3.3",
+       "fs-sz27-d2-q2.2"
+      ]
+     },
+     {
+      "id": "b94",
+      "type": "tableau",
+      "sous": "fs-05c",
+      "titre": "PFU ou barème",
+      "colonnes": [
+       "",
+       "PFU (droit commun)",
+       "Barème (option)"
+      ],
+      "lignes": [
+       [
+        "Taux IR",
+        "12,8 %",
+        "TMI du foyer"
+       ],
+       [
+        "Abattement de 40 % sur dividendes",
+        "Non",
+        "Oui"
+       ],
+       [
+        "Frais déductibles",
+        "Non",
+        "Oui"
+       ],
+       [
+        "CSG déductible 6,8 %",
+        "Non",
+        "Oui"
+       ],
+       [
+        "Distributions irrégulières",
+        "125 %",
+        "125 %"
+       ],
+       [
+        "PS 17,2 %",
+        "Sur le brut",
+        "Sur le brut"
+       ]
+      ],
+      "source": "Ch. 21, II.3",
+      "tombe": [
+       "fs-2021-d3-q3.1",
+       "fs-2023-d3-q3.2",
+       "fs-2024-d3-q3.2",
+       "fs-2024nc-d3-q3.2",
+       "fs-2024nc-d3-q3.3",
+       "fs-sz27-d2-q2.2"
+      ]
+     },
+     {
+      "id": "b95",
+      "type": "retenir",
+      "sous": "fs-05c",
+      "titre": "Choisir entre PFU et barème",
+      "texte": "Le cours retient que le PFU est en principe plus intéressant sauf TMI de 14 % (ancien barème ; le barème du cours passe de 11 % à 30 %), mais l'abattement de 40 %, les frais et la CSG déductible peuvent rendre le barème intéressant au-delà : à l'examen, exposer ces arguments et conclure que seul un calcul dans les deux cas tranche.",
+      "source": "Ch. 21, II.3",
+      "tombe": [
+       "fs-2021-d3-q3.1",
+       "fs-2023-d3-q3.2",
+       "fs-2024-d3-q3.2",
+       "fs-2024nc-d3-q3.2",
+       "fs-2024nc-d3-q3.3",
+       "fs-sz27-d2-q2.2"
+      ]
+     },
+     {
+      "id": "b96",
+      "type": "exemple",
+      "sous": "fs-05c",
+      "titre": "Exemple Phylaud",
+      "texte": "M. Phylaud, président de la SA Phylaud (IS), 1 000 actions (30 %). Dividende 50 € par action = 50 000 € ; rémunération d'administrateur 9 500 € ; rémunération excessive réintégrée 22 000 €. Base IR : 50 000 + 22 000 × 125 % + 9 500 = 87 000 € ; base PS : 50 000 + 22 000 + 9 500 = 81 500 €. À la source : PFNL 87 000 × 12,8 % = 11 136 € ; PS 81 500 × 17,2 % = 14 018 € ; total 25 154 €. PFU : pas de régularisation. Barème : 50 000 × 60 % + 27 500 + 9 500 = 67 000 € + CSG déductible ; PFNL imputé.",
+      "source": "Ch. 21, II.3"
+     },
+     {
+      "id": "b97",
+      "type": "exemple",
+      "sous": "fs-05c",
+      "titre": "Application 1 (partie pratique) : Major (RCM)",
+      "texte": "Mme Major, TMI 45 %, salaires nets 260 000 € ; intérêts 1 345 € + dividendes 1 420 € = 2 765 €. PFU : 2 765 × 12,8 % = 354 € + PS 476 € ; IR total 96 594 + 354 = 96 948 €. Barème : 1 345 + (1 420 − 568 − 188 de CSG déductible) = 2 009 € ; IR (262 009 × 45 %) − 20 405,78 = 97 498 € → PFU préférable.",
+      "source": "Ch. 21, pratique"
+     },
+     {
+      "id": "b98",
+      "type": "exemple",
+      "sous": "fs-05c",
+      "titre": "Application 2 (partie pratique) : Benelli",
+      "texte": "M. et Mme Benelli : dividendes 1 700 € ; intérêts d'obligations 1 850 € ; livret A 172,50 € (exonéré IR et PS). PFU : base 3 550 € à 12,8 % + 17,2 %. Barème : 1 700 × 60 % + 1 850 = 2 870 € au TMI, moins la CSG déductible et les frais de garde ; PFNL imputé, excédent remboursé.",
+      "source": "Ch. 21, pratique"
+     },
+     {
+      "id": "b99",
+      "type": "exemple",
+      "sous": "fs-05c",
+      "titre": "Application 4 (partie pratique) : Gagnerat",
+      "texte": "M. Gagnerat, veuf, salaire 40 000 €, TMI 30 %. Exonérés : livret A 80 €, LDDS 68 €. Imposables : CAT 250 + livret 234 + OPCVM obligataires 591 + dividendes 1 400 = 2 475 €. PFU : (40 000 × 0,30 − 5 994,14) + 2 475 × 12,8 % = 6 323 €. Barème : 1 075 + 1 400 − 560 − 95,20 (CSG sur dividendes) − 60 (frais 95 − 35) = 1 759,80 € ; RNG 41 760 € ; IR (41 760 × 0,30) − 5 994,14 = 6 534 € → PFU ; imputer ensuite le PFNL.",
+      "source": "Ch. 21, pratique"
+     }
+    ],
+    "source": "Ch. 21, II"
+   },
+   {
+    "titre": "Ch. 22 · I. Plus-values immobilières",
+    "blocs": [
+     {
+      "id": "b100",
+      "type": "regle",
+      "sous": "fs-05d",
+      "titre": "Opérations imposables",
+      "texte": "Cessions à titre onéreux d'immeubles bâtis ou non bâtis (ou de droits : usufruit, nue-propriété) par une personne physique dans la gestion de son patrimoine privé, directement ou via une société de personnes à l'IR. Immeuble inscrit à l'actif d'une entreprise : régime des plus-values professionnelles. Seuls les immeubles situés en France sont visés, quel que soit le domicile du cédant (sauf convention).",
+      "source": "Ch. 22, I.1",
+      "tombe": [
+       "fs-2022-d2-q2.7",
+       "fs-2024-d3-q3.3",
+       "fs-sz27-d2-q2.3"
+      ]
+     },
+     {
+      "id": "b101",
+      "type": "tableau",
+      "sous": "fs-05d",
+      "titre": "Exonérations",
+      "colonnes": [
+       "Selon le bien",
+       "Selon le cédant"
+      ],
+      "lignes": [
+       [
+        "Résidence principale",
+        "Titulaires d'une pension de vieillesse ou de la carte d'invalidité, si : la cession porte sur leur résidence principale (texte du cours)"
+       ],
+       [
+        "Bien frappé d'une déclaration d'utilité publique en vue d'une expropriation",
+        "Ils n'étaient pas redevables de l'IFI l'avant-dernière année"
+       ],
+       [
+        "Prix de cession ≤ 15 000 €",
+        "Leur revenu fiscal ne dépasse pas un seuil"
+       ],
+       [
+        "Bien détenu depuis plus de 22 ans (IR)",
+        ""
+       ]
+      ],
+      "source": "Ch. 22, I.1"
+     },
+     {
+      "id": "b102",
+      "type": "formule",
+      "sous": "fs-05d",
+      "titre": "Plus-value brute immobilière",
+      "formule": "PV brute = prix de cession − prix d'acquisition majoré",
+      "termes": [
+       [
+        "Prix de cession",
+        "prix de vente − frais supportés par le vendeur (certification…) ; valeur en capital de la rente en cas de vente en viager"
+       ],
+       [
+        "Prix d'acquisition",
+        "prix de l'acte + frais d'achat (réels ou forfait de 7,5 % du prix) + travaux réalisés par une entreprise et justifiés (réels, ou forfait de 15 % du prix si le bien est cédé après au moins 5 ans de détention)"
+       ]
+      ],
+      "exemple": "Résidence secondaire achetée 156 000 € le 01/07/N-11, travaux 15 000 + 7 500 €, vendue 384 000 € le 18/09/N : 384 000 − 156 000 − 11 700 (7,5 %) − 23 400 (15 % > 22 500 de travaux réels) = 192 900 €.",
+      "source": "Ch. 22, I.2",
+      "tombe": [
+       "fs-2022-d2-q2.7",
+       "fs-2024-d3-q3.3",
+       "fs-sz27-d2-q2.3"
+      ]
+     },
+     {
+      "id": "b103",
+      "type": "piege",
+      "sous": "fs-05d",
+      "texte": "Ne pas majorer le prix d'acquisition des intérêts d'emprunt ni des travaux faits soi-même (seuls les travaux réalisés par une entreprise) ; le forfait travaux de 15 % suppose au moins 5 ans de détention.",
+      "source": "Ch. 22, pratique"
+     },
+     {
+      "id": "b104",
+      "type": "tableau",
+      "sous": "fs-05d",
+      "titre": "Abattement pour durée de détention",
+      "colonnes": [
+       "Durée",
+       "IR",
+       "Prélèvements sociaux"
+      ],
+      "lignes": [
+       [
+        "Moins de 6 ans",
+        "0",
+        "0"
+       ],
+       [
+        "De la 6e à la 21e année",
+        "6 % par an",
+        "1,65 % par an"
+       ],
+       [
+        "22e année",
+        "4 %",
+        "1,60 %"
+       ],
+       [
+        "De la 23e à la 30e année",
+        "—",
+        "9 % par an"
+       ],
+       [
+        "Exonération totale",
+        "Après 22 ans (6 % × 16 + 4 %)",
+        "Après 30 ans (1,65 % × 16 + 1,60 % + 9 % × 8)"
+       ]
+      ],
+      "source": "Ch. 22, I.2",
+      "tombe": [
+       "fs-2022-d2-q2.7",
+       "fs-2024-d3-q3.3",
+       "fs-sz27-d2-q2.3"
+      ]
+     },
+     {
+      "id": "b105",
+      "type": "regle",
+      "sous": "fs-05d",
+      "titre": "Imposition",
+      "texte": "Fait générateur : l'acte de cession. IR au taux proportionnel de 19 % ; PS 17,2 % (revenus de placement) ; aucune CSG déductible ; total 36,2 %. Aucune imputation des moins-values immobilières. Le notaire déclare (déclaration spécifique) et paie l'IR et les PS pour le vendeur.",
+      "source": "Ch. 22, I.3",
+      "tombe": [
+       "fs-2022-d2-q2.7",
+       "fs-2024-d3-q3.3",
+       "fs-sz27-d2-q2.3"
+      ]
+     },
+     {
+      "id": "b106",
+      "type": "tableau",
+      "sous": "fs-05d",
+      "titre": "Taxe sur les plus-values immobilières élevées (PV imposable à l'IR, après abattement, > 50 000 € ; hors terrains à bâtir et PV exonérées ; formulaire supplémentaire)",
+      "colonnes": [
+       "PV imposable",
+       "Taxe"
+      ],
+      "lignes": [
+       [
+        "50 001 à 60 000",
+        "2 % PV − (60 000 − PV) × 1/20"
+       ],
+       [
+        "60 001 à 100 000",
+        "2 % PV"
+       ],
+       [
+        "100 001 à 110 000",
+        "3 % PV − (110 000 − PV) × 1/10"
+       ],
+       [
+        "110 001 à 150 000",
+        "3 % PV"
+       ],
+       [
+        "150 001 à 160 000",
+        "4 % PV − (160 000 − PV) × 15/100"
+       ],
+       [
+        "160 001 à 200 000",
+        "4 % PV"
+       ],
+       [
+        "200 001 à 210 000",
+        "5 % PV − (210 000 − PV) × 20/100"
+       ],
+       [
+        "210 001 à 250 000",
+        "5 % PV"
+       ],
+       [
+        "250 001 à 260 000",
+        "6 % PV − (260 000 − PV) × 25/100"
+       ],
+       [
+        "Au-delà de 260 000",
+        "6 % PV"
+       ]
+      ],
+      "source": "Ch. 22, I.3"
+     },
+     {
+      "id": "b107",
+      "type": "etapes",
+      "sous": "fs-05d",
+      "titre": "Méthode : plus-value immobilière",
+      "etapes": [
+       "1. Prix de cession net des frais de vente",
+       "2. Prix d'acquisition + frais (réels ou 7,5 %) + travaux (réels ou 15 % si plus de 5 ans)",
+       "3. PV brute = 1 − 2",
+       "4. Années pleines de détention ; abattement IR (6 % par an à partir de la 6e année) et abattement PS (1,65 % par an)",
+       "5. IR = PV nette IR × 19 % ; PS = PV nette PS × 17,2 %",
+       "6. Surtaxe si PV nette IR > 50 000 €"
+      ],
+      "source": "Ch. 22, I",
+      "tombe": [
+       "fs-2022-d2-q2.7",
+       "fs-2024-d3-q3.3",
+       "fs-sz27-d2-q2.3"
+      ]
+     },
+     {
+      "id": "b108",
+      "type": "exemple",
+      "sous": "fs-05d",
+      "titre": "Application 1 (partie pratique) : Prudan (immobilier)",
+      "texte": "Mme Prudan : résidence secondaire achetée 300 000 € le 15/09/2016, vendue 370 000 € le 20/02/2020. Frais : forfait 22 500 € > réels 21 000 € ; travaux réels 23 000 € (moins de 5 ans : pas de forfait). Coût 345 500 € ; PV 24 500 € ; aucun abattement (moins de 6 ans). IR 24 500 × 19 % = 4 655 € ; PS 24 500 × 17,2 % = 4 214 € ; total 8 869 €.",
+      "source": "Ch. 22, pratique"
+     },
+     {
+      "id": "b109",
+      "type": "exemple",
+      "sous": "fs-05d",
+      "titre": "Application 3 (partie pratique) : Favro",
+      "texte": "M. Favro : achat 129 852 € en janvier 2010, vente 225 800 € (frais 1 800 €) en octobre 2020. Prix net 224 000 € ; frais : forfait 9 739 € (> 3 765 réels) ; agrandissement réel 20 000 € (> forfait 19 478 €) ; coût 159 591 € ; PV 64 409 €. 10 ans : IR (10 − 5) × 6 % = 30 % → 45 086 € × 19 % = 8 566 € (pas de surtaxe) ; PS 5 × 1,65 % = 8,25 % → 59 095 € × 17,2 % = 10 164 € ; total 18 730 €, retenu par le notaire (le cours indique un chèque de 219 660 €).",
+      "source": "Ch. 22, pratique"
+     },
+     {
+      "id": "b110",
+      "type": "exemple",
+      "sous": "fs-05d",
+      "titre": "Application 4 (partie pratique) : Marion",
+      "texte": "M. Marion : résidence secondaire acquise 130 000 € le 01/11/2009, vendue 245 000 € (frais 2 800 €) le 01/02/2020. Intérêts d'emprunt non retenus ; frais forfait 9 750 € ; travaux : forfait 19 500 € > 16 000 € (les 4 760 € de matériaux posés lui-même ne comptent pas) ; coût 159 250 € ; PV 82 950 €. Cours : 9 ans → IR 24 % → 63 042 € × 19 % = 11 978 € ; surtaxe 2 % × 63 042 = 1 261 € ; PS [82 950 − 82 950 × 4 × 1,65 %] × 17,2 % = 13 326 €. Meubles meublants : exonérés. Bateau : 8 000 − (2 100 + 1 900) = 4 000 € ; 7 ans → (7 − 2) × 5 % = 25 % → 3 000 € ; IR 570 € ; PS 516 €. Total IR 13 809 € ; PS 13 842 €.",
+      "source": "Ch. 22, pratique"
+     }
+    ],
+    "source": "Ch. 22 (fichier prof : ch. 23), I"
+   },
+   {
+    "titre": "Ch. 22 · II. Plus-values sur biens meubles",
+    "blocs": [
+     {
+      "id": "b111",
+      "type": "regle",
+      "sous": "fs-05d",
+      "titre": "Opérations imposables",
+      "texte": "Cessions de meubles du patrimoine privé par des contribuables domiciliés en France (non-résidents jamais imposés). Exonérés : meubles meublants, appareils ménagers, automobiles (sauf de collection) ; biens cédés pour 5 000 € au plus ; biens détenus depuis 22 ans. Hors régime : meubles d'une entreprise (PV professionnelles), droits sociaux (régime propre), métaux et objets précieux (taxe forfaitaire). Imposables par exemple : navires de plaisance, chevaux, certains alcools.",
+      "source": "Ch. 22, II.1"
+     },
+     {
+      "id": "b112",
+      "type": "regle",
+      "sous": "fs-05d",
+      "titre": "Calcul et imposition",
+      "texte": "PV brute = prix de cession (net des frais du vendeur) − prix d'achat majoré des frais d'achat et de restauration réels. Abattement de 5 % par année au-delà de la 2e (IR et PS) : exonération après 22 ans. IR 19 % + PS 17,2 % = 36,2 %, sans CSG déductible. Moins-value imputable sur les PV de même nature des 10 années suivantes. Déclaration et paiement à la recette du domicile du vendeur (ou du notaire) dans le mois de la cession.",
+      "source": "Ch. 22, II.2"
+     }
+    ],
+    "source": "Ch. 22, II"
+   },
+   {
+    "titre": "Ch. 22 · III. Plus-values sur valeurs mobilières et droits sociaux",
+    "blocs": [
+     {
+      "id": "b113",
+      "type": "regle",
+      "sous": "fs-05d",
+      "titre": "Opérations imposables",
+      "texte": "Actions ou parts de sociétés à l'IS (cotées ou non), obligations, titres participatifs, OPCVM, parts de sociétés de personnes si le cédant n'y exerce pas d'activité (sinon PV professionnelle). Domiciliés en France : imposés sur les PV françaises et étrangères ; non-résidents : exonérés en France.",
+      "source": "Ch. 22, III.1",
+      "tombe": [
+       "fs-2024nc-d3-q3.2",
+       "fs-2026-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b114",
+      "type": "regle",
+      "sous": "fs-05d",
+      "titre": "Plus-value et moins-values",
+      "texte": "PV brute = prix de cession − prix d'acquisition ; pour des titres de même nature achetés à des prix différents : prix moyen pondéré ; titres reçus gratuitement : valeur retenue pour la succession ou la donation. Les moins-values de l'année s'imputent obligatoirement sur les PV de même nature de l'année ; solde positif : imputation des MV antérieures (10 ans) puis abattements ; solde négatif : report sur les PV des 10 années suivantes.",
+      "source": "Ch. 22, III.2",
+      "tombe": [
+       "fs-2026-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b115",
+      "type": "tableau",
+      "sous": "fs-05d",
+      "titre": "Abattement fixe des dirigeants de PME partant à la retraite (cessions jusqu'au 31/12/2022)",
+      "colonnes": [
+       "Conditions",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Société",
+        "PME au sens européen depuis sa création ; soumise à l'IS ou à l'IR ; siège dans l'UE ; activité commerciale (pas de gestion de patrimoine ni holding pure)"
+       ],
+       [
+        "Titres",
+        "Détenus depuis au moins 1 an ; cession de la totalité des titres"
+       ],
+       [
+        "Cédant",
+        "Pendant les 5 ans précédents : dirigeant et détenteur d'au moins 25 % des droits (avec son groupe familial) ; départ effectif à la retraite dans les 24 mois avant ou après ; société cessionnaire indépendante (1 %) pendant 3 ans"
+       ],
+       [
+        "Abattement",
+        "500 000 € sur le gain net, pour l'IR seulement (pas les PS) ; CSG déductible limitée au montant imposable après abattement"
+       ]
+      ],
+      "source": "Ch. 22, III.2"
+     },
+     {
+      "id": "b116",
+      "type": "regle",
+      "sous": "fs-05d",
+      "titre": "Principe : PFU",
+      "texte": "PFU sur le gain net (après moins-values et abattement fixe éventuel, sans abattement de durée) : IR 12,8 % + PS 17,2 % = 30 %, sans CSG déductible. Les PS ne sont pas prélevés à la source mais payés sur l'avis d'imposition.",
+      "source": "Ch. 22, III.3",
+      "tombe": [
+       "fs-2024nc-d3-q3.2",
+       "fs-2026-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b117",
+      "type": "regle",
+      "sous": "fs-05d",
+      "titre": "Option pour le barème",
+      "texte": "Option globale (PV sur titres et RCM du foyer), annuelle, à la déclaration. Titres acquis avant le 01/01/2018 et détenus au moins 2 ans : abattement de droit commun 50 % (2 à 8 ans) ou 65 % (plus de 8 ans) ; abattement renforcé pour titres de PME de moins de 10 ans : 50 % (1 à 4 ans), 65 % (4 à 8 ans), 85 % (plus de 8 ans) ; ou abattement fixe de 500 000 €. PS de 17,2 % sur le gain avant abattement ; CSG déductible 6,8 %, limitée à la part imposable.",
+      "source": "Ch. 22, III.3",
+      "tombe": [
+       "fs-2026-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b118",
+      "type": "regle",
+      "sous": "fs-05d",
+      "titre": "Obligations",
+      "texte": "Déclaration 2074 annexée à la déclaration de revenus (sauf si établie par l'intermédiaire) ; IR et PS sur le même avis, payés l'année suivante ; la CSG déductible est déduite l'année de son paiement. Les établissements financiers déclarent le total des cessions de chaque client sur l'imprimé fiscal unique (IFU).",
+      "source": "Ch. 22, III.4"
+     },
+     {
+      "id": "b119",
+      "type": "exemple",
+      "sous": "fs-05d",
+      "titre": "Application 1 (partie pratique) : Prudan (titres)",
+      "texte": "Mme Prudan, salaires 280 000 € (1 part), RCM 3 200 €, PV sur titres 100 000 € (acquis avant 2018, abattement renforcé de plus de 8 ans). PFU : 12 800 € ; IR sur salaires 280 000 × 0,45 − 20 405,78 = 105 594 € ; CEHR [(280 000 + 100 000 + 3 200) − 250 000] × 3 % = 3 996 € ; total 122 390 €. Barème : 100 000 × 85 % = 85 000 € d'abattement ; RBG 280 000 + 15 000 + 3 200 = 298 200 € ; CSG déductible 6 800 × 15 % = 1 020 € ; RNG 297 180 € ; IR 113 325 € ; CEHR (297 180 + 85 000 − 250 000) × 3 % = 3 965 € ; total 117 290 € → barème plus favorable.",
+      "source": "Ch. 22, pratique"
+     },
+     {
+      "id": "b120",
+      "type": "exemple",
+      "sous": "fs-05d",
+      "titre": "Application 2 (partie pratique) : Clovis",
+      "texte": "M. et Mme Clovis (TMI 30 %). Titres acquis en 2018 : PV 3 480 − MV 736 = 2 744 € ; PFU 351 € + PS 472 € = 823 €. Titres détenus 10 ans : PV 3 924 € ; PFU 502 € ; barème : 3 924 × 35 % = 1 373 € − CSG 267 € = 1 106 € × 30 % = 332 € → barème plus avantageux grâce à l'abattement de 65 %.",
+      "source": "Ch. 22, pratique"
+     }
+    ],
+    "source": "Ch. 22, III"
+   },
+   {
+    "titre": "Ch. 23 · I. Du revenu brut global au revenu net imposable",
+    "blocs": [
+     {
+      "id": "b121",
+      "type": "retenir",
+      "sous": "fs-05e",
+      "titre": "Prélèvement à la source : principe",
+      "texte": "Le prélèvement à la source (PAS), en vigueur depuis le 1er janvier 2019, rend l'impôt contemporain des revenus et intègre plus vite les changements de situation ; il remplace acomptes et mensualisation mais ne change pas le calcul de l'IR. La déclaration des revenus N en N+1 demeure (validation tacite possible depuis 2020).",
+      "source": "Ch. 23, intro",
+      "tombe": [
+       "fs-2020-d3-q3.1",
+       "fs-2024nc-d3-q3.3",
+       "fs-2025-d3-q3.3"
+      ]
+     },
+     {
+      "id": "b122",
+      "type": "etapes",
+      "sous": "fs-05e",
+      "titre": "Revenu net imposable",
+      "etapes": [
+       "Revenu brut global = somme des revenus nets catégoriels du foyer",
+       "− charges déductibles du revenu global = revenu net global",
+       "− abattements pour situations particulières = revenu net imposable"
+      ],
+      "source": "Ch. 23, I.1"
+     },
+     {
+      "id": "b123",
+      "type": "liste",
+      "sous": "fs-05e",
+      "titre": "4 conditions cumulatives de déduction d'une charge du revenu global",
+      "items": [
+       "Déduction prévue par la loi",
+       "Pas déjà déduite d'un revenu catégoriel",
+       "Payée dans l'année d'imposition",
+       "Portée sur la déclaration et justifiable"
+      ],
+      "source": "Ch. 23, I.2"
+     },
+     {
+      "id": "b124",
+      "type": "tableau",
+      "sous": "fs-05e",
+      "titre": "Charges déductibles (revenus 2020)",
+      "colonnes": [
+       "Charge",
+       "Conditions et limites"
+      ],
+      "lignes": [
+       [
+        "Pension alimentaire aux ascendants dans le besoin",
+        "Déductible, imposable chez le bénéficiaire"
+       ],
+       [
+        "Pension aux enfants mineurs de parents divorcés ou séparés",
+        "Déductible, imposable chez le bénéficiaire"
+       ],
+       [
+        "Pension à un enfant majeur célibataire sans ressources",
+        "5 959 € par an et par enfant"
+       ],
+       [
+        "Pension à un enfant majeur marié sans ressources",
+        "5 959 € par personne prise en charge (11 918 € pour un couple, quel que soit le nombre d'enfants)"
+       ],
+       [
+        "Pension au conjoint ou ex-conjoint",
+        "Si versée en vertu d'une décision de justice"
+       ],
+       [
+        "Accueil d'une personne de plus de 75 ans",
+        "Vivant en permanence sous le toit, sans pension alimentaire, revenus sous plafond : avantages en nature réels limités à 3 542 € par personne"
+       ],
+       [
+        "Entretien d'un enfant majeur ou d'un ascendant sous le même toit",
+        "Nourriture et logement : forfait de 3 542 € par personne sans justificatif"
+       ],
+       [
+        "Épargne retraite (PERP, retraite supplémentaire obligatoire, PERFON…)",
+        "Plafond indiqué sur l'avis d'imposition"
+       ],
+       [
+        "CSG déductible",
+        "Fraction déductible sur les revenus du patrimoine et de placement imposés au barème"
+       ]
+      ],
+      "source": "Ch. 23, I.2",
+      "tombe": [
+       "fs-2021-d4-q4.1",
+       "fs-2024-d3-q3.4",
+       "fs-2024nc-d3-q3.1"
+      ]
+     },
+     {
+      "id": "b125",
+      "type": "tableau",
+      "sous": "fs-05e",
+      "titre": "Abattements sur le revenu global (2020)",
+      "colonnes": [
+       "Abattement",
+       "Montant et conditions"
+      ],
+      "lignes": [
+       [
+        "Personnes de plus de 65 ans ou invalides",
+        "2 446 € si revenu global < 15 340 € ; 1 224 € entre 15 340 € et 24 960 € ; doublé si les deux conjoints remplissent les conditions"
+       ],
+       [
+        "Enfant rattaché ayant fondé un foyer (moins de 21 ans, moins de 25 ans étudiant, ou infirme)",
+        "5 959 € par personne rattachée, sans part supplémentaire"
+       ]
+      ],
+      "source": "Ch. 23, I.3"
+     }
+    ],
+    "source": "Ch. 23 (fichier prof : ch. 24), I"
+   },
+   {
+    "titre": "Ch. 23 · II. Liquidation : de l'impôt brut à l'impôt net",
+    "blocs": [
+     {
+      "id": "b126",
+      "type": "regle",
+      "sous": "fs-05e",
+      "titre": "Nombre de parts",
+      "texte": "Situation au 1er janvier ; si les charges de famille ont augmenté en cours d'année, on retient la situation la plus favorable. Couple marié ou pacsé, et veuf l'année du décès : 2 / 2,5 / 3 / 4 / 5 parts. Veuf avec personnes à charge : comme un couple (2,5 avec 1 enfant). Célibataire, divorcé ou séparé vivant seul au 31/12 : 1 / 2 / 2,5 / 3,5 / 4,5 (+0,5 parent isolé) ; ne vivant pas seul (concubinage) : 1 / 1,5 / 2 / 3 / 4. +0,5 part par titulaire de la carte d'invalidité. Les enfants chargés de famille rattachés ne comptent pas. Garde alternée : avantage partagé.",
+      "source": "Ch. 23, II.1",
+      "tombe": [
+       "fs-2025-d3-q3.3",
+       "fs-2024nc-d3-q3.1"
+      ]
+     },
+     {
+      "id": "b127",
+      "type": "tableau",
+      "sous": "fs-05e",
+      "titre": "Barème des revenus 2020 et formules de calcul direct (R revenu imposable, N parts)",
+      "colonnes": [
+       "QF",
+       "Taux",
+       "Impôt brut"
+      ],
+      "lignes": [
+       [
+        "≤ 10 084 €",
+        "0 %",
+        "0"
+       ],
+       [
+        "10 084 à 25 710 €",
+        "11 %",
+        "I = R × 0,11 − 1 109,24 × N"
+       ],
+       [
+        "25 710 à 73 516 €",
+        "30 %",
+        "I = R × 0,30 − 5 994,14 × N"
+       ],
+       [
+        "73 516 à 158 122 €",
+        "41 %",
+        "I = R × 0,41 − 14 080,90 × N"
+       ],
+       [
+        "> 158 122 €",
+        "45 %",
+        "I = R × 0,45 − 20 405,78 × N"
+       ]
+      ],
+      "texte": "Les formules donnent directement l'impôt total, après calcul du QF pour choisir la ligne. À l'examen le barème est fourni en annexe.",
+      "source": "Ch. 23, II.2",
+      "tombe": [
+       "fs-2024nc-d3-q3.2",
+       "fs-2025-d3-q3.3",
+       "fs-sz27-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b128",
+      "type": "etapes",
+      "sous": "fs-05e",
+      "titre": "De l'impôt brut à l'impôt net (dans cet ordre)",
+      "etapes": [
+       "Impôt brut",
+       "+ plafonnement des effets du quotient familial",
+       "− décote",
+       "− réductions d'impôt",
+       "+ impôt sur les plus-values et revenus à taux proportionnel",
+       "− crédits d'impôt",
+       "+ plafonnement global des niches",
+       "= impôt net"
+      ],
+      "source": "Ch. 23, II.3",
+      "tombe": [
+       "fs-2024nc-d3-q3.2",
+       "fs-2024nc-d3-q3.3",
+       "fs-sz27-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b129",
+      "type": "etapes",
+      "sous": "fs-05e",
+      "titre": "Plafonnement du quotient familial",
+      "etapes": [
+       "1. IR avec toutes les parts",
+       "2. IR avec 1 part (seul) ou 2 parts (couple)",
+       "3. Gain obtenu = (2) − (1)",
+       "4. Gain autorisé = 1 570 € (revenus 2020) × nombre de demi-parts au-delà de 1 ou 2",
+       "5. Si gain obtenu > gain autorisé : IR = (2) − gain autorisé ; sinon IR = (1)"
+      ],
+      "source": "Ch. 23, II.3",
+      "tombe": [
+       "fs-2024nc-d3-q3.2",
+       "fs-sz27-d2-q2.4"
+      ]
+     },
+     {
+      "id": "b130",
+      "type": "formule",
+      "sous": "fs-05e",
+      "titre": "Décote (foyers modestes)",
+      "formule": "Seul : D = 779 − 45,25 % × IR brut ; couple : D = 1 289 − 45,25 % × IR brut",
+      "termes": [
+       [
+        "Conditions",
+        "IR brut ≤ 1 720 € (seul) ou 2 847 € (couple)"
+       ]
+      ],
+      "exemple": "Luciol : 1 289 − 45,25 % × 2 763 = 39 € ; IR 2 724 €",
+      "source": "Ch. 23, II.3"
+     },
+     {
+      "id": "b131",
+      "type": "regle",
+      "sous": "fs-05e",
+      "titre": "Réductions d'impôt",
+      "texte": "Charges limitativement énumérées, mêmes conditions de forme que les charges déductibles ; aucun remboursement de l'excédent (contrairement aux crédits).",
+      "source": "Ch. 23, II.3"
+     },
+     {
+      "id": "b132",
+      "type": "tableau",
+      "sous": "fs-05e",
+      "titre": "Principales réductions d'impôt",
+      "colonnes": [
+       "Dépense",
+       "Taux",
+       "Conditions"
+      ],
+      "lignes": [
+       [
+        "Dons aux organismes d'aide aux personnes en difficulté ou victimes de violences",
+        "75 %",
+        "Plafond 1 000 € (2020-2021), l'excédent rejoint les autres dons"
+       ],
+       [
+        "Dons aux œuvres d'intérêt général, associations et fondations d'utilité publique, partis et candidats",
+        "66 %",
+        "Limite du revenu imposable (cours ; voir points douteux)"
+       ],
+       [
+        "Scolarisation des enfants à charge",
+        "61 € / 153 € / 183 €",
+        "Collégien / lycéen / étudiant"
+       ],
+       [
+        "Séjour en établissement pour personnes dépendantes",
+        "25 %",
+        "Dépenses limitées à 10 000 € par personne"
+       ],
+       [
+        "Frais de comptabilité ou d'adhésion à un OGA",
+        "66,67 %",
+        "Micro ayant opté pour un réel ; 915 € par an maximum"
+       ],
+       [
+        "FCPI / FIP",
+        "18 % / 38 %",
+        "Base 12 000 € (seul), 24 000 € (couple) ; quotas et durée"
+       ],
+       [
+        "Souscription au capital de PME (« Madelin »)",
+        "18 % (25 % exceptionnellement depuis 2018)",
+        "Numéraire, jusqu'au 31/12/2021, conservation 5 ans ; base 50 000 € / 100 000 €"
+       ],
+       [
+        "Rente survie, épargne handicap",
+        "25 %",
+        "Base 1 525 € + 300 € par enfant"
+       ],
+       [
+        "Intérêts d'emprunt pour reprise de PME",
+        "25 %",
+        "Emprunts jusqu'au 31/12/2011 ; base 20 000 € / 40 000 €"
+       ],
+       [
+        "Investissement locatif (Scellier, Duflot, Pinel, Censi-Bouvard, Denormandie)",
+        "Variable",
+        "Jusqu'au 31/12/2024, conditions strictes"
+       ],
+       [
+        "Réhabilitation de résidences de tourisme",
+        "20 %",
+        "Plafond 22 000 € par logement (2017-2021)"
+       ],
+       [
+        "Sofica",
+        "30 % ou 48 %",
+        "Jusqu'au 31/12/2023 ; 25 % du revenu et 18 000 €"
+       ],
+       [
+        "Foncières solidaires (ESUS)",
+        "18 % et 25 % (2020-2021)",
+        "Conservation 5 ans ; 50 000 € / 100 000 €"
+       ],
+       [
+        "Entreprises de presse",
+        "30 % à 50 %",
+        "Avant le 31/12/2021 ; 5 000 € (seul) ou « 1 000 € » (couple)"
+       ]
+      ],
+      "source": "Ch. 23, II.3",
+      "tombe": [
+       "fs-2024nc-d3-q3.3"
+      ]
+     },
+     {
+      "id": "b133",
+      "type": "regle",
+      "sous": "fs-05e",
+      "titre": "Impositions proportionnelles et seuil de 61 €",
+      "texte": "Ajoutés après les réductions : PV professionnelles à long terme (BIC, BNC, BA) à 12,8 % ; PV sur valeurs mobilières et RCM au PFU 12,8 % ; PV sur immeubles et meubles à 19 %. Si l'impôt est alors inférieur à 61 €, rien n'est dû ; sinon on impute les crédits d'impôt, l'excédent étant remboursé.",
+      "source": "Ch. 23, II.3"
+     },
+     {
+      "id": "b134",
+      "type": "tableau",
+      "sous": "fs-05e",
+      "titre": "Principaux crédits d'impôt",
+      "colonnes": [
+       "Dépense",
+       "Taux",
+       "Conditions"
+      ],
+      "lignes": [
+       [
+        "Garde de jeunes enfants hors domicile",
+        "50 %",
+        "Dépenses plafonnées à 2 300 € par enfant de moins de 6 ans au 1er janvier"
+       ],
+       [
+        "Salarié à domicile",
+        "50 %",
+        "12 000 € + 1 500 € par enfant à charge et par membre de plus de 65 ans, maximum 15 000 € (15 000 € / 18 000 € la 1re année ; 20 000 € si invalide)"
+       ],
+       [
+        "Transition énergétique (CITE)",
+        "Forfait par équipement",
+        "Jusqu'au 31/12/2023, revenus intermédiaires ; 2 400 € sur 5 ans (+120 € par personne à charge)"
+       ],
+       [
+        "Équipements pour personnes âgées ou handicapées",
+        "25 %",
+        "Jusqu'au 31/12/2023 ; 5 000 € (seul) / 10 000 € (couple) sur 5 ans, +400 € par personne à charge"
+       ],
+       [
+        "Protection contre les risques technologiques (PPRT)",
+        "40 %",
+        "Jusqu'au 31/12/2023 ; 20 000 € par logement"
+       ],
+       [
+        "Cotisations syndicales",
+        "66 %",
+        "Salariés aux 10 % et retraités ; limite 1 % du revenu brut"
+       ]
+      ],
+      "source": "Ch. 23, II.3",
+      "tombe": [
+       "fs-2021-d4-q4.1",
+       "fs-2024-d3-q3.4",
+       "fs-2024nc-d3-q3.1",
+       "fs-2024nc-d3-q3.3"
+      ]
+     },
+     {
+      "id": "b135",
+      "type": "regle",
+      "sous": "fs-05e",
+      "titre": "Plafonnement global des niches",
+      "texte": "Crédits d'impôt (sauf aide aux personnes handicapées) et réductions pour PME, foncières solidaires, investissements immobiliers : plafond global de 10 000 €. Hors plafond : dons, crédits liés à la situation personnelle du dirigeant.",
+      "source": "Ch. 23, II.3"
+     },
+     {
+      "id": "b136",
+      "type": "regle",
+      "sous": "fs-05e",
+      "titre": "Contribution exceptionnelle sur les hauts revenus (CEHR)",
+      "texte": "Si le revenu fiscal de référence (revenus imposables avant abattements + PV à taux proportionnel − charges déductibles) dépasse 250 000 € (seul) ou 500 000 € (couple) : 3 % sur la fraction de 250 001 à 500 000 € (seul) ou de 500 001 à 1 000 000 € (couple) ; 4 % au-delà.",
+      "source": "Ch. 23, II.4"
+     },
+     {
+      "id": "b137",
+      "type": "tableau",
+      "sous": "fs-05e",
+      "titre": "Système du quotient",
+      "colonnes": [
+       "",
+       "Revenus exceptionnels",
+       "Revenus différés"
+      ],
+      "lignes": [
+       [
+        "Définition",
+        "Non perçus annuellement (ex. distribution exceptionnelle)",
+        "Échéance normale sur des années antérieures, versement retardé indépendamment de la volonté du contribuable (rappels de salaire)"
+       ],
+       [
+        "Condition",
+        "Supérieurs à la moyenne des revenus nets imposables des 3 années précédentes",
+        "Aucune"
+       ],
+       [
+        "Coefficient",
+        "4",
+        "Nombre d'années civiles concernées + 1"
+       ]
+      ],
+      "source": "Ch. 23, II.5"
+     },
+     {
+      "id": "b138",
+      "type": "etapes",
+      "sous": "fs-05e",
+      "titre": "Calcul du quotient",
+      "etapes": [
+       "1. IR sur le revenu ordinaire",
+       "2. IR sur revenu ordinaire + revenu exceptionnel / coefficient",
+       "3. Différence (2) − (1)",
+       "4. Différence × coefficient = cotisation supplémentaire",
+       "5. IR = (1) + (4)"
+      ],
+      "source": "Ch. 23, II.5"
+     },
+     {
+      "id": "b139",
+      "type": "exemple",
+      "sous": "fs-05e",
+      "titre": "Exemple Callet",
+      "texte": "M. Callet, célibataire : salaire 60 000 € + prime de départ volontaire 30 000 €. Sans quotient : 90 000 − 10 % = 81 000 € ; IR 81 000 × 0,41 − 14 080,90 = 19 129 €. Quotient : IR sur 54 000 € = 54 000 × 0,30 − 5 994,14 = 10 206 € ; IR sur (60 000 + 7 500) × 90 % = 60 750 € = 12 231 € ; écart 2 025 € × 4 = 8 100 € ; IR 10 206 + 8 100 = 18 306 € ; gain 823 €.",
+      "source": "Ch. 23, II.5"
+     },
+     {
+      "id": "b140",
+      "type": "exemple",
+      "sous": "fs-05e",
+      "titre": "Application 1 (partie pratique) : Luciol",
+      "texte": "Luciol, 3 parts (Clara rattachée, Florian ; Benoit, 22 ans, foyer distinct). TS : M. 31 352 − 3 135 = 28 217 ; Mme 22 262 (pourboires inclus, allocations familiales exonérées) − 3 854 de frais réels = 18 408 ; Clara 7 889 − 4 618 (exonération étudiant) = 3 271 − 442 (minimum) = 2 829 ; RF micro 14 400 × 70 % = 10 080 ; RBG retenu 59 588 € ; − CSG 680 − forfait d'entretien de Benoit 3 542 = 55 366 €. IR 3 parts : 55 366 × 0,11 − 1 109,24 × 3 = 2 763 € ; 2 parts : 3 872 € ; gain 1 109 € < 3 140 € : pas de plafonnement. Décote 39 € → 2 724 € ; − 183 € (étudiante) = 2 541 €.",
+      "source": "Ch. 23, pratique"
+     },
+     {
+      "id": "b141",
+      "type": "exemple",
+      "sous": "fs-05e",
+      "titre": "Application 2 (partie pratique) : Bertiot",
+      "texte": "Bertiot, couple sans enfant : (20 000 + 14 000) − 10 % = 30 600 − CSG 130 = 30 470 € ; IR 30 470 × 0,11 − 1 109,24 × 2 = 1 133 € ; dons 100 × 66 % = 66 € ; cotisations syndicales 400 × 66 % = 264 € ; IR 803 € (selon le cours).",
+      "source": "Ch. 23, pratique"
+     },
+     {
+      "id": "b142",
+      "type": "exemple",
+      "sous": "fs-05e",
+      "titre": "Application 3 (partie pratique) : Ledoux",
+      "texte": "Ledoux : 3 foyers (parents + Cédric et Valérie ; Séverine ; Julien) ; 3 parts, 5 avec les deux rattachements possibles. R = 32 786 + 22 194 = 54 980 € ; IR 2 parts 4 506 € ; 3 parts 2 720 € ; gain 1 786 € < 3 140 € → 2 720 €.",
+      "source": "Ch. 23, pratique"
+     },
+     {
+      "id": "b143",
+      "type": "exemple",
+      "sous": "fs-05e",
+      "titre": "Application 4 (partie pratique) : Tavernier",
+      "texte": "Tavernier, 5 enfants (6 parts). TS : 130 910 − 12 652 (plafond) = 118 258 ; 72 240 − 7 224 = 65 016 ; RF 10 441 − 3 132 = 7 309 ; RCM au barème : 1 614 d'intérêts + (2 398 − 959 − 72) = 2 981 (livret A, livret jeune, PEA exonérés) ; − CSG 770 → R = 192 794 €. IR 6 parts 21 873,36 € ; 2 parts 50 883,74 € ; gain 29 010,38 € > 1 570 × 8 = 12 560 € → IR 50 883,74 − 12 560 = 38 323,74 € ; − scolarisation 61 + 153 = 214 → 38 110 €. Au PFU : 49 977,23 − 12 560 + 514 − 214 = 37 717 €.",
+      "source": "Ch. 23, pratique"
+     }
+    ],
+    "source": "Ch. 23, II"
+   },
+   {
+    "titre": "Ch. 23 · III. Établissement et paiement",
+    "blocs": [
+     {
+      "id": "b144",
+      "type": "regle",
+      "sous": "fs-05e",
+      "titre": "Établissement",
+      "texte": "Impôt établi par voie de rôle au vu de la déclaration annuelle (2042, 2042 C, annexes), télédéclarée (amende de 15 € par déclaration à partir du 2e manquement) ; justificatifs conservés ; date limite entre mai et juin ; validation tacite si tous les revenus sont déclarés par des tiers. Montants en euros, arrondis. Cotisation inférieure à 61 € avant crédits : non recouvrée (contribuable imposable mais rien à payer).",
+      "source": "Ch. 23, III.1"
+     },
+     {
+      "id": "b145",
+      "type": "tableau",
+      "sous": "fs-05e",
+      "titre": "Prélèvement à la source",
+      "colonnes": [
+       "Revenus",
+       "Modalités"
+      ],
+      "lignes": [
+       [
+        "Salaires, revenus de remplacement, pensions, rentes, présidents et gérants minoritaires",
+        "Retenue à la source par le collecteur (employeur, Pôle emploi, caisses de retraite) : taux appliqué chaque mois, déclaré et versé le mois suivant"
+       ],
+       [
+        "BIC, BNC, BA, revenus fonciers, pensions alimentaires, gérants majoritaires",
+        "Acompte mensuel ou trimestriel prélevé sur le compte bancaire"
+       ]
+      ],
+      "source": "Ch. 23, III.2",
+      "tombe": [
+       "fs-2020-d3-q3.1",
+       "fs-2024nc-d3-q3.3",
+       "fs-2025-d3-q3.3"
+      ]
+     },
+     {
+      "id": "b146",
+      "type": "liste",
+      "sous": "fs-05e",
+      "titre": "Taux du PAS",
+      "items": [
+       "Taux du foyer, calculé par l'administration sur les revenus de l'avant-dernière année (janvier à août) puis de la dernière (septembre à décembre), hors réductions et crédits ; mis à jour mensuellement",
+       "Modulation obligatoire en cas de mariage, pacs, décès, naissance (déclaration dans les 60 jours) ; sur demande en cas de variation des revenus : à la hausse sans condition, à la baisse si l'écart dépasse 10 %",
+       "Taux individualisé : répartition entre conjoints selon leurs revenus (Léonie 4 000 €, Jules 2 000 € : 11,3 % pour les deux, soit 452 € et 226 € ; individualisé 13,5 % = 540 € et 6,9 % = 138 €)",
+       "Taux par défaut (neutre) : grille de 0 % à 43 % pour 1 part ; pour les primo-déclarants ou par confidentialité ; nul sous 1 418 € par mois (2020) ; le contribuable verse la différence par acompte"
+      ],
+      "source": "Ch. 23, III.2",
+      "tombe": [
+       "fs-2020-d3-q3.1",
+       "fs-2024nc-d3-q3.1",
+       "fs-2024nc-d3-q3.3",
+       "fs-2025-d3-q3.3"
+      ]
+     },
+     {
+      "id": "b147",
+      "type": "exemple",
+      "sous": "fs-05e",
+      "titre": "Exemple Boris",
+      "texte": "Boris : salaire 2 200 €/mois, revenus fonciers 1 000 €/mois ; revenu imposable 26 400 × 90 % + 12 000 = 35 760 € ; IR 4 734 € ; taux 4 734 / 38 400 = 12,33 % : retenue de 271 € sur le salaire + 123 € d'acompte foncier = 394 €. Taux par défaut 5,3 % : 117 € sur le salaire + 154 € de complément + 123 € = 394 €.",
+      "source": "Ch. 23, III.2"
+     },
+     {
+      "id": "b148",
+      "type": "regle",
+      "sous": "fs-05e",
+      "titre": "Solde",
+      "texte": "En N+1, après calcul de l'impôt définitif : l'excédent est restitué ; le solde dû est payé, et s'il dépasse 300 € il est prélevé en mensualités égales du 2e mois suivant la mise en recouvrement au 31 décembre. Sanctions (amendes, majorations, intérêts de retard, poursuites pénales) en cas de manquement du collecteur ou du contribuable.",
+      "source": "Ch. 23, III.2",
+      "tombe": [
+       "fs-2020-d3-q3.1",
+       "fs-2024nc-d3-q3.3",
+       "fs-2025-d3-q3.3"
+      ]
+     }
+    ],
+    "source": "Ch. 23, III"
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Séjour principal",
+    "valeur": "> 183 jours",
+    "source": "Ch. 19"
+   },
+   {
+    "libelle": "Salarié détaché exonéré",
+    "valeur": "> 183 jours à l'étranger ou impôt étranger > 2/3 de l'impôt français",
+    "source": "Ch. 19"
+   },
+   {
+    "libelle": "Rattachement",
+    "valeur": "< 21 ans, < 25 ans si étudiant",
+    "source": "Ch. 19"
+   },
+   {
+    "libelle": "Pension à un enfant majeur",
+    "valeur": "6 368 € (justifiée) ou 3 968 € (en nature, même toit)",
+    "source": "Ch. 19"
+   },
+   {
+    "libelle": "Abattement par personne rattachée (ménage)",
+    "valeur": "6 674 € ; 13 348 € pour un couple",
+    "source": "Ch. 19"
+   },
+   {
+    "libelle": "Franchise",
+    "valeur": "IR < 61 €",
+    "source": "Ch. 19"
+   },
+   {
+    "libelle": "Report des déficits sur le revenu global",
+    "valeur": "6 ans",
+    "source": "Ch. 19"
+   },
+   {
+    "libelle": "Barème du cours",
+    "valeur": "0 / 11 / 30 / 41 / 45 % ; 11 294 / 28 797 / 82 341 / 177 106 €",
+    "source": "Ch. 19"
+   },
+   {
+    "libelle": "Prélèvements sociaux",
+    "valeur": "9,7 % activité ; 17,2 % capital ; CSG déductible 6,8 %",
+    "source": "Ch. 19"
+   },
+   {
+    "libelle": "Heures supplémentaires exonérées",
+    "valeur": "7 500 € par an",
+    "source": "Ch. 20"
+   },
+   {
+    "libelle": "Repas (avantage en nature)",
+    "valeur": "5 € (2023)",
+    "source": "Ch. 20"
+   },
+   {
+    "libelle": "Abattement 10 % salaires",
+    "valeur": "plafond 13 522 €, minimum 472 € (2022)",
+    "source": "Ch. 20"
+   },
+   {
+    "libelle": "Abattement 10 % pensions",
+    "valeur": "plafond 3 912 € / minimum 394 € ; 3 858 € (2020)",
+    "source": "Ch. 20"
+   },
+   {
+    "libelle": "CSG salaires",
+    "valeur": "9,2 % sur 98,25 % ; 2,4 % non déductible ; CRDS 0,5 %",
+    "source": "Ch. 20"
+   },
+   {
+    "libelle": "CSG pensions",
+    "valeur": "8,3 % (5,9 % déductible) ; autres revenus de remplacement 6,2 % (3,8 %)",
+    "source": "Ch. 20"
+   },
+   {
+    "libelle": "PEE, participation",
+    "valeur": "exonération totale (5 ans) ou 50 % (3 ans)",
+    "source": "Ch. 20"
+   },
+   {
+    "libelle": "Micro-BNC",
+    "valeur": "< 72 600 € ; abattement 34 % (min. 305 €) ; VL 2,2 %",
+    "source": "Ch. 20"
+   },
+   {
+    "libelle": "Amortissement BNC",
+    "valeur": "biens > 500 €",
+    "source": "Ch. 20"
+   },
+   {
+    "libelle": "PV BNC",
+    "valeur": "12,8 % + 17,2 % = 30 %",
+    "source": "Ch. 20"
+   },
+   {
+    "libelle": "Micro-BA",
+    "valeur": "≤ 85 800 € ; abattement 87 % (min. 305 €)",
+    "source": "Ch. 20"
+   },
+   {
+    "libelle": "Réel normal BA",
+    "valeur": "> 365 000 €",
+    "source": "Ch. 20"
+   },
+   {
+    "libelle": "Activités accessoires en BA",
+    "valeur": "< 30 % du CA et < 50 000 €",
+    "source": "Ch. 20"
+   },
+   {
+    "libelle": "DEP",
+    "valeur": "27 000 / 33 900 / 38 900 / 41 400 € ; épargne 50 à 100 % ; 10 ans",
+    "source": "Ch. 20"
+   },
+   {
+    "libelle": "Déficit agricole sur le revenu global",
+    "valeur": "autres revenus ≤ 119 675 €",
+    "source": "Ch. 20"
+   },
+   {
+    "libelle": "Déficits BNC pro",
+    "valeur": "revenu global, report 6 ans",
+    "source": "Ch. 20"
+   },
+   {
+    "libelle": "Micro-foncier",
+    "valeur": "loyers bruts ≤ 15 000 € ; abattement 30 %",
+    "source": "Ch. 21"
+   },
+   {
+    "libelle": "Option réel foncier",
+    "valeur": "3 ans puis reconduction annuelle",
+    "source": "Ch. 21"
+   },
+   {
+    "libelle": "Frais de gestion forfaitaires",
+    "valeur": "20 € par bien loué",
+    "source": "Ch. 21"
+   },
+   {
+    "libelle": "Déficit foncier sur revenu global",
+    "valeur": "10 700 € par an ; report 6 ans (revenu global), 10 ans (RF)",
+    "source": "Ch. 21"
+   },
+   {
+    "libelle": "PFU",
+    "valeur": "12,8 % + 17,2 % = 30 %",
+    "source": "Ch. 21"
+   },
+   {
+    "libelle": "Distributions irrégulières",
+    "valeur": "125 % (IR seulement)",
+    "source": "Ch. 21"
+   },
+   {
+    "libelle": "Abattement dividendes (barème)",
+    "valeur": "40 %",
+    "source": "Ch. 21"
+   },
+   {
+    "libelle": "CSG déductible",
+    "valeur": "6,8 %",
+    "source": "Ch. 21"
+   },
+   {
+    "libelle": "Dispense de PFNL",
+    "valeur": "RFR < 50 000 € (seul) / 75 000 € (couple) ; avant le 30 novembre",
+    "source": "Ch. 21"
+   },
+   {
+    "libelle": "Déficit RCM",
+    "valeur": "report 6 ans sur les RCM",
+    "source": "Ch. 21"
+   },
+   {
+    "libelle": "Exonération PV immobilière",
+    "valeur": "prix ≤ 15 000 € ; détention > 22 ans (IR), 30 ans (PS)",
+    "source": "Ch. 22"
+   },
+   {
+    "libelle": "Forfaits",
+    "valeur": "frais 7,5 % ; travaux 15 % (≥ 5 ans)",
+    "source": "Ch. 22"
+   },
+   {
+    "libelle": "Abattement IR immobilier",
+    "valeur": "6 % de la 6e à la 21e année ; 4 % la 22e",
+    "source": "Ch. 22"
+   },
+   {
+    "libelle": "Abattement PS immobilier",
+    "valeur": "1,65 % ; 1,60 % ; 9 % de la 23e à la 30e",
+    "source": "Ch. 22"
+   },
+   {
+    "libelle": "Taux PV immobilières et meubles",
+    "valeur": "19 % + 17,2 % = 36,2 %",
+    "source": "Ch. 22"
+   },
+   {
+    "libelle": "Surtaxe",
+    "valeur": "PV > 50 000 € ; 2 % à 6 %",
+    "source": "Ch. 22"
+   },
+   {
+    "libelle": "Biens meubles",
+    "valeur": "exonérés ≤ 5 000 € ; abattement 5 % par an après 2 ans ; MV 10 ans",
+    "source": "Ch. 22"
+   },
+   {
+    "libelle": "PV sur titres",
+    "valeur": "PFU 12,8 % + 17,2 % ; MV 10 ans",
+    "source": "Ch. 22"
+   },
+   {
+    "libelle": "Abattements titres (avant 2018)",
+    "valeur": "50 % / 65 % ; renforcé 50 / 65 / 85 %",
+    "source": "Ch. 22"
+   },
+   {
+    "libelle": "Abattement fixe dirigeant",
+    "valeur": "500 000 € (jusqu'au 31/12/2022) ; 25 %, 5 ans, 24 mois",
+    "source": "Ch. 22"
+   },
+   {
+    "libelle": "Pension à enfant majeur (2020)",
+    "valeur": "5 959 € ; 11 918 € pour un couple",
+    "source": "Ch. 23"
+   },
+   {
+    "libelle": "Forfait d'entretien sous le même toit",
+    "valeur": "3 542 €",
+    "source": "Ch. 23"
+   },
+   {
+    "libelle": "Abattement personnes âgées",
+    "valeur": "2 446 € (< 15 340 €) ; 1 224 € (< 24 960 €)",
+    "source": "Ch. 23"
+   },
+   {
+    "libelle": "Abattement enfant marié rattaché (2020)",
+    "valeur": "5 959 € par personne",
+    "source": "Ch. 23"
+   },
+   {
+    "libelle": "Plafond par demi-part",
+    "valeur": "1 570 € (revenus 2020)",
+    "source": "Ch. 23"
+   },
+   {
+    "libelle": "Décote",
+    "valeur": "779 / 1 289 − 45,25 % ; IR ≤ 1 720 / 2 847 €",
+    "source": "Ch. 23"
+   },
+   {
+    "libelle": "Recouvrement",
+    "valeur": "IR < 61 € non recouvré",
+    "source": "Ch. 23"
+   },
+   {
+    "libelle": "Dons",
+    "valeur": "66 % / 75 % (1 000 €)",
+    "source": "Ch. 23"
+   },
+   {
+    "libelle": "Scolarisation",
+    "valeur": "61 / 153 / 183 €",
+    "source": "Ch. 23"
+   },
+   {
+    "libelle": "Garde d'enfant",
+    "valeur": "50 % de 2 300 € par enfant < 6 ans",
+    "source": "Ch. 23"
+   },
+   {
+    "libelle": "Salarié à domicile",
+    "valeur": "50 % de 12 000 € + 1 500 €, max 15 000 €",
+    "source": "Ch. 23"
+   },
+   {
+    "libelle": "Cotisations syndicales",
+    "valeur": "66 %, limite 1 % du revenu brut",
+    "source": "Ch. 23"
+   },
+   {
+    "libelle": "Plafond des niches",
+    "valeur": "10 000 €",
+    "source": "Ch. 23"
+   },
+   {
+    "libelle": "CEHR",
+    "valeur": "3 % / 4 % ; 250 000 € / 500 000 €",
+    "source": "Ch. 23"
+   },
+   {
+    "libelle": "Quotient",
+    "valeur": "coefficient 4 ; différés : années + 1",
+    "source": "Ch. 23"
+   },
+   {
+    "libelle": "PAS",
+    "valeur": "changement à déclarer sous 60 jours ; baisse si > 10 % ; solde > 300 € mensualisé",
+    "source": "Ch. 23"
+   }
+  ]
+ },
+ "formules": [],
+ "cartes": [
+  {
+   "id": "fs-05-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Les 7 catégories de revenus de l'IR ?",
+   "verso": "RF, BIC, BA, TS, BNC, RCM, plus-values.",
+   "source": "Ch. 19, I",
+   "sous": "fs-05a"
+  },
+  {
+   "id": "fs-05-c02",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qui est imposable sur tous ses revenus ?",
+   "verso": "Les personnes ayant leur domicile fiscal en France.",
+   "source": "Ch. 19, II",
+   "sous": "fs-05a"
+  },
+  {
+   "id": "fs-05-c03",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Les 4 critères du domicile fiscal ?",
+   "verso": "Foyer, séjour principal (> 183 j), activité professionnelle, centre des intérêts économiques ; un seul suffit.",
+   "source": "Ch. 19, II.2",
+   "sous": "fs-05a"
+  },
+  {
+   "id": "fs-05-c04",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Salarié détaché : quand est-il exonéré ?",
+   "verso": "Travail à l'étranger > 183 jours par an ou impôt étranger > 2/3 de l'impôt français.",
+   "source": "Ch. 19, II.3",
+   "sous": "fs-05a"
+  },
+  {
+   "id": "fs-05-c05",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Non-résident : comment sont imposés ses salaires français ?",
+   "verso": "Par retenue à la source de l'employeur.",
+   "source": "Ch. 19, II.3",
+   "sous": "fs-05a"
+  },
+  {
+   "id": "fs-05-c06",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "À quelle date s'apprécie la composition du foyer ?",
+   "verso": "Au 1er janvier de l'année d'imposition.",
+   "source": "Ch. 19, III.1",
+   "sous": "fs-05a",
+   "tombe": [
+    "fs-2024nc-d3-q3.1",
+    "fs-2025-d3-q3.3",
+    "fs-sz-d2-q1"
+   ]
+  },
+  {
+   "id": "fs-05-c07",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Mariage en cours d'année : imposition ?",
+   "verso": "Commune pour toute l'année ou distincte, au choix.",
+   "source": "Ch. 19, III.1",
+   "sous": "fs-05a",
+   "tombe": [
+    "fs-2025-d3-q3.3"
+   ]
+  },
+  {
+   "id": "fs-05-c08",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Décès d'un époux : combien de déclarations ?",
+   "verso": "Deux : commune jusqu'au décès, puis le survivant seul.",
+   "source": "Ch. 19, III.1",
+   "sous": "fs-05a"
+  },
+  {
+   "id": "fs-05-c09",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "3 cas d'imposition distincte obligatoire ?",
+   "verso": "Séparés de biens hors même toit, instance de divorce avec résidences séparées, abandon du foyer.",
+   "source": "Ch. 19, III.2",
+   "sous": "fs-05a"
+  },
+  {
+   "id": "fs-05-c10",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Jusqu'à quel âge un enfant majeur peut-il être rattaché ?",
+   "verso": "21 ans, ou 25 ans s'il est étudiant (quel que soit l'âge s'il est infirme).",
+   "source": "Ch. 19, III.2",
+   "sous": "fs-05a",
+   "tombe": [
+    "fs-2023-d3-q3.1",
+    "fs-2021-d4-q4.1"
+   ]
+  },
+  {
+   "id": "fs-05-c11",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Pension déductible à un enfant majeur ?",
+   "verso": "6 368 € avec justificatif, ou 3 968 € en nature sous le même toit.",
+   "source": "Ch. 19, III.2",
+   "sous": "fs-05a",
+   "tombe": [
+    "fs-2021-d4-q4.1"
+   ]
+  },
+  {
+   "id": "fs-05-c12",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Peut-on rattacher un enfant et déduire une pension ?",
+   "verso": "Non : c'est l'un ou l'autre.",
+   "source": "Ch. 19, III.2",
+   "sous": "fs-05a",
+   "tombe": [
+    "fs-2021-d4-q4.1",
+    "fs-2023-d3-q3.1",
+    "fs-sz-d2-q1"
+   ]
+  },
+  {
+   "id": "fs-05-c13",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Enfant marié rattaché : avantage ?",
+   "verso": "Pas de part, abattement de 6 674 € par personne (13 348 € le couple).",
+   "source": "Ch. 19, III.2",
+   "sous": "fs-05a",
+   "tombe": [
+    "fs-2021-d4-q4.1",
+    "fs-2023-d3-q3.1",
+    "fs-2024nc-d3-q3.1",
+    "fs-2025-d3-q3.3",
+    "fs-sz-d2-q1"
+   ]
+  },
+  {
+   "id": "fs-05-c14",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Parts d'un couple marié avec 3 enfants ?",
+   "verso": "4 parts.",
+   "source": "Ch. 19, V",
+   "sous": "fs-05a",
+   "tombe": [
+    "fs-2021-d4-q4.1",
+    "fs-2023-d3-q3.1",
+    "fs-2024nc-d3-q3.1",
+    "fs-2025-d3-q3.3",
+    "fs-sz-d2-q1"
+   ]
+  },
+  {
+   "id": "fs-05-c15",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Parts d'un parent isolé avec 1 enfant ?",
+   "verso": "1,5 + 0,5 (parent isolé) = 2 parts.",
+   "source": "Ch. 19, V",
+   "sous": "fs-05a",
+   "tombe": [
+    "fs-2021-d4-q4.1",
+    "fs-2023-d3-q3.1",
+    "fs-2024nc-d3-q3.1",
+    "fs-2025-d3-q3.3",
+    "fs-sz-d2-q1"
+   ]
+  },
+  {
+   "id": "fs-05-c16",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Franchise d'IR ?",
+   "verso": "Pas de paiement si l'IR est inférieur à 61 €.",
+   "source": "Ch. 19, IV",
+   "sous": "fs-05a"
+  },
+  {
+   "id": "fs-05-c17",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Fait générateur de l'IR ?",
+   "verso": "La disponibilité du revenu (BIC : acquis ; revenus mobiliers : perçus).",
+   "source": "Ch. 19, VI.1",
+   "sous": "fs-05a"
+  },
+  {
+   "id": "fs-05-c18",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Ordre d'imputation d'un déficit catégoriel ?",
+   "verso": "Même catégorie du foyer, puis revenu global ; reliquat reporté 6 ans.",
+   "source": "Ch. 19, VI.2",
+   "sous": "fs-05a",
+   "tombe": [
+    "fs-2024nc-d3-q3.2",
+    "fs-sz27-d2-q2.4"
+   ]
+  },
+  {
+   "id": "fs-05-c19",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Formule du quotient familial ?",
+   "verso": "QF = revenu net imposable / nombre de parts.",
+   "source": "Ch. 19, VII",
+   "sous": "fs-05a",
+   "tombe": [
+    "fs-2021-d4-q4.1",
+    "fs-2023-d3-q3.1",
+    "fs-2024nc-d3-q3.1",
+    "fs-2025-d3-q3.3",
+    "fs-sz-d2-q1"
+   ]
+  },
+  {
+   "id": "fs-05-c20",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qu'est-ce que le TMI ?",
+   "verso": "Le taux de la tranche la plus haute atteinte par le QF.",
+   "source": "Ch. 19, VII",
+   "sous": "fs-05a"
+  },
+  {
+   "id": "fs-05-c21",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Prélèvements sociaux sur les revenus du capital ?",
+   "verso": "17,2 % (CSG 9,2 + CRDS 0,5 + PS 7,5).",
+   "source": "Ch. 19, VIII",
+   "sous": "fs-05a"
+  },
+  {
+   "id": "fs-05-c22",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Part de CSG déductible ?",
+   "verso": "6,8 %.",
+   "source": "Ch. 19, VIII",
+   "sous": "fs-05a"
+  },
+  {
+   "id": "fs-05-c23",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Les TS sont-ils imposables s'ils sont versés en nature ?",
+   "verso": "Oui, quelle que soit la forme (avantages en nature compris).",
+   "source": "Ch. 20, I.1",
+   "sous": "fs-05b"
+  },
+  {
+   "id": "fs-05-c24",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Heures supplémentaires exonérées ?",
+   "verso": "Dans la limite de 7 500 € par an.",
+   "source": "Ch. 20, I.1",
+   "sous": "fs-05b"
+  },
+  {
+   "id": "fs-05-c25",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Indemnité de licenciement dans un PSE ?",
+   "verso": "Totalement exonérée d'IR.",
+   "source": "Ch. 20, I.1",
+   "sous": "fs-05b"
+  },
+  {
+   "id": "fs-05-c26",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Intéressement placé sur un PEE ?",
+   "verso": "Exonéré (blocage 5 ans ; 50 % si 3 ans).",
+   "source": "Ch. 20, I.1",
+   "sous": "fs-05b"
+  },
+  {
+   "id": "fs-05-c27",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Déduction forfaitaire pour frais professionnels ?",
+   "verso": "10 %, plafond 13 522 €, minimum 472 € (2022).",
+   "source": "Ch. 20, I.2",
+   "sous": "fs-05b",
+   "tombe": [
+    "fs-2021-d3-q3.1",
+    "fs-2024-d3-q3.1",
+    "fs-2024nc-d3-q3.2",
+    "fs-2025-d3-q3.1",
+    "fs-sz27-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-05-c28",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Conséquence de l'option pour les frais réels ?",
+   "verso": "Les allocations forfaitaires et remboursements de frais deviennent imposables.",
+   "source": "Ch. 20, I.2",
+   "sous": "fs-05b",
+   "tombe": [
+    "fs-2021-d3-q3.1",
+    "fs-2024-d3-q3.1",
+    "fs-2024nc-d3-q3.2",
+    "fs-2025-d3-q3.1",
+    "fs-sz27-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-05-c29",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Limite des frais de véhicule personnel ?",
+   "verso": "Barème kilométrique, frais justifiés limités au barème 7 CV.",
+   "source": "Ch. 20, I.2",
+   "sous": "fs-05b"
+  },
+  {
+   "id": "fs-05-c30",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Assiette de la CSG sur salaires ?",
+   "verso": "98,25 % du brut ; 9,2 % dont 2,4 % non déductible.",
+   "source": "Ch. 20, I.2",
+   "sous": "fs-05b"
+  },
+  {
+   "id": "fs-05-c31",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Gérant majoritaire de SARL à l'IS : catégorie ?",
+   "verso": "TS (art. 62 CGI).",
+   "source": "Ch. 20, I.3",
+   "sous": "fs-05b"
+  },
+  {
+   "id": "fs-05-c32",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Abattement sur les pensions de retraite ?",
+   "verso": "10 %, minimum par pension et plafond par foyer.",
+   "source": "Ch. 20, I.4",
+   "sous": "fs-05b"
+  },
+  {
+   "id": "fs-05-c33",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Rente viagère à titre onéreux ?",
+   "verso": "Imposée sur une fraction selon l'âge du crédirentier.",
+   "source": "Ch. 20, I.4",
+   "sous": "fs-05b"
+  },
+  {
+   "id": "fs-05-c34",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "BNC professionnels ?",
+   "verso": "Professions libérales et titulaires de charges et offices.",
+   "source": "Ch. 20, II.1",
+   "sous": "fs-05b",
+   "tombe": [
+    "fs-2026-d3-q3.1",
+    "fs-2026-d3-q3.2",
+    "fs-sz-d2-q2",
+    "fs-sz-d2-q3",
+    "fs-sz27-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-05-c35",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Seuil du micro-BNC (cours) ?",
+   "verso": "72 600 € de recettes.",
+   "source": "Ch. 20, II.1",
+   "sous": "fs-05b",
+   "tombe": [
+    "fs-2026-d3-q3.1",
+    "fs-2026-d3-q3.2",
+    "fs-sz-d2-q2",
+    "fs-sz-d2-q3",
+    "fs-sz27-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-05-c36",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Abattement micro-BNC ?",
+   "verso": "34 %, minimum 305 €.",
+   "source": "Ch. 20, II.3",
+   "sous": "fs-05b",
+   "tombe": [
+    "fs-2026-d3-q3.1",
+    "fs-2026-d3-q3.2",
+    "fs-sz-d2-q2",
+    "fs-sz-d2-q3",
+    "fs-sz27-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-05-c37",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Comptabilité de la déclaration contrôlée ?",
+   "verso": "Caisse : recettes encaissées − dépenses payées − amortissements.",
+   "source": "Ch. 20, II.2",
+   "sous": "fs-05b",
+   "tombe": [
+    "fs-2026-d3-q3.1",
+    "fs-2026-d3-q3.2",
+    "fs-sz-d2-q2",
+    "fs-sz-d2-q3",
+    "fs-sz27-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-05-c38",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Rétrocessions d'honoraires ?",
+   "verso": "Exclues des recettes.",
+   "source": "Ch. 20, II.2",
+   "sous": "fs-05b",
+   "tombe": [
+    "fs-sz-d2-q3"
+   ]
+  },
+  {
+   "id": "fs-05-c39",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Déficit BNC professionnel ?",
+   "verso": "Sur le revenu global de l'année, puis 6 ans.",
+   "source": "Ch. 20, II.2",
+   "sous": "fs-05b",
+   "tombe": [
+    "fs-2026-d3-q3.1",
+    "fs-2026-d3-q3.2",
+    "fs-sz-d2-q2",
+    "fs-sz-d2-q3",
+    "fs-sz27-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-05-c40",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Déficit BNC non professionnel ?",
+   "verso": "Uniquement sur les BNC non professionnels, 6 ans.",
+   "source": "Ch. 20, II.2",
+   "sous": "fs-05b",
+   "tombe": [
+    "fs-2026-d3-q3.1",
+    "fs-2026-d3-q3.2",
+    "fs-sz-d2-q2",
+    "fs-sz-d2-q3",
+    "fs-sz27-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-05-c41",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Option pour la déclaration contrôlée ?",
+   "verso": "2 ans, tacite ; avant le 2e jour ouvré suivant le 1er mai N+1.",
+   "source": "Ch. 20, II.3",
+   "sous": "fs-05b",
+   "tombe": [
+    "fs-2026-d3-q3.1",
+    "fs-2026-d3-q3.2",
+    "fs-sz-d2-q2",
+    "fs-sz-d2-q3",
+    "fs-sz27-d2-q2.1"
+   ]
+  },
+  {
+   "id": "fs-05-c42",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Micro-BA : seuil et abattement ?",
+   "verso": "Moyenne triennale ≤ 85 800 € ; abattement 87 %.",
+   "source": "Ch. 20, III.2",
+   "sous": "fs-05b"
+  },
+  {
+   "id": "fs-05-c43",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Seuil du réel normal agricole ?",
+   "verso": "Plus de 365 000 €.",
+   "source": "Ch. 20, III.1",
+   "sous": "fs-05b"
+  },
+  {
+   "id": "fs-05-c44",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Plafond de la DEP au-delà de 100 000 € ?",
+   "verso": "41 400 € ; épargne de 50 % à 100 % ; 10 ans.",
+   "source": "Ch. 20, III.3",
+   "sous": "fs-05b"
+  },
+  {
+   "id": "fs-05-c45",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Déficit agricole sur le revenu global ?",
+   "verso": "Si les autres revenus ≤ 119 675 €, sinon BA des 6 ans suivants.",
+   "source": "Ch. 20, III.3",
+   "sous": "fs-05b",
+   "tombe": [
+    "fs-2024nc-d3-q3.1",
+    "fs-2024nc-d3-q3.2"
+   ]
+  },
+  {
+   "id": "fs-05-c46",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Location meublée : catégorie ?",
+   "verso": "BIC, pas revenus fonciers.",
+   "source": "Ch. 21, I.1",
+   "sous": "fs-05c",
+   "tombe": [
+    "fs-2021-d3-q3.1",
+    "fs-2022-d2-q2.6",
+    "fs-2023-d3-q3.2",
+    "fs-2024nc-d3-q3.4",
+    "fs-2025-d3-q3.2"
+   ]
+  },
+  {
+   "id": "fs-05-c47",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Seuil du micro-foncier ?",
+   "verso": "Loyers bruts ≤ 15 000 €.",
+   "source": "Ch. 21, I.2",
+   "sous": "fs-05c",
+   "tombe": [
+    "fs-2021-d3-q3.1",
+    "fs-2023-d3-q3.2",
+    "fs-2024nc-d3-q3.4",
+    "fs-2025-d3-q3.2"
+   ]
+  },
+  {
+   "id": "fs-05-c48",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Abattement micro-foncier ?",
+   "verso": "30 %, sans autre déduction.",
+   "source": "Ch. 21, I.2",
+   "sous": "fs-05c",
+   "tombe": [
+    "fs-2021-d3-q3.1",
+    "fs-2023-d3-q3.2",
+    "fs-2024nc-d3-q3.4",
+    "fs-2025-d3-q3.2"
+   ]
+  },
+  {
+   "id": "fs-05-c49",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Durée de l'option pour le réel foncier ?",
+   "verso": "3 ans, puis reconduction tacite annuelle.",
+   "source": "Ch. 21, I.2",
+   "sous": "fs-05c",
+   "tombe": [
+    "fs-2021-d3-q3.1",
+    "fs-2023-d3-q3.2",
+    "fs-2024nc-d3-q3.4",
+    "fs-2025-d3-q3.2"
+   ]
+  },
+  {
+   "id": "fs-05-c50",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Travaux d'agrandissement : déductibles ?",
+   "verso": "Non (construction, reconstruction, agrandissement exclus).",
+   "source": "Ch. 21, I.2",
+   "sous": "fs-05c"
+  },
+  {
+   "id": "fs-05-c51",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Frais de gestion courants au réel ?",
+   "verso": "Forfait de 20 € par bien.",
+   "source": "Ch. 21, I.2",
+   "sous": "fs-05c"
+  },
+  {
+   "id": "fs-05-c52",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Taxe foncière : part déductible ?",
+   "verso": "Hors TEOM récupérée sur le locataire.",
+   "source": "Ch. 21, I.2",
+   "sous": "fs-05c"
+  },
+  {
+   "id": "fs-05-c53",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Annuité d'emprunt : ce qui se déduit ?",
+   "verso": "Les intérêts seulement, pas le capital.",
+   "source": "Ch. 21, pratique",
+   "sous": "fs-05c"
+  },
+  {
+   "id": "fs-05-c54",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Déficit foncier imputable sur le revenu global ?",
+   "verso": "10 700 € par an, hors intérêts d'emprunt.",
+   "source": "Ch. 21, I.3",
+   "sous": "fs-05c",
+   "tombe": [
+    "fs-2021-d3-q3.1",
+    "fs-2023-d3-q3.2",
+    "fs-2024nc-d3-q3.4",
+    "fs-2025-d3-q3.2"
+   ]
+  },
+  {
+   "id": "fs-05-c55",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Déficit foncier dû aux intérêts ?",
+   "verso": "Seulement sur les RF des 10 années suivantes.",
+   "source": "Ch. 21, I.3",
+   "sous": "fs-05c",
+   "tombe": [
+    "fs-2021-d3-q3.1",
+    "fs-2023-d3-q3.2",
+    "fs-2024nc-d3-q3.4",
+    "fs-2025-d3-q3.2"
+   ]
+  },
+  {
+   "id": "fs-05-c56",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Taux du PFU ?",
+   "verso": "12,8 % d'IR + 17,2 % de PS = 30 %.",
+   "source": "Ch. 21, II.2",
+   "sous": "fs-05c",
+   "tombe": [
+    "fs-2021-d3-q3.1",
+    "fs-2023-d3-q3.2",
+    "fs-2024-d3-q3.2",
+    "fs-2024nc-d3-q3.2",
+    "fs-2024nc-d3-q3.3",
+    "fs-sz27-d2-q2.2"
+   ]
+  },
+  {
+   "id": "fs-05-c57",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qu'est-ce que le PFNL ?",
+   "verso": "Acompte de 12,8 % prélevé au versement, imputé l'année suivante.",
+   "source": "Ch. 21, II.2",
+   "sous": "fs-05c",
+   "tombe": [
+    "fs-sz27-d2-q2.2"
+   ]
+  },
+  {
+   "id": "fs-05-c58",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Dispense de PFNL ?",
+   "verso": "RFR < 50 000 € (seul) ou 75 000 € (couple), demande avant le 30 novembre.",
+   "source": "Ch. 21, II.2",
+   "sous": "fs-05c"
+  },
+  {
+   "id": "fs-05-c59",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Distributions irrégulières à l'IR ?",
+   "verso": "Imposées sur 125 % (pas pour les PS).",
+   "source": "Ch. 21, II.2",
+   "sous": "fs-05c"
+  },
+  {
+   "id": "fs-05-c60",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Abattement sur dividendes au barème ?",
+   "verso": "40 %, sans plafond, dividendes réguliers seulement.",
+   "source": "Ch. 21, II.3",
+   "sous": "fs-05c",
+   "tombe": [
+    "fs-2021-d3-q3.1",
+    "fs-2023-d3-q3.2",
+    "fs-2024-d3-q3.2",
+    "fs-2024nc-d3-q3.2",
+    "fs-2024nc-d3-q3.3",
+    "fs-sz27-d2-q2.2"
+   ]
+  },
+  {
+   "id": "fs-05-c61",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Portée de l'option pour le barème ?",
+   "verso": "Globale et annuelle : tous les revenus et plus-values éligibles au PFU du foyer.",
+   "source": "Ch. 21, II.3",
+   "sous": "fs-05c",
+   "tombe": [
+    "fs-2021-d3-q3.1",
+    "fs-2023-d3-q3.2",
+    "fs-2024-d3-q3.2",
+    "fs-2024nc-d3-q3.2",
+    "fs-2024nc-d3-q3.3",
+    "fs-sz27-d2-q2.2"
+   ]
+  },
+  {
+   "id": "fs-05-c62",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Avantages du barème pour les RCM ?",
+   "verso": "Abattement de 40 %, frais déductibles, CSG déductible 6,8 %.",
+   "source": "Ch. 21, II.3",
+   "sous": "fs-05c",
+   "tombe": [
+    "fs-2021-d3-q3.1",
+    "fs-2023-d3-q3.2",
+    "fs-2024-d3-q3.2",
+    "fs-2024nc-d3-q3.2",
+    "fs-2024nc-d3-q3.3",
+    "fs-sz27-d2-q2.2"
+   ]
+  },
+  {
+   "id": "fs-05-c63",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Assiette des PS en cas d'option pour le barème ?",
+   "verso": "Le brut, avant abattement de 40 % et frais.",
+   "source": "Ch. 21, II.3",
+   "sous": "fs-05c",
+   "tombe": [
+    "fs-2021-d3-q3.1",
+    "fs-2023-d3-q3.2",
+    "fs-2024-d3-q3.2",
+    "fs-2024nc-d3-q3.2",
+    "fs-2024nc-d3-q3.3",
+    "fs-sz27-d2-q2.2"
+   ]
+  },
+  {
+   "id": "fs-05-c64",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Livret A et LDDS ?",
+   "verso": "Exonérés d'IR et de PS.",
+   "source": "Ch. 21, II.1",
+   "sous": "fs-05c"
+  },
+  {
+   "id": "fs-05-c65",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Gains d'un PEA ?",
+   "verso": "Exonérés d'IR, soumis aux PS.",
+   "source": "Ch. 21, II.1",
+   "sous": "fs-05c"
+  },
+  {
+   "id": "fs-05-c66",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "PV de cession de la résidence principale ?",
+   "verso": "Exonérée.",
+   "source": "Ch. 22, I.1",
+   "sous": "fs-05d"
+  },
+  {
+   "id": "fs-05-c67",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Exonération selon le prix de cession (immeuble) ?",
+   "verso": "Prix ≤ 15 000 €.",
+   "source": "Ch. 22, I.1",
+   "sous": "fs-05d"
+  },
+  {
+   "id": "fs-05-c68",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Forfait pour frais d'acquisition ?",
+   "verso": "7,5 % du prix d'achat.",
+   "source": "Ch. 22, I.2",
+   "sous": "fs-05d",
+   "tombe": [
+    "fs-2024-d3-q3.3"
+   ]
+  },
+  {
+   "id": "fs-05-c69",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Forfait pour travaux ?",
+   "verso": "15 % du prix d'achat, si détention d'au moins 5 ans.",
+   "source": "Ch. 22, I.2",
+   "sous": "fs-05d",
+   "tombe": [
+    "fs-2022-d2-q2.7"
+   ]
+  },
+  {
+   "id": "fs-05-c70",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Abattement IR pour durée de détention (immeuble) ?",
+   "verso": "6 % par an de la 6e à la 21e année, 4 % la 22e : exonération après 22 ans.",
+   "source": "Ch. 22, I.2",
+   "sous": "fs-05d",
+   "tombe": [
+    "fs-2024-d3-q3.3"
+   ]
+  },
+  {
+   "id": "fs-05-c71",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Abattement PS (immeuble) ?",
+   "verso": "1,65 % par an (6e-21e), 1,60 % (22e), 9 % (23e-30e) : exonération après 30 ans.",
+   "source": "Ch. 22, I.2",
+   "sous": "fs-05d"
+  },
+  {
+   "id": "fs-05-c72",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Taux sur une PV immobilière ?",
+   "verso": "19 % d'IR + 17,2 % de PS = 36,2 %.",
+   "source": "Ch. 22, I.3",
+   "sous": "fs-05d",
+   "tombe": [
+    "fs-2022-d2-q2.7"
+   ]
+  },
+  {
+   "id": "fs-05-c73",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Moins-value immobilière ?",
+   "verso": "Jamais imputable.",
+   "source": "Ch. 22, I.3",
+   "sous": "fs-05d"
+  },
+  {
+   "id": "fs-05-c74",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Seuil de la surtaxe ?",
+   "verso": "PV imposable > 50 000 € ; 2 % à 6 %.",
+   "source": "Ch. 22, I.3",
+   "sous": "fs-05d"
+  },
+  {
+   "id": "fs-05-c75",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Qui paie l'impôt sur la PV immobilière ?",
+   "verso": "Le notaire, pour le vendeur.",
+   "source": "Ch. 22, I.3",
+   "sous": "fs-05d"
+  },
+  {
+   "id": "fs-05-c76",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Intérêts d'emprunt dans le prix d'acquisition ?",
+   "verso": "Non retenus.",
+   "source": "Ch. 22, pratique",
+   "sous": "fs-05d"
+  },
+  {
+   "id": "fs-05-c77",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "PV sur meubles : exonération selon le prix ?",
+   "verso": "Prix ≤ 5 000 €.",
+   "source": "Ch. 22, II.1",
+   "sous": "fs-05d"
+  },
+  {
+   "id": "fs-05-c78",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Abattement PV sur meubles ?",
+   "verso": "5 % par an au-delà de la 2e année.",
+   "source": "Ch. 22, II.2",
+   "sous": "fs-05d"
+  },
+  {
+   "id": "fs-05-c79",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "PV sur titres : imposition de droit commun ?",
+   "verso": "PFU 12,8 % + 17,2 % de PS.",
+   "source": "Ch. 22, III.3",
+   "sous": "fs-05d",
+   "tombe": [
+    "fs-2024nc-d3-q3.2",
+    "fs-2026-d2-q2.4"
+   ]
+  },
+  {
+   "id": "fs-05-c80",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Moins-values sur titres ?",
+   "verso": "Sur les PV de même nature de l'année, puis des 10 années suivantes.",
+   "source": "Ch. 22, III.2",
+   "sous": "fs-05d",
+   "tombe": [
+    "fs-2026-d2-q2.4"
+   ]
+  },
+  {
+   "id": "fs-05-c81",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Abattement de droit commun (titres avant 2018, barème) ?",
+   "verso": "50 % de 2 à 8 ans ; 65 % au-delà.",
+   "source": "Ch. 22, III.3",
+   "sous": "fs-05d",
+   "tombe": [
+    "fs-2026-d2-q2.4"
+   ]
+  },
+  {
+   "id": "fs-05-c82",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Abattement renforcé (PME) ?",
+   "verso": "50 % (1-4 ans), 65 % (4-8 ans), 85 % (plus de 8 ans).",
+   "source": "Ch. 22, III.3",
+   "sous": "fs-05d"
+  },
+  {
+   "id": "fs-05-c83",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Abattement fixe du dirigeant retraité ?",
+   "verso": "500 000 €, IR seulement.",
+   "source": "Ch. 22, III.2",
+   "sous": "fs-05d"
+  },
+  {
+   "id": "fs-05-c84",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Prix d'achat de titres achetés à des prix différents ?",
+   "verso": "Prix moyen pondéré.",
+   "source": "Ch. 22, III.2",
+   "sous": "fs-05d",
+   "tombe": [
+    "fs-2026-d2-q2.4"
+   ]
+  },
+  {
+   "id": "fs-05-c85",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "4 conditions de déduction d'une charge du revenu global ?",
+   "verso": "Prévue par la loi, non déduite ailleurs, payée dans l'année, déclarée et justifiée.",
+   "source": "Ch. 23, I.2",
+   "sous": "fs-05e"
+  },
+  {
+   "id": "fs-05-c86",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Pension déductible à un enfant majeur (2020) ?",
+   "verso": "5 959 € par enfant (11 918 € pour un couple marié).",
+   "source": "Ch. 23, I.2",
+   "sous": "fs-05e",
+   "tombe": [
+    "fs-2021-d4-q4.1"
+   ]
+  },
+  {
+   "id": "fs-05-c87",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Forfait pour un enfant majeur hébergé ?",
+   "verso": "3 542 € sans justificatif.",
+   "source": "Ch. 23, I.2",
+   "sous": "fs-05e"
+  },
+  {
+   "id": "fs-05-c88",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Ordre de calcul de l'impôt net ?",
+   "verso": "Brut, plafonnement QF, décote, réductions, taux proportionnels, crédits, plafond des niches.",
+   "source": "Ch. 23, II.3",
+   "sous": "fs-05e",
+   "tombe": [
+    "fs-2024nc-d3-q3.2",
+    "fs-sz27-d2-q2.4"
+   ]
+  },
+  {
+   "id": "fs-05-c89",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Comment plafonner le quotient familial ?",
+   "verso": "Comparer le gain des demi-parts au plafond par demi-part ; si dépassé, IR sans les demi-parts − gain autorisé.",
+   "source": "Ch. 23, II.3",
+   "sous": "fs-05e"
+  },
+  {
+   "id": "fs-05-c90",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Plafond par demi-part (cours) ?",
+   "verso": "1 570 € (revenus 2020).",
+   "source": "Ch. 23, II.3",
+   "sous": "fs-05e"
+  },
+  {
+   "id": "fs-05-c91",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Formule de la décote d'un couple ?",
+   "verso": "1 289 − 45,25 % × IR brut, si IR ≤ 2 847 €.",
+   "source": "Ch. 23, II.3",
+   "sous": "fs-05e"
+  },
+  {
+   "id": "fs-05-c92",
+   "niveau": "bonus",
+   "type": "formule",
+   "recto": "Décote d'une personne seule ?",
+   "verso": "779 − 45,25 % × IR brut, si IR ≤ 1 720 €.",
+   "source": "Ch. 23, II.3",
+   "sous": "fs-05e"
+  },
+  {
+   "id": "fs-05-c93",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Réduction ou crédit : différence ?",
+   "verso": "L'excédent d'un crédit est remboursé, pas celui d'une réduction.",
+   "source": "Ch. 23, II.3",
+   "sous": "fs-05e",
+   "tombe": [
+    "fs-2024nc-d3-q3.3"
+   ]
+  },
+  {
+   "id": "fs-05-c94",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Réduction pour dons ?",
+   "verso": "66 % (75 % pour l'aide aux personnes en difficulté, 1 000 €).",
+   "source": "Ch. 23, II.3",
+   "sous": "fs-05e"
+  },
+  {
+   "id": "fs-05-c95",
+   "niveau": "noyau",
+   "type": "chiffre",
+   "recto": "Crédit pour garde d'enfant hors domicile ?",
+   "verso": "50 % de 2 300 € max par enfant de moins de 6 ans.",
+   "source": "Ch. 23, II.3",
+   "sous": "fs-05e",
+   "tombe": [
+    "fs-2021-d4-q4.1",
+    "fs-2024-d3-q3.4",
+    "fs-2024nc-d3-q3.1",
+    "fs-2024nc-d3-q3.3"
+   ]
+  },
+  {
+   "id": "fs-05-c96",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Crédit salarié à domicile ?",
+   "verso": "50 % de 12 000 € + 1 500 € par enfant, max 15 000 €.",
+   "source": "Ch. 23, II.3",
+   "sous": "fs-05e"
+  },
+  {
+   "id": "fs-05-c97",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Réduction scolarité ?",
+   "verso": "61 € collège, 153 € lycée, 183 € études supérieures.",
+   "source": "Ch. 23, II.3",
+   "sous": "fs-05e"
+  },
+  {
+   "id": "fs-05-c98",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Plafond global des niches ?",
+   "verso": "10 000 €.",
+   "source": "Ch. 23, II.3",
+   "sous": "fs-05e"
+  },
+  {
+   "id": "fs-05-c99",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "CEHR ?",
+   "verso": "3 % au-delà de 250 000 € (seul) / 500 000 € (couple), 4 % au-delà du double.",
+   "source": "Ch. 23, II.4",
+   "sous": "fs-05e"
+  },
+  {
+   "id": "fs-05-c100",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Coefficient du quotient pour un revenu exceptionnel ?",
+   "verso": "4.",
+   "source": "Ch. 23, II.5",
+   "sous": "fs-05e"
+  },
+  {
+   "id": "fs-05-c101",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Qui prélève l'IR sur les salaires ?",
+   "verso": "L'employeur (retenue à la source), reversée le mois suivant.",
+   "source": "Ch. 23, III.2",
+   "sous": "fs-05e",
+   "tombe": [
+    "fs-2020-d3-q3.1"
+   ]
+  },
+  {
+   "id": "fs-05-c102",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "PAS sur revenus fonciers et BIC ?",
+   "verso": "Acompte mensuel ou trimestriel prélevé sur le compte.",
+   "source": "Ch. 23, III.2",
+   "sous": "fs-05e",
+   "tombe": [
+    "fs-2020-d3-q3.1",
+    "fs-2024nc-d3-q3.3",
+    "fs-2025-d3-q3.3"
+   ]
+  },
+  {
+   "id": "fs-05-c103",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "3 taux possibles du PAS ?",
+   "verso": "Taux du foyer, taux individualisé, taux par défaut (neutre).",
+   "source": "Ch. 23, III.2",
+   "sous": "fs-05e",
+   "tombe": [
+    "fs-2020-d3-q3.1",
+    "fs-2024nc-d3-q3.3",
+    "fs-2025-d3-q3.3"
+   ]
+  },
+  {
+   "id": "fs-05-c104",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Délai pour déclarer un changement de situation ?",
+   "verso": "60 jours.",
+   "source": "Ch. 23, III.2",
+   "sous": "fs-05e",
+   "tombe": [
+    "fs-2024nc-d3-q3.1"
+   ]
+  },
+  {
+   "id": "fs-05-c105",
+   "niveau": "bonus",
+   "type": "chiffre",
+   "recto": "Solde d'IR mensualisé ?",
+   "verso": "S'il dépasse 300 €.",
+   "source": "Ch. 23, III.2",
+   "sous": "fs-05e"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Dividendes : PFU ou option pour le barème (abattement de 40 %, CSG déductible)",
+   "question": "Expliquer l'écart des dividendes sur l'avis et l'assiette au barème. Aussi tombé : 2024 NC, dossier 3, question 3.3 ; 2024 NC, dossier 3, question 3.2 ; 2024, dossier 3, question 3.2 ; 2023, dossier 3, question 3.2 ; 2021, dossier 3, question 3.1.",
+   "annee": "sujet zéro 2027",
+   "dossier": 2,
+   "numero": "2.2",
+   "ref": "fs-sz27-d2-q2.2",
+   "refs": [
+    "fs-sz27-d2-q2.2",
+    "fs-2024nc-d3-q3.3",
+    "fs-2024nc-d3-q3.2",
+    "fs-2024-d3-q3.2",
+    "fs-2023-d3-q3.2",
+    "fs-2021-d3-q3.1"
+   ],
+   "fois": 6,
+   "sous": "fs-05c"
+  },
+  {
+   "regle": "Salaires : frais réels ou déduction de 10 %",
+   "question": "Justifier les revenus catégoriels d'une simulation d'IR (salaires, BNC, location meublée). Aussi tombé : 2025, dossier 3, question 3.1 ; 2024 NC, dossier 3, question 3.2 ; 2024, dossier 3, question 3.1 ; 2021, dossier 3, question 3.1.",
+   "annee": "sujet zéro 2027",
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "fs-sz27-d2-q2.1",
+   "refs": [
+    "fs-sz27-d2-q2.1",
+    "fs-2025-d3-q3.1",
+    "fs-2024nc-d3-q3.2",
+    "fs-2024-d3-q3.1",
+    "fs-2021-d3-q3.1"
+   ],
+   "fois": 5,
+   "sous": "fs-05b"
+  },
+  {
+   "regle": "BNC : micro-BNC ou déclaration contrôlée, bénéfice imposable",
+   "question": "Justifier les revenus catégoriels d'une simulation d'IR (salaires, BNC, location meublée). Aussi tombé : 2026, dossier 3, question 3.1 ; 2026, dossier 3, question 3.2 ; sujet zéro, dossier 2, question 2 ; sujet zéro, dossier 2, question 3.",
+   "annee": "sujet zéro 2027",
+   "dossier": 2,
+   "numero": "2.1",
+   "ref": "fs-sz27-d2-q2.1",
+   "refs": [
+    "fs-sz27-d2-q2.1",
+    "fs-2026-d3-q3.1",
+    "fs-2026-d3-q3.2",
+    "fs-sz-d2-q2",
+    "fs-sz-d2-q3"
+   ],
+   "fois": 5,
+   "sous": "fs-05b"
+  },
+  {
+   "regle": "Nombre de parts et quotient familial",
+   "question": "Conséquences fiscales d'un mariage et d'une naissance. Aussi tombé : 2024 NC, dossier 3, question 3.1 ; 2023, dossier 3, question 3.1 ; 2021, dossier 4, question 4.1 ; sujet zéro, dossier 2, question 1.",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.3",
+   "ref": "fs-2025-d3-q3.3",
+   "refs": [
+    "fs-2025-d3-q3.3",
+    "fs-2024nc-d3-q3.1",
+    "fs-2023-d3-q3.1",
+    "fs-2021-d4-q4.1",
+    "fs-sz-d2-q1"
+   ],
+   "fois": 5,
+   "sous": "fs-05a"
+  },
+  {
+   "regle": "Revenus fonciers : micro-foncier ou réel, déficit foncier",
+   "question": "Revenus fonciers : régime de plein droit, revenu net, conséquences de gros travaux (déficit foncier). Aussi tombé : 2024 NC, dossier 3, question 3.4 ; 2023, dossier 3, question 3.2 ; 2021, dossier 3, question 3.1.",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.2",
+   "ref": "fs-2025-d3-q3.2",
+   "refs": [
+    "fs-2025-d3-q3.2",
+    "fs-2024nc-d3-q3.4",
+    "fs-2023-d3-q3.2",
+    "fs-2021-d3-q3.1"
+   ],
+   "fois": 4,
+   "sous": "fs-05c"
+  },
+  {
+   "regle": "Plus-value immobilière des particuliers : calcul, abattements, taux",
+   "question": "Calculer la plus-value immobilière et l'impôt OU le revenu imposable d'une EURL à l'IR et ses obligations. Aussi tombé : 2024, dossier 3, question 3.3 ; 2022, dossier 2, question 2.7.",
+   "annee": "sujet zéro 2027",
+   "dossier": 2,
+   "numero": "2.3",
+   "ref": "fs-sz27-d2-q2.3",
+   "refs": [
+    "fs-sz27-d2-q2.3",
+    "fs-2024-d3-q3.3",
+    "fs-2022-d2-q2.7"
+   ],
+   "fois": 3,
+   "sous": "fs-05d"
+  },
+  {
+   "regle": "Foyer fiscal : mariage, naissance, changements de situation",
+   "question": "Conséquences fiscales d'un mariage et d'une naissance. Aussi tombé : 2024 NC, dossier 3, question 3.1 ; sujet zéro, dossier 2, question 1.",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.3",
+   "ref": "fs-2025-d3-q3.3",
+   "refs": [
+    "fs-2025-d3-q3.3",
+    "fs-2024nc-d3-q3.1",
+    "fs-sz-d2-q1"
+   ],
+   "fois": 3,
+   "sous": "fs-05a"
+  },
+  {
+   "regle": "Prélèvement à la source : taux, retenue, régularisation",
+   "question": "Conséquences fiscales d'un mariage et d'une naissance. Aussi tombé : 2024 NC, dossier 3, question 3.3 ; 2020, dossier 3, question 3.1.",
+   "annee": 2025,
+   "dossier": 3,
+   "numero": "3.3",
+   "ref": "fs-2025-d3-q3.3",
+   "refs": [
+    "fs-2025-d3-q3.3",
+    "fs-2024nc-d3-q3.3",
+    "fs-2020-d3-q3.1"
+   ],
+   "fois": 3,
+   "sous": "fs-05e"
+  },
+  {
+   "regle": "Crédits d'impôt (garde d'enfants) et charges déductibles (pension alimentaire)",
+   "question": "Conséquences d'une naissance, d'un déficit agricole et d'un changement d'emploi sur l'IR. Aussi tombé : 2024, dossier 3, question 3.4 ; 2021, dossier 4, question 4.1.",
+   "annee": "2024 NC",
+   "dossier": 3,
+   "numero": "3.1",
+   "ref": "fs-2024nc-d3-q3.1",
+   "refs": [
+    "fs-2024nc-d3-q3.1",
+    "fs-2024-d3-q3.4",
+    "fs-2021-d4-q4.1"
+   ],
+   "fois": 3,
+   "sous": "fs-05e"
+  },
+  {
+   "regle": "Rattachement d'un enfant majeur ou pension alimentaire",
+   "question": "Rattachement d'un enfant étudiant de 22 ans au foyer fiscal et avantages. Aussi tombé : 2021, dossier 4, question 4.1 ; sujet zéro, dossier 2, question 1.",
+   "annee": 2023,
+   "dossier": 3,
+   "numero": "3.1",
+   "ref": "fs-2023-d3-q3.1",
+   "refs": [
+    "fs-2023-d3-q3.1",
+    "fs-2021-d4-q4.1",
+    "fs-sz-d2-q1"
+   ],
+   "fois": 3,
+   "sous": "fs-05a"
+  },
+  {
+   "regle": "Déficits catégoriels et revenu net global",
+   "question": "Revenu global des époux et incidences d'une option pour l'IS de l'EURL. Aussi tombé : 2024 NC, dossier 3, question 3.2.",
+   "annee": "sujet zéro 2027",
+   "dossier": 2,
+   "numero": "2.4 et 2.5",
+   "ref": "fs-sz27-d2-q2.4",
+   "refs": [
+    "fs-sz27-d2-q2.4",
+    "fs-2024nc-d3-q3.2"
+   ],
+   "fois": 2,
+   "sous": "fs-05a"
+  },
+  {
+   "regle": "Calcul de l'impôt du foyer",
+   "question": "Revenu global des époux et incidences d'une option pour l'IS de l'EURL. Aussi tombé : 2024 NC, dossier 3, question 3.2.",
+   "annee": "sujet zéro 2027",
+   "dossier": 2,
+   "numero": "2.4 et 2.5",
+   "ref": "fs-sz27-d2-q2.4",
+   "refs": [
+    "fs-sz27-d2-q2.4",
+    "fs-2024nc-d3-q3.2"
+   ],
+   "fois": 2,
+   "sous": "fs-05e"
+  },
+  {
+   "regle": "Bénéfices agricoles : déficit agricole",
+   "question": "Conséquences d'une naissance, d'un déficit agricole et d'un changement d'emploi sur l'IR. Aussi tombé : 2024 NC, dossier 3, question 3.2.",
+   "annee": "2024 NC",
+   "dossier": 3,
+   "numero": "3.1",
+   "ref": "fs-2024nc-d3-q3.1",
+   "refs": [
+    "fs-2024nc-d3-q3.1",
+    "fs-2024nc-d3-q3.2"
+   ],
+   "fois": 2,
+   "sous": "fs-05b"
+  },
+  {
+   "regle": "Plus-values sur titres des particuliers : PFU ou barème",
+   "question": "Conséquences d'une cession de parts de SARL de famille à un tiers : droits d'enregistrement pour l'acheteur, plus-value du vendeur, sort de l'option pour l'IR de la SARL.",
+   "annee": 2026,
+   "dossier": 2,
+   "numero": "2.4",
+   "ref": "fs-2026-d2-q2.4",
+   "refs": [
+    "fs-2026-d2-q2.4"
+   ],
+   "fois": 1,
+   "sous": "fs-05d"
+  },
+  {
+   "regle": "Rémunération des dirigeants imposée en TS",
+   "question": "Revenu net catégoriel traitements et salaires du foyer.",
+   "annee": 2024,
+   "dossier": 3,
+   "numero": "3.1",
+   "ref": "fs-2024-d3-q3.1",
+   "refs": [
+    "fs-2024-d3-q3.1"
+   ],
+   "fois": 1,
+   "sous": "fs-05b"
+  }
+ ],
+ "deja_tombe_statut": "L'IR forme le dossier « particulier » de presque toutes les sessions depuis 2021. Jamais tombés : BA hors déficit agricole, DEP, quotient, CEHR. 27 questions d'annales portent sur ce bloc. Le plus tombé : Dividendes (6 fois) ; Salaires (5 fois) ; BNC (5 fois) ; Nombre de parts et quotient familial (5 fois). Parties jamais interrogées dans ce bloc : L'IR : définition et champ d'application ; Plus-values sur biens meubles.",
+ "points_cles": [
+  {
+   "sous": "fs-05a",
+   "texte": "Domicile fiscal : 4 critères, conventions (Outrème, Lopez)."
+  },
+  {
+   "sous": "fs-05a",
+   "texte": "Foyer fiscal, événements de l'année, rattachements et pensions."
+  },
+  {
+   "sous": "fs-05a",
+   "texte": "Nombre de parts et demi-parts."
+  },
+  {
+   "sous": "fs-05a",
+   "texte": "Revenu imposable : 4 étapes, déficits, QF et barème (additive, directe)."
+  },
+  {
+   "sous": "fs-05a",
+   "texte": "Prélèvements sociaux : 9,7 % / 17,2 %, CSG déductible 6,8 %."
+  },
+  {
+   "sous": "fs-05b",
+   "texte": "TS : imposables et exonérés (PSE, PEE, prestations familiales, heures sup)."
+  },
+  {
+   "sous": "fs-05b",
+   "texte": "10 % ou frais réels, avec réintégration des allocations (Grant)."
+  },
+  {
+   "sous": "fs-05b",
+   "texte": "Pensions : abattement 10 % plafonné ; rentes à titre onéreux (Livron)."
+  },
+  {
+   "sous": "fs-05b",
+   "texte": "BNC : micro (34 %) ou déclaration contrôlée (caisse) ; déficits."
+  },
+  {
+   "sous": "fs-05b",
+   "texte": "BA : micro (87 %), réels, DEP, déficits."
+  },
+  {
+   "sous": "fs-05c",
+   "texte": "RF : micro (15 000 €, 30 %) ou réel ; charges déductibles (Major, Malory)."
+  },
+  {
+   "sous": "fs-05c",
+   "texte": "Déficit foncier : 10 700 € sur le revenu global, intérêts sur les RF 10 ans."
+  },
+  {
+   "sous": "fs-05c",
+   "texte": "RCM : PFU 30 %, PFNL, 125 % des distributions irrégulières."
+  },
+  {
+   "sous": "fs-05c",
+   "texte": "Option barème : 40 %, frais, CSG ; comparer (Phylaud, Gagnerat)."
+  },
+  {
+   "sous": "fs-05d",
+   "texte": "PV immobilière : prix majoré (7,5 %, 15 %), abattements IR et PS, 19 % + 17,2 %, surtaxe."
+  },
+  {
+   "sous": "fs-05d",
+   "texte": "Exonérations : résidence principale, 15 000 €, 22 / 30 ans."
+  },
+  {
+   "sous": "fs-05d",
+   "texte": "Meubles : 5 000 €, 5 % par an, 36,2 %."
+  },
+  {
+   "sous": "fs-05d",
+   "texte": "Titres : PFU ou barème avec abattements ; moins-values 10 ans."
+  },
+  {
+   "sous": "fs-05e",
+   "texte": "Charges déductibles et abattements du revenu global."
+  },
+  {
+   "sous": "fs-05e",
+   "texte": "Ordre de liquidation ; plafonnement du QF ; décote."
+  },
+  {
+   "sous": "fs-05e",
+   "texte": "Réductions et crédits ; plafond des niches ; CEHR ; quotient."
+  },
+  {
+   "sous": "fs-05e",
+   "texte": "PAS : retenue ou acompte, taux, modulation, solde."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "IR ch. 19 : champ et foyer fiscal",
+   "sous": "fs-05a",
+   "parties": "I et II"
+  },
+  {
+   "titre": "IR ch. 19 : parts, revenu imposable, barème, prélèvements sociaux",
+   "sous": "fs-05a",
+   "parties": "III à VI"
+  },
+  {
+   "titre": "IR ch. 20 : traitements, salaires, pensions",
+   "sous": "fs-05b",
+   "parties": "I"
+  },
+  {
+   "titre": "IR ch. 20 : BNC et BA",
+   "sous": "fs-05b",
+   "parties": "II et III"
+  },
+  {
+   "titre": "IR ch. 21 : revenus fonciers",
+   "sous": "fs-05c",
+   "parties": "I"
+  },
+  {
+   "titre": "IR ch. 21 : revenus de capitaux mobiliers",
+   "sous": "fs-05c",
+   "parties": "II"
+  },
+  {
+   "titre": "IR ch. 22 : plus-values immobilières",
+   "sous": "fs-05d",
+   "parties": "I"
+  },
+  {
+   "titre": "IR ch. 22 : meubles et valeurs mobilières",
+   "sous": "fs-05d",
+   "parties": "II et III"
+  },
+  {
+   "titre": "IR ch. 23 : revenu imposable et impôt brut",
+   "sous": "fs-05e",
+   "parties": "I et II (début)"
+  },
+  {
+   "titre": "IR ch. 23 : plafonnement, décote, réductions, crédits, PAS",
+   "sous": "fs-05e",
+   "parties": "II (fin) et III"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "fs-05a-s1",
+   "invente": true,
+   "titre": "Application · Champ de l'IR, foyer et quotient familial",
+   "duree": 40,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite. Annexe : barème du cours (0 % jusqu'à 11 294 € ; 11 % de 11 294 € à 28 797 € ; 30 % de 28 797 € à 82 341 € ; 41 % de 82 341 € à 177 106 € ; 45 % au-delà).",
+   "consignes": "Sujet inventé d'application du chapitre 19. Énoncez la règle avant toute application.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Famille Verdier",
+     "points": 20,
+     "contexte": "Paul et Inès Verdier, mariés, vivent à Lyon avec leurs enfants Lou (15 ans) et Hugo (20 ans, étudiant en BTS, salaire d'été 3 000 €). Leur fille aînée Clara (23 ans, salariée depuis deux ans, non étudiante) vit seule. Le père d'Inès, titulaire de la carte d'invalidité, vit sous leur toit. Paul, cadre, travaille 4 mois par an en Allemagne pour son employeur français. Au 31/12, le salaire de décembre de Paul n'avait pas été versé ; Inès a reçu le 30/12 un chèque d'honoraires qu'elle a encaissé le 5/01.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Les Verdier sont-ils imposables en France, et sur quels revenus ? Les salaires gagnés en Allemagne sont-ils exonérés au titre du détachement ?"
+      },
+      {
+       "num": "1.2",
+       "points": 5,
+       "texte": "Composez le foyer fiscal sans option, puis indiquez les options ouvertes pour Hugo, Clara et le père d'Inès, avec leurs conséquences."
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Le salaire de décembre de Paul et les honoraires d'Inès sont-ils imposables cette année ?"
+      },
+      {
+       "num": "1.4",
+       "points": 4,
+       "texte": "Les Verdier rattachent Hugo et le père d'Inès. Calculez le nombre de parts."
+      },
+      {
+       "num": "1.5",
+       "points": 5,
+       "texte": "Le revenu net imposable du foyer est de 120 000 €. Calculez l'IR brut par la méthode additive et indiquez le TMI."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : sont imposables sur l'ensemble de leurs revenus les personnes ayant leur domicile fiscal en France (foyer, séjour principal > 183 jours, activité professionnelle, centre des intérêts économiques ; un critère suffit). Les salaires d'un salarié détaché sont exonérés si le travail à l'étranger dépasse 183 jours par an (ou certaines activités) ou si l'impôt étranger dépasse 2/3 de l'impôt français.",
+      "Application : foyer à Lyon, activité en France : domicile fiscal en France ; 4 mois en Allemagne, soit environ 120 jours < 183 jours.",
+      "Conclusion : imposables en France sur tous leurs revenus ; les salaires allemands ne sont pas exonérés au titre de la durée (sauf si l'impôt allemand dépasse 2/3 de l'impôt français ou convention)."
+     ],
+     "bareme": "1 pt domicile, 1 pt règle du détachement, 1 pt conclusion."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : le foyer comprend le contribuable, son conjoint et les enfants célibataires de moins de 18 ans au 1er janvier. Un majeur de moins de 21 ans, ou de moins de 25 ans s'il est étudiant, peut demander son rattachement avec l'accord des parents (option annuelle, irrévocable ; pas de déduction de pension). Une personne invalide titulaire de la carte et vivant sous le même toit peut être rattachée.",
+      "Foyer sans option : Paul, Inès et Lou (15 ans).",
+      "Hugo (20 ans, étudiant) : rattachement possible ; ses 3 000 € s'ajoutent aux revenus du foyer, il compte dans les parts. À défaut, les parents peuvent lui verser une pension déductible (3 968 € en nature s'il vit sous leur toit).",
+      "Clara (23 ans, non étudiante) : plus de 21 ans et pas étudiante, rattachement impossible ; elle déclare seule.",
+      "Père d'Inès : rattachement possible (carte d'invalidité, même toit) ; il devient à charge et ses revenus s'ajoutent."
+     ],
+     "bareme": "1 pt foyer, 1,5 pt Hugo, 1 pt Clara, 1,5 pt père."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : le fait générateur de l'IR est la disponibilité du revenu (art. 13) ; un chèque reçu est disponible même s'il est encaissé plus tard.",
+      "Salaire de Paul non versé au 31/12 : non disponible, imposable l'année suivante.",
+      "Chèque reçu le 30/12 : disponible, imposable cette année."
+     ],
+     "bareme": "1 pt règle, 1 pt par cas."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : couple marié 2 parts ; 1/2 part pour chacune des 2 premières personnes à charge, 1 part à partir de la 3e ; 1/2 part supplémentaire si une personne du foyer a la carte d'invalidité.",
+      "Personnes à charge : Lou, Hugo, père d'Inès = 3.",
+      "Parts : 2 + 0,5 + 0,5 + 1 = 4 ; + 0,5 pour la carte d'invalidité = 4,5 parts."
+     ],
+     "bareme": "2 pts règle, 2 pts calcul."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : QF = R / N ; on applique le barème par tranche au QF, puis on multiplie par N ; le TMI est le taux de la dernière tranche atteinte.",
+      "QF = 120 000 / 4,5 = 26 666,67 € (120 000 / 4,5 = 240 000 / 9 ≈ 26 667 €).",
+      "Tranche à 0 % jusqu'à 11 294 € : 0.",
+      "Tranche à 11 % : 26 667 − 11 294 = 15 373 € × 11 % = 1 691,03 €.",
+      "IR = 1 691,03 × 4,5 = 7 609,64 € ≈ 7 610 €.",
+      "TMI : 11 %."
+     ],
+     "bareme": "1 pt règle, 1 pt QF, 2 pts tranches et IR, 1 pt TMI."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-05a-sujet.pdf",
+    "corrige": "docs/fs-05a-corrige.pdf"
+   }
+  },
+  {
+   "id": "fs-05b-s1",
+   "invente": true,
+   "titre": "Application · Revenus d'activité (TS, BNC, BA)",
+   "duree": 45,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite. Annexe : barème kilométrique 5 CV de 5 001 à 20 000 km : d × 0,308 + 1 200 ; repas : forfait de 5 € déductible du coût réel.",
+   "consignes": "Sujet inventé d'application du chapitre 20. Énoncez la règle avant tout calcul. Les seuils sont ceux du cours.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Famille Morel",
+     "points": 20,
+     "contexte": "Léa Morel, ingénieure salariée : salaire net imposable 60 000 €, dont 2 000 € d'heures supplémentaires ; allocation forfaitaire pour frais de 1 200 € (100 €/mois) en plus. Frais : 10 000 km professionnels avec sa voiture de 5 CV, 200 repas à 13 €, documentation 320 €. Son mari Hugo, kinésithérapeute libéral : recettes 70 000 €, dont 4 000 € rétrocédés à un remplaçant, dépenses payées 30 000 € ; recettes N-1 de 68 000 €. Le père de Léa, retraité, vit seul : pension 30 000 €. Le frère de Hugo, éleveur au réel simplifié, a un bénéfice de 60 000 €.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Quels revenus de Léa sont imposables ? Les allocations familiales de 1 500 € perçues par le couple le sont-elles ?"
+      },
+      {
+       "num": "1.2",
+       "points": 6,
+       "texte": "Calculez les frais réels de Léa et déterminez son revenu net catégoriel le plus favorable."
+      },
+      {
+       "num": "1.3",
+       "points": 5,
+       "texte": "Quel est le régime de plein droit de Hugo ? Comparez avec la déclaration contrôlée et indiquez comment opter."
+      },
+      {
+       "num": "1.4",
+       "points": 3,
+       "texte": "Calculez la pension nette imposable du père de Léa."
+      },
+      {
+       "num": "1.5",
+       "points": 3,
+       "texte": "Calculez le plafond de la DEP du frère de Hugo et rappelez ses conditions."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : les TS sont imposables quelle que soit leur forme ; les heures supplémentaires sont exonérées dans la limite de 7 500 € par an ; les allocations pour frais d'emploi sont exonérées si on ne déduit pas les frais réels ; les prestations familiales sont exonérées.",
+      "Application : 60 000 − 2 000 = 58 000 € imposables ; allocation de 1 200 € exonérée tant que Léa reste à la déduction forfaitaire ; allocations familiales exonérées.",
+      "Conclusion : base 58 000 €."
+     ],
+     "bareme": "1 pt heures sup, 1 pt allocation, 1 pt prestations."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : déduction forfaitaire de 10 % (plafonnée) ou, sur option, frais réels justifiés ; l'option rend l'allocation forfaitaire imposable.",
+      "Frais réels : véhicule 10 000 × 0,308 + 1 200 = 3 080 + 1 200 = 4 280 € ; repas 200 × (13 − 5) = 1 600 € ; documentation 320 € ; total 6 200 €.",
+      "Forfait : 58 000 − 5 800 = 52 200 €.",
+      "Réel : 58 000 + 1 200 − 6 200 = 53 000 €.",
+      "Conclusion : la déduction forfaitaire est plus favorable (52 200 €), malgré des frais réels supérieurs à 10 %, à cause de la réintégration de l'allocation."
+     ],
+     "bareme": "1 pt règle, 2 pts frais réels, 1 pt forfait, 1 pt réel, 1 pt conclusion."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : micro-BNC si les recettes sont inférieures à 72 600 € : abattement de 34 % ; sinon ou sur option, déclaration contrôlée (recettes encaissées − dépenses payées), les rétrocessions étant exclues des recettes. Option pour 2 ans, reconduite tacitement, avant le 2e jour ouvré suivant le 1er mai N+1.",
+      "Recettes N-1 68 000 € < 72 600 € : micro-BNC de plein droit.",
+      "Micro : (70 000 − 4 000) × 66 % = 66 000 × 66 % = 43 560 €.",
+      "Déclaration contrôlée : 66 000 − 30 000 = 36 000 €.",
+      "Conclusion : Hugo a intérêt à opter (gain d'assiette de 7 560 €) ; il s'engage pour 2 ans et doit tenir un livre-journal et un registre des immobilisations."
+     ],
+     "bareme": "1 pt régime, 1,5 pt micro, 1,5 pt réel, 1 pt option."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : les pensions de retraite bénéficient d'un abattement de 10 %, avec un minimum par pension et un plafond par foyer (3 858 € à 3 912 € selon les années du cours).",
+      "Abattement : 30 000 × 10 % = 3 000 € < plafond.",
+      "Pension nette : 27 000 €."
+     ],
+     "bareme": "1 pt règle, 2 pts calcul."
+    },
+    "1.5": {
+     "texte": [
+      "Règle : au réel, la DEP est plafonnée selon le bénéfice ; entre 50 000 € et 75 000 € : 33 900 € + 20 % de la fraction au-delà de 50 000 € ; épargne monétaire de 50 % à 100 % de la déduction ; utilisation dans les 10 exercices suivants.",
+      "Plafond : 33 900 + 20 % × 10 000 = 33 900 + 2 000 = 35 900 €.",
+      "Conclusion : 35 900 € déductibles s'il épargne au moins 17 950 €."
+     ],
+     "bareme": "1 pt règle, 1 pt calcul, 1 pt conditions."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-05b-sujet.pdf",
+    "corrige": "docs/fs-05b-corrige.pdf"
+   }
+  },
+  {
+   "id": "fs-05c-s1",
+   "invente": true,
+   "titre": "Application · Revenus fonciers et capitaux mobiliers",
+   "duree": 45,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite.",
+   "consignes": "Sujet inventé d'application du chapitre 21. Énoncez la règle avant tout calcul ; ignorez la CSG déductible sauf mention.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "M. et Mme Lambert",
+     "points": 20,
+     "contexte": "Couple marié, TMI 11 %. Ils louent nu un appartement : loyers 12 000 €. Charges payées : travaux de réfection de la cuisine 14 000 €, intérêts d'emprunt 3 000 € (annuité 8 000 €), assurance 400 €, taxe foncière 900 € dont 100 € de TEOM refacturée au locataire, frais d'agence 600 €. Ils perçoivent aussi 10 000 € de dividendes d'une SA française, 2 000 € d'intérêts d'obligations et 300 € d'intérêts de livret A. Leur banque a prélevé le PFNL.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 3,
+       "texte": "Quel est le régime foncier de plein droit et le revenu foncier correspondant ?"
+      },
+      {
+       "num": "1.2",
+       "points": 6,
+       "texte": "Calculez le résultat foncier au réel et expliquez l'imputation du déficit."
+      },
+      {
+       "num": "1.3",
+       "points": 2,
+       "texte": "Quelles sont les conditions et la durée de l'option pour le réel ?"
+      },
+      {
+       "num": "1.4",
+       "points": 6,
+       "texte": "Calculez l'IR sur les revenus mobiliers au PFU puis au barème. Que conseillez-vous ?"
+      },
+      {
+       "num": "1.5",
+       "points": 3,
+       "texte": "Montant des prélèvements sociaux sur les revenus mobiliers et sort du PFNL."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : micro-foncier de plein droit si les loyers bruts ne dépassent pas 15 000 € ; abattement de 30 %.",
+      "Application : 12 000 € ≤ 15 000 €.",
+      "Revenu foncier : 12 000 × 70 % = 8 400 €."
+     ],
+     "bareme": "1 pt règle, 2 pts calcul."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : au réel, revenu = loyers − charges payées limitativement énumérées (travaux d'entretien et d'amélioration, intérêts — pas le capital —, assurance, taxe foncière hors TEOM récupérée, frais de gestion, forfait de 20 €). Le déficit dû aux autres charges que les intérêts s'impute sur le revenu global dans la limite de 10 700 € ; la part due aux intérêts, sur les RF des 10 années suivantes.",
+      "Charges : 14 000 + 3 000 + 400 + 800 + 600 + 20 = 18 820 €.",
+      "Résultat : 12 000 − 18 820 = − 6 820 €.",
+      "Intérêts : 3 000 € couverts par les loyers (12 000 €) : le déficit ne provient pas des intérêts.",
+      "Conclusion : 6 820 € < 10 700 € s'imputent entièrement sur le revenu global du couple."
+     ],
+     "bareme": "2 pts règle, 2 pts charges, 1 pt résultat, 1 pt imputation."
+    },
+    "1.3": {
+     "texte": [
+      "Option globale pour tous les biens, pour 3 ans, puis reconduite tacitement chaque année ; elle suppose des charges supérieures à 30 % des loyers sur la durée.",
+      "Ici l'option est très favorable (− 6 820 € au lieu de + 8 400 €)."
+     ],
+     "bareme": "1 pt durée, 1 pt conseil."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : PFU de 12,8 % sur le brut ; sur option globale, barème après abattement de 40 % sur les dividendes ; livret A exonéré.",
+      "PFU : (10 000 + 2 000) × 12,8 % = 1 536 €.",
+      "Barème : 10 000 × 60 % + 2 000 = 8 000 € × 11 % = 880 €.",
+      "Conclusion : avec un TMI de 11 %, l'option pour le barème fait économiser 656 € (plus la CSG déductible) ; elle vaut pour tous les revenus et plus-values du foyer éligibles au PFU."
+     ],
+     "bareme": "1 pt règle, 2 pts PFU, 2 pts barème, 1 pt conseil."
+    },
+    "1.5": {
+     "texte": [
+      "PS : 12 000 × 17,2 % = 2 064 € (sur le brut, quel que soit le régime ; livret A exonéré).",
+      "PFNL : 12 000 × 12,8 % = 1 536 € prélevés en N, imputés sur l'IR de N+1 ; au barème, l'excédent (1 536 − 880 = 656 €) est restitué ou imputé sur le reste de l'IR."
+     ],
+     "bareme": "1,5 pt PS, 1,5 pt PFNL."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-05c-sujet.pdf",
+    "corrige": "docs/fs-05c-corrige.pdf"
+   }
+  },
+  {
+   "id": "fs-05d-s1",
+   "invente": true,
+   "titre": "Application · Plus-values des particuliers",
+   "duree": 45,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite. Annexe : surtaxe de 50 001 à 60 000 € = 2 % PV − (60 000 − PV) × 1/20.",
+   "consignes": "Sujet inventé d'application du chapitre 22. Énoncez la règle avant tout calcul.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Mme Garnier",
+     "points": 20,
+     "contexte": "Mme Garnier, célibataire, TMI 30 %. Le 1er juin N, elle vend 345 000 € une maison de campagne achetée 200 000 € le 1er mars N-12 (frais de notaire justifiés 10 000 € ; travaux de rénovation par une entreprise 20 000 € ; peinture faite elle-même, matériaux 3 000 €). Elle vend aussi un voilier acheté 4 000 € il y a 6 ans et demi, cédé 10 000 €, et le mobilier de la maison pour 6 000 €. Enfin, elle a cédé des actions achetées en 2015 avec une plus-value de 10 000 € et d'autres avec une moins-value de 2 000 €.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 5,
+       "texte": "Calculez la plus-value brute sur la maison en justifiant le prix d'acquisition retenu."
+      },
+      {
+       "num": "1.2",
+       "points": 6,
+       "texte": "Calculez l'IR, la surtaxe éventuelle et les prélèvements sociaux sur cette plus-value. Qui les paie ?"
+      },
+      {
+       "num": "1.3",
+       "points": 4,
+       "texte": "Le voilier et le mobilier sont-ils imposables ? Calculez l'impôt éventuel."
+      },
+      {
+       "num": "1.4",
+       "points": 5,
+       "texte": "Calculez l'IR sur les titres au PFU puis au barème (sans CSG déductible) et conseillez Mme Garnier."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : PV brute = prix de cession − prix d'acquisition majoré des frais d'achat (réels ou 7,5 %) et des travaux réalisés par une entreprise (réels ou 15 % si plus de 5 ans de détention) ; les travaux faits soi-même ne comptent pas.",
+      "Frais : 7,5 % × 200 000 = 15 000 € > 10 000 € réels → 15 000 €.",
+      "Travaux : détention de 12 ans ; 15 % × 200 000 = 30 000 € > 20 000 € → 30 000 €.",
+      "PV brute : 345 000 − 200 000 − 15 000 − 30 000 = 100 000 €."
+     ],
+     "bareme": "1 pt règle, 1,5 pt frais, 1,5 pt travaux, 1 pt PV."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : abattement IR de 6 % par an de la 6e à la 21e année ; PS 1,65 % ; IR 19 %, PS 17,2 % ; surtaxe au-delà de 50 000 € de PV imposable à l'IR ; le notaire déclare et paie.",
+      "Durée : du 1/03/N-12 au 1/06/N : 12 années pleines ; années 6 à 12 = 7 ans.",
+      "IR : abattement 7 × 6 % = 42 % ; PV 100 000 × 58 % = 58 000 € ; IR 58 000 × 19 % = 11 020 €.",
+      "Surtaxe (50 001 à 60 000) : 2 % × 58 000 − (60 000 − 58 000) × 1/20 = 1 160 − 100 = 1 060 €.",
+      "PS : abattement 7 × 1,65 % = 11,55 % ; PV 100 000 − 11 550 = 88 450 € ; PS 88 450 × 17,2 % = 15 213,40 €.",
+      "Total 27 293,40 €, prélevé par le notaire sur le prix."
+     ],
+     "bareme": "1 pt règle, 1 pt durée, 1,5 pt IR, 1,5 pt surtaxe, 1 pt PS."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : meubles meublants exonérés ; autres meubles exonérés si le prix ≤ 5 000 € ; sinon abattement de 5 % par année au-delà de la 2e, IR 19 % + PS 17,2 %.",
+      "Mobilier : meubles meublants, exonéré.",
+      "Voilier : prix 10 000 € > 5 000 € ; PV 6 000 € ; 6 années pleines : (6 − 2) × 5 % = 20 % ; PV nette 4 800 €.",
+      "IR 4 800 × 19 % = 912 € ; PS 4 800 × 17,2 % = 825,60 €."
+     ],
+     "bareme": "1 pt mobilier, 1 pt règle, 2 pts calcul."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : moins-values imputées sur les plus-values de l'année ; PFU 12,8 % sans abattement ; sur option globale, barème avec abattement de 65 % pour des titres acquis avant 2018 détenus plus de 8 ans.",
+      "Gain net : 10 000 − 2 000 = 8 000 €.",
+      "PFU : 8 000 × 12,8 % = 1 024 €.",
+      "Barème : 8 000 × 35 % = 2 800 € × 30 % = 840 €.",
+      "Conseil : le barème économise 184 € (plus la CSG déductible), mais l'option est globale : vérifier son effet sur les dividendes et intérêts du foyer avant d'opter. PS 8 000 × 17,2 % = 1 376 € dans tous les cas."
+     ],
+     "bareme": "1 pt règle, 1 pt gain, 1 pt PFU, 1 pt barème, 1 pt conseil."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-05d-sujet.pdf",
+    "corrige": "docs/fs-05d-corrige.pdf"
+   }
+  },
+  {
+   "id": "fs-05e-s1",
+   "invente": true,
+   "titre": "Application · Liquidation et paiement de l'IR",
+   "duree": 45,
+   "documents": "Aucun document ni matériel autorisé. Calculatrice interdite. Annexe : formules du cours (revenus 2020) : QF de 25 710 à 73 516 € : I = R × 0,30 − 5 994,14 × N ; plafond 1 570 € par demi-part ; décote seul : 779 − 45,25 % × IR (IR ≤ 1 720 €).",
+   "consignes": "Sujet inventé d'application du chapitre 23. Énoncez la règle avant tout calcul.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "M. et Mme Faure",
+     "points": 20,
+     "contexte": "Couple marié, deux enfants mineurs : Tom (16 ans, lycéen) et Lina (4 ans, en crèche : 3 000 € de frais). Revenu net imposable : 120 000 €. Dépenses de l'année : dons à une fondation reconnue d'utilité publique 500 € ; emploi d'une femme de ménage à domicile 4 000 €. Le frère de M. Faure, célibataire, a un IR brut de 1 000 €.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 7,
+       "texte": "Calculez l'impôt brut du foyer Faure en appliquant, s'il y a lieu, le plafonnement du quotient familial."
+      },
+      {
+       "num": "1.2",
+       "points": 6,
+       "texte": "Calculez l'impôt net en justifiant l'ordre des corrections et la nature de chaque avantage."
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Le frère de M. Faure bénéficie-t-il de la décote ? Calculez son impôt."
+      },
+      {
+       "num": "1.4",
+       "points": 4,
+       "texte": "Expliquez comment l'impôt des Faure est payé avec le prélèvement à la source et ce qui se passe si Mme Faure, bien mieux payée que son mari, souhaite une autre répartition."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Règle : IR = R × taux − constante × N selon la tranche du QF. L'avantage des demi-parts au-delà de 2 parts est plafonné à 1 570 € par demi-part : on compare l'IR sur 2 parts et l'IR sur toutes les parts.",
+      "Parts : 2 + 0,5 + 0,5 = 3.",
+      "IR 3 parts : QF 40 000 € (tranche 30 %) : 120 000 × 0,30 − 5 994,14 × 3 = 36 000 − 17 982,42 = 18 017,58 €.",
+      "IR 2 parts : QF 60 000 € (30 %) : 36 000 − 11 988,28 = 24 011,72 €.",
+      "Gain : 24 011,72 − 18 017,58 = 5 994,14 € > gain autorisé 2 × 1 570 = 3 140 €.",
+      "IR brut = 24 011,72 − 3 140 = 20 871,72 €."
+     ],
+     "bareme": "1 pt règle, 1 pt parts, 1,5 pt IR 3 parts, 1,5 pt IR 2 parts, 2 pts plafonnement."
+    },
+    "1.2": {
+     "texte": [
+      "Règle : impôt brut, plafonnement, décote, réductions (non remboursables), impositions proportionnelles, crédits (remboursables), plafond global des niches de 10 000 €.",
+      "Décote : IR > 2 847 € : aucune.",
+      "Réductions : dons 500 × 66 % = 330 € ; scolarité de Tom (lycéen) 153 € ; total 483 € → 20 388,72 €.",
+      "Crédits : garde de Lina (moins de 6 ans) 50 % × 2 300 = 1 150 € ; salarié à domicile 50 % × 4 000 = 2 000 € ; total 3 150 € < 10 000 € (dons hors plafond).",
+      "IR net : 20 388,72 − 3 150 = 17 238,72 € ≈ 17 239 €."
+     ],
+     "bareme": "1 pt ordre, 2 pts réductions, 2 pts crédits, 1 pt résultat."
+    },
+    "1.3": {
+     "texte": [
+      "Règle : décote si IR brut ≤ 1 720 € pour une personne seule : D = 779 − 45,25 % × IR.",
+      "D = 779 − 452,50 = 326,50 €.",
+      "IR = 1 000 − 326,50 = 673,50 € ≈ 674 € (> 61 €, donc recouvré)."
+     ],
+     "bareme": "1 pt règle, 2 pts calcul."
+    },
+    "1.4": {
+     "texte": [
+      "Règle : les salaires supportent une retenue à la source par l'employeur au taux du foyer calculé par l'administration (revenus N-2 puis N-1), reversée le mois suivant ; l'impôt définitif est liquidé en N+1 après la déclaration : excédent restitué, solde payé (mensualisé au-delà de 300 €). Les réductions et crédits sont pris en compte lors de cette liquidation.",
+      "Option : le couple peut demander un taux individualisé : Mme Faure supportera un taux plus élevé et son mari un taux plus faible, sans changer l'impôt total du foyer. Le taux neutre est aussi possible pour la confidentialité, avec un complément versé par acompte."
+     ],
+     "bareme": "2 pts PAS et régularisation, 2 pts taux individualisé."
+    }
+   },
+   "pdf": {
+    "sujet": "docs/fs-05e-sujet.pdf",
+    "corrige": "docs/fs-05e-corrige.pdf"
+   }
+  }
+ ],
+ "calculs": [
+  "ir-bareme"
+ ],
+ "modeles_calcul": [
+  {
+   "sous": "fs-05a",
+   "cle": "ir-bareme",
+   "titre": "Nombre de parts",
+   "enonce": "Couple marié avec {n} enfants mineurs à charge. Nombre de parts ?",
+   "methode": "2 parts + 0,5 pour chacun des 2 premiers enfants + 1 à partir du 3e.",
+   "resultat": "2 + 0,5 × min(n ; 2) + 1 × (n − 2 si n > 2)",
+   "exemple": {
+    "valeurs": {
+     "n": "4"
+    },
+    "resultat": "2 + 1 + 2 = 5 parts"
+   }
+  },
+  {
+   "sous": "fs-05a",
+   "cle": "ir-bareme",
+   "titre": "IR au barème (méthode additive)",
+   "enonce": "Revenu net imposable {R} €, {N} parts. IR brut avec le barème du cours (0 % jusqu'à 11 294 ; 11 % jusqu'à 28 797 ; 30 % jusqu'à 82 341) ?",
+   "methode": "QF = R / N ; impôt par tranche jusqu'au QF ; somme × N.",
+   "resultat": "[(28 797 − 11 294) × 11 % + (QF − 28 797) × 30 %] × N",
+   "exemple": {
+    "valeurs": {
+     "R": "90 000",
+     "N": "3"
+    },
+    "resultat": "QF 30 000 ; 1 925,33 + 1 203 × 30 % = 1 925,33 + 360,90 = 2 286,23 ; × 3 = 6 858,69 ≈ 6 859 €"
+   }
+  },
+  {
+   "sous": "fs-05a",
+   "cle": "ir-bareme",
+   "titre": "Imputation d'un déficit catégoriel",
+   "enonce": "Bénéfice BIC de l'un des époux {B} €, déficit BIC de l'autre {D} €, salaires du foyer {T} €. Revenu brut global ?",
+   "methode": "Déficit imputé d'abord sur la même catégorie, puis sur le revenu global.",
+   "resultat": "T + B − D",
+   "exemple": {
+    "valeurs": {
+     "B": "57 400",
+     "D": "62 800",
+     "T": "15 000"
+    },
+    "resultat": "BIC − 5 400 ; 15 000 − 5 400 = 9 600 €"
+   }
+  },
+  {
+   "sous": "fs-05b",
+   "cle": "ir-bareme",
+   "titre": "10 % ou frais réels",
+   "enonce": "Salaire net imposable {S} €, frais réels justifiés {F} €, allocation forfaitaire pour frais {A} €. Revenu net TS le plus faible ?",
+   "methode": "Forfait : S − 10 % S (plafonné) ; réel : S + A − F ; retenir le plus faible.",
+   "resultat": "min(0,9 S ; S + A − F)",
+   "exemple": {
+    "valeurs": {
+     "S": "60 000",
+     "F": "6 200",
+     "A": "1 200"
+    },
+    "resultat": "Forfait 54 000 ; réel 55 000 → forfait 54 000 €"
+   }
+  },
+  {
+   "sous": "fs-05b",
+   "cle": "ir-bareme",
+   "titre": "Micro-BNC ou déclaration contrôlée",
+   "enonce": "Recettes {R} € (rétrocessions {r} €), dépenses payées {D} €. Bénéfice dans les deux régimes ?",
+   "methode": "Micro : (R − r) × 66 % ; réel : R − r − D.",
+   "resultat": "(R − r) × 66 % et R − r − D",
+   "exemple": {
+    "valeurs": {
+     "R": "70 000",
+     "r": "4 000",
+     "D": "30 000"
+    },
+    "resultat": "Micro 43 560 € ; réel 36 000 € → option"
+   }
+  },
+  {
+   "sous": "fs-05b",
+   "cle": "ir-bareme",
+   "titre": "Micro-BA",
+   "enonce": "Recettes des 3 dernières années : {a}, {b}, {c} €. Bénéfice micro-BA ?",
+   "methode": "Moyenne triennale × 13 % (abattement 87 %).",
+   "resultat": "(a + b + c) / 3 × 13 %",
+   "exemple": {
+    "valeurs": {
+     "a": "50 000",
+     "b": "60 000",
+     "c": "70 000"
+    },
+    "resultat": "60 000 × 13 % = 7 800 €"
+   }
+  },
+  {
+   "sous": "fs-05b",
+   "cle": "ir-bareme",
+   "titre": "Plafond de la DEP",
+   "enonce": "Bénéfice agricole réel {B} €. Plafond de la DEP ?",
+   "methode": "Barème progressif : 27 000 + 30 % ; 33 900 + 20 % ; 38 900 + 10 % ; 41 400.",
+   "resultat": "Selon la tranche",
+   "exemple": {
+    "valeurs": {
+     "B": "60 000"
+    },
+    "resultat": "33 900 + 20 % × 10 000 = 35 900 €"
+   }
+  },
+  {
+   "sous": "fs-05c",
+   "cle": "ir-bareme",
+   "titre": "Micro-foncier ou réel",
+   "enonce": "Loyers {L} €, charges réelles déductibles {C} €. Revenu foncier dans les deux régimes ?",
+   "methode": "Micro : L × 70 % ; réel : L − C.",
+   "resultat": "0,7 L et L − C",
+   "exemple": {
+    "valeurs": {
+     "L": "12 000",
+     "C": "5 000"
+    },
+    "resultat": "Micro 8 400 € ; réel 7 000 € → option pour le réel"
+   }
+  },
+  {
+   "sous": "fs-05c",
+   "cle": "ir-bareme",
+   "titre": "Déficit foncier",
+   "enonce": "Loyers {L} €, intérêts {I} €, autres charges {C} €. Imputation du déficit ?",
+   "methode": "Intérêts couverts d'abord par les loyers ; déficit hors intérêts sur le revenu global dans la limite de 10 700 € ; le reste sur les RF des 10 ans.",
+   "resultat": "Revenu global : min(C − (L − I) ; 10 700)",
+   "exemple": {
+    "valeurs": {
+     "L": "10 000",
+     "I": "4 000",
+     "C": "20 000"
+    },
+    "resultat": "Déficit 14 000 ; 10 700 sur le revenu global, 3 300 reportés sur les RF"
+   }
+  },
+  {
+   "sous": "fs-05c",
+   "cle": "ir-bareme",
+   "titre": "Dividendes : PFU ou barème",
+   "enonce": "Dividendes {D} €, TMI {t} %. IR au PFU et au barème (sans CSG déductible) ?",
+   "methode": "PFU : D × 12,8 % ; barème : D × 60 % × t.",
+   "resultat": "0,128 D et 0,6 D × t",
+   "exemple": {
+    "valeurs": {
+     "D": "10 000",
+     "t": "11"
+    },
+    "resultat": "PFU 1 280 € ; barème 6 000 × 11 % = 660 € → barème"
+   }
+  },
+  {
+   "sous": "fs-05d",
+   "cle": "ir-bareme",
+   "titre": "Plus-value immobilière brute",
+   "enonce": "Résidence secondaire achetée {A} €, détenue {n} ans, vendue {V} €, sans frais ni travaux justifiés. PV brute ?",
+   "methode": "V − A − 7,5 % A − 15 % A (si n ≥ 5).",
+   "resultat": "V − 1,225 A",
+   "exemple": {
+    "valeurs": {
+     "A": "200 000",
+     "n": "12",
+     "V": "345 000"
+    },
+    "resultat": "345 000 − 200 000 − 15 000 − 30 000 = 100 000 €"
+   }
+  },
+  {
+   "sous": "fs-05d",
+   "cle": "ir-bareme",
+   "titre": "Impôt sur une plus-value immobilière",
+   "enonce": "PV brute {P} €, détention {n} années pleines (entre 6 et 21). IR et PS ?",
+   "methode": "IR : P × (1 − 6 % × (n − 5)) × 19 % ; PS : P × (1 − 1,65 % × (n − 5)) × 17,2 %.",
+   "resultat": "Voir méthode",
+   "exemple": {
+    "valeurs": {
+     "P": "100 000",
+     "n": "10"
+    },
+    "resultat": "IR 70 000 × 19 % = 13 300 € ; PS 91 750 × 17,2 % = 15 781 €"
+   }
+  },
+  {
+   "sous": "fs-05d",
+   "cle": "ir-bareme",
+   "titre": "Plus-value sur titres : PFU ou barème",
+   "enonce": "PV sur titres acquis avant 2018 et détenus plus de 8 ans : {P} €, TMI {t} %. IR au PFU et au barème (sans CSG) ?",
+   "methode": "PFU : P × 12,8 % ; barème : P × 35 % × t.",
+   "resultat": "0,128 P et 0,35 P × t",
+   "exemple": {
+    "valeurs": {
+     "P": "10 000",
+     "t": "30"
+    },
+    "resultat": "PFU 1 280 € ; barème 3 500 × 30 % = 1 050 €"
+   }
+  },
+  {
+   "sous": "fs-05e",
+   "cle": "ir-bareme",
+   "titre": "Plafonnement du quotient familial",
+   "enonce": "Couple, 2 enfants, revenu imposable {R} €. IR avec plafonnement (formules 2020 ; 1 570 € par demi-part) ?",
+   "methode": "IR 3 parts ; IR 2 parts ; gain comparé à 3 140 €.",
+   "resultat": "IR = max(IR3 ; IR2 − 3 140)",
+   "exemple": {
+    "valeurs": {
+     "R": "120 000"
+    },
+    "resultat": "IR3 = 36 000 − 17 982,42 = 18 017,58 ; IR2 = 36 000 − 11 988,28 = 24 011,72 ; gain 5 994,14 > 3 140 → 20 871,72 €"
+   }
+  },
+  {
+   "sous": "fs-05e",
+   "cle": "ir-bareme",
+   "titre": "Décote",
+   "enonce": "Couple, IR brut {I} €. Décote et IR ?",
+   "methode": "Si I ≤ 2 847 : D = 1 289 − 45,25 % × I.",
+   "resultat": "I − D",
+   "exemple": {
+    "valeurs": {
+     "I": "2 000"
+    },
+    "resultat": "D = 1 289 − 905 = 384 ; IR 1 616 €"
+   }
+  },
+  {
+   "sous": "fs-05e",
+   "cle": "ir-bareme",
+   "titre": "Réductions et crédits",
+   "enonce": "IR après décote {I} €, dons {d} €, frais de crèche {g} € pour un enfant de 3 ans. IR net ?",
+   "methode": "Réduction 66 % des dons ; crédit 50 % des frais plafonnés à 2 300 €.",
+   "resultat": "I − 0,66 d − 0,5 × min(g ; 2 300)",
+   "exemple": {
+    "valeurs": {
+     "I": "5 000",
+     "d": "500",
+     "g": "3 000"
+    },
+    "resultat": "5 000 − 330 − 1 150 = 3 520 €"
+   }
+  },
+  {
+   "sous": "fs-05e",
+   "cle": "ir-bareme",
+   "titre": "Revenu exceptionnel (quotient)",
+   "enonce": "Célibataire, revenu ordinaire imposable {R} €, revenu exceptionnel {E} €. IR avec le quotient ?",
+   "methode": "IR(R) ; IR(R + E/4) ; écart × 4 ; + IR(R).",
+   "resultat": "IR(R) + 4 × [IR(R + E/4) − IR(R)]",
+   "exemple": {
+    "valeurs": {
+     "R": "54 000",
+     "E": "27 000"
+    },
+    "resultat": "10 206 + 4 × (12 231 − 10 206) = 18 306 €"
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "Barème de l'IR : deux versions dans le cours",
+   "raison": "Ch. 19 : bornes 11 294 / 28 797 / 82 341 / 177 106 (« barème 2024 ») mais colonne de calcul en 10 084 / 25 710 / 73 516 / 158 122 ; ch. 23 et parties pratiques : barème des revenus 2020 avec ses formules. Le barème applicable en 2027 sera celui voté par la loi de finances : il est fourni en annexe à l'examen."
+  },
+  {
+   "texte": "Ch. 19 : abattement de 6 674 € « pour les revenus 2024 déclarés en 2023 » ; ch. 23 et pratique : 5 959 €",
+   "raison": "Montants de deux années différentes (et formulation incohérente) ; à vérifier au 1er janvier 2027."
+  },
+  {
+   "texte": "Ch. 21 (Phylaud) : « en 2022, lors de la perception » et TMI de 14 %",
+   "raison": "Il s'agit des revenus 2020 perçus en 2020 ; la tranche à 14 % appartient à un ancien barème (11 % aujourd'hui)."
+  },
+  {
+   "texte": "Ch. 20 : plafonds datés (10 % : 13 522 € en 2022 mais 12 652 € dans Grant et Tavernier ; pensions 3 912 € contre 3 858 € ; micro-BNC 72 600 € ; micro-BA 85 800 € ; SMIC, apprentis, étudiants ; DEP ; déficit agricole 119 675 €)",
+   "raison": "Montants revalorisés chaque année ; le micro-BNC est à 77 700 € et le micro-BA a été relevé depuis : à vérifier au 1er janvier 2027."
+  },
+  {
+   "texte": "Ch. 20 : tableau des pensions « total déductible 5,0 % »",
+   "raison": "Coquille : 5,9 %. Le ch. 19 indique 6,8 % de CSG déductible pour les revenus d'activité et du capital."
+  },
+  {
+   "texte": "Ch. 20 : paragraphe « intérêts d'emprunts » dans les TS",
+   "raison": "Le texte vise les revenus fonciers ; il semble mal placé."
+  },
+  {
+   "texte": "Application Grant : TS du foyer 164 492 € puis 164 292 €",
+   "raison": "Coquille : 125 232 + 39 260 = 164 492 €."
+  },
+  {
+   "texte": "Application Sarabi : plus-value à court terme",
+   "raison": "Le cours déduit 800 € sans avoir ajouté la PV de 1 200 € (résultat 27 638 € ; avec la PV et l'étalement on obtiendrait 28 838 €), puis reprend 28 038 € dans le RBG."
+  },
+  {
+   "texte": "Application Vot : résultat 298 611 − 180 000",
+   "raison": "Au réel, le bénéfice se calcule sur les recettes et charges de l'année, pas sur la moyenne triennale qui sert seulement à fixer le régime."
+  },
+  {
+   "texte": "Application Laden : seuil de 111 976 €",
+   "raison": "Chiffre absent du cours (qui donne 119 675 € pour les déficits agricoles) ; le déficit BNC professionnel s'impute sur le revenu global sans condition de montant."
+  },
+  {
+   "texte": "Application Livron : Charles apprenti, abattement de 5 959 € et méthode « additive » au barème 2020",
+   "raison": "L'exonération des salaires d'apprenti (limite du SMIC) n'est pas appliquée ; montants de l'année 2020."
+  },
+  {
+   "texte": "Application Malory : libellés inversés",
+   "raison": "Les intérêts (3 521 €) et la taxe foncière (680 €) sont inversés dans le tableau ; le forfait de 20 € n'est pas déduit."
+  },
+  {
+   "texte": "Application Gagnerat : CSG déductible et frais",
+   "raison": "CSG calculée sur les seuls dividendes et frais réduits à 60 € sans explication ; dans Major, la CSG porte sur tous les RCM."
+  },
+  {
+   "texte": "Application Favro : chèque du notaire 219 660 €",
+   "raison": "225 800 − 18 730 = 207 070 € (et les 52 mensualités d'emprunt restantes ne sont pas évoquées)."
+  },
+  {
+   "texte": "Application Marion : durée de détention et date des travaux",
+   "raison": "Du 01/11/2009 au 01/02/2020 il y a 10 années pleines (le cours retient 9) ; les travaux de 2004 sont antérieurs à l'achat."
+  },
+  {
+   "texte": "Application Luciol : RBG 59 588 € et seuils",
+   "raison": "49 454 + 10 080 = 59 534 € ; seuil de décote 2 842 € contre 2 847 € ; minimum 442 € contre 472 € ; la scolarité est une réduction, non un crédit."
+  },
+  {
+   "texte": "Applications Bertiot et Ledoux : décote oubliée ; cotisations syndicales",
+   "raison": "IR de 1 133 € et 2 720 € inférieurs à 2 847 € : la décote devrait s'appliquer ; les cotisations syndicales sont limitées à 1 % du revenu brut (340 €)."
+  },
+  {
+   "texte": "Application Tavernier : conclusion inversée",
+   "raison": "Au PFU, l'impôt (37 717 €) est inférieur à celui au barème (38 110 €) : le PFU serait plus favorable, contrairement à la conclusion du cours."
+  },
+  {
+   "texte": "Ch. 23 : dispositifs datés (Madelin, Pinel, CITE, presse « 1 000 € pour un couple », etc.) et plafond de 1 570 €",
+   "raison": "Nombreux dispositifs modifiés ou expirés ; plafond de la demi-part et décote revalorisés chaque année : à vérifier au 1er janvier 2027."
+  },
+  {
+   "texte": "Ch. 22 : abattement fixe de 500 000 € « jusqu'au 31/12/2022 »",
+   "raison": "Dispositif prorogé depuis ; à vérifier au 1er janvier 2027."
+  },
+  {
+   "texte": "Taux du PFU, prélèvements sociaux, barème, seuils micro",
+   "raison": "Susceptibles de changer avec la loi de finances et la loi de financement de la sécurité sociale : à vérifier au 1er janvier 2027."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/fs-05-fiche.pdf",
+  "tombe": "docs/fs-05-tombe.pdf"
+ }
+}

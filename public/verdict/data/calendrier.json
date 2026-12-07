@@ -1,0 +1,357 @@
+{
+  "version": 1,
+  "maj": "2026-12-05",
+  "aide": "Calendrier de l'UFA. Modifier ce fichier pour changer un jour (type, matières), jamais le code. Les jours non listés : lundi-vendredi = entreprise, samedi et dimanche = modèles du week-end. Les plages s'appliquent d'abord, puis les jours (un jour listé l'emporte sur une plage). Contrôles, DST et devoirs communs à la classe : liste controles ({id, type: controle | dst | blanc | devoir, m, date, heure, titre, ch: [chapitres], prep: {days, n, perDay}}) ; chacun peut les modifier ou les retirer dans l'appli pour lui seul. Épreuves : date provisoire (provisoire: true) tant que les dates officielles ne sont pas publiées. Avancement : le dernier chapitre (ou sous-chapitre) vu en cours, par matière ; les suivants ne sont pas encore proposés en séance ni en flashcards (une matière absente = tout est vu).",
+  "debut": "2026-12-07",
+  "objectif": "2027-05-20",
+  "matieresCours": {
+    "jeudi": [
+      "so",
+      "fs"
+    ],
+    "vendredi": [
+      "cp",
+      "fi"
+    ]
+  },
+  "avancement": {
+    "fs": "fs-03e"
+  },
+  "plages": [
+    {
+      "du": "2026-12-21",
+      "au": "2026-12-25",
+      "type": "conge",
+      "note": "Congés de Noël"
+    },
+    {
+      "du": "2027-02-08",
+      "au": "2027-02-12",
+      "type": "cours",
+      "note": "Semaine de cours complète : matières du lundi au mercredi à préciser"
+    },
+    {
+      "du": "2027-04-05",
+      "au": "2027-04-09",
+      "type": "cours",
+      "note": "Semaine de cours complète : matières du lundi au mercredi à préciser"
+    }
+  ],
+  "jours": [
+    {
+      "date": "2026-12-10",
+      "type": "cours"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "cours"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "cours"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "cours"
+    },
+    {
+      "date": "2027-01-07",
+      "type": "cours"
+    },
+    {
+      "date": "2027-01-08",
+      "type": "cours"
+    },
+    {
+      "date": "2027-01-14",
+      "type": "cours"
+    },
+    {
+      "date": "2027-01-15",
+      "type": "cours"
+    },
+    {
+      "date": "2027-01-21",
+      "type": "cours"
+    },
+    {
+      "date": "2027-01-22",
+      "type": "cours"
+    },
+    {
+      "date": "2027-01-28",
+      "type": "cours"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "cours"
+    },
+    {
+      "date": "2027-02-04",
+      "type": "cours"
+    },
+    {
+      "date": "2027-02-05",
+      "type": "cours"
+    },
+    {
+      "date": "2027-02-25",
+      "type": "cours"
+    },
+    {
+      "date": "2027-02-26",
+      "type": "cours"
+    },
+    {
+      "date": "2027-03-04",
+      "type": "cours"
+    },
+    {
+      "date": "2027-03-05",
+      "type": "cours"
+    },
+    {
+      "date": "2027-03-11",
+      "type": "cours"
+    },
+    {
+      "date": "2027-03-12",
+      "type": "cours"
+    },
+    {
+      "date": "2027-03-18",
+      "type": "cours"
+    },
+    {
+      "date": "2027-03-19",
+      "type": "cours"
+    },
+    {
+      "date": "2027-03-25",
+      "type": "cours"
+    },
+    {
+      "date": "2027-03-26",
+      "type": "cours"
+    },
+    {
+      "date": "2027-04-22",
+      "type": "cours"
+    },
+    {
+      "date": "2027-04-23",
+      "type": "cours"
+    },
+    {
+      "date": "2027-04-29",
+      "type": "cours"
+    },
+    {
+      "date": "2027-04-30",
+      "type": "cours"
+    },
+    {
+      "date": "2027-05-13",
+      "type": "cours"
+    },
+    {
+      "date": "2027-05-14",
+      "type": "cours"
+    },
+    {
+      "date": "2027-05-20",
+      "type": "cours"
+    },
+    {
+      "date": "2027-05-21",
+      "type": "cours"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "cours",
+      "matieres": [
+        "fi"
+      ],
+      "note": "Finance toute la journée"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "ferie",
+      "note": "Noël"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "ferie",
+      "note": "Jour de l'an"
+    },
+    {
+      "date": "2027-03-29",
+      "type": "ferie",
+      "note": "Lundi de Pâques"
+    },
+    {
+      "date": "2027-05-06",
+      "type": "ferie",
+      "note": "Ascension"
+    },
+    {
+      "date": "2027-02-11",
+      "type": "cours",
+      "matieres": [
+        "cp"
+      ],
+      "note": "Semaine complète : compta approfondie (à confirmer)"
+    },
+    {
+      "date": "2027-02-12",
+      "type": "cours",
+      "matieres": [
+        "fi"
+      ],
+      "note": "Semaine complète : finance (à confirmer)"
+    },
+    {
+      "date": "2027-04-08",
+      "type": "cours",
+      "matieres": [
+        "cp"
+      ],
+      "note": "Semaine complète : compta approfondie (à confirmer)"
+    },
+    {
+      "date": "2027-04-09",
+      "type": "cours",
+      "matieres": [
+        "fi"
+      ],
+      "note": "Semaine complète : finance (à confirmer)"
+    },
+    {
+      "date": "2027-05-17",
+      "type": "ferie",
+      "note": "Lundi de Pentecôte"
+    }
+  ],
+  "phases": [
+    {
+      "n": 1,
+      "du": "2026-12-07",
+      "au": "2027-01-03",
+      "nom": "Phase 1",
+      "court": "Exercices par chapitre",
+      "chrono": "Chrono",
+      "chronoMin": 45,
+      "chronoDesc": "Un exercice chronométré sur un chapitre déjà vu. Corrige seulement à la fin."
+    },
+    {
+      "n": 2,
+      "du": "2027-01-04",
+      "au": "2027-02-28",
+      "nom": "Phase 2",
+      "court": "Épreuves partielles le dimanche",
+      "chrono": "Épreuve partielle",
+      "chronoMin": 90,
+      "chronoDesc": "Une partie d'épreuve (un dossier complet) en temps limité, sur plusieurs chapitres vus. Corrige seulement à la fin."
+    },
+    {
+      "n": 3,
+      "du": "2027-03-01",
+      "au": "2027-04-19",
+      "nom": "Phase 3",
+      "court": "Épreuves blanches le dimanche",
+      "chrono": "Épreuve blanche",
+      "chronoMin": 180,
+      "chronoDesc": "Une épreuve complète dans les conditions de l'examen : 3 h, cours fermé. Corrige ensuite en rouge."
+    },
+    {
+      "n": 4,
+      "du": "2027-04-20",
+      "au": "2027-05-20",
+      "nom": "Phase 4",
+      "court": "Dernière ligne droite",
+      "chrono": "Épreuve blanche",
+      "chronoMin": 180,
+      "chronoDesc": "Une annale officielle dans les conditions de l'examen. Puis révision ciblée sur ce qui est déjà tombé."
+    }
+  ],
+  "epreuves": [
+    {
+      "m": "so",
+      "date": "2027-05-20",
+      "duree": 180,
+      "provisoire": true
+    },
+    {
+      "m": "fs",
+      "date": "2027-05-20",
+      "duree": 180,
+      "provisoire": true
+    },
+    {
+      "m": "fi",
+      "date": "2027-05-20",
+      "duree": 180,
+      "provisoire": true
+    },
+    {
+      "m": "cp",
+      "date": "2027-05-20",
+      "duree": 180,
+      "provisoire": true
+    }
+  ],
+  "controles": [
+    {
+      "id": "cal-fs-2026-12-17",
+      "type": "controle",
+      "m": "fs",
+      "date": "2026-12-17",
+      "titre": "TVA et BIC (jusqu'au ch. 11)",
+      "ch": [
+        "fs-02",
+        "fs-03a",
+        "fs-03b",
+        "fs-03c",
+        "fs-03d",
+        "fs-03e"
+      ],
+      "prep": {
+        "days": 10,
+        "n": 4
+      }
+    },
+    {
+      "id": "cal-fi-2026-12-18",
+      "type": "controle",
+      "m": "fi",
+      "date": "2026-12-18",
+      "titre": "Tout le thème 1",
+      "ch": [
+        "fi-01",
+        "fi-02",
+        "fi-03",
+        "fi-04",
+        "fi-05",
+        "fi-06",
+        "fi-07"
+      ],
+      "prep": {
+        "days": 11,
+        "n": 7,
+        "perDay": 2
+      }
+    },
+    {
+      "id": "cal-cp-2026-12-11",
+      "type": "devoir",
+      "m": "cp",
+      "date": "2026-12-11",
+      "titre": "Chapitre 13 : toutes les applications",
+      "ch": [],
+      "prep": {
+        "days": 5,
+        "n": 3
+      }
+    }
+  ]
+}

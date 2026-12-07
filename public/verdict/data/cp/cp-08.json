@@ -1,0 +1,947 @@
+{
+ "id": "cp-08",
+ "matiere": "cp",
+ "num": "8",
+ "titre": "Les passifs éventuels et engagements hors bilan",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "CHAPITRE 8 - Engagement hors bilan 2026 2027 CORRIGE.pdf + Provisions – Copie – Copie 1 (cas 2) + DST dossier 2",
+  "pages": 12
+ },
+ "inventaire": {
+  "definitions": [
+   "passif éventuel",
+   "EHB",
+   "engagement réciproque",
+   "double engagement",
+   "caution",
+   "aval",
+   "hypothèque",
+   "gage",
+   "nantissement"
+  ],
+  "regles": [
+   "annexe : nature, montant, motif",
+   "EHB significatifs en annexe",
+   "classe 8 facultative",
+   "crédit-bail : tableaux spéciaux",
+   "EHB peut devenir passif"
+  ],
+  "articles": [],
+  "chiffres": [],
+  "formules": [
+   "redevances restantes",
+   "VNC théorique"
+  ],
+  "exemples": [
+   "ALPHA prud'hommes 80 000",
+   "KAVARO",
+   "BROT",
+   "ANTEZ/BOROTO",
+   "PROB",
+   "ALPHA cas 2",
+   "DST serveur"
+  ],
+  "pieges": [
+   "contrepartie 8092 pour reçu",
+   "deux écritures pour effet escompté"
+  ]
+ },
+ "ecritures": [
+  {
+   "partie": "I. Le passif éventuel",
+   "titre": "Règle · Passif éventuel",
+   "lignes": [],
+   "justification": "Deux situations : un risque dont l'obligation n'est pas actuelle mais pourrait se réaliser l'année suivante (restructuration prévue mais pas annoncée en N) ; une obligation actuelle dont la sortie de ressources n'est pas probable (licenciement en N, condamnation peu probable). Ce n'est pas un passif : pas de provision. Information textuelle en annexe (image fidèle) : nature du risque, estimation de l'impact financier si possible, motifs de l'absence de provision. Un passif éventuel peut devenir un vrai passif : il faut le suivre.",
+   "source": "p. 1"
+  },
+  {
+   "partie": "I. Le passif éventuel",
+   "titre": "Règle · Exemple ALPHA : note d'annexe",
+   "lignes": [],
+   "justification": "Cadre licencié pour faute grave, prud'hommes en novembre N, 80 000 € réclamés ; l'avocat estime la probabilité de perdre très faible (< 20 %) : passif éventuel. Note : nature du litige ; la société conteste et estime une condamnation peu probable sur avis de son conseil ; risque maximal 80 000 €, aucune provision en raison du faible degré de probabilité.",
+   "source": "p. 1"
+  },
+  {
+   "partie": "II. Les engagements hors bilan",
+   "titre": "Règle · Engagement hors bilan : définition et deux catégories",
+   "lignes": [],
+   "justification": "Contrat ferme ou accord juridique réel dont l'effet sur le bilan est différé ou conditionnel : non comptabilisé au bilan, indiqué en annexe. A. Contrats synallagmatiques : commande d'immobilisation (donné : payer ; reçu : être livré) ; crédit-bail (reçu : utiliser le bien ; donné : payer les redevances restantes) ; emprunt (donné : payer les intérêts restants). Engagement réciproque : même cocontractant, même opération ; double engagement : donné à l'un, reçu d'un autre, sur des opérations différentes. B. Engagements de garantie (actes unilatéraux : exécuter la prestation d'un tiers défaillant) : caution, aval (payer un effet à l'échéance), hypothèque (bien immobilier), gage (bien meuble corporel), nantissement (bien meuble incorporel).",
+   "source": "p. 2",
+   "tombe": [
+    "cp-sz27-d2-q8"
+   ]
+  },
+  {
+   "partie": "II. Les engagements hors bilan",
+   "titre": "Règle · Règles : annexe obligatoire, classe 8 facultative",
+   "lignes": [],
+   "justification": "Les EHB significatifs (importance relative) sont inscrits dans les tableaux de l'annexe (engagements donnés, reçus, réciproques ; colonnes dirigeants, filiales, participations, autres entreprises liées, autres) : obligatoire. La comptabilité d'engagement en classe 8 n'est pas obligatoire (outil de suivi interne des grandes entreprises) et ne dispense jamais des tableaux. Le crédit-bail a ses propres tableaux d'annexe. La plupart des EHB deviennent des passifs les années suivantes.",
+   "source": "p. 3 et 8",
+   "tombe": [
+    "cp-2020-d1-q3",
+    "cp-sz27-d2-q8"
+   ]
+  },
+  {
+   "partie": "III. Comptabilité des engagements (classe 8)",
+   "titre": "Engagement donné (dette conditionnelle)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "8091",
+     "intitule": "Contrepartie 801",
+     "montant": "montant"
+    },
+    {
+     "sens": "C",
+     "compte": "801",
+     "intitule": "Engagements donnés (8011 avals, cautions, garanties ; 8014 effets circulant sous l'endos ; 8016 redevances de crédit-bail restant à courir ; 8018 autres)",
+     "montant": "montant"
+    }
+   ],
+   "justification": "Caution, hypothèque, effets escomptés non échus, intérêts restant à courir, redevances de crédit-bail.",
+   "source": "p. 3"
+  },
+  {
+   "partie": "III. Comptabilité des engagements (classe 8)",
+   "titre": "Engagement reçu (créance conditionnelle)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "802",
+     "intitule": "Engagements reçus (8021 avals, cautions, garanties ; 8024 créances escomptées non échues ; 8026 utilisation en crédit-bail ; 8028 autres)",
+     "montant": "montant"
+    },
+    {
+     "sens": "C",
+     "compte": "8092",
+     "intitule": "Contrepartie 802",
+     "montant": "montant"
+    }
+   ],
+   "justification": "Caution donnée par le dirigeant, engagement du tiré d'une LCR escomptée, droit d'utiliser un bien en crédit-bail.",
+   "source": "p. 3"
+  },
+  {
+   "partie": "III. Comptabilité des engagements (classe 8)",
+   "titre": "Engagement réciproque de même montant (commande)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "8028",
+     "intitule": "Autres engagements reçus",
+     "montant": "prix"
+    },
+    {
+     "sens": "C",
+     "compte": "8018",
+     "intitule": "Autres engagements donnés",
+     "montant": "prix"
+    }
+   ],
+   "justification": "Commande ferme : donné (payer) et reçu (être livré) envers le même partenaire : une seule écriture sans contreparties. KAVARO : immobilisation 44 000 ; marchandises 60 000.",
+   "source": "p. 4"
+  },
+  {
+   "partie": "III. Comptabilité des engagements (classe 8)",
+   "titre": "Effet escompté non échu (double engagement)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "8024",
+     "intitule": "Créances escomptées non échues",
+     "montant": "nominal"
+    },
+    {
+     "sens": "C",
+     "compte": "8092",
+     "intitule": "Contrepartie 802",
+     "montant": "nominal"
+    },
+    {
+     "sens": "D",
+     "compte": "8091",
+     "intitule": "Contrepartie 801",
+     "montant": "nominal"
+    },
+    {
+     "sens": "C",
+     "compte": "8014",
+     "intitule": "Effets circulant sous l'endos de l'entité",
+     "montant": "nominal"
+    }
+   ],
+   "justification": "Reçu du tiré (payer à l'échéance) et donné au porteur, la banque (payer si le tiré ne paie pas) : deux personnes, donc deux écritures même pour le même montant. KAVARO : LCR BROT 30 000 €.",
+   "source": "p. 5"
+  },
+  {
+   "partie": "III. Comptabilité des engagements (classe 8)",
+   "titre": "Crédit-bail : engagements à la clôture",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "8026",
+     "intitule": "Engagement reçu pour l'utilisation en crédit-bail",
+     "montant": "VNC théorique du bien"
+    },
+    {
+     "sens": "C",
+     "compte": "8092",
+     "intitule": "Contrepartie 802",
+     "montant": "VNC théorique du bien"
+    },
+    {
+     "sens": "D",
+     "compte": "8091",
+     "intitule": "Contrepartie 801",
+     "montant": "redevances restant à payer"
+    },
+    {
+     "sens": "C",
+     "compte": "8016",
+     "intitule": "Redevances crédit-bail restant à courir",
+     "montant": "redevances restant à payer"
+    }
+   ],
+   "justification": "KAVARO : machine 40 000 € sur 5 ans, redevances semestrielles de 5 000 € : reçu 40 000 − 8 000 = 32 000 € ; donné 8 × 5 000 = 40 000 €. Au 31/12/N+1, on diminue : 8092 / 8026 8 000 et 8016 / 8091 10 000 (reste 30 000).",
+   "source": "p. 5-6",
+   "tombe": [
+    "cp-2020-d1-q3"
+   ]
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "KAVARO · Garanties",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "8091",
+     "intitule": "Contrepartie 801",
+     "montant": "25 000"
+    },
+    {
+     "sens": "C",
+     "compte": "8011",
+     "intitule": "Avals, cautions, garanties (hypothèque)",
+     "montant": "25 000"
+    },
+    {
+     "sens": "D",
+     "compte": "8021",
+     "intitule": "Avals, cautions, garanties (caution du PDG)",
+     "montant": "100 000"
+    },
+    {
+     "sens": "C",
+     "compte": "8092",
+     "intitule": "Contrepartie 802",
+     "montant": "100 000"
+    },
+    {
+     "sens": "D",
+     "compte": "8091",
+     "intitule": "Contrepartie 801",
+     "montant": "16 000"
+    },
+    {
+     "sens": "C",
+     "compte": "8018",
+     "intitule": "Autres engagements donnés (intérêts)",
+     "montant": "16 000"
+    }
+   ],
+   "justification": "Hypothèque sur un immeuble pour un emprunt de 25 000 € (donné) ; PDG caution d'un emprunt de 100 000 € (reçu) ; intérêts restant dus à la mère 16 000 € (donné). Annexe : donnés 71 000 ; reçus 130 000 ; réciproques 104 000. Chez BROT (tiré), l'aval du gérant est un engagement reçu : 8021 / 8092 30 000.",
+   "source": "p. 4-6"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "TOP EXO 1 · ANTEZ caution de BOROTO (EHB + provision + EPC)",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "8091",
+     "intitule": "Contrepartie 801",
+     "montant": "800 000"
+    },
+    {
+     "sens": "C",
+     "compte": "8011",
+     "intitule": "Caution donnée",
+     "montant": "800 000"
+    },
+    {
+     "sens": "D",
+     "compte": "6815",
+     "intitule": "Dotations aux provisions d'exploitation",
+     "montant": "800 000"
+    },
+    {
+     "sens": "C",
+     "compte": "1518",
+     "intitule": "Autres provisions pour risques",
+     "montant": "800 000"
+    }
+   ],
+   "justification": "Caution signée le 01/05/2025 pour un emprunt de 800 000 € : engagement donné, en annexe. En mars 2026 (avant l'arrêté du 30/04), BOROTO perd un gros client : mise en jeu probable : EPC ajustable, provision au 31/12/2025. Chez BOROTO : engagement reçu 8021 / 8092 800 000.",
+   "source": "p. 7-8"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "Application 2 · SA PROB",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "8091",
+     "intitule": "Contrepartie 801",
+     "montant": "66 500"
+    },
+    {
+     "sens": "C",
+     "compte": "8016",
+     "intitule": "Redevances crédit-bail restant à courir",
+     "montant": "66 500"
+    },
+    {
+     "sens": "D",
+     "compte": "8026",
+     "intitule": "Engagement reçu pour l'utilisation en crédit-bail",
+     "montant": "58 500"
+    },
+    {
+     "sens": "C",
+     "compte": "8092",
+     "intitule": "Contrepartie 802",
+     "montant": "58 500"
+    },
+    {
+     "sens": "D",
+     "compte": "8028",
+     "intitule": "Autres engagements reçus",
+     "montant": "10 000"
+    },
+    {
+     "sens": "C",
+     "compte": "8018",
+     "intitule": "Autres engagements donnés",
+     "montant": "10 000"
+    },
+    {
+     "sens": "D",
+     "compte": "8091",
+     "intitule": "Contrepartie 801",
+     "montant": "16 000"
+    },
+    {
+     "sens": "C",
+     "compte": "8018",
+     "intitule": "Autres engagements donnés (intérêts)",
+     "montant": "16 000"
+    },
+    {
+     "sens": "D",
+     "compte": "8021",
+     "intitule": "Avals, cautions, garanties",
+     "montant": "200 000"
+    },
+    {
+     "sens": "C",
+     "compte": "8092",
+     "intitule": "Contrepartie 802",
+     "montant": "200 000"
+    },
+    {
+     "sens": "D",
+     "compte": "8024",
+     "intitule": "Créances escomptées non échues",
+     "montant": "30 000"
+    },
+    {
+     "sens": "C",
+     "compte": "8092",
+     "intitule": "Contrepartie 802",
+     "montant": "30 000"
+    },
+    {
+     "sens": "D",
+     "compte": "8091",
+     "intitule": "Contrepartie 801",
+     "montant": "30 000"
+    },
+    {
+     "sens": "C",
+     "compte": "8014",
+     "intitule": "Effets circulant sous l'endos",
+     "montant": "30 000"
+    },
+    {
+     "sens": "D",
+     "compte": "8091",
+     "intitule": "Contrepartie 801",
+     "montant": "80 000"
+    },
+    {
+     "sens": "C",
+     "compte": "8018",
+     "intitule": "Autres engagements donnés (retraite)",
+     "montant": "80 000"
+    }
+   ],
+   "justification": "Crédit-bail du 1/10/N : camion 60 000 € (10 ans), contrat 5 ans, 3 500 € par trimestre d'avance : 19 × 3 500 = 66 500 ; VNC 60 000 − 1 500 = 58 500. Photocopieur 10 000 (réciproque). Emprunt 200 000 cautionné par le gérant ; intérêts futurs. LCR CLIR escomptée 30 000. Retraite (option annexe) : 600 000 déjà en annexe, + 80 000 en N ; tableau annexe 680 000. Passage à la provision : 110 600 000 / 1521 et 6815 80 000 / 1521.",
+   "source": "p. 9-12",
+   "tombe": [
+    "cp-2021-d5-q1"
+   ]
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "ALPHA · Cas pratique 2",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "8091",
+     "intitule": "Contrepartie 801",
+     "montant": "250 000"
+    },
+    {
+     "sens": "C",
+     "compte": "8011",
+     "intitule": "Caution pour la filiale BETA",
+     "montant": "250 000"
+    },
+    {
+     "sens": "D",
+     "compte": "8028",
+     "intitule": "Autres engagements reçus (ligne de production)",
+     "montant": "420 000"
+    },
+    {
+     "sens": "C",
+     "compte": "8018",
+     "intitule": "Autres engagements donnés",
+     "montant": "420 000"
+    }
+   ],
+   "justification": "Caution de 250 000 € pour la filiale BETA (donné, colonne filiales) ; effets escomptés non échus 180 000 € (double engagement) ; crédit-bail du 1/7/N (150 000 €, 5 ans, 36 000 € par an d'avance, option 5 000 €) : donné 4 × 36 000 = 144 000, reçu 150 000 − 15 000 = 135 000 (tableau spécial du crédit-bail) ; garantie clients déjà provisionnée (32 000 €) : pas un EHB ; commande de 420 000 € (réciproque).",
+   "source": "Provisions – Copie – Copie 1"
+  },
+  {
+   "partie": "Exercices du cours",
+   "titre": "DST ALPHA SERVICES · Serveur en crédit-bail",
+   "lignes": [
+    {
+     "sens": "D",
+     "compte": "8026",
+     "intitule": "Engagement reçu pour l'utilisation en crédit-bail",
+     "montant": "30 000"
+    },
+    {
+     "sens": "C",
+     "compte": "8016",
+     "intitule": "Redevances crédit-bail restant à courir",
+     "montant": "30 000"
+    }
+   ],
+   "justification": "Serveur 40 000 € (4 ans), redevance annuelle de 10 000 € d'avance le 1/1 : au 31/12/N, 3 redevances restantes (30 000 €) et VNC théorique 30 000 € : engagement réciproque de même montant. Redevances en charges (6122).",
+   "source": "DST dossier 2"
+  }
+ ],
+ "cartes": [
+  {
+   "id": "cp-08-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Engagement hors bilan ?",
+   "verso": "Contrat ou accord réel dont l'effet sur le bilan est différé ou conditionnel.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-sz27-d2-q8"
+   ]
+  },
+  {
+   "id": "cp-08-c02",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Passif éventuel : deux situations ?",
+   "verso": "Obligation non actuelle (potentielle) ; obligation actuelle mais sortie non probable.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-08-c03",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Contenu de la note d'annexe d'un passif éventuel ?",
+   "verso": "Nature du risque, impact financier estimé, motifs de l'absence de provision.",
+   "source": "p. 1"
+  },
+  {
+   "id": "cp-08-c04",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Engagement réciproque ?",
+   "verso": "Donné et reçu envers le même cocontractant pour la même opération.",
+   "source": "p. 2",
+   "tombe": [
+    "cp-sz27-d2-q8"
+   ]
+  },
+  {
+   "id": "cp-08-c05",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Double engagement ?",
+   "verso": "Donné à l'un et reçu d'un autre (ex. effet escompté) : deux écritures.",
+   "source": "p. 2 et 5"
+  },
+  {
+   "id": "cp-08-c06",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Cinq engagements de garantie ?",
+   "verso": "Caution, aval, hypothèque, gage, nantissement.",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-08-c07",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Gage et nantissement ?",
+   "verso": "Gage : bien meuble corporel ; nantissement : bien meuble incorporel.",
+   "source": "p. 2"
+  },
+  {
+   "id": "cp-08-c08",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Annexe et classe 8 : obligatoires ?",
+   "verso": "Tableaux d'annexe obligatoires (si significatif) ; classe 8 facultative.",
+   "source": "p. 3 et 8"
+  },
+  {
+   "id": "cp-08-c09",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Engagement donné : écriture ?",
+   "verso": "8091 au débit, 801x au crédit.",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-08-c10",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Engagement reçu : écriture ?",
+   "verso": "802x au débit, 8092 au crédit.",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-08-c11",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Sous-comptes 8011, 8014, 8016, 8018 ?",
+   "verso": "Avals-cautions ; effets sous l'endos ; redevances de crédit-bail ; autres donnés.",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-08-c12",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Sous-comptes 8021, 8024, 8026, 8028 ?",
+   "verso": "Avals-cautions ; créances escomptées non échues ; utilisation en crédit-bail ; autres reçus.",
+   "source": "p. 3"
+  },
+  {
+   "id": "cp-08-c13",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Crédit-bail : engagement donné et reçu ?",
+   "verso": "Donné : redevances restant à payer ; reçu : VNC théorique du bien.",
+   "source": "p. 5",
+   "tombe": [
+    "cp-2020-d1-q3",
+    "cp-2026-d1-q7"
+   ]
+  },
+  {
+   "id": "cp-08-c14",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Crédit-bail dans les tableaux des EHB ?",
+   "verso": "Non : il a des tableaux spéciaux dans l'annexe.",
+   "source": "p. 6 et 11",
+   "tombe": [
+    "cp-2020-d1-q3",
+    "cp-2026-d1-q7"
+   ]
+  },
+  {
+   "id": "cp-08-c15",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Caution devenue probablement mise en jeu ?",
+   "verso": "Provision 1518 (en plus de l'EHB).",
+   "source": "p. 7-8"
+  },
+  {
+   "id": "cp-08-c16",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Commande ferme : écriture en classe 8 ?",
+   "verso": "8028 au débit, 8018 au crédit (même montant).",
+   "source": "p. 4",
+   "tombe": [
+    "cp-sz27-d2-q8"
+   ]
+  },
+  {
+   "id": "cp-08-c17",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Retraite : EHB ou passif ?",
+   "verso": "Les deux sont possibles : annexe (option) ou provision (référence).",
+   "source": "p. 11",
+   "tombe": [
+    "cp-2021-d5-q1"
+   ]
+  },
+  {
+   "id": "cp-08-c18",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Aval ?",
+   "verso": "Engagement de payer un effet de commerce à l'échéance si le débiteur principal fait défaut.",
+   "source": "p. 2"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Engagements de retraite : EHB (annexe) ou provision ; changement de méthode",
+   "question": "Engagements de retraite : passif, changement, effets, écritures, annexe.",
+   "annee": 2021,
+   "dossier": 5,
+   "numero": "5.1 à 5.5",
+   "ref": "cp-2021-d5-q1",
+   "fois": 5
+  },
+  {
+   "regle": "Crédit-bail : redevances en charges, information en annexe (engagement)",
+   "question": "Informations à donner dans les comptes sociaux pour un bien en crédit-bail.",
+   "annee": 2020,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "cp-2020-d1-q3",
+   "fois": 2
+  },
+  {
+   "regle": "Crédit-bail : redevances en charges, information en annexe (engagement)",
+   "question": "Compléter le tableau d'annexe des engagements de crédit-bail.",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.7",
+   "ref": "cp-2026-d1-q7",
+   "fois": 2
+  },
+  {
+   "regle": "Commande reçue : engagement réciproque hors bilan",
+   "question": "Une commande reçue le 29 décembre est-elle un engagement hors bilan ?",
+   "annee": 2027,
+   "dossier": 2,
+   "numero": "2.8 (sujet zéro 2027)",
+   "ref": "cp-sz27-d2-q8",
+   "fois": 1
+  }
+ ],
+ "points_cles": [
+  {
+   "texte": "Passif éventuel : pas de provision, note en annexe (nature, montant, motif)."
+  },
+  {
+   "texte": "EHB : effet différé ou conditionnel ; synallagmatiques ou de garantie (caution, aval, hypothèque, gage, nantissement)."
+  },
+  {
+   "texte": "Donné : 8091 / 801x ; reçu : 802x / 8092 ; réciproque : 8028 / 8018."
+  },
+  {
+   "texte": "Effet escompté : double engagement, deux écritures (8024/8092 et 8091/8014)."
+  },
+  {
+   "texte": "Crédit-bail : donné = redevances restantes (8016) ; reçu = VNC théorique (8026) ; tableaux spéciaux."
+  },
+  {
+   "texte": "Annexe obligatoire, classe 8 facultative."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Passif éventuel et notions d'EHB",
+   "parties": "p. 1-3"
+  },
+  {
+   "titre": "Classe 8 et tableaux d'annexe",
+   "parties": "KAVARO p. 4-6"
+  },
+  {
+   "titre": "Exercices",
+   "parties": "ANTEZ/BOROTO, PROB, ALPHA"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "cp-08-s1",
+   "invente": true,
+   "titre": "Sujet inventé · Les engagements de la SA Orion",
+   "duree": 180,
+   "documents": "Liste des comptes du plan comptable général, à l'exclusion de toute autre information. Calculatrice autorisée (session 2027).",
+   "consignes": "Le sujet comporte des dossiers indépendants. Toute information calculée doit être justifiée. Les écritures comptables doivent comporter les numéros et les noms des comptes et un libellé. Si le sujet vous conduit à formuler une hypothèse, mentionnez-la explicitement.",
+   "chapitres": [
+    "cp-08"
+   ],
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Passif éventuel",
+     "points": 4,
+     "contexte": "Un client de la SA Orion l'a assignée en octobre N et réclame 50 000 € pour un défaut de livraison. Au 31/12/N, l'avocat estime à 15 % la probabilité d'une condamnation.",
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 2,
+       "texte": "Qualifier la situation au regard de la définition du passif et indiquer son traitement."
+      },
+      {
+       "num": "1.2",
+       "points": 2,
+       "texte": "Rédiger la note d'annexe correspondante."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Engagements hors bilan",
+     "points": 10,
+     "contexte": "Au 31/12/N, la SA Orion, qui tient une comptabilité d'engagements, relève : a) une caution donnée le 1/03/N à la banque de sa filiale Néo pour un emprunt de 300 000 € ; Néo est saine ; b) une hypothèque consentie sur son immeuble en garantie d'un emprunt de 150 000 € ; c) une LCR de 24 000 € sur le client Vega, escomptée le 10/12/N, échéance 28/02/N+1 ; d) une commande ferme d'une machine de 90 000 € signée le 15/12/N, livrable en mars N+1 ; e) des intérêts restant à courir sur ses emprunts : 22 000 € ; f) son président s'est porté caution d'un emprunt de 120 000 € contracté par Orion.",
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 4,
+       "texte": "Qualifier chaque situation (engagement donné, reçu, réciproque ou double)."
+      },
+      {
+       "num": "2.2",
+       "points": 4,
+       "texte": "Passer les écritures en classe 8 au 31/12/N."
+      },
+      {
+       "num": "2.3",
+       "points": 2,
+       "texte": "Présenter les tableaux des engagements de l'annexe."
+      }
+     ]
+    },
+    {
+     "num": 3,
+     "titre": "Crédit-bail",
+     "points": 4,
+     "contexte": "Le 1/04/N, Orion a signé un contrat de crédit-bail de 4 ans sur un matériel de 80 000 € (durée de vie 8 ans, linéaire) ; redevances trimestrielles de 5 500 € payées d'avance.",
+     "questions": [
+      {
+       "num": "3.1",
+       "points": 2,
+       "texte": "Calculer et comptabiliser en classe 8 les engagements au 31/12/N."
+      },
+      {
+       "num": "3.2",
+       "points": 1,
+       "texte": "Passer les écritures en classe 8 au 31/12/N+1."
+      },
+      {
+       "num": "3.3",
+       "points": 1,
+       "texte": "Indiquer où le crédit-bail apparaît dans l'annexe."
+      }
+     ]
+    },
+    {
+     "num": 4,
+     "titre": "Caution et événement postérieur",
+     "points": 2,
+     "contexte": "Le 15/02/N+1, la filiale Néo (situation a) est placée en redressement judiciaire ; la mise en jeu de la caution devient fort probable. Les comptes sont arrêtés le 31/03/N+1.",
+     "questions": [
+      {
+       "num": "4.1",
+       "points": 2,
+       "texte": "Indiquer les conséquences sur les comptes de N et passer l'écriture."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Obligation actuelle envers le client (litige né en N), mais la sortie de ressources n'est pas probable (15 %, hypothèse la plus probable : pas de condamnation). Les conditions du passif ne sont pas réunies : passif éventuel, sans provision, avec information en annexe."
+     ],
+     "bareme": "2"
+    },
+    "1.2": {
+     "texte": [
+      "« Passifs éventuels – Litige client : un client a assigné la société en octobre N et réclame 50 000 € au titre d'un défaut de livraison. La société conteste et, sur l'avis de son conseil, estime une condamnation peu probable. Le risque maximal est de 50 000 € ; en raison du faible degré de probabilité d'une sortie de ressources, aucune provision n'a été comptabilisée au 31/12/N. »"
+     ],
+     "bareme": "2 (nature, motif, montant)"
+    },
+    "2.1": {
+     "texte": [
+      "a) Engagement de garantie donné (caution) à la banque de la filiale : donné, colonne filiales. b) Hypothèque : engagement donné à la banque. c) Double engagement : reçu du tiré Vega (payer à l'échéance) et donné à la banque porteuse (payer si Vega ne paie pas). d) Engagement réciproque avec le fournisseur (payer / être livré). e) Engagement donné (payer les intérêts futurs). f) Engagement reçu du président (colonne dirigeants)."
+     ],
+     "bareme": "4"
+    },
+    "2.2": {
+     "texte": [
+      "a) 8091 / 8011 300 000 ; b) 8091 / 8011 150 000 ; c) 8024 / 8092 24 000 et 8091 / 8014 24 000 ; d) 8028 / 8018 90 000 ; e) 8091 / 8018 22 000 ; f) 8021 / 8092 120 000."
+     ],
+     "bareme": "0,5 par écriture (8)"
+    },
+    "2.3": {
+     "calculs": [
+      {
+       "titre": "Engagements donnés",
+       "colonnes": [
+        "Catégorie",
+        "Total",
+        "Filiales",
+        "Autres"
+       ],
+       "lignes": [
+        [
+         "Avals, cautions, garanties",
+         "450 000",
+         "300 000",
+         "150 000"
+        ],
+        [
+         "Effets circulant sous l'endos",
+         "24 000",
+         "",
+         "24 000"
+        ],
+        [
+         "Intérêts à payer",
+         "22 000",
+         "",
+         "22 000"
+        ],
+        [
+         "Total",
+         "496 000",
+         "300 000",
+         "196 000"
+        ]
+       ]
+      },
+      {
+       "titre": "Engagements reçus",
+       "colonnes": [
+        "Catégorie",
+        "Total",
+        "Dirigeants",
+        "Autres"
+       ],
+       "lignes": [
+        [
+         "Avals, cautions, garanties",
+         "120 000",
+         "120 000",
+         ""
+        ],
+        [
+         "Créances escomptées non échues",
+         "24 000",
+         "",
+         "24 000"
+        ],
+        [
+         "Total",
+         "144 000",
+         "120 000",
+         "24 000"
+        ]
+       ]
+      },
+      {
+       "titre": "Engagements réciproques",
+       "colonnes": [
+        "Catégorie",
+        "Total",
+        "Autres"
+       ],
+       "lignes": [
+        [
+         "Immobilisations à recevoir",
+         "90 000",
+         "90 000"
+        ]
+       ]
+      }
+     ],
+     "texte": [],
+     "bareme": "2"
+    },
+    "3.1": {
+     "texte": [
+      "16 redevances au total ; 3 payées en N (1/4, 1/7, 1/10) : restent 13 × 5 500 = 71 500 € (engagement donné). VNC théorique : 80 000 − 80 000 ÷ 8 × 9/12 = 72 500 € (engagement reçu).",
+      "31/12/N : 8091 / 8016 71 500 ; 8026 / 8092 72 500."
+     ],
+     "bareme": "1 calculs + 1 écritures"
+    },
+    "3.2": {
+     "texte": [
+      "En N+1, 4 redevances payées (22 000 €) et amortissement théorique 10 000 € : 8016 / 8091 22 000 ; 8092 / 8026 10 000. Restent 49 500 € et 62 500 €."
+     ],
+     "bareme": "1"
+    },
+    "3.3": {
+     "texte": [
+      "Pas dans les tableaux des EHB : le crédit-bail fait l'objet de tableaux spéciaux de l'annexe (redevances payées et restant à payer, valeur du bien, amortissements théoriques, prix d'achat résiduel)."
+     ],
+     "bareme": "1"
+    },
+    "4.1": {
+     "texte": [
+      "La difficulté de Néo est connue avant l'arrêté et se rattache à la caution donnée en N : EPC ajustable. Obligation actuelle, sortie désormais probable, sans contrepartie, montant fiable (contrat), échéance inconnue : provision. 31/12/N : 6815 / 1518 Autres provisions pour risques 300 000 € (l'engagement reste suivi en annexe)."
+     ],
+     "bareme": "2"
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "KAVARO (p. 4) : caution du PDG passée 8021 / 8091 ; chez BROT (p. 5) aval du gérant 8021 / 8091.",
+   "raison": "La contrepartie d'un engagement reçu est le 8092 (règle du cours p. 3)."
+  },
+  {
+   "texte": "KAVARO, tableau des engagements reçus : la caution du PDG figure en « Autres » et le total de la colonne vaut 30 000 au lieu de 130 000.",
+   "raison": "La caution du PDG relève de la colonne « Dirigeants » (100 000) ; les colonnes ne s'additionnent pas."
+  },
+  {
+   "texte": "Application 2 PROB : intérêts restant à verser de 18 000 € dans l'énoncé, 16 000 € dans le corrigé et le tableau.",
+   "raison": "Incohérence de chiffres."
+  },
+  {
+   "texte": "Application 2 PROB : LCR escomptée passée au crédit du « 801 » au lieu du 8014 ; écriture retraite « 110 RAN créditeur » sans sens indiqué.",
+   "raison": "Sous-compte 8014 Effets circulant sous l'endos ; le 110 est débité de 600 000 €."
+  },
+  {
+   "texte": "Application 2 : la société s'appelle PROB puis PROD.",
+   "raison": "Coquille."
+  },
+  {
+   "texte": "Le cours définit le passif éventuel aussi au chapitre 6 et y renvoie à un « chapitre 7 » pour les EHB, qui est ici le chapitre 8.",
+   "raison": "Numérotation des chapitres."
+  }
+ ],
+ "pdf": {
+  "fiche": "docs/cp-08-fiche.pdf",
+  "tombe": "docs/cp-08-tombe.pdf",
+  "sujet": "docs/cp-08-sujet.pdf",
+  "corrige": "docs/cp-08-corrige.pdf"
+ }
+}

@@ -1,0 +1,1316 @@
+{
+ "id": "fi-04",
+ "matiere": "fi",
+ "num": "4",
+ "titre": "L'analyse de la structure financière",
+ "maj": "2026-12-05",
+ "source": {
+  "document": "Chapitre 4 L'analyse de la structure financière.pdf",
+  "pages": 26,
+  "auteur": "M. Perrin"
+ },
+ "inventaire": {
+  "definitions": [
+   "Bilan fonctionnel, emplois/ressources (p. 2)",
+   "Fonctions financement, investissement, exploitation (p. 2)",
+   "Emplois stables, ressources durables, ACE, DE, ACHE, DHE, trésorerie actif/passif (p. 2-5)",
+   "Écarts de conversion (p. 3)",
+   "Avances conditionnées (p. 3)",
+   "EENE (p. 4)",
+   "Obligations cautionnées (p. 4)",
+   "CBC, intérêts courus (p. 4)",
+   "Retraitement / reclassement (p. 5)",
+   "FRNG, BFR, BFRE, BFRHE, trésorerie nette (p. 12-14)"
+  ],
+  "regles": [
+   "Contenu de chaque masse (p. 2-6)",
+   "Méthode des écarts de conversion (p. 3)",
+   "Bilan avant répartition ; dividendes si après répartition (p. 3)",
+   "VMP en trésorerie si facilement disponibles (p. 5)",
+   "FRNG négatif possible (grande distribution) (p. 12)",
+   "FR > BFR / FR < BFR (p. 14)",
+   "Variations continues et discontinues du FR ; opérations qui font varier le BFR ; trésorerie variable d'ajustement (p. 15)",
+   "Bilan fonctionnel à la clôture, pas forcément représentatif (p. 26)"
+  ],
+  "articles": [
+   "Comptes 109, 481, 169, 444, 457 (p. 2-4)"
+  ],
+  "chiffres": [
+   "Propharma (p. 7-14)",
+   "Application 1 (p. 15-16)",
+   "Application 2 emballages (p. 17-20)",
+   "Mamat SA (p. 20-26)"
+  ],
+  "formules": [
+   "FRNG haut et bas de bilan (p. 12)",
+   "BFR, BFRE, BFRHE (p. 13-14)",
+   "Trésorerie = AT − PT = FR − BFR (p. 14)",
+   "Crédit-bail : VO à l'actif, amortissements en ressources propres, VO − amortissements en dettes (p. 3)"
+  ],
+  "exemples": [
+   "Propharma SA",
+   "Application 1 (premier exercice)",
+   "Application 2 (emballages)",
+   "Mamat SA (N et N-1)"
+  ],
+  "pieges": [
+   "109 non pris à l'actif, déduit des capitaux propres (p. 2)",
+   "Intérêts courus sortis des emprunts (p. 4)",
+   "CBC en trésorerie passive (p. 4)",
+   "EENE ajoutés aux créances et à la trésorerie passive (p. 4)",
+   "IS et dividendes à payer sortis des dettes d'exploitation (p. 4)",
+   "Valeurs brutes à l'actif (p. 4)"
+  ]
+ },
+ "sous_chapitres": [
+  {
+   "id": "fi-04a",
+   "num": "4a",
+   "titre": "Construire le bilan fonctionnel",
+   "parties": [
+    "I",
+    "V",
+    "VI (questions 1 à 3)"
+   ]
+  },
+  {
+   "id": "fi-04b",
+   "num": "4b",
+   "titre": "FRNG, BFR et trésorerie",
+   "parties": [
+    "II",
+    "III",
+    "IV",
+    "V et VI (questions suivantes)"
+   ]
+  }
+ ],
+ "fiche": {
+  "sections": [
+   {
+    "titre": "I. Le bilan fonctionnel",
+    "blocs": [
+     {
+      "id": "b1",
+      "type": "definition",
+      "sous": "fi-04a",
+      "titre": "Bilan fonctionnel",
+      "texte": "Bilan préconisé par le plan comptable dont les postes sont classés selon la fonction à laquelle ils se rapportent, en emplois (actif, en valeurs brutes, créateurs de valeur) et ressources (passif, qui ont un coût). Il indique d'où vient l'argent et à quoi il est employé ; il analyse la structure financière et vérifie l'équilibre financier.",
+      "source": "p. 2 et 16",
+      "tombe": [
+       "fi-2023-d1-q1-1",
+       "fi-2024-nc-d1-q1-2"
+      ]
+     },
+     {
+      "id": "b2",
+      "type": "tableau",
+      "sous": "fi-04a",
+      "titre": "Les trois fonctions (cycles)",
+      "colonnes": [
+       "Fonction",
+       "Contenu"
+      ],
+      "lignes": [
+       [
+        "Financement",
+        "Capitaux propres, dettes financières, amortissements et provisions"
+       ],
+       [
+        "Investissement",
+        "Immobilisations incorporelles, corporelles, financières ; charges à répartir ; primes de remboursement des obligations"
+       ],
+       [
+        "Exploitation (au sens large)",
+        "Tous les autres postes ; sert à calculer le BFR"
+       ]
+      ],
+      "source": "p. 2"
+     },
+     {
+      "id": "b3",
+      "type": "liste",
+      "sous": "fi-04a",
+      "titre": "Emplois stables (actif immobilisé d'exploitation et hors exploitation)",
+      "items": [
+       "+ Actif immobilisé brut (sans le 109 capital souscrit non appelé, déduit des capitaux propres)",
+       "+ Valeur à neuf du crédit-bail (ou valeur à neuf − valeur de rachat)",
+       "+ Charges à répartir : frais d'émission d'emprunts à étaler (481)",
+       "+ ECA liés aux prêts accordés ; − ECP liés aux prêts",
+       "− Intérêts courus sur prêts accordés"
+      ],
+      "source": "p. 2"
+     },
+     {
+      "id": "b4",
+      "type": "regle",
+      "sous": "fi-04a",
+      "titre": "Écarts de conversion",
+      "texte": "Liés aux différences de change entre l'enregistrement et l'inventaire ; tous retraités. Sur un compte d'actif : + ECA − ECP. Sur un compte de passif : + ECP − ECA.",
+      "source": "p. 3"
+     },
+     {
+      "id": "b5",
+      "type": "liste",
+      "sous": "fi-04a",
+      "titre": "Ressources durables : financements propres",
+      "items": [
+       "Bilan établi avant répartition du résultat de N.",
+       "+ Capitaux propres (capital, réserves, report à nouveau, résultat ; y compris subventions d'investissement)",
+       "+ Provisions",
+       "+ Avances conditionnées (très rare : avances destinées à être capitalisées ou avances de l'État à remboursement conditionnel)",
+       "+ Amortissements et dépréciations (immobilisé et circulant)",
+       "+ Amortissements du crédit-bail",
+       "+ Dividendes à distribuer si le bilan est après répartition",
+       "− Capital souscrit non appelé (109)"
+      ],
+      "source": "p. 3 et 6"
+     },
+     {
+      "id": "b6",
+      "type": "liste",
+      "sous": "fi-04a",
+      "titre": "Ressources durables : dettes financières",
+      "items": [
+       "+ Avances conditionnées seulement si assimilables à des dettes financières",
+       "+ Emprunts obligataires et auprès des établissements de crédit",
+       "+ Part du crédit-bail non amortie : valeur à neuf − amortissements (ou (valeur à neuf − valeur de rachat) − amortissements)",
+       "− Prime de remboursement des obligations (169)",
+       "− Intérêts courus sur emprunts (vers les dettes hors exploitation)",
+       "+ ECP − ECA liés aux emprunts",
+       "− Concours bancaires courants et soldes créditeurs de banque (vers la trésorerie passive)"
+      ],
+      "source": "p. 3-4"
+     },
+     {
+      "id": "b7",
+      "type": "liste",
+      "sous": "fi-04a",
+      "titre": "Actif circulant d'exploitation (valeurs brutes)",
+      "items": [
+       "+ Stocks bruts ; avances et acomptes versés sur commandes",
+       "+ Créances clients brutes ; autres créances d'exploitation (fiscales sauf IS)",
+       "+ CCA d'exploitation",
+       "+ EENE (effets escomptés non échus) : absents du bilan comptable, ajoutés par prudence car ils reviendraient en créances s'ils étaient impayés",
+       "+ ECA liés aux créances d'exploitation et aux stocks ; − ECP liés aux créances"
+      ],
+      "source": "p. 4"
+     },
+     {
+      "id": "b8",
+      "type": "liste",
+      "sous": "fi-04a",
+      "titre": "Dettes d'exploitation",
+      "items": [
+       "+ Fournisseurs ; avances et acomptes reçus",
+       "+ Dettes fiscales et sociales, moins l'IS (444) et les dividendes à payer (457, si bilan après répartition)",
+       "+ Autres dettes d'exploitation ; PCA d'exploitation",
+       "+ ECP − ECA",
+       "− Obligations cautionnées (dette de TVA au dédouanement de marchandises importées hors communauté)"
+      ],
+      "source": "p. 4"
+     },
+     {
+      "id": "b9",
+      "type": "liste",
+      "sous": "fi-04a",
+      "titre": "Hors exploitation",
+      "items": [
+       "ACHE : créances diverses hors exploitation, intérêts courus sur prêts, créance d'IS, CCA hors exploitation, créances sur immobilisations, + ECA − ECP, VMP brutes (si non facilement disponibles).",
+       "DHE : dettes diverses hors exploitation, intérêts courus sur emprunts, dette d'IS, dettes sur immobilisations, PCA hors exploitation, + ECP − ECA."
+      ],
+      "source": "p. 5"
+     },
+     {
+      "id": "b10",
+      "type": "liste",
+      "sous": "fi-04a",
+      "titre": "Trésorerie",
+      "items": [
+       "Actif : disponibilités (banque + caisse) ; VMP brutes si facilement disponibles (selon les sujets, en ACHE).",
+       "Passif : concours bancaires courants, soldes créditeurs de banque, EENE."
+      ],
+      "source": "p. 5"
+     },
+     {
+      "id": "b11",
+      "type": "retenir",
+      "sous": "fi-04a",
+      "titre": "Retraitement ou reclassement ?",
+      "texte": "Retraiter, c'est prendre en compte des engagements hors bilan (crédit-bail, EENE) ; reclasser, c'est passer un poste d'actif ou de passif dans un autre cycle que le sien (CBC, intérêts courus, IS).",
+      "source": "p. 5"
+     },
+     {
+      "id": "b12",
+      "type": "piege",
+      "sous": "fi-04a",
+      "texte": "Les intérêts courus sont des dettes à court terme : on les retire des emprunts pour les mettre en dettes hors exploitation. Les CBC sont des crédits à court terme : on les retire des emprunts pour la trésorerie passive.",
+      "source": "p. 4"
+     },
+     {
+      "id": "b13",
+      "type": "regle",
+      "sous": "fi-04a",
+      "titre": "Crédit-bail dans le bilan fonctionnel",
+      "texte": "Traité comme une acquisition à crédit : valeur d'origine à l'actif stable ; amortissements cumulés en ressources propres ; valeur d'origine − amortissements en dettes financières. Le total est le même à l'actif et au passif ; seule la répartition dette / amortissements évolue.",
+      "source": "p. 3 et 21"
+     },
+     {
+      "id": "b14",
+      "type": "exemple",
+      "sous": "fi-04a",
+      "titre": "Propharma SA (k€)",
+      "texte": "Actif brut 77 950, amortissements et provisions 14 950 transférés au passif. Crédit-bail 5 000 sur 5 ans : actif +5 000 ; amortissement 1 000 ; emprunt 4 000. Participations 13 000 − ICNE 300 = 12 700 (ICNE en ACHE). Capital 10 000 − non appelé 2 000 = 8 000 appelé. Emprunts 16 900 − CBC 1 200 − ICNE 500 = 14 800 à terme, − prime de remboursement 400 = 14 400 réellement apportés. Clients 8 750 + EENE 1 000 + ECA 150 = 9 900 ; fournisseurs 2 700 + ECP 200 = 2 900 (rangé avec les PCE). Dette d'IS 200 sortie des dettes fiscales (1 800). VMP aisément négociables 100 en trésorerie.",
+      "source": "p. 7-11"
+     },
+     {
+      "id": "b15",
+      "type": "tableau",
+      "sous": "fi-04a",
+      "titre": "Propharma : bilan fonctionnel (k€)",
+      "colonnes": [
+       "Emplois",
+       "Montant",
+       "Ressources",
+       "Montant"
+      ],
+      "lignes": [
+       [
+        "Actif immobilisé (45 000 + 10 000 + 12 700)",
+        "67 700",
+        "Capitaux propres (8 000 + 1 000 + 4 000 + 22 330 + 2 470 + 14 950 + 1 000)",
+        "53 750"
+       ],
+       [
+        "",
+        "",
+        "Dettes financières stables (15 700 + 4 000 − 500 − 400)",
+        "18 800"
+       ],
+       [
+        "ACE (3 000 + 9 900 + 100)",
+        "13 000",
+        "PCE (2 700 + 1 800 + 100 + 200)",
+        "4 800"
+       ],
+       [
+        "ACHE (400 + 300)",
+        "700",
+        "PCHE (900 + 200 + 400 + 500)",
+        "2 000"
+       ],
+       [
+        "Trésorerie actif (50 + 100)",
+        "150",
+        "Trésorerie passif (1 200 + 1 000)",
+        "2 200"
+       ]
+      ],
+      "source": "p. 10-12"
+     },
+     {
+      "id": "b16",
+      "type": "exemple",
+      "sous": "fi-04a",
+      "titre": "Application 2 : fabricant d'emballages (k€, N)",
+      "texte": "Crédit-bail 20 000 sur 5 ans, loyer 4 800, rachat symbolique : actif +20 000 ; amortissement 4 000 ; dette 16 000. Prêts 1 400 − ICNE 200 = 1 200. EENE 2 000 en ACE et en PT. Emprunts 22 000 − ICNE 3 000 − CBC 3 000 = 16 000. Masses : actif stable 114 800 ; ACE 45 000 ; ACHE 2 200 ; AT 11 000 ; passif stable 127 000 (30 000 + 23 000 + 6 000 + 32 000 + 4 000 + 16 000 + 16 000) ; PCE 34 000 ; PCHE 7 000 ; PT 5 000 ; total 173 000.",
+      "source": "p. 17-19"
+     },
+     {
+      "id": "b17",
+      "type": "exemple",
+      "sous": "fi-04a",
+      "titre": "Mamat SA : crédit-bail sur deux ans (k€)",
+      "texte": "Bien de 200 000 remboursé d'un quart par an. N-1 : actif +200 000 ; emprunt 150 000 ; amortissement 50 000. N : actif +200 000 ; emprunt 100 000 ; amortissement 100 000. EENE 150 000 (N-1) et 250 000 (N). Masses N : actif stable 920 983, ACE 2 073 588, ACHE 82 613, AT 19 480 ; passif stable 1 104 781, PCE 1 317 950, PCHE 156 353, PT 517 580 (CBC 267 580 + EENE 250 000). N-1 : 886 092 ; 1 649 433 ; 3 063 ; 23 440 ; 916 674 ; 1 427 475 ; 9 518 ; 208 361.",
+      "source": "p. 20-25"
+     }
+    ],
+    "source": "p. 2-6"
+   },
+   {
+    "titre": "II. FRNG, BFR et trésorerie",
+    "blocs": [
+     {
+      "id": "b18",
+      "type": "definition",
+      "sous": "fi-04b",
+      "titre": "Fonds de roulement net global",
+      "texte": "Partie des ressources durables qui finance l'actif circulant ; garantie de liquidité : plus il est important, plus la garantie est grande.",
+      "source": "p. 12",
+      "tombe": [
+       "fi-2023-d1-q1-2",
+       "fi-2024-nc-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b19",
+      "type": "formule",
+      "sous": "fi-04b",
+      "titre": "FRNG",
+      "formule": "Haut de bilan : FRNG = capitaux propres + dettes financières stables − actif immobilisé ; bas de bilan : FRNG = (ACE + ACHE + AT) − (PCE + PCHE + PT)",
+      "exemple": "Propharma : (53 750 + 18 800) − 67 700 = 4 850 = (13 000 + 700 + 150) − (4 800 + 2 000 + 2 200).",
+      "source": "p. 12",
+      "tombe": [
+       "fi-2023-d1-q1-2",
+       "fi-2024-nc-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b20",
+      "type": "piege",
+      "sous": "fi-04b",
+      "texte": "Un FRNG positif n'est pas une obligation universelle : dans la grande distribution, le crédit fournisseur stable et important permet un FRNG négatif sans menacer l'équilibre.",
+      "source": "p. 12"
+     },
+     {
+      "id": "b21",
+      "type": "definition",
+      "sous": "fi-04b",
+      "titre": "Besoin en fonds de roulement",
+      "texte": "Décalage entre les flux réels (achats, production, ventes) et leurs contreparties monétaires, par exemple entre le paiement des clients et celui des fournisseurs.",
+      "source": "p. 13"
+     },
+     {
+      "id": "b22",
+      "type": "formule",
+      "sous": "fi-04b",
+      "titre": "BFR",
+      "formule": "BFR = (ACE + ACHE) − (DE + DHE) = BFRE + BFRHE",
+      "source": "p. 13"
+     },
+     {
+      "id": "b23",
+      "type": "formule",
+      "sous": "fi-04b",
+      "titre": "BFRE",
+      "formule": "BFRE = actif circulant d'exploitation − dettes d'exploitation",
+      "termes": "Composante la plus importante, supposée liée au CA : variable de gestion primordiale.",
+      "exemple": "Propharma : 13 000 − 4 800 = 8 200 k€.",
+      "source": "p. 13",
+      "tombe": [
+       "fi-2023-d1-q1-2",
+       "fi-2024-nc-d1-q1-3",
+       "fi-2024-d1-q1-2"
+      ]
+     },
+     {
+      "id": "b24",
+      "type": "formule",
+      "sous": "fi-04b",
+      "titre": "BFRHE",
+      "formule": "BFRHE = ACHE − DHE",
+      "termes": "Composante généralement mineure, variable d'un exercice à l'autre ; négatif = ressource (RFRHE).",
+      "exemple": "Propharma : 700 − 2 000 = −1 300 k€.",
+      "source": "p. 14",
+      "tombe": [
+       "fi-2023-d1-q1-2",
+       "fi-2024-nc-d1-q1-3"
+      ]
+     },
+     {
+      "id": "b25",
+      "type": "formule",
+      "sous": "fi-04b",
+      "titre": "Trésorerie nette",
+      "formule": "Trésorerie = AT − PT = FRNG − BFR",
+      "exemple": "Propharma : 150 − 2 200 = −2 050 k€ (4 850 − 6 900).",
+      "interpretation": "FR > BFR : le FR finance tout le BFR et l'excédent se retrouve en trésorerie. FR < BFR : la différence est financée par crédit bancaire.",
+      "source": "p. 14",
+      "tombe": [
+       "fi-2023-d1-q1-2",
+       "fi-2024-nc-d1-q1-3"
+      ]
+     }
+    ],
+    "source": "p. 12-15"
+   },
+   {
+    "titre": "III. Étude dynamique",
+    "blocs": [
+     {
+      "id": "b26",
+      "type": "liste",
+      "sous": "fi-04b",
+      "titre": "Le FR varie",
+      "items": [
+       "De manière continue : amortissements et résultat modifient progressivement les ressources durables.",
+       "De manière discontinue : augmentation de capital, nouvelles dettes financières, remboursements, dividendes, acquisitions d'immobilisations."
+      ],
+      "source": "p. 15"
+     },
+     {
+      "id": "b27",
+      "type": "liste",
+      "sous": "fi-04b",
+      "titre": "Le BFR varie avec",
+      "items": [
+       "Achats et ventes au comptant",
+       "Règlements des clients et aux fournisseurs",
+       "Évolution des stocks"
+      ],
+      "source": "p. 15",
+      "tombe": [
+       "fi-2024-d1-q1-2"
+      ]
+     },
+     {
+      "id": "b28",
+      "type": "retenir",
+      "sous": "fi-04b",
+      "texte": "FR et BFR ne coïncident qu'exceptionnellement : la trésorerie est la variable d'ajustement.",
+      "source": "p. 15"
+     },
+     {
+      "id": "b29",
+      "type": "tableau",
+      "sous": "fi-04b",
+      "titre": "Agrégats des applications (k€)",
+      "colonnes": [
+       "",
+       "FRNG",
+       "BFRE",
+       "BFRHE",
+       "BFR",
+       "Trésorerie"
+      ],
+      "lignes": [
+       [
+        "Application 1",
+        "2 080 − 1 230 = 850",
+        "1 050 − 300 = 750",
+        "50 − 100 = −50",
+        "700",
+        "150"
+       ],
+       [
+        "Application 2 (N)",
+        "127 000 − 114 800 = 12 200",
+        "45 000 − 34 000 = 11 000",
+        "2 200 − 7 000 = −4 800",
+        "6 200",
+        "11 000 − 5 000 = 6 000"
+       ],
+       [
+        "Mamat N",
+        "183 798",
+        "755 638",
+        "−73 740",
+        "681 898",
+        "−498 100"
+       ],
+       [
+        "Mamat N-1",
+        "30 582",
+        "221 958",
+        "−6 455",
+        "215 503",
+        "−184 921"
+       ]
+      ],
+      "source": "p. 16-26"
+     },
+     {
+      "id": "b30",
+      "type": "exemple",
+      "sous": "fi-04b",
+      "titre": "Mamat SA : commentaire",
+      "texte": "Trésorerie toujours négative et en aggravation (−184 921 puis −498 100 k€) : le BFR triple alors que le FRNG ne suit pas. Le bilan fonctionnel est établi à la clôture et peut ne pas refléter la situation normale. Si le déficit dure toute l'année : augmenter les capitaux stables (augmentation de capital ou emprunt) pour réduire les concours bancaires courants, plus coûteux.",
+      "source": "p. 26"
+     }
+    ],
+    "source": "p. 15"
+   }
+  ],
+  "chiffres": [
+   {
+    "libelle": "Propharma",
+    "valeur": "FRNG 4 850 ; BFRE 8 200 ; BFRHE −1 300 ; trésorerie −2 050 (k€)",
+    "source": "p. 12-14"
+   },
+   {
+    "libelle": "Application 1",
+    "valeur": "FRNG 850 ; BFR 700 ; trésorerie 150 (k€)",
+    "source": "p. 16"
+   },
+   {
+    "libelle": "Application 2",
+    "valeur": "FRNG 12 200 ; BFR 6 200 ; trésorerie 6 000 (k€)",
+    "source": "p. 20"
+   },
+   {
+    "libelle": "Mamat N / N-1",
+    "valeur": "trésorerie −498 100 / −184 921 (k€)",
+    "source": "p. 26"
+   },
+   {
+    "libelle": "Comptes à retraiter",
+    "valeur": "109 capital non appelé ; 481 charges à répartir ; 169 prime de remboursement ; 444 IS ; 457 dividendes à payer",
+    "source": "p. 2-4"
+   }
+  ]
+ },
+ "formules": [
+  {
+   "nom": "FRNG",
+   "formule": "Haut de bilan : FRNG = capitaux propres + dettes financières stables − actif immobilisé ; bas de bilan : FRNG = (ACE + ACHE + AT) − (PCE + PCHE + PT)"
+  },
+  {
+   "nom": "BFR",
+   "formule": "BFR = (ACE + ACHE) − (DE + DHE) = BFRE + BFRHE"
+  },
+  {
+   "nom": "BFRE",
+   "formule": "BFRE = actif circulant d'exploitation − dettes d'exploitation",
+   "termes": "Composante la plus importante, supposée liée au CA : variable de gestion primordiale."
+  },
+  {
+   "nom": "BFRHE",
+   "formule": "BFRHE = ACHE − DHE",
+   "termes": "Composante généralement mineure, variable d'un exercice à l'autre ; négatif = ressource (RFRHE)."
+  },
+  {
+   "nom": "Trésorerie nette",
+   "formule": "Trésorerie = AT − PT = FRNG − BFR",
+   "interpretation": "FR > BFR : le FR finance tout le BFR et l'excédent se retrouve en trésorerie. FR < BFR : la différence est financée par crédit bancaire."
+  }
+ ],
+ "cartes": [
+  {
+   "id": "fi-04-c01",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Bilan fonctionnel : définition ?",
+   "verso": "Bilan classé par fonctions (investissement, financement, exploitation) en emplois bruts et ressources.",
+   "source": "I.A, p. 2",
+   "sous": "fi-04a",
+   "tombe": [
+    "fi-2023-d1-q1-1",
+    "fi-2024-nc-d1-q1-2"
+   ]
+  },
+  {
+   "id": "fi-04-c02",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Où va le capital souscrit non appelé (109) ?",
+   "verso": "Pas à l'actif : il est déduit des capitaux propres.",
+   "source": "I.B, p. 2",
+   "sous": "fi-04a"
+  },
+  {
+   "id": "fi-04-c03",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Crédit-bail dans le bilan fonctionnel ?",
+   "verso": "VO à l'actif stable ; amortissements en capitaux propres ; VO − amortissements en dettes financières.",
+   "source": "I.B, p. 3",
+   "sous": "fi-04a",
+   "tombe": [
+    "fi-2023-d1-q1-1"
+   ]
+  },
+  {
+   "id": "fi-04-c04",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Écarts de conversion sur un poste d'actif ?",
+   "verso": "+ ECA − ECP (sur un passif : + ECP − ECA).",
+   "source": "I.B, p. 3",
+   "sous": "fi-04a"
+  },
+  {
+   "id": "fi-04-c05",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Où vont les intérêts courus sur emprunts ?",
+   "verso": "Sortis des emprunts, en dettes hors exploitation.",
+   "source": "I.B, p. 4",
+   "sous": "fi-04a"
+  },
+  {
+   "id": "fi-04-c06",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Où vont les concours bancaires courants ?",
+   "verso": "Sortis des emprunts, en trésorerie passive.",
+   "source": "I.B, p. 4",
+   "sous": "fi-04a"
+  },
+  {
+   "id": "fi-04-c07",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Comment traiter les EENE ?",
+   "verso": "Ajoutés aux créances clients (ACE) et à la trésorerie passive.",
+   "source": "I.B, p. 4",
+   "sous": "fi-04a",
+   "tombe": [
+    "fi-2024-nc-d1-q1-2"
+   ]
+  },
+  {
+   "id": "fi-04-c08",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Les dettes fiscales et sociales vont-elles toutes en exploitation ?",
+   "verso": "Non : l'IS (444) et les dividendes à payer (457) vont en hors exploitation.",
+   "source": "I.B, p. 4",
+   "sous": "fi-04a"
+  },
+  {
+   "id": "fi-04-c09",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "VMP : trésorerie ou ACHE ?",
+   "verso": "Trésorerie si facilement disponibles, sinon ACHE.",
+   "source": "I.B, p. 5",
+   "sous": "fi-04a"
+  },
+  {
+   "id": "fi-04-c10",
+   "niveau": "noyau",
+   "type": "definition",
+   "recto": "Retraitement contre reclassement ?",
+   "verso": "Retraiter : intégrer un engagement hors bilan ; reclasser : changer un poste de cycle.",
+   "source": "I.B, p. 5",
+   "sous": "fi-04a"
+  },
+  {
+   "id": "fi-04-c11",
+   "niveau": "bonus",
+   "type": "definition",
+   "recto": "Obligations cautionnées ?",
+   "verso": "Dette de TVA au dédouanement d'importations hors communauté : déduite des dettes d'exploitation.",
+   "source": "I.B, p. 4",
+   "sous": "fi-04a"
+  },
+  {
+   "id": "fi-04-c12",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Propharma : dettes financières stables ?",
+   "verso": "16 900 − 1 200 + 4 000 − 500 − 400 = 18 800 k€.",
+   "source": "I.D, p. 11",
+   "sous": "fi-04a"
+  },
+  {
+   "id": "fi-04-c13",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "FRNG par le haut du bilan ?",
+   "verso": "Capitaux propres + dettes financières stables − actif immobilisé.",
+   "source": "II.A, p. 12",
+   "sous": "fi-04b",
+   "tombe": [
+    "fi-2023-d1-q1-2",
+    "fi-2024-nc-d1-q1-3"
+   ]
+  },
+  {
+   "id": "fi-04-c14",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "BFRE ?",
+   "verso": "Actif circulant d'exploitation − dettes d'exploitation.",
+   "source": "II.B, p. 13",
+   "sous": "fi-04b",
+   "tombe": [
+    "fi-2023-d1-q1-2",
+    "fi-2024-nc-d1-q1-3"
+   ]
+  },
+  {
+   "id": "fi-04-c15",
+   "niveau": "noyau",
+   "type": "formule",
+   "recto": "Trésorerie nette : deux calculs ?",
+   "verso": "AT − PT = FRNG − BFR.",
+   "source": "II.C, p. 14",
+   "sous": "fi-04b",
+   "tombe": [
+    "fi-2023-d1-q1-2",
+    "fi-2024-nc-d1-q1-3"
+   ]
+  },
+  {
+   "id": "fi-04-c16",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "FR < BFR : conséquence ?",
+   "verso": "Le FR ne finance qu'une partie du BFR : le reste est financé par crédit bancaire.",
+   "source": "II.C, p. 14",
+   "sous": "fi-04b"
+  },
+  {
+   "id": "fi-04-c17",
+   "niveau": "noyau",
+   "type": "piege",
+   "recto": "Vrai ou faux : un FRNG négatif est toujours un déséquilibre.",
+   "verso": "Faux : la grande distribution, avec un crédit fournisseur stable, peut avoir un FRNG négatif.",
+   "source": "II.A, p. 12",
+   "sous": "fi-04b"
+  },
+  {
+   "id": "fi-04-c18",
+   "niveau": "noyau",
+   "type": "retenir",
+   "recto": "Variable d'ajustement entre FR et BFR ?",
+   "verso": "La trésorerie.",
+   "source": "III, p. 15",
+   "sous": "fi-04b"
+  },
+  {
+   "id": "fi-04-c19",
+   "niveau": "noyau",
+   "type": "condition",
+   "recto": "Opérations qui font varier le FR de façon discontinue ?",
+   "verso": "Augmentation de capital, emprunts, remboursements, dividendes, acquisitions d'immobilisations.",
+   "source": "III, p. 15",
+   "sous": "fi-04b"
+  },
+  {
+   "id": "fi-04-c20",
+   "niveau": "bonus",
+   "type": "exemple",
+   "recto": "Propharma : FRNG, BFRE, BFRHE, trésorerie ?",
+   "verso": "4 850 ; 8 200 ; −1 300 ; −2 050 k€.",
+   "source": "II, p. 12-14",
+   "sous": "fi-04b"
+  },
+  {
+   "id": "fi-04-c21",
+   "niveau": "bonus",
+   "type": "retenir",
+   "recto": "Mamat : que conseiller face à une trésorerie négative durable ?",
+   "verso": "Augmenter les capitaux stables (capital ou emprunt) pour réduire les CBC, plus coûteux.",
+   "source": "VI, p. 26",
+   "sous": "fi-04b"
+  },
+  {
+   "id": "fi-04-c22",
+   "niveau": "bonus",
+   "type": "retenir",
+   "recto": "Limite du bilan fonctionnel à la clôture ?",
+   "verso": "Il peut ne pas représenter la situation normale de l'année.",
+   "source": "VI, p. 26",
+   "sous": "fi-04b"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Construire le bilan fonctionnel avec retraitements et reclassements",
+   "question": "Utilité du bilan fonctionnel ; l'établir avec retraitements et reclassements.",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "fi-2023-d1-q1-1",
+   "fois": 2,
+   "sous": "fi-04a"
+  },
+  {
+   "regle": "Construire le bilan fonctionnel avec retraitements et reclassements",
+   "question": "Construire le bilan fonctionnel avec retraitements et reclassements.",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fi-2024-nc-d1-q1-2",
+   "fois": 2,
+   "session": "2024-NC",
+   "sous": "fi-04a"
+  },
+  {
+   "regle": "Calculer FRNG, BFRE, BFRHE et trésorerie nette",
+   "question": "Calculer FRNG, BFRE, BFRHE et trésorerie nette.",
+   "annee": 2023,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fi-2023-d1-q1-2",
+   "fois": 2,
+   "sous": "fi-04b"
+  },
+  {
+   "regle": "Compléter le tableau des agrégats fonctionnels",
+   "question": "Compléter le tableau des agrégats (FRNG, BFRE, BFRHE, trésorerie).",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.3",
+   "ref": "fi-2024-nc-d1-q1-3",
+   "fois": 2,
+   "session": "2024-NC",
+   "sous": "fi-04b"
+  },
+  {
+   "regle": "Équilibre financier dans le diagnostic de synthèse",
+   "question": "Diagnostic : profitabilité et activité, équilibre financier, trésorerie.",
+   "annee": 2025,
+   "dossier": 1,
+   "numero": "1.4",
+   "ref": "fi-2025-d1-q1-4",
+   "fois": 2,
+   "sous": "fi-04b"
+  },
+  {
+   "regle": "Équilibre financier dans le diagnostic de synthèse",
+   "question": "Analyse de la situation financière : activité, équilibre financier, trésorerie. — Corrigé vérifié (VA −7,91 %, EBE −6,76 %, RE −31 %, matières consommées +14,5 %, FRNG +66 513, trésorerie −33 507). Petite erreur : il appelle « BFR » le BFRE de 1 050 885 (BFR total : 1 043 932).",
+   "annee": 2026,
+   "dossier": 1,
+   "numero": "1.6",
+   "ref": "fi-2026-d1-q1-6",
+   "fois": 2
+  },
+  {
+   "regle": "Objectifs d'un diagnostic par l'analyse fonctionnelle",
+   "question": "Objectifs d'un diagnostic fondé sur l'analyse fonctionnelle du bilan.",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.1",
+   "ref": "fi-2024-nc-d1-q1-1",
+   "fois": 1,
+   "session": "2024-NC",
+   "sous": "fi-04a"
+  },
+  {
+   "regle": "Importance du suivi du BFRE",
+   "question": "Pourquoi le suivi de l'évolution du BFRE est essentiel (BTP).",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.2",
+   "ref": "fi-2024-d1-q1-2",
+   "fois": 1,
+   "sous": "fi-04b"
+  },
+  {
+   "regle": "Analyse de la situation financière à partir des agrégats",
+   "question": "Analyse de la situation financière et capacité à investir.",
+   "annee": 2024,
+   "dossier": 1,
+   "numero": "1.5",
+   "ref": "fi-2024-nc-d1-q1-5",
+   "fois": 1,
+   "session": "2024-NC",
+   "sous": "fi-04b"
+  }
+ ],
+ "deja_tombe_statut": "Le bilan fonctionnel et ses agrégats sont tombés deux fois (2023, 2024 NC) ; l'équilibre financier revient dans la synthèse (2025, 2026).",
+ "points_cles": [
+  {
+   "sous": "fi-04a",
+   "texte": "Définition du bilan fonctionnel, 3 fonctions, emplois bruts."
+  },
+  {
+   "sous": "fi-04a",
+   "texte": "Contenu des 8 masses (ES, RD, ACE, DE, ACHE, DHE, TA, TP)."
+  },
+  {
+   "sous": "fi-04a",
+   "texte": "Retraitements : crédit-bail, EENE, écarts de conversion ; reclassements : CBC, ICNE, IS, 109, 169."
+  },
+  {
+   "sous": "fi-04a",
+   "texte": "Propharma : savoir refaire le bilan fonctionnel."
+  },
+  {
+   "sous": "fi-04b",
+   "texte": "FRNG haut et bas de bilan ; garantie de liquidité ; FRNG négatif possible."
+  },
+  {
+   "sous": "fi-04b",
+   "texte": "BFR = BFRE + BFRHE ; BFRE variable de gestion."
+  },
+  {
+   "sous": "fi-04b",
+   "texte": "Trésorerie = AT − PT = FR − BFR ; FR > BFR ou FR < BFR."
+  },
+  {
+   "sous": "fi-04b",
+   "texte": "Variations du FR et du BFR ; trésorerie variable d'ajustement ; commentaire Mamat."
+  }
+ ],
+ "seances": [
+  {
+   "titre": "Les masses du bilan fonctionnel",
+   "sous": "fi-04a",
+   "parties": "I.A à I.C (p. 2-6)"
+  },
+  {
+   "titre": "Propharma : refaire le bilan fonctionnel",
+   "sous": "fi-04a",
+   "parties": "I.D (p. 7-11)"
+  },
+  {
+   "titre": "FRNG, BFR, trésorerie, étude dynamique",
+   "sous": "fi-04b",
+   "parties": "II et III (p. 12-15)"
+  },
+  {
+   "titre": "Applications 1 et 2",
+   "sous": "fi-04b",
+   "parties": "IV et V (p. 15-20)"
+  },
+  {
+   "titre": "Mamat SA sur deux ans",
+   "sous": "fi-04a",
+   "parties": "VI (p. 20-26)"
+  }
+ ],
+ "sujets": [
+  {
+   "id": "fi-04-s1",
+   "invente": true,
+   "matiere": "fi",
+   "chapitres": [
+    "fi-04"
+   ],
+   "titre": "Structure financière de la SA Calvane",
+   "duree": 180,
+   "documents": "Aucun document autorisé. Calculatrice en mode examen (ou type « collège »).",
+   "consignes": "Sujet inventé à partir du cours du chapitre 4 (ce n'est pas un sujet officiel). 2 dossiers indépendants. Les calculs doivent apparaître.",
+   "dossiers": [
+    {
+     "num": 1,
+     "titre": "Le bilan fonctionnel de N",
+     "points": 12,
+     "contexte": "La SA Calvane distribue du matériel de cuisine professionnelle. Son directeur souhaite comprendre pourquoi sa trésorerie est négative alors que l'entreprise est bénéficiaire.",
+     "annexes": [
+      {
+       "titre": "Annexe 1 · Bilan au 31/12/N avant répartition (k€)",
+       "colonnes": [
+        "Actif",
+        "Brut",
+        "Amort./dépr.",
+        "Net"
+       ],
+       "lignes": [
+        [
+         "Capital souscrit non appelé",
+         "500",
+         "",
+         "500"
+        ],
+        [
+         "Frais d'établissement et logiciels",
+         "300",
+         "180",
+         "120"
+        ],
+        [
+         "Constructions",
+         "4 200",
+         "1 600",
+         "2 600"
+        ],
+        [
+         "Matériel",
+         "2 100",
+         "900",
+         "1 200"
+        ],
+        [
+         "Prêts",
+         "400",
+         "",
+         "400"
+        ],
+        [
+         "Stocks de marchandises",
+         "1 800",
+         "100",
+         "1 700"
+        ],
+        [
+         "Clients",
+         "2 600",
+         "120",
+         "2 480"
+        ],
+        [
+         "Autres créances (dont créance d'IS 60)",
+         "180",
+         "",
+         "180"
+        ],
+        [
+         "VMP",
+         "150",
+         "",
+         "150"
+        ],
+        [
+         "Disponibilités",
+         "90",
+         "",
+         "90"
+        ],
+        [
+         "Charges constatées d'avance (exploitation)",
+         "40",
+         "",
+         "40"
+        ],
+        [
+         "Écart de conversion actif (clients)",
+         "30",
+         "",
+         "30"
+        ],
+        [
+         "Total",
+         "12 390",
+         "2 900",
+         "9 490"
+        ]
+       ]
+      },
+      {
+       "titre": "Annexe 2 · Passif (k€)",
+       "colonnes": [
+        "Passif",
+        "Montant"
+       ],
+       "lignes": [
+        [
+         "Capital",
+         "3 000"
+        ],
+        [
+         "Réserves",
+         "1 450"
+        ],
+        [
+         "Résultat de l'exercice",
+         "420"
+        ],
+        [
+         "Provisions pour risques",
+         "110"
+        ],
+        [
+         "Emprunts et dettes financières (dont CBC 640 et ICNE 25)",
+         "2 300"
+        ],
+        [
+         "Fournisseurs",
+         "1 600"
+        ],
+        [
+         "Dettes fiscales et sociales (dont IS 0)",
+         "380"
+        ],
+        [
+         "Dettes sur immobilisations",
+         "90"
+        ],
+        [
+         "Autres dettes (hors exploitation)",
+         "70"
+        ],
+        [
+         "Écart de conversion passif (fournisseurs)",
+         "70"
+        ],
+        [
+         "Total",
+         "9 490"
+        ]
+       ],
+       "note": "Crédit-bail : matériel de 600 k€ pris il y a 2 ans, durée 5 ans, sans valeur de rachat. EENE : 350 k€. VMP non facilement disponibles. Intérêts courus sur prêts : 10 k€ (compris dans les prêts)."
+      }
+     ],
+     "questions": [
+      {
+       "num": "1.1",
+       "points": 1.5,
+       "texte": "Rappelez l'utilité du bilan fonctionnel et la différence entre retraitement et reclassement."
+      },
+      {
+       "num": "1.2",
+       "points": 6,
+       "texte": "Présentez les retraitements et reclassements, puis le bilan fonctionnel en grandes masses."
+      },
+      {
+       "num": "1.3",
+       "points": 3,
+       "texte": "Calculez le FRNG (deux méthodes), le BFRE, le BFRHE, le BFR et la trésorerie nette (deux méthodes)."
+      },
+      {
+       "num": "1.4",
+       "points": 1.5,
+       "texte": "Expliquez au directeur pourquoi la trésorerie est négative."
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "titre": "Évolution et recommandations",
+     "points": 8,
+     "contexte": "Agrégats fonctionnels de Calvane en N-1 (k€) : FRNG 1 300 ; BFRE 2 000 ; BFRHE −150. CA HT : 15 000 en N-1, 16 500 en N.",
+     "annexes": [],
+     "questions": [
+      {
+       "num": "2.1",
+       "points": 2,
+       "texte": "Calculez la trésorerie nette de N-1 et comparez avec N. Exprimez le BFRE en jours de CA HT pour les deux années."
+      },
+      {
+       "num": "2.2",
+       "points": 2,
+       "texte": "Expliquez comment varient le FR et le BFR, et pourquoi la trésorerie est la variable d'ajustement."
+      },
+      {
+       "num": "2.3",
+       "points": 2,
+       "texte": "Le directeur affirme qu'un FRNG positif suffit à garantir l'équilibre. Discutez, en citant le cas de la grande distribution."
+      },
+      {
+       "num": "2.4",
+       "points": 2,
+       "texte": "Proposez des mesures pour rétablir la trésorerie (haut et bas de bilan)."
+      }
+     ]
+    }
+   ],
+   "corrige": {
+    "1.1": {
+     "texte": [
+      "Le bilan fonctionnel classe emplois (en valeurs brutes) et ressources par fonction : investissement, financement, exploitation. Il montre d'où vient l'argent et à quoi il sert, et permet de vérifier l'équilibre financier.",
+      "Retraiter, c'est intégrer des engagements hors bilan (crédit-bail, EENE) ; reclasser, c'est déplacer un poste vers un autre cycle (CBC, ICNE, IS, capital non appelé)."
+     ],
+     "bareme": "0,75 + 0,75."
+    },
+    "1.2": {
+     "texte": [
+      "Actif stable = immobilisations brutes 300 + 4 200 + 2 100 + 400 = 7 000, − ICNE sur prêts 10, + crédit-bail 600 = 7 590 (capital non appelé exclu).",
+      "Crédit-bail : amortissements cumulés = 600 / 5 × 2 = 240 ; dette restante = 360.",
+      "Capitaux propres et assimilés = 3 000 − 500 + 1 450 + 420 + 110 + 2 900 + 240 = 7 620.",
+      "Dettes financières stables = 2 300 − 640 − 25 + 360 = 1 995. Ressources durables = 9 615.",
+      "ACE = 1 800 + 2 600 + 30 (ECA clients) + 40 + 350 (EENE) + autres créances d'exploitation 120 = 4 940.",
+      "ACHE = créance d'IS 60 + ICNE sur prêts 10 + VMP 150 = 220. AT = 90.",
+      "PCE = 1 600 + 70 (ECP fournisseurs) + 380 = 2 050.",
+      "PCHE = 90 + 70 + ICNE 25 = 185. PT = 640 + 350 = 990.",
+      "Totaux : emplois 7 590 + 4 940 + 220 + 90 = 12 840 ; ressources 9 615 + 2 050 + 185 + 990 = 12 840."
+     ],
+     "calculs": [
+      {
+       "titre": "Bilan fonctionnel N (k€)",
+       "colonnes": [
+        "Emplois",
+        "Montant",
+        "Ressources",
+        "Montant"
+       ],
+       "lignes": [
+        [
+         "Emplois stables",
+         "7 590",
+         "Ressources durables",
+         "9 615"
+        ],
+        [
+         "ACE",
+         "4 940",
+         "PCE",
+         "2 050"
+        ],
+        [
+         "ACHE",
+         "220",
+         "PCHE",
+         "185"
+        ],
+        [
+         "Trésorerie actif",
+         "90",
+         "Trésorerie passif",
+         "990"
+        ],
+        [
+         "Total",
+         "12 840",
+         "Total",
+         "12 840"
+        ]
+       ]
+      }
+     ],
+     "bareme": "0,5 par masse juste (8 masses = 4) ; 1 crédit-bail ; 1 équilibre des totaux."
+    },
+    "1.3": {
+     "texte": [
+      "FRNG = 9 615 − 7 590 = 2 025 = (4 940 + 220 + 90) − (2 050 + 185 + 990).",
+      "BFRE = 4 940 − 2 050 = 2 890 ; BFRHE = 220 − 185 = 35 ; BFR = 2 925.",
+      "Trésorerie = 90 − 990 = −900 = 2 025 − 2 925."
+     ],
+     "bareme": "1 FRNG ; 1 BFR ; 1 trésorerie."
+    },
+    "1.4": {
+     "texte": [
+      "Le FRNG (2 025) ne couvre pas le BFR (2 925) : la différence (900) est financée par crédit bancaire (CBC et escompte).",
+      "Le BFRE est lourd : stocks et créances clients (dont 350 d'effets escomptés) dépassent largement le crédit fournisseurs. Un bénéfice ne garantit pas la trésorerie."
+     ],
+     "bareme": "0,75 + 0,75."
+    },
+    "2.1": {
+     "texte": [
+      "N-1 : trésorerie = 1 300 − (2 000 − 150) = −550 ; N : −900 : dégradation de 350.",
+      "BFRE en jours de CA HT : N-1 = 2 000 / 15 000 × 360 = 48 jours ; N = 2 890 / 16 500 × 360 = 63 jours.",
+      "Le BFRE croît bien plus vite que l'activité (+44,5 % contre +10 %) : il absorbe la hausse du FRNG."
+     ],
+     "bareme": "0,5 trésorerie ; 1 jours ; 0,5 commentaire."
+    },
+    "2.2": {
+     "texte": [
+      "Le FR varie de façon continue (résultat, amortissements) et discontinue (augmentation de capital, emprunts, remboursements, dividendes, investissements).",
+      "Le BFR varie avec les achats et ventes, les règlements clients et fournisseurs, les stocks.",
+      "Ils n'évoluent pas sous l'effet des mêmes opérations et ne coïncident qu'exceptionnellement : la trésorerie (FR − BFR) absorbe l'écart."
+     ],
+     "bareme": "0,75 + 0,75 + 0,5."
+    },
+    "2.3": {
+     "texte": [
+      "Faux : l'équilibre suppose que le FRNG couvre le BFR ; chez Calvane, FRNG positif et trésorerie négative.",
+      "Inversement, un FRNG négatif n'est pas toujours un déséquilibre : dans la grande distribution, le crédit fournisseur stable et important finance l'actif circulant.",
+      "Le bilan est une photo à la clôture, qui peut ne pas refléter l'année."
+     ],
+     "bareme": "0,75 + 0,75 + 0,5."
+    },
+    "2.4": {
+     "texte": [
+      "Haut de bilan : augmenter les capitaux stables (appeler le capital non appelé de 500, augmentation de capital, emprunt à moyen terme) pour remplacer les CBC plus coûteux ; limiter les dividendes.",
+      "Bas de bilan : réduire les stocks, raccourcir les délais clients (relances, escompte pour paiement comptant), négocier des délais fournisseurs plus longs."
+     ],
+     "bareme": "1 + 1."
+    }
+   }
+  }
+ ],
+ "signalements": [
+  {
+   "texte": "Application 2 : « TN = 15 200 – 6 200 = 9 000 k€ ».",
+   "raison": "FRNG − BFR = 12 200 − 6 200 = 6 000 k€, égal à AT − PT."
+  },
+  {
+   "texte": "Mamat N : clients « 1 375 252 » avant et « 1 215 287 » après, sans retraitement.",
+   "raison": "L'ACE de 1 823 588 suppose 1 375 252."
+  },
+  {
+   "texte": "Mamat N : « BFRHE = 82 613 – 156 153 ».",
+   "raison": "PCHE = 156 353 ; le résultat −73 740 est juste."
+  },
+  {
+   "texte": "Mamat : second bilan intitulé « Année N+1 ».",
+   "raison": "Il s'agit de N-1. « MENÉ » à lire EENE."
+  },
+  {
+   "texte": "Propharma : « autres créances considérées d'exploitation » mais classées en ACHE dans la correction.",
+   "raison": "Repris tel quel ; à confirmer avec le professeur."
+  },
+  {
+   "texte": "Propharma : ECP de 200 k€ cité dans les retraitements sans figurer dans l'extrait du bilan (image peu lisible).",
+   "raison": "Les totaux du cours le prennent en compte (PCE 4 800)."
+  },
+  {
+   "texte": "Fonction financement « capitaux propres, dettes financières ainsi que les amortissements et provisions » ; fonction investissement avec « charges à répartir » et « primes de remboursement », alors que la prime est ensuite déduite des dettes.",
+   "raison": "Deux traitements différents dans le cours pour la prime ; suivre la méthode de calcul (déduction des dettes)."
+  }
+ ]
+}
