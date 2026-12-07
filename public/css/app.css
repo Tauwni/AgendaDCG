@@ -1029,3 +1029,8 @@ body.no-scroll .toast { z-index: 76; bottom: calc(96px + env(safe-area-inset-bot
 .course-at select { flex: 1 1 220px; min-width: 0; max-width: 100%; }
 .ch-row.unseen { opacity: 0.6; }
 .unseen-note { margin: 6px 0; padding: 8px 10px; border-radius: 10px; background: var(--card2); color: var(--ink2); font-size: 0.86rem; }
+
+.tombe-notions .tn { margin-top: 16px; }
+.tn-h { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 0 0 6px; }
+.tn-y { font-weight: 700; font-variant-numeric: tabular-nums; }
+.tn-q { margin: 6px 0 0; font-size: 0.92rem; } .tn-q summary { cursor: pointer; color: var(--ink2); } .tn-q li { margin: 4px 0; }

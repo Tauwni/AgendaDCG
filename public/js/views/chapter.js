@@ -68,6 +68,29 @@ function openTombe(refs, m) {
     : h("p", { class: "muted" }, "Questions : " + (refs || []).join(", ")));
 }
 
+/* ---------- « Déjà tombé » : chaque notion en entier, puis les années ---------- */
+function tombeNotions(data, m, unitId) {
+  const f = data && data.fiche;
+  if (!f) return null;
+  const idx = C.annales[m], qs = (idx && idx.questions) || [];
+  const keep = (b) => !unitId || unitId === data.id || !b.sous || b.sous === unitId;
+  const secs = Array.isArray(f.sections) ? f.sections : [{ titre: "", blocs: f.blocs || [] }];
+  const list = [];
+  for (const s of secs) for (const b of s.blocs || []) if (Array.isArray(b.tombe) && b.tombe.length && keep(b)) list.push({ b, sec: s.titre, q: b.tombe.map((r) => qs.find((x) => x.id === r)).filter(Boolean) });
+  if (!list.length) return null;
+  list.sort((a, b) => b.b.tombe.length - a.b.tombe.length);
+  const yr = (q) => (q.annee === 0 || q.annee === "zero" ? "sujet zéro" : String(q.annee));
+  return h("div", { class: "fiche tombe-notions" },
+    h("p", { class: "muted small" }, `${list.length} notions de ce chapitre sont déjà tombées aux sujets officiels. Les plus fréquentes d'abord.`),
+    list.map(({ b, sec, q }) => {
+      const years = [...new Set(q.map(yr))];
+      return h("section", { class: "tn" },
+        h("p", { class: "tn-h" }, h("span", { class: "badge hot" }, icon("target", 13), b.tombe.length > 1 ? `Tombé ${b.tombe.length} fois` : "Tombé 1 fois"), years.length ? h("span", { class: "tn-y" }, years.join(" · ")) : null, sec ? h("span", { class: "muted small" }, sec) : null),
+        bloc({ ...b, tombe: null }, m),
+        q.length ? h("details", { class: "tn-q" }, h("summary", null, "Les questions posées"), h("ul", null, q.map((x) => h("li", null, x.question, " ", h("span", { class: "tombe-ref" }, `${yr(x)} · dossier ${x.dossier} · question ${x.numero}`))))) : null);
+    }));
+}
+
 /* ---------- Fiche : blocs typés ---------- */
 function table(t) {
   return h("div", { class: "tbl-wrap" }, h("table", { class: "tbl" },
@@ -213,7 +236,7 @@ export function chapterPage(id) {
       kind === "sujet" ? h("button", { type: "button", class: "btn sm primary", on: { click: () => go("reviser", { tab: "sujets", m: ch.m }) } }, icon("timer", 15), "Le faire en chrono") : h("span", { class: "muted small" }, " · à lire après avoir fait le sujet")),
       pdfPreview(cur[kind], nm(kind))]
       : [sw, none(kind === "sujet" ? "Pas encore de sujet en PDF pour ce chapitre." : "Pas encore de corrigé en PDF pour ce chapitre.")];
-  } else if (tab === "tombe") body = pdf && pdf.tombe ? pdfPreview(pdf.tombe, nm("deja tombe")) : F.tombe;
+  } else if (tab === "tombe") { const tn = tombeNotions(data, ch.m, id); body = tn ? [tn, pdf && pdf.tombe ? h("div", { class: "btns" }, h("button", { type: "button", class: "btn sm", on: { click: () => exportPdf(pdf.tombe, nm("deja tombe")) } }, "« Déjà tombé » en PDF")) : null] : pdf && pdf.tombe ? pdfPreview(pdf.tombe, nm("deja tombe")) : F.tombe; }
   else if (tab === "erreurs") body = h("section", { class: "panel" },
     h("div", { class: "panel-head" }, h("h3", null, icon("note", 18), "Carnet d'erreurs · ce chapitre"), h("button", { type: "button", class: "btn sm primary", on: { click: () => addErrorSheet({ m: ch.m, ch: id }) } }, icon("plus", 15), "Noter une erreur")),
     errs.length ? h("ul", { class: "err-list" }, errs.map(errorRow)) : h("p", { class: "empty" }, "Aucune erreur sur ce chapitre. Le carnet se remplit tout seul : une carte ratée deux fois, une question de sujet ratée."),

@@ -91,7 +91,7 @@ export async function openStudy(opts = {}) {
     }
     const c = queue[i], st = K.cardState(c.m, c.id), pv = K.previewDays(st);
     const isNew = !(st && st.s);
-    const face = h("div", { class: "fc" + (flipped ? " flipped" : ""), role: flipped ? null : "button", tabindex: flipped ? null : "0", "aria-label": flipped ? null : "Retourner la carte", on: { click: () => { if (!flipped) flip(); } } },
+    const face = h("div", { class: "fc" + (flipped ? " flipped" : ""), role: "button", tabindex: "0", "aria-label": flipped ? "Revoir la question" : "Retourner la carte", on: { click: () => { if (!flipped) flip(); else { flipped = false; draw(); } } } },
       h("div", { class: "fc-in" },
         h("div", { class: "fc-side front" },
           h("p", { class: "fc-meta" }, dot(c.m), subjShort(c.m), c.chapter ? (() => { const u = S.chapterById(c.ch || c.chapter) || {}; return ` · ch. ${u.num || ""}${u.titre ? " · " + u.titre : ""}`; })() : "", isNew ? h("span", { class: "badge soft" }, "Nouvelle") : null, c.niveau === "bonus" ? h("span", { class: "badge soft" }, "Bonus") : null, c.tombe ? h("span", { class: "badge hot" }, "Tombé à l'examen") : null),
@@ -100,7 +100,8 @@ export async function openStudy(opts = {}) {
         h("div", { class: "fc-side back", "aria-live": "polite" },
           h("p", { class: "fc-meta" }, c.recto),
           h("p", { class: "fc-a" }, flipped ? c.verso : ""),
-          h("p", { class: "fc-src" }, c.perso ? "Ma carte" : "Source : " + (c.source || "cours")))));
+          h("p", { class: "fc-src" }, c.perso ? "Ma carte" : "Source : " + (c.source || "cours")),
+          h("p", { class: "fc-hint" }, "Touche la carte pour revoir la question"))));
     const btns = flipped ? h("div", { class: "grades" }, K.GRADES.map(([g, label]) => h("button", { type: "button", class: "grade g" + g, on: { click: () => answer(Number(g)) } }, h("b", null, label), h("span", null, days(pv[Number(g)]))))) : h("div", { class: "grades wait" }, h("button", { type: "button", class: "btn primary big wide", on: { click: flip } }, "Voir la réponse"));
     fill(root, head(), h("div", { class: "study-card" }, face), btns);
     const f = root.querySelector(flipped ? ".grade.g2" : ".fc");

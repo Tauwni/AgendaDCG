@@ -195,10 +195,10 @@ export default function plus() {
       sync.message ? h("p", { class: "muted small" }, sync.message) : null,
       sync.status === "error" || sync.status === "offline" ? h("div", { class: "btns" }, h("button", { type: "button", class: "btn sm", on: { click: Store.retry } }, icon("sync", 15), "Réessayer")) : null,
       h("ul", { class: "tips" },
-        h("li", null, h("b", null, "Sur tous tes appareils. "), "Ouvre le même lien Verdict, connecté au même compte Claude (navigateur ou appli Claude, sur ton téléphone comme sur ton ordinateur). Tes coches, ta pile et tes notes suivent. Pas le même compte sur les deux ? Transfère avec un code, juste en dessous."),
+        h("li", null, h("b", null, "Sur tous tes appareils. "), "Ouvre le même lien Verdict, connecté au même compte Claude (navigateur ou appli Claude, sur ton téléphone comme sur ton ordinateur). Tes coches, ta pile et tes notes suivent. Pour changer d'appareil sans compte : « Copier en texte » puis « Restaurer ce texte », juste en dessous."),
         h("li", null, h("b", null, "Chacun sa progression. "), "Si tu partages le lien, chaque personne qui l'ouvre avec son propre compte Claude a ses propres données : vos coches, cartes et notes ne se mélangent pas."),
         h("li", null, h("b", null, "Hors réseau. "), "Les changements attendent sur l'appareil et partent dès que la connexion revient.")),
-      codeBox(),
+
       backup()),
     regle: rules(),
     minuteur: section("minuteur", "Minuteur et cartes", "timer",

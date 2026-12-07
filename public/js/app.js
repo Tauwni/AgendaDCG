@@ -146,6 +146,7 @@ function daily() {
 async function boot() {
   const main = document.getElementById("main");
   Store.loadLocal();
+  try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) { /* stockage durable refusé */ }
   Store.setAnnouncer((msg) => toast(msg, { error: true, action: { label: "Réessayer", fn: Store.retry } }));
   Timer.load();
   try { await loadBase(render); }
