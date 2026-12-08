@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "maj": "2026-12-05",
+  "maj": "2026-12-08",
   "aide": "Calendrier de l'UFA. Modifier ce fichier pour changer un jour (type, matières), jamais le code. Les jours non listés : lundi-vendredi = entreprise, samedi et dimanche = modèles du week-end. Les plages s'appliquent d'abord, puis les jours (un jour listé l'emporte sur une plage). Contrôles, DST et devoirs communs à la classe : liste controles ({id, type: controle | dst | blanc | devoir, m, date, heure, titre, ch: [chapitres], prep: {days, n, perDay}}) ; chacun peut les modifier ou les retirer dans l'appli pour lui seul. Épreuves : date provisoire (provisoire: true) tant que les dates officielles ne sont pas publiées. Avancement : le dernier chapitre (ou sous-chapitre) vu en cours, par matière ; les suivants ne sont pas encore proposés en séance ni en flashcards (une matière absente = tout est vu).",
   "debut": "2026-12-07",
   "objectif": "2027-05-20",
@@ -168,11 +168,8 @@
     },
     {
       "date": "2026-12-16",
-      "type": "cours",
-      "matieres": [
-        "fi"
-      ],
-      "note": "Finance toute la journée"
+      "type": "repos",
+      "note": "Doomsday : pas de révision ce jour-là (cours de finance la journée)"
     },
     {
       "date": "2026-12-25",
