@@ -380,8 +380,12 @@ export function controlPlan() {
         const day = [], done = (s) => !!(((info.rec.c || {})[s.id] || {}).v);
         for (const s of slots) {
           if (s.info || s.opt || s.removed || s.locked || claimed.has(s.key)) continue;
-          if (!PREP_KINDS.has(s.kind) && !(type === "devoir" && s.kind === "devoirs") && !(pr.perDay > 1 && BIG_KINDS.has(s.kind))) continue;
-          if (s.spec !== "rot" && s.spec !== c.m && !(type === "devoir" && s.kind === "devoirs") && !(pr.perDay > 1 && BIG_KINDS.has(s.kind))) continue;
+          // La veille d'un contrôle, le créneau des devoirs de la soirée sert à le préparer.
+          const eve = type !== "devoir" && d === w1 && s.kind === "devoirs";
+          // Dans la dernière semaine, un créneau d'une autre matière peut aussi servir (le week-end surtout).
+          const near = type !== "devoir" && PREP_KINDS.has(s.kind) && daysBetween(d, c.date) <= 7;
+          if (!eve && !PREP_KINDS.has(s.kind) && !(type === "devoir" && s.kind === "devoirs") && !(pr.perDay > 1 && BIG_KINDS.has(s.kind))) continue;
+          if (!eve && !near && s.spec !== "rot" && s.spec !== c.m && !(type === "devoir" && s.kind === "devoirs") && !(pr.perDay > 1 && BIG_KINDS.has(s.kind))) continue;
           const ck = (info.rec.c || {})[s.id];
           if (ck && ck.v && cts && (Number(ck.at) || 0) < cts) continue; // déjà fait avant la saisie du contrôle
           const sc = (s.spec === c.m ? 1000 : 0) + 2 * s.dur + (s.start >= EVENING ? 1 : 0);
