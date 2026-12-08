@@ -1,0 +1,45 @@
+---
+name: ajout-cours
+description: Ajouter ou mettre à jour un cours (chapitre DCG) dans Verdict à partir d'un cours, d'un PDF ou de notes donnés par l'utilisateur, puis vérifier et pousser sur main pour que Netlify se mette à jour. Utiliser dès que l'utilisateur donne un nouveau cours, chapitre, fiche, flashcards ou annales.
+---
+
+# Ajouter un cours dans Verdict
+
+Verdict est un site statique : `public/` est publié tel quel par Netlify à chaque push sur `main`. Pas de build. **Ne modifie que des données** (`public/data/`, `public/docs/`) sauf demande explicite.
+
+## 1. Repérer le chapitre
+- Ouvre `public/data/index.json` : `matieres[]` (`so`, `fs`, `cp`, `fi`…) et leurs `chapitres[]` (`id` du type `fs-03`, `num`, `titre`, `contenu`, `sous`).
+- Le fichier du chapitre est `public/data/<matière>/<id>.json`. S'il existe, lis-le en entier avant d'y toucher et **complète** : ne supprime jamais de cartes existantes (leurs `id` portent la progression des utilisateurs).
+- Prends un chapitre voisin déjà rempli (ex. `public/data/fs/fs-03.json`) comme modèle exact du format.
+
+## 2. Format du fichier chapitre
+Clés principales (garde celles du modèle, même vides) :
+- `id`, `matiere`, `num`, `titre`, `maj` (date AAAA-MM-JJ du jour)
+- `sous_chapitres` : `[{id, num, titre}]`, chaque `id` commence par l'id du chapitre (`fs-03a`).
+- `fiche.sections[]` : `{titre, blocs[]}` ; bloc = `{type, titre, texte, tombe?}`. `tombe` = liste de références d'annales existantes dans `public/data/annales/<matière>.json`.
+- `cartes[]` : `{id, niveau, type, recto, verso, source, sous, tombe?}`. `id` unique et stable (`fs-03-c041`, continue la numérotation). **Verso court (≤ 220 caractères)** : une carte = une réponse.
+- `deja_tombe`, `points_cles`, `seances`, `sujets[]` (sujet `pdf` éventuel), `pdf` (`{fiche, tombe, …}` → chemins `docs/…pdf`).
+- Écris en français, fidèle au cours fourni. N'invente pas de références d'annales.
+
+## 3. Index et PDF
+- Dans `index.json`, passe `contenu` du chapitre à `true` (et ajoute-le s'il manque), mets `maj` à la date du jour.
+- Les PDF vont dans `public/docs/` et sont référencés `docs/<nom>.pdf`.
+
+## 4. Vérifier (obligatoire)
+```
+node scripts/verifier.mjs
+```
+Il doit afficher `OK`. Corrige toute erreur `✗` ; corrige aussi les `⚠` (verso trop long, annale inconnue). Ne pousse jamais si le script sort en erreur.
+
+## 5. Publier
+```
+git add public scripts
+git commit -m "Cours : <matière> <id> <titre>"
+git push origin main
+```
+Netlify redéploie tout seul en ~1 min. Pas de pull request.
+
+## Interdits
+- Pas de nom de personne dans les pages publiques.
+- Ne touche pas à `public/js/`, `netlify/`, `netlify.toml` pour un ajout de cours.
+- Ne change pas les `id` de cartes existantes.
