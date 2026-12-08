@@ -297,7 +297,9 @@ export function ofWhen(d, today = todayISO()) {
   if (n > 1 && n < 7) return "de " + relDay(d, today);
   return "du " + fmtDay(d, { short: true });
 }
-const createdISO = (c) => { const t = Number(c.cr || c.at); return t > 0 ? iso(new Date(t)) : "0000-00-00"; };
+// Date de saisie : seulement pour un contrôle ajouté dans l'appli (un réglage perso d'un contrôle du calendrier ne compte pas).
+const createdTs = (c) => Number(c.cr) || (c.cal ? 0 : Number(c.at)) || 0;
+const createdISO = (c) => { const t = createdTs(c); return t > 0 ? iso(new Date(t)) : "0000-00-00"; };
 /** Les contrôles communs du calendrier de l'UFA (pour toute la classe), puis ceux saisis dans l'appli ; un réglage perso l'emporte. */
 export function allControls() {
   return cached("ctrls", () => {
@@ -370,14 +372,14 @@ export function controlPlan() {
     const order = allControls().map((c, i) => ({ c, i, w: ctrlType(c) === "devoir" ? 1 : 0 })).sort((a, b) => b.w - a.w || a.i - b.i).map((x) => x.c);
     for (const c of order) {
       if (daysBetween(c.date, today) > 60) continue;
-      const type = ctrlType(c), pr = prepOf(c), created = createdISO(c), cts = Number(c.cr || c.at) || 0;
+      const type = ctrlType(c), pr = prepOf(c), created = createdISO(c), cts = createdTs(c);
       const w0 = maxISO(maxISO(addDaysISO(c.date, -pr.days), created), firstDay()), w1 = addDaysISO(c.date, -1);
       const cands = [];
       for (const d of eachDay(w0, w1)) {
         const { info, slots } = rawDay(d);
         if (info.locked) continue;
         let best = null, bs = -1;
-        const day = [], done = (s) => !!(((info.rec.c || {})[s.id] || {}).v);
+        const day = [], ckOf = (s) => (info.rec.c || {})[s.id] || {}, done = (s) => !!ckOf(s).v, doneAt = (s) => Number(ckOf(s).at) || 0;
         for (const s of slots) {
           if (s.info || s.opt || s.removed || s.locked || claimed.has(s.key)) continue;
           // La veille d'un contrôle, le créneau des devoirs de la soirée sert à le préparer.
@@ -393,13 +395,15 @@ export function controlPlan() {
           if (pr.perDay > 1) day.push({ s, sc });
         }
         // Un gros contrôle (tout un thème) peut prendre plusieurs créneaux d'un même jour, le week-end surtout.
-        if (pr.perDay > 1) day.sort((a, b) => b.sc - a.sc).slice(0, pr.perDay).sort((a, b) => a.s.start - b.s.start).forEach((x) => cands.push({ d, s: x.s, same: x.s.spec === c.m, done: done(x.s) }));
-        else if (best) cands.push({ d, s: best, same: best.spec === c.m, done: done(best) });
+        if (pr.perDay > 1) day.sort((a, b) => b.sc - a.sc).slice(0, pr.perDay).sort((a, b) => a.s.start - b.s.start).forEach((x) => cands.push({ d, s: x.s, same: x.s.spec === c.m, done: done(x.s), at: doneAt(x.s) }));
+        else if (best) cands.push({ d, s: best, same: best.spec === c.m, done: done(best), at: doneAt(best) });
       }
       const pick0 = spreadPick(cands, Math.min(pr.n, cands.length)).map((i) => cands[i]);
       // Devoir fini (ou préparation terminée) en avance : les séances qui restent redeviennent des séances normales de la rotation.
       // Un devoir est fini dès qu'une de ses séances est cochée (sauf « Pas fini » : fini === false).
-      const autoFini = type === "devoir" && c.fini !== false ? pick0.filter((p) => p.done && p.d < c.date).map((p) => p.d).sort()[0] || null : null;
+      // « Pas fini » ne vaut que pour les coches d'avant : une séance cochée après redit « fini ».
+      const nf = c.fini === false ? Number(c.nf) || 1 : 0;
+      const autoFini = type === "devoir" ? pick0.filter((p) => p.done && p.d < c.date && (!nf || p.at > nf)).map((p) => p.d).sort()[0] || null : null;
       const fini = typeof c.fini === "string" && c.fini < c.date ? c.fini : autoFini;
       const pick = fini ? pick0.filter((p) => p.d < fini || p.done) : pick0;
       const freed = fini ? pick0.filter((p) => !pick.includes(p)).map((p) => p.s.key) : [];
@@ -1132,7 +1136,7 @@ export function activityOf(s) {
 export function finishControl(id, on = true, date = null) {
   // « Pas fini » enregistre false : cocher une séance ne le marque plus fini tout seul. Renvoie l'ancienne valeur (pour Annuler).
   const prev = (allControls().find((c) => c.id === id) || {}).fini;
-  S.putControl(id, { fini: on ? date || todayISO() : false });
+  S.putControl(id, on ? { fini: date || todayISO(), nf: null } : { fini: false, nf: Date.now() });
   return prev === undefined ? null : prev;
 }
 export const setFini = (id, v) => S.putControl(id, { fini: v === undefined ? null : v });
