@@ -61,7 +61,7 @@ function dayHead(day, opts = {}) {
       day.date === todayISO() ? h("span", { class: "chip-today" }, "Aujourd'hui") : null),
     h("div", { class: "day-side" },
       h("button", { type: "button", class: "type-chip t-" + info.type, "aria-label": "Type du jour : " + P.typeLabel(info) + ". Modifier", on: { click: () => dayTypeSheet(day.date) } },
-        info.locked ? icon("lock", 13) : null, P.typeLabel(info), info.type === "cours" && info.matieres.length ? " · " + info.matieres.map(subjShort).join(" + ") : ""),
+        info.locked ? icon("lock", 13) : null, P.typeLabel(info), P.WITH_SUBJECTS.has(info.type) && info.matieres.length ? " · " + info.matieres.map(subjShort).join(" + ") : ""),
       ctrls.map((c) => h("button", { type: "button", class: "type-chip ctrl", "aria-label": P.ctrlLabel(c) + (c.heure ? " à " + fh(c.heure) : "") + ". Modifier", on: { click: () => controlSheet(c) } }, icon("flag", 13), P.ctrlName(c) + " " + subjShort(c.m).toLowerCase() + (c.heure && !opts.small ? " · " + fh(c.heure) : ""))),
       counted.length ? h("span", { class: "count" }, `${done}/${counted.length}`) : null));
 }
@@ -129,7 +129,7 @@ function monthView() {
       h("span", { class: "mn" }, String(dd.getDate())),
       h("span", { class: "mt" }, SHORT[info.type] || ""),
       h("span", { class: "ms", "aria-hidden": "true" }, TINY[info.type] || ""),
-      info.type === "cours" && info.matieres.length ? h("span", { class: "mm" }, info.matieres.map((m) => dot(m))) : null,
+      P.WITH_SUBJECTS.has(info.type) && info.matieres.length ? h("span", { class: "mm" }, info.matieres.map((m) => dot(m))) : null,
       h("span", { class: "mi" }, info.locked ? icon("lock", 12) : null, (ctrl[d] || []).length ? icon("flag", 12) : null)));
   }
   return h("div", { class: "plan-month" },

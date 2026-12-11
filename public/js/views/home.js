@@ -109,13 +109,14 @@ function adjustCard() {
     else if (it.kind === "imp") P.imprevuUndo(it.day, it.impId);
     else if (it.kind === "fini") P.finishControl(it.ctrl, false);
   };
-  return h("section", { class: "panel adjust" },
-    h("h3", null, icon("sync", 18), "Pourquoi ça a changé"),
+  // Discret : une ligne repliée en bas de l'accueil ; on déplie pour voir le détail ou annuler.
+  const all = () => S.setPref("vu", Object.fromEntries(items.map((it) => [it.id, 1])));
+  return h("details", { class: "adjust-mini" },
+    h("summary", null, icon("sync", 13), plural(items.length, "changement automatique", "changements automatiques"), " dans ton planning"),
     h("ul", { class: "adj-list" }, items.map((it) => h("li", null,
-      h("p", null, it.text),
-      h("div", { class: "btns" },
-        ["move", "ko", "ctrl", "carry", "imp", "fini"].includes(it.kind) ? h("button", { type: "button", class: "btn sm", on: { click: () => { undo(it); S.setPref("vu", { [it.id]: 1 }); toast("Annulé."); } } }, icon("undo", 14), "Annuler") : null,
-        h("button", { type: "button", class: "btn sm ghost", on: { click: () => S.setPref("vu", { [it.id]: 1 }) } }, "OK"))))));
+      h("span", null, it.text),
+      ["move", "ko", "ctrl", "carry", "imp", "fini"].includes(it.kind) ? h("button", { type: "button", class: "link-btn", on: { click: () => { undo(it); S.setPref("vu", { [it.id]: 1 }); toast("Annulé."); } } }, "Annuler") : null))),
+    h("button", { type: "button", class: "link-btn", on: { click: all } }, "Masquer"));
 }
 
 /** À venir : devoirs et contrôles des 5 prochaines semaines, en bref (date, préparation, « C'est fini »). */
@@ -285,7 +286,7 @@ function dayChecklist(d, today, o = {}) {
   return h("section", { class: "panel prog checklist-day tone-" + tone },
     h("div", { class: "panel-head" },
       h("h3", null, isToday && d === todayISO() ? "Programme du jour" : "Programme · " + fmtDay(d)),
-      h("button", { type: "button", class: "type-chip t-" + pd.info.type, title: "Changer le type de ce jour", on: { click: () => go("planning", { date: d, mode: "jour" }) } }, P.typeLabel(pd.info), pd.info.type === "cours" && pd.info.matieres.length ? " · " + pd.info.matieres.map(subjShort).join(" + ") : "")),
+      h("button", { type: "button", class: "type-chip t-" + pd.info.type, title: "Changer le type de ce jour", on: { click: () => go("planning", { date: d, mode: "jour" }) } }, P.typeLabel(pd.info), P.WITH_SUBJECTS.has(pd.info.type) && pd.info.matieres.length ? " · " + pd.info.matieres.map(subjShort).join(" + ") : "")),
     counted.length ? h("div", { class: "cl-prog" }, h("div", { class: "track" }, h("i", { style: { width: Math.round((100 * done) / counted.length) + "%" } })), h("span", { class: "small" }, `${done}/${counted.length}`)) : null,
     late.length ? h("div", { class: "cl-group late" }, h("div", { class: "cl-gh" }, h("h4", null, "En retard"), h("span", { class: "badge late" }, String(late.length))), h("ul", { class: "cl" }, late.slice(0, 5).map((s) => clRow(s, today, { day: true })))) : null,
     pd.info.pre ? h("p", { class: "empty" }, `Avant le début du programme (${fmtDay(P.firstDay(), { short: true })}) : rien de prévu.`)
@@ -340,7 +341,7 @@ export default function home() {
     repriseCard(),
     pre ? null : recapCard(real, now),
     gradeCards(today),
-    adjustCard(),
     // Le programme du jour, avec la ligne « maintenant » dépliée (ex-carte « Prochaine étape »).
-    dayBlock(today, now));
+    dayBlock(today, now),
+    adjustCard());
 }

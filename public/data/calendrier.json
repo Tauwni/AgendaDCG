@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "maj": "2026-12-08",
-  "aide": "Calendrier de l'UFA. Modifier ce fichier pour changer un jour (type, matières), jamais le code. Les jours non listés : lundi-vendredi = entreprise, samedi et dimanche = modèles du week-end. Les plages s'appliquent d'abord, puis les jours (un jour listé l'emporte sur une plage). Contrôles, DST et devoirs communs à la classe : liste controles ({id, type: controle | dst | blanc | devoir, m, date, heure, titre, ch: [chapitres], prep: {days, n, perDay}}) ; chacun peut les modifier ou les retirer dans l'appli pour lui seul. Épreuves : date provisoire (provisoire: true) tant que les dates officielles ne sont pas publiées. Avancement : le dernier chapitre (ou sous-chapitre) vu en cours, par matière ; les suivants ne sont pas encore proposés en séance ni en flashcards (une matière absente = tout est vu).",
+  "maj": "2026-12-11",
+  "aide": "Calendrier de l'UFA. Modifier ce fichier pour changer un jour (type, matières ; type revision = journée de révision des matières données), jamais le code. Les jours non listés : lundi-vendredi = entreprise, samedi et dimanche = modèles du week-end. Les plages s'appliquent d'abord, puis les jours (un jour listé l'emporte sur une plage). Contrôles, DST et devoirs communs à la classe : liste controles ({id, type: controle | dst | blanc | devoir, m, date, heure, titre, ch: [chapitres], prep: {days, n, perDay}}) ; chacun peut les modifier ou les retirer dans l'appli pour lui seul. Épreuves : date provisoire (provisoire: true) tant que les dates officielles ne sont pas publiées. Avancement : le dernier chapitre (ou sous-chapitre) vu en cours, par matière ; les suivants ne sont pas encore proposés en séance ni en flashcards (une matière absente = tout est vu).",
   "debut": "2026-12-07",
   "objectif": "2027-05-20",
   "matieresCours": {
@@ -227,6 +227,22 @@
       "date": "2027-05-17",
       "type": "ferie",
       "note": "Lundi de Pentecôte"
+    },
+    {
+      "date": "2026-12-12",
+      "type": "revision",
+      "matieres": [
+        "fi"
+      ],
+      "note": "Journée finance : préparation du contrôle du 18"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "revision",
+      "matieres": [
+        "fs"
+      ],
+      "note": "Journée fiscalité : BIC pour le contrôle du 17"
     }
   ],
   "phases": [
@@ -303,9 +319,8 @@
       "type": "controle",
       "m": "fs",
       "date": "2026-12-17",
-      "titre": "TVA et BIC (jusqu'au ch. 11)",
+      "titre": "BIC uniquement (ch. 7 à 11)",
       "ch": [
-        "fs-02",
         "fs-03a",
         "fs-03b",
         "fs-03c",

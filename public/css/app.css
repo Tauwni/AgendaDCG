@@ -1045,3 +1045,13 @@ body.no-scroll .toast { z-index: 76; bottom: calc(96px + env(safe-area-inset-bot
 .auth-tab { border: 0; background: transparent; padding: 10px; border-radius: 9px; font-weight: 700; color: inherit; cursor: pointer; min-height: 44px; }
 .auth-tab.on { background: var(--card, #fff); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
 .auth-err { color: var(--danger); font-weight: 600; margin: 0; min-height: 0; } .auth-err:empty { display: none; }
+
+/* Changements automatiques : une ligne discrète, repliée */
+.adjust-mini { margin-top: 4px; font-size: .82rem; color: var(--ink3); }
+.adjust-mini summary { cursor: pointer; display: inline-flex; align-items: center; gap: 6px; list-style: none; padding: 4px 0; }
+.adjust-mini summary::-webkit-details-marker { display: none; }
+.adjust-mini .adj-list { margin: 6px 0; gap: 6px; }
+.adjust-mini .adj-list li { display: flex; gap: 10px; align-items: baseline; justify-content: space-between; padding-top: 6px; }
+.adjust-mini .link-btn { font-size: .82rem; }
+/* Journée de révision */
+.t-revision.type-chip, .strip-d.t-revision, .mcell.t-revision, .legend .t-revision i { background: var(--t-we); }

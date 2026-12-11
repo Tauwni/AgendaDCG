@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "aide": "Modèles de journée par défaut. Chaque créneau : id stable, debut (HH:MM) ou apres (id du créneau précédent) + ecart, duree (min ou \"phase\"), type, matiere (so, fs, fi, cp, mix, rot = rotation équilibrée, chrono, old = révision espacée, cours = matières du jour, dev = devoirs), titre, desc. noyau = séance importante (compte pour le retard et les reports), lourd = séance lourde, min5 = version minimum de 5 min possible, opt = facultatif, info = simple repère. jours = jours de la semaine (0 = lundi). phases = phases où le créneau existe.",
+  "aide": "Modèles de journée par défaut. Chaque créneau : id stable, debut (HH:MM) ou apres (id du créneau précédent) + ecart, duree (min ou \"phase\"), type, matiere (so, fs, fi, cp, mix, rot = rotation équilibrée, chrono, old = révision espacée, cours = matières du jour, jour = matière de la journée de révision, dev = devoirs), titre, desc. noyau = séance importante (compte pour le retard et les reports), lourd = séance lourde, min5 = version minimum de 5 min possible, opt = facultatif, info = simple repère. jours = jours de la semaine (0 = lundi). phases = phases où le créneau existe.",
   "modeles": {
     "entreprise": [
       {
@@ -386,7 +386,78 @@
         "desc": "15 minutes au maximum : une seule notion, puis page blanche."
       }
     ],
-    "repos": []
+    "repos": [],
+    "revision": [
+      {
+        "id": "rv1",
+        "debut": "09:00",
+        "type": "ciblee",
+        "matiere": "jour",
+        "duree": 45,
+        "titre": "Révision ciblée",
+        "desc": "Le point le plus fragile de la matière : fiche, cartes ratées, « déjà tombé », puis un exercice sans le corrigé.",
+        "noyau": true
+      },
+      {
+        "id": "rv2",
+        "debut": "09:55",
+        "type": "ciblee",
+        "matiere": "jour",
+        "duree": 45,
+        "titre": "Révision ciblée",
+        "desc": "Le point le plus fragile de la matière : fiche, cartes ratées, « déjà tombé », puis un exercice sans le corrigé.",
+        "noyau": true
+      },
+      {
+        "id": "rv3",
+        "debut": "10:50",
+        "type": "ciblee",
+        "matiere": "jour",
+        "duree": 45,
+        "titre": "Révision ciblée",
+        "desc": "Le point le plus fragile de la matière : fiche, cartes ratées, « déjà tombé », puis un exercice sans le corrigé.",
+        "noyau": true
+      },
+      {
+        "id": "rv4",
+        "debut": "14:00",
+        "type": "ciblee",
+        "matiere": "jour",
+        "duree": 45,
+        "titre": "Révision ciblée",
+        "desc": "Le point le plus fragile de la matière : fiche, cartes ratées, « déjà tombé », puis un exercice sans le corrigé.",
+        "noyau": true
+      },
+      {
+        "id": "rv5",
+        "debut": "14:55",
+        "type": "ciblee",
+        "matiere": "jour",
+        "duree": 45,
+        "titre": "Révision ciblée",
+        "desc": "Le point le plus fragile de la matière : fiche, cartes ratées, « déjà tombé », puis un exercice sans le corrigé.",
+        "noyau": true
+      },
+      {
+        "id": "rv6",
+        "debut": "15:50",
+        "type": "ciblee",
+        "matiere": "jour",
+        "duree": 45,
+        "titre": "Révision ciblée",
+        "desc": "Le point le plus fragile de la matière : fiche, cartes ratées, « déjà tombé », puis un exercice sans le corrigé.",
+        "noyau": true
+      },
+      {
+        "id": "rv-cartes",
+        "debut": "16:45",
+        "type": "flashcards",
+        "matiere": "mix",
+        "duree": 10,
+        "titre": "Flashcards",
+        "desc": "La pile du jour, toutes matières."
+      }
+    ]
   },
   "alias": {
     "ferie": "conge"

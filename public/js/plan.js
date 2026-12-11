@@ -8,8 +8,10 @@ import { METHODE_EPREUVE } from "./jury.js";
 import { addDaysISO, dowISO, mondayISO, daysBetween, todayISO, nowMin, hm, mm, fh, fmtDay, relDay, sum, eachDay, maxISO, cap, uid, plural, fmtDur, iso, clone } from "./util.js";
 
 const JKEY = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"];
-export const TYPES = { entreprise: "Entreprise", cours: "Cours", conge: "Congé", ferie: "Férié", repos: "Repos", charge: "Période chargée", samedi: "Samedi", dimanche: "Dimanche" };
-export const SETTABLE = ["entreprise", "cours", "conge", "ferie", "repos", "charge"];
+export const TYPES = { entreprise: "Entreprise", cours: "Cours", revision: "Journée révision", conge: "Congé", ferie: "Férié", repos: "Repos", charge: "Période chargée", samedi: "Samedi", dimanche: "Dimanche" };
+export const SETTABLE = ["entreprise", "cours", "revision", "conge", "ferie", "repos", "charge"];
+/** Les types de jour qui ont des matières (école, ou journée de révision d'une matière). */
+export const WITH_SUBJECTS = new Set(["cours", "revision"]);
 export const KIND_LABEL = { flashcards: "Flashcards", calcul: "Calcul du jour", seance: "Séance", rattrapage: "Rattrapage", devoirs: "Devoirs", exercices: "Exercices", chrono: "Chrono", autotest: "Auto-test", espacee: "Révision espacée", ciblee: "Révision ciblée", annale: "Annale", chaud: "À chaud", carnet: "Carnet d'erreurs", postit: "Préparation", repos: "Repos", info: "" };
 const CARRY = new Set(["seance", "rattrapage", "devoirs", "exercices", "chrono", "espacee", "ciblee", "annale"]);
 const ACTIVE = new Set(["auto", "accepte", "manuel"]);
@@ -72,7 +74,7 @@ export function buildSlots(d, info) {
   const ph = phaseOf(d), wd = dowISO(d);
   const variants = (C.mod.variantes && C.mod.variantes[String(ph.n)]) || {};
   const out = [], byId = {};
-  let prevEnd = null;
+  let prevEnd = null, jour = 0;
   for (const raw of templateFor(info.type, d)) {
     if (!raw || !raw.id) continue;
     const pj = raw.parJour ? raw.parJour[wd] || null : null;
@@ -93,7 +95,7 @@ export function buildSlots(d, info) {
     if (skip) { byId[t.id] = { end: start }; continue; }
     const s = {
       id: t.id, date: d, key: d + "|" + t.id, start, end, dur: t.info ? Math.max(0, end - start) : dur,
-      kind: t.info ? "info" : t.type || "seance", info: !!t.info, spec: t.matiere || "", subject: "",
+      kind: t.info ? "info" : t.type || "seance", info: !!t.info, spec: t.matiere === "jour" ? (info.matieres.length ? info.matieres[jour++ % info.matieres.length] : "faible") : t.matiere || "", subject: "",
       title: t.titre === "phase" ? ph.chrono : t.titre || "", desc: t.desc === "phase" ? ph.chronoDesc : t.desc || "",
       core: !!t.noyau, heavy: !!t.lourd, min5: !!t.min5, opt: !!t.opt, notePh: t.note || "", src: "modele", locked: !!t.lk, perDay: !!pj,
     };
@@ -321,6 +323,33 @@ export function controlsToGrade(today = todayISO(), now = nowMin()) {
 const PREP_KINDS = new Set(["seance", "rattrapage", "ciblee", "exercices", "annale"]);
 const BIG_KINDS = new Set(["chrono", "espacee"]); // un thème entier peut aussi prendre le chrono et la révision espacée du week-end
 const LEVEL_RANK = { fragile: 1, moyen: 2, maitrise: 3 };
+/** Points faibles : les unités vues en cours, de la plus fragile à la plus solide (jamais travaillée = juste après « fragile »).
+ *  Un contrôle dans les 10 jours fait passer ses chapitres devant. salt varie le choix parmi les 3 premiers (deux séances ≠ même chapitre). */
+export function weakList(d, only = null) {
+  return cached("weak:" + d + ":" + (only || ""), () => {
+    const soon = new Set();
+    for (const c of allControls()) { const n = daysBetween(d, c.date); if (n >= 0 && n <= 10 && ctrlType(c) !== "devoir") for (const id of c.ch || []) soon.add(id); }
+    const list = [];
+    for (const m of only ? [only] : SUBJECTS) K.seenUnits(m).forEach((u, i) => {
+      const lv = K.mastery(u.id).level, worked = !!(S.chapState(u.id).s || (u.parent && S.chapState(u.parent).s));
+      const r = lv ? LEVEL_RANK[lv] || 1 : worked ? 1 : 1.5;
+      list.push({ m, u, lv, sc: r - (soon.has(u.id) || (u.parent && soon.has(u.parent)) ? 3 : 0) + i / 1000 });
+    });
+    return list.sort((a, b) => a.sc - b.sc);
+  });
+}
+export function weakPick(d, salt = 0, only = null) {
+  const list = weakList(d, only);
+  return list.length ? list[Math.abs(salt) % Math.min(3, list.length)] : null;
+}
+/** Une séance libre devient une révision du point faible choisi par l'appli (plus de « révision au choix »). */
+function applyWeak(s, w) {
+  s.kind = "ciblee";
+  if (!w) { s.subject = "mix"; s.title = "Point faible"; s.desc = "Tes cartes ratées et « Mes pièges »."; return; }
+  s.subject = w.m; s.chapter = w.u.id; s.weak = true;
+  s.title = "Point faible · " + subjShort(w.m);
+  s.desc = `${w.u.num ? "Ch. " + w.u.num + " · " : ""}${w.u.titre}${w.lv === "fragile" ? " (fragile)" : !w.lv ? " (pas encore travaillé)" : ""} : la fiche, les cartes ratées, une question « déjà tombé », puis un exercice sans le corrigé.`;
+}
 /** Les unités au programme, de la plus fragile à la plus solide (une unité jamais commencée passe en premier). */
 export function ctrlUnits(c, ranked = true) {
   const want = new Set(c.ch || []);
@@ -375,30 +404,34 @@ export function controlPlan() {
       const type = ctrlType(c), pr = prepOf(c), created = createdISO(c), cts = createdTs(c);
       const w0 = maxISO(maxISO(addDaysISO(c.date, -pr.days), created), firstDay()), w1 = addDaysISO(c.date, -1);
       const cands = [];
+      let extra = 0;
       for (const d of eachDay(w0, w1)) {
         const { info, slots } = rawDay(d);
         if (info.locked) continue;
         let best = null, bs = -1;
+        // Journée de révision de la matière du contrôle : toutes ses séances le préparent.
+        const revDay = info.type === "revision" && info.matieres.includes(c.m), per = revDay ? 99 : pr.perDay > 1 ? pr.perDay : 1;
         const day = [], ckOf = (s) => (info.rec.c || {})[s.id] || {}, done = (s) => !!ckOf(s).v, doneAt = (s) => Number(ckOf(s).at) || 0;
         for (const s of slots) {
           if (s.info || s.opt || s.removed || s.locked || claimed.has(s.key)) continue;
           // La veille d'un contrôle, le créneau des devoirs de la soirée sert à le préparer.
           const eve = type !== "devoir" && d === w1 && s.kind === "devoirs";
           // Dans la dernière semaine, un créneau d'une autre matière peut aussi servir (le week-end surtout).
-          const near = type !== "devoir" && PREP_KINDS.has(s.kind) && daysBetween(d, c.date) <= 7;
+          const near = type !== "devoir" && info.type !== "revision" && PREP_KINDS.has(s.kind) && daysBetween(d, c.date) <= 7;
           if (!eve && !PREP_KINDS.has(s.kind) && !(type === "devoir" && s.kind === "devoirs") && !(pr.perDay > 1 && BIG_KINDS.has(s.kind))) continue;
           if (!eve && !near && s.spec !== "rot" && s.spec !== c.m && !(type === "devoir" && s.kind === "devoirs") && !(pr.perDay > 1 && BIG_KINDS.has(s.kind))) continue;
           const ck = (info.rec.c || {})[s.id];
           if (ck && ck.v && cts && (Number(ck.at) || 0) < cts) continue; // déjà fait avant la saisie du contrôle
           const sc = (s.spec === c.m ? 1000 : 0) + 2 * s.dur + (s.start >= EVENING ? 1 : 0);
           if (sc > bs) { bs = sc; best = s; }
-          if (pr.perDay > 1) day.push({ s, sc });
+          if (per > 1) day.push({ s, sc });
         }
         // Un gros contrôle (tout un thème) peut prendre plusieurs créneaux d'un même jour, le week-end surtout.
-        if (pr.perDay > 1) day.sort((a, b) => b.sc - a.sc).slice(0, pr.perDay).sort((a, b) => a.s.start - b.s.start).forEach((x) => cands.push({ d, s: x.s, same: x.s.spec === c.m, done: done(x.s), at: doneAt(x.s) }));
+        if (revDay) extra += Math.max(0, day.filter((x) => x.s.spec === c.m).length - (pr.perDay > 1 ? pr.perDay : 1));
+        if (per > 1) day.sort((a, b) => b.sc - a.sc).slice(0, per).sort((a, b) => a.s.start - b.s.start).forEach((x) => cands.push({ d, s: x.s, same: x.s.spec === c.m, done: done(x.s), at: doneAt(x.s) }));
         else if (best) cands.push({ d, s: best, same: best.spec === c.m, done: done(best), at: doneAt(best) });
       }
-      const pick0 = spreadPick(cands, Math.min(pr.n, cands.length)).map((i) => cands[i]);
+      const pick0 = spreadPick(cands, Math.min(pr.n + extra, cands.length)).map((i) => cands[i]);
       // Devoir fini (ou préparation terminée) en avance : les séances qui restent redeviennent des séances normales de la rotation.
       // Un devoir est fini dès qu'une de ses séances est cochée (sauf « Pas fini » : fini === false).
       // « Pas fini » ne vaut que pour les coches d'avant : une séance cochée après redit « fini ».
@@ -584,10 +617,13 @@ export function planDay(d) {
         const p = spacedPick(d);
         s.subject = p.subject; s.chapter = p.chapter ? p.chapter.id : null; s.spaced = p;
       } else if (s.spec === "cours") { s.subject = "mix"; s.subjects = info.matieres.slice(); }
+      else if (s.spec === "faible") { const w = weakPick(d, slots.indexOf(s)); s.subject = w ? w.m : "mix"; }
       else s.subject = s.spec || "";
       // Contrôle à venir : cette séance le prépare (matière du contrôle, chapitre le plus fragile)
       const pp = cp.slots[s.key];
       if (pp && !pp.ign && !info.locked && !s.locked && !s.removed && s.src === "modele") applyPrep(s, pp);
+      // Journée de révision sans contrôle à préparer : chaque séance prend un point faible de la matière.
+      else if (info.type === "revision" && s.kind === "ciblee" && s.src === "modele" && !s.removed && !s.locked) applyWeak(s, weakPick(d, slots.indexOf(s), SUBJECTS.includes(s.subject) ? s.subject : null));
       // Créneau libéré par un devoir (ou une préparation) fini en avance : créneau « Devoirs » ou séance de préparation rendue.
       const doneDev = !pp && s.kind === "devoirs" && s.src === "modele" && !s.locked && !s.removed ? Object.values(cp.byCtrl).find((b) => b.type === "devoir" && b.fini && d >= b.fini && d <= b.c.date) : null;
       const fb = cp.freedBy[s.key] ? cp.byCtrl[cp.freedBy[s.key]] : null, src = doneDev || fb;
@@ -598,10 +634,7 @@ export function planDay(d) {
         else {
           const choice = (o[s.id] || {}).lib;
           if (choice && choice.k && choice.k !== "keep") applyFreeChoice(s, choice);
-          else if (s.kind === "devoirs") {
-            s.kind = "ciblee"; s.subject = "mix"; s.title = "Révision au choix";
-            s.desc = "Reprends le chapitre le plus fragile (Progrès), tes cartes ratées ou une question « déjà tombé ».";
-          }
+          else if (s.kind === "devoirs") applyWeak(s, weakPick(d, slots.indexOf(s)));
           s.why = lib;
           if (!choice) { const off = freeOffer(d, src.c.id); if (off && !(off.k === "m" && s.kind === "seance" && s.subject === off.m)) s.offer = off; }
         }

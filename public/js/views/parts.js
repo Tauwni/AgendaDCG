@@ -334,7 +334,7 @@ export function editSlotSheet(s) {
 export function dayTypeSheet(d) {
   const info = P.dayInfo(d);
   openSheet(cap(fmtDay(d)), (close) => {
-    let type = info.rec.t || null, mats = info.type === "cours" ? info.matieres.slice() : [];
+    let type = info.rec.t || null, mats = P.WITH_SUBJECTS.has(info.type) ? info.matieres.slice() : [];
     const box = h("div");
     const draw = () => {
       const eff = type || (P.dayInfo(d).fromCalendar ? P.dayInfo(d).type : info.natural);
@@ -343,10 +343,11 @@ export function dayTypeSheet(d) {
         h("div", { class: "type-grid" },
           h("button", { type: "button", class: "type-btn" + (!type ? " on" : ""), on: { click: () => { type = null; draw(); } } }, "Par défaut"),
           P.SETTABLE.map((k) => h("button", { type: "button", class: "type-btn t-" + k + (type === k ? " on" : ""), on: { click: () => { type = k; if (k === "cours" && !mats.length) mats = P.courseDefaults(info.wd); draw(); } } }, P.TYPES[k]))),
-        eff === "cours" ? h("div", null, h("p", { class: "lab" }, "Matières du jour"), h("div", { class: "chips" }, SUBJECTS.map((m) => h("button", { type: "button", class: "chip m-" + m + (mats.includes(m) ? " on" : ""), "aria-pressed": String(mats.includes(m)), on: { click: () => { mats = mats.includes(m) ? mats.filter((x) => x !== m) : [...mats, m]; if (!type) type = "cours"; draw(); } } }, dot(m), subjShort(m))))) : null,
+        P.WITH_SUBJECTS.has(eff) ? h("div", null, h("p", { class: "lab" }, eff === "revision" ? "Matière(s) à réviser toute la journée" : "Matières du jour"), h("div", { class: "chips" }, SUBJECTS.map((m) => h("button", { type: "button", class: "chip m-" + m + (mats.includes(m) ? " on" : ""), "aria-pressed": String(mats.includes(m)), on: { click: () => { mats = mats.includes(m) ? mats.filter((x) => x !== m) : [...mats, m]; if (!type) type = eff === "revision" ? "revision" : "cours"; draw(); } } }, dot(m), subjShort(m))))) : null,
         h("p", { class: "muted small" }, {
           entreprise: "Flashcards le midi, calcul du jour, séance de 45 min à 19h.",
           cours: "À chaud à 18h30, devoirs à 19h, flashcards à 20h.",
+          revision: "Six séances de 45 min (9h–11h35, 14h–16h35) sur la matière choisie : un contrôle proche est préparé, sinon l'appli prend tes points faibles.",
           conge: "2 rattrapages de 45 min, flashcards et calcul du jour.",
           ferie: "2 rattrapages de 45 min, flashcards et calcul du jour.",
           repos: "Rien n'est prévu.",
@@ -360,7 +361,7 @@ export function dayTypeSheet(d) {
       h("div", { class: "btns" },
         h("button", { type: "button", class: "btn primary", on: { click: () => {
           const prev = { t: info.rec.t || null, m: info.rec.m || null, lk: info.locked ? 1 : 0 };
-          S.patchDay(d, { t: type, m: type === "cours" ? mats : null, lk: lk.checked ? 1 : 0 });
+          S.patchDay(d, { t: type, m: P.WITH_SUBJECTS.has(type) ? mats : null, lk: lk.checked ? 1 : 0 });
           close(); toast(cap(fmtDay(d, { short: true })) + " : " + (type ? P.TYPES[type].toLowerCase() : "type par défaut") + ".", { undo: () => S.patchDay(d, prev) });
         } } }, "Enregistrer"),
         h("button", { type: "button", class: "btn", on: { click: () => { close(); addSlotSheet(d); } } }, icon("plus", 16), "Ajouter un créneau"),
