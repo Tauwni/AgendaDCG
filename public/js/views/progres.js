@@ -7,6 +7,7 @@ import { V, render } from "./shared.js";
 import { dot } from "./parts.js";
 import { seg } from "../ui.js";
 import { trophiesPage } from "./trophees.js";
+import { notesPage, cartePage } from "./notes.js";
 import * as T from "../trophees.js";
 
 const state = { week: null, view: "bilan" };
@@ -17,8 +18,10 @@ function bars(rows, max) {
 }
 
 export default function progres() {
-  const top = seg([["bilan", "Bilan"], ["trophees", "Trophées"]], state.view, (v) => { state.view = v; render(); }, "Affichage");
+  const top = seg([["bilan", "Bilan"], ["notes", "Notes"], ["carte", "Carte"], ["trophees", "Trophées"]], state.view, (v) => { state.view = v; render(); }, "Affichage");
   if (state.view === "trophees") return h("div", { class: "view progres" }, top, trophiesPage());
+  if (state.view === "notes") return h("div", { class: "view progres" }, top, notesPage());
+  if (state.view === "carte") return h("div", { class: "view progres" }, top, cartePage());
   const today = todayISO(), cur = mondayISO(today), first = mondayISO(startDate());
   const mon = state.week && state.week <= cur ? state.week : cur;
   const st = P.weekStats(mon), sf = mon === cur ? P.weekSoFar(mon) : { done: st.done, due: st.total };

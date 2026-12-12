@@ -27,6 +27,7 @@ Clés principales (garde celles du modèle, même vides) :
 - Fiche-parcours : une section avec `etape: n` (ou contenant un bloc `a_toi`) est une étape ; l'étape suivante est grisée tant que l'« À toi » n'est pas réussi. Si la fiche a des étapes et un PDF, l'appli affiche le parcours, avec un bouton PDF.
 - Champs de chapitre : `cas_entree: {enonce, indice, corrige, source, temps}`, `lecture: {questions: [texte ou {q, r}], rappel: [...]}` (onglet Mode cours), `dossier_annales: [{ref, notion, annee, dossier, question, pts, contexte, enonce, donnees, corrige, points_cles, piege, hors_programme?, adaptee?}]` (onglet Dossier annales). Jamais de sujet 2019.
 - Le Lexique de chaque matière se construit tout seul à partir des blocs `mot_juste`.
+- Carte du programme (E1) : `public/data/programme/<matière>.json` = `{lignes: [{id: "UE6-1.5-ETE", theme, libelle, chapitres: ["fi-03", …]}]}`. Une ligne sans chapitre porte « Pas dans mon cours ». Sans ce fichier, la Carte montre une ligne par chapitre.
 
 ## 3. Index et PDF
 - Dans `index.json`, passe `contenu` du chapitre à `true` (et ajoute-le s'il manque), mets `maj` à la date du jour.

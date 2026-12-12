@@ -42,6 +42,67 @@ export function retardTasks() {
     return out;
   });
 }
+/** Répartit les tâches de retard, dans l'ordre (finance, fiscal, sociétés, compta), sur les tampons à venir. */
+export function retardAlloc() {
+  return cached("ralloc", () => {
+    const tasks = retardTasks().map((t) => ({ ...t, key: t.u.id + ":" + t.kind, left: t.min, parts: [] }));
+    const bySlot = {};
+    let i = 0;
+    const from = viewDay(), to = objectif();
+    for (let d = from; d <= to && i < tasks.length; d = addDaysISO(d, 1)) {
+      const { info, slots } = rawDay(d);
+      if (info.type === "repos") continue;
+      for (const s of slots.slice().sort((x, y) => x.start - y.start)) {
+        if (s.spec !== "retard" || s.removed) continue;
+        let cap = s.dur;
+        const got = [];
+        while (cap > 0 && i < tasks.length) {
+          const t = tasks[i], use = Math.min(cap, t.left);
+          t.left -= use; cap -= use; t.parts.push({ d, min: use }); got.push({ t, min: use });
+          if (t.left <= 0) { t.end = d; i++; }
+        }
+        bySlot[s.key] = got;
+      }
+    }
+    return { bySlot, tasks };
+  });
+}
+/** G3 : le retard dépasse ce que les tampons de la semaine absorbent → ce qui part la semaine suivante. */
+export function weekOverload(monday = mondayISO(viewDay())) {
+  const { tasks } = retardAlloc();
+  if (!tasks.length) return null;
+  const sun = addDaysISO(monday, 6), next = addDaysISO(monday, 7), nsun = addDaysISO(monday, 13);
+  const inWeek = sum(tasks.flatMap((t) => t.parts.filter((p) => p.d >= monday && p.d <= sun).map((p) => p.min)));
+  const total = sum(tasks.map((t) => t.min));
+  if (total <= inWeek) return null;
+  const nextList = tasks.filter((t) => t.parts.some((p) => p.d >= next && p.d <= nsun));
+  return { cap: inWeek, total, next: nextList, later: tasks.filter((t) => !t.end || t.end > nsun).length - nextList.filter((t) => !t.end || t.end > nsun).length };
+}
+/** G3 : dates limites de couverture (phase 2) menacées, avec les heures qui manquent. Rien ne bouge sans choix. */
+export function deadlineThreats(today = viewDay()) {
+  const ph = ((C.cal && C.cal.phases) || []).find((p) => p.limites) || null;
+  if (!ph) return [];
+  const { tasks } = retardAlloc(), dec = S.pref("limitesDecal", {}) || {};
+  const out = [];
+  for (const [m, l] of Object.entries(ph.limites)) {
+    const lim = addDaysISO(l, 7 * (Number(dec[m]) || 0));
+    if (lim < today) continue;
+    const miss = sum(tasks.filter((t) => t.m === m).map((t) => t.min - sum(t.parts.filter((p) => p.d <= lim).map((p) => p.min))));
+    if (miss > 0) out.push({ m, lim, base: l, miss, shifted: Number(dec[m]) || 0 });
+  }
+  return out;
+}
+const nextSundays = (from, until) => { const o = []; let d = addDaysISO(mondayISO(addDaysISO(from, 1)), 6); for (; d <= until; d = addDaysISO(d, 7)) if (d > from) o.push(d); return o; };
+/** Les trois choix de G3, faits par l'utilisateur. */
+export function threatChoice(th, kind) {
+  const today = viewDay();
+  if (kind === "decaler") { const dec = S.pref("limitesDecal", {}) || {}; S.setPref("limitesDecal", { [th.m]: (Number(dec[th.m]) || 0) + 1 }); return "La date limite passe au " + addDaysISO(th.lim, 7).split("-").reverse().join("/") + "."; }
+  const key = kind === "tampon" ? "tamponsPlus" : "mixTampon", cur = S.pref(key, []) || [];
+  const d = nextSundays(today, th.lim).find((x) => !cur.includes(x) && dayInfo(x).type === "dimanche" && (kind === "tampon" || rawDay(x).slots.some((s) => s.id === "d-mix" && !s.removed)));
+  if (!d) return null;
+  Store.patch("prefs", { [key]: cur.concat(d) });
+  return (kind === "tampon" ? "Tampon d'1 h ajouté le dimanche " : "Séance Mix remplacée par un tampon le dimanche ") + d.split("-").reverse().join("/") + ".";
+}
 export const retardMinutes = () => { const o = {}; for (const t of retardTasks()) o[t.m] = (o[t.m] || 0) + t.min; return o; };
 /** Premier jour suivi par Verdict : rien avant n'est compté comme manqué ou en retard. */
 export const firstDay = () => maxISO(maxISO(startDate(), S.pref("premierJour", todayISO())), S.pref("reprise", "") || "0000-00-00");
@@ -102,7 +163,12 @@ export function buildSlots(d, info) {
   const variants = (C.mod.variantes && C.mod.variantes[String(ph.n)]) || {};
   const out = [], byId = {};
   let prevEnd = null, jour = 0;
-  for (const raw of info.modele ? C.mod.modeles[info.modele] : templateFor(info.type, d)) {
+  const base = info.modele ? C.mod.modeles[info.modele] : templateFor(info.type, d);
+  // Choix faits pour tenir une date limite (G3) : un tampon de plus le dimanche, ou la séance Mix remplacée par un tampon.
+  const plus = info.type === "dimanche" && (S.pref("tamponsPlus", []) || []).includes(d) ? [{ id: "t-plus", type: "rattrapage", debut: "14:00", duree: 60, matiere: "retard", titre: "Tampon supplémentaire", desc: "Ajouté pour tenir une date limite de couverture.", noyau: true }] : [];
+  const mixT = (S.pref("mixTampon", []) || []).includes(d);
+  for (const raw0 of base.concat(plus)) {
+    const raw = mixT && raw0 && raw0.id === "d-mix" ? { ...raw0, type: "rattrapage", matiere: "retard", titre: "Tampon · rattrapage (à la place de la séance Mix)", desc: "Choisi pour tenir une date limite de couverture." } : raw0;
     if (!raw || !raw.id) continue;
     const pj = raw.parJour ? raw.parJour[wd] || null : null;
     const t = { ...raw, ...(variants[raw.id] || {}), ...(pj || {}) };
@@ -648,7 +714,7 @@ export function planDay(d) {
       } else if (s.spec === "cours") { s.subject = "mix"; s.subjects = info.matieres.slice(); }
       else if (s.spec === "mixsem") { s.subject = "mix"; s.subjects = mixPair(d); s.title = "Séance Mix · " + s.subjects.map(subjShort).join(" + "); }
       else if (s.spec === "demain") { const n = dayInfo(addDaysISO(d, 1)); s.subject = "mix"; s.subjects = n.type === "cours" ? n.matieres.slice() : []; if (s.subjects.length) s.title += " · " + s.subjects.map(subjShort).join(" + "); else s.removed = true; }
-      else if (s.spec === "retard") { const t = retardTasks()[0]; s.subject = t ? t.m : "mix"; if (t) { s.chapter = t.u.id; s.retard = t; s.desc = `${t.label} · ${subjShort(t.m)} · ${t.u.num ? "Ch. " + t.u.num + " · " : ""}${t.u.titre}. ${s.desc}`; } }
+      else if (s.spec === "retard") { const got = retardAlloc().bySlot[s.key] || [], t = got.length ? got[0].t : null; if (got.length > 1) s.retardMore = got.slice(1).map((x) => x.t); s.subject = t ? t.m : "mix"; if (t) { s.chapter = t.u.id; s.retard = t; const lab = (x) => `${x.label} · ${subjShort(x.m)} · ${x.u.num ? "Ch. " + x.u.num + " · " : ""}${x.u.titre}`; s.desc = lab(t) + (s.retardMore ? ", puis " + s.retardMore.map(lab).join(", puis ") : "") + `. ${s.desc}`; } }
       else if (s.spec === "faible") { const w = weakPick(d, slots.indexOf(s)); s.subject = w ? w.m : "mix"; }
       else s.subject = s.spec || "";
       // Contrôle à venir : cette séance le prépare (matière du contrôle, chapitre le plus fragile)

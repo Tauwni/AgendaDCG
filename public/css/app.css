@@ -1103,3 +1103,21 @@ table.grille td, table.grille th { vertical-align: top; }
 .grille-list { display: grid; gap: 6px; padding-left: 1.2em; }
 .grille-list .link-btn { margin-left: 6px; vertical-align: middle; }
 @media print { .grille-sec { break-inside: avoid; } }
+.day-note.over { display: block; }
+.day-note.over > summary { cursor: pointer; list-style: none; }
+.day-note.over .btns { margin-top: 6px; }
+/* Notes (H5) et Carte du programme (E1) */
+svg.curve { width: 100%; max-width: 520px; height: auto; display: block; margin: 6px 0; }
+.curve .c-ax { stroke: var(--line); stroke-width: 1; }
+.curve .c-14 { stroke: var(--warn); stroke-width: 1; stroke-dasharray: 4 3; }
+.curve .c-17 { stroke: var(--ok); stroke-width: 1; stroke-dasharray: 4 3; }
+.curve .c-lab { font-size: 9px; fill: var(--ink3); }
+.curve .c-line { fill: none; stroke: var(--brand2); stroke-width: 2; }
+.curve .c-dot { fill: var(--brand2); }
+.curve .c-val { font-size: 9px; fill: var(--ink2); font-weight: 700; }
+.carte-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.carte-row { display: grid; gap: 4px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.carte-l { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; font-size: 0.92rem; }
+.carte-lv .chip { font-size: 0.72rem; padding: 2px 8px; }
+.carte-lv .chip.auto { font-weight: 800; }
+.carte-grp h4 { margin: 0 0 6px; }
