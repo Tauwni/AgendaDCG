@@ -42,11 +42,8 @@
     },
     {
       "date": "2026-12-12",
-      "type": "revision",
-      "matieres": [
-        "fi"
-      ],
-      "note": "Journée finance : préparation du contrôle du 18"
+      "type": "repos",
+      "note": "Journée finance reportée : tout le contrôle du 18 est repris dimanche."
     },
     {
       "date": "2026-12-13",
@@ -55,8 +52,8 @@
         "fi",
         "fs"
       ],
-      "note": "Matin finance (2e passage sur les chapitres 1 à 7 du contrôle du 18), après-midi fiscal BIC pour le contrôle du 17.",
-      "modele": "mixte13"
+      "note": "Finance toute la journée (chapitres 1 à 7 du contrôle du 18), puis fiscal BIC en fin d'après-midi pour le contrôle du 17.",
+      "modele": "dim13"
     },
     {
       "date": "2026-12-14",

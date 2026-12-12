@@ -608,41 +608,41 @@
         ]
       }
     ],
-    "mixte13": [
+    "dim13": [
       {
         "id": "f1",
-        "type": "postit",
-        "debut": "09:30",
-        "duree": 20,
-        "matiere": "mix",
-        "titre": "Inventaire de départ",
-        "desc": "Plus → « Inventaire de départ et retard » : pour chaque chapitre, coche vu en cours, fiche faite, applications faites, annales faites. L'appli en tire ton retard et le place dans les tampons.",
-        "lk": 1
+        "type": "ciblee",
+        "debut": "09:00",
+        "duree": 75,
+        "matiere": "fi",
+        "titre": "Finance · contrôle du 18",
+        "desc": "Chapitres du contrôle du 18 : fiche et formules, puis un exercice sans le corrigé ; chaque chiffre suivi d'une phrase d'interprétation (Grille d'analyse).",
+        "noyau": true
       },
       {
         "id": "f2",
         "type": "ciblee",
-        "debut": "09:50",
-        "duree": 85,
+        "debut": "10:25",
+        "duree": 75,
         "matiere": "fi",
-        "titre": "Finance · contrôle du 18 (ch. 1 à 7)",
-        "desc": "Deuxième passage sur les chapitres du contrôle : les points les plus fragiles d'abord, puis un exercice type contrôle sans le corrigé.",
+        "titre": "Finance · contrôle du 18",
+        "desc": "Chapitres du contrôle du 18 : fiche et formules, puis un exercice sans le corrigé ; chaque chiffre suivi d'une phrase d'interprétation (Grille d'analyse).",
         "noyau": true
       },
       {
         "id": "f3",
         "type": "ciblee",
-        "debut": "11:15",
-        "duree": 75,
+        "debut": "11:50",
+        "duree": 50,
         "matiere": "fi",
-        "titre": "Finance · contrôle du 18 (ch. 1 à 7)",
-        "desc": "Exercice type contrôle sans le corrigé, puis correction ; chaque chiffre suivi d'une phrase d'interprétation (Grille d'analyse).",
+        "titre": "Finance · contrôle du 18",
+        "desc": "Chapitres du contrôle du 18 : fiche et formules, puis un exercice sans le corrigé ; chaque chiffre suivi d'une phrase d'interprétation (Grille d'analyse).",
         "noyau": true
       },
       {
         "id": "f-cartes",
         "type": "flashcards",
-        "debut": "12:30",
+        "debut": "12:40",
         "duree": 10,
         "matiere": "mix",
         "titre": "Flashcards",
@@ -653,29 +653,39 @@
         "type": "ciblee",
         "debut": "14:00",
         "duree": 75,
-        "matiere": "fs",
-        "titre": "Fiscal · BIC pour le contrôle du 17",
-        "desc": "Fiche BIC, puis un exercice type contrôle sans le corrigé, calculs à la main.",
+        "matiere": "fi",
+        "titre": "Finance · contrôle du 18",
+        "desc": "Chapitres du contrôle du 18 : fiche et formules, puis un exercice sans le corrigé ; chaque chiffre suivi d'une phrase d'interprétation (Grille d'analyse).",
         "noyau": true
       },
       {
         "id": "f5",
         "type": "ciblee",
-        "debut": "15:30",
+        "debut": "15:25",
+        "duree": 60,
+        "matiere": "fi",
+        "titre": "Finance · exercice type contrôle",
+        "desc": "Un exercice complet sur les chapitres 1 à 7, en temps limité, sans le corrigé ; puis correction et carnet d'erreurs.",
+        "noyau": true
+      },
+      {
+        "id": "f6",
+        "type": "ciblee",
+        "debut": "16:35",
         "duree": 75,
         "matiere": "fs",
-        "titre": "Fiscal · BIC, exercice chronométré",
-        "desc": "Un exercice complet de résultat fiscal (réintégrations, déductions) en temps limité, puis correction et carnet d'erreurs.",
+        "titre": "Fiscal · BIC pour le contrôle du 17",
+        "desc": "Fiche BIC, puis un exercice de résultat fiscal sans le corrigé, calculs à la main.",
         "noyau": true
       },
       {
         "id": "f-bilan",
         "type": "postit",
-        "debut": "17:00",
-        "duree": 45,
+        "debut": "18:00",
+        "duree": 30,
         "matiere": "mix",
-        "titre": "Bilan, plan de la semaine et cartes du jour",
-        "desc": "Bilan de la journée, plan du 14 au 20 décembre (fiscal BIC lundi et mardi soir, Doomsday mercredi, finance jeudi soir), puis les cartes du jour."
+        "titre": "Bilan, inventaire de départ et plan de la semaine",
+        "desc": "Inventaire de départ (Plus → Inventaire de départ et retard, 15 min), puis le plan : fiscal BIC lundi et mardi soir, Doomsday mercredi, finance jeudi soir."
       }
     ]
   },
