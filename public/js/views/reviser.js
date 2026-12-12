@@ -15,6 +15,7 @@ import { openStudy } from "./cards.js";
 import { errorsTab } from "./carnet.js";
 import { sujetsTab } from "./exam.js";
 import { calcTab } from "./calcul.js";
+import { openLexique, openGrille } from "./fiche12.js";
 import * as X from "../calcul.js";
 
 /** Les matières par ordre alphabétique : Comptabilité approfondie, Droit des sociétés, Droit fiscal, Finance d'entreprise. */
@@ -73,7 +74,10 @@ function chaptersTab() {
   inp.addEventListener("keydown", (e) => { if (e.key === "Enter") add(); });
   return [
     h("section", { class: "panel" },
-      h("div", { class: "panel-head" }, h("h3", null, subjName(m))),
+      h("div", { class: "panel-head" }, h("h3", null, subjName(m)),
+        h("div", { class: "btns" },
+          m === "fi" ? h("button", { type: "button", class: "btn sm", on: { click: () => openGrille() } }, icon("chart", 15), "Grille d'analyse") : null,
+          h("button", { type: "button", class: "btn sm", on: { click: () => openLexique(m) } }, icon("search", 15), "Lexique"))),
       h("p", { class: "muted small" }, `${learned} appris ou revus sur ${total}${due ? " · " + plural(due, "chapitre") + " à reprendre" : ""}`),
       h("div", { class: "track" }, h("i", { style: { width: (total ? Math.round((100 * learned) / total) : 0) + "%" } })),
       courseSelect(m),

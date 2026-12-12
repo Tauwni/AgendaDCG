@@ -1065,3 +1065,41 @@ table.inv th, table.inv td { padding: 5px 6px; border-bottom: 1px solid var(--li
 table.inv th:first-child, table.inv td:first-child { text-align: left; }
 .t-intensif.type-chip, .strip-d.t-intensif, .mcell.t-intensif { background: var(--t-cours); }
 .t-blanc.type-chip, .strip-d.t-blanc, .mcell.t-blanc, .t-examen.type-chip, .strip-d.t-examen, .mcell.t-examen { background: var(--t-ferie); }
+
+/* ---------- v12 : fiche parfaite, parcours, dossier annales, lexique, grille ---------- */
+.badge.new27 { background: color-mix(in srgb, var(--jade) 16%, transparent); color: var(--brand2); }
+.badge.off27 { background: var(--card2); color: var(--ink3); text-decoration: line-through; }
+.bl-head { flex-wrap: wrap; }
+.bloc.off27 { opacity: 0.6; }
+.off27-wrap > summary { cursor: pointer; color: var(--ink3); font-size: 0.85rem; padding: 6px 0; }
+.bloc.t-mot_juste, .bloc.t-phrase { border-left: 3px solid var(--jade); }
+.bloc.t-interpreter, .bloc.t-pourquoi { border-left: 3px solid var(--warn); }
+.bloc.t-a_toi { border-left: 3px solid var(--brand2); background: color-mix(in srgb, var(--mint) 40%, var(--card)); }
+.bloc.t-comment, .bloc.t-copie { border-left: 3px solid var(--line); }
+.mj { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.mj th, .mj td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+.mj td:last-child { font-style: italic; }
+.int-l { margin: 4px 0; } .int-l b { margin-right: 4px; }
+.int-p, td.int-p { color: var(--danger); }
+.atoi-data, .atoi-txt { white-space: pre-wrap; }
+.atoi-data { padding: 8px 10px; border-radius: var(--r2); background: var(--card2); font-size: 0.9rem; overflow-x: auto; }
+.atoi-cor { margin-top: 8px; padding: 10px 12px; border-radius: var(--r2); border: 1px dashed var(--line); }
+.atoi-src { color: var(--ink3); font-size: 0.8rem; }
+.fiche-flt { margin: 8px 0; }
+.parcours { display: grid; gap: 6px; margin: 8px 0 12px; font-size: 0.9rem; color: var(--ink2); }
+.parcours .bar { height: 6px; border-radius: 999px; background: var(--card2); overflow: hidden; }
+.parcours .bar i { display: block; height: 100%; background: var(--jade); }
+.fiche-sec.etape h4 { display: flex; gap: 8px; align-items: baseline; }
+.step-n { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--brand2); }
+.fiche-sec.step-locked { opacity: 0.55; }
+.cas { border: 1px solid var(--line); border-radius: var(--r2); padding: 12px; margin-bottom: 12px; background: var(--card); }
+.lq { display: grid; gap: 6px; padding-left: 1.2em; }
+.lex-res { display: grid; gap: 8px; margin-top: 10px; }
+.lex { padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--r2); }
+.grille-sec { border-bottom: 1px solid var(--line); padding: 8px 0; }
+.grille-sec > summary { cursor: pointer; font-weight: 800; padding: 4px 0; }
+table.grille { font-size: 0.85rem; }
+table.grille td, table.grille th { vertical-align: top; }
+.grille-list { display: grid; gap: 6px; padding-left: 1.2em; }
+.grille-list .link-btn { margin-left: 6px; vertical-align: middle; }
+@media print { .grille-sec { break-inside: avoid; } }

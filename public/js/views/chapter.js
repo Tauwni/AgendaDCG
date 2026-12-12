@@ -12,6 +12,7 @@ import { openStudy, openCardEditor } from "./cards.js";
 import { addErrorSheet, errorRow } from "./carnet.js";
 import { pdfPreview } from "../pdfview.js";
 import * as J from "../jury.js";
+import * as F12 from "./fiche12.js";
 
 /** Onglet « Jury » : ce que le rapport du jury 2026 dit de ce chapitre, et la méthode attendue dans la matière. */
 function juryTab(m, id, parent) {
@@ -30,7 +31,7 @@ function juryTab(m, id, parent) {
     h("p", { class: "muted small" }, J.SOURCE + "."));
 }
 
-const TYPE_LABEL = { definition: "Définition", formule: "Formule", exemple: "Exemple", retenir: "À retenir", piege: "Piège", regle: "Règle", etapes: "Schéma", conditions: "Conditions", liste: "À retenir", tableau: "Tableau" };
+const TYPE_LABEL = { ...F12.TYPE_LABEL_12, definition: "Définition", formule: "Formule", exemple: "Exemple", retenir: "À retenir", piege: "Piège", regle: "Règle", etapes: "Schéma", conditions: "Conditions", liste: "À retenir", tableau: "Tableau" };
 
 export function masteryBadge(id, withWhy) {
   const ms = K.mastery(id);
@@ -97,9 +98,8 @@ function table(t) {
     t.colonnes ? h("thead", null, h("tr", null, t.colonnes.map((c) => h("th", { scope: "col" }, c)))) : null,
     h("tbody", null, (t.lignes || []).map((l) => h("tr", null, l.map((c, i) => (i === 0 ? h("th", { scope: "row" }, c) : h("td", null, c))))))));
 }
-export function bloc(b, m) {
-  const tombe = Array.isArray(b.tombe) && b.tombe.length ? h("button", { type: "button", class: "badge hot btnlike", on: { click: () => openTombe(b.tombe, m) } }, icon("target", 13), "Tombé à l'examen") : null;
-  const head = h("div", { class: "bl-head" }, h("span", { class: "bl-type" }, TYPE_LABEL[b.type] || "Note"), b.titre ? h("b", { class: "bl-t" }, b.titre) : null, tombe);
+export function bloc(b, m, chId) {
+  const head = h("div", { class: "bl-head" }, h("span", { class: "bl-type" }, TYPE_LABEL[b.type] || "Note"), b.titre ? h("b", { class: "bl-t" }, b.titre) : null, F12.badges(b, openTombe, m));
   const body = [];
   if (b.texte) body.push(h("p", null, b.texte));
   if (b.formule) body.push(h("div", { class: "formula" }, b.formule));
@@ -110,19 +110,41 @@ export function bloc(b, m) {
   if (Array.isArray(b.etapes)) body.push(h("ol", { class: "flow" }, b.etapes.map((e) => h("li", null, e))));
   if (Array.isArray(b.items)) body.push(h("ul", { class: "bl-list" }, b.items.map((e) => h("li", null, e))));
   if (b.colonnes || b.lignes) body.push(table(b));
-  return h("div", { class: "bloc t-" + (b.type || "note") }, head, body, b.source ? h("p", { class: "bl-src" }, "Cours, " + b.source) : null);
+  body.push(...F12.extraBody(b, m, chId));
+  const el = h("div", { class: "bloc t-" + (b.type || "note") + (b.hors_programme ? " off27" : "") }, head, body, b.source && b.type !== "a_toi" ? h("p", { class: "bl-src" }, "Cours, " + b.source) : null);
+  // Hors programme 2027 : grisé et replié par défaut.
+  return b.hors_programme ? h("details", { class: "off27-wrap" }, h("summary", null, "Hors programme 2027 · ", b.titre || TYPE_LABEL[b.type] || ""), el) : el;
 }
 export function fiche(data, m, unitId) {
   const f = data.fiche;
   if (!f) return null;
-  const keep = (b) => !unitId || unitId === data.id || !b.sous || b.sous === unitId;
+  const flt = V.rev.ffilter || "tout";
+  const pass = (b) => flt === "tout" || ["a_toi", "mot_juste", "phrase", "pourquoi"].includes(b.type) || (flt === "tombe" ? (b.tombe || []).length > 0 : flt === "jamais" ? !(b.tombe || []).length : flt === "nouveau" ? !!b.nouveau : true);
+  const keep = (b) => (!unitId || unitId === data.id || !b.sous || b.sous === unitId) && pass(b);
   const sections = Array.isArray(f.sections) ? f.sections : [{ titre: "", blocs: f.blocs || [] }];
-  const secs = sections.map((s) => { const bl = (s.blocs || []).filter(keep); return bl.length ? { titre: s.titre, el: h("section", { class: "fiche-sec" }, s.titre ? h("h4", null, s.titre) : null, bl.map((b) => bloc(b, m))) } : null; }).filter(Boolean);
+  const chId = unitId || data.id;
+  // Fiche-parcours (F1) : une étape = une notion + son « À toi ». L'étape suivante est grisée tant que l'exercice n'est pas réussi (on montre, on ne bloque pas).
+  let stepN = 0, prevOk = true;
+  const secs = sections.map((s) => {
+    const bl = (s.blocs || []).filter(keep);
+    if (!bl.length) return null;
+    const et = F12.isEtape(s), locked = et && !prevOk;
+    if (et) { stepN++; prevOk = F12.stepDone(s, chId); }
+    return { titre: s.titre, el: h("section", { class: "fiche-sec" + (et ? " etape" : "") + (locked ? " step-locked" : "") },
+      s.titre ? h("h4", null, et ? h("span", { class: "step-n" }, "Étape " + stepN) : null, s.titre) : null,
+      locked ? h("p", { class: "muted small" }, "Exercice de l'étape précédente à faire.") : null,
+      bl.map((b) => bloc(b, m, chId))) };
+  }).filter(Boolean);
+  const all = sections.flatMap((s) => s.blocs || []);
+  const pc = F12.parcours(sections, chId);
+  const filterBar = all.some((b) => (b.tombe || []).length || b.nouveau || b.jamais) ? h("div", { class: "chips fiche-flt", role: "group", "aria-label": "Filtrer la fiche" },
+    [["tout", "Tout"], ["tombe", "Déjà tombé"], ["jamais", "Jamais tombé"], ["nouveau", "Nouveau 2027"]].map(([k, t]) => h("button", { type: "button", class: "chip" + (flt === k ? " on" : ""), "aria-pressed": String(flt === k), on: { click: () => { V.rev.ffilter = k; render(); } } }, t))) : null;
+  const prog = pc.total ? h("div", { class: "parcours" }, h("span", null, `Parcours : ${pc.ok}/${pc.total} ${pc.total > 1 ? "étapes validées" : "étape validée"}`), h("div", { class: "bar" }, h("i", { style: `width:${Math.round((pc.ok / pc.total) * 100)}%` }))) : null;
   if (Array.isArray(f.chiffres) && f.chiffres.length) secs.push({ titre: "Les chiffres du chapitre", el: h("section", { class: "fiche-sec" }, h("h4", null, "Les chiffres du chapitre"), table({ colonnes: ["", "Valeur", "Source"], lignes: f.chiffres.map((c) => [c.libelle, c.valeur, c.source || ""]) })) });
   const titled = secs.filter((x) => x.titre);
   const toc = titled.length >= 3 ? h("nav", { class: "fiche-toc", "aria-label": "Sommaire de la fiche" }, h("p", { class: "lab" }, "Sommaire"),
     h("ul", null, titled.map((x) => h("li", null, h("button", { type: "button", class: "link-btn", on: { click: () => jumpTo(x.el) } }, x.titre))))) : null;
-  return h("div", { class: "fiche" }, toc, secs.map((x) => x.el));
+  return h("div", { class: "fiche" }, F12.casEntree(data), prog, filterBar, toc, secs.map((x) => x.el));
 }
 function ecritures(data) {
   if (!Array.isArray(data.ecritures) || !data.ecritures.length) return null;
@@ -150,7 +172,7 @@ export function docItems(data, ch, id) {
   return out;
 }
 // La fiche complète en PDF d'abord, puis déjà tombé, sujet (et son corrigé), carnet d'erreurs du chapitre, cartes, suivi.
-const CTABS = [["fiche", "Fiche", "book"], ["tombe", "Déjà tombé", "target"], ["sujet", "Sujet", "flag"], ["erreurs", "Carnet d'erreurs", "note"], ["cartes", "Cartes", "cards"], ["suivi", "Suivi", "list"], ["jury", "Jury", "eye"]];
+const CTABS = [["fiche", "Fiche", "book"], ["tombe", "Déjà tombé", "target"], ["annales", "Dossier annales", "list"], ["cours", "Mode cours", "note"], ["sujet", "Sujet", "flag"], ["erreurs", "Carnet d'erreurs", "note"], ["cartes", "Cartes", "cards"], ["suivi", "Suivi", "list"], ["jury", "Jury", "eye"]];
 
 /* ---------- La page ---------- */
 const fold = (key, title, ic, open, body, extra) => h("details", { class: "panel fold-panel", ...foldAttrs(key, open) }, h("summary", null, icon(ic, 18), h("span", null, title), extra || null), h("div", { class: "fold-body" }, body));
@@ -225,7 +247,15 @@ export function chapterPage(id) {
   const none = (t) => h("p", { class: "empty" }, t);
   let body;
   if (!data) body = loading ? none("Chargement du contenu…") : none(send);
-  else if (tab === "fiche") body = pdf && pdf.fiche ? pdfPreview(pdf.fiche, nm("fiche")) : F.fiche;
+  else if (tab === "fiche") {
+    // La fiche-parcours (v12) est interactive : elle passe avant le PDF ; on peut basculer.
+    const v12 = data.fiche && (data.cas_entree || (Array.isArray(data.fiche.sections) && data.fiche.sections.some((s) => F12.isEtape(s) || (s.blocs || []).some((b) => b.mots || b.type === "interpreter"))));
+    const usePdf = pdf && pdf.fiche && (!v12 || V.rev.fview === "pdf");
+    const sw = pdf && pdf.fiche && v12 ? h("div", { class: "chips doc-kind" }, [["appli", "Parcours"], ["pdf", "PDF"]].map(([k, t]) => h("button", { type: "button", class: "chip" + ((usePdf ? "pdf" : "appli") === k ? " on" : ""), on: { click: () => { V.rev.fview = k; render(); } } }, t))) : null;
+    body = [sw, usePdf ? pdfPreview(pdf.fiche, nm("fiche")) : F.fiche];
+  }
+  else if (tab === "annales") body = F12.dossierAnnales(data, ch.m, id);
+  else if (tab === "cours") body = F12.modeCours(data, ch);
   else if (tab === "sujet") {
     // Le sujet, puis son corrigé (à lire après l'avoir fait) : un choix en haut, un seul PDF à l'écran.
     const kind = V.rev.cdoc === "corrige" ? "corrige" : "sujet";
@@ -256,7 +286,8 @@ export function chapterPage(id) {
       h("div", { class: "btns" },
         // Un seul bouton : toutes les cartes du chapitre (celles à revoir d'abord).
         stats.total ? h("button", { type: "button", class: "btn primary", on: { click: () => openStudy({ chapter: id, all: true }) } }, icon("cards", 18), `Flashcards · ${plural(stats.total, "carte")}`) : null,
-        null)),
+        ch.m === "fi" ? h("button", { type: "button", class: "btn", on: { click: () => F12.openGrille() } }, icon("chart", 18), "Grille d'analyse") : null,
+        h("button", { type: "button", class: "btn", on: { click: () => F12.openLexique(ch.m) } }, icon("search", 18), "Lexique"))),
     toc,
     tabs,
     h("div", { class: "ch-tab-body", role: "tabpanel" }, body),

@@ -7,7 +7,9 @@ import { todayISO, addDaysISO, daysBetween, clamp, uid } from "./util.js";
 
 const EMPTY = Object.freeze({});
 export const GRADES = [["0", "À revoir"], ["1", "Difficile"], ["2", "Bien"], ["3", "Facile"]];
-export const ERR_TAGS = [["calcul", "Calcul"], ["methode", "Méthode ou formule"], ["enonce", "Piège d'énoncé"], ["regle", "Règle ou article"]];
+// Types d'erreur (v12) : les clés « regle » et « calcul » sont reprises ; les anciennes restent lisibles.
+export const ERR_TAGS = [["regle", "Règle oubliée"], ["condition", "Mauvaise condition"], ["calcul", "Erreur de calcul"], ["conclusion", "Pas de conclusion"], ["commentaire", "Commentaire vide ou hors sujet"]];
+export const ERR_LABELS = [...ERR_TAGS, ["methode", "Méthode ou formule"], ["enonce", "Piège d'énoncé"]];
 export const COND = [["chrono", "Chrono, conditions d'examen"], ["libre", "Sans limite de temps"], ["cours", "Avec le cours"]];
 
 /* ---------- Mémo : recalculé à chaque changement de données ou de contenu ---------- */

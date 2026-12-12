@@ -9,7 +9,7 @@ import { h, icon, todayISO, relDay, plural, fill } from "../util.js";
 import { V, render } from "./shared.js";
 import { dot } from "./parts.js";
 
-const TAG = Object.fromEntries(K.ERR_TAGS);
+const TAG = Object.fromEntries(K.ERR_LABELS);
 const f = { m: "all", show: "ouvertes" };
 
 export function addErrorSheet(pre = {}) {
@@ -93,7 +93,7 @@ export function errorsTab() {
   return [
     h("section", { class: "panel" },
       h("div", { class: "panel-head" }, h("h3", null, icon("note", 18), "Carnet d'erreurs"), h("button", { type: "button", class: "btn sm primary", on: { click: () => addErrorSheet({}) } }, icon("plus", 15), "Noter une erreur")),
-      h("p", { class: "muted small" }, `${plural(all.filter((e) => !e.ok).length, "erreur à retravailler", "erreurs à retravailler")}${due.length ? ` · ${due.length} à retenter aujourd'hui` : ""}. ` + K.ERR_TAGS.filter(([k]) => counts[k]).map(([k, t]) => `${t} : ${counts[k]}`).join(" · ")),
+      h("p", { class: "muted small" }, `${plural(all.filter((e) => !e.ok).length, "erreur à retravailler", "erreurs à retravailler")}${due.length ? ` · ${due.length} à retenter aujourd'hui` : ""}. ` + K.ERR_LABELS.filter(([k]) => counts[k]).map(([k, t]) => `${t} : ${counts[k]}`).join(" · ")),
       h("div", { class: "btns" }, h("button", { type: "button", class: "btn", on: { click: () => piegesSession(f.m) } }, icon("timer", 16), "Mes pièges · 10 min")),
       h("div", { class: "chips" }, [["all", "Toutes"], ...SUBJECTS.map((x) => [x, subjShort(x)])].map(([k, t]) => h("button", { type: "button", class: "chip" + (f.m === k ? " on" : ""), "aria-pressed": String(f.m === k), on: { click: () => { f.m = k; render(); } } }, k !== "all" ? dot(k) : null, t))),
       h("div", { class: "chips" }, [["ouvertes", "À retravailler"], ["retenter", "À retenter"], ["toutes", "Tout l'historique"]].map(([k, t]) => h("button", { type: "button", class: "chip" + (f.show === k ? " on" : ""), "aria-pressed": String(f.show === k), on: { click: () => { f.show = k; render(); } } }, t))),

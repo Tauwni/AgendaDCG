@@ -1,0 +1,264 @@
+{
+ "titre": "Grille d'analyse financière",
+ "intro": "Les repères ne sont jamais des vérités absolues : on compare toujours à N−1 et au secteur. Si mon cours donne d'autres définitions ou d'autres repères, c'est mon cours qui prime.",
+ "sections": [
+  {
+   "titre": "Structure fonctionnelle",
+   "colonnes": [
+    "Indicateur",
+    "Formule",
+    "Élevé ou en hausse",
+    "Faible ou en baisse",
+    "Le piège"
+   ],
+   "lignes": [
+    [
+     "FRNG",
+     "Ressources stables − emplois stables",
+     "Les ressources longues financent les immobilisations et une partie du BFR : c'est une marge de sécurité",
+     "Négatif : une partie des immobilisations est financée par du court terme, la structure est fragile",
+     "Une hausse peut venir d'un nouvel emprunt, pas d'une meilleure rentabilité. Regarde ce qui l'explique (ressources et emplois de l'exercice)."
+    ],
+    [
+     "BFRE",
+     "Actif circulant d'exploitation − passif circulant d'exploitation",
+     "Plus d'argent bloqué dans le cycle. C'est normal si le CA augmente autant ; c'est une dérive si les délais s'allongent",
+     "Libère de la trésorerie",
+     "Une baisse peut traduire une baisse d'activité. Un BFR négatif n'est pas un problème dans certains secteurs (grande distribution, encaissement comptant)."
+    ],
+    [
+     "BFRE en jours de CA",
+     "BFRE / CA HT × 360",
+     "Le cycle consomme plus de ressources par euro vendu",
+     "Gestion du cycle plus efficace",
+     "C'est le meilleur moyen de séparer la croissance de la dérive."
+    ],
+    [
+     "BFRHE",
+     "Créances et dettes hors exploitation",
+     "Une forte hausse non expliquée est un point à éclaircir",
+     "—",
+     "On ne l'interprète qu'avec le détail des postes ; sinon on le dit."
+    ],
+    [
+     "Trésorerie nette",
+     "FRNG − BFR = trésorerie active − trésorerie passive",
+     "Sécurité, mais peut-être des fonds sous-employés",
+     "Négative : dépendance aux concours bancaires",
+     "Une trésorerie qui s'améliore grâce à une baisse du BFR liée à une chute d'activité n'est pas une bonne nouvelle."
+    ],
+    [
+     "Couverture des emplois stables",
+     "Ressources stables / emplois stables",
+     "≥ 1 : équilibre respecté",
+     "< 1 : déséquilibre",
+     "—"
+    ]
+   ]
+  },
+  {
+   "titre": "Cycle d'exploitation",
+   "colonnes": [
+    "Indicateur",
+    "Formule",
+    "Élevé",
+    "Faible",
+    "Le piège"
+   ],
+   "lignes": [
+    [
+     "Délai clients",
+     "Créances clients TTC / CA TTC × 360",
+     "BFR plus élevé, risque d'impayés",
+     "Encaissement rapide",
+     "Compare-le au délai fournisseurs et au secteur. Le plafond légal général est de 60 jours à compter de la facture, ou 45 jours fin de mois."
+    ],
+    [
+     "Délai fournisseurs",
+     "Dettes fournisseurs TTC / achats TTC × 360",
+     "Crédit fournisseur, mais des difficultés de paiement s'il est trop long",
+     "Paiement rapide, ce qui consomme de la trésorerie",
+     "Un délai fournisseurs plus court que le délai clients fait grossir le BFR."
+    ],
+    [
+     "Rotation des stocks",
+     "Stock moyen / coût d'achat (ou coût de production) × 360",
+     "Stocks lents, coûts de stockage, risque d'obsolescence",
+     "Gestion en flux tendu",
+     "Pense à l'activité : saisonnalité, stock de sécurité."
+    ]
+   ]
+  },
+  {
+   "titre": "Activité et rentabilité",
+   "colonnes": [
+    "Indicateur",
+    "Formule",
+    "Lecture",
+    "Le piège"
+   ],
+   "lignes": [
+    [
+     "EBE / CA",
+     "Taux de marge d'exploitation",
+     "La performance du métier, indépendante du financement et des amortissements",
+     "Compare-le au secteur."
+    ],
+    [
+     "Partage de la valeur ajoutée",
+     "Personnel, État, prêteurs, actionnaires, entreprise",
+     "Qui capte la richesse créée ?",
+     "Une part des prêteurs qui monte signale un endettement lourd."
+    ],
+    [
+     "CAF",
+     "Méthode additive ou soustractive",
+     "Ressource interne pour rembourser, investir et distribuer",
+     "Une CAF élevée grâce aux dotations n'est pas de la rentabilité."
+    ],
+    [
+     "ETE",
+     "EBE − variation du BFRE",
+     "La trésorerie réellement générée par l'exploitation",
+     "ETE < EBE quand le BFRE augmente. Un ETE négatif (ITE) signifie que l'exploitation consomme de la trésorerie : c'est une alerte."
+    ],
+    [
+     "Rentabilité économique (Re)",
+     "Résultat d'exploitation après IS / capitaux investis",
+     "Rentabilité de l'outil, quel que soit son financement",
+     "Utilise la définition de ton cours : les dénominateurs varient."
+    ],
+    [
+     "Rentabilité financière (Rf)",
+     "Résultat net / capitaux propres",
+     "Ce que gagnent les actionnaires",
+     "—"
+    ],
+    [
+     "Effet de levier",
+     "Rf = Re + (Re − i) × D/CP",
+     "Si Re > i, la dette augmente Rf",
+     "Un levier positif, c'est aussi plus de risque. Si Re < i, l'effet est massue."
+    ],
+    [
+     "Seuil de rentabilité",
+     "Charges fixes / taux de marge sur coût variable",
+     "Le CA à partir duquel on gagne de l'argent",
+     "—"
+    ],
+    [
+     "Marge de sécurité",
+     "CA − seuil de rentabilité",
+     "De combien le CA peut baisser avant la perte",
+     "—"
+    ],
+    [
+     "Levier opérationnel",
+     "Variation en % du résultat / variation en % du CA",
+     "Élevé : le résultat est très sensible au CA, le risque d'exploitation est fort",
+     "—"
+    ]
+   ]
+  },
+  {
+   "titre": "Endettement et solvabilité",
+   "colonnes": [
+    "Indicateur",
+    "Formule",
+    "Repère usuel",
+    "Le piège"
+   ],
+   "lignes": [
+    [
+     "Capacité de remboursement",
+     "Dettes financières / CAF",
+     "En années ; souvent moins de 3 à 4 ans dans les corrigés",
+     "Exclus les concours bancaires courants si ton cours le fait."
+    ],
+    [
+     "Taux d'endettement",
+     "Dettes financières / capitaux propres",
+     "Souvent inférieur à 1",
+     "Une dette en hausse pour investir n'est pas mauvaise en soi : regarde ce qu'elle finance."
+    ],
+    [
+     "Liquidité générale",
+     "Actif circulant / dettes à court terme",
+     "Supérieure à 1",
+     "—"
+    ]
+   ]
+  },
+  {
+   "titre": "Tableau de flux de trésorerie : lire les signes",
+   "colonnes": [
+    "Flux d'activité",
+    "Flux d'investissement",
+    "Flux de financement",
+    "Lecture"
+   ],
+   "lignes": [
+    [
+     "Positif et large",
+     "Négatif",
+     "Négatif",
+     "L'entreprise autofinance ses investissements et rembourse : situation saine."
+    ],
+    [
+     "Positif",
+     "Très négatif",
+     "Positif",
+     "Croissance financée en partie par emprunt ou par apport : vérifie la capacité de remboursement."
+    ],
+    [
+     "Négatif",
+     "Quel qu'il soit",
+     "Positif",
+     "L'activité consomme la trésorerie et c'est la dette qui comble : alerte."
+    ],
+    [
+     "Positif ou négatif",
+     "Positif (cessions)",
+     "—",
+     "Désinvestissement : recentrage, ou besoin de liquidités ?"
+    ]
+   ]
+  },
+  {
+   "titre": "Extra-financier (nouveau en 2027)",
+   "texte": [
+    "Croise 1 ou 2 indicateurs ESG fournis (émissions, accidents du travail, turnover, égalité, part du CA alignée sur la taxonomie) avec la conclusion financière, pour conclure sur la performance globale. Par exemple : « rentable mais exposée à un risque de transition »."
+   ]
+  },
+  {
+   "titre": "Méthode de commentaire : Constat → Cause → Conséquence → Recommandation",
+   "liste": [
+    "Constat chiffré : la valeur, l'évolution en euros et en pourcentage, la comparaison avec le secteur.",
+    "Cause : les postes qui l'expliquent.",
+    "Conséquence : sur l'équilibre, la trésorerie, la rentabilité ou le risque.",
+    "Recommandation, seulement si la question la demande."
+   ],
+   "ordonnee": true
+  },
+  {
+   "titre": "Banque de phrases",
+   "liste": [
+    "« Le FRNG, positif de X €, finance l'intégralité des emplois stables et couvre le BFR à hauteur de Y %. »",
+    "« Le BFRE progresse de X % alors que le CA n'augmente que de Y % : la hausse ne s'explique pas seulement par la croissance, mais par l'allongement du délai clients, qui passe de A à B jours. »",
+    "« La trésorerie s'améliore, mais cette amélioration vient de la baisse du BFRE et non d'une hausse du FRNG : elle est conjoncturelle. »",
+    "« L'ETE (X €) est nettement inférieur à l'EBE (Y €) : une part importante de la performance d'exploitation reste bloquée dans le BFRE. »",
+    "« La capacité de remboursement s'établit à X ans, sous le repère usuel de 3 à 4 ans : l'entreprise conserve une capacité d'endettement. »",
+    "« La rentabilité économique (X %) étant supérieure au coût de la dette (Y %), l'endettement exerce un effet de levier positif sur la rentabilité financière, au prix d'un risque financier accru. »",
+    "Conclusion : « Points forts : … Points faibles : … Point à surveiller : … »"
+   ]
+  },
+  {
+   "titre": "Les règles du jour J",
+   "liste": [
+    "Les 10 premières minutes : on lit tout le sujet sans rien écrire, on associe chaque annexe à son dossier, et on choisit l'ordre des dossiers.",
+    "On gère le temps au prorata des points (9 minutes par point), une copie par dossier, et on garde 10 minutes pour relire.",
+    "On répond au verbe de la question et on termine par une phrase de conclusion."
+   ]
+  }
+ ]
+}
