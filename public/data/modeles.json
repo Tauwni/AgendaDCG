@@ -199,10 +199,10 @@
         "debut": "14:00",
         "duree": 90,
         "matiere": "retard",
-        "titre": "Tampon · rattrapage",
+        "titre": "Reprise du programme",
         "opt": true,
         "note": "Quelle tâche ?",
-        "desc": "Seulement s'il y a du retard. Sinon l'après-midi est libre (ou séance duo : chacun corrige la copie de l'autre et explique une notion en 3 min)."
+        "desc": "La prochaine étape de la reprise de tout le programme. Reprise terminée : l'après-midi est libre (ou séance duo : chacun corrige la copie de l'autre et explique une notion en 3 min)."
       }
     ],
     "dimanche": [
@@ -246,10 +246,10 @@
         "debut": "15:00",
         "duree": 60,
         "matiere": "retard",
-        "titre": "Tampon · rattrapage",
+        "titre": "Reprise du programme",
         "opt": true,
         "note": "Quelle tâche ?",
-        "desc": "Seulement s'il y a du retard. Sinon libre."
+        "desc": "La prochaine étape de la reprise de tout le programme. Reprise terminée : libre."
       },
       {
         "id": "d-mix",
@@ -685,7 +685,7 @@
         "duree": 30,
         "matiere": "mix",
         "titre": "Bilan, inventaire de départ et plan de la semaine",
-        "desc": "Inventaire de départ (Plus → Inventaire de départ et retard, 15 min), puis le plan : fiscal BIC lundi et mardi soir, Doomsday mercredi, finance jeudi soir."
+        "desc": "Inventaire de départ (Plus → Inventaire de départ et reprise, 15 min), puis le plan : fiscal BIC lundi et mardi soir, Doomsday mercredi, finance jeudi soir."
       }
     ]
   },

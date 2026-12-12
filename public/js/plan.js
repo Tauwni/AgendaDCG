@@ -165,10 +165,10 @@ export function buildSlots(d, info) {
   let prevEnd = null, jour = 0;
   const base = info.modele ? C.mod.modeles[info.modele] : templateFor(info.type, d);
   // Choix faits pour tenir une date limite (G3) : un tampon de plus le dimanche, ou la séance Mix remplacée par un tampon.
-  const plus = info.type === "dimanche" && (S.pref("tamponsPlus", []) || []).includes(d) ? [{ id: "t-plus", type: "rattrapage", debut: "14:00", duree: 60, matiere: "retard", titre: "Tampon supplémentaire", desc: "Ajouté pour tenir une date limite de couverture.", noyau: true }] : [];
+  const plus = info.type === "dimanche" && (S.pref("tamponsPlus", []) || []).includes(d) ? [{ id: "t-plus", type: "rattrapage", debut: "14:00", duree: 60, matiere: "retard", titre: "Reprise du programme (en plus)", desc: "Ajouté pour tenir une date limite de couverture.", noyau: true }] : [];
   const mixT = (S.pref("mixTampon", []) || []).includes(d);
   for (const raw0 of base.concat(plus)) {
-    const raw = mixT && raw0 && raw0.id === "d-mix" ? { ...raw0, type: "rattrapage", matiere: "retard", titre: "Tampon · rattrapage (à la place de la séance Mix)", desc: "Choisi pour tenir une date limite de couverture." } : raw0;
+    const raw = mixT && raw0 && raw0.id === "d-mix" ? { ...raw0, type: "rattrapage", matiere: "retard", titre: "Reprise du programme (à la place de la séance Mix)", desc: "Choisi pour tenir une date limite de couverture." } : raw0;
     if (!raw || !raw.id) continue;
     const pj = raw.parJour ? raw.parJour[wd] || null : null;
     const t = { ...raw, ...(variants[raw.id] || {}), ...(pj || {}) };

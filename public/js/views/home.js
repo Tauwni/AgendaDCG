@@ -106,19 +106,19 @@ function retardCard(today) {
   const fmt = (m) => (m >= 60 ? Math.floor(m / 60) + " h" + (m % 60 ? " " + String(m % 60).padStart(2, "0") : "") : m + " min");
   const parts = [];
   if (note) parts.push(h("p", { class: "day-note" }, icon("flag", 14), note));
-  if (!filled) parts.push(h("p", { class: "day-note" }, icon("check", 14), "Inventaire de départ à remplir (15 min) pour calculer ton retard. ", h("button", { type: "button", class: "link-btn", on: { click: () => go("plus", { section: "inventaire" }) } }, "Le remplir")));
-  else if (tot) parts.push(h("p", { class: "day-note" }, icon("sync", 14), h("b", null, "Retard restant : "), Object.entries(mins).map(([m, v]) => `${subjShort(m)} ${fmt(v)}`).join(" · "), " ", h("button", { type: "button", class: "link-btn", on: { click: () => go("plus", { section: "inventaire" }) } }, "Mettre à jour")));
+  if (!filled) parts.push(h("p", { class: "day-note" }, icon("check", 14), "Inventaire de départ à remplir (15 min) pour planifier la reprise de tout le programme. ", h("button", { type: "button", class: "link-btn", on: { click: () => go("plus", { section: "inventaire" }) } }, "Le remplir")));
+  else if (tot) parts.push(h("p", { class: "day-note" }, icon("sync", 14), h("b", null, "Reprise restante : "), Object.entries(mins).map(([m, v]) => `${subjShort(m)} ${fmt(v)}`).join(" · "), " ", h("button", { type: "button", class: "link-btn", on: { click: () => go("plus", { section: "inventaire" }) } }, "Mettre à jour")));
   // G3 : des faits et des choix, pas de conseil.
   const ov = filled ? P.weekOverload() : null;
   if (ov) {
     const lab = (t) => `${subjShort(t.m)} · ${t.u.num ? "ch. " + t.u.num : t.u.titre} · ${t.label.toLowerCase()}`;
-    parts.push(h("details", { class: "day-note over" }, h("summary", null, icon("alert", 14), h("b", null, "Semaine surchargée : "), `${fmt(ov.total)} de retard, ${ov.cap ? "les tampons de la semaine en prennent " + fmt(ov.cap) : "pas de tampon libre cette semaine"}.`),
+    parts.push(h("details", { class: "day-note over" }, h("summary", null, icon("sync", 14), h("b", null, "Reprise cette semaine : "), `${ov.cap ? fmt(ov.cap) : "rien (pas de créneau Reprise libre)"} sur ${fmt(ov.total)} restantes.`),
       ov.next.length ? h("p", { class: "small" }, "Part la semaine prochaine : " + ov.next.map(lab).join(" ; ") + (ov.later > 0 ? ` ; puis ${ov.later} autre${ov.later > 1 ? "s" : ""} tâche${ov.later > 1 ? "s" : ""} après.` : ".")) : null));
   }
   for (const th of filled ? P.deadlineThreats() : []) {
     const act = (k) => { const r = P.threatChoice(th, k); toast(r || "Plus de dimanche libre avant la date limite."); };
     parts.push(h("div", { class: "day-note over" }, icon("flag", 14),
-      h("span", null, h("b", null, `Date limite ${subjShort(th.m).toLowerCase()} menacée : `), `${fmtDay(th.lim, { short: true })}${th.shifted ? ` (décalée de ${th.shifted} sem.)` : ""}, il manque ${fmt(th.miss)}. Ton choix :`),
+      h("span", null, h("b", null, `Reprise ${subjShort(th.m).toLowerCase()} pas finie à la date limite : `), `${fmtDay(th.lim, { short: true })}${th.shifted ? ` (décalée de ${th.shifted} sem.)` : ""}, il manque ${fmt(th.miss)}. Ton choix :`),
       h("div", { class: "btns" },
         h("button", { type: "button", class: "btn sm", on: { click: () => act("tampon") } }, "Tampon d'1 h le dimanche"),
         h("button", { type: "button", class: "btn sm", on: { click: () => act("mix") } }, "Alléger une séance Mix (cartes)"),

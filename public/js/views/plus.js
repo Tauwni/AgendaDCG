@@ -187,9 +187,9 @@ function inventory() {
   const inv = S.pref("inventaire", null) || {};
   const done = Object.keys(inv).length > 0;
   const mins = P.retardMinutes(), tot = Object.values(mins).reduce((a, b) => a + b, 0);
-  return section("inventaire", "Inventaire de départ et retard", "check",
-    h("p", { class: "muted small" }, "Une fois, 15 à 20 minutes : pour chaque chapitre, coche ce qui est fait. Le retard (vu en cours, mais fiche, applications ou annales pas faites) est converti en tâches : 45 min par fiche-parcours, 1 h 15 par application ou dossier d'annale. Elles vont dans les créneaux « Tampon », finance d'abord, puis fiscal, sociétés et compta approfondie."),
-    done ? h("p", null, h("b", null, "Retard restant : "), tot ? Object.entries(mins).map(([m, v]) => `${subjName(m)} ${fmtH(v)}`).join(" · ") : "aucun. Bravo.") : null,
+  return section("inventaire", "Inventaire de départ et reprise", "check",
+    h("p", { class: "muted small" }, "Une fois, 15 à 20 minutes : pour chaque chapitre, coche ce que tu ne veux pas refaire. Tout le reste (vu en cours, mais fiche, applications ou annales à reprendre) forme la reprise du programme : 45 min par fiche-parcours, 1 h 15 par application ou dossier d'annale. Elle se place dans les créneaux « Reprise », finance d'abord, puis fiscal, sociétés et compta approfondie. Ce n'est pas un retard : c'est ton plan pour tout revoir."),
+    done ? h("p", null, h("b", null, "Reprise restante : "), tot ? Object.entries(mins).map(([m, v]) => `${subjName(m)} ${fmtH(v)}`).join(" · ") : "terminée. Bravo.") : null,
     ["fi", "fs", "so", "cp"].map((m) => {
       const box = (ch, k, lab) => h("input", { type: "checkbox", "aria-label": lab + " : " + ch.titre, checked: !!((inv[ch.id] || {})[k]), on: { change: (e) => S.setPref("inventaire", { [ch.id]: { [k]: e.target.checked ? 1 : 0 } }) } });
       const row = (ch) => h("tr", null, h("td", null, `${ch.num ? ch.num + " · " : ""}${ch.titre}`), P.INV_KEYS.map(([k, lab]) => h("td", null, box(ch, k, lab))));
