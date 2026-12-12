@@ -120,7 +120,7 @@ function retardCard(today) {
     parts.push(h("div", { class: "day-note over" }, icon("flag", 14),
       h("span", null, h("b", null, `Reprise ${subjShort(th.m).toLowerCase()} pas finie à la date limite : `), `${fmtDay(th.lim, { short: true })}${th.shifted ? ` (décalée de ${th.shifted} sem.)` : ""}, il manque ${fmt(th.miss)}. Ton choix :`),
       h("div", { class: "btns" },
-        h("button", { type: "button", class: "btn sm", on: { click: () => act("tampon") } }, "Tampon d'1 h le dimanche"),
+        h("button", { type: "button", class: "btn sm", on: { click: () => act("tampon") } }, "1 h de reprise en plus le dimanche"),
         h("button", { type: "button", class: "btn sm", on: { click: () => act("mix") } }, "Alléger une séance Mix (cartes)"),
         h("button", { type: "button", class: "btn sm ghost", on: { click: () => act("decaler") } }, "Décaler la date d'une semaine"))));
   }

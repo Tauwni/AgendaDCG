@@ -101,7 +101,7 @@ export function threatChoice(th, kind) {
   const d = nextSundays(today, th.lim).find((x) => !cur.includes(x) && dayInfo(x).type === "dimanche" && (kind === "tampon" || rawDay(x).slots.some((s) => s.id === "d-mix" && !s.removed)));
   if (!d) return null;
   Store.patch("prefs", { [key]: cur.concat(d) });
-  return (kind === "tampon" ? "Tampon d'1 h ajouté le dimanche " : "Séance Mix remplacée par un tampon le dimanche ") + d.split("-").reverse().join("/") + ".";
+  return (kind === "tampon" ? "1 h de reprise ajoutée le dimanche " : "Séance Mix remplacée par 45 min de reprise le dimanche ") + d.split("-").reverse().join("/") + ".";
 }
 export const retardMinutes = () => { const o = {}; for (const t of retardTasks()) o[t.m] = (o[t.m] || 0) + t.min; return o; };
 /** Premier jour suivi par Verdict : rien avant n'est compté comme manqué ou en retard. */
