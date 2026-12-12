@@ -621,14 +621,13 @@
       },
       {
         "id": "f2",
-        "type": "annale",
+        "type": "ciblee",
         "debut": "09:50",
         "duree": 85,
         "matiere": "fi",
-        "titre": "Finance · refaire KEV sans le corrigé",
-        "desc": "Au style du prof pour le contrôle du 18 : bilan fonctionnel et agrégats (FRNG, BFRE, BFRHE, trésorerie), sur papier, sans regarder le corrigé. Puis compare ligne par ligne et note chaque écart au carnet d'erreurs.",
-        "noyau": true,
-        "lk": 1
+        "titre": "Finance · contrôle du 18 (ch. 1 à 7)",
+        "desc": "Deuxième passage sur les chapitres du contrôle : les points les plus fragiles d'abord, puis un exercice type contrôle sans le corrigé.",
+        "noyau": true
       },
       {
         "id": "f3",
@@ -636,10 +635,9 @@
         "debut": "11:15",
         "duree": 75,
         "matiere": "fi",
-        "titre": "Finance · diagnostic de KEV rédigé",
-        "desc": "Rédige le diagnostic de KEV avec la méthode Constat → Cause → Conséquence → Recommandation et la Grille d'analyse (bouton en Finance), puis compare au corrigé. Aucun chiffre sans une phrase d'interprétation.",
-        "noyau": true,
-        "lk": 1
+        "titre": "Finance · contrôle du 18 (ch. 1 à 7)",
+        "desc": "Exercice type contrôle sans le corrigé, puis correction ; chaque chiffre suivi d'une phrase d'interprétation (Grille d'analyse).",
+        "noyau": true
       },
       {
         "id": "f-cartes",
