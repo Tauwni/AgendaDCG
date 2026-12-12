@@ -55,12 +55,46 @@ export function primaryOf(s) {
   // Séance Mix : cartes de tous les chapitres déjà vus des deux matières, dans le désordre.
   if (s.kind === "mix" && s.subjects && s.subjects.length && !s.v) {
     const ids = s.subjects.flatMap((m) => K.seenUnits(m).map((u) => u.id));
-    if (ids.length) return { label: "Lancer le Mix", short: "Mix", ic: "cards", run: () => openStudy({ chapters: ids, slot: s }) };
+    if (ids.length) return { label: "Lancer le Mix", short: "Mix", ic: "cards", run: () => mixSheet(s, ids) };
   }
   // Veille d'un contrôle (ou dernière séance juste avant) : révision express des cartes de ses chapitres.
   const ex = expressOf(s);
   if (ex) return ex;
   return timerAction(s);
+}
+/** Séance Mix (A6) : d'abord ce qui est à refaire (carnet d'erreurs, questions « À refaire »), puis des questions d'annales
+ * des chapitres déjà vus, sans ordre (9 min par point), puis les cartes de tous ces chapitres. */
+function mixSheet(s, ids) {
+  const subs = s.subjects || [];
+  Promise.all(subs.map(loadSubject)).then(() => openSheet(s.title || "Séance Mix", (close) => {
+    const errs = Object.entries(K.errors()).map(([id, e]) => ({ id, ...e })).filter((e) => e && !e.x && !e.ok && subs.includes(e.m))
+      .sort((a, b) => (b.imp || 0) - (a.imp || 0) || String(a.retry || a.date || "").localeCompare(String(b.retry || b.date || ""))).slice(0, 6);
+    const st = S.pref("dossier", null) || {}, seen = new Set(), qs = [];
+    for (const m of subs) for (const u of K.seenUnits(m)) {
+      const chId = u.parent || u.id, d = contentOf(chId);
+      for (const q of (d && d.dossier_annales) || []) {
+        const key = q.ref || `${chId}:${q.annee}:${q.dossier}:${q.question}`;
+        if (q.hors_programme || seen.has(key)) continue;
+        seen.add(key); qs.push({ q, m, chId, key, st: st[key] || "afaire" });
+      }
+    }
+    // Les « À refaire » d'abord, puis un tirage du jour parmi les questions pas encore faites.
+    const seed = Number(s.date.replace(/-/g, "")) % 997, mix = (a) => a.map((x, i) => [x, (i * 7919 + seed) % 101]).sort((a, b) => a[1] - b[1]).map((x) => x[0]);
+    const pick = [...qs.filter((x) => x.st === "refaire"), ...mix(qs.filter((x) => x.st === "afaire"))].slice(0, 3);
+    const openQ = (x) => { close(); V.rev.ctab = "annales"; go("reviser", { tab: "chapitres", chapter: x.chId }); setTimeout(() => { const el = document.getElementById("dq-" + String(x.key).replace(/[^\w-]/g, "_")); if (el) el.scrollIntoView({ block: "start" }); }, 300); };
+    const pts = pick.reduce((n, x) => n + (Number(x.q.pts) || 0), 0);
+    const t = timerAction(s);
+    return [
+      h("p", { class: "muted small" }, `${subs.map(subjName).join(" et ")} : tous les chapitres déjà vus, sans suivre l'ordre du cours. Au barème de l'examen : 9 minutes par point.`),
+      errs.length ? [h("p", { class: "lab" }, "À refaire en priorité (carnet d'erreurs)"), h("ul", { class: "hist-list" }, errs.map((e) => h("li", null, h("div", null, h("b", null, e.txt || "Erreur"), h("p", { class: "muted small" }, `${subjShort(e.m)}${e.bon ? " · " + e.bon.slice(0, 120) : ""}`)))))] : null,
+      pick.length ? [h("p", { class: "lab" }, `Questions d'annales${pts ? ` · ${pts} points, ${pts * 9} min` : ""}`), h("ul", { class: "hist-list" }, pick.map((x) => h("li", null,
+        h("div", null, h("b", null, `${subjShort(x.m)} · Annale ${x.q.annee} · D${x.q.dossier} Q${x.q.question}${x.q.pts ? " · " + x.q.pts + " pts" : ""}`), h("p", { class: "muted small" }, (x.st === "refaire" ? "À refaire · " : "") + (x.q.notion || ""))),
+        h("button", { type: "button", class: "btn sm", on: { click: () => openQ(x) } }, "Ouvrir"))))] : h("p", { class: "muted small" }, "Les questions d'annales arrivent avec le Dossier annales de chaque chapitre ; en attendant, les cartes."),
+      h("div", { class: "btns" },
+        h("button", { type: "button", class: "btn primary", on: { click: () => { close(); openStudy({ chapters: ids, slot: s }); } } }, icon("cards", 16), "Lancer les cartes"),
+        t ? h("button", { type: "button", class: "btn", on: { click: () => { close(); t.run(); } } }, icon("timer", 16), "Minuteur") : null),
+    ];
+  }));
 }
 /** Express : 15 min, au plus 25 cartes ratées, « déjà tombé » ou dues sur les chapitres du contrôle. */
 export function expressFor(c, slot = null) {

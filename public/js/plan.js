@@ -33,8 +33,9 @@ export function retardTasks() {
     if (!inv) return [];
     const out = [];
     for (const m of RETARD_ORDER) for (const u of S.allChapters(m)) {
+      // Chapitre absent de l'inventaire (arrivé après, « le prof a avancé ») : il entre dans la reprise dès qu'il est vu en cours.
       const r = inv[u.id] || {};
-      if (!r.vu) continue;
+      if (u.id in inv ? !r.vu : K.notSeen({ ...u, m })) continue;
       if (m !== "cp" && !r.fiche) out.push({ m, u, kind: "fiche", label: "Fiche-parcours", min: 45 });
       if (!r.app) out.push({ m, u, kind: "app", label: "Applications du prof", min: 75 });
       if (!r.ann) out.push({ m, u, kind: "ann", label: "Dossier d'annale", min: 75 });

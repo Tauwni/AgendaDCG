@@ -99,7 +99,10 @@ function table(t) {
     h("tbody", null, (t.lignes || []).map((l) => h("tr", null, l.map((c, i) => (i === 0 ? h("th", { scope: "row" }, c) : h("td", null, c))))))));
 }
 export function bloc(b, m, chId) {
-  const head = h("div", { class: "bl-head" }, h("span", { class: "bl-type" }, TYPE_LABEL[b.type] || "Note"), b.titre ? h("b", { class: "bl-t" }, b.titre) : null, F12.badges(b, openTombe, m));
+  // Une pastille « Tombé » ouvre la question dans le Dossier annales quand elle y est, sinon la liste « Déjà tombé ».
+  const dossier = ((chId && contentOf(chId)) || {}).dossier_annales || [];
+  const openRef = (refs, mm) => { const r = refs[0]; if (dossier.some((q) => q.ref === r)) { V.rev.ctab = "annales"; render(); setTimeout(() => { const el = document.getElementById("dq-" + String(r).replace(/[^\w-]/g, "_")); if (el) el.scrollIntoView({ block: "start", behavior: "smooth" }); }, 60); } else openTombe(refs, mm); };
+  const head = h("div", { class: "bl-head" }, h("span", { class: "bl-type" }, TYPE_LABEL[b.type] || "Note"), b.titre ? h("b", { class: "bl-t" }, b.titre) : null, F12.badges(b, openRef, m));
   const body = [];
   if (b.texte) body.push(h("p", null, b.texte));
   if (b.formule) body.push(h("div", { class: "formula" }, b.formule));

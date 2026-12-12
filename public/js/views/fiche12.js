@@ -89,12 +89,13 @@ export function casEntree(data) {
   const hint = h("p", { class: "int-l", hidden: true }, h("b", null, "Indice : "), c.indice || "");
   const cor = h("div", { class: "atoi-txt", hidden: true }, String(c.corrige || "").split(/\n+/).map((p) => h("p", null, p)));
   let step = 0;
+  const oops = h("button", { type: "button", class: "btn sm", hidden: true, on: { click: () => addErrorSheet({ m: data.matiere || String(data.id || "").split("-")[0], ch: data.id, txt: "Cas d'entrée : " + String(c.enonce || "").slice(0, 120), bon: String(c.corrige || "").slice(0, 300), src: "Cas d'entrée" }) } }, "Je me suis trompé");
   return h("section", { class: "panel cas" },
     h("h3", null, icon("flag", 16), "Cas d'entrée", h("span", { class: "muted small" }, ` · ${c.temps || 15} min, sur papier, avant de lire le cours`)),
     c.source ? h("p", { class: "atoi-src" }, h("span", { class: "badge soft" }, c.source)) : null,
     h("div", { class: "atoi-txt" }, String(c.enonce || "").split(/\n+/).map((p) => h("p", null, p))),
     hint, cor,
-    h("div", { class: "btns" }, h("button", { type: "button", class: "btn sm primary", on: { click: (e) => { step++; if (step === 1 && c.indice) { hint.hidden = false; e.currentTarget.textContent = "Voir le corrigé"; } else { hint.hidden = !c.indice; cor.hidden = false; e.currentTarget.hidden = true; } } } }, "J'ai essayé")));
+    h("div", { class: "btns" }, h("button", { type: "button", class: "btn sm primary", on: { click: (e) => { step++; if (step === 1 && c.indice) { hint.hidden = false; e.currentTarget.textContent = "Voir le corrigé"; } else { hint.hidden = !c.indice; cor.hidden = false; e.currentTarget.hidden = true; oops.hidden = false; } } } }, "J'ai essayé"), oops));
 }
 
 /* ---------- Mode cours (A5) : questions de lecture, rappel à vide, feuille imprimable ---------- */
@@ -125,7 +126,7 @@ export function dossierAnnales(data, m, chId) {
         q.points_cles ? h("p", { class: "int-l" }, h("b", null, "Ce qui rapportait les points : "), q.points_cles) : null,
         q.piege ? h("p", { class: "int-l int-p" }, h("b", null, "Le piège : "), q.piege) : null);
       const head = `Annale ${q.annee} · Dossier ${q.dossier} · Question ${q.question}${q.pts ? " · " + q.pts + " points" : ""}`;
-      return h("div", { class: "bloc t-a_toi" + (q.hors_programme ? " off27" : "") },
+      return h("div", { class: "bloc t-a_toi" + (q.hors_programme ? " off27" : ""), id: "dq-" + String(key).replace(/[^\w-]/g, "_") },
         h("div", { class: "bl-head" }, h("span", { class: "badge soft" }, "Annale officielle"), h("b", { class: "bl-t" }, head), q.hors_programme ? h("span", { class: "badge off27" }, "Hors programme 2027") : null, q.adaptee ? h("span", { class: "badge soft" }, "Adaptée 2027") : null),
         q.contexte ? h("p", { class: "muted" }, q.contexte) : null,
         h("div", { class: "atoi-txt" }, String(q.enonce || "").split(/\n+/).map((p) => h("p", null, p))),

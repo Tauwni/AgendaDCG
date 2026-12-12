@@ -13,6 +13,7 @@ import { motivation } from "../phrases.js";
 import { startDate } from "../content.js";
 import { V, go, openActivity, render } from "./shared.js";
 import { openStudy } from "./cards.js";
+import { courseSheet } from "./parts.js";
 import { startSlot, imprevuSheet, dot, autotestSheet, controlSheet, primaryOf, hintFor, chLab, saveControlNote, undoControlNote, isLate, afterCheck, expressFor, offerBox, slotChapter, whyOf } from "./parts.js";
 
 export function examDates() {
@@ -106,6 +107,14 @@ function retardCard(today) {
   const fmt = (m) => (m >= 60 ? Math.floor(m / 60) + " h" + (m % 60 ? " " + String(m % 60).padStart(2, "0") : "") : m + " min");
   const parts = [];
   if (note) parts.push(h("p", { class: "day-note" }, icon("flag", 14), note));
+  // Jour de cours (A5) : le Mode cours du chapitre en cours, et « le cours a avancé ».
+  const di = P.dayInfo(today);
+  if (di.type === "cours" && di.matieres.length) {
+    const chOf = (m) => { const lim = K.courseLimit(m), u = lim ? S.chapterById(lim) : null; return u ? (u.parent ? S.chapterById(u.parent) : u) : P.nextChapter(m); };
+    parts.push(h("p", { class: "day-note" }, icon("book", 14), h("b", null, "Cours aujourd'hui : "),
+      di.matieres.map((m) => { const c = chOf(m); return c ? h("button", { type: "button", class: "link-btn", on: { click: () => { V.rev.ctab = "cours"; go("reviser", { tab: "chapitres", chapter: c.id }); } } }, `Mode cours · ${subjShort(m)} ch. ${c.num || ""}`) : null; }),
+      " ", h("button", { type: "button", class: "link-btn", on: { click: () => courseSheet(di.matieres) } }, "Le cours a avancé ?")));
+  }
   if (!filled) parts.push(h("p", { class: "day-note" }, icon("check", 14), "Inventaire de départ à remplir (15 min) pour planifier la reprise de tout le programme. ", h("button", { type: "button", class: "link-btn", on: { click: () => go("plus", { section: "inventaire" }) } }, "Le remplir")));
   else if (tot) parts.push(h("p", { class: "day-note" }, icon("sync", 14), h("b", null, "Reprise restante : "), Object.entries(mins).map(([m, v]) => `${subjShort(m)} ${fmt(v)}`).join(" · "), " ", h("button", { type: "button", class: "link-btn", on: { click: () => go("plus", { section: "inventaire" }) } }, "Mettre à jour")));
   // G3 : des faits et des choix, pas de conseil.
@@ -358,7 +367,8 @@ export function forecastCard(today) {
     goal ? h("p", { class: "muted small" }, goal) : null,
     w ? h("p", { class: "note-warm" }, `Semaine du ${fmtDay(wMon, { short: true, weekday: false })} : ${fmtDur(w.load)} prévues, au-dessus de ${w.rythme ? "ton rythme (" + fmtDur(w.avg) + " par semaine)" : "la semaine type"}. Allège-la avant qu'elle commence : Imprévu, période chargée ou congé.`) : null,
     ctrls.map((c) => h("button", { type: "button", class: "chip-btn", on: { click: () => controlSheet(c) } }, icon("flag", 14), `${P.ctrlName(c)} de ${subjShort(c.m).toLowerCase()} ${relDay(c.date)} (J-${daysBetween(today, c.date)})`)),
-    h("button", { type: "button", class: "link-btn", on: { click: () => controlSheet(null) } }, "+ Ajouter un contrôle, un DST ou un examen blanc"));
+    h("button", { type: "button", class: "link-btn", on: { click: () => controlSheet(null) } }, "+ Ajouter un contrôle, un DST ou un examen blanc"),
+    h("button", { type: "button", class: "link-btn", on: { click: () => courseSheet(SUBJECTS) } }, "Le prof a avancé"));
 }
 
 export default function home() {
