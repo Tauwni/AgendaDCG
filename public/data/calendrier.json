@@ -52,10 +52,11 @@
       "date": "2026-12-13",
       "type": "revision",
       "matieres": [
-        "fi"
+        "fi",
+        "fs"
       ],
-      "note": "Journée finance : KEV au style du prof, diagnostic rédigé, contrôle du 18. Le fiscal BIC passe lundi et mardi soir.",
-      "modele": "finance13"
+      "note": "Matin finance (KEV au style du prof, diagnostic rédigé), après-midi fiscal BIC pour le contrôle du 17.",
+      "modele": "mixte13"
     },
     {
       "date": "2026-12-14",
