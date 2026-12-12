@@ -50,7 +50,9 @@ function unitLevel(id) {
 }
 /** Niveau d'une ligne : le meilleur de ses chapitres, ou ce que tu as coché à la main. */
 export function lineLevel(l) {
-  const auto = l.chapitres.length ? Math.max(0, ...l.chapitres.map(unitLevel)) : 0;
+  // Un chapitre découpé en sous-chapitres vaut son sous-chapitre le moins avancé.
+  const lvOf = (id) => { const c = S.chapterById(id); return c && Array.isArray(c.sous) && c.sous.length ? Math.min(...c.sous.map((x) => unitLevel(x.id))) : unitLevel(id); };
+  const auto = l.chapitres.length ? Math.max(0, ...l.chapitres.map(lvOf)) : 0;
   const man = Number((S.pref("carte", null) || {})[l.id]) || 0;
   return { auto, man, level: Math.max(auto, man) };
 }

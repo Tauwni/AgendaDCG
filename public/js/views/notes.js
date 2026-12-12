@@ -61,14 +61,14 @@ export function cartePage() {
       h("div", { class: "kv" }, Carte.LEVELS.slice(1).map((t, i) => h("div", null, h("strong", null, sm.at[i] + " %"), h("span", null, t)))),
       h("p", { class: "muted small" }, lastFull.length ? "Derniers sujets complets : " + lastFull.map((x) => `${fmtN(x.note)}/20 (${fmtDay(x.date, { short: true })})`).join(" · ") + "." : "Pas encore de sujet complet noté."),
       h("p", { class: "muted small" }, Carte.official(m)
-        ? `Programme officiel 2027 : ${sm.n} lignes${sm.hors ? `, dont ${sm.hors} pas dans ton cours` : ""}. Les niveaux montent tout seuls (inventaire, chapitre appris, sujet réussi sans notes, « À toi » réussi) ; tu peux aussi les cocher.`
+        ? `Programme officiel 2027 (arrêté du 4 août 2025) : ${sm.n} lignes${sm.hors ? `, dont ${sm.hors} pas encore dans ton cours` : ""}. Les niveaux montent tout seuls (inventaire, chapitre appris, sujet réussi sans notes, « À toi » réussi) ; tu peux aussi les cocher.`
         : "En attendant la liste officielle des lignes du programme 2027 (envoyée par le Projet de la matière), une ligne par chapitre de ton cours. Réussi : un sujet ou un « À toi » réussi sans notes ; Maîtrisé : réussi à nouveau au moins 21 jours plus tard.")),
     groups.map((g) => h("section", { class: "panel carte-grp" },
       g.t ? h("h4", null, g.t) : null,
       h("ul", { class: "carte-list" }, g.ls.map((l) => {
         const lv = Carte.lineLevel(l), hors = l.official && !l.chapitres.length;
         return h("li", { class: "carte-row lv" + lv.level },
-          h("span", { class: "carte-l" }, l.libelle, hors ? h("span", { class: "badge warn" }, "Pas dans mon cours") : null),
+          h("span", { class: "carte-l" }, l.libelle, hors ? h("span", { class: "badge warn" }, "Pas encore dans ton cours") : null),
           h("div", { class: "chips carte-lv", role: "group", "aria-label": "Niveau" }, [1, 2, 3, 4].map((k) => h("button", { type: "button", class: "chip" + (lv.level >= k ? " on" : "") + (lv.auto >= k ? " auto" : ""), title: lv.auto >= k ? "Atteint tout seul" : "Cocher à la main", "aria-pressed": String(lv.level >= k),
             on: { click: () => { Carte.setManual(l.id, lv.man === k ? k - 1 : k); render(); } } }, Carte.LEVELS[k]))));
       })))),

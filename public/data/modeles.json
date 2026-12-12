@@ -69,7 +69,8 @@
             "matiere": "fi",
             "titre": "Finance en autonomie"
           }
-        }
+        },
+        "reprise": true
       },
       {
         "id": "cas",

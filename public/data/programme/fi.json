@@ -1,0 +1,603 @@
+{
+ "matiere": "fi",
+ "ue": "UE 6 · Finance d'entreprise",
+ "source": "Arrêté du 4 août 2025, annexe 1 (programme du DCG applicable à partir de la session 2027)",
+ "maj": "2026-12-12",
+ "aide": "Une ligne = un savoir du programme officiel. chapitres = chapitres du cours qui le couvrent ; vide = pas (encore) dans le cours.",
+ "lignes": [
+  {
+   "id": "UE6-1.1-01",
+   "theme": "1.1 Mettre en œuvre une démarche de diagnostic financier et extra-financier (4 h)",
+   "libelle": "Définition du diagnostic financier et extra-financier d’une entreprise.",
+   "chapitres": [
+    "fi-01"
+   ]
+  },
+  {
+   "id": "UE6-1.1-02",
+   "theme": "1.1 Mettre en œuvre une démarche de diagnostic financier et extra-financier (4 h)",
+   "libelle": "Définition et articulation des états financiers : bilan, compte de résultat et annexe.",
+   "chapitres": [
+    "fi-01"
+   ]
+  },
+  {
+   "id": "UE6-1.1-03",
+   "theme": "1.1 Mettre en œuvre une démarche de diagnostic financier et extra-financier (4 h)",
+   "libelle": "Comparaison dans le temps.",
+   "chapitres": [
+    "fi-01"
+   ]
+  },
+  {
+   "id": "UE6-1.1-04",
+   "theme": "1.1 Mettre en œuvre une démarche de diagnostic financier et extra-financier (4 h)",
+   "libelle": "Comparaison des données de l’entreprise à celles de son secteur.",
+   "chapitres": [
+    "fi-01"
+   ]
+  },
+  {
+   "id": "UE6-1.1-05",
+   "theme": "1.1 Mettre en œuvre une démarche de diagnostic financier et extra-financier (4 h)",
+   "libelle": "Intérêts et limites des informations fournies.",
+   "chapitres": [
+    "fi-01"
+   ]
+  },
+  {
+   "id": "UE6-1.2-01",
+   "theme": "1.2 Analyser l’activité (12 h)",
+   "libelle": "Les soldes intermédiaires de gestion : présentation et retraitements.",
+   "chapitres": [
+    "fi-02"
+   ]
+  },
+  {
+   "id": "UE6-1.2-02",
+   "theme": "1.2 Analyser l’activité (12 h)",
+   "libelle": "La valeur ajoutée : signification et répartition.",
+   "chapitres": [
+    "fi-02"
+   ]
+  },
+  {
+   "id": "UE6-1.2-03",
+   "theme": "1.2 Analyser l’activité (12 h)",
+   "libelle": "La capacité d'autofinancement.",
+   "chapitres": [
+    "fi-02"
+   ]
+  },
+  {
+   "id": "UE6-1.3-01",
+   "theme": "1.3 Appréhender la rentabilité et les risques (10 h)",
+   "libelle": "Le compte de résultat différentiel",
+   "chapitres": [
+    "fi-03"
+   ]
+  },
+  {
+   "id": "UE6-1.3-02",
+   "theme": "1.3 Appréhender la rentabilité et les risques (10 h)",
+   "libelle": "Les charges variables, les charges fixes.",
+   "chapitres": [
+    "fi-03"
+   ]
+  },
+  {
+   "id": "UE6-1.3-03",
+   "theme": "1.3 Appréhender la rentabilité et les risques (10 h)",
+   "libelle": "La rentabilité économique.",
+   "chapitres": [
+    "fi-03"
+   ]
+  },
+  {
+   "id": "UE6-1.3-04",
+   "theme": "1.3 Appréhender la rentabilité et les risques (10 h)",
+   "libelle": "Les indicateurs du risque d’exploitation (seuil de rentabilité et point mort",
+   "chapitres": [
+    "fi-03"
+   ]
+  },
+  {
+   "id": "UE6-1.3-05",
+   "theme": "1.3 Appréhender la rentabilité et les risques (10 h)",
+   "libelle": "d’exploitation, marge et indice de sécurité d’exploitation, levier opérationnel ou d’exploitation).",
+   "chapitres": [
+    "fi-03"
+   ]
+  },
+  {
+   "id": "UE6-1.3-06",
+   "theme": "1.3 Appréhender la rentabilité et les risques (10 h)",
+   "libelle": "La rentabilité financière.",
+   "chapitres": [
+    "fi-03"
+   ]
+  },
+  {
+   "id": "UE6-1.3-07",
+   "theme": "1.3 Appréhender la rentabilité et les risques (10 h)",
+   "libelle": "L’effet de levier financier.",
+   "chapitres": [
+    "fi-03"
+   ]
+  },
+  {
+   "id": "UE6-1.3-08",
+   "theme": "1.3 Appréhender la rentabilité et les risques (10 h)",
+   "libelle": "La solvabilité.",
+   "chapitres": [
+    "fi-03"
+   ]
+  },
+  {
+   "id": "UE6-1.3-09",
+   "theme": "1.3 Appréhender la rentabilité et les risques (10 h)",
+   "libelle": "L'autonomie financière (ratio d'endettement).",
+   "chapitres": [
+    "fi-03"
+   ]
+  },
+  {
+   "id": "UE6-1.3-10",
+   "theme": "1.3 Appréhender la rentabilité et les risques (10 h)",
+   "libelle": "La liquidité générale, la liquidité réduite et la liquidité immédiate (fonds et besoin en fonds de roulement financiers).",
+   "chapitres": [
+    "fi-03"
+   ]
+  },
+  {
+   "id": "UE6-1.4-01",
+   "theme": "1.4 Étudier la structure financière (8 h)",
+   "libelle": "L’équilibre fonctionnel du bilan.",
+   "chapitres": [
+    "fi-04"
+   ]
+  },
+  {
+   "id": "UE6-1.4-02",
+   "theme": "1.4 Étudier la structure financière (8 h)",
+   "libelle": "Le fonds de roulement net global.",
+   "chapitres": [
+    "fi-04"
+   ]
+  },
+  {
+   "id": "UE6-1.4-03",
+   "theme": "1.4 Étudier la structure financière (8 h)",
+   "libelle": "Le besoin en fonds de roulement (exploitation et hors exploitation).",
+   "chapitres": [
+    "fi-04"
+   ]
+  },
+  {
+   "id": "UE6-1.4-04",
+   "theme": "1.4 Étudier la structure financière (8 h)",
+   "libelle": "La trésorerie nette.",
+   "chapitres": [
+    "fi-04"
+   ]
+  },
+  {
+   "id": "UE6-1.4-05",
+   "theme": "1.4 Étudier la structure financière (8 h)",
+   "libelle": "Les retraitements du bilan fonctionnel.",
+   "chapitres": [
+    "fi-04"
+   ]
+  },
+  {
+   "id": "UE6-1.5-01",
+   "theme": "1.5 Exploiter les tableaux de flux (14 h)",
+   "libelle": "Le tableau de flux de fonds et les tableaux de flux de trésorerie.",
+   "chapitres": [
+    "fi-05"
+   ]
+  },
+  {
+   "id": "UE6-1.5-02",
+   "theme": "1.5 Exploiter les tableaux de flux (14 h)",
+   "libelle": "Les retraitements pour l’élaboration des tableaux de flux.",
+   "chapitres": [
+    "fi-05"
+   ]
+  },
+  {
+   "id": "UE6-1.5-03",
+   "theme": "1.5 Exploiter les tableaux de flux (14 h)",
+   "libelle": "Les flux de trésorerie d’activité, d'exploitation, d’investissement, de financement.",
+   "chapitres": [
+    "fi-05"
+   ]
+  },
+  {
+   "id": "UE6-1.5-04",
+   "theme": "1.5 Exploiter les tableaux de flux (14 h)",
+   "libelle": "L'ETE (excédent de trésorerie d'exploitation) ou l'ITE (insuffisance de trésorerie d'exploitation).",
+   "chapitres": [
+    "fi-05"
+   ]
+  },
+  {
+   "id": "UE6-1.5-05",
+   "theme": "1.5 Exploiter les tableaux de flux (14 h)",
+   "libelle": "La capacité à supporter le coût de la dette, solvabilité.",
+   "chapitres": [
+    "fi-05"
+   ]
+  },
+  {
+   "id": "UE6-1.5-06",
+   "theme": "1.5 Exploiter les tableaux de flux (14 h)",
+   "libelle": "La capacité à financer les investissements.",
+   "chapitres": [
+    "fi-05"
+   ]
+  },
+  {
+   "id": "UE6-1.6-01",
+   "theme": "1.6 Interpréter les ratios (8 h)",
+   "libelle": "Les ratios d’activité.",
+   "chapitres": [
+    "fi-06"
+   ]
+  },
+  {
+   "id": "UE6-1.6-02",
+   "theme": "1.6 Interpréter les ratios (8 h)",
+   "libelle": "Les ratios de profitabilité.",
+   "chapitres": [
+    "fi-06"
+   ]
+  },
+  {
+   "id": "UE6-1.6-03",
+   "theme": "1.6 Interpréter les ratios (8 h)",
+   "libelle": "Les ratios de rentabilité.",
+   "chapitres": [
+    "fi-06"
+   ]
+  },
+  {
+   "id": "UE6-1.6-04",
+   "theme": "1.6 Interpréter les ratios (8 h)",
+   "libelle": "Les ratios de faillite (solvabilité, endettement, liquidité).",
+   "chapitres": [
+    "fi-06"
+   ]
+  },
+  {
+   "id": "UE6-1.6-05",
+   "theme": "1.6 Interpréter les ratios (8 h)",
+   "libelle": "Les ratios de rotation.",
+   "chapitres": [
+    "fi-06"
+   ]
+  },
+  {
+   "id": "UE6-1.6-06",
+   "theme": "1.6 Interpréter les ratios (8 h)",
+   "libelle": "Les ratios d’investissement.",
+   "chapitres": [
+    "fi-06"
+   ]
+  },
+  {
+   "id": "UE6-1.6-07",
+   "theme": "1.6 Interpréter les ratios (8 h)",
+   "libelle": "Les ratios de structure.",
+   "chapitres": [
+    "fi-06"
+   ]
+  },
+  {
+   "id": "UE6-1.7-01",
+   "theme": "1.7 Intégrer le contexte de performance durable (6 h)",
+   "libelle": "Diagnostic financier : démarche, outils.",
+   "chapitres": [
+    "fi-07"
+   ]
+  },
+  {
+   "id": "UE6-1.7-02",
+   "theme": "1.7 Intégrer le contexte de performance durable (6 h)",
+   "libelle": "Démarche extra-financière.",
+   "chapitres": [
+    "fi-07"
+   ]
+  },
+  {
+   "id": "UE6-1.7-03",
+   "theme": "1.7 Intégrer le contexte de performance durable (6 h)",
+   "libelle": "Performance durable.",
+   "chapitres": [
+    "fi-07"
+   ]
+  },
+  {
+   "id": "UE6-2.1-01",
+   "theme": "2.1 Appréhender la valeur et le temps (6 h)",
+   "libelle": "La valeur présente (ou valeur actuelle) et la valeur future.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-2.1-02",
+   "theme": "2.1 Appréhender la valeur et le temps (6 h)",
+   "libelle": "Le taux d’actualisation et le taux de capitalisation.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-2.1-03",
+   "theme": "2.1 Appréhender la valeur et le temps (6 h)",
+   "libelle": "La capitalisation et l’actualisation en temps discret.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-2.1-04",
+   "theme": "2.1 Appréhender la valeur et le temps (6 h)",
+   "libelle": "Intérêts simples et intérêts composés.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-2.1-05",
+   "theme": "2.1 Appréhender la valeur et le temps (6 h)",
+   "libelle": "Les annuités : définition et détermination.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-2.1-06",
+   "theme": "2.1 Appréhender la valeur et le temps (6 h)",
+   "libelle": "Taux d'intérêt nominal et taux d’intérêt réel.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-2.1-07",
+   "theme": "2.1 Appréhender la valeur et le temps (6 h)",
+   "libelle": "L’évaluation d'un actif par actualisation des flux futurs.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-2.1-08",
+   "theme": "2.1 Appréhender la valeur et le temps (6 h)",
+   "libelle": "Le taux de rendement actuariel.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-2.2-01",
+   "theme": "2.2 Gérer le besoin en fonds de roulement d’exploitation (10 h)",
+   "libelle": "L’approche normative du besoin en fonds de roulement (d’exploitation).",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-2.2-02",
+   "theme": "2.2 Gérer le besoin en fonds de roulement d’exploitation (10 h)",
+   "libelle": "Le niveau moyen du besoin en fonds de roulement d’exploitation décomposé en coefficient de structure et de délai d’écoulement.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-2.2-03",
+   "theme": "2.2 Gérer le besoin en fonds de roulement d’exploitation (10 h)",
+   "libelle": "Les actions sur les postes clients, fournisseurs et stocks.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-2.3-01",
+   "theme": "2.3 Analyser les projets d’investissement (12 h)",
+   "libelle": "La typologie des investissements.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-2.3-02",
+   "theme": "2.3 Analyser les projets d’investissement (12 h)",
+   "libelle": "Les paramètres financiers et comptables caractérisant un investissement.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-2.3-03",
+   "theme": "2.3 Analyser les projets d’investissement (12 h)",
+   "libelle": "Le choix d’un taux d’actualisation en fonction du coût du capital pour un projet.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-2.3-04",
+   "theme": "2.3 Analyser les projets d’investissement (12 h)",
+   "libelle": "Les critères financiers de sélection (valeur actuelle nette y compris VAN globale, taux de rentabilité interne y compris TIR global, délai de récupération du capital investi actualisé, indice de profitabilité).",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-2.3-05",
+   "theme": "2.3 Analyser les projets d’investissement (12 h)",
+   "libelle": "Les critères de sélection non financiers.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-2.4-01",
+   "theme": "2.4 Évaluer la performance des investissements durables (6 h)",
+   "libelle": "Les critères de sélection extra-financiers : ; Les objectifs de développement durable (ODD) ; ; Éligibilité et alignement à la taxonomie verte ; ; Critères ESG.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.1-01",
+   "theme": "3.1 Identifier les acteurs du financement (4 h)",
+   "libelle": "Les acteurs du financement intermédié et les apporteurs de capitaux : ; Les intermédiaires financiers (emprunt bancaire, emprunt obligataire, lending crowdfunding) ; ; Les acteurs modifiant la structure de capital de l'entreprise (augmentation de capital, business angels, acteurs du private equity, equity crowdfunding, fonds d'investissement) ; ; Les associés de l'entreprise (compte courant d'associés) ; ; Les acteurs du « financement vert » (ADEME, organismes de certification etc.)",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.2-01",
+   "theme": "3.2 Optimiser les modes de financement (4 h)",
+   "libelle": "L’autofinancement.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.2-02",
+   "theme": "3.2 Optimiser les modes de financement (4 h)",
+   "libelle": "Le financement par emprunt bancaire.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.2-03",
+   "theme": "3.2 Optimiser les modes de financement (4 h)",
+   "libelle": "Le financement par emprunt obligataire classique.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.2-04",
+   "theme": "3.2 Optimiser les modes de financement (4 h)",
+   "libelle": "Le financement par augmentation de capital.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.2-05",
+   "theme": "3.2 Optimiser les modes de financement (4 h)",
+   "libelle": "Le financement par crédit-bail.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.2-06",
+   "theme": "3.2 Optimiser les modes de financement (4 h)",
+   "libelle": "Le financement participatif.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.2-07",
+   "theme": "3.2 Optimiser les modes de financement (4 h)",
+   "libelle": "Les financements verts.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.2-08",
+   "theme": "3.2 Optimiser les modes de financement (4 h)",
+   "libelle": "Les subventions et les financements publics (Bpifrance).",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.3-01",
+   "theme": "3.3 Arbitrer les coûts de financement (12 h)",
+   "libelle": "Le coût des capitaux propres, évalué par actualisation du dividende (constant ou en progression) ou par le MEDAF.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.3-02",
+   "theme": "3.3 Arbitrer les coûts de financement (12 h)",
+   "libelle": "Le financement par emprunt bancaire avec construction d’un tableau d’amortissement (in fine, annuité constante, amortissement constant).",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.3-03",
+   "theme": "3.3 Arbitrer les coûts de financement (12 h)",
+   "libelle": "Le financement par emprunt obligataire classique (in fine).",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.3-04",
+   "theme": "3.3 Arbitrer les coûts de financement (12 h)",
+   "libelle": "Le financement par crédit-bail.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.3-05",
+   "theme": "3.3 Arbitrer les coûts de financement (12 h)",
+   "libelle": "Le coût du capital pour l’entreprise et sa relation avec le taux requis par les actionnaires.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.3-06",
+   "theme": "3.3 Arbitrer les coûts de financement (12 h)",
+   "libelle": "L’incidence du niveau d’endettement et du risque de faillite sur le coût du capital (théorie du compromis et théorie du financement hiérarchique).",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.4-01",
+   "theme": "3.4 Étudier les marchés financiers (8 h)",
+   "libelle": "Le marché financier : définition, organisation et présentation des différentes catégories de titres, indices boursiers.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.4-02",
+   "theme": "3.4 Étudier les marchés financiers (8 h)",
+   "libelle": "Les composantes du marché financier.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.4-03",
+   "theme": "3.4 Étudier les marchés financiers (8 h)",
+   "libelle": "Les relations entre taux actuariel de marché,",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.4-04",
+   "theme": "3.4 Étudier les marchés financiers (8 h)",
+   "libelle": "taux nominal et valeur de marché des titres.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.4-05",
+   "theme": "3.4 Étudier les marchés financiers (8 h)",
+   "libelle": "Le cours boursier des actions et des obligations.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.5-01",
+   "theme": "3.5 Concevoir le plan de financement (8 h)",
+   "libelle": "Les objectifs du plan de financement.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.5-02",
+   "theme": "3.5 Concevoir le plan de financement (8 h)",
+   "libelle": "Le plan de financement présenté sur une durée de trois à cinq ans.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-3.5-03",
+   "theme": "3.5 Concevoir le plan de financement (8 h)",
+   "libelle": "Les différentes modalités d’équilibrage de la trésorerie à moyen terme.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-4.1-01",
+   "theme": "4.1 Prévoir la gestion de trésorerie (6 h)",
+   "libelle": "L’établissement des prévisions de trésorerie.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-4.1-02",
+   "theme": "4.1 Prévoir la gestion de trésorerie (6 h)",
+   "libelle": "L’élaboration d’un budget de trésorerie à un horizon de quelques mois avec prise en compte de la taxe sur la valeur ajoutée (TVA).",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-4.2-01",
+   "theme": "4.2 Optimiser le financement des déficits de trésorerie de court terme (6 h)",
+   "libelle": "Les principales modalités de financement à court terme des soldes déficitaires de trésorerie : lettre de change, affacturage, une remise à l’escompte, crédit de trésorerie, découvert",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-4.2-02",
+   "theme": "4.2 Optimiser le financement des déficits de trésorerie de court terme (6 h)",
+   "libelle": "Les coûts des différentes modalités de financement, notamment les agios (intérêts et commissions)",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-4.3-01",
+   "theme": "4.3 Optimiser le placement des excédents de trésorerie (6 h)",
+   "libelle": "Les produits bancaires (comptes à terme fixes ou variables ; OPCVM ; NEU CP ; bons du Trésor).",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-4.3-02",
+   "theme": "4.3 Optimiser le placement des excédents de trésorerie (6 h)",
+   "libelle": "L’espérance et l’écart-type de la rentabilité de l’action.",
+   "chapitres": []
+  },
+  {
+   "id": "UE6-4.3-03",
+   "theme": "4.3 Optimiser le placement des excédents de trésorerie (6 h)",
+   "libelle": "Le risque de marché et le risque diversifiable.",
+   "chapitres": []
+  }
+ ]
+}
