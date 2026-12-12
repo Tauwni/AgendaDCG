@@ -1,7 +1,7 @@
 // Verdict · Progrès : bilan de la semaine, temps par matière, alerte finance, 6 dernières semaines,
 // régularité, prévision, avancement des chapitres, et la page Trophées.
 import * as P from "../plan.js";
-import { SUBJECTS, subjName, subjShort, objectif, startDate } from "../content.js";
+import { SUBJECTS, subjName, subjShort, objectif, startDate, examWindow } from "../content.js";
 import { h, icon, todayISO, mondayISO, addDaysISO, fmtDay, fmtDur, daysBetween, plural, maxISO } from "../util.js";
 import { V, render } from "./shared.js";
 import { dot } from "./parts.js";
@@ -58,12 +58,12 @@ export default function progres() {
           h("div", null, h("strong", null, String(sk.cur)), h("span", null, sk.cur > 1 ? "jours de suite" : "jour de suite")),
           h("div", null, h("strong", null, String(sk.best)), h("span", null, "meilleure série")),
           h("div", null, h("strong", null, `${prog.learned}/${prog.total}`), h("span", null, "chapitres appris")),
-          h("div", null, h("strong", null, String(Math.max(0, daysBetween(today, objectif())))), h("span", null, "jours avant le 20 mai"))),
+          h("div", null, h("strong", null, String(Math.max(0, daysBetween(today, examWindow().first)))), h("span", null, "jours avant la 1re épreuve"))),
         h("p", { class: "muted small" }, "Sur 4 semaines : " + SUBJECTS.map((m) => `${subjShort(m)} ${fmtDur(four[m])}`).join(" · ") + ".")),
       h("section", { class: "panel" },
         h("h3", null, "Avancement des chapitres"),
         bars(SUBJECTS.map((m) => [m, subjShort(m), prog.per[m].total ? (100 * prog.per[m].learned) / prog.per[m].total : 0, `${prog.per[m].learned}/${prog.per[m].total}`]), 100),
-        h("p", { class: "muted small" }, f.done ? "Tous les chapitres listés sont appris." : f.wait ? `Prévision disponible dans ${plural(f.wait, "jour")}.` : f.perWeek ? `À ce rythme, programme appris le ${fmtDay(f.finish, { weekday: false })} (${f.margin >= 0 ? plural(f.margin, "jour") + " d'avance" : plural(-f.margin, "jour") + " de retard"} sur le 20 mai).` : "Marque tes chapitres « Appris » pour obtenir une prévision.")),
+        h("p", { class: "muted small" }, f.done ? "Tous les chapitres listés sont appris." : f.wait ? `Prévision disponible dans ${plural(f.wait, "jour")}.` : f.perWeek ? `À ce rythme, programme appris le ${fmtDay(f.finish, { weekday: false })} (${f.margin >= 0 ? plural(f.margin, "jour") + " d'avance" : plural(-f.margin, "jour") + " de retard"} sur la 1re épreuve).` : "Marque tes chapitres « Appris » pour obtenir une prévision.")),
       h("section", { class: "panel" },
         h("h3", null, icon("trophy", 18), "Trophées"),
         h("p", null, (() => { const t = T.status(); return `${t.count} sur ${t.total} obtenus. Prochain : ${(t.rows.filter((r) => !r.done && !r.hidden).sort((a, b) => b.v / b.max - a.v / a.max)[0] || { titre: "le platine" }).titre}.`; })()),

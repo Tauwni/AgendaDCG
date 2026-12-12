@@ -1055,3 +1055,13 @@ body.no-scroll .toast { z-index: 76; bottom: calc(96px + env(safe-area-inset-bot
 .adjust-mini .link-btn { font-size: .82rem; }
 /* Journée de révision */
 .t-revision.type-chip, .strip-d.t-revision, .mcell.t-revision, .legend .t-revision i { background: var(--t-we); }
+
+/* v12 : notes du jour, inventaire, types de jour */
+.day-notes { display: grid; gap: 4px; }
+.day-note { margin: 0; font-size: .86rem; color: var(--ink2); display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
+.inv-m summary { cursor: pointer; font-weight: 700; padding: 6px 0; display: flex; gap: 6px; align-items: center; }
+table.inv { width: 100%; border-collapse: collapse; font-size: .82rem; }
+table.inv th, table.inv td { padding: 5px 6px; border-bottom: 1px solid var(--line2); text-align: center; }
+table.inv th:first-child, table.inv td:first-child { text-align: left; }
+.t-intensif.type-chip, .strip-d.t-intensif, .mcell.t-intensif { background: var(--t-cours); }
+.t-blanc.type-chip, .strip-d.t-blanc, .mcell.t-blanc, .t-examen.type-chip, .strip-d.t-examen, .mcell.t-examen { background: var(--t-ferie); }

@@ -120,7 +120,7 @@ export function phaseOf(d) {
   for (const p of ph) if (d >= p.du && d <= p.au) return p;
   return d < ph[0].du ? ph[0] : ph[ph.length - 1];
 }
-export const objectif = () => (C.cal && C.cal.objectif) || "2027-05-20";
+export const objectif = () => (C.cal && C.cal.objectif) || "2027-06-01";
 /** Mode examens : les 15 jours avant la première épreuve, plus de nouveau chapitre ni de nouvelle carte, seulement des annales et du déjà tombé. */
 export function examWindow() {
   const ds = ((C.cal && C.cal.epreuves) || []).map((e) => e.date).filter(Boolean).sort();

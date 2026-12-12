@@ -182,6 +182,23 @@ function rules() {
     h("div", { class: "btns" }, h("button", { type: "button", class: "btn sm ghost", on: { click: () => { const prev = { ...mine }; S.setPref("regles", Object.fromEntries(S.RULE_CTX.map((x) => [x[0], null]))); S.setPref("declencheur", null); toast("Règles d'origine remises.", { undo: () => S.setPref("regles", prev) }); } } }, "Revenir aux règles proposées")));
 }
 
+/** Inventaire de départ (H1) : 4 cases par chapitre ; le retard restant en découle (accueil, tampons). */
+function inventory() {
+  const inv = S.pref("inventaire", null) || {};
+  const done = Object.keys(inv).length > 0;
+  const mins = P.retardMinutes(), tot = Object.values(mins).reduce((a, b) => a + b, 0);
+  return section("inventaire", "Inventaire de départ et retard", "check",
+    h("p", { class: "muted small" }, "Une fois, 15 à 20 minutes : pour chaque chapitre, coche ce qui est fait. Le retard (vu en cours, mais fiche, applications ou annales pas faites) est converti en tâches : 45 min par fiche-parcours, 1 h 15 par application ou dossier d'annale. Elles vont dans les créneaux « Tampon », finance d'abord, puis fiscal, sociétés et compta approfondie."),
+    done ? h("p", null, h("b", null, "Retard restant : "), tot ? Object.entries(mins).map(([m, v]) => `${subjName(m)} ${fmtH(v)}`).join(" · ") : "aucun. Bravo.") : null,
+    ["fi", "fs", "so", "cp"].map((m) => {
+      const box = (ch, k, lab) => h("input", { type: "checkbox", "aria-label": lab + " : " + ch.titre, checked: !!((inv[ch.id] || {})[k]), on: { change: (e) => S.setPref("inventaire", { [ch.id]: { [k]: e.target.checked ? 1 : 0 } }) } });
+      const row = (ch) => h("tr", null, h("td", null, `${ch.num ? ch.num + " · " : ""}${ch.titre}`), P.INV_KEYS.map(([k, lab]) => h("td", null, box(ch, k, lab))));
+      const head = h("thead", null, h("tr", null, h("th", null, "Chapitre"), P.INV_KEYS.map(([, lab]) => h("th", null, lab))));
+      return h("details", { class: "inv-m" }, h("summary", null, dot(m), subjName(m)), h("table", { class: "inv" }, head, h("tbody", null, S.allChapters(m).map(row))));
+    }));
+}
+const fmtH = (min) => (min >= 60 ? Math.floor(min / 60) + " h" + (min % 60 ? " " + String(min % 60).padStart(2, "0") : "") : min + " min");
+
 export default function plus() {
   const sync = Store.Sync;
   const syncTxt = { local: "Sur cet appareil", loading: "Synchronisation…", ok: sync.kind === "pseudo" ? "Synchronisé avec ton compte" : "Synchronisé avec ton compte Claude", saving: "Enregistrement…", offline: "Hors ligne", error: "Enregistrement impossible" }[sync.status] || sync.status;
@@ -214,12 +231,13 @@ export default function plus() {
       h("p", { class: "muted small" }, "Pour être prévenu même appli fermée (sur ton téléphone) : ajoute tes séances du soir à ton agenda, avec une alerte 10 minutes avant. À refaire quand le planning change beaucoup."),
       h("div", { class: "btns" }, h("button", { type: "button", class: "btn primary", on: { click: () => Rappels.exportIcs().catch((e) => toast(e.message || "Export impossible.")) } }, icon("calendar", 16), "Ajouter à mon agenda (4 semaines)"))),
     semaine: templateEditor(),
+    inventaire: inventory(),
     epreuves: section("epreuves", "Dates officielles des épreuves", "flag",
-      h("p", { class: "muted small" }, ex.some((e) => e.provisoire) ? "Date provisoire : 20 mai 2027 pour toutes les épreuves. Dès que les dates officielles sont publiées, remplace-les ici : le compte à rebours de l'accueil suit." : "Un compte à rebours par épreuve apparaît sur l'accueil."),
+      h("p", { class: "muted small" }, "Session 2027 : UE 10 le lundi 24 mai, UE 2 le mardi 25 mai, UE 6 le vendredi 28 mai, UE 4 le mardi 1er juin, de 9h30 à 12h30. Inscriptions du 18 janvier au 22 février 2027 à 12h. Un compte à rebours par épreuve apparaît sur l'accueil."),
       ex.map((e) => h("div", { class: "ex-row" }, h("span", { class: "lab" }, dot(e.m), subjName(e.m)),
         h("input", { type: "date", value: e.date || "", "aria-label": "Date de l'épreuve de " + subjName(e.m), on: { change: (ev) => S.setPref("epreuves", { [e.m]: { date: ev.target.value || null, duree: e.duree } }) } })))),
   };
-  const order = ["compte", "regle", "rappels", "minuteur", "semaine", "epreuves"];
+  const order = ["inventaire", "compte", "regle", "rappels", "minuteur", "semaine", "epreuves"];
   const focus = V.plus.section === "sauvegarde" ? "compte" : V.plus.section && sections[V.plus.section] ? V.plus.section : null;
   if (focus) { V.plus.section = null; setTimeout(() => jumpTo(document.getElementById("s-" + focus)), 30); }
   return h("div", { class: "view plus" },

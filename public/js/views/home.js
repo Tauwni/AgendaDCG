@@ -34,12 +34,12 @@ function examChips(today) {
   return h("div", { class: "exams" }, mode, exams.map((e) => h("span", { class: "exam-chip m-" + e.m }, dot(e.m), `${subjShort(e.m)} · J-${daysBetween(today, e.date)}${e.provisoire ? " (prov.)" : ""}`)));
 }
 function hero(today) {
-  const left = Math.max(0, daysBetween(today, objectif()));
+  const first = examWindow().first, left = Math.max(0, daysBetween(today, first)), firstTxt = fmtDay(first, { weekday: false });
   const ph = phaseOf(today), prog = P.programme();
   return h("section", { class: "hero" },
     h("div", { class: "hero-l" },
       h("p", { class: "hero-ph" }, ph.nom + " · " + ph.court.toLowerCase()),
-      h("div", { class: "cd" }, h("b", null, String(left)), h("span", null, left > 1 ? "jours avant le 20 mai" : left === 1 ? "jour avant le 20 mai" : "C'est le jour J")),
+      h("div", { class: "cd" }, h("b", null, String(left)), h("span", null, left > 1 ? `jours avant le ${firstTxt}` : left === 1 ? `jour avant le ${firstTxt}` : "C'est le jour J")),
       h("p", { class: "hero-q" }, motivation(today)),
       examChips(today)),
     h("div", { class: "hero-r" }, ring(prog.pct, 132, 11, `${prog.learned} chapitres appris sur ${prog.total}`, `${prog.learned}/${prog.total} appris`)));
@@ -96,6 +96,19 @@ function nowRow(nw, day, today, now) {
         pa.ic !== "check" ? h("button", { type: "button", class: "btn sm", on: { click: done } }, icon("check", 15), "C'est fait") : null,
         h("button", { type: "button", class: "btn sm ghost", on: { click: imprevuSheet } }, icon("bolt", 15), "Imprévu")),
       trig ? h("p", { class: "trig" }, h("button", { type: "button", class: "link-btn trig-b", title: "Modifier mes règles de départ", on: { click: () => go("plus", { section: "regle" }) } }, icon("bolt", 13), trig)) : null));
+}
+
+/** Retard restant (H3) et note du jour (rappels du calendrier), en une ligne. */
+function retardCard(today) {
+  const note = (P.dayInfo(today).note || "").trim();
+  const filled = Object.keys(S.pref("inventaire", null) || {}).length > 0;
+  const mins = P.retardMinutes(), tot = Object.values(mins).reduce((a, b) => a + b, 0);
+  const fmt = (m) => (m >= 60 ? Math.floor(m / 60) + " h" + (m % 60 ? " " + String(m % 60).padStart(2, "0") : "") : m + " min");
+  const parts = [];
+  if (note) parts.push(h("p", { class: "day-note" }, icon("flag", 14), note));
+  if (!filled) parts.push(h("p", { class: "day-note" }, icon("check", 14), "Inventaire de départ à remplir (15 min) pour calculer ton retard. ", h("button", { type: "button", class: "link-btn", on: { click: () => go("plus", { section: "inventaire" }) } }, "Le remplir")));
+  else if (tot) parts.push(h("p", { class: "day-note" }, icon("sync", 14), h("b", null, "Retard restant : "), Object.entries(mins).map(([m, v]) => `${subjShort(m)} ${fmt(v)}`).join(" · "), " ", h("button", { type: "button", class: "link-btn", on: { click: () => go("plus", { section: "inventaire" }) } }, "Mettre à jour")));
+  return parts.length ? h("div", { class: "day-notes" }, parts) : null;
 }
 
 function adjustCard() {
@@ -319,7 +332,7 @@ export function forecastCard(today) {
   if (f.done) line = "Tous les chapitres listés sont appris.";
   else if (f.wait) line = `Prévision disponible dans ${plural(f.wait, "jour")} : il faut une semaine de rythme.`;
   else if (!f.perWeek) line = `${plural(f.remaining, "chapitre vu", "chapitres vus")} en cours à travailler. Passe-les « Appris » dans Réviser au fil des séances pour obtenir une prévision.`;
-  else line = `À ce rythme (${f.perWeek.toFixed(1).replace(".", ",")} chapitre par semaine), programme appris le ${fmtDay(f.finish, { weekday: false })} : ${f.margin >= 0 ? plural(f.margin, "jour") + " d'avance" : plural(-f.margin, "jour") + " de retard"} sur le 20 mai.`;
+  else line = `À ce rythme (${f.perWeek.toFixed(1).replace(".", ",")} chapitre par semaine), programme appris le ${fmtDay(f.finish, { weekday: false })} : ${f.margin >= 0 ? plural(f.margin, "jour") + " d'avance" : plural(-f.margin, "jour") + " de retard"} sur la première épreuve.`;
   const ctrls = P.upcomingControls(today).filter((c) => daysBetween(today, c.date) > P.prepOf(c).days).slice(0, 2);
   const cu = P.catchUp(today);
   const goal = !f.done && cu.remaining ? `Pour être à jour avant les épreuves blanches (${fmtDay(cu.target, { weekday: false })}) : ${String(Math.ceil(cu.perWeek * 10) / 10).replace(".", ",")} chapitre${cu.perWeek > 1 ? "s" : ""} par semaine, en commençant par ceux qui tombent le plus.` : null;
@@ -340,6 +353,7 @@ export default function home() {
     pre ? null : energyBanner(day, now),
     repriseCard(),
     pre ? null : recapCard(real, now),
+    retardCard(real),
     gradeCards(today),
     // Le programme du jour, avec la ligne « maintenant » dépliée (ex-carte « Prochaine étape »).
     dayBlock(today, now),

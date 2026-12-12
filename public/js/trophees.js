@@ -111,7 +111,7 @@ export const LIST = [
   { id: "calc-serie-30", tier: "or", g: "calc", titre: "Un mois de calcul", desc: "Le calcul du jour fait 30 jours de suite.", prog: (x) => pr(x.calcBest, 30) },
   { id: "calc-100", tier: "or", g: "calc", titre: "Calculateur de l'UE4", desc: "100 calculs du jour justes.", prog: (x) => pr(x.calcOk, 100) },
 ];
-export const PLATINE = { id: "platine", tier: "platine", g: "gavel", titre: "Verdict : prêt", desc: "Tous les autres trophées obtenus : prêt pour le 20 mai." };
+export const PLATINE = { id: "platine", tier: "platine", g: "gavel", titre: "Verdict : prêt", desc: "Tous les autres trophées obtenus : prêt pour le 24 mai." };
 
 export const unlocked = () => Store.get("tro").u || {};
 export function status() {

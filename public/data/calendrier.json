@@ -1,9 +1,9 @@
 {
   "version": 1,
   "maj": "2026-12-11",
-  "aide": "Calendrier de l'UFA. Modifier ce fichier pour changer un jour (type, matières ; type revision = journée de révision des matières données), jamais le code. Les jours non listés : lundi-vendredi = entreprise, samedi et dimanche = modèles du week-end. Les plages s'appliquent d'abord, puis les jours (un jour listé l'emporte sur une plage). Contrôles, DST et devoirs communs à la classe : liste controles ({id, type: controle | dst | blanc | devoir, m, date, heure, titre, ch: [chapitres], prep: {days, n, perDay}}) ; chacun peut les modifier ou les retirer dans l'appli pour lui seul. Épreuves : date provisoire (provisoire: true) tant que les dates officielles ne sont pas publiées. Avancement : le dernier chapitre (ou sous-chapitre) vu en cours, par matière ; les suivants ne sont pas encore proposés en séance ni en flashcards (une matière absente = tout est vu).",
+  "aide": "Calendrier de l'UFA. Modifier ce fichier pour changer un jour (type, matières ; type revision = journée de révision des matières données), jamais le code. Les jours non listés : lundi-vendredi = entreprise, samedi et dimanche = modèles du week-end. Les plages s'appliquent d'abord, puis les jours (un jour listé l'emporte sur une plage). Contrôles, DST et devoirs communs à la classe : liste controles ({id, type: controle | dst | blanc | devoir, m, date, heure, titre, ch: [chapitres], prep: {days, n, perDay}}) ; chacun peut les modifier ou les retirer dans l'appli pour lui seul. Épreuves : date provisoire (provisoire: true) tant que les dates officielles ne sont pas publiées. Avancement : le dernier chapitre (ou sous-chapitre) vu en cours, par matière ; les suivants ne sont pas encore proposés en séance ni en flashcards (une matière absente = tout est vu). Types de jour ajoutés : intensif (semaine Finance : matin finance, après-midi la matière de droit donnée), blanc (sujet complet de la matière donnée, note = le sujet), examen (épreuve le matin, révision du lendemain le soir si une matière est donnée). financeAutonomie : calendrier de la finance en autonomie (partie du programme et dossiers d'annales).",
   "debut": "2026-12-07",
-  "objectif": "2027-05-20",
+  "objectif": "2027-06-01",
   "matieresCours": {
     "jeudi": [
       "so",
@@ -18,12 +18,6 @@
     "fs": "fs-03e"
   },
   "plages": [
-    {
-      "du": "2026-12-21",
-      "au": "2026-12-25",
-      "type": "conge",
-      "note": "Congés de Noël"
-    },
     {
       "du": "2027-02-08",
       "au": "2027-02-12",
@@ -47,12 +41,92 @@
       "type": "cours"
     },
     {
+      "date": "2026-12-12",
+      "type": "revision",
+      "matieres": [
+        "fi"
+      ],
+      "note": "Journée finance : préparation du contrôle du 18"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "revision",
+      "matieres": [
+        "fs"
+      ],
+      "note": "Journée fiscalité : BIC pour le contrôle du 17"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "repos",
+      "note": "Doomsday : pas de révision ce jour-là (cours de finance la journée)"
+    },
+    {
       "date": "2026-12-17",
       "type": "cours"
     },
     {
       "date": "2026-12-18",
       "type": "cours"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "intensif",
+      "matieres": [
+        "so"
+      ],
+      "note": "Semaine Finance : 9h30-12h30 finance, 14h-15h30 droit"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "intensif",
+      "matieres": [
+        "fs"
+      ],
+      "note": "Semaine Finance : 9h30-12h30 finance, 14h-15h30 droit"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "intensif",
+      "matieres": [
+        "so"
+      ],
+      "note": "Semaine Finance : 9h30-12h30 finance, 14h-15h30 droit"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "repos",
+      "note": "Libre"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "repos",
+      "note": "Noël · libre"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "intensif",
+      "matieres": [
+        "fs"
+      ],
+      "note": "Semaine Finance : 9h30-12h30 finance, 14h-15h30 droit"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "intensif",
+      "matieres": [
+        "so"
+      ],
+      "note": "Semaine Finance : 9h30-12h30 finance, 14h-15h30 droit"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "repos",
+      "note": "Jour de l'an · libre"
+    },
+    {
+      "date": "2027-01-04",
+      "note": "Rappel : demander le congé examen au cabinet (5 jours, art. L6222-35 du Code du travail). À vérifier avec le CFA."
     },
     {
       "date": "2027-01-07",
@@ -69,6 +143,10 @@
     {
       "date": "2027-01-15",
       "type": "cours"
+    },
+    {
+      "date": "2027-01-18",
+      "note": "Inscriptions DCG ouvertes jusqu'au lundi 22 février à 12h"
     },
     {
       "date": "2027-01-21",
@@ -93,6 +171,26 @@
     {
       "date": "2027-02-05",
       "type": "cours"
+    },
+    {
+      "date": "2027-02-11",
+      "type": "cours",
+      "matieres": [
+        "cp"
+      ],
+      "note": "Semaine complète : compta approfondie (à confirmer)"
+    },
+    {
+      "date": "2027-02-12",
+      "type": "cours",
+      "matieres": [
+        "fi"
+      ],
+      "note": "Semaine complète : finance (à confirmer)"
+    },
+    {
+      "date": "2027-02-22",
+      "note": "Dernier jour des inscriptions DCG : avant 12h"
     },
     {
       "date": "2027-02-25",
@@ -135,77 +233,25 @@
       "type": "cours"
     },
     {
-      "date": "2027-04-22",
-      "type": "cours"
-    },
-    {
-      "date": "2027-04-23",
-      "type": "cours"
-    },
-    {
-      "date": "2027-04-29",
-      "type": "cours"
-    },
-    {
-      "date": "2027-04-30",
-      "type": "cours"
-    },
-    {
-      "date": "2027-05-13",
-      "type": "cours"
-    },
-    {
-      "date": "2027-05-14",
-      "type": "cours"
-    },
-    {
-      "date": "2027-05-20",
-      "type": "cours"
-    },
-    {
-      "date": "2027-05-21",
-      "type": "cours"
-    },
-    {
-      "date": "2026-12-16",
-      "type": "repos",
-      "note": "Doomsday : pas de révision ce jour-là (cours de finance la journée)"
-    },
-    {
-      "date": "2026-12-25",
-      "type": "ferie",
-      "note": "Noël"
-    },
-    {
-      "date": "2027-01-01",
-      "type": "ferie",
-      "note": "Jour de l'an"
-    },
-    {
       "date": "2027-03-29",
       "type": "ferie",
       "note": "Lundi de Pâques"
     },
     {
-      "date": "2027-05-06",
-      "type": "ferie",
-      "note": "Ascension"
-    },
-    {
-      "date": "2027-02-11",
-      "type": "cours",
+      "date": "2027-04-03",
+      "type": "blanc",
       "matieres": [
         "cp"
       ],
-      "note": "Semaine complète : compta approfondie (à confirmer)"
+      "note": "UE 10 · annale 2026"
     },
     {
-      "date": "2027-02-12",
-      "type": "cours",
+      "date": "2027-04-04",
+      "type": "blanc",
       "matieres": [
         "fi"
       ],
-      "note": "Semaine complète : finance (à confirmer)"
+      "note": "UE 6 · annale 2026"
     },
     {
       "date": "2027-04-08",
@@ -224,93 +270,312 @@
       "note": "Semaine complète : finance (à confirmer)"
     },
     {
+      "date": "2027-04-10",
+      "type": "blanc",
+      "matieres": [
+        "so"
+      ],
+      "note": "UE 2 · annale 2026"
+    },
+    {
+      "date": "2027-04-11",
+      "type": "blanc",
+      "matieres": [
+        "fs"
+      ],
+      "note": "UE 4 · annale 2026"
+    },
+    {
+      "date": "2027-04-17",
+      "type": "blanc",
+      "matieres": [
+        "cp"
+      ],
+      "note": "UE 10 · annale 2025"
+    },
+    {
+      "date": "2027-04-18",
+      "type": "blanc",
+      "matieres": [
+        "fi"
+      ],
+      "note": "UE 6 · annale 2025"
+    },
+    {
+      "date": "2027-04-22",
+      "type": "cours"
+    },
+    {
+      "date": "2027-04-23",
+      "type": "cours"
+    },
+    {
+      "date": "2027-04-24",
+      "type": "blanc",
+      "matieres": [
+        "so"
+      ],
+      "note": "UE 2 · annale 2025"
+    },
+    {
+      "date": "2027-04-25",
+      "type": "blanc",
+      "matieres": [
+        "fs"
+      ],
+      "note": "UE 4 · annale 2025"
+    },
+    {
+      "date": "2027-04-29",
+      "type": "cours"
+    },
+    {
+      "date": "2027-04-30",
+      "type": "cours"
+    },
+    {
+      "date": "2027-05-01",
+      "type": "blanc",
+      "matieres": [
+        "cp"
+      ],
+      "note": "UE 10 · annale 2024"
+    },
+    {
+      "date": "2027-05-02",
+      "type": "blanc",
+      "matieres": [
+        "fi"
+      ],
+      "note": "UE 6 · annale 2024"
+    },
+    {
+      "date": "2027-05-06",
+      "type": "ferie",
+      "note": "Ascension"
+    },
+    {
+      "date": "2027-05-08",
+      "type": "blanc",
+      "matieres": [
+        "so"
+      ],
+      "note": "UE 2 · annale 2024"
+    },
+    {
+      "date": "2027-05-09",
+      "type": "blanc",
+      "matieres": [
+        "fs"
+      ],
+      "note": "UE 4 · annale 2024"
+    },
+    {
+      "date": "2027-05-13",
+      "type": "cours"
+    },
+    {
+      "date": "2027-05-14",
+      "type": "cours"
+    },
+    {
+      "date": "2027-05-15",
+      "type": "blanc",
+      "matieres": [
+        "cp"
+      ],
+      "note": "Sujet zéro 2027 de l'UE 10"
+    },
+    {
+      "date": "2027-05-16",
+      "type": "blanc",
+      "matieres": [
+        "so"
+      ],
+      "note": "Sujet zéro 2027 de l'UE 2"
+    },
+    {
       "date": "2027-05-17",
       "type": "ferie",
       "note": "Lundi de Pentecôte"
     },
     {
-      "date": "2026-12-12",
+      "date": "2027-05-19",
+      "type": "blanc",
+      "matieres": [
+        "fi"
+      ],
+      "note": "Sujet zéro 2027 de l'UE 6 · congé examen"
+    },
+    {
+      "date": "2027-05-20",
+      "type": "cours"
+    },
+    {
+      "date": "2027-05-21",
+      "type": "blanc",
+      "matieres": [
+        "fs"
+      ],
+      "note": "Sujet zéro 2027 de l'UE 4 · congé examen"
+    },
+    {
+      "date": "2027-05-22",
+      "type": "revision",
+      "matieres": [
+        "cp",
+        "so"
+      ],
+      "note": "Compta approfondie et sociétés : écritures types, Déjà tombé, carnet d'erreurs. Aucun nouveau sujet."
+    },
+    {
+      "date": "2027-05-23",
+      "type": "revision",
+      "matieres": [
+        "cp",
+        "so"
+      ],
+      "note": "Compta approfondie et sociétés. Soirée libre."
+    },
+    {
+      "date": "2027-05-24",
+      "type": "examen",
+      "matieres": [
+        "so"
+      ],
+      "note": "Examen UE 10 · Comptabilité approfondie, 9h30-12h30"
+    },
+    {
+      "date": "2027-05-25",
+      "type": "examen",
+      "note": "Examen UE 2 · Droit des affaires, 9h30-12h30. Le soir : repos."
+    },
+    {
+      "date": "2027-05-26",
       "type": "revision",
       "matieres": [
         "fi"
       ],
-      "note": "Journée finance : préparation du contrôle du 18"
+      "note": "Congé examen · Finance : dossiers ratés, Grille d'analyse, banque de phrases, Déjà tombé"
     },
     {
-      "date": "2026-12-13",
+      "date": "2027-05-27",
+      "type": "revision",
+      "matieres": [
+        "fi"
+      ],
+      "note": "Congé examen · Finance"
+    },
+    {
+      "date": "2027-05-28",
+      "type": "examen",
+      "note": "Examen UE 6 · Finance d'entreprise, 9h30-12h30. Le soir : repos."
+    },
+    {
+      "date": "2027-05-29",
       "type": "revision",
       "matieres": [
         "fs"
       ],
-      "note": "Journée fiscalité : BIC pour le contrôle du 17"
+      "note": "Fiscal : un calcul à la main, trames de calcul, Déjà tombé, carnet d'erreurs"
+    },
+    {
+      "date": "2027-05-30",
+      "type": "revision",
+      "matieres": [
+        "fs"
+      ],
+      "note": "Fiscal : un calcul à la main, trames de calcul, Déjà tombé, carnet d'erreurs"
+    },
+    {
+      "date": "2027-05-31",
+      "type": "revision",
+      "matieres": [
+        "fs"
+      ],
+      "note": "Fiscal : un calcul à la main, trames de calcul, Déjà tombé, carnet d'erreurs · congé examen"
+    },
+    {
+      "date": "2027-06-01",
+      "type": "examen",
+      "note": "Examen UE 4 · Droit fiscal, 9h30-12h30"
     }
   ],
   "phases": [
     {
       "n": 1,
       "du": "2026-12-07",
-      "au": "2027-01-03",
+      "au": "2027-01-17",
       "nom": "Phase 1",
-      "court": "Exercices par chapitre",
-      "chrono": "Chrono",
-      "chronoMin": 45,
-      "chronoDesc": "Un exercice chronométré sur un chapitre déjà vu. Corrige seulement à la fin."
+      "court": "Rattraper et diagnostiquer",
+      "chrono": "Épreuve partielle",
+      "chronoMin": 80,
+      "chronoDesc": "Un dossier d'annale en 80 minutes, cours fermé. Corrige seulement à la fin."
     },
     {
       "n": 2,
-      "du": "2027-01-04",
-      "au": "2027-02-28",
+      "du": "2027-01-18",
+      "au": "2027-03-28",
       "nom": "Phase 2",
-      "court": "Épreuves partielles le dimanche",
+      "court": "Couvrir tout le programme",
       "chrono": "Épreuve partielle",
       "chronoMin": 90,
-      "chronoDesc": "Une partie d'épreuve (un dossier complet) en temps limité, sur plusieurs chapitres vus. Corrige seulement à la fin."
+      "chronoDesc": "Deux dossiers en 1 h 30, en alternant les matières. Corrige seulement à la fin.",
+      "limites": {
+        "so": "2027-02-28",
+        "fs": "2027-03-14",
+        "fi": "2027-03-28"
+      }
     },
     {
       "n": 3,
-      "du": "2027-03-01",
-      "au": "2027-04-19",
+      "du": "2027-03-29",
+      "au": "2027-05-09",
       "nom": "Phase 3",
-      "court": "Épreuves blanches le dimanche",
-      "chrono": "Épreuve blanche",
+      "court": "Sujets complets",
+      "chrono": "Sujet complet",
       "chronoMin": 180,
-      "chronoDesc": "Une épreuve complète dans les conditions de l'examen : 3 h, cours fermé. Corrige ensuite en rouge."
+      "chronoDesc": "Un sujet complet en 3 h en conditions réelles. La correction détaillée se fait les soirs suivants."
     },
     {
       "n": 4,
-      "du": "2027-04-20",
-      "au": "2027-05-20",
+      "du": "2027-05-10",
+      "au": "2027-06-01",
       "nom": "Phase 4",
-      "court": "Dernière ligne droite",
-      "chrono": "Épreuve blanche",
+      "court": "Sprint final",
+      "chrono": "Sujet complet",
       "chronoMin": 180,
-      "chronoDesc": "Une annale officielle dans les conditions de l'examen. Puis révision ciblée sur ce qui est déjà tombé."
+      "chronoDesc": "Déjà tombé, carnet d'erreurs, sujets zéro 2027."
     }
   ],
   "epreuves": [
     {
-      "m": "so",
-      "date": "2027-05-20",
-      "duree": 180,
-      "provisoire": true
+      "m": "cp",
+      "ue": "UE 10",
+      "date": "2027-05-24",
+      "heure": "09:30",
+      "duree": 180
     },
     {
-      "m": "fs",
-      "date": "2027-05-20",
-      "duree": 180,
-      "provisoire": true
+      "m": "so",
+      "ue": "UE 2",
+      "date": "2027-05-25",
+      "heure": "09:30",
+      "duree": 180
     },
     {
       "m": "fi",
-      "date": "2027-05-20",
-      "duree": 180,
-      "provisoire": true
+      "ue": "UE 6",
+      "date": "2027-05-28",
+      "heure": "09:30",
+      "duree": 180
     },
     {
-      "m": "cp",
-      "date": "2027-05-20",
-      "duree": 180,
-      "provisoire": true
+      "m": "fs",
+      "ue": "UE 4",
+      "date": "2027-06-01",
+      "heure": "09:30",
+      "duree": 180
     }
   ],
   "controles": [
@@ -364,6 +629,67 @@
         "days": 5,
         "n": 3
       }
+    }
+  ],
+  "financeAutonomie": [
+    {
+      "du": "2026-12-14",
+      "au": "2027-01-17",
+      "partie": "Partie 1 · Diagnostic",
+      "detail": "SIG et CAF, rentabilité et risque, structure fonctionnelle, tableau emplois-ressources, ETE, analyse du tableau de flux, ratios, performance durable",
+      "dossiers": [
+        "2020 D1",
+        "2021 D1",
+        "2022 D1",
+        "2023 D1",
+        "2024 D1 (analyse des flux)",
+        "2024 D2 (risque et rentabilité)",
+        "2025 D1",
+        "2026 D1"
+      ]
+    },
+    {
+      "du": "2027-01-18",
+      "au": "2027-02-14",
+      "partie": "Partie 2 · Investissement",
+      "detail": "valeur temps, BFRE normatif, VAN et TRI, délai de récupération actualisé, indice de profitabilité, investissement durable",
+      "dossiers": [
+        "BFRE : 2020 D3",
+        "2023 D3",
+        "2026 D2",
+        "Investissement : 2021 D2",
+        "2022 D2",
+        "2023 D4",
+        "2025 D2",
+        "2026 D3"
+      ]
+    },
+    {
+      "du": "2027-02-15",
+      "au": "2027-03-14",
+      "partie": "Partie 3 · Financement",
+      "detail": "modes de financement, tableaux d'emprunt, coût de l'emprunt, de l'obligation et du crédit-bail, MEDAF, CMPC, marchés financiers, plan de financement",
+      "dossiers": [
+        "2021 D3",
+        "2022 D3",
+        "2022 D4",
+        "2024 D3",
+        "2024 D4",
+        "2025 D3"
+      ]
+    },
+    {
+      "du": "2027-03-15",
+      "au": "2027-03-28",
+      "partie": "Partie 4 · Trésorerie",
+      "detail": "lire un budget de trésorerie, financer un déficit, placer un excédent (rendement et écart-type d'une action)",
+      "dossiers": [
+        "2020 D2",
+        "2021 D4",
+        "2023 D2",
+        "2025 D4",
+        "2026 D4"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "aide": "Modèles de journée par défaut. Chaque créneau : id stable, debut (HH:MM) ou apres (id du créneau précédent) + ecart, duree (min ou \"phase\"), type, matiere (so, fs, fi, cp, mix, rot = rotation équilibrée, chrono, old = révision espacée, cours = matières du jour, jour = matière de la journée de révision, dev = devoirs), titre, desc. noyau = séance importante (compte pour le retard et les reports), lourd = séance lourde, min5 = version minimum de 5 min possible, opt = facultatif, info = simple repère. jours = jours de la semaine (0 = lundi). phases = phases où le créneau existe.",
+  "aide": "Modèles de journée par défaut. Chaque créneau : id stable, debut (HH:MM) ou apres (id du créneau précédent) + ecart, duree (min ou \"phase\"), type, matiere (so, fs, fi, cp, mix, rot = rotation équilibrée, chrono, old = révision espacée, cours = matières du jour, jour = matière de la journée de révision, dev = devoirs, retard = tampon de rattrapage, mixsem = les 2 matières de la séance Mix de la semaine, demain = matières du cours du lendemain). depuis : date à partir de laquelle ces modèles remplacent les semaines types enregistrées avant, titre, desc. noyau = séance importante (compte pour le retard et les reports), lourd = séance lourde, min5 = version minimum de 5 min possible, opt = facultatif, info = simple repère. jours = jours de la semaine (0 = lundi). phases = phases où le créneau existe.",
   "modeles": {
     "entreprise": [
       {
@@ -12,9 +12,9 @@
         "desc": "Pause déjeuner de 1 h 30."
       },
       {
-        "id": "cartes-midi",
+        "id": "cartes-soir",
         "type": "flashcards",
-        "debut": "12:30",
+        "debut": "19:30",
         "duree": 10,
         "matiere": "mix",
         "titre": "Flashcards",
@@ -23,7 +23,7 @@
       {
         "id": "calcul",
         "type": "calcul",
-        "debut": "12:40",
+        "debut": "19:40",
         "duree": 5,
         "matiere": "fs",
         "titre": "Calcul du jour",
@@ -39,15 +39,49 @@
       {
         "id": "soir",
         "type": "seance",
-        "debut": "19:00",
-        "duree": 45,
-        "matiere": "rot",
-        "titre": "Séance du soir",
+        "debut": "19:45",
+        "duree": 60,
+        "matiere": "fi",
+        "titre": "Finance en autonomie",
         "noyau": true,
         "lourd": true,
         "min5": true,
-        "note": "Quelle sous-partie ?",
-        "desc": "Une sous-partie en 4 temps : questions de la veille, lecture active, page blanche, mini-cas."
+        "note": "Quelle partie ?",
+        "desc": "La partie du programme en cours (calendrier de la finance), puis le dossier d'annale correspondant.",
+        "parJour": {
+          "1": {
+            "matiere": "fs",
+            "titre": "Droit fiscal · chapitre en avance",
+            "desc": "Le prochain chapitre en avance : la fiche, puis le Dossier annales."
+          },
+          "2": {
+            "matiere": "so",
+            "duree": 45,
+            "titre": "Droit des sociétés · chapitre en avance",
+            "desc": "Le prochain chapitre en avance : la fiche, puis le Dossier annales."
+          },
+          "3": {
+            "matiere": "cp",
+            "titre": "Compta approfondie · dossier d'annale",
+            "desc": "Semaine sans cours : un dossier d'annale du chapitre en cours, 9 min par point, puis la correction."
+          },
+          "4": {
+            "matiere": "fi",
+            "titre": "Finance en autonomie"
+          }
+        }
+      },
+      {
+        "id": "cas",
+        "type": "cas",
+        "debut": "20:30",
+        "duree": 15,
+        "matiere": "demain",
+        "titre": "Cas d'entrée de demain",
+        "desc": "La question du chapitre de demain, tentée avant le cours, sur papier.",
+        "jours": [
+          2
+        ]
       }
     ],
     "cours": [
@@ -70,27 +104,15 @@
         "id": "chaud",
         "type": "chaud",
         "debut": "18:30",
-        "duree": 5,
+        "duree": 20,
         "matiere": "cours",
         "titre": "À chaud",
-        "desc": "Sur papier, cours fermé : écris ce dont tu te souviens de la journée, puis complète en rouge."
-      },
-      {
-        "id": "dev",
-        "type": "devoirs",
-        "debut": "19:00",
-        "duree": 45,
-        "matiere": "dev",
-        "titre": "Devoirs",
-        "noyau": true,
-        "lourd": true,
-        "note": "Quel devoir ?",
-        "desc": "Les devoirs de la semaine. S'il y en a trois, garde le dernier pour samedi 10h00."
+        "desc": "Sur papier, cours fermé : le rappel à vide des questions de lecture, puis complète en rouge."
       },
       {
         "id": "cartes-soir",
         "type": "flashcards",
-        "debut": "20:00",
+        "debut": "19:40",
         "duree": 10,
         "matiere": "mix",
         "titre": "Flashcards",
@@ -99,7 +121,7 @@
       {
         "id": "calcul",
         "type": "calcul",
-        "debut": "20:10",
+        "debut": "19:50",
         "duree": 5,
         "matiere": "fs",
         "titre": "Calcul du jour",
@@ -111,122 +133,83 @@
           3,
           4
         ]
+      },
+      {
+        "id": "dev",
+        "type": "devoirs",
+        "debut": "20:00",
+        "duree": 60,
+        "matiere": "dev",
+        "titre": "Devoirs",
+        "noyau": true,
+        "lourd": true,
+        "note": "Quel devoir ?",
+        "desc": "Les devoirs du prof. Le vendredi, s'il n'y en a pas : le dossier d'annale de compta approfondie du chapitre de la semaine."
+      },
+      {
+        "id": "cas",
+        "type": "cas",
+        "debut": "21:00",
+        "duree": 15,
+        "matiere": "demain",
+        "titre": "Cas d'entrée de demain",
+        "desc": "La question du chapitre de demain, tentée avant le cours, sur papier.",
+        "jours": [
+          3
+        ]
       }
     ],
     "samedi": [
       {
-        "id": "salle",
-        "info": true,
-        "debut": "09:00",
-        "titre": "Salle de sport",
-        "desc": "Avant 10h00."
-      },
-      {
         "id": "sa1",
-        "type": "devoirs",
-        "debut": "10:00",
-        "duree": 45,
-        "matiere": "dev",
-        "titre": "Dernier devoir, sinon droit fiscal",
+        "type": "annale",
+        "debut": "09:00",
+        "duree": 90,
+        "matiere": "fi",
+        "titre": "Dossier d'annale chronométré",
         "noyau": true,
         "lourd": true,
-        "note": "Quel devoir ?",
-        "desc": "Le 3e devoir de la semaine s'il en reste un. Sinon, une sous-partie de droit fiscal."
+        "note": "Quel dossier ?",
+        "desc": "Finance en autonomie : un dossier du calendrier, 9 min par point, puis la correction et le carnet d'erreurs."
       },
       {
         "id": "sa2",
-        "type": "exercices",
-        "debut": "10:55",
-        "duree": 45,
-        "matiere": "cp",
-        "titre": "Exercices",
+        "type": "annale",
+        "debut": "10:45",
+        "duree": 90,
+        "matiere": "rot",
+        "titre": "Dossier d'annale chronométré",
         "noyau": true,
         "lourd": true,
-        "desc": "Refais des exercices sans le corrigé, puis une deuxième fois en changeant les chiffres. Justifie chaque écriture."
+        "note": "Quel dossier ?",
+        "desc": "Un dossier d'annale du chapitre terminé cette semaine, 9 min par point, puis la correction et le carnet d'erreurs."
       },
       {
-        "id": "sa3",
-        "type": "exercices",
-        "debut": "11:50",
-        "duree": 45,
-        "matiere": "fi",
-        "titre": "Exercices",
-        "noyau": true,
-        "lourd": true,
-        "desc": "Refais des exercices sans le corrigé. Pour chaque résultat, écris 2 ou 3 phrases d'interprétation."
-      },
-      {
-        "id": "retour",
-        "info": true,
-        "debut": "13:30",
-        "titre": "Retour à la maison",
-        "desc": ""
-      },
-      {
-        "id": "sa4",
-        "type": "rattrapage",
-        "debut": "14:30",
-        "duree": 45,
-        "matiere": "fs",
-        "titre": "Rattrapage",
-        "noyau": true,
-        "lourd": true,
-        "note": "Quelle sous-partie ?",
-        "desc": "Une sous-partie en retard et un mini-cas : la règle, puis l'application."
-      },
-      {
-        "id": "sa5",
-        "type": "rattrapage",
-        "debut": "15:25",
-        "duree": 45,
-        "matiere": "so",
-        "titre": "Rattrapage",
-        "noyau": true,
-        "lourd": true,
-        "note": "Quelle sous-partie ?",
-        "desc": "Une sous-partie en retard, puis un mini-cas rédigé : problème, règle avec l'article, application, conclusion."
-      },
-      {
-        "id": "sa6",
-        "type": "carnet",
-        "debut": "16:20",
-        "duree": 35,
-        "matiere": "mix",
-        "titre": "Carnet d'erreurs → cartes",
-        "desc": "Transforme les erreurs de la semaine en cartes : une idée par carte, avec tes mots."
-      },
-      {
-        "id": "sa7",
+        "id": "sa-cartes",
         "type": "flashcards",
-        "debut": "17:05",
+        "debut": "12:15",
         "duree": 10,
         "matiere": "mix",
         "titre": "Flashcards",
         "desc": "La pile du jour, toutes matières."
+      },
+      {
+        "id": "sa-tampon",
+        "type": "rattrapage",
+        "debut": "14:00",
+        "duree": 90,
+        "matiere": "retard",
+        "titre": "Tampon · rattrapage",
+        "opt": true,
+        "note": "Quelle tâche ?",
+        "desc": "Seulement s'il y a du retard. Sinon l'après-midi est libre (ou séance duo : chacun corrige la copie de l'autre et explique une notion en 3 min)."
       }
     ],
     "dimanche": [
       {
-        "id": "salle",
-        "info": true,
-        "debut": "09:00",
-        "titre": "Salle de sport",
-        "desc": "Le matin."
-      },
-      {
         "id": "d1",
-        "type": "autotest",
-        "debut": "10:00",
-        "duree": 45,
-        "matiere": "mix",
-        "titre": "Auto-test de la semaine",
-        "noyau": true,
-        "desc": "Sur papier, cours fermé : environ 10 min par matière. Coche ensuite les points clés retrouvés."
-      },
-      {
-        "id": "d2",
         "type": "chrono",
-        "debut": "10:55",
+        "debut": "09:30",
         "duree": "phase",
         "matiere": "chrono",
         "titre": "phase",
@@ -235,62 +218,57 @@
         "desc": "phase"
       },
       {
-        "id": "dej",
-        "info": true,
-        "apres": "d2",
+        "id": "d2",
+        "type": "carnet",
+        "apres": "d1",
         "ecart": 0,
-        "duree": 60,
-        "titre": "Pause déjeuner",
-        "desc": "",
+        "duree": 40,
+        "matiere": "mix",
+        "titre": "Correction de l'épreuve",
+        "desc": "Corrige en rouge avec le barème, puis note chaque erreur dans le carnet.",
         "phases": [
-          3,
-          4
+          1,
+          2
         ]
       },
       {
-        "id": "d3",
-        "type": "espacee",
-        "apres": "d2",
-        "ecart": 10,
-        "ecartPhase3": 70,
-        "duree": 40,
-        "matiere": "old",
-        "titre": "Révision espacée",
-        "noyau": true,
-        "desc": "Le chapitre à reprendre (30 min), puis 10 min de « Mes pièges » tirés du carnet d'erreurs."
-      },
-      {
-        "id": "d4",
-        "type": "postit",
-        "apres": "d3",
-        "ecart": 0,
-        "duree": 10,
-        "matiere": "mix",
-        "titre": "Post-it de lundi",
-        "desc": "postit"
-      },
-      {
-        "id": "d5",
+        "id": "d-cartes",
         "type": "flashcards",
-        "apres": "d4",
-        "ecart": 0,
+        "debut": "12:30",
         "duree": 10,
         "matiere": "mix",
         "titre": "Flashcards",
         "desc": "La pile du jour, toutes matières."
       },
       {
-        "id": "d6",
+        "id": "d-tampon",
         "type": "rattrapage",
-        "apres": "d5",
-        "ecart": 30,
-        "auPlusTot": "14:30",
-        "duree": 45,
-        "matiere": "rot",
-        "titre": "Rattrapage facultatif",
+        "debut": "15:00",
+        "duree": 60,
+        "matiere": "retard",
+        "titre": "Tampon · rattrapage",
         "opt": true,
-        "note": "Quelle sous-partie ?",
-        "desc": "Seulement si tu as pris du retard. Ne compte pas dans le total."
+        "note": "Quelle tâche ?",
+        "desc": "Seulement s'il y a du retard. Sinon libre."
+      },
+      {
+        "id": "d-mix",
+        "type": "mix",
+        "debut": "17:30",
+        "duree": 45,
+        "matiere": "mixsem",
+        "titre": "Séance Mix",
+        "noyau": true,
+        "desc": "Questions d'annales et cartes de tous les chapitres déjà vus des deux matières, dans le désordre. 9 min par point."
+      },
+      {
+        "id": "d-bilan",
+        "type": "postit",
+        "debut": "18:15",
+        "duree": 15,
+        "matiere": "mix",
+        "titre": "Bilan et plan de la semaine",
+        "desc": "postit"
       }
     ],
     "conge": [
@@ -457,6 +435,118 @@
         "titre": "Flashcards",
         "desc": "La pile du jour, toutes matières."
       }
+    ],
+    "intensif": [
+      {
+        "id": "i1",
+        "type": "annale",
+        "debut": "09:30",
+        "duree": 90,
+        "matiere": "fi",
+        "titre": "Finance · dossier de diagnostic",
+        "noyau": true,
+        "lourd": true,
+        "note": "Quel dossier ?",
+        "desc": "Un dossier de diagnostic du calendrier de la finance, 9 min par point, puis la correction."
+      },
+      {
+        "id": "i2",
+        "type": "annale",
+        "debut": "11:00",
+        "duree": 90,
+        "matiere": "fi",
+        "titre": "Finance · dossier de diagnostic",
+        "noyau": true,
+        "lourd": true,
+        "note": "Quel dossier ?",
+        "desc": "Un deuxième dossier, puis le commentaire Constat → Cause → Conséquence → Recommandation."
+      },
+      {
+        "id": "i-cartes",
+        "type": "flashcards",
+        "debut": "12:30",
+        "duree": 10,
+        "matiere": "mix",
+        "titre": "Flashcards",
+        "desc": "La pile du jour, toutes matières."
+      },
+      {
+        "id": "i3",
+        "type": "rattrapage",
+        "debut": "14:00",
+        "duree": 90,
+        "matiere": "jour",
+        "titre": "Droit · rattrapage",
+        "noyau": true,
+        "lourd": true,
+        "note": "Quel chapitre ?",
+        "desc": "Un chapitre déjà vu en cours : la fiche, le Déjà tombé et le Dossier annales."
+      }
+    ],
+    "blanc": [
+      {
+        "id": "b1",
+        "type": "annale",
+        "debut": "09:30",
+        "duree": 180,
+        "matiere": "jour",
+        "titre": "Sujet complet",
+        "noyau": true,
+        "lourd": true,
+        "desc": "En conditions réelles : 3 h, sans notes, sans calculatrice en fiscal, une copie par dossier."
+      },
+      {
+        "id": "b-cartes",
+        "type": "flashcards",
+        "debut": "12:45",
+        "duree": 10,
+        "matiere": "mix",
+        "titre": "Flashcards",
+        "desc": "La pile du jour, toutes matières."
+      },
+      {
+        "id": "b-mix",
+        "type": "mix",
+        "debut": "17:30",
+        "duree": 45,
+        "matiere": "mixsem",
+        "titre": "Séance Mix",
+        "desc": "Questions d'annales et cartes de tous les chapitres déjà vus des deux matières, dans le désordre.",
+        "jours": [
+          6
+        ]
+      },
+      {
+        "id": "b-bilan",
+        "type": "postit",
+        "debut": "18:15",
+        "duree": 15,
+        "matiere": "mix",
+        "titre": "Bilan et plan de la semaine",
+        "desc": "postit",
+        "jours": [
+          6
+        ]
+      }
+    ],
+    "examen": [
+      {
+        "id": "ex",
+        "info": true,
+        "debut": "09:30",
+        "fin": "12:30",
+        "titre": "Épreuve",
+        "desc": "Examen"
+      },
+      {
+        "id": "ex-soir",
+        "type": "ciblee",
+        "debut": "18:00",
+        "duree": 60,
+        "matiere": "jour",
+        "titre": "Révision du lendemain",
+        "desc": "1 h maximum : le Déjà tombé et le carnet d'erreurs de l'épreuve de demain."
+      }
     ]
   },
   "alias": {
@@ -466,41 +556,8 @@
     "4": {
       "soir": {
         "type": "ciblee",
-        "titre": "Révision ciblée",
-        "desc": "Les notions déjà tombées et les chapitres fragiles de la matière."
-      },
-      "sa2": {
-        "type": "annale",
-        "titre": "Annale chronométrée",
-        "desc": "Un dossier d'annale officielle en temps limité, puis la correction."
-      },
-      "sa3": {
-        "type": "annale",
-        "titre": "Annale chronométrée",
-        "desc": "Un dossier d'annale officielle en temps limité. Interprète chaque résultat."
-      },
-      "sa4": {
-        "type": "ciblee",
-        "titre": "Révision ciblée",
-        "desc": "Les notions déjà tombées de la matière, puis un mini-cas."
-      },
-      "sa5": {
-        "type": "ciblee",
-        "titre": "Révision ciblée",
-        "desc": "Les notions déjà tombées, puis un cas rédigé : problème, règle, application, conclusion."
-      },
-      "d3": {
-        "type": "ciblee",
-        "titre": "Révision ciblée",
-        "desc": "Les chapitres fragiles (30 min), puis 10 min de « Mes pièges »."
-      },
-      "r1": {
-        "type": "ciblee",
-        "titre": "Révision ciblée"
-      },
-      "r2": {
-        "type": "ciblee",
-        "titre": "Révision ciblée"
+        "titre": "Déjà tombé et carnet d'erreurs",
+        "desc": "Sprint final : les notions déjà tombées et tes erreurs, pas de nouveau chapitre."
       }
     }
   },
@@ -515,5 +572,16 @@
     "fs",
     "fi",
     "cp"
+  ],
+  "depuis": "2026-12-14",
+  "mixRotation": [
+    [
+      "fi",
+      "so"
+    ],
+    [
+      "fs",
+      "cp"
+    ]
   ]
 }

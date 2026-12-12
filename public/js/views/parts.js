@@ -52,6 +52,11 @@ export function primaryOf(s) {
     const pb = X.problem();
     if (pb && !pb.rec) return { label: "Faire le calcul", short: "Calcul", ic: "calc", run: () => go("reviser", { tab: "calcul" }) };
   }
+  // Séance Mix : cartes de tous les chapitres déjà vus des deux matières, dans le désordre.
+  if (s.kind === "mix" && s.subjects && s.subjects.length && !s.v) {
+    const ids = s.subjects.flatMap((m) => K.seenUnits(m).map((u) => u.id));
+    if (ids.length) return { label: "Lancer le Mix", short: "Mix", ic: "cards", run: () => openStudy({ chapters: ids, slot: s }) };
+  }
   // Veille d'un contrôle (ou dernière séance juste avant) : révision express des cartes de ses chapitres.
   const ex = expressOf(s);
   if (ex) return ex;
@@ -352,6 +357,9 @@ export function dayTypeSheet(d) {
           ferie: "2 rattrapages de 45 min, flashcards et calcul du jour.",
           repos: "Rien n'est prévu.",
           charge: "Flashcards le midi, séance de 15 min au maximum le soir ; le reste passe au week-end.",
+          intensif: "Semaine Finance : 9h30-12h30 deux dossiers de finance, 14h-15h30 la matière de droit choisie.",
+          blanc: "Un sujet complet de 3 h le matin, en conditions réelles.",
+          examen: "L'épreuve de 9h30 à 12h30 ; le soir, 1 h sur la matière choisie (sinon repos).",
         }[eff] || "Le modèle du week-end."));
     };
     draw();

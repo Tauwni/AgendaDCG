@@ -2,7 +2,7 @@
 import { hashStr } from "./calcul.js";
 
 const MOTIV = [
-  "Le 20 mai se prépare ce soir, pas le 19.",
+  "Le 24 mai se prépare ce soir, pas le 23.",
   "Une sous-partie bien faite vaut mieux qu'un chapitre survolé.",
   "Tu n'as pas besoin d'être motivé. Tu as besoin de commencer.",
   "Cinq minutes, c'est déjà une séance tenue.",

@@ -75,7 +75,7 @@ export function trophiesPage() {
         h("p", { class: "muted small" }, "Chaque trophée récompense un vrai progrès ou ta régularité. Pas d'XP, pas de niveaux, pas de pénalité après un jour manqué."))),
     h("section", { class: "panel tro-plat" + (s.plat.done ? " done" : "") },
       medal("platine", 72, !s.plat.done, "gavel"),
-      h("div", null, h("b", { class: "plat-t" }, s.plat.titre), h("p", { class: "muted small" }, s.plat.done ? "Obtenu le " + fmtDay(s.plat.date, { weekday: false }) + ". Prêt pour le 20 mai." : s.plat.desc),
+      h("div", null, h("b", { class: "plat-t" }, s.plat.titre), h("p", { class: "muted small" }, s.plat.done ? "Obtenu le " + fmtDay(s.plat.date, { weekday: false }) + ". Prêt pour le 24 mai." : s.plat.desc),
         s.plat.done ? null : h("div", { class: "tro-p" }, h("div", { class: "track" }, h("i", { style: { width: Math.round((100 * s.plat.v) / s.plat.max) + "%" } })), h("span", null, `${s.plat.v} / ${s.plat.max}`)))),
     ["or", "argent", "bronze"].map((t) => h("section", { class: "panel" }, h("h3", null, medal(t, 24), T.TIERS[t]), h("ul", { class: "tro-list" }, by[t].map(trophyCard)))),
   ];

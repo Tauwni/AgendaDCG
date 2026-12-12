@@ -8,11 +8,11 @@ import { METHODE_EPREUVE } from "./jury.js";
 import { addDaysISO, dowISO, mondayISO, daysBetween, todayISO, nowMin, hm, mm, fh, fmtDay, relDay, sum, eachDay, maxISO, cap, uid, plural, fmtDur, iso, clone } from "./util.js";
 
 const JKEY = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"];
-export const TYPES = { entreprise: "Entreprise", cours: "Cours", revision: "Journée révision", conge: "Congé", ferie: "Férié", repos: "Repos", charge: "Période chargée", samedi: "Samedi", dimanche: "Dimanche" };
+export const TYPES = { entreprise: "Entreprise", cours: "Cours", revision: "Journée révision", intensif: "Semaine finance", blanc: "Sujet complet", examen: "Examen", conge: "Congé", ferie: "Férié", repos: "Repos", charge: "Période chargée", samedi: "Samedi", dimanche: "Dimanche" };
 export const SETTABLE = ["entreprise", "cours", "revision", "conge", "ferie", "repos", "charge"];
 /** Les types de jour qui ont des matières (école, ou journée de révision d'une matière). */
-export const WITH_SUBJECTS = new Set(["cours", "revision"]);
-export const KIND_LABEL = { flashcards: "Flashcards", calcul: "Calcul du jour", seance: "Séance", rattrapage: "Rattrapage", devoirs: "Devoirs", exercices: "Exercices", chrono: "Chrono", autotest: "Auto-test", espacee: "Révision espacée", ciblee: "Révision ciblée", annale: "Annale", chaud: "À chaud", carnet: "Carnet d'erreurs", postit: "Préparation", repos: "Repos", info: "" };
+export const WITH_SUBJECTS = new Set(["cours", "revision", "intensif", "blanc", "examen"]);
+export const KIND_LABEL = { flashcards: "Flashcards", calcul: "Calcul du jour", seance: "Séance", rattrapage: "Rattrapage", devoirs: "Devoirs", exercices: "Exercices", chrono: "Chrono", autotest: "Auto-test", espacee: "Révision espacée", ciblee: "Révision ciblée", annale: "Annale", chaud: "À chaud", carnet: "Carnet d'erreurs", postit: "Préparation", repos: "Repos", mix: "Mix", cas: "Cas d'entrée", info: "" };
 const CARRY = new Set(["seance", "rattrapage", "devoirs", "exercices", "chrono", "espacee", "ciblee", "annale"]);
 const ACTIVE = new Set(["auto", "accepte", "manuel"]);
 export const EVENING = 17 * 60;
@@ -20,6 +20,29 @@ export const DUE_DAYS = 21;
 /** Un chapitre fragile revient en révision 7 jours après, au lieu de 21. */
 export const dueDaysOf = (id) => (K.mastery(id).level === "fragile" ? 7 : DUE_DAYS);
 const mod4 = (n) => ((n % 4) + 4) % 4;
+/** Séance Mix : les deux matières de la semaine (paire : finance + sociétés ; impaire : fiscal + compta). */
+export const mixPair = (d) => { const r = C.mod.mixRotation || [["fi", "so"], ["fs", "cp"]]; return r[((weekIndex(mondayISO(d)) % r.length) + r.length) % r.length].slice(); };
+/** Finance en autonomie : la partie du programme et les dossiers d'annales de la période. */
+export const financePeriod = (d) => ((C.cal && C.cal.financeAutonomie) || []).find((p) => d >= p.du && d <= p.au) || null;
+/** Inventaire de départ (H1) : 4 cases par chapitre. Retard = vu en cours mais pas fiche + applications + annales. */
+export const INV_KEYS = [["vu", "Vu en cours"], ["fiche", "Fiche faite"], ["app", "Applications du prof faites"], ["ann", "Dossiers d'annales faits"]];
+const RETARD_ORDER = ["fi", "fs", "so", "cp"];
+export function retardTasks() {
+  return cached("retard", () => {
+    const inv = S.pref("inventaire", null);
+    if (!inv) return [];
+    const out = [];
+    for (const m of RETARD_ORDER) for (const u of S.allChapters(m)) {
+      const r = inv[u.id] || {};
+      if (!r.vu) continue;
+      if (m !== "cp" && !r.fiche) out.push({ m, u, kind: "fiche", label: "Fiche-parcours", min: 45 });
+      if (!r.app) out.push({ m, u, kind: "app", label: "Applications du prof", min: 75 });
+      if (!r.ann) out.push({ m, u, kind: "ann", label: "Dossier d'annale", min: 75 });
+    }
+    return out;
+  });
+}
+export const retardMinutes = () => { const o = {}; for (const t of retardTasks()) o[t.m] = (o[t.m] || 0) + t.min; return o; };
 /** Premier jour suivi par Verdict : rien avant n'est compté comme manqué ou en retard. */
 export const firstDay = () => maxISO(maxISO(startDate(), S.pref("premierJour", todayISO())), S.pref("reprise", "") || "0000-00-00");
 /** Le jour que l'appli montre comme « aujourd'hui » : avant le départ, on fait comme si on était déjà au premier jour. */
@@ -65,7 +88,9 @@ export const typeLabel = (info) => TYPES[info.type] || info.type;
 export const templateKey = (type) => (C.mod.alias && C.mod.alias[type]) || type;
 export function templateFor(type, d) {
   const key = templateKey(type), vers = S.tplVersions();
-  const dates = Object.keys(vers).filter((k) => k <= d && vers[k] && vers[k][key] !== undefined).sort();
+  // Nouveaux modèles (programme v12) : une semaine type enregistrée avant leur date ne s'applique plus après.
+  const dep = C.mod.depuis && d >= C.mod.depuis ? C.mod.depuis : "";
+  const dates = Object.keys(vers).filter((k) => k <= d && k >= dep && vers[k] && vers[k][key] !== undefined).sort();
   const v = dates.length ? vers[dates[dates.length - 1]][key] : null;
   return Array.isArray(v) ? v : (C.mod.modeles[key] || []);
 }
@@ -92,10 +117,10 @@ export function buildSlots(d, info) {
     } else start = hm(t.debut || "00:00");
     const end = t.fin ? Math.max(start, hm(t.fin)) : start + dur;
     // Un créneau retiré ce jour-là ne laisse pas de trou : ceux qui le suivent démarrent à sa place.
-    if (skip) { byId[t.id] = { end: start }; continue; }
+    if (skip || (t.matiere === "jour" && info.type === "examen" && !info.matieres.length)) { byId[t.id] = { end: start }; continue; }
     const s = {
       id: t.id, date: d, key: d + "|" + t.id, start, end, dur: t.info ? Math.max(0, end - start) : dur,
-      kind: t.info ? "info" : t.type || "seance", info: !!t.info, spec: t.matiere === "jour" ? (info.matieres.length ? info.matieres[jour++ % info.matieres.length] : "faible") : t.matiere || "", subject: "",
+      kind: t.info ? "info" : t.type || "seance", info: !!t.info, spec: t.matiere === "jour" ? (info.matieres.length ? info.matieres[jour++ % info.matieres.length] : info.type === "examen" ? "aucun" : "faible") : t.matiere || "", subject: "",
       title: t.titre === "phase" ? ph.chrono : t.titre || "", desc: t.desc === "phase" ? ph.chronoDesc : t.desc || "",
       core: !!t.noyau, heavy: !!t.lourd, min5: !!t.min5, opt: !!t.opt, notePh: t.note || "", src: "modele", locked: !!t.lk, perDay: !!pj,
     };
@@ -403,6 +428,8 @@ export function controlPlan() {
       if (daysBetween(c.date, today) > 60) continue;
       const type = ctrlType(c), pr = prepOf(c), created = createdISO(c), cts = createdTs(c);
       const w0 = maxISO(maxISO(addDaysISO(c.date, -pr.days), created), firstDay()), w1 = addDaysISO(c.date, -1);
+      // Une séance d'une matière qui a elle-même un contrôle proche reste à cette matière.
+      const busySubj = new Set(allControls().filter((x) => x.id !== c.id && ctrlType(x) !== "devoir" && x.date >= today && daysBetween(today, x.date) <= 14).map((x) => x.m));
       const cands = [];
       let extra = 0;
       for (const d of eachDay(w0, w1)) {
@@ -417,7 +444,7 @@ export function controlPlan() {
           // La veille d'un contrôle, le créneau des devoirs de la soirée sert à le préparer.
           const eve = type !== "devoir" && d === w1 && s.kind === "devoirs";
           // Dans la dernière semaine, un créneau d'une autre matière peut aussi servir (le week-end surtout).
-          const near = type !== "devoir" && info.type !== "revision" && PREP_KINDS.has(s.kind) && daysBetween(d, c.date) <= 7;
+          const near = type !== "devoir" && info.type !== "revision" && PREP_KINDS.has(s.kind) && daysBetween(d, c.date) <= 7 && !(SUBJECTS.includes(s.spec) && s.spec !== c.m && busySubj.has(s.spec));
           if (!eve && !PREP_KINDS.has(s.kind) && !(type === "devoir" && s.kind === "devoirs") && !(pr.perDay > 1 && BIG_KINDS.has(s.kind))) continue;
           if (!eve && !near && s.spec !== "rot" && s.spec !== c.m && !(type === "devoir" && s.kind === "devoirs") && !(pr.perDay > 1 && BIG_KINDS.has(s.kind))) continue;
           const ck = (info.rec.c || {})[s.id];
@@ -617,6 +644,9 @@ export function planDay(d) {
         const p = spacedPick(d);
         s.subject = p.subject; s.chapter = p.chapter ? p.chapter.id : null; s.spaced = p;
       } else if (s.spec === "cours") { s.subject = "mix"; s.subjects = info.matieres.slice(); }
+      else if (s.spec === "mixsem") { s.subject = "mix"; s.subjects = mixPair(d); s.title = "Séance Mix · " + s.subjects.map(subjShort).join(" + "); }
+      else if (s.spec === "demain") { const n = dayInfo(addDaysISO(d, 1)); s.subject = "mix"; s.subjects = n.type === "cours" ? n.matieres.slice() : []; if (s.subjects.length) s.title += " · " + s.subjects.map(subjShort).join(" + "); else s.removed = true; }
+      else if (s.spec === "retard") { const t = retardTasks()[0]; s.subject = t ? t.m : "mix"; if (t) { s.chapter = t.u.id; s.retard = t; s.desc = `${t.label} · ${subjShort(t.m)} · ${t.u.num ? "Ch. " + t.u.num + " · " : ""}${t.u.titre}. ${s.desc}`; } }
       else if (s.spec === "faible") { const w = weakPick(d, slots.indexOf(s)); s.subject = w ? w.m : "mix"; }
       else s.subject = s.spec || "";
       // Contrôle à venir : cette séance le prépare (matière du contrôle, chapitre le plus fragile)
@@ -645,6 +675,10 @@ export function planDay(d) {
         s.desc = "Mode examens : une question déjà tombée en temps limité, puis la correction en rouge. Pas de nouveau chapitre.";
         if (!s.why) s.why = "Mode examens : J-" + daysBetween(d, objectif());
       }
+      if (s.id === "ex" && info.type === "examen") { const e = ((C.cal && C.cal.epreuves) || []).find((x) => x.date === d); if (e) { s.title = `Examen ${e.ue || ""} · ${subjName(e.m)}`; s.desc = "9h30-12h30. Lis tout le sujet 10 min sans écrire, 9 min par point, garde 10 min pour relire."; s.spec = e.m; } }
+      if (s.id === "b1" && info.type === "blanc" && info.note) s.title = "Sujet complet · " + info.note;
+      // Finance en autonomie (D5) : la partie du programme et ses dossiers d'annales.
+      if (s.subject === "fi" && !s.prep && ["seance", "annale"].includes(s.kind) && s.src === "modele") { const fp = financePeriod(d); if (fp) { s.finance = fp; s.desc = `${fp.partie} : ${fp.detail}. Dossiers : ${fp.dossiers.join(" · ")}. ${s.kind === "annale" ? "9 min par point, puis la correction." : "Puis le dossier d'annale correspondant."}`; } }
       if (s.id === "ecole" && info.type === "cours") s.desc = info.matieres.length ? info.matieres.map(subjName).join(" et ") : "Matières du jour à préciser";
       if (s.kind === "chaud") { s.title = "À chaud" + (info.matieres.length ? " · " + info.matieres.map(subjShort).join(" + ") : ""); if (!info.matieres.length) { s.desc = "Matières du jour à préciser : touche le type du jour pour les choisir. " + s.desc; s.needSubjects = true; } }
     }
