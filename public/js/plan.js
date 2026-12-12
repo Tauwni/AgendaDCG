@@ -79,7 +79,9 @@ export function dayInfo(d) {
     const type = rec.t || (base && base.type) || natural;
     let matieres = rec.t ? rec.m : (rec.m || (base && base.matieres));
     if (type === "cours" && !(matieres && matieres.length)) matieres = courseDefaults(wd);
-    return { date: d, wd, type, natural, matieres: matieres || [], locked: !!rec.lk, note: (base && base.note) || "", fromCalendar: !rec.t && !!base, energy: rec.en || null, rec };
+    // Un jour du calendrier peut avoir son propre déroulé (« modele »), tant qu'on n'a pas changé son type à la main.
+    const modele = !rec.t && base && base.modele && C.mod.modeles[base.modele] ? base.modele : null;
+    return { date: d, wd, type, natural, matieres: matieres || [], locked: !!rec.lk, note: (base && base.note) || "", fromCalendar: !rec.t && !!base, energy: rec.en || null, rec, modele };
   });
 }
 export const typeLabel = (info) => TYPES[info.type] || info.type;
@@ -100,7 +102,7 @@ export function buildSlots(d, info) {
   const variants = (C.mod.variantes && C.mod.variantes[String(ph.n)]) || {};
   const out = [], byId = {};
   let prevEnd = null, jour = 0;
-  for (const raw of templateFor(info.type, d)) {
+  for (const raw of info.modele ? C.mod.modeles[info.modele] : templateFor(info.type, d)) {
     if (!raw || !raw.id) continue;
     const pj = raw.parJour ? raw.parJour[wd] || null : null;
     const t = { ...raw, ...(variants[raw.id] || {}), ...(pj || {}) };

@@ -52,9 +52,16 @@
       "date": "2026-12-13",
       "type": "revision",
       "matieres": [
-        "fs"
+        "fi"
       ],
-      "note": "Journée fiscalité : BIC pour le contrôle du 17"
+      "note": "Journée finance : KEV au style du prof, diagnostic rédigé, contrôle du 18. Le fiscal BIC passe lundi et mardi soir.",
+      "modele": "finance13"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "entreprise",
+      "modele": "fiscal14",
+      "note": "Soirée fiscal BIC : le week-end est consacré à la finance."
     },
     {
       "date": "2026-12-16",

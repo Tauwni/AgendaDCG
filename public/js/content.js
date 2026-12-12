@@ -24,7 +24,7 @@ function apply(x) {
   C.index = x.index; C.cal = x.cal; C.mod = x.mod;
   const map = {};
   for (const p of x.cal.plages || []) for (const d of eachDay(p.du, p.au)) map[d] = { type: p.type, matieres: p.matieres || null, note: p.note || "" };
-  for (const j of x.cal.jours || []) map[j.date] = { type: j.type, matieres: j.matieres || null, note: j.note || "" };
+  for (const j of x.cal.jours || []) map[j.date] = { type: j.type, matieres: j.matieres || null, note: j.note || "", modele: j.modele || null };
   C.calMap = map;
   C.rev++;
 }
