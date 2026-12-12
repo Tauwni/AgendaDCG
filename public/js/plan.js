@@ -29,8 +29,8 @@ export const INV_KEYS = [["vu", "Vu en cours"], ["fiche", "Fiche faite"], ["app"
 const RETARD_ORDER = ["fi", "fs", "so", "cp"];
 export function retardTasks() {
   return cached("retard", () => {
-    const inv = S.pref("inventaire", null);
-    if (!inv) return [];
+    // Tout ce qui est dans l'appli a été vu en cours : sans inventaire, tout entre dans la reprise.
+    const inv = S.pref("inventaire", null) || {};
     const out = [];
     for (const m of RETARD_ORDER) for (const u of S.allChapters(m)) {
       // Chapitre absent de l'inventaire (arrivé après, « le prof a avancé ») : il entre dans la reprise dès qu'il est vu en cours.

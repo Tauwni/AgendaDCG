@@ -115,16 +115,15 @@ function retardCard(today) {
       di.matieres.map((m) => { const c = chOf(m); return c ? h("button", { type: "button", class: "link-btn", on: { click: () => { V.rev.ctab = "cours"; go("reviser", { tab: "chapitres", chapter: c.id }); } } }, `Mode cours · ${subjShort(m)} ch. ${c.num || ""}`) : null; }),
       " ", h("button", { type: "button", class: "link-btn", on: { click: () => courseSheet(di.matieres) } }, "Le cours a avancé ?")));
   }
-  if (!filled) parts.push(h("p", { class: "day-note" }, icon("check", 14), "Inventaire de départ à remplir (15 min) pour planifier la reprise de tout le programme. ", h("button", { type: "button", class: "link-btn", on: { click: () => go("plus", { section: "inventaire" }) } }, "Le remplir")));
-  else if (tot) parts.push(h("p", { class: "day-note" }, icon("sync", 14), h("b", null, "Reprise restante : "), Object.entries(mins).map(([m, v]) => `${subjShort(m)} ${fmt(v)}`).join(" · "), " ", h("button", { type: "button", class: "link-btn", on: { click: () => go("plus", { section: "inventaire" }) } }, "Mettre à jour")));
+  if (tot) parts.push(h("p", { class: "day-note" }, icon("sync", 14), h("b", null, "Reprise de tout le programme : "), Object.entries(mins).map(([m, v]) => `${subjShort(m)} ${fmt(v)}`).join(" · "), " ", h("button", { type: "button", class: "link-btn", on: { click: () => go("plus", { section: "inventaire" }) } }, filled ? "Mettre à jour" : "Cocher ce qui est déjà fait")));
   // G3 : des faits et des choix, pas de conseil.
-  const ov = filled ? P.weekOverload() : null;
+  const ov = P.weekOverload();
   if (ov) {
     const lab = (t) => `${subjShort(t.m)} · ${t.u.num ? "ch. " + t.u.num : t.u.titre} · ${t.label.toLowerCase()}`;
     parts.push(h("details", { class: "day-note over" }, h("summary", null, icon("sync", 14), h("b", null, "Reprise cette semaine : "), `${ov.cap ? fmt(ov.cap) : "rien (pas de créneau Reprise libre)"} sur ${fmt(ov.total)} restantes.`),
       ov.next.length ? h("p", { class: "small" }, "Part la semaine prochaine : " + ov.next.map(lab).join(" ; ") + (ov.later > 0 ? ` ; puis ${ov.later} autre${ov.later > 1 ? "s" : ""} tâche${ov.later > 1 ? "s" : ""} après.` : ".")) : null));
   }
-  for (const th of filled ? P.deadlineThreats() : []) {
+  for (const th of P.deadlineThreats()) {
     const act = (k) => { const r = P.threatChoice(th, k); toast(r || "Plus de dimanche libre avant la date limite."); };
     parts.push(h("div", { class: "day-note over" }, icon("flag", 14),
       h("span", null, h("b", null, `Reprise ${subjShort(th.m).toLowerCase()} pas finie à la date limite : `), `${fmtDay(th.lim, { short: true })}${th.shifted ? ` (décalée de ${th.shifted} sem.)` : ""}, il manque ${fmt(th.miss)}. Ton choix :`),
