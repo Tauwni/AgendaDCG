@@ -65,14 +65,20 @@ function nextUp(today) {
   }
   return "";
 }
-/** La ligne « maintenant » du programme : celle en cours, sinon la prochaine, sinon la plus en retard. */
+/** La ligne « maintenant » du programme : celle en cours, sinon la prochaine, sinon la plus en retard.
+ *  On peut revenir sur un créneau d'avant pas fini (V.nowFocus), et un minuteur lancé garde sa ligne. */
 function nowTarget(day, now) {
   const left = day.slots.filter((s) => P.isCounted(s) && !s.v);
   if (!left.length) return null;
   let t = left.find((s) => s.end > now), late = false;
   if (!t) { t = left[0]; late = true; }
-  return { t, late };
+  const cur = t;
+  const pinned = left.find((s) => Timer.isRunning(s.key)) || (V.nowFocus && V.nowFocus.date === day.date ? left.find((s) => s.key === V.nowFocus.key) : null);
+  if (pinned && pinned !== cur) return { t: pinned, late: pinned.end <= now, back: cur, before: null };
+  const before = left.filter((s) => s.start < t.start && s.end <= now);
+  return { t, late, back: null, before: before[before.length - 1] || null };
 }
+const slotTag = (s) => { const u = s.chapter ? S.chapterById(s.chapter) : null; return fh(s.start) + " · " + (u ? "Ch. " + u.num : s.label); };
 /** La ligne « maintenant », dépliée dans le programme : ce qu'il faut faire et les boutons pour le faire. */
 function nowRow(nw, day, today, now) {
   const { t, late } = nw;
@@ -83,7 +89,7 @@ function nowRow(nw, day, today, now) {
   return h("li", { class: `cl-row now-row m-${SUBJECTS.includes(t.subject) ? t.subject : "mix"}${late ? " late" : ""}` },
     h("input", { class: "chk", type: "checkbox", id, checked: false, "aria-label": "Fait : " + t.label, on: { change: (e) => { if (e.target.checked) done(); } } }),
     h("div", { class: "cl-body" },
-      h("p", { class: "now-lab" }, late ? "En retard" : t.start <= now ? "En ce moment" : "Prochaine étape", " · ", fh(t.start), "–", fh(t.end)),
+      h("p", { class: "now-lab" }, nw.back ? "Créneau d'avant" : late ? "En retard" : t.start <= now ? "En ce moment" : "Prochaine étape", " · ", fh(t.start), "–", fh(t.end)),
       h("label", { class: "cl-t now-t", for: id }, dot(t.subject), h("span", { class: "cl-l" }, t.label)),
       t.why ? h("p", { class: "why" }, icon("sync", 13), whyOf(t)) : null,
       h("p", { class: "cl-sub" }, t.ko ? "Version minimum : 5 minutes, ou 10 flashcards. Elle compte comme une séance tenue." : subOf(t, today) || t.desc),
@@ -96,6 +102,8 @@ function nowRow(nw, day, today, now) {
         act && (pa.timer || running) ? h("button", { type: "button", class: "btn sm", on: { click: () => openActivity(act, () => autotestSheet(t)) } }, icon("open", 15), act.view === "chapitre" ? "Ouvrir le chapitre" : "Ouvrir") : null,
         pa.ic !== "check" ? h("button", { type: "button", class: "btn sm", on: { click: done } }, icon("check", 15), "C'est fait") : null,
         h("button", { type: "button", class: "btn sm ghost", on: { click: imprevuSheet } }, icon("bolt", 15), "Imprévu")),
+      nw.before ? h("p", { class: "now-nav" }, h("button", { type: "button", class: "link-btn", on: { click: () => { V.nowFocus = { date: day.date, key: nw.before.key }; render(); } } }, icon("sync", 13), `Revenir au créneau d'avant (${slotTag(nw.before)})`)) : null,
+      nw.back && !running ? h("p", { class: "now-nav" }, h("button", { type: "button", class: "link-btn", on: { click: () => { V.nowFocus = null; render(); } } }, icon("sync", 13), `Revenir au créneau actuel (${slotTag(nw.back)})`)) : null,
       trig ? h("p", { class: "trig" }, h("button", { type: "button", class: "link-btn trig-b", title: "Modifier mes règles de départ", on: { click: () => go("plus", { section: "regle" }) } }, icon("bolt", 13), trig)) : null));
 }
 

@@ -1121,3 +1121,5 @@ svg.curve { width: 100%; max-width: 520px; height: auto; display: block; margin:
 .carte-lv .chip { font-size: 0.72rem; padding: 2px 8px; }
 .carte-lv .chip.auto { font-weight: 800; }
 .carte-grp h4 { margin: 0 0 6px; }
+.now-row .now-nav { margin-top: 8px; font-size: 0.9rem; }
+.now-row .now-nav .link-btn { display: inline-flex; align-items: center; gap: 6px; text-align: left; }
