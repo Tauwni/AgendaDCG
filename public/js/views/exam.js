@@ -109,8 +109,6 @@ export function resultSheet(m0) {
     const dur = h("input", { type: "number", min: "5", max: "300", step: "5", value: String(phaseOf(todayISO()).chronoMin), inputmode: "numeric" });
     const note = h("input", { type: "number", min: "0", max: "20", step: "0.5", inputmode: "decimal", placeholder: "Sur 20" });
     const cond = h("select", null, K.COND.map(([k, t]) => h("option", { value: k }, t)));
-    const full = h("input", { type: "checkbox" });
-    const lost = Object.fromEntries(K.ERR_TAGS.map(([k]) => [k, h("input", { type: "number", min: "0", max: "20", step: "0.5", inputmode: "decimal", placeholder: "0" })]));
     const chBox = h("div", { class: "checklist" });
     let chosen = new Set();
     const drawCh = () => fill(chBox, ...(K.unitsOf(m).length ? K.unitsOf(m).map((u) => h("label", { class: "chk-row" }, h("input", { type: "checkbox", checked: chosen.has(u.id), on: { change: (e) => { if (e.target.checked) chosen.add(u.id); else chosen.delete(u.id); } } }), h("span", null, `Ch. ${u.num} · ${u.titre}`))) : [h("p", { class: "muted small" }, "Aucun chapitre dans cette matière.")]));
@@ -120,15 +118,11 @@ export function resultSheet(m0) {
       h("p", { class: "muted small" }, "Pour un sujet fait sur papier (annale, devoir, examen blanc) : la note compte dans la maîtrise des chapitres et dans tes progrès."),
       field("Sujet", ti), h("div", { class: "grid2" }, field("Matière", ms), field("Date", d)),
       h("div", { class: "grid2" }, field("Durée (min)", dur), field("Note sur 20", note)), field("Conditions", cond),
-      h("label", { class: "chk-row" }, full, h("span", null, "Sujet complet (il compte dans la courbe des notes)")),
-      h("details", { class: "how" }, h("summary", null, "Points perdus par type d'erreur (facultatif)"),
-        h("div", { class: "grid2" }, K.ERR_TAGS.map(([k, t]) => field(t, lost[k])))),
       h("p", { class: "lab" }, "Chapitres concernés"), chBox,
       h("div", { class: "btns" }, h("button", { type: "button", class: "btn primary", on: { click: () => {
         const n = Number(String(note.value).replace(",", "."));
         if (!ti.value.trim() || !(n >= 0 && n <= 20) || note.value === "") { toast("Indique le sujet et une note entre 0 et 20."); return; }
-        K.saveAttempt({ sid: "papier-" + uid(), m, ch: [...chosen], titre: ti.value.trim(), invente: false, papier: true, date: d.value || todayISO(), duree: Number(dur.value) || 0, note: n, sur: 20, cond: cond.value, complet: full.checked || Number(dur.value) >= 180,
-          perdus: Object.fromEntries(Object.entries(lost).map(([k, e]) => [k, Number(String(e.value).replace(",", "."))]).filter(([, v]) => v > 0)) });
+        K.saveAttempt({ sid: "papier-" + uid(), m, ch: [...chosen], titre: ti.value.trim(), invente: false, papier: true, date: d.value || todayISO(), duree: Number(dur.value) || 0, note: n, sur: 20, cond: cond.value });
         close(); toast("Résultat enregistré.");
       } } }, "Enregistrer")),
     ];

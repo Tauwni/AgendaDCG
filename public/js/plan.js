@@ -8,11 +8,11 @@ import { METHODE_EPREUVE } from "./jury.js";
 import { addDaysISO, dowISO, mondayISO, daysBetween, todayISO, nowMin, hm, mm, fh, fmtDay, relDay, sum, eachDay, maxISO, cap, uid, plural, fmtDur, iso, clone } from "./util.js";
 
 const JKEY = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"];
-export const TYPES = { entreprise: "Entreprise", cours: "Cours", revision: "Journée révision", intensif: "Semaine finance", blanc: "Sujet complet", examen: "Examen", conge: "Congé", ferie: "Férié", repos: "Repos", charge: "Période chargée", samedi: "Samedi", dimanche: "Dimanche" };
+export const TYPES = { entreprise: "Entreprise", cours: "Cours", revision: "Journée révision", conge: "Congé", ferie: "Férié", repos: "Repos", charge: "Période chargée", samedi: "Samedi", dimanche: "Dimanche" };
 export const SETTABLE = ["entreprise", "cours", "revision", "conge", "ferie", "repos", "charge"];
 /** Les types de jour qui ont des matières (école, ou journée de révision d'une matière). */
-export const WITH_SUBJECTS = new Set(["cours", "revision", "intensif", "blanc", "examen"]);
-export const KIND_LABEL = { flashcards: "Flashcards", calcul: "Calcul du jour", seance: "Séance", rattrapage: "Rattrapage", devoirs: "Devoirs", exercices: "Exercices", chrono: "Chrono", autotest: "Auto-test", espacee: "Révision espacée", ciblee: "Révision ciblée", annale: "Annale", chaud: "À chaud", carnet: "Carnet d'erreurs", postit: "Préparation", repos: "Repos", mix: "Mix", cas: "Cas d'entrée", info: "" };
+export const WITH_SUBJECTS = new Set(["cours", "revision"]);
+export const KIND_LABEL = { flashcards: "Flashcards", calcul: "Calcul du jour", seance: "Séance", rattrapage: "Rattrapage", devoirs: "Devoirs", exercices: "Exercices", chrono: "Chrono", autotest: "Auto-test", espacee: "Révision espacée", ciblee: "Révision ciblée", annale: "Annale", chaud: "À chaud", carnet: "Carnet d'erreurs", postit: "Préparation", repos: "Repos", info: "" };
 const CARRY = new Set(["seance", "rattrapage", "devoirs", "exercices", "chrono", "espacee", "ciblee", "annale"]);
 const ACTIVE = new Set(["auto", "accepte", "manuel"]);
 export const EVENING = 17 * 60;
@@ -20,106 +20,6 @@ export const DUE_DAYS = 21;
 /** Un chapitre fragile revient en révision 7 jours après, au lieu de 21. */
 export const dueDaysOf = (id) => (K.mastery(id).level === "fragile" ? 7 : DUE_DAYS);
 const mod4 = (n) => ((n % 4) + 4) % 4;
-/** Séance Mix : les deux matières de la semaine (paire : finance + sociétés ; impaire : fiscal + compta). */
-export const mixPair = (d) => { const r = C.mod.mixRotation || [["fi", "so"], ["fs", "cp"]]; return r[((weekIndex(mondayISO(d)) % r.length) + r.length) % r.length].slice(); };
-/** Finance en autonomie : la partie du programme et les dossiers d'annales de la période. */
-export const financePeriod = (d) => ((C.cal && C.cal.financeAutonomie) || []).find((p) => d >= p.du && d <= p.au) || null;
-/** Inventaire de départ (H1) : 4 cases par chapitre. Retard = vu en cours mais pas fiche + applications + annales. */
-export const INV_KEYS = [["vu", "Vu en cours"], ["fiche", "Fiche faite"], ["app", "Applications du prof faites"], ["ann", "Dossiers d'annales faits"]];
-const RETARD_ORDER = ["fi", "fs", "so", "cp"];
-export function retardTasks() {
-  return cached("retard", () => {
-    // Tout ce qui est dans l'appli a été vu en cours : sans inventaire, tout entre dans la reprise.
-    const inv = S.pref("inventaire", null) || {};
-    const out = [];
-    for (const m of RETARD_ORDER) for (const u of S.allChapters(m)) {
-      // Chapitre absent de l'inventaire (arrivé après, « le prof a avancé ») : il entre dans la reprise dès qu'il est vu en cours.
-      const r = inv[u.id] || {};
-      if (u.id in inv ? !r.vu : K.notSeen({ ...u, m })) continue;
-      if (m !== "cp" && !r.fiche) out.push({ m, u, kind: "fiche", label: "Fiche-parcours", min: 45 });
-      if (!r.app) out.push({ m, u, kind: "app", label: "Applications du prof", min: 75 });
-      if (!r.ann) out.push({ m, u, kind: "ann", label: "Dossier d'annale", min: 75 });
-    }
-    return out;
-  });
-}
-/** Répartit les tâches de retard, dans l'ordre (finance, fiscal, sociétés, compta), sur les tampons à venir. */
-export function retardAlloc() {
-  return cached("ralloc", () => {
-    const tasks = retardTasks().map((t) => ({ ...t, key: t.u.id + ":" + t.kind, left: t.min, parts: [] }));
-    const bySlot = {}, queue = {};
-    for (const t of tasks) (queue[t.m] = queue[t.m] || []).push(t);
-    if (!tasks.length) return { bySlot, tasks };
-    // Échéance de chaque matière : sa date limite de couverture (phase 2), sinon la fin de la phase 2.
-    const ph = ((C.cal && C.cal.phases) || []).find((p) => p.limites) || {}, dec = S.pref("limitesDecal", {}) || {};
-    const lim = (m) => addDaysISO((ph.limites || {})[m] || ph.au || objectif(), 7 * (Number(dec[m]) || 0));
-    const left = (m) => sum((queue[m] || []).map((t) => t.left));
-    // Créneau commun (week-end) : la matière la plus pressée = ce qui lui reste rapporté aux jours avant son échéance.
-    const urgent = (d) => SUBJECTS.filter((m) => left(m) > 0).sort((a, b) => left(b) / Math.max(7, daysBetween(d, lim(b))) - left(a) / Math.max(7, daysBetween(d, lim(a))))[0] || null;
-    const cp = controlPlan();
-    const from = viewDay(), to = objectif();
-    for (let d = from; d <= to && tasks.some((t) => t.left > 0); d = addDaysISO(d, 1)) {
-      const { info, slots } = rawDay(d);
-      if (info.type === "repos" || info.locked) continue;
-      for (const s of slots.slice().sort((x, y) => x.start - y.start)) {
-        if (s.removed || s.locked) continue;
-        let m;
-        if (s.spec === "retard") m = urgent(d);
-        // Soirée d'une matière : elle avance la reprise de cette matière, sauf si elle prépare un contrôle.
-        else if (s.reprise && SUBJECTS.includes(s.spec) && !(cp.slots[s.key] && !cp.slots[s.key].ign)) m = left(s.spec) > 0 ? s.spec : null;
-        else continue;
-        let cap = s.dur;
-        const got = [];
-        while (cap > 0 && m) {
-          const t = queue[m].find((x) => x.left > 0);
-          if (!t) { m = s.spec === "retard" ? urgent(d) : null; continue; }
-          const use = Math.min(cap, t.left);
-          t.left -= use; cap -= use; t.parts.push({ d, min: use }); got.push({ t, min: use });
-          if (t.left <= 0) t.end = d;
-        }
-        if (got.length) bySlot[s.key] = got;
-      }
-    }
-    return { bySlot, tasks };
-  });
-}
-/** G3 : le retard dépasse ce que les tampons de la semaine absorbent → ce qui part la semaine suivante. */
-export function weekOverload(monday = mondayISO(viewDay())) {
-  const { tasks } = retardAlloc();
-  if (!tasks.length) return null;
-  const sun = addDaysISO(monday, 6), next = addDaysISO(monday, 7), nsun = addDaysISO(monday, 13);
-  const inWeek = sum(tasks.flatMap((t) => t.parts.filter((p) => p.d >= monday && p.d <= sun).map((p) => p.min)));
-  const total = sum(tasks.map((t) => t.min));
-  if (total <= inWeek) return null;
-  const nextList = tasks.filter((t) => t.parts.some((p) => p.d >= next && p.d <= nsun));
-  return { cap: inWeek, total, next: nextList, later: tasks.filter((t) => !t.end || t.end > nsun).length - nextList.filter((t) => !t.end || t.end > nsun).length };
-}
-/** G3 : dates limites de couverture (phase 2) menacées, avec les heures qui manquent. Rien ne bouge sans choix. */
-export function deadlineThreats(today = viewDay()) {
-  const ph = ((C.cal && C.cal.phases) || []).find((p) => p.limites) || null;
-  if (!ph) return [];
-  const { tasks } = retardAlloc(), dec = S.pref("limitesDecal", {}) || {};
-  const out = [];
-  for (const [m, l] of Object.entries(ph.limites)) {
-    const lim = addDaysISO(l, 7 * (Number(dec[m]) || 0));
-    if (lim < today) continue;
-    const miss = sum(tasks.filter((t) => t.m === m).map((t) => t.min - sum(t.parts.filter((p) => p.d <= lim).map((p) => p.min))));
-    if (miss > 0) out.push({ m, lim, base: l, miss, shifted: Number(dec[m]) || 0 });
-  }
-  return out;
-}
-const nextSundays = (from, until) => { const o = []; let d = addDaysISO(mondayISO(addDaysISO(from, 1)), 6); for (; d <= until; d = addDaysISO(d, 7)) if (d > from) o.push(d); return o; };
-/** Les trois choix de G3, faits par l'utilisateur. */
-export function threatChoice(th, kind) {
-  const today = viewDay();
-  if (kind === "decaler") { const dec = S.pref("limitesDecal", {}) || {}; S.setPref("limitesDecal", { [th.m]: (Number(dec[th.m]) || 0) + 1 }); return "La date limite passe au " + addDaysISO(th.lim, 7).split("-").reverse().join("/") + "."; }
-  const key = kind === "tampon" ? "tamponsPlus" : "mixTampon", cur = S.pref(key, []) || [];
-  const d = nextSundays(today, th.lim).find((x) => !cur.includes(x) && dayInfo(x).type === "dimanche" && (kind === "tampon" || rawDay(x).slots.some((s) => s.id === "d-mix" && !s.removed)));
-  if (!d) return null;
-  Store.patch("prefs", { [key]: cur.concat(d) });
-  return (kind === "tampon" ? "1 h de reprise ajoutée le dimanche " : "Séance Mix remplacée par 45 min de reprise le dimanche ") + d.split("-").reverse().join("/") + ".";
-}
-export const retardMinutes = () => { const o = {}; for (const t of retardTasks()) o[t.m] = (o[t.m] || 0) + t.min; return o; };
 /** Premier jour suivi par Verdict : rien avant n'est compté comme manqué ou en retard. */
 export const firstDay = () => maxISO(maxISO(startDate(), S.pref("premierJour", todayISO())), S.pref("reprise", "") || "0000-00-00");
 /** Le jour que l'appli montre comme « aujourd'hui » : avant le départ, on fait comme si on était déjà au premier jour. */
@@ -156,9 +56,7 @@ export function dayInfo(d) {
     const type = rec.t || (base && base.type) || natural;
     let matieres = rec.t ? rec.m : (rec.m || (base && base.matieres));
     if (type === "cours" && !(matieres && matieres.length)) matieres = courseDefaults(wd);
-    // Un jour du calendrier peut avoir son propre déroulé (« modele »), tant qu'on n'a pas changé son type à la main.
-    const modele = !rec.t && base && base.modele && C.mod.modeles[base.modele] ? base.modele : null;
-    return { date: d, wd, type, natural, matieres: matieres || [], locked: !!rec.lk, note: (base && base.note) || "", fromCalendar: !rec.t && !!base, energy: rec.en || null, rec, modele };
+    return { date: d, wd, type, natural, matieres: matieres || [], locked: !!rec.lk, note: (base && base.note) || "", fromCalendar: !rec.t && !!base, energy: rec.en || null, rec };
   });
 }
 export const typeLabel = (info) => TYPES[info.type] || info.type;
@@ -167,9 +65,7 @@ export const typeLabel = (info) => TYPES[info.type] || info.type;
 export const templateKey = (type) => (C.mod.alias && C.mod.alias[type]) || type;
 export function templateFor(type, d) {
   const key = templateKey(type), vers = S.tplVersions();
-  // Nouveaux modèles (programme v12) : une semaine type enregistrée avant leur date ne s'applique plus après.
-  const dep = C.mod.depuis && d >= C.mod.depuis ? C.mod.depuis : "";
-  const dates = Object.keys(vers).filter((k) => k <= d && k >= dep && vers[k] && vers[k][key] !== undefined).sort();
+  const dates = Object.keys(vers).filter((k) => k <= d && vers[k] && vers[k][key] !== undefined).sort();
   const v = dates.length ? vers[dates[dates.length - 1]][key] : null;
   return Array.isArray(v) ? v : (C.mod.modeles[key] || []);
 }
@@ -179,12 +75,7 @@ export function buildSlots(d, info) {
   const variants = (C.mod.variantes && C.mod.variantes[String(ph.n)]) || {};
   const out = [], byId = {};
   let prevEnd = null, jour = 0;
-  const base = info.modele ? C.mod.modeles[info.modele] : templateFor(info.type, d);
-  // Choix faits pour tenir une date limite (G3) : un tampon de plus le dimanche, ou la séance Mix remplacée par un tampon.
-  const plus = info.type === "dimanche" && (S.pref("tamponsPlus", []) || []).includes(d) ? [{ id: "t-plus", type: "rattrapage", debut: "14:00", duree: 60, matiere: "retard", titre: "Reprise du programme (en plus)", desc: "Ajouté pour tenir une date limite de couverture.", noyau: true }] : [];
-  const mixT = (S.pref("mixTampon", []) || []).includes(d);
-  for (const raw0 of base.concat(plus)) {
-    const raw = mixT && raw0 && raw0.id === "d-mix" ? { ...raw0, type: "rattrapage", matiere: "retard", titre: "Reprise du programme (à la place de la séance Mix)", desc: "Choisi pour tenir une date limite de couverture." } : raw0;
+  for (const raw of templateFor(info.type, d)) {
     if (!raw || !raw.id) continue;
     const pj = raw.parJour ? raw.parJour[wd] || null : null;
     const t = { ...raw, ...(variants[raw.id] || {}), ...(pj || {}) };
@@ -201,12 +92,12 @@ export function buildSlots(d, info) {
     } else start = hm(t.debut || "00:00");
     const end = t.fin ? Math.max(start, hm(t.fin)) : start + dur;
     // Un créneau retiré ce jour-là ne laisse pas de trou : ceux qui le suivent démarrent à sa place.
-    if (skip || (t.matiere === "jour" && info.type === "examen" && !info.matieres.length)) { byId[t.id] = { end: start }; continue; }
+    if (skip) { byId[t.id] = { end: start }; continue; }
     const s = {
       id: t.id, date: d, key: d + "|" + t.id, start, end, dur: t.info ? Math.max(0, end - start) : dur,
-      kind: t.info ? "info" : t.type || "seance", info: !!t.info, spec: t.matiere === "jour" ? (info.matieres.length ? info.matieres[jour++ % info.matieres.length] : info.type === "examen" ? "aucun" : "faible") : t.matiere || "", subject: "",
+      kind: t.info ? "info" : t.type || "seance", info: !!t.info, spec: t.matiere === "jour" ? (info.matieres.length ? info.matieres[jour++ % info.matieres.length] : "faible") : t.matiere || "", subject: "",
       title: t.titre === "phase" ? ph.chrono : t.titre || "", desc: t.desc === "phase" ? ph.chronoDesc : t.desc || "",
-      core: !!t.noyau, reprise: !!t.reprise, heavy: !!t.lourd, min5: !!t.min5, opt: !!t.opt, notePh: t.note || "", src: "modele", locked: !!t.lk, perDay: !!pj,
+      core: !!t.noyau, heavy: !!t.lourd, min5: !!t.min5, opt: !!t.opt, notePh: t.note || "", src: "modele", locked: !!t.lk, perDay: !!pj,
     };
     out.push(s); byId[s.id] = s; prevEnd = s.end;
   }
@@ -512,8 +403,6 @@ export function controlPlan() {
       if (daysBetween(c.date, today) > 60) continue;
       const type = ctrlType(c), pr = prepOf(c), created = createdISO(c), cts = createdTs(c);
       const w0 = maxISO(maxISO(addDaysISO(c.date, -pr.days), created), firstDay()), w1 = addDaysISO(c.date, -1);
-      // Une séance d'une matière qui a elle-même un contrôle proche reste à cette matière.
-      const busySubj = new Set(allControls().filter((x) => x.id !== c.id && ctrlType(x) !== "devoir" && x.date >= today && daysBetween(today, x.date) <= 14).map((x) => x.m));
       const cands = [];
       let extra = 0;
       for (const d of eachDay(w0, w1)) {
@@ -528,7 +417,7 @@ export function controlPlan() {
           // La veille d'un contrôle, le créneau des devoirs de la soirée sert à le préparer.
           const eve = type !== "devoir" && d === w1 && s.kind === "devoirs";
           // Dans la dernière semaine, un créneau d'une autre matière peut aussi servir (le week-end surtout).
-          const near = type !== "devoir" && info.type !== "revision" && PREP_KINDS.has(s.kind) && daysBetween(d, c.date) <= 7 && !(SUBJECTS.includes(s.spec) && s.spec !== c.m && busySubj.has(s.spec));
+          const near = type !== "devoir" && info.type !== "revision" && PREP_KINDS.has(s.kind) && daysBetween(d, c.date) <= 7;
           if (!eve && !PREP_KINDS.has(s.kind) && !(type === "devoir" && s.kind === "devoirs") && !(pr.perDay > 1 && BIG_KINDS.has(s.kind))) continue;
           if (!eve && !near && s.spec !== "rot" && s.spec !== c.m && !(type === "devoir" && s.kind === "devoirs") && !(pr.perDay > 1 && BIG_KINDS.has(s.kind))) continue;
           const ck = (info.rec.c || {})[s.id];
@@ -728,20 +617,11 @@ export function planDay(d) {
         const p = spacedPick(d);
         s.subject = p.subject; s.chapter = p.chapter ? p.chapter.id : null; s.spaced = p;
       } else if (s.spec === "cours") { s.subject = "mix"; s.subjects = info.matieres.slice(); }
-      else if (s.spec === "mixsem") { s.subject = "mix"; s.subjects = mixPair(d); s.title = "Séance Mix · " + s.subjects.map(subjShort).join(" + "); }
-      else if (s.spec === "demain") { const n = dayInfo(addDaysISO(d, 1)); s.subject = "mix"; s.subjects = n.type === "cours" ? n.matieres.slice() : []; if (s.subjects.length) s.title += " · " + s.subjects.map(subjShort).join(" + "); else s.removed = true; }
-      else if (s.spec === "retard") { const got = retardAlloc().bySlot[s.key] || [], t = got.length ? got[0].t : null; if (got.length > 1) s.retardMore = got.slice(1).map((x) => x.t); s.subject = t ? t.m : "mix"; if (t) { s.chapter = t.u.id; s.retard = t; const lab = (x) => `${x.label} · ${subjShort(x.m)} · ${x.u.num ? "Ch. " + x.u.num + " · " : ""}${x.u.titre}`; s.desc = lab(t) + (s.retardMore ? ", puis " + s.retardMore.map(lab).join(", puis ") : "") + `. ${s.desc}`; } }
       else if (s.spec === "faible") { const w = weakPick(d, slots.indexOf(s)); s.subject = w ? w.m : "mix"; }
       else s.subject = s.spec || "";
       // Contrôle à venir : cette séance le prépare (matière du contrôle, chapitre le plus fragile)
       const pp = cp.slots[s.key];
       if (pp && !pp.ign && !info.locked && !s.locked && !s.removed && s.src === "modele") applyPrep(s, pp);
-      // Soirée de la matière : la reprise du programme passe avant (sauf contrôle à préparer).
-      else if (s.reprise && s.src === "modele" && !s.removed && !s.locked && !s.userSubject && retardAlloc().bySlot[s.key]) {
-        const got = retardAlloc().bySlot[s.key], t = got[0].t, lab = (x) => `${x.label} · ${x.u.num ? "ch. " + x.u.num + " · " : ""}${x.u.titre}`;
-        s.subject = t.m; s.chapter = t.u.id; s.retard = t; s.title = "Reprise · " + subjShort(t.m);
-        s.desc = lab(t) + (got.length > 1 ? ", puis " + got.slice(1).map((x) => lab(x.t)).join(", puis ") : "") + ". Fiche refaite sans le cours, puis l'exercice sans le corrigé.";
-      }
       // Journée de révision sans contrôle à préparer : chaque séance prend un point faible de la matière.
       else if (info.type === "revision" && s.kind === "ciblee" && s.src === "modele" && !s.removed && !s.locked) applyWeak(s, weakPick(d, slots.indexOf(s), SUBJECTS.includes(s.subject) ? s.subject : null));
       // Créneau libéré par un devoir (ou une préparation) fini en avance : créneau « Devoirs » ou séance de préparation rendue.
@@ -765,10 +645,6 @@ export function planDay(d) {
         s.desc = "Mode examens : une question déjà tombée en temps limité, puis la correction en rouge. Pas de nouveau chapitre.";
         if (!s.why) s.why = "Mode examens : J-" + daysBetween(d, objectif());
       }
-      if (s.id === "ex" && info.type === "examen") { const e = ((C.cal && C.cal.epreuves) || []).find((x) => x.date === d); if (e) { s.title = `Examen ${e.ue || ""} · ${subjName(e.m)}`; s.desc = "9h30-12h30. Lis tout le sujet 10 min sans écrire, 9 min par point, garde 10 min pour relire."; s.spec = e.m; } }
-      if (s.id === "b1" && info.type === "blanc" && info.note) s.title = "Sujet complet · " + info.note;
-      // Finance en autonomie (D5) : la partie du programme et ses dossiers d'annales.
-      if (s.subject === "fi" && !s.prep && !s.retard && ["seance", "annale"].includes(s.kind) && s.src === "modele") { const fp = financePeriod(d); if (fp) { s.finance = fp; s.desc = `${fp.partie} : ${fp.detail}. Dossiers : ${fp.dossiers.join(" · ")}. ${s.kind === "annale" ? "9 min par point, puis la correction." : "Puis le dossier d'annale correspondant."}`; } }
       if (s.id === "ecole" && info.type === "cours") s.desc = info.matieres.length ? info.matieres.map(subjName).join(" et ") : "Matières du jour à préciser";
       if (s.kind === "chaud") { s.title = "À chaud" + (info.matieres.length ? " · " + info.matieres.map(subjShort).join(" + ") : ""); if (!info.matieres.length) { s.desc = "Matières du jour à préciser : touche le type du jour pour les choisir. " + s.desc; s.needSubjects = true; } }
     }

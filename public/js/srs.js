@@ -7,9 +7,7 @@ import { todayISO, addDaysISO, daysBetween, clamp, uid } from "./util.js";
 
 const EMPTY = Object.freeze({});
 export const GRADES = [["0", "À revoir"], ["1", "Difficile"], ["2", "Bien"], ["3", "Facile"]];
-// Types d'erreur (v12) : les clés « regle » et « calcul » sont reprises ; les anciennes restent lisibles.
-export const ERR_TAGS = [["regle", "Règle oubliée"], ["condition", "Mauvaise condition"], ["calcul", "Erreur de calcul"], ["conclusion", "Pas de conclusion"], ["commentaire", "Commentaire vide ou hors sujet"]];
-export const ERR_LABELS = [...ERR_TAGS, ["methode", "Méthode ou formule"], ["enonce", "Piège d'énoncé"]];
+export const ERR_TAGS = [["calcul", "Calcul"], ["methode", "Méthode ou formule"], ["enonce", "Piège d'énoncé"], ["regle", "Règle ou article"]];
 export const COND = [["chrono", "Chrono, conditions d'examen"], ["libre", "Sans limite de temps"], ["cours", "Avec le cours"]];
 
 /* ---------- Mémo : recalculé à chaque changement de données ou de contenu ---------- */
@@ -242,7 +240,7 @@ export function expressPile(chapters, max = 25) {
       sc += 4 * Math.min(3, st.l || 0) + (st.g === 0 ? 4 : st.g === 1 ? 2 : 0) + (st.d && st.d <= today ? 2 : 0);
       if (!sc && (st.i || 0) >= 14) continue; // bien sue : pas besoin ce soir
     } else sc += 1;
-    if (tombe) sc += 2 + (Array.isArray(c.tombe) ? Math.min(4, c.tombe.length) : 1); // tombé plusieurs fois : encore plus tôt
+    if (tombe) sc += 3;
     list.push({ c, sc });
   }
   list.sort((a, b) => b.sc - a.sc);
@@ -261,7 +259,7 @@ export function pile(opts = {}) {
     if (!all && c.niveau === "bonus" && !bonusOpen(c.ch || c.chapter)) continue;
     const st = cardState(c.m, c.id);
     const cs = S.chapState(c.ch || c.chapter).s || 0;
-    const pr = (justSeen(unitOf(c)) ? 3 : 0) + (c.tombe ? 1 + (Array.isArray(c.tombe) ? Math.min(4, c.tombe.length) : 1) : 0) + (ctrl.has(c.ch) || ctrl.has(c.chapter) ? 2 : 0) + (cs === 1 ? 2 : 0) + (c.niveau === "bonus" ? -1 : 0);
+    const pr = (justSeen(unitOf(c)) ? 3 : 0) + (c.tombe ? 2 : 0) + (ctrl.has(c.ch) || ctrl.has(c.chapter) ? 2 : 0) + (cs === 1 ? 2 : 0) + (c.niveau === "bonus" ? -1 : 0);
     if (seen(st)) { if (st.d && st.d <= today) due.push({ c, pr, late: daysBetween(st.d, today) }); else if (all) rest.push({ c, pr, d: st.d || "" }); }
     else fresh.push({ c, pr });
   }

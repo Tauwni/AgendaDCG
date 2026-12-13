@@ -24,7 +24,7 @@ function apply(x) {
   C.index = x.index; C.cal = x.cal; C.mod = x.mod;
   const map = {};
   for (const p of x.cal.plages || []) for (const d of eachDay(p.du, p.au)) map[d] = { type: p.type, matieres: p.matieres || null, note: p.note || "" };
-  for (const j of x.cal.jours || []) map[j.date] = { type: j.type, matieres: j.matieres || null, note: j.note || "", modele: j.modele || null };
+  for (const j of x.cal.jours || []) map[j.date] = { type: j.type, matieres: j.matieres || null, note: j.note || "" };
   C.calMap = map;
   C.rev++;
 }
@@ -120,7 +120,7 @@ export function phaseOf(d) {
   for (const p of ph) if (d >= p.du && d <= p.au) return p;
   return d < ph[0].du ? ph[0] : ph[ph.length - 1];
 }
-export const objectif = () => (C.cal && C.cal.objectif) || "2027-06-01";
+export const objectif = () => (C.cal && C.cal.objectif) || "2027-05-20";
 /** Mode examens : les 15 jours avant la première épreuve, plus de nouveau chapitre ni de nouvelle carte, seulement des annales et du déjà tombé. */
 export function examWindow() {
   const ds = ((C.cal && C.cal.epreuves) || []).map((e) => e.date).filter(Boolean).sort();

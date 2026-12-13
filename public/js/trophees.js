@@ -6,7 +6,6 @@ import * as S from "./state.js";
 import * as K from "./srs.js";
 import * as P from "./plan.js";
 import * as X from "./calcul.js";
-import * as Carte from "./carte.js";
 import { C, SUBJECTS, subjName } from "./content.js";
 import { todayISO, addDaysISO, maxISO, eachDay, mondayISO } from "./util.js";
 
@@ -112,7 +111,7 @@ export const LIST = [
   { id: "calc-serie-30", tier: "or", g: "calc", titre: "Un mois de calcul", desc: "Le calcul du jour fait 30 jours de suite.", prog: (x) => pr(x.calcBest, 30) },
   { id: "calc-100", tier: "or", g: "calc", titre: "Calculateur de l'UE4", desc: "100 calculs du jour justes.", prog: (x) => pr(x.calcOk, 100) },
 ];
-export const PLATINE = { id: "platine", tier: "platine", g: "gavel", titre: "Verdict : prêt", desc: "Tous les autres trophées obtenus et 100 % de la Carte du programme au niveau Maîtrisé : prêt pour le 24 mai." };
+export const PLATINE = { id: "platine", tier: "platine", g: "gavel", titre: "Verdict : prêt", desc: "Tous les autres trophées obtenus : prêt pour le 20 mai." };
 
 export const unlocked = () => Store.get("tro").u || {};
 export function status() {
@@ -130,8 +129,7 @@ export function tick() {
   const today = todayISO(), add = {};
   for (const r of fresh) add[r.id] = today;
   const allDone = s.rows.every((r) => r.done || add[r.id]);
-  // Platine : tous les trophées et toute la Carte du programme au niveau « Maîtrisé ».
-  if (allDone && Carte.ready() && !s.plat.done) { add.platine = today; fresh.push(s.plat); }
+  if (allDone && !s.plat.done) { add.platine = today; fresh.push(s.plat); }
   if (fresh.length) Store.patch("tro", { u: add });
   return fresh;
 }

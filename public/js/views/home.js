@@ -13,7 +13,6 @@ import { motivation } from "../phrases.js";
 import { startDate } from "../content.js";
 import { V, go, openActivity, render } from "./shared.js";
 import { openStudy } from "./cards.js";
-import { courseSheet } from "./parts.js";
 import { startSlot, imprevuSheet, dot, autotestSheet, controlSheet, primaryOf, hintFor, chLab, saveControlNote, undoControlNote, isLate, afterCheck, expressFor, offerBox, slotChapter, whyOf } from "./parts.js";
 
 export function examDates() {
@@ -35,12 +34,12 @@ function examChips(today) {
   return h("div", { class: "exams" }, mode, exams.map((e) => h("span", { class: "exam-chip m-" + e.m }, dot(e.m), `${subjShort(e.m)} · J-${daysBetween(today, e.date)}${e.provisoire ? " (prov.)" : ""}`)));
 }
 function hero(today) {
-  const first = examWindow().first, left = Math.max(0, daysBetween(today, first)), firstTxt = fmtDay(first, { weekday: false });
+  const left = Math.max(0, daysBetween(today, objectif()));
   const ph = phaseOf(today), prog = P.programme();
   return h("section", { class: "hero" },
     h("div", { class: "hero-l" },
       h("p", { class: "hero-ph" }, ph.nom + " · " + ph.court.toLowerCase()),
-      h("div", { class: "cd" }, h("b", null, String(left)), h("span", null, left > 1 ? `jours avant le ${firstTxt}` : left === 1 ? `jour avant le ${firstTxt}` : "C'est le jour J")),
+      h("div", { class: "cd" }, h("b", null, String(left)), h("span", null, left > 1 ? "jours avant le 20 mai" : left === 1 ? "jour avant le 20 mai" : "C'est le jour J")),
       h("p", { class: "hero-q" }, motivation(today)),
       examChips(today)),
     h("div", { class: "hero-r" }, ring(prog.pct, 132, 11, `${prog.learned} chapitres appris sur ${prog.total}`, `${prog.learned}/${prog.total} appris`)));
@@ -65,20 +64,14 @@ function nextUp(today) {
   }
   return "";
 }
-/** La ligne « maintenant » du programme : celle en cours, sinon la prochaine, sinon la plus en retard.
- *  On peut revenir sur un créneau d'avant pas fini (V.nowFocus), et un minuteur lancé garde sa ligne. */
+/** La ligne « maintenant » du programme : celle en cours, sinon la prochaine, sinon la plus en retard. */
 function nowTarget(day, now) {
   const left = day.slots.filter((s) => P.isCounted(s) && !s.v);
   if (!left.length) return null;
   let t = left.find((s) => s.end > now), late = false;
   if (!t) { t = left[0]; late = true; }
-  const cur = t;
-  const pinned = left.find((s) => Timer.isRunning(s.key)) || (V.nowFocus && V.nowFocus.date === day.date ? left.find((s) => s.key === V.nowFocus.key) : null);
-  if (pinned && pinned !== cur) return { t: pinned, late: pinned.end <= now, back: cur, before: null };
-  const before = left.filter((s) => s.start < t.start && s.end <= now);
-  return { t, late, back: null, before: before[before.length - 1] || null };
+  return { t, late };
 }
-const slotTag = (s) => { const u = s.chapter ? S.chapterById(s.chapter) : null; return fh(s.start) + " · " + (u ? "Ch. " + u.num : s.label); };
 /** La ligne « maintenant », dépliée dans le programme : ce qu'il faut faire et les boutons pour le faire. */
 function nowRow(nw, day, today, now) {
   const { t, late } = nw;
@@ -89,7 +82,7 @@ function nowRow(nw, day, today, now) {
   return h("li", { class: `cl-row now-row m-${SUBJECTS.includes(t.subject) ? t.subject : "mix"}${late ? " late" : ""}` },
     h("input", { class: "chk", type: "checkbox", id, checked: false, "aria-label": "Fait : " + t.label, on: { change: (e) => { if (e.target.checked) done(); } } }),
     h("div", { class: "cl-body" },
-      h("p", { class: "now-lab" }, nw.back ? "Créneau d'avant" : late ? "En retard" : t.start <= now ? "En ce moment" : "Prochaine étape", " · ", fh(t.start), "–", fh(t.end)),
+      h("p", { class: "now-lab" }, late ? "En retard" : t.start <= now ? "En ce moment" : "Prochaine étape", " · ", fh(t.start), "–", fh(t.end)),
       h("label", { class: "cl-t now-t", for: id }, dot(t.subject), h("span", { class: "cl-l" }, t.label)),
       t.why ? h("p", { class: "why" }, icon("sync", 13), whyOf(t)) : null,
       h("p", { class: "cl-sub" }, t.ko ? "Version minimum : 5 minutes, ou 10 flashcards. Elle compte comme une séance tenue." : subOf(t, today) || t.desc),
@@ -102,45 +95,7 @@ function nowRow(nw, day, today, now) {
         act && (pa.timer || running) ? h("button", { type: "button", class: "btn sm", on: { click: () => openActivity(act, () => autotestSheet(t)) } }, icon("open", 15), act.view === "chapitre" ? "Ouvrir le chapitre" : "Ouvrir") : null,
         pa.ic !== "check" ? h("button", { type: "button", class: "btn sm", on: { click: done } }, icon("check", 15), "C'est fait") : null,
         h("button", { type: "button", class: "btn sm ghost", on: { click: imprevuSheet } }, icon("bolt", 15), "Imprévu")),
-      nw.before ? h("p", { class: "now-nav" }, h("button", { type: "button", class: "link-btn", on: { click: () => { V.nowFocus = { date: day.date, key: nw.before.key }; render(); } } }, icon("sync", 13), `Revenir au créneau d'avant (${slotTag(nw.before)})`)) : null,
-      nw.back && !running ? h("p", { class: "now-nav" }, h("button", { type: "button", class: "link-btn", on: { click: () => { V.nowFocus = null; render(); } } }, icon("sync", 13), `Revenir au créneau actuel (${slotTag(nw.back)})`)) : null,
       trig ? h("p", { class: "trig" }, h("button", { type: "button", class: "link-btn trig-b", title: "Modifier mes règles de départ", on: { click: () => go("plus", { section: "regle" }) } }, icon("bolt", 13), trig)) : null));
-}
-
-/** Retard restant (H3) et note du jour (rappels du calendrier), en une ligne. */
-function retardCard(today) {
-  const note = (P.dayInfo(today).note || "").trim();
-  const filled = Object.keys(S.pref("inventaire", null) || {}).length > 0;
-  const mins = P.retardMinutes(), tot = Object.values(mins).reduce((a, b) => a + b, 0);
-  const fmt = (m) => (m >= 60 ? Math.floor(m / 60) + " h" + (m % 60 ? " " + String(m % 60).padStart(2, "0") : "") : m + " min");
-  const parts = [];
-  if (note) parts.push(h("p", { class: "day-note" }, icon("flag", 14), note));
-  // Jour de cours (A5) : le Mode cours du chapitre en cours, et « le cours a avancé ».
-  const di = P.dayInfo(today);
-  if (di.type === "cours" && di.matieres.length) {
-    const chOf = (m) => { const lim = K.courseLimit(m), u = lim ? S.chapterById(lim) : null; return u ? (u.parent ? S.chapterById(u.parent) : u) : P.nextChapter(m); };
-    parts.push(h("p", { class: "day-note" }, icon("book", 14), h("b", null, "Cours aujourd'hui : "),
-      di.matieres.map((m) => { const c = chOf(m); return c ? h("button", { type: "button", class: "link-btn", on: { click: () => { V.rev.ctab = "cours"; go("reviser", { tab: "chapitres", chapter: c.id }); } } }, `Mode cours · ${subjShort(m)} ch. ${c.num || ""}`) : null; }),
-      " ", h("button", { type: "button", class: "link-btn", on: { click: () => courseSheet(di.matieres) } }, "Le cours a avancé ?")));
-  }
-  if (tot) parts.push(h("p", { class: "day-note" }, icon("sync", 14), h("b", null, "Reprise de tout le programme : "), Object.entries(mins).map(([m, v]) => `${subjShort(m)} ${fmt(v)}`).join(" · "), " ", h("button", { type: "button", class: "link-btn", on: { click: () => go("plus", { section: "inventaire" }) } }, filled ? "Mettre à jour" : "Cocher ce qui est déjà fait")));
-  // G3 : des faits et des choix, pas de conseil.
-  const ov = P.weekOverload();
-  if (ov) {
-    const lab = (t) => `${subjShort(t.m)} · ${t.u.num ? "ch. " + t.u.num : t.u.titre} · ${t.label.toLowerCase()}`;
-    parts.push(h("details", { class: "day-note over" }, h("summary", null, icon("sync", 14), h("b", null, "Reprise cette semaine : "), `${ov.cap ? fmt(ov.cap) : "rien (pas de créneau Reprise libre)"} sur ${fmt(ov.total)} restantes.`),
-      ov.next.length ? h("p", { class: "small" }, "Part la semaine prochaine : " + ov.next.map(lab).join(" ; ") + (ov.later > 0 ? ` ; puis ${ov.later} autre${ov.later > 1 ? "s" : ""} tâche${ov.later > 1 ? "s" : ""} après.` : ".")) : null));
-  }
-  for (const th of P.deadlineThreats()) {
-    const act = (k) => { const r = P.threatChoice(th, k); toast(r || "Plus de dimanche libre avant la date limite."); };
-    parts.push(h("div", { class: "day-note over" }, icon("flag", 14),
-      h("span", null, h("b", null, `Reprise ${subjShort(th.m).toLowerCase()} pas finie à la date limite : `), `${fmtDay(th.lim, { short: true })}${th.shifted ? ` (décalée de ${th.shifted} sem.)` : ""}, il manque ${fmt(th.miss)}. Ton choix :`),
-      h("div", { class: "btns" },
-        h("button", { type: "button", class: "btn sm", on: { click: () => act("tampon") } }, "1 h de reprise en plus le dimanche"),
-        h("button", { type: "button", class: "btn sm", on: { click: () => act("mix") } }, "Alléger une séance Mix (cartes)"),
-        h("button", { type: "button", class: "btn sm ghost", on: { click: () => act("decaler") } }, "Décaler la date d'une semaine"))));
-  }
-  return parts.length ? h("div", { class: "day-notes" }, parts) : null;
 }
 
 function adjustCard() {
@@ -364,7 +319,7 @@ export function forecastCard(today) {
   if (f.done) line = "Tous les chapitres listés sont appris.";
   else if (f.wait) line = `Prévision disponible dans ${plural(f.wait, "jour")} : il faut une semaine de rythme.`;
   else if (!f.perWeek) line = `${plural(f.remaining, "chapitre vu", "chapitres vus")} en cours à travailler. Passe-les « Appris » dans Réviser au fil des séances pour obtenir une prévision.`;
-  else line = `À ce rythme (${f.perWeek.toFixed(1).replace(".", ",")} chapitre par semaine), programme appris le ${fmtDay(f.finish, { weekday: false })} : ${f.margin >= 0 ? plural(f.margin, "jour") + " d'avance" : plural(-f.margin, "jour") + " de retard"} sur la première épreuve.`;
+  else line = `À ce rythme (${f.perWeek.toFixed(1).replace(".", ",")} chapitre par semaine), programme appris le ${fmtDay(f.finish, { weekday: false })} : ${f.margin >= 0 ? plural(f.margin, "jour") + " d'avance" : plural(-f.margin, "jour") + " de retard"} sur le 20 mai.`;
   const ctrls = P.upcomingControls(today).filter((c) => daysBetween(today, c.date) > P.prepOf(c).days).slice(0, 2);
   const cu = P.catchUp(today);
   const goal = !f.done && cu.remaining ? `Pour être à jour avant les épreuves blanches (${fmtDay(cu.target, { weekday: false })}) : ${String(Math.ceil(cu.perWeek * 10) / 10).replace(".", ",")} chapitre${cu.perWeek > 1 ? "s" : ""} par semaine, en commençant par ceux qui tombent le plus.` : null;
@@ -374,8 +329,7 @@ export function forecastCard(today) {
     goal ? h("p", { class: "muted small" }, goal) : null,
     w ? h("p", { class: "note-warm" }, `Semaine du ${fmtDay(wMon, { short: true, weekday: false })} : ${fmtDur(w.load)} prévues, au-dessus de ${w.rythme ? "ton rythme (" + fmtDur(w.avg) + " par semaine)" : "la semaine type"}. Allège-la avant qu'elle commence : Imprévu, période chargée ou congé.`) : null,
     ctrls.map((c) => h("button", { type: "button", class: "chip-btn", on: { click: () => controlSheet(c) } }, icon("flag", 14), `${P.ctrlName(c)} de ${subjShort(c.m).toLowerCase()} ${relDay(c.date)} (J-${daysBetween(today, c.date)})`)),
-    h("button", { type: "button", class: "link-btn", on: { click: () => controlSheet(null) } }, "+ Ajouter un contrôle, un DST ou un examen blanc"),
-    h("button", { type: "button", class: "link-btn", on: { click: () => courseSheet(SUBJECTS) } }, "Le prof a avancé"));
+    h("button", { type: "button", class: "link-btn", on: { click: () => controlSheet(null) } }, "+ Ajouter un contrôle, un DST ou un examen blanc"));
 }
 
 export default function home() {
@@ -386,7 +340,6 @@ export default function home() {
     pre ? null : energyBanner(day, now),
     repriseCard(),
     pre ? null : recapCard(real, now),
-    retardCard(real),
     gradeCards(today),
     // Le programme du jour, avec la ligne « maintenant » dépliée (ex-carte « Prochaine étape »).
     dayBlock(today, now),
