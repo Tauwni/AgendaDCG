@@ -1,0 +1,990 @@
+{
+ "maj": "2026-12-18",
+ "matieres": [
+  {
+   "id": "so",
+   "ue": "UE 2",
+   "nom": "Droit des sociétés",
+   "court": "Sociétés",
+   "rangement": "forme juridique",
+   "themes": [
+    {
+     "id": "so-tc",
+     "nom": "Tronc commun du contrat de société",
+     "ordre": 1,
+     "chapitres": [
+      {
+       "id": "so-tc-01",
+       "num": "1",
+       "titre": "La notion de société",
+       "ordre": 1,
+       "ordreCours": 1,
+       "vu": true,
+       "contenu": true
+      },
+      {
+       "id": "so-tc-02",
+       "num": "2",
+       "titre": "La société-contrat",
+       "ordre": 2,
+       "ordreCours": 2,
+       "vu": true,
+       "contenu": true
+      },
+      {
+       "id": "so-tc-03",
+       "num": "3.1",
+       "titre": "La naissance de la société",
+       "ordre": 3,
+       "ordreCours": 3,
+       "vu": true,
+       "contenu": true
+      },
+      {
+       "id": "so-tc-04",
+       "num": "3.2",
+       "titre": "Le fonctionnement : dirigeants et associés",
+       "ordre": 4,
+       "ordreCours": 4,
+       "vu": true,
+       "contenu": true
+      },
+      {
+       "id": "so-tc-05",
+       "num": "3.3",
+       "titre": "Les contrôles de la société (AMF hors programme 2027)",
+       "ordre": 5,
+       "ordreCours": 5,
+       "vu": true,
+       "contenu": true
+      },
+      {
+       "id": "so-tc-06",
+       "num": "4",
+       "titre": "La société sans personnalité juridique (SEP, société créée de fait)",
+       "ordre": 6,
+       "ordreCours": 7,
+       "vu": true,
+       "contenu": true
+      }
+     ]
+    },
+    {
+     "id": "so-sarl",
+     "nom": "SARL et EURL",
+     "ordre": 2,
+     "chapitres": [
+      {
+       "id": "so-sarl-01",
+       "num": "5",
+       "titre": "La SARL",
+       "ordre": 1,
+       "ordreCours": 8,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "so-sarl-02",
+       "num": "6",
+       "titre": "L'EURL",
+       "ordre": 2,
+       "ordreCours": 9,
+       "vu": true,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "so-sa",
+     "nom": "SA",
+     "ordre": 3,
+     "contenu": true,
+     "chapitres": [
+      {
+       "id": "so-sa-01",
+       "num": "7.1",
+       "titre": "Présentation et constitution de la SA (règles communes)",
+       "ordre": 1,
+       "ordreCours": 10,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "so-sa-02",
+       "num": "7.2",
+       "titre": "La SA classique : conseil d'administration et direction générale",
+       "ordre": 2,
+       "ordreCours": 11,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "so-sa-03",
+       "num": "7.3",
+       "titre": "La SA moderne : directoire et conseil de surveillance",
+       "ordre": 3,
+       "ordreCours": 12,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "so-sa-04",
+       "num": "7.4",
+       "titre": "Les droits des actionnaires (règles communes)",
+       "ordre": 4,
+       "ordreCours": 13,
+       "vu": true,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "so-sas",
+     "nom": "SAS et SASU",
+     "ordre": 4,
+     "chapitres": [
+      {
+       "id": "so-sas-01",
+       "num": "8",
+       "titre": "La SAS",
+       "ordre": 1,
+       "ordreCours": 15,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "so-sas-02",
+       "num": "9",
+       "titre": "La SASU",
+       "ordre": 2,
+       "ordreCours": 16,
+       "vu": false,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "so-snc",
+     "nom": "SNC",
+     "ordre": 5,
+     "chapitres": [
+      {
+       "id": "so-snc-01",
+       "num": "10",
+       "titre": "La SNC",
+       "ordre": 1,
+       "ordreCours": 17,
+       "vu": false,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "so-sc",
+     "nom": "Sociétés civiles",
+     "ordre": 6,
+     "chapitres": [
+      {
+       "id": "so-sc-01",
+       "num": "11",
+       "titre": "La société civile de droit commun (utilité)",
+       "ordre": 1,
+       "ordreCours": 18,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "so-sc-02",
+       "num": "18",
+       "titre": "Les sociétés civiles à statut particulier : SCM, SCP (utilité ; SCI hors programme 2027)",
+       "ordre": 2,
+       "ordreCours": 25,
+       "vu": false,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "so-grp",
+     "nom": "ESS, associations, coopératives, SEL et sociétés agricoles",
+     "ordre": 7,
+     "chapitres": [
+      {
+       "id": "so-grp-01",
+       "num": "13",
+       "titre": "L'économie sociale et solidaire",
+       "ordre": 1,
+       "ordreCours": 20,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "so-grp-02",
+       "num": "14",
+       "titre": "L'association (utilité ; associations reconnues d'utilité publique et agréées hors programme 2027)",
+       "ordre": 2,
+       "ordreCours": 21,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "so-grp-03",
+       "num": "15",
+       "titre": "La coopérative (utilité)",
+       "ordre": 3,
+       "ordreCours": 22,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "so-grp-04",
+       "num": "17",
+       "titre": "Les sociétés d'exercice libéral (utilité)",
+       "ordre": 4,
+       "ordreCours": 24,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "so-grp-05",
+       "num": "19",
+       "titre": "Les sociétés agricoles : GAEC, EARL (coopérative agricole hors programme 2027)",
+       "ordre": 5,
+       "ordreCours": 26,
+       "vu": false,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "so-ops",
+     "nom": "Opérations : capital, transformation, dissolution",
+     "ordre": 8,
+     "chapitres": [
+      {
+       "id": "so-ops-01",
+       "num": "3.4",
+       "titre": "Dissolution et liquidation (règles communes)",
+       "ordre": 1,
+       "ordreCours": 6,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "so-ops-02",
+       "num": "7.5",
+       "titre": "Capital, transformation et dissolution de la SA",
+       "ordre": 2,
+       "ordreCours": 14,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "so-ops-03",
+       "num": "12",
+       "titre": "Les valeurs mobilières (actions, actions de préférence, obligations ; valeurs mobilières composées hors programme 2027)",
+       "ordre": 3,
+       "ordreCours": 19,
+       "vu": false,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "so-pen",
+     "nom": "Responsabilité pénale",
+     "ordre": 9,
+     "chapitres": [
+      {
+       "id": "so-pen-01",
+       "num": "22.1",
+       "titre": "Droit pénal général et procédure pénale des groupements",
+       "ordre": 1,
+       "ordreCours": 27,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "so-pen-02",
+       "num": "22.2",
+       "titre": "Droit pénal spécial des affaires",
+       "ordre": 2,
+       "ordreCours": 28,
+       "vu": false,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "so-avenir",
+     "nom": "À venir (programme 2027, pas encore dans le cours)",
+     "ordre": 10,
+     "chapitres": [
+      {
+       "id": "so-avenir-01",
+       "num": "—",
+       "titre": "Le fonds de commerce",
+       "ordre": 1,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "so-avenir-02",
+       "num": "—",
+       "titre": "Le bail commercial",
+       "ordre": 2,
+       "vu": false,
+       "contenu": false
+      }
+     ]
+    }
+   ],
+   "sujetsComplets": []
+  },
+  {
+   "id": "fs",
+   "ue": "UE 4",
+   "nom": "Droit fiscal",
+   "court": "Fiscal",
+   "rangement": "impôt",
+   "themes": [
+    {
+     "id": "fs-cadre",
+     "nom": "Cadre fiscal et contrôle",
+     "ordre": 1,
+     "chapitres": [
+      {
+       "id": "fs-cadre-01",
+       "num": "1",
+       "titre": "Introduction générale à la fiscalité",
+       "ordre": 1,
+       "ordreCours": 1,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "fs-cadre-02",
+       "num": "—",
+       "titre": "L'éthique fiscale (Nouveau 2027, pas dans le cours)",
+       "ordre": 2,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "fs-cadre-03",
+       "num": "—",
+       "titre": "L'agenda fiscal : échéances de TVA et d'IS (Nouveau 2027, pas dans le cours)",
+       "ordre": 3,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "fs-cadre-04",
+       "num": "28",
+       "titre": "Le contrôle fiscal (2027 : contrôle sur pièces, examen et vérification de comptabilité)",
+       "ordre": 4,
+       "ordreCours": 28,
+       "vu": false,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "fs-tva",
+     "nom": "TVA",
+     "ordre": 2,
+     "chapitres": [
+      {
+       "id": "fs-tva-01",
+       "num": "2",
+       "titre": "Principes et champ d'application de la TVA",
+       "ordre": 1,
+       "ordreCours": 2,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "fs-tva-02",
+       "num": "3",
+       "titre": "Territorialité de la TVA",
+       "ordre": 2,
+       "ordreCours": 3,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "fs-tva-03",
+       "num": "4",
+       "titre": "Calcul de la TVA exigible",
+       "ordre": 3,
+       "ordreCours": 4,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "fs-tva-04",
+       "num": "5",
+       "titre": "TVA déductible",
+       "ordre": 4,
+       "ordreCours": 5,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "fs-tva-05",
+       "num": "6",
+       "titre": "Déclaration et paiement de la TVA",
+       "ordre": 5,
+       "ordreCours": 6,
+       "vu": true,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "fs-bic",
+     "nom": "BIC",
+     "ordre": 3,
+     "chapitres": [
+      {
+       "id": "fs-bic-01",
+       "num": "7",
+       "titre": "Imposition du résultat des entreprises et des sociétés : principes généraux",
+       "ordre": 1,
+       "ordreCours": 7,
+       "vu": true,
+       "contenu": true
+      },
+      {
+       "id": "fs-bic-02",
+       "num": "8",
+       "titre": "Principes et champ d'application des BIC",
+       "ordre": 2,
+       "ordreCours": 8,
+       "vu": true,
+       "contenu": true
+      },
+      {
+       "id": "fs-bic-03",
+       "num": "9",
+       "titre": "Imposition des produits (BIC)",
+       "ordre": 3,
+       "ordreCours": 9,
+       "vu": true,
+       "contenu": true
+      },
+      {
+       "id": "fs-bic-04",
+       "num": "10",
+       "titre": "Déductibilité des charges constatées (décaissées)",
+       "ordre": 4,
+       "ordreCours": 10,
+       "vu": true,
+       "contenu": true
+      },
+      {
+       "id": "fs-bic-05",
+       "num": "11",
+       "titre": "Amortissements, dépréciations et provisions",
+       "ordre": 5,
+       "ordreCours": 11,
+       "vu": true,
+       "contenu": true
+      },
+      {
+       "id": "fs-bic-06",
+       "num": "12",
+       "titre": "Plus ou moins-values et brevets (BIC)",
+       "ordre": 6,
+       "ordreCours": 12,
+       "vu": false,
+       "contenu": true
+      },
+      {
+       "id": "fs-bic-07",
+       "num": "13",
+       "titre": "Détermination du résultat imposable (BIC)",
+       "ordre": 7,
+       "ordreCours": 13,
+       "vu": false,
+       "contenu": true
+      }
+     ],
+     "contenu": true
+    },
+    {
+     "id": "fs-is",
+     "nom": "IS",
+     "ordre": 4,
+     "chapitres": [
+      {
+       "id": "fs-is-01",
+       "num": "14",
+       "titre": "Champ d'application de l'IS",
+       "ordre": 1,
+       "ordreCours": 14,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "fs-is-02",
+       "num": "15",
+       "titre": "Assiette de l'IS",
+       "ordre": 2,
+       "ordreCours": 15,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "fs-is-03",
+       "num": "16",
+       "titre": "Plus ou moins-values et brevets (IS)",
+       "ordre": 3,
+       "ordreCours": 16,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "fs-is-04",
+       "num": "17",
+       "titre": "Liquidation et paiement de l'IS",
+       "ordre": 4,
+       "ordreCours": 17,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "fs-is-05",
+       "num": "18",
+       "titre": "Aides fiscales (BIC, IS)",
+       "ordre": 5,
+       "ordreCours": 18,
+       "vu": false,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "fs-ir",
+     "nom": "IR et prélèvements sociaux",
+     "ordre": 5,
+     "chapitres": [
+      {
+       "id": "fs-ir-01",
+       "num": "19",
+       "titre": "IR et prélèvements sociaux : principes généraux",
+       "ordre": 1,
+       "ordreCours": 19,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "fs-ir-02",
+       "num": "20",
+       "titre": "Revenus d'activité : TS, BNC, BA",
+       "ordre": 2,
+       "ordreCours": 20,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "fs-ir-03",
+       "num": "21",
+       "titre": "Revenus du patrimoine : RF et RCM",
+       "ordre": 3,
+       "ordreCours": 21,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "fs-ir-04",
+       "num": "22",
+       "titre": "Plus-values des particuliers (biens meubles hors programme 2027)",
+       "ordre": 4,
+       "ordreCours": 22,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "fs-ir-05",
+       "num": "23",
+       "titre": "IR : liquidation et paiement",
+       "ordre": 5,
+       "ordreCours": 23,
+       "vu": false,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "fs-patrimoine",
+     "nom": "Patrimoine : droits d'enregistrement et IFI",
+     "ordre": 6,
+     "chapitres": [
+      {
+       "id": "fs-patrimoine-01",
+       "num": "24",
+       "titre": "Droits d'enregistrement (2027 : cession d'immeuble hors TVA et de fonds de commerce)",
+       "ordre": 1,
+       "ordreCours": 24,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "fs-patrimoine-02",
+       "num": "25",
+       "titre": "Impôt sur la fortune immobilière (IFI)",
+       "ordre": 2,
+       "ordreCours": 25,
+       "vu": false,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "fs-autres",
+     "nom": "Autres impôts de l'entreprise",
+     "ordre": 7,
+     "chapitres": [
+      {
+       "id": "fs-autres-01",
+       "num": "26",
+       "titre": "Impôts locaux (2027 : connaissances minimales)",
+       "ordre": 1,
+       "ordreCours": 26,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "fs-autres-02",
+       "num": "27",
+       "titre": "Taxes assises sur les salaires (2027 : connaissances minimales)",
+       "ordre": 2,
+       "ordreCours": 27,
+       "vu": false,
+       "contenu": false
+      }
+     ]
+    }
+   ],
+   "sujetsComplets": []
+  },
+  {
+   "id": "fi",
+   "ue": "UE 6",
+   "nom": "Finance d'entreprise",
+   "court": "Finance",
+   "rangement": "thème",
+   "themes": [
+    {
+     "id": "fi-diagnostic",
+     "nom": "Diagnostic financier",
+     "ordre": 1,
+     "chapitres": [
+      {
+       "id": "fi-diagnostic-01",
+       "num": "1",
+       "titre": "Démarche de diagnostic financier et extra-financier",
+       "ordre": 1,
+       "vu": true,
+       "contenu": true
+      },
+      {
+       "id": "fi-diagnostic-02",
+       "num": "2",
+       "titre": "Analyse de l'activité",
+       "ordre": 2,
+       "vu": true,
+       "contenu": true
+      },
+      {
+       "id": "fi-diagnostic-03",
+       "num": "3",
+       "titre": "Rentabilité et risques",
+       "ordre": 3,
+       "vu": true,
+       "contenu": true
+      },
+      {
+       "id": "fi-diagnostic-04",
+       "num": "4",
+       "titre": "Structure financière",
+       "ordre": 4,
+       "vu": true,
+       "contenu": true
+      },
+      {
+       "id": "fi-diagnostic-05",
+       "num": "5",
+       "titre": "Tableaux de flux",
+       "ordre": 5,
+       "vu": true,
+       "contenu": true
+      },
+      {
+       "id": "fi-diagnostic-06",
+       "num": "6",
+       "titre": "Analyse par les ratios",
+       "ordre": 6,
+       "vu": true,
+       "contenu": true
+      },
+      {
+       "id": "fi-diagnostic-07",
+       "num": "7",
+       "titre": "Diagnostic de performance globale",
+       "ordre": 7,
+       "vu": true,
+       "contenu": true
+      }
+     ],
+     "contenu": true
+    }
+   ],
+   "sujetsComplets": []
+  },
+  {
+   "id": "cp",
+   "ue": "UE 10",
+   "nom": "Comptabilité approfondie",
+   "court": "Compta appro",
+   "rangement": "thème",
+   "themes": [
+    {
+     "id": "cp-capitaux",
+     "nom": "Capitaux propres",
+     "ordre": 1,
+     "chapitres": [
+      {
+       "id": "cp-capitaux-01",
+       "num": "1",
+       "titre": "Constitution de la société : apports et libération",
+       "ordre": 1,
+       "ordreCours": 1,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "cp-capitaux-02",
+       "num": "2",
+       "titre": "L'augmentation de capital",
+       "ordre": 2,
+       "ordreCours": 2,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "cp-capitaux-03",
+       "num": "3",
+       "titre": "La réduction de capital",
+       "ordre": 3,
+       "ordreCours": 3,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "cp-capitaux-04",
+       "num": "4",
+       "titre": "L'affectation du résultat",
+       "ordre": 4,
+       "ordreCours": 4,
+       "vu": true,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "cp-provisions",
+     "nom": "Provisions, EPC et engagements hors bilan",
+     "ordre": 2,
+     "chapitres": [
+      {
+       "id": "cp-provisions-01",
+       "num": "5",
+       "titre": "Les provisions réglementées",
+       "ordre": 1,
+       "ordreCours": 5,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "cp-provisions-02",
+       "num": "6",
+       "titre": "Les provisions pour risques et charges",
+       "ordre": 2,
+       "ordreCours": 6,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "cp-provisions-03",
+       "num": "7",
+       "titre": "Les événements postérieurs à la clôture (EPC)",
+       "ordre": 3,
+       "ordreCours": 7,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "cp-provisions-04",
+       "num": "8",
+       "titre": "Passifs éventuels et engagements hors bilan",
+       "ordre": 4,
+       "ordreCours": 8,
+       "vu": true,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "cp-financement",
+     "nom": "Contrats à long terme et financements",
+     "ordre": 3,
+     "chapitres": [
+      {
+       "id": "cp-financement-01",
+       "num": "9",
+       "titre": "Les contrats à long terme",
+       "ordre": 1,
+       "ordreCours": 9,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "cp-financement-02",
+       "num": "10",
+       "titre": "Le crédit-bail mobilier",
+       "ordre": 2,
+       "ordreCours": 10,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "cp-financement-03",
+       "num": "11",
+       "titre": "L'emprunt obligataire classique",
+       "ordre": 3,
+       "ordreCours": 11,
+       "vu": true,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "cp-titres",
+     "nom": "Titres et opérations en devises",
+     "ordre": 4,
+     "chapitres": [
+      {
+       "id": "cp-titres-01",
+       "num": "12",
+       "titre": "Les titres : acquisition, évaluation, cession",
+       "ordre": 1,
+       "ordreCours": 12,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "cp-titres-02",
+       "num": "13",
+       "titre": "Les opérations en devises",
+       "ordre": 2,
+       "ordreCours": 13,
+       "vu": true,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "cp-cadre",
+     "nom": "États financiers et normalisation",
+     "ordre": 5,
+     "chapitres": [
+      {
+       "id": "cp-cadre-01",
+       "num": "14",
+       "titre": "La production des états financiers",
+       "ordre": 1,
+       "ordreCours": 14,
+       "vu": true,
+       "contenu": false
+      },
+      {
+       "id": "cp-cadre-02",
+       "num": "15",
+       "titre": "La normalisation comptable",
+       "ordre": 2,
+       "ordreCours": 15,
+       "vu": true,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "cp-is",
+     "nom": "Impôt sur les sociétés",
+     "ordre": 6,
+     "chapitres": [
+      {
+       "id": "cp-is-01",
+       "num": "16",
+       "titre": "L'IS et le carry-back",
+       "ordre": 1,
+       "ordreCours": 16,
+       "vu": true,
+       "contenu": false
+      }
+     ]
+    },
+    {
+     "id": "cp-avenir",
+     "nom": "À venir (programme 2027, pas encore dans le cours)",
+     "ordre": 7,
+     "chapitres": [
+      {
+       "id": "cp-avenir-01",
+       "num": "—",
+       "titre": "Immobilisations corporelles et incorporelles (coût d'entrée, composants, coûts d'emprunt, amortissements, dépréciation, sortie)",
+       "ordre": 1,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "cp-avenir-02",
+       "num": "—",
+       "titre": "Les stocks (coûts, méthodes de valorisation, quotas d'émission de gaz à effet de serre)",
+       "ordre": 2,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "cp-avenir-03",
+       "num": "—",
+       "titre": "Aides aux entreprises : subventions, aides à l'emploi, abandons de créances",
+       "ordre": 3,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "cp-avenir-04",
+       "num": "—",
+       "titre": "Participation, intéressement et plans d'épargne",
+       "ordre": 4,
+       "vu": false,
+       "contenu": false
+      },
+      {
+       "id": "cp-avenir-05",
+       "num": "—",
+       "titre": "Les associations",
+       "ordre": 5,
+       "vu": false,
+       "contenu": false
+      }
+     ]
+    }
+   ],
+   "sujetsComplets": []
+  }
+ ]
+}

@@ -1,0 +1,560 @@
+{
+ "id": "fi-diagnostic-02",
+ "matiere": "fi",
+ "titre": "Analyse de l'activité",
+ "maj": "2026-12-18",
+ "lignes": [
+  "fi-1.2"
+ ],
+ "pdf": {
+  "fiche": "contenu/pdf/fi/fi-diagnostic-02-fiche.pdf"
+ },
+ "notions": [
+  {
+   "terme": "CAF",
+   "texte": "Ensemble des ressources potentielles générées par l'activité qui permettent d'assurer le financement : la trésorerie dont disposerait l'entreprise en fin d'exercice grâce à son exploitation et aux éléments financiers et exceptionnels encaissables, si tous les produits encaissables avaient été encaissés et toutes les charges décaissables décaissées. C'est une ressource interne (≠ ressources externes : emprunts nouveaux, augmentations de capital, subventions reçues). · À quoi ça sert : Savoir si l'entreprise peut financer seule ses investissements, ses remboursements d'emprunt et ses dividendes ; base de la capacité de remboursement (dettes financières / CAF).",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.1",
+    "Tombé 2025 · D1 · Q1.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "CAF par la méthode additive",
+   "texte": "Résultat net + dotations aux amortissements, dépréciations et provisions (681, 686, 687) + VNC des éléments d'actif cédés (657) − reprises (781, 786, 787) − produits de cession (757) − quote-part des subventions d'investissement virée au résultat (747)",
+   "gras": true,
+   "tombe": [
+    "Tombé 2025 · D1 · Q1.2",
+    "Tombé 2026 · D1 · Q1.2"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "CAF par la méthode soustractive",
+   "texte": "EBE + autres produits d'exploitation (75, hors 757) + transferts de charges d'exploitation (791) + produits financiers encaissables + produits exceptionnels encaissables − autres charges d'exploitation (65, hors 657) − charges financières décaissables (66) − charges exceptionnelles décaissables − participation (691) − impôt sur les sociétés (695)",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.1",
+    "Tombé 2025 · D1 · Q1.2",
+    "Tombé 2026 · D1 · Q1.2"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Autofinancement",
+   "texte": "Autofinancement = CAF − dividendes versés sur l'exercice",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "SIG",
+   "texte": "Ils analysent la formation du résultat : comment on passe d'un CA de X € à un résultat net de Y €, en regroupant les postes du compte de résultat en soldes. · À quoi ça sert : Expliquer comment se forme le résultat, solde par solde, et repérer où se crée ou se perd la richesse.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Coût d'achat des marchandises vendues",
+   "texte": "Achats de marchandises + variation de stocks de marchandises (SI − SF)",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Production stockée",
+   "texte": "SF − SI des produits finis et en-cours",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Consommations en provenance de tiers",
+   "texte": "Achats de matières et autres approvisionnements + variation de stocks de ces achats + autres achats et services extérieurs",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "SIG retraités",
+   "texte": "SIG présentés par la Centrale des bilans de la Banque de France, différents de ceux du PCG, pour une approche plus économique (le PCG a une approche comptable ou juridique). · À quoi ça sert : Comparer des entreprises du même secteur quels que soient leurs choix de gestion (intérim ou salariés, crédit-bail ou emprunt) et lire l'activité de façon plus économique.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2021 · D1 · Q1.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Retraitement du crédit-bail",
+   "texte": "Dotation CB = (valeur d'origine − valeur résiduelle) / durée du contrat ; intérêts = redevance − dotation CB",
+   "gras": true,
+   "tombe": [
+    "Tombé 2021 · D1 · Q1.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "CAF retraitée",
+   "texte": "CAF retraitée = CAF non retraitée + dotation aux amortissements du crédit-bail",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  }
+ ],
+ "feuille_de_route": {
+  "seances": [
+   {
+    "num": 1,
+    "titre": "Séance 1 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e1",
+      "type": "cours",
+      "titre": "Lire · I.A la CAF du PCG : définition, 2 méthodes, liasse fiscale, autofinancement",
+      "source": "cours Ch02 p. 2-4",
+      "duree": 30
+     },
+     {
+      "id": "e2",
+      "type": "fiche",
+      "titre": "Définitions · CAF et autofinancement : sens et utilité",
+      "source": "fiche Ch 2, partie I",
+      "duree": 15
+     },
+     {
+      "id": "e3",
+      "type": "cartes",
+      "titre": "Rappel à vide · les deux formules de la CAF (additive depuis le résultat, soustractive depuis l'EBE)",
+      "source": "feuille blanche",
+      "duree": 15
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "titre": "Séance 2 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e4",
+      "type": "cours",
+      "titre": "Lire · I.B à I.E le tableau des SIG du PCG, définitions des postes, regroupement des comptes",
+      "source": "cours Ch02 p. 4-7",
+      "duree": 30
+     },
+     {
+      "id": "e5",
+      "type": "fiche",
+      "titre": "Définitions · marge commerciale, production de l'exercice, VA, EBE, résultat d'exploitation, RCAI, résultat exceptionnel",
+      "source": "fiche Ch 2, partie II",
+      "duree": 20
+     },
+     {
+      "id": "e6",
+      "type": "cartes",
+      "titre": "Rappel à vide · la cascade des SIG, de la marge au résultat net",
+      "source": "feuille blanche",
+      "duree": 10
+     }
+    ]
+   },
+   {
+    "num": 3,
+    "titre": "Séance 3 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e7",
+      "type": "cours",
+      "titre": "Lire · II les SIG retraités : méthodes, impact sur la CAF, répartition de la VA",
+      "source": "cours Ch02 p. 8-11",
+      "duree": 35
+     },
+     {
+      "id": "e8",
+      "type": "fiche",
+      "titre": "Règle · chaque retraitement (crédit-bail, intérim, participation) : quel solde il change et pourquoi",
+      "source": "fiche Ch 2, partie III",
+      "duree": 15
+     },
+     {
+      "id": "e9",
+      "type": "cartes",
+      "titre": "Rappel à vide · les retraitements et leur effet sur VA, EBE, RE, CAF",
+      "source": "feuille blanche",
+      "duree": 10
+     }
+    ]
+   },
+   {
+    "num": 4,
+    "titre": "Séance 4 · week-end · 3 h",
+    "etapes": [
+     {
+      "id": "e10",
+      "type": "exercice",
+      "titre": "Calcul (prof) · Application 1, SIG et CAF par les 2 méthodes",
+      "source": "cours Ch02 p. 12-15",
+      "duree": 45
+     },
+     {
+      "id": "e11",
+      "type": "exercice",
+      "titre": "Calcul (prof) · Application 2, retraitement des comptes",
+      "source": "cours Ch02 p. 16-17",
+      "duree": 30
+     },
+     {
+      "id": "e12",
+      "type": "annale",
+      "titre": "Exercice (annale) · 2020 D1 Q1.1-1.2, 2 SIG et 2 ratios de profitabilité (~3 pts)",
+      "source": "DCG UE6 2020 - Sujet",
+      "duree": 27,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2020d1.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     },
+     {
+      "id": "e13",
+      "type": "annale",
+      "titre": "Exercice (annale) · 2021 D1 Q1.1, intérêt et commentaire des SIG retraités (~3 pts)",
+      "source": "DCG UE6 2021 - Sujet",
+      "duree": 27,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2021d1.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     },
+     {
+      "id": "e14",
+      "type": "annale",
+      "titre": "Exercice (annale) · 2025 D1 Q1.1-1.2, EBE et CAF (~2,5 pts)",
+      "source": "DCG UE6 2025 - Sujet",
+      "duree": 23,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2025d1.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     },
+     {
+      "id": "e15",
+      "type": "exercice",
+      "titre": "Correction · corrigés 2020, 2021, 2025",
+      "source": "corrigés officiels",
+      "duree": 28
+     }
+    ]
+   },
+   {
+    "num": 5,
+    "titre": "Séance 5 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e16",
+      "type": "fiche",
+      "titre": "Définitions (prof) · Application 3, maîtrise des notions financières",
+      "source": "cours Ch02 p. 18",
+      "duree": 15
+     },
+     {
+      "id": "e17",
+      "type": "synthese",
+      "titre": "Commentaire (prof) · Application 4, commentaire de l'évolution des SIG et de la CAF",
+      "source": "cours Ch02 p. 19-20",
+      "duree": 30
+     },
+     {
+      "id": "e18",
+      "type": "annale",
+      "titre": "Exercice (annale) · 2022 D1 Q1.1, utilité et calcul de la CAF soustractive (~1,5 pt)",
+      "source": "DCG UE6 2022 - Sujet",
+      "duree": 14,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2022d1.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ "cartes": [
+  {
+   "id": "fi-diagnostic-02-c01",
+   "recto": "Qu'est-ce que la CAF ?",
+   "verso": "Trésorerie potentielle dégagée par l'activité (produits encaissables − charges décaissables). Sert à financer seule investissements, remboursements et dividendes.",
+   "source": "I.A, p. 2",
+   "tombe": [
+    "Tombé 2025 · D1 · Q1.1",
+    "Tombé 2022 · D1 · Q1.1"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-02-c02",
+   "recto": "CAF par la méthode additive ?",
+   "verso": "RN + dotations (681, 686, 687) + VNC cédées (657) − reprises (781, 786, 787) − produits de cession (757) − quote-part de subvention (747).",
+   "source": "I.A, p. 2",
+   "tombe": [
+    "Tombé 2025 · D1 · Q1.2",
+    "Tombé 2026 · D1 · Q1.2"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-02-c03",
+   "recto": "CAF par la méthode soustractive : point de départ et principe ?",
+   "verso": "EBE + produits encaissables (hors 757) − charges décaissables (hors 657) − participation − IS. Lecture : même montant que l'additive, sinon erreur.",
+   "source": "I.A, p. 3",
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.1"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-02-c04",
+   "recto": "Vrai ou faux : le prix de cession d'une immobilisation entre dans la CAF.",
+   "verso": "Faux : le PCG le rattache à l'investissement.",
+   "source": "I.A, p. 3"
+  },
+  {
+   "id": "fi-diagnostic-02-c05",
+   "recto": "Autofinancement ?",
+   "verso": "CAF − dividendes versés sur l'exercice.",
+   "source": "I.A, p. 4"
+  },
+  {
+   "id": "fi-diagnostic-02-c06",
+   "recto": "Que mesure l'EBE ?",
+   "verso": "Le potentiel de trésorerie de l'exploitation, après les salariés et avant le mode de financement (EBITDA).",
+   "source": "I.B, p. 5",
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.1"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-02-c07",
+   "recto": "Que mesure la valeur ajoutée ?",
+   "verso": "La richesse créée par l'activité courante, qui rémunère salariés, banques, associés et État.",
+   "source": "I.B, p. 4",
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.1"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-02-c08",
+   "recto": "EBE à partir de la VA ?",
+   "verso": "VA + subventions d'exploitation − impôts et taxes − charges de personnel.",
+   "source": "I.D, p. 6",
+   "tombe": [
+    "Tombé 2025 · D1 · Q1.2",
+    "Tombé 2026 · D1 · Q1.2"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-02-c09",
+   "recto": "Production de l'exercice ?",
+   "verso": "Production vendue + production stockée (SF − SI) + production immobilisée.",
+   "source": "I.C, p. 5"
+  },
+  {
+   "id": "fi-diagnostic-02-c10",
+   "recto": "Coût d'achat des marchandises vendues ?",
+   "verso": "Achats de marchandises + (SI − SF).",
+   "source": "I.C, p. 5"
+  },
+  {
+   "id": "fi-diagnostic-02-c11",
+   "recto": "Vrai ou faux : retraiter les SIG modifie le résultat net.",
+   "verso": "Faux : un résultat net différent signale une erreur.",
+   "source": "I.B, p. 5"
+  },
+  {
+   "id": "fi-diagnostic-02-c12",
+   "recto": "Pourquoi retraiter l'intérim ?",
+   "verso": "PCG : charge externe ; BDF : charge de personnel (intérimaires assimilés à des salariés).",
+   "source": "II.B, p. 8",
+   "tombe": [
+    "Tombé 2021 · D1 · Q1.1"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-02-c13",
+   "recto": "Retraitement du crédit-bail ?",
+   "verso": "Redevance hors charges externes ; dotation = (VO − VR) / durée en DA ; redevance − dotation en charges financières.",
+   "source": "II.B, p. 9",
+   "tombe": [
+    "Tombé 2021 · D1 · Q1.3"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-02-c14",
+   "recto": "Participation : seuil d'obligation et retraitement ?",
+   "verso": "Plus de 50 salariés ; elle passe en charges de personnel.",
+   "source": "II.B, p. 10"
+  },
+  {
+   "id": "fi-diagnostic-02-c15",
+   "recto": "Quel retraitement modifie la CAF, et comment ?",
+   "verso": "Seul le crédit-bail : CAF retraitée = CAF + DAP du crédit-bail.",
+   "source": "II.C, p. 10"
+  },
+  {
+   "id": "fi-diagnostic-02-c16",
+   "recto": "Entre qui se répartit la valeur ajoutée ?",
+   "verso": "Personnel, organismes sociaux, État, banques, entreprise.",
+   "source": "II.D, p. 10"
+  },
+  {
+   "id": "fi-diagnostic-02-c17",
+   "recto": "Corot : CAF et CAF retraitée ?",
+   "verso": "650 534 € ; 650 534 + 40 000 = 690 534 €.",
+   "source": "Appl. 1-2, p. 15-18"
+  },
+  {
+   "id": "fi-diagnostic-02-c18",
+   "recto": "Corot : part du personnel dans la VA corrigée ?",
+   "verso": "1 128 590 / 2 108 536 = 53,5 %.",
+   "source": "Appl. 2, p. 18"
+  },
+  {
+   "id": "fi-diagnostic-02-c19",
+   "recto": "Pourquoi parle-t-on de « capacité » d'autofinancement ?",
+   "verso": "Les provisions réintégrées couvrent parfois des risques qui seront décaissés : vision optimiste.",
+   "source": "Appl. 3, p. 18"
+  },
+  {
+   "id": "fi-diagnostic-02-c20",
+   "recto": "Pourquoi un cabinet comptable a-t-il un taux de VA plus élevé qu'un supermarché ?",
+   "verso": "Il crée de la valeur par le travail ; le négoce ne transforme pas.",
+   "source": "Appl. 3, p. 18"
+  },
+  {
+   "id": "fi-diagnostic-02-c21",
+   "recto": "Kamaze : CA +0,9 %, production −2,2 %. Explication ?",
+   "verso": "Déstockage (production stockée négative).",
+   "source": "Appl. 4, p. 20"
+  },
+  {
+   "id": "fi-diagnostic-02-c22",
+   "recto": "Production stockée positive : bon signe ?",
+   "verso": "Pas forcément : une partie de la production n'a pas été vendue.",
+   "source": "I.C, p. 5"
+  },
+  {
+   "id": "fi-diagnostic-02-c23",
+   "recto": "Valeur d'origine des immobilisations cédées dans la liasse ?",
+   "verso": "2054 cadre B, diminutions − prêts et immobilisations financières.",
+   "source": "I.A, p. 4"
+  },
+  {
+   "id": "fi-diagnostic-02-cj",
+   "recto": "Selon le jury, que doit suivre chaque solde calculé ?",
+   "verso": "Une phrase d'interprétation ; toute information calculée doit être justifiée.",
+   "source": "Rapports de jury DCG 2025 et 2026"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "EBE contre CAF : point commun et différence",
+   "annee": 2025,
+   "dossier": 1,
+   "question": "1.1",
+   "enonce": "Présenter à madame PAYET un point commun et une différence entre l'excédent brut d'exploitation (EBE) et la capacité d'autofinancement (CAF).",
+   "reponse": "Point commun : ce sont deux flux potentiels de trésorerie (produits encaissables − charges décaissables), et l'EBE est le point de départ du calcul de la CAF. Différence : l'EBE ne porte que sur l'exploitation (le cœur de métier) ; la CAF couvre toutes les activités (exploitation, financier, exceptionnel, après impôt sur les bénéfices).",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2025 D1 Q1.1 ; corrigé de référence : DCG UE6 2025 – Corrigé, dossier 1, Q1.1"
+  },
+  {
+   "regle": "Calcul de la CAF (méthode soustractive ou additive)",
+   "annee": 2025,
+   "dossier": 1,
+   "question": "1.2",
+   "enonce": "Pour l'année 2024, retrouver le montant de l'EBE et calculer la CAF.",
+   "reponse": "Production 762 628 − 2 825 = 759 803 ; consommations 300 622 − 47 945 + 226 222 = 478 899 ; VA = 280 904 ; EBE = 280 904 + 31 603 − 24 639 − 190 613 = 97 255. CAF additive = 51 128 + 55 175 + 3 825 + 412 − 9 509 − 1 267 + 2 040 = 101 804. Calculs refaits : exacts.\nÉcart : le corrigé appelle « additive » le calcul depuis l'EBE et « soustractive » celui depuis le résultat, l'inverse de ton cours. Garde les noms du cours. Lecture : l'EBE (97 255) est positif, le cœur de métier dégage une ressource ; la CAF (101 804) en est proche, les éléments hors exploitation pèsent peu.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2025 D1 Q1.2 ; corrigé de référence : DCG UE6 2025 – Corrigé, dossier 1, Q1.2"
+  },
+  {
+   "regle": "CAF par la méthode soustractive à partir de l'EBE",
+   "annee": 2022,
+   "dossier": 1,
+   "question": "1.1",
+   "enonce": "Indiquer pour quelle raison le calcul de la CAF peut être utile à monsieur Lepoix et la calculer pour 2021 par la méthode soustractive (à partir de l'EBE).",
+   "reponse": "La CAF est une trésorerie potentielle qui peut servir à rembourser les emprunts : c'est le dénominateur de la capacité de remboursement (dettes financières / CAF, en général 3 à 4 ans au plus). CAF = 144 655 + 5 112 (transferts de charges) + 14 − 55 + 780 − 599 − 315 − 23 929 (IS) = 125 663. Vérification additive : 85 303 + 36 185 + 4 175 = 125 663. Lecture : la CAF (125 663) dépasse les dettes financières (74 207) : moins d'un an de CAF suffirait à les rembourser.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2022 D1 Q1.1 ; corrigé de référence : DCG UE6 2022 – Corrigé, dossier 1, Q1.1"
+  },
+  {
+   "regle": "Calculer la CAF (méthode additive) pour justifier le tableau emplois-ressources",
+   "annee": 2026,
+   "dossier": 1,
+   "question": "1.2",
+   "enonce": "Justifier par le calcul les montants du tableau Emplois-Ressources, dont la CAF (avec dividendes, remboursements, acquisitions et cessions : voir chapitre 5).",
+   "reponse": "CAF 2025 (méthode additive) = 3 233 + 101 945 (dotations d'exploitation) − 900 (reprises) + 4 428 (valeur comptable des immobilisations cédées) − 4 150 (produits de cession) = 104 556. Calcul refait : exact. Lecture : la CAF (104 556) couvre largement les acquisitions (4 112) et les remboursements (37 400) : l'entreprise se désendette sans nouvel emprunt.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2026 D1 Q1.2 ; corrigé de référence : DCG UE6 2026 – Corrigé (Compta Online, non officiel), dossier 1, Q1.2"
+  },
+  {
+   "regle": "Signification et calcul de l'EBE",
+   "annee": 2024,
+   "dossier": 1,
+   "question": "1.1",
+   "enonce": "Préciser en quoi l'EBE est un indicateur pertinent pour le diagnostic et le calculer pour 2023.",
+   "reponse": "L'EBE est un flux potentiel de trésorerie généré par l'exploitation, indépendant du mode de financement et de la politique d'amortissement : il mesure la performance du cœur de métier. Production 2 845 394 + 69 125 = 2 914 519 ; consommations 707 047 + 23 099 + 1 026 972 = 1 757 118 ; VA = 1 157 401 ; EBE = 1 157 401 + 9 083 − 31 302 − 696 267 − 353 324 = 85 591. Calcul refait : exact (et cohérent avec le flux d'exploitation du corrigé : 85 591 − 322 565 − 2 171 = −239 145). Lecture : EBE positif mais faible (environ 2,9 % de la production) : la marge d'exploitation est réduite.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2024 D1 Q1.1 ; corrigé de référence : DCG UE6 2024 – Corrigé, dossier 1, Q1.1"
+  },
+  {
+   "regle": "Choisir des SIG pertinents selon l'activité (VA, EBE, résultat d'exploitation)",
+   "annee": 2020,
+   "dossier": 1,
+   "question": "1.1",
+   "enonce": "Conseiller deux SIG et deux ratios de profitabilité pertinents (entreprise industrielle, sans négoce) en justifiant les choix.",
+   "reponse": "Toute réponse justifiée est acceptée. L'entreprise n'a pas d'activité commerciale et ses résultats financier et exceptionnel sont faibles : production de l'exercice, VA (richesse créée par l'exploitation), EBE (performance économique, prisé des investisseurs), voire résultat d'exploitation. Ratios : marge bénéficiaire (RN / CA HT), EBE / CA HT, VA / CA HT, charges de personnel / VA.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2020 D1 Q1.1 ; corrigé de référence : DCG UE6 2020 – Corrigé, dossier 1, Q1.1"
+  },
+  {
+   "regle": "Calculer et commenter les SIG et leur évolution",
+   "annee": 2020,
+   "dossier": 1,
+   "question": "1.2",
+   "enonce": "Calculer et interpréter ces deux SIG et ces deux ratios pour 2018 et 2019, ainsi que le taux d'évolution des SIG.",
+   "reponse": "2019 / 2018 : production 2 501 000 / 2 358 491 (+6,04 %) ; VA 1 613 918 / 1 528 593 (+5,58 %) ; EBE 683 961 / 609 730 (+12,17 %) ; résultat net 309 444 / 287 228 (+7,73 %) ; EBE / CA 27,35 % / 25,85 % ; RN / CA 12,37 % / 12,17 %. Activité florissante, consommations maîtrisées, EBE en forte hausse grâce à des charges de personnel presque stables. Calculs refaits : exacts (le corrigé arrondit EBE / CA 2019 à 27,34 %).",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2020 D1 Q1.2 ; corrigé de référence : DCG UE6 2020 – Corrigé, dossier 1, Q1.2"
+  },
+  {
+   "regle": "SIG retraités : intérêt et commentaire",
+   "annee": 2021,
+   "dossier": 1,
+   "question": "1.1",
+   "enonce": "Rappeler l'intérêt d'un tableau de SIG retraités et le commenter avec certains soldes et 2 ratios de profitabilité sur deux années.",
+   "reponse": "Intérêt : vision plus économique de l'activité (la VA rémunère le travail et le capital, d'où le retraitement du crédit-bail et du personnel) et comparaison avec les entreprises du secteur qui n'ont pas fait les mêmes choix. 2020 / 2019 : CA 2 375 005 (+0,49 %) ; VA 1 134 015 (+0,12 %) ; EBE 56 703 / 96 422 (−41,19 %) ; RN 1 600 / 6 400 (−75 %). Taux de VA 47,75 % / 47,92 % ; EBE / CA 2,39 % / 4,08 %. Les charges de personnel absorbent près de 92 % de la VA : l'EBE chute, le résultat courant devient négatif, le bénéfice ne tient qu'à l'exceptionnel.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2021 D1 Q1.1 ; corrigé de référence : DCG UE6 2021 – Corrigé, dossier 1, Q1.1"
+  },
+  {
+   "regle": "EBE : trésorerie potentielle seulement",
+   "annee": 2020,
+   "dossier": 1,
+   "question": "1.3",
+   "enonce": "Expliquer pourquoi l'EBE ne suffit pas pour apprécier la trésorerie d'exploitation et pourquoi calculer un flux de trésorerie d'exploitation.",
+   "reponse": "L'EBE n'est qu'une trésorerie potentielle : il ignore les décalages de paiement des clients et des fournisseurs. Le flux de trésorerie d'exploitation (produits encaissés − charges décaissées) montre si le cœur de métier dégage réellement de la trésorerie pour payer intérêts, dividendes, investissements et remboursements (voir chapitre 5).",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2020 D1 Q1.3 ; corrigé de référence : DCG UE6 2020 – Corrigé, dossier 1, Q1.3"
+  },
+  {
+   "regle": "Retraitement du crédit-bail",
+   "annee": 2021,
+   "dossier": 1,
+   "question": "1.3",
+   "enonce": "Retraitement du crédit-bail dans le tableau de financement (détail au chapitre 5).",
+   "reponse": "Le crédit-bail est traité comme une acquisition financée par emprunt : la valeur du bien entre dans les acquisitions et dans les nouvelles dettes financières, la dotation retraitée s'ajoute à la CAF, la part de capital de la redevance s'ajoute aux remboursements. Lecture : les emplois dépassent les ressources stables, le FRNG baisse : les investissements ne sont pas entièrement financés par des ressources durables.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2021 D1 Q1.3 ; corrigé de référence : DCG UE6 2021 – Corrigé, dossier 1, Q1.3"
+  }
+ ],
+ "deja_tombe_statut": "Chaque réponse type renvoie au corrigé du thème Diagnostic financier."
+}

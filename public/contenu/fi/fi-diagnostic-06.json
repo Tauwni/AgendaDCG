@@ -1,0 +1,433 @@
+{
+ "id": "fi-diagnostic-06",
+ "matiere": "fi",
+ "titre": "Analyse par les ratios",
+ "maj": "2026-12-18",
+ "lignes": [
+  "fi-1.6"
+ ],
+ "pdf": {
+  "fiche": "contenu/pdf/fi/fi-diagnostic-06-fiche.pdf"
+ },
+ "notions": [
+  {
+   "terme": "Diagnostic financier",
+   "texte": "Jugement sur les forces et faiblesses financières de l'entreprise pour évaluer sa santé financière ; l'analyse financière utilise traditionnellement la méthode des ratios. · À quoi ça sert : Situer l'entreprise dans le temps (N−1) et dans l'espace (secteur) pour juger sa santé financière en quelques chiffres comparables.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Taux de marge commerciale",
+   "texte": "Marge commerciale / ventes de marchandises HT × 100",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Taux de croissance du CA",
+   "texte": "(CA N − CA N-1) / CA N-1 × 100",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Taux de croissance de la VA",
+   "texte": "(VA N − VA N-1) / VA N-1 × 100",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Taux de valeur ajoutée",
+   "texte": "VA / CA HT × 100",
+   "gras": true,
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.2"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Taux de marge brute d'exploitation (profitabilité brute)",
+   "texte": "EBE / CA HT × 100",
+   "gras": true,
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.1",
+    "Tombé 2020 · D1 · Q1.2",
+    "Tombé 2021 · D1 · Q1.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Taux de marge bénéficiaire (nette)",
+   "texte": "Résultat net / CA HT × 100",
+   "gras": true,
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.1",
+    "Tombé 2020 · D1 · Q1.2",
+    "Tombé 2021 · D1 · Q1.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Endettement financier",
+   "texte": "Par simplification : dettes financières (on peut ne prendre que les emprunts). Brut : dettes financières + CBC + soldes créditeurs de banque. Net : brut − VMP − disponibilités. · À quoi ça sert : Mesurer ce que l'entreprise doit vraiment aux prêteurs ; la version nette tient compte de la trésorerie disponible pour rembourser.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  }
+ ],
+ "feuille_de_route": {
+  "seances": [
+   {
+    "num": 1,
+    "titre": "Séance 1 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e1",
+      "type": "cours",
+      "titre": "Lire · I rappel du diagnostic ; II les six familles de ratios",
+      "source": "cours Ch06 p. 2-6",
+      "duree": 35
+     },
+     {
+      "id": "e2",
+      "type": "fiche",
+      "titre": "Définitions · chaque ratio (activité, profitabilité, structure, endettement, rotation, rentabilité) : sens, utilité, lecture",
+      "source": "fiche Ch 6",
+      "duree": 25
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "titre": "Séance 2 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e3",
+      "type": "exercice",
+      "titre": "Calcul (prof) · Application 1 Bakouche, SIG et ratios N et N−1",
+      "source": "cours Ch06 p. 7-8",
+      "duree": 30
+     },
+     {
+      "id": "e4",
+      "type": "annale",
+      "titre": "Exercice (annale) · 2022 D1 Q1.2, degré d'endettement et capacité de remboursement (~1,5 pt)",
+      "source": "DCG UE6 2022 - Sujet",
+      "duree": 14,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2022d1.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     },
+     {
+      "id": "e5",
+      "type": "annale",
+      "titre": "Exercice (annale) · 2024 NC D1 Q1.4, autonomie financière et capacité de remboursement (~1,5 pt)",
+      "source": "DCG UE6 2024 NC - Sujet",
+      "duree": 14,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2024ncd1.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     }
+    ]
+   },
+   {
+    "num": 3,
+    "titre": "Séance 3 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e6",
+      "type": "synthese",
+      "titre": "Commentaire (prof) · Application 3, positionner l'entreprise par rapport au secteur, limites des ratios",
+      "source": "cours Ch06 p. 11-13",
+      "duree": 30
+     },
+     {
+      "id": "e7",
+      "type": "annale",
+      "titre": "Exercice (annale, Adaptée 2027) · 2020 D1 Q1.7, FR financier, liquidité générale et immédiate, à partir du bilan financier du corrigé (~2 pts)",
+      "source": "DCG UE6 2020 - Sujet et Corrigé",
+      "duree": 18,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2020d1.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     },
+     {
+      "id": "e8",
+      "type": "cartes",
+      "titre": "Rappel à vide · les ratios d'endettement et leur repère",
+      "source": "feuille blanche",
+      "duree": 12
+     }
+    ]
+   }
+  ]
+ },
+ "cartes": [
+  {
+   "id": "fi-diagnostic-06-c01",
+   "recto": "Normes internes et externes d'un ratio ?",
+   "verso": "Internes : périodes passées ; externes : usage des analystes ou échantillon d'entreprises comparables.",
+   "source": "I, p. 2"
+  },
+  {
+   "id": "fi-diagnostic-06-c02",
+   "recto": "Usage sur les charges financières ?",
+   "verso": "Elles ne devraient pas dépasser 4 % du CA.",
+   "source": "I, p. 2"
+  },
+  {
+   "id": "fi-diagnostic-06-c03",
+   "recto": "Taux de marge commerciale ?",
+   "verso": "Marge commerciale / ventes de marchandises HT × 100.",
+   "source": "II.A, p. 3"
+  },
+  {
+   "id": "fi-diagnostic-06-c04",
+   "recto": "Taux de valeur ajoutée ?",
+   "verso": "VA / CA HT × 100.",
+   "source": "II.A, p. 3",
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.2"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-06-c05",
+   "recto": "Taux de marge brute d'exploitation ?",
+   "verso": "EBE / CA HT × 100 : souvent demandé au DCG.",
+   "source": "II.B, p. 3",
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.1",
+    "Tombé 2020 · D1 · Q1.2",
+    "Tombé 2021 · D1 · Q1.1"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-06-c06",
+   "recto": "Taux de marge nette ?",
+   "verso": "Résultat net / CA HT × 100.",
+   "source": "II.B, p. 4",
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.1",
+    "Tombé 2020 · D1 · Q1.2",
+    "Tombé 2021 · D1 · Q1.1"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-06-c07",
+   "recto": "Équilibre financier (fonctionnel) ?",
+   "verso": "Ressources stables / emplois stables, supérieur à 1.",
+   "source": "II.C, p. 4"
+  },
+  {
+   "id": "fi-diagnostic-06-c08",
+   "recto": "Liquidité générale et immédiate ?",
+   "verso": "Liquidité générale = actif à moins d'un an / dettes à moins d'un an (> 1 souhaité). Liquidité immédiate (cours) = (actif à court terme − stocks) / passif à court terme ; le corrigé 2020 prend disponibilités (+ VMP) / dettes à moins d'un an.",
+   "source": "II.C, p. 4",
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.7"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-06-c09",
+   "recto": "Taux d'endettement et norme ?",
+   "verso": "Endettement financier / capitaux propres, inférieur à 1.",
+   "source": "II.D, p. 5",
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.2",
+    "Tombé 2024 NC · D1 · Q1.4",
+    "Tombé 2026 · D1 · Q1.5"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-06-c10",
+   "recto": "Capacité de remboursement et norme ?",
+   "verso": "Dettes financières / CAF, inférieure à 4.",
+   "source": "II.D, p. 5",
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.2",
+    "Tombé 2024 NC · D1 · Q1.4",
+    "Tombé 2026 · D1 · Q1.5"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-06-c11",
+   "recto": "Indépendance financière ?",
+   "verso": "Capitaux propres / total bilan, autour de 0,5.",
+   "source": "II.D, p. 5",
+   "tombe": [
+    "Tombé 2024 NC · D1 · Q1.4"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-06-c12",
+   "recto": "Endettement financier net ?",
+   "verso": "Dettes financières + CBC + soldes créditeurs − VMP − disponibilités.",
+   "source": "II.D, p. 5"
+  },
+  {
+   "id": "fi-diagnostic-06-c13",
+   "recto": "Délai clients ?",
+   "verso": "(Créances clients − avances reçues) × 360 / CA TTC.",
+   "source": "II.E, p. 5"
+  },
+  {
+   "id": "fi-diagnostic-06-c14",
+   "recto": "Délai fournisseurs ?",
+   "verso": "(Dettes fournisseurs − avances versées) × 360 / achats TTC.",
+   "source": "II.E, p. 5"
+  },
+  {
+   "id": "fi-diagnostic-06-c15",
+   "recto": "Intensité capitalistique et taux de vétusté ?",
+   "verso": "Actif immobilisé / CA ; amortissements / valeur d'origine.",
+   "source": "II.C, p. 4"
+  },
+  {
+   "id": "fi-diagnostic-06-c16",
+   "recto": "Rentabilité brute, économique, financière (ch. 6) ?",
+   "verso": "EBE / capitaux investis ; RE / capitaux investis ; RN / capitaux propres.",
+   "source": "II.F, p. 6"
+  },
+  {
+   "id": "fi-diagnostic-06-c17",
+   "recto": "Limites des ratios ?",
+   "verso": "Passé, pas de normes, ratios sectoriels manquants, interprétation subjective.",
+   "source": "V, p. 13"
+  },
+  {
+   "id": "fi-diagnostic-06-c18",
+   "recto": "Bakouche : délai de remboursement N ?",
+   "verso": "7 011 / 1 578 = 4,4 ans (1,7 en N-1).",
+   "source": "IV, p. 10"
+  },
+  {
+   "id": "fi-diagnostic-06-c19",
+   "recto": "Bakouche : délai clients N ?",
+   "verso": "25 732 / (136 889 × 1,2) × 360 = 56,4 j.",
+   "source": "IV, p. 10"
+  },
+  {
+   "id": "fi-diagnostic-06-c20",
+   "recto": "Bakouche : part de la banque dans la VA ?",
+   "verso": "4 194 / 24 326 = 17,14 % (13,12 % en N-1).",
+   "source": "III, p. 9"
+  },
+  {
+   "id": "fi-diagnostic-06-c21",
+   "recto": "Faible intensité capitalistique : conséquence (Bakouche) ?",
+   "verso": "Faibles barrières à l'entrée, forte concurrence.",
+   "source": "IV, p. 10"
+  },
+  {
+   "id": "fi-diagnostic-06-c22",
+   "recto": "Combien de ratios à la Centrale des bilans BDF ?",
+   "verso": "29.",
+   "source": "I, p. 2"
+  },
+  {
+   "id": "fi-diagnostic-06-c23",
+   "recto": "Taux de marge commerciale ou taux de marque : quelle différence ?",
+   "verso": "Marge commerciale / ventes de marchandises HT = taux de marque. Marge / coût d'achat des marchandises vendues = taux de marge. Le cours appelle « taux de marge commerciale » le rapport aux ventes HT : lire la formule demandée.",
+   "source": "II, p. 3",
+   "tombe": [
+    "Tombé 2026 · D1 · Q1.5"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-06-c24",
+   "recto": "Capacité de remboursement : quel endettement retenir ?",
+   "verso": "Dettes financières (hors ou avec CBC et ICNE) / CAF. Préciser le choix : en 2024 NC, 2,53 ans avec CBC et ICNE, 2,36 ans sans.",
+   "source": "II, p. 5",
+   "tombe": [
+    "Tombé 2024 NC · D1 · Q1.4"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-06-cj",
+   "recto": "Selon le guide 2027, où sont les points dans un exercice de ratios ?",
+   "verso": "Dans l'interprétation : formules rigoureuses, mais chaque ratio comparé à N−1 et au secteur.",
+   "source": "Rapports de jury DCG 2025 et 2026"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Taux d'endettement et capacité de remboursement",
+   "annee": 2022,
+   "dossier": 1,
+   "question": "1.2",
+   "enonce": "Calculer et interpréter le degré d'endettement de l'entreprise et sa capacité à rembourser ses dettes financières à l'aide de deux ratios pertinents.",
+   "reponse": "Taux d'endettement = dettes financières / capitaux propres = 74 207 / 1 044 810 = 7,10 %. Capacité de remboursement = dettes financières / CAF = 74 207 / 125 663 = 0,59 an. Très faible endettement (7 % contre 17 % pour le secteur) : autonomie financière garantie ; la dette se rembourse en moins d'un an de CAF (secteur 1,59), en amélioration sur N−1. Calculs refaits : exacts.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2022 D1 Q1.2 ; corrigé de référence : DCG UE6 2022 – Corrigé, dossier 1, Q1.2"
+  },
+  {
+   "regle": "Autonomie financière et capacité de remboursement",
+   "annee": 2024,
+   "session": "2024 Nouvelle-Calédonie",
+   "dossier": 1,
+   "question": "1.4",
+   "enonce": "Analyser l'endettement de l'entreprise à travers deux ratios (autonomie financière et capacité de remboursement).",
+   "reponse": "Taux d'endettement = 505 000 / 821 719 = 61,46 % (472 000 / 821 719 = 57,44 % hors CBC et ICNE). Capacité de remboursement = 505 000 / 200 000 = 2,53 ans (2,36 hors CBC et ICNE). Endettement assez élevé mais acceptable (< 1) ; capacité de remboursement correcte (< 3-4 ans). Calculs refaits : exacts (505 000 / 200 000 = 2,525, arrondi 2,53).",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2024 NC D1 Q1.4 ; corrigé de référence : DCG UE6 2024 NC – Corrigé, dossier 1, Q1.4"
+  },
+  {
+   "regle": "Cinq ratios : taux de marge commerciale, délais clients et fournisseurs, taux d'endettement, capacité de remboursement",
+   "annee": 2026,
+   "dossier": 1,
+   "question": "1.5",
+   "enonce": "Calculer pour 2025 le taux de marge commerciale, les délais moyens clients et fournisseurs, le taux d'endettement et la capacité de remboursement, puis commenter par rapport à 2024 et au secteur.",
+   "reponse": "Taux de marge commerciale 13,85 % (calculé comme 2024 : 15,16 % ; secteur 18,5 %). Délai clients 26,7 j. Délai fournisseurs 11,34 j (2024 : 14,43 j). Taux d'endettement = 267 500 / 1 546 887 = 17,29 % (2024 : 19,75 % ; secteur 28 %). Capacité de remboursement = 267 500 / CAF ≈ 2,56 ans (2024 : 2,76 ; secteur 2,03). Lecture : marge et délai fournisseurs en baisse (pression des fournisseurs), délai clients long ; désendettement réussi, endettement sous le secteur mais remboursement un peu plus long que le secteur.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2026 D1 Q1.5 ; corrigé de référence : DCG UE6 2026 – Corrigé (Compta Online, non officiel), dossier 1, Q1.5"
+  },
+  {
+   "regle": "Ratios de profitabilité (EBE/CA, RN/CA, VA/CA, FP/VA) : choisir et justifier",
+   "annee": 2020,
+   "dossier": 1,
+   "question": "1.1",
+   "enonce": "Conseiller deux SIG et deux ratios de profitabilité pertinents (entreprise industrielle, sans négoce) en justifiant les choix.",
+   "reponse": "Toute réponse justifiée est acceptée. Ratios de profitabilité : marge bénéficiaire (RN / CA HT), EBE / CA HT, VA / CA HT, charges de personnel / VA. Pas de taux de marge commerciale : pas d'activité de négoce.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2020 D1 Q1.1 ; corrigé de référence : DCG UE6 2020 – Corrigé, dossier 1, Q1.1 (voir aussi Ch 2)"
+  },
+  {
+   "regle": "Calculer et interpréter les ratios de profitabilité",
+   "annee": 2020,
+   "dossier": 1,
+   "question": "1.2",
+   "enonce": "Calculer et interpréter ces SIG et ces ratios pour 2018 et 2019, ainsi que le taux d'évolution des SIG.",
+   "reponse": "EBE / CA : 27,35 % en 2019 contre 25,85 % en 2018 ; RN / CA : 12,37 % contre 12,17 %. EBE +12,17 %, VA +5,58 %, résultat net +7,73 %. Profitabilité en hausse : consommations maîtrisées et charges de personnel presque stables. Calculs refaits : exacts (le corrigé arrondit EBE / CA 2019 à 27,34 %).",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2020 D1 Q1.2 ; corrigé de référence : DCG UE6 2020 – Corrigé, dossier 1, Q1.2 (voir aussi Ch 2)"
+  },
+  {
+   "regle": "Deux ratios de profitabilité sur SIG retraités",
+   "annee": 2021,
+   "dossier": 1,
+   "question": "1.1",
+   "enonce": "Commenter le tableau des SIG retraités avec certains soldes et deux ratios de profitabilité sur deux années.",
+   "reponse": "Taux de VA = 47,75 % (2020) contre 47,92 % (2019) ; EBE / CA = 2,39 % contre 4,08 %. La VA est stable mais les charges de personnel en absorbent près de 92 % : l'EBE chute de 41 % et le bénéfice ne tient qu'au résultat exceptionnel.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2021 D1 Q1.1 ; corrigé de référence : DCG UE6 2021 – Corrigé, dossier 1, Q1.1 (voir aussi Ch 2)"
+  },
+  {
+   "regle": "Liquidité générale et immédiate, fonds de roulement financier",
+   "annee": 2020,
+   "dossier": 1,
+   "question": "1.7",
+   "enonce": "Évaluer le niveau de risque financier à travers le fonds de roulement financier, le ratio de liquidité générale et le ratio de liquidité immédiate (2019).",
+   "reponse": "Adaptée 2027 : bilan financier fourni. FR financier = capitaux permanents − actif à plus d'un an = 1 541 411 − 803 500 = 737 911 (= 1 042 567 − 304 656). Liquidité générale = 1 042 567 / 304 656 = 3,42. Liquidité immédiate = disponibilités / dettes à moins d'un an = 273 467 / 304 656 = 0,90 (1,37 avec les VMP de 145 000). Risque financier maîtrisé : l'actif à court terme couvre largement les dettes à court terme ; seul point d'attention, les créances clients font plus de 60 % de l'actif à moins d'un an. Calculs refaits : exacts.",
+   "adaptee2027": true,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2020 D1 Q1.7 ; corrigé de référence : DCG UE6 2020 – Corrigé, dossier 1, Q1.7"
+  }
+ ],
+ "deja_tombe_statut": "Chaque réponse type renvoie au corrigé du thème Diagnostic financier."
+}

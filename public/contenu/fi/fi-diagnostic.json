@@ -1,0 +1,245 @@
+{
+ "id": "fi-diagnostic",
+ "matiere": "fi",
+ "maj": "2026-12-18",
+ "annales": {
+  "sujet": "contenu/pdf/fi/fi-diagnostic-sujets.pdf",
+  "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf",
+  "exercices": [
+   {
+    "id": "x2024d2",
+    "source": "DCG 2024 · dossier 2 · Analyse du risque et de la rentabilité",
+    "chapitres": [
+     "fi-diagnostic-03"
+    ],
+    "points": 4.5,
+    "temps": 40,
+    "pdf": "contenu/pdf/fi/fi-diagnostic-x2024d2.pdf",
+    "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf",
+    "lignes": [
+     "fi-1.3"
+    ],
+    "note": "Entreprise BATI CONSTRUCTION (présentation commune au sujet 2024)."
+   },
+   {
+    "id": "xsz",
+    "source": "Sujet zéro 2027 · dossier 1 · Le diagnostic financier",
+    "chapitres": [
+     "fi-diagnostic-02",
+     "fi-diagnostic-04",
+     "fi-diagnostic-05",
+     "fi-diagnostic-06",
+     "fi-diagnostic-07"
+    ],
+    "points": 6,
+    "temps": 54,
+    "pdf": "contenu/pdf/fi/fi-diagnostic-xsz.pdf",
+    "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf",
+    "lignes": [
+     "fi-1.2",
+     "fi-1.4",
+     "fi-1.5",
+     "fi-1.6",
+     "fi-1.7"
+    ],
+    "note": "Épreuve du thème (avec 2026 D1). Même entreprise que 2025 : BIEN-VIVRE."
+   },
+   {
+    "id": "x2024d1",
+    "source": "DCG 2024 · dossier 1 · Analyse des tableaux de flux",
+    "chapitres": [
+     "fi-diagnostic-02",
+     "fi-diagnostic-04",
+     "fi-diagnostic-05",
+     "fi-diagnostic-07"
+    ],
+    "points": 6.5,
+    "temps": 58,
+    "pdf": "contenu/pdf/fi/fi-diagnostic-x2024d1.pdf",
+    "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf",
+    "lignes": [
+     "fi-1.2",
+     "fi-1.4",
+     "fi-1.5",
+     "fi-1.7"
+    ],
+    "note": "Q1.3 Adaptée 2027 : le tableau de flux de trésorerie se lit et s'analyse ; l'annexe A sert de modèle."
+   },
+   {
+    "id": "x2022d1",
+    "source": "DCG 2022 · dossier 1 · Diagnostic financier",
+    "chapitres": [
+     "fi-diagnostic-02",
+     "fi-diagnostic-05",
+     "fi-diagnostic-06",
+     "fi-diagnostic-07"
+    ],
+    "points": 7,
+    "temps": 63,
+    "pdf": "contenu/pdf/fi/fi-diagnostic-x2022d1.pdf",
+    "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf",
+    "lignes": [
+     "fi-1.2",
+     "fi-1.5",
+     "fi-1.6",
+     "fi-1.7"
+    ],
+    "note": "Q1.4 : flux de trésorerie (CAF − variation du BFR lié à l'activité, flux d'investissement)."
+   },
+   {
+    "id": "x2024ncd1",
+    "source": "DCG 2024 Nouvelle-Calédonie · dossier 1 · Diagnostic financier",
+    "chapitres": [
+     "fi-diagnostic-01",
+     "fi-diagnostic-04",
+     "fi-diagnostic-06",
+     "fi-diagnostic-07"
+    ],
+    "points": 7,
+    "temps": 63,
+    "pdf": "contenu/pdf/fi/fi-diagnostic-x2024ncd1.pdf",
+    "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf",
+    "lignes": [
+     "fi-1.1",
+     "fi-1.4",
+     "fi-1.6",
+     "fi-1.7"
+    ],
+    "note": "Q1.2-1.3 Adaptée 2027 : ignorer les effets escomptés non échus (hors programme)."
+   },
+   {
+    "id": "x2025d1",
+    "source": "DCG 2025 · dossier 1 · Le diagnostic financier",
+    "chapitres": [
+     "fi-diagnostic-02",
+     "fi-diagnostic-04",
+     "fi-diagnostic-05",
+     "fi-diagnostic-07"
+    ],
+    "points": 7,
+    "temps": 63,
+    "pdf": "contenu/pdf/fi/fi-diagnostic-x2025d1.pdf",
+    "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf",
+    "lignes": [
+     "fi-1.2",
+     "fi-1.4",
+     "fi-1.5",
+     "fi-1.7"
+    ],
+    "note": "Entreprise BIEN-VIVRE (reprise par le sujet zéro 2027)."
+   },
+   {
+    "id": "x2023d1",
+    "source": "DCG 2023 · dossier 1 · Diagnostic financier",
+    "chapitres": [
+     "fi-diagnostic-04",
+     "fi-diagnostic-05",
+     "fi-diagnostic-07"
+    ],
+    "points": 8,
+    "temps": 72,
+    "pdf": "contenu/pdf/fi/fi-diagnostic-x2023d1.pdf",
+    "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf",
+    "lignes": [
+     "fi-1.4",
+     "fi-1.5",
+     "fi-1.7"
+    ],
+    "note": "Q1.1-1.2 Adaptée 2027 : ignorer les effets escomptés non échus (hors programme)."
+   },
+   {
+    "id": "x2026d1",
+    "source": "DCG 2026 · dossier 1 · Le diagnostic financier",
+    "chapitres": [
+     "fi-diagnostic-05",
+     "fi-diagnostic-06",
+     "fi-diagnostic-07"
+    ],
+    "points": 8,
+    "temps": 72,
+    "pdf": "contenu/pdf/fi/fi-diagnostic-x2026d1.pdf",
+    "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf",
+    "lignes": [
+     "fi-1.5",
+     "fi-1.6",
+     "fi-1.7"
+    ],
+    "note": "Épreuve du thème (avec le sujet zéro). Corrigé de référence non officiel (Compta Online)."
+   },
+   {
+    "id": "x2020d1",
+    "source": "DCG 2020 · dossier 1 · Analyse financière et mesure du risque",
+    "chapitres": [
+     "fi-diagnostic-01",
+     "fi-diagnostic-02",
+     "fi-diagnostic-05",
+     "fi-diagnostic-06"
+    ],
+    "points": 11,
+    "temps": 99,
+    "pdf": "contenu/pdf/fi/fi-diagnostic-x2020d1.pdf",
+    "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf",
+    "lignes": [
+     "fi-1.1",
+     "fi-1.2",
+     "fi-1.5",
+     "fi-1.6"
+    ],
+    "note": "Q1.6 Adaptée 2027 : le bilan financier est fourni en 2027 (reconstitution donnée pour l'entraînement)."
+   },
+   {
+    "id": "x2021d1",
+    "source": "DCG 2021 · dossier 1 · Diagnostic financier",
+    "chapitres": [
+     "fi-diagnostic-02",
+     "fi-diagnostic-05",
+     "fi-diagnostic-06"
+    ],
+    "points": 11,
+    "temps": 99,
+    "pdf": "contenu/pdf/fi/fi-diagnostic-x2021d1.pdf",
+    "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf",
+    "lignes": [
+     "fi-1.2",
+     "fi-1.5",
+     "fi-1.6"
+    ],
+    "note": "Q1.3 : tableau de financement avec retraitement du crédit-bail (modèle fourni)."
+   }
+  ]
+ },
+ "eval": {
+  "exercices": [
+   {
+    "id": "ev1",
+    "titre": "DS du 23 octobre 2026, sujet 1 : CALORA, SIG et SIG retraités, analyse de l'activité",
+    "chapitres": [
+     "fi-diagnostic-01",
+     "fi-diagnostic-02"
+    ],
+    "temps": 90,
+    "pdf": "contenu/pdf/fi/fi-diagnostic-eval-sujets.pdf",
+    "corrige": "contenu/pdf/fi/fi-diagnostic-eval-corrige.pdf"
+   },
+   {
+    "id": "ev2",
+    "titre": "DS du 23 octobre 2026, sujet 2 : financement et effet de levier",
+    "chapitres": [
+     "fi-diagnostic-03"
+    ],
+    "temps": 45,
+    "pdf": "contenu/pdf/fi/fi-diagnostic-eval-sujets.pdf",
+    "corrige": "contenu/pdf/fi/fi-diagnostic-eval-corrige.pdf"
+   }
+  ],
+  "sujets": [
+   {
+    "id": "fi-ds-2026-10-23",
+    "titre": "DS de finance du 23 octobre 2026 (CALORA ; effet de levier)",
+    "controle": null,
+    "pdf": "contenu/pdf/fi/fi-diagnostic-eval-sujets.pdf",
+    "corrige": "contenu/pdf/fi/fi-diagnostic-eval-corrige.pdf"
+   }
+  ]
+ }
+}

@@ -1,0 +1,890 @@
+{
+ "maj": "2026-12-18",
+ "profils": [
+  {
+   "id": "tony",
+   "prenom": "Tony",
+   "couleur": "violet",
+   "jour1": "2026-12-21",
+   "admin": true,
+   "periodes": [
+    {
+     "du": "2026-12-21",
+     "modele": "tony-alternance"
+    }
+   ],
+   "conges": [
+    {
+     "du": "2026-12-21",
+     "au": "2026-12-27"
+    }
+   ],
+   "note": "Travail de 9h à 17h, sortie entre 17h et 18h selon les jours. Dîner 19h-20h, soirée libre dès 20h. Déjeuner du week-end 12h30-13h30 (modifiable)."
+  },
+  {
+   "id": "ethan",
+   "prenom": "Ethan",
+   "couleur": "vert",
+   "jour1": "2026-12-21",
+   "periodes": [
+    {
+     "du": "2026-12-21",
+     "modele": "ethan-conge"
+    },
+    {
+     "du": "2026-12-28",
+     "modele": "ethan-cabinet"
+    },
+    {
+     "du": "2027-01-04",
+     "modele": "ethan-sans-entreprise"
+    }
+   ],
+   "options": [
+    {
+     "modele": "ethan-audit",
+     "texte": "Embauche en audit confirmée : Audit 9h-17h à partir de la date d'arrivée"
+    }
+   ],
+   "fixes": [
+    {
+     "t": "sport",
+     "titre": "Sport",
+     "jours": [
+      3,
+      4
+     ],
+     "debut": "07:00",
+     "fin": "08:00"
+    }
+   ],
+   "note": "Sport le jeudi et le vendredi à 7h, le samedi à 8h45. Dîner 19h50-21h20. Déjeuner du week-end 13h20-14h30."
+  }
+ ],
+ "modeles": {
+  "tony-alternance": {
+   "nom": "Alternance (Tony)",
+   "situation": "entreprise",
+   "jours": {
+    "semaine": [
+     {
+      "t": "bloc",
+      "debut": "09:00",
+      "fin": "17:00",
+      "titre": "Travail"
+     },
+     {
+      "t": "bloc",
+      "debut": "17:00",
+      "fin": "18:00",
+      "titre": "Sortie (selon les jours)",
+      "leger": true
+     },
+     {
+      "t": "seance",
+      "debut": "18:00",
+      "fin": "19:00"
+     },
+     {
+      "t": "repas",
+      "debut": "19:00",
+      "fin": "20:00",
+      "titre": "Dîner"
+     },
+     {
+      "t": "libre",
+      "debut": "20:00",
+      "fin": "23:59",
+      "titre": "Soirée libre"
+     }
+    ],
+    "cours": [
+     {
+      "t": "bloc",
+      "debut": "09:00",
+      "fin": "17:00",
+      "titre": "Cours"
+     },
+     {
+      "t": "chaud",
+      "debut": "18:00",
+      "fin": "18:15"
+     },
+     {
+      "t": "devoirs",
+      "debut": "18:15",
+      "fin": "19:00"
+     },
+     {
+      "t": "repas",
+      "debut": "19:00",
+      "fin": "20:00",
+      "titre": "Dîner"
+     },
+     {
+      "t": "libre",
+      "debut": "20:00",
+      "fin": "23:59",
+      "titre": "Soirée libre"
+     }
+    ],
+    "samedi": [
+     {
+      "t": "annales",
+      "debut": "09:00",
+      "fin": "12:30"
+     },
+     {
+      "t": "repas",
+      "debut": "12:30",
+      "fin": "13:30",
+      "titre": "Déjeuner"
+     },
+     {
+      "t": "rattrapage",
+      "debut": "14:30",
+      "fin": "16:00"
+     },
+     {
+      "t": "repas",
+      "debut": "19:00",
+      "fin": "20:00",
+      "titre": "Dîner"
+     },
+     {
+      "t": "libre",
+      "debut": "20:00",
+      "fin": "23:59",
+      "titre": "Soirée libre"
+     }
+    ],
+    "dimanche": [
+     {
+      "t": "epreuve",
+      "debut": "09:30",
+      "fin": "12:30"
+     },
+     {
+      "t": "repas",
+      "debut": "12:30",
+      "fin": "13:30",
+      "titre": "Déjeuner"
+     },
+     {
+      "t": "rattrapage",
+      "debut": "15:00",
+      "fin": "16:00"
+     },
+     {
+      "t": "mix",
+      "debut": "17:30",
+      "fin": "18:30"
+     },
+     {
+      "t": "repas",
+      "debut": "19:00",
+      "fin": "20:00",
+      "titre": "Dîner"
+     },
+     {
+      "t": "libre",
+      "debut": "20:00",
+      "fin": "23:59",
+      "titre": "Soirée libre"
+     }
+    ],
+    "conge": [
+     {
+      "t": "seance",
+      "debut": "09:30",
+      "fin": "12:30"
+     },
+     {
+      "t": "repas",
+      "debut": "12:30",
+      "fin": "13:30",
+      "titre": "Déjeuner"
+     },
+     {
+      "t": "seance",
+      "debut": "14:30",
+      "fin": "16:00"
+     },
+     {
+      "t": "repas",
+      "debut": "19:00",
+      "fin": "20:00",
+      "titre": "Dîner"
+     },
+     {
+      "t": "libre",
+      "debut": "20:00",
+      "fin": "23:59",
+      "titre": "Soirée libre"
+     }
+    ]
+   }
+  },
+  "ethan-conge": {
+   "nom": "Congé",
+   "situation": "entreprise",
+   "jours": {
+    "semaine": [
+     {
+      "t": "seance",
+      "debut": "09:30",
+      "fin": "12:30"
+     },
+     {
+      "t": "repas",
+      "debut": "12:30",
+      "fin": "14:30",
+      "titre": "Déjeuner"
+     },
+     {
+      "t": "seance",
+      "debut": "14:30",
+      "fin": "16:00"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ],
+    "cours": [
+     {
+      "t": "seance",
+      "debut": "09:30",
+      "fin": "12:30"
+     },
+     {
+      "t": "repas",
+      "debut": "12:30",
+      "fin": "14:30",
+      "titre": "Déjeuner"
+     },
+     {
+      "t": "seance",
+      "debut": "14:30",
+      "fin": "16:00"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ],
+    "samedi": [
+     {
+      "t": "sport",
+      "debut": "08:45",
+      "fin": "10:00",
+      "titre": "Sport"
+     },
+     {
+      "t": "annales",
+      "debut": "10:15",
+      "fin": "13:15"
+     },
+     {
+      "t": "repas",
+      "debut": "13:20",
+      "fin": "14:30",
+      "titre": "Déjeuner"
+     },
+     {
+      "t": "rattrapage",
+      "debut": "14:30",
+      "fin": "16:00"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ],
+    "dimanche": [
+     {
+      "t": "epreuve",
+      "debut": "09:30",
+      "fin": "12:30"
+     },
+     {
+      "t": "repas",
+      "debut": "13:20",
+      "fin": "14:30",
+      "titre": "Déjeuner"
+     },
+     {
+      "t": "rattrapage",
+      "debut": "15:00",
+      "fin": "16:00"
+     },
+     {
+      "t": "mix",
+      "debut": "17:30",
+      "fin": "18:30"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ],
+    "conge": [
+     {
+      "t": "seance",
+      "debut": "09:30",
+      "fin": "12:30"
+     },
+     {
+      "t": "repas",
+      "debut": "12:30",
+      "fin": "14:30",
+      "titre": "Déjeuner"
+     },
+     {
+      "t": "seance",
+      "debut": "14:30",
+      "fin": "16:00"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ]
+   }
+  },
+  "ethan-cabinet": {
+   "nom": "Cabinet",
+   "situation": "entreprise",
+   "jours": {
+    "semaine": [
+     {
+      "t": "bloc",
+      "debut": "08:30",
+      "fin": "18:00",
+      "titre": "Travail au cabinet (1h30 de déjeuner)"
+     },
+     {
+      "t": "seance",
+      "debut": "18:30",
+      "fin": "19:45"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ],
+    "cours": [
+     {
+      "t": "sport",
+      "debut": "07:00",
+      "fin": "08:00",
+      "titre": "Sport"
+     },
+     {
+      "t": "bloc",
+      "debut": "09:00",
+      "fin": "17:00",
+      "titre": "Cours"
+     },
+     {
+      "t": "chaud",
+      "debut": "18:15",
+      "fin": "18:30"
+     },
+     {
+      "t": "devoirs",
+      "debut": "18:40",
+      "fin": "19:45"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ],
+    "samedi": [
+     {
+      "t": "sport",
+      "debut": "08:45",
+      "fin": "10:00",
+      "titre": "Sport"
+     },
+     {
+      "t": "annales",
+      "debut": "10:15",
+      "fin": "13:15"
+     },
+     {
+      "t": "repas",
+      "debut": "13:20",
+      "fin": "14:30",
+      "titre": "Déjeuner"
+     },
+     {
+      "t": "rattrapage",
+      "debut": "14:30",
+      "fin": "16:00"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ],
+    "dimanche": [
+     {
+      "t": "epreuve",
+      "debut": "09:30",
+      "fin": "12:30"
+     },
+     {
+      "t": "repas",
+      "debut": "13:20",
+      "fin": "14:30",
+      "titre": "Déjeuner"
+     },
+     {
+      "t": "rattrapage",
+      "debut": "15:00",
+      "fin": "16:00"
+     },
+     {
+      "t": "mix",
+      "debut": "17:30",
+      "fin": "18:30"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ],
+    "conge": [
+     {
+      "t": "seance",
+      "debut": "09:30",
+      "fin": "12:30"
+     },
+     {
+      "t": "repas",
+      "debut": "12:30",
+      "fin": "14:30",
+      "titre": "Déjeuner"
+     },
+     {
+      "t": "seance",
+      "debut": "14:30",
+      "fin": "16:00"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ]
+   }
+  },
+  "ethan-sans-entreprise": {
+   "nom": "Sans entreprise",
+   "situation": "sans",
+   "jours": {
+    "semaine": [
+     {
+      "t": "seance",
+      "debut": "09:30",
+      "fin": "12:30"
+     },
+     {
+      "t": "repas",
+      "debut": "12:30",
+      "fin": "14:30",
+      "titre": "Déjeuner"
+     },
+     {
+      "t": "seance",
+      "debut": "14:30",
+      "fin": "17:00"
+     },
+     {
+      "t": "alternance",
+      "debut": "17:00",
+      "fin": "17:45"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ],
+    "cours": [
+     {
+      "t": "sport",
+      "debut": "07:00",
+      "fin": "08:00",
+      "titre": "Sport"
+     },
+     {
+      "t": "bloc",
+      "debut": "09:00",
+      "fin": "17:00",
+      "titre": "Cours"
+     },
+     {
+      "t": "chaud",
+      "debut": "18:15",
+      "fin": "18:30"
+     },
+     {
+      "t": "devoirs",
+      "debut": "18:40",
+      "fin": "19:45"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ],
+    "samedi": [
+     {
+      "t": "sport",
+      "debut": "08:45",
+      "fin": "10:00",
+      "titre": "Sport"
+     },
+     {
+      "t": "annales",
+      "debut": "10:15",
+      "fin": "13:15"
+     },
+     {
+      "t": "repas",
+      "debut": "13:20",
+      "fin": "14:30",
+      "titre": "Déjeuner"
+     },
+     {
+      "t": "rattrapage",
+      "debut": "14:30",
+      "fin": "16:00"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ],
+    "dimanche": [
+     {
+      "t": "epreuve",
+      "debut": "09:30",
+      "fin": "12:30"
+     },
+     {
+      "t": "repas",
+      "debut": "13:20",
+      "fin": "14:30",
+      "titre": "Déjeuner"
+     },
+     {
+      "t": "rattrapage",
+      "debut": "15:00",
+      "fin": "16:00"
+     },
+     {
+      "t": "mix",
+      "debut": "17:30",
+      "fin": "18:30"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ],
+    "conge": [
+     {
+      "t": "seance",
+      "debut": "09:30",
+      "fin": "12:30"
+     },
+     {
+      "t": "repas",
+      "debut": "12:30",
+      "fin": "14:30",
+      "titre": "Déjeuner"
+     },
+     {
+      "t": "seance",
+      "debut": "14:30",
+      "fin": "16:00"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ]
+   }
+  },
+  "ethan-audit": {
+   "nom": "Audit 9h-17h",
+   "situation": "entreprise",
+   "jours": {
+    "semaine": [
+     {
+      "t": "bloc",
+      "debut": "09:00",
+      "fin": "17:00",
+      "titre": "Travail en audit (1h de déjeuner)"
+     },
+     {
+      "t": "seance",
+      "debut": "17:45",
+      "fin": "19:45"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ],
+    "cours": [
+     {
+      "t": "sport",
+      "debut": "07:00",
+      "fin": "08:00",
+      "titre": "Sport"
+     },
+     {
+      "t": "bloc",
+      "debut": "09:00",
+      "fin": "17:00",
+      "titre": "Cours"
+     },
+     {
+      "t": "chaud",
+      "debut": "18:15",
+      "fin": "18:30"
+     },
+     {
+      "t": "devoirs",
+      "debut": "18:40",
+      "fin": "19:45"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ],
+    "samedi": [
+     {
+      "t": "sport",
+      "debut": "08:45",
+      "fin": "10:00",
+      "titre": "Sport"
+     },
+     {
+      "t": "annales",
+      "debut": "10:15",
+      "fin": "13:15"
+     },
+     {
+      "t": "repas",
+      "debut": "13:20",
+      "fin": "14:30",
+      "titre": "Déjeuner"
+     },
+     {
+      "t": "rattrapage",
+      "debut": "14:30",
+      "fin": "16:00"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ],
+    "dimanche": [
+     {
+      "t": "epreuve",
+      "debut": "09:30",
+      "fin": "12:30"
+     },
+     {
+      "t": "repas",
+      "debut": "13:20",
+      "fin": "14:30",
+      "titre": "Déjeuner"
+     },
+     {
+      "t": "rattrapage",
+      "debut": "15:00",
+      "fin": "16:00"
+     },
+     {
+      "t": "mix",
+      "debut": "17:30",
+      "fin": "18:30"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ],
+    "conge": [
+     {
+      "t": "seance",
+      "debut": "09:30",
+      "fin": "12:30"
+     },
+     {
+      "t": "repas",
+      "debut": "12:30",
+      "fin": "14:30",
+      "titre": "Déjeuner"
+     },
+     {
+      "t": "seance",
+      "debut": "14:30",
+      "fin": "16:00"
+     },
+     {
+      "t": "repas",
+      "debut": "19:50",
+      "fin": "21:20",
+      "titre": "Dîner"
+     },
+     {
+      "t": "cartes",
+      "debut": "21:20",
+      "fin": "21:35"
+     }
+    ]
+   }
+  }
+ }
+}

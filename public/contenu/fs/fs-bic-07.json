@@ -1,0 +1,378 @@
+{
+ "id": "fs-bic-07",
+ "matiere": "fs",
+ "titre": "Détermination du résultat imposable (BIC)",
+ "maj": "2026-12-18",
+ "lignes": [
+  "fs-2.2",
+  "fs-2.4"
+ ],
+ "pdf": {
+  "fiche": "contenu/pdf/fs/fs-bic-07-fiche.pdf"
+ },
+ "notions": [
+  {
+   "terme": "OGA",
+   "texte": "AGA (pour les BNC) et CGA (centres de gestion agréés, pour les BIC). Associations loi 1901 agréées par l'administration, qui assistent (dossier de gestion avec ratios, déclarations sur demande, formation), contrôlent les déclarations et préviennent les difficultés.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Micro-entreprises",
+   "texte": "Toutes les entreprises individuelles qui respectent les seuils (sauf certaines activités : marchands de biens, lotisseurs, constructeurs…). Obligations allégées : registre des achats et livre-journal des recettes (comptabilité d'encaissemen",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D2 · Q2.6"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Résultat imposable des sociétés à l'IR",
+   "texte": "Forme : les sociétés à l'IR fournissent le relevé des 5 catégories de frais généraux (l'entreprise individuelle seulement les 2 dernières, ch. 10) ; amende de 5 % des sommes non déclarées (1 % si elles sont déductibles). Fond : mêmes règles",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D2 · Q2.2",
+    "Tombé 2026 · D2 · Q2.2"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Associés personnes physiques",
+   "texte": "Exonérations des entreprises nouvelles : calculées sur la part de chaque associé.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D2 · Q2.4-2.5",
+    "Tombé 2026 · D2 · Q2.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Associés personnes morales",
+   "texte": "",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D2 · Q2.1 (dossier IS)",
+    "Tombé 2024 · D2 · Q2.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  }
+ ],
+ "feuille_de_route": {
+  "seances": [
+   {
+    "num": 1,
+    "titre": "Séance 1 (1 h)",
+    "etapes": [
+     {
+      "id": "e1",
+      "type": "fiche",
+      "titre": "Fiche ch. 13",
+      "source": "Cours · Ch 13 – Fiche",
+      "duree": 25,
+      "pdf": "contenu/pdf/fs/fs-bic-07-fiche.pdf"
+     },
+     {
+      "id": "e2",
+      "type": "fiche",
+      "titre": "Seuils et abattements micro, auto-entrepreneur, CGA",
+      "source": "Cours · Fiche I-II",
+      "duree": 15,
+      "pdf": "contenu/pdf/fs/fs-bic-07-fiche.pdf"
+     },
+     {
+      "id": "e3",
+      "type": "exercice",
+      "titre": "Exemple micro (3 095 €) puis trame de répartition entre associés",
+      "source": "Cours · Fiche I D, IV",
+      "duree": 20,
+      "pdf": "contenu/pdf/fs/fs-bic-07-fiche.pdf"
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "titre": "Séance 2 (1 h)",
+    "etapes": [
+     {
+      "id": "e4",
+      "type": "exercice",
+      "titre": "Calculs du jour 13.1 à 13.3",
+      "source": "Annales",
+      "duree": 15,
+      "enonce": "Calculs à faire à la main, sans calculatrice (10 min).\n13.1 – 2022 D2 Q2.6 : loyers meublés 6 000 €.\n13.2 – 2026 D2 Q2.3 : bénéfice 260 000 € ; rémunération 50 000 € ; cotisations 10 000 € ; Jean 40 %.\n13.3 – 2022 D2 Q2.5 : commun 400 000 € ; 50 % ; rémunération 40 000 € ; cotisations 16 000 € ; intérêts excédentaires 400 €.\n\nRéponses (à regarder après) :\n13.1 : 6 000 × 50 % = 3 000 € imposables.\n13.2 : (260 000 − 60 000) × 40 % = 80 000 ; + 60 000 − 10 000 = 130 000 €.\n13.3 : 200 000 + 40 000 + 16 000 + 400 − 16 000 = 240 400 €."
+     },
+     {
+      "id": "e5",
+      "type": "annale",
+      "titre": "2022 D2 Q2.4, Q2.5, Q2.6 (≈ 3,5 pts)",
+      "source": "Annale · Sujets, ex. 3",
+      "duree": 32,
+      "pdf": "contenu/pdf/fs/fs-bic-annales-sujets.pdf",
+      "corrige": "contenu/pdf/fs/fs-bic-annales-corrige.pdf"
+     },
+     {
+      "id": "e6",
+      "type": "cartes",
+      "titre": "Cartes ch. 13",
+      "source": "Cartes",
+      "duree": 15
+     }
+    ]
+   },
+   {
+    "num": 3,
+    "titre": "WE (3 h)",
+    "etapes": [
+     {
+      "id": "e7",
+      "type": "annale",
+      "titre": "2026 D2 Q2.3 (schéma + part de Jean Simar)",
+      "source": "Annale · Sujets, ex. 4",
+      "duree": 14,
+      "pdf": "contenu/pdf/fs/fs-bic-annales-sujets.pdf",
+      "corrige": "contenu/pdf/fs/fs-bic-annales-corrige.pdf"
+     },
+     {
+      "id": "e8",
+      "type": "exercice",
+      "titre": "Application 2 (cabinet Lister : régimes) + conseil",
+      "source": "Prof · Ch 13 – partie pratique non corrigée",
+      "duree": 30,
+      "pdf": "contenu/pdf/fs/fs-bic-07-prof.pdf",
+      "corrige": "contenu/pdf/fs/fs-bic-07-prof-corrige.pdf"
+     },
+     {
+      "id": "e9",
+      "type": "exercice",
+      "titre": "Application 3 (SNC Damido : parts des associés)",
+      "source": "Prof",
+      "duree": 30,
+      "pdf": "contenu/pdf/fs/fs-bic-07-prof.pdf",
+      "corrige": "contenu/pdf/fs/fs-bic-07-prof-corrige.pdf"
+     },
+     {
+      "id": "e10",
+      "type": "cas",
+      "titre": "Application 1 (SNC Nanviax)",
+      "source": "Prof",
+      "duree": 45,
+      "pdf": "contenu/pdf/fs/fs-bic-07-prof.pdf",
+      "corrige": "contenu/pdf/fs/fs-bic-07-prof-corrige.pdf"
+     }
+    ]
+   },
+   {
+    "num": 4,
+    "titre": "Épreuve du thème (WE, 3 h)",
+    "etapes": [
+     {
+      "id": "e11",
+      "type": "annale",
+      "titre": "2026 D2 complet en temps réel (9 pts = 81 min), puis 2022 D2 sans Q2.3 et Q2.7 (≈ 9 pts = 81 min) ; correction – partie 1/2",
+      "source": "Annales · Sujets, ex. 4 puis ex. 3",
+      "duree": 90,
+      "pdf": "contenu/pdf/fs/fs-bic-annales-sujets.pdf",
+      "corrige": "contenu/pdf/fs/fs-bic-annales-corrige.pdf"
+     },
+     {
+      "id": "e12",
+      "type": "annale",
+      "titre": "2026 D2 complet en temps réel (9 pts = 81 min), puis 2022 D2 sans Q2.3 et Q2.7 (≈ 9 pts = 81 min) ; correction – partie 2/2",
+      "source": "Annales · Sujets, ex. 4 puis ex. 3",
+      "duree": 90,
+      "pdf": "contenu/pdf/fs/fs-bic-annales-sujets.pdf",
+      "corrige": "contenu/pdf/fs/fs-bic-annales-corrige.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ "cartes": [
+  {
+   "id": "fs-bic-07-c01",
+   "recto": "Règle · Les régimes BIC",
+   "verso": "Réel normal, réel simplifié, micro (option auto-entrepreneur)",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c02",
+   "recto": "Chiffre · Micro : seuil ventes / services (cours)",
+   "verso": "176 200 € / 72 600 €",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c03",
+   "recto": "Chiffre · Réel normal : seuil ventes / services",
+   "verso": "> 818 000 € / > 247 000 €",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c04",
+   "recto": "Règle · CA retenu pour le régime",
+   "verso": "CA de l'année précédente, hors opérations exceptionnelles",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c05",
+   "recto": "Chiffre · Abattements micro-BIC",
+   "verso": "71 % ventes et logement ; 50 % services ; minimum 305 €",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c06",
+   "recto": "Piège · Location meublée classique",
+   "verso": "Prestation de services : abattement 50 %",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c07",
+   "recto": "Formule · Bénéfice micro",
+   "verso": "CA − abattement (au moins 305 €)",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c08",
+   "recto": "Règle · Déclaration des BIC au réel",
+   "verso": "N° 2031 + liasse ; 2e jour ouvré après le 1er mai ; TDFC dématérialisé",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c09",
+   "recto": "Chiffre · Auto-entrepreneur : versement IR",
+   "verso": "1 % ventes ; 1,7 % services",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c10",
+   "recto": "Chiffre · Auto-entrepreneur : cotisations",
+   "verso": "12,8 % ventes ; 22 % services",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c11",
+   "recto": "Piège · Micro et déficit",
+   "verso": "Impossible de constater un déficit",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c12",
+   "recto": "Définition · CGA",
+   "verso": "Association agréée qui assiste, contrôle et prévient les difficultés des entreprises en BIC",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c13",
+   "recto": "Chiffre · Réduction d'impôt CGA",
+   "verso": "2/3 de la cotisation, 915 €/an maxi (adhérents ayant opté pour le réel)",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c14",
+   "recto": "Règle · Frais généraux : sociétés à l'IR",
+   "verso": "Relevé des 5 catégories ; amende 5 % (1 %)",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c15",
+   "recto": "Règle · Frais personnels d'un associé : 3 conditions",
+   "verso": "Lui incombent personnellement ; déductibles en EI ; pas déjà déduits par la société",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c16",
+   "recto": "Piège · Cotisations sociales des dirigeants (société à l'IR)",
+   "verso": "Réintégrées au résultat commun, déduites de la part de l'associé",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c17",
+   "recto": "Formule · Résultat fiscal commun",
+   "verso": "Résultat fiscal − rémunérations − cotisations − intérêts excédentaires des associés",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c18",
+   "recto": "Formule · BIC net d'un associé",
+   "verso": "Commun × % + rémunération + cotisations + intérêts excédentaires − cotisations",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c19",
+   "recto": "Règle · Intérêts excédentaires de compte courant",
+   "verso": "Réintégrés, attribués à l'associé (BIC) ; il est aussi imposé en RCM sur ce qu'il perçoit",
+   "source": "Cours, ch. 13 (fiche)"
+  },
+  {
+   "id": "fs-bic-07-c20",
+   "recto": "Règle · Associé société à l'IS d'une société à l'IR",
+   "verso": "Sa part est imposée selon les règles de l'IS",
+   "source": "Cours, ch. 13 (fiche)"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "annee": 2022,
+   "dossier": 2,
+   "question": "2.2 op. 4",
+   "enonce": "Cotisations sociales des dirigeants 27 600 €",
+   "reponse": "Non déductibles du résultat de la SARL à l'IR → réintégrer ; déduites des BIC de chaque associé (corrigé complet : Corrigé, ex. 3)"
+  },
+  {
+   "annee": 2022,
+   "dossier": 2,
+   "question": "2.4",
+   "enonce": "Note : modalités d'imposition du bénéfice d'une société à l'IR au réel",
+   "reponse": "Transparence ; résultat commun ; répartition selon les parts ; affectation des éléments individuels ; part nette imposable au barème (corrigé complet : Corrigé, ex. 3)"
+  },
+  {
+   "annee": 2022,
+   "dossier": 2,
+   "question": "2.5",
+   "enonce": "Montant imposable en BIC pour Mme Vernaton",
+   "reponse": "400 000 × 50 % + 40 000 + 16 000 + 400 − 16 000 = 240 400 € (corrigé complet : Corrigé, ex. 3)"
+  },
+  {
+   "annee": 2022,
+   "dossier": 2,
+   "question": "2.6",
+   "enonce": "Loyers meublés 6 000 €",
+   "reponse": "Micro-BIC, abattement 50 % → 3 000 € (corrigé complet : Corrigé, ex. 3)"
+  },
+  {
+   "annee": 2026,
+   "dossier": 2,
+   "question": "2.3",
+   "enonce": "Schéma de répartition ; BIC net de Jean Simar (bénéfice 260 000 €)",
+   "reponse": "Commun = 260 000 − 60 000 = 200 000 ; 40 % = 80 000 ; brut 140 000 ; net 130 000 € (corrigé complet : Corrigé, ex. 4)"
+  },
+  {
+   "annee": 2024,
+   "dossier": 2,
+   "question": "2.4",
+   "enonce": "Part de déficit d'un associé société à l'IS",
+   "reponse": "Intégrée dans son propre résultat fiscal (corrigé complet : Corrigé, ex. 2)"
+  },
+  {
+   "annee": 2023,
+   "dossier": 2,
+   "question": "2.1 op. 2 (dossier IS)",
+   "enonce": "SARL associée à 10 % d'une SNC en déficit de 20 000 €",
+   "reponse": "Déduire sa quote-part : 2 000 € (corrigé complet : Annale 2023 corrigé)"
+  }
+ ],
+ "cas_entree": {
+  "question": "Un commerçant vend des marchandises. Son chiffre d'affaires HT est de 150 000 € en N-1 et en N. Quel est son régime d'imposition et quel est son bénéfice imposable de N ?",
+  "indice": "Compare le CA au seuil du micro-BIC pour les ventes (cours : 176 200 €), puis applique l'abattement forfaitaire des ventes.",
+  "reponse": "150 000 € ≤ 176 200 € : régime micro-BIC. Abattement de 71 % = 106 500 €. Bénéfice imposable = 150 000 − 106 500 = 43 500 €. Il peut opter pour le réel si ses charges réelles dépassent 71 % de son CA."
+ },
+ "calculs": [
+  "rf-passage",
+  "deficit-report"
+ ]
+}

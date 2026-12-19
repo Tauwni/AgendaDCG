@@ -1,0 +1,169 @@
+{
+ "id": "fs-bic-01",
+ "matiere": "fs",
+ "titre": "Imposition du résultat des entreprises et des sociétés : principes généraux",
+ "maj": "2026-12-18",
+ "lignes": [
+  "fs-2.2",
+  "fs-2.4"
+ ],
+ "pdf": {
+  "fiche": "contenu/pdf/fs/fs-bic-01-fiche.pdf"
+ },
+ "notions": [
+  {
+   "terme": "Impôt sur le revenu (IR)",
+   "texte": "impôt annuel unique sur le revenu des personnes physiques. Il frappe le revenu net global du contribuable, c'est-à-dire le total des revenus nets de 7 catégories :\\ RF (revenus fonciers : location d'immeubles), BIC, BA (bénéfices agricoles), TS (traitements, salaires, pensions, rentes viagères), BNC",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  }
+ ],
+ "feuille_de_route": {
+  "seances": [
+   {
+    "num": 1,
+    "titre": "Séance 1 (1 h)",
+    "etapes": [
+     {
+      "id": "e1",
+      "type": "fiche",
+      "titre": "Fiche ch. 7 en entier",
+      "source": "Cours · Ch 7 – Fiche",
+      "duree": 15,
+      "pdf": "contenu/pdf/fs/fs-bic-01-fiche.pdf"
+     },
+     {
+      "id": "e2",
+      "type": "fiche",
+      "titre": "Réintégration / déduction : les 6 cas du tableau, BIC vs IS (qui paie, quand)",
+      "source": "Cours · Ch 7 – Fiche, II et III",
+      "duree": 10,
+      "pdf": "contenu/pdf/fs/fs-bic-01-fiche.pdf"
+     },
+     {
+      "id": "e3",
+      "type": "exercice",
+      "titre": "Trame « résultat fiscal » sur 2022 D2 Q2.2 (montants du corrigé)",
+      "source": "Annale 2022 · Corrigé, ex. 3",
+      "duree": 10,
+      "pdf": "contenu/pdf/fs/fs-bic-annales-corrige.pdf"
+     },
+     {
+      "id": "e4",
+      "type": "exercice",
+      "titre": "Calcul du jour 7.2 sans la trame",
+      "source": "Annale 2026",
+      "duree": 10,
+      "enonce": "Calculs à faire à la main, sans calculatrice (10 min).\n7.1 – 2022 D2 Q2.2 : résultat comptable 400 000 € ; réintégrations 4 000 + 72 000 + 27 600 + 400 ; déduction 4 000. Résultat fiscal ?\n7.2 – 2026 D2 Q2.2 : bénéfice provisoire 220 000 € ; réintégrations 74 200 € ; déductions 34 200 €.\n7.3 – \n\nRéponses (à regarder après) :\n7.1 : 400 000 + 104 000 − 4 000 = 500 000 €.\n7.2 : 260 000 €.\n7.3 : 2023 D2 Q2.1 (dossier IS) : 50 000 + 4 390 − 3 100 = 51 290 €."
+     },
+     {
+      "id": "e5",
+      "type": "cartes",
+      "titre": "Les 3 étapes BIC et IS, transparence fiscale",
+      "source": "Cartes ch. 7",
+      "duree": 15
+     }
+    ]
+   }
+  ]
+ },
+ "cartes": [
+  {
+   "id": "fs-bic-01-c01",
+   "recto": "Définition · Résultat fiscal",
+   "verso": "Base de calcul de l'impôt, déterminée selon les règles fiscales à partir du résultat comptable",
+   "source": "Cours, ch. 7 (fiche)"
+  },
+  {
+   "id": "fs-bic-01-c02",
+   "recto": "Formule · Résultat fiscal = ?",
+   "verso": "Résultat comptable + réintégrations − déductions",
+   "source": "Cours, ch. 7 (fiche)"
+  },
+  {
+   "id": "fs-bic-01-c03",
+   "recto": "Définition · Réintégration",
+   "verso": "Charge comptabilisée non déductible (ou produit différé devenu imposable) ajoutée au résultat",
+   "source": "Cours, ch. 7 (fiche)"
+  },
+  {
+   "id": "fs-bic-01-c04",
+   "recto": "Définition · Déduction",
+   "verso": "Produit comptabilisé non imposable cette année (ou charge réintégrée avant, devenue déductible) retiré du résultat",
+   "source": "Cours, ch. 7 (fiche)"
+  },
+  {
+   "id": "fs-bic-01-c05",
+   "recto": "Règle · Où se font les retraitements ?",
+   "verso": "Hors comptabilité (extra-comptables), uniquement pour le résultat fiscal",
+   "source": "Cours, ch. 7 (fiche)"
+  },
+  {
+   "id": "fs-bic-01-c06",
+   "recto": "Règle · Les 3 étapes du calcul",
+   "verso": "Résultat comptable → corrections fiscales → résultat fiscal",
+   "source": "Cours, ch. 7 (fiche)"
+  },
+  {
+   "id": "fs-bic-01-c07",
+   "recto": "Définition · Les 7 catégories de l'IR",
+   "verso": "RF, BIC, BA, TS, BNC, RCM, plus-values",
+   "source": "Cours, ch. 7 (fiche)"
+  },
+  {
+   "id": "fs-bic-01-c08",
+   "recto": "Règle · Qui paie l'impôt en BIC ?",
+   "verso": "L'exploitant ou les associés (personnes physiques), pas l'entreprise",
+   "source": "Cours, ch. 7 (fiche)"
+  },
+  {
+   "id": "fs-bic-01-c09",
+   "recto": "Règle · Qui paie à l'IS ?",
+   "verso": "La société ; l'IS est une charge comptabilisée",
+   "source": "Cours, ch. 7 (fiche)"
+  },
+  {
+   "id": "fs-bic-01-c10",
+   "recto": "Définition · Transparence fiscale",
+   "verso": "L'entreprise ne supporte aucun impôt sur les bénéfices : imposition chez les associés",
+   "source": "Cours, ch. 7 (fiche)"
+  },
+  {
+   "id": "fs-bic-01-c11",
+   "recto": "Piège · Bénéfice BIC non prélevé",
+   "verso": "Imposé quand même chez l'exploitant/associé",
+   "source": "Cours, ch. 7 (fiche)"
+  },
+  {
+   "id": "fs-bic-01-c12",
+   "recto": "Règle · Imposition BIC de l'EI en 3 temps",
+   "verso": "Résultat BIC → revenu global du foyer → barème progressif",
+   "source": "Cours, ch. 7 (fiche)"
+  },
+  {
+   "id": "fs-bic-01-c13",
+   "recto": "Règle · Associé d'une société à l'IS",
+   "verso": "Imposé seulement sur les sommes distribuées (RCM)",
+   "source": "Cours, ch. 7 (fiche)"
+  },
+  {
+   "id": "fs-bic-01-c14",
+   "recto": "Règle · Déficit à l'IS",
+   "verso": "Pas d'IS ; report en avant ou, sur option, en arrière",
+   "source": "Cours, ch. 7 (fiche)"
+  },
+  {
+   "id": "fs-bic-01-c15",
+   "recto": "Règle · Déficit professionnel en BIC",
+   "verso": "S'impute sur le revenu global de l'associé",
+   "source": "Cours, ch. 7 (fiche)"
+  }
+ ],
+ "deja_tombe": [],
+ "deja_tombe_statut": "Aucune question n'interroge directement ce chapitre ; la formule « résultat comptable + réintégrations − déductions » sert dans tous les tableaux de résultat fiscal : 2022 D2 Q2.2, 2026 D2 Q2.2 (voir ch. 9 à 13).",
+ "calculs": [
+  "rf-passage"
+ ]
+}

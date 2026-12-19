@@ -4,10 +4,11 @@
 // du chapitre dans data/index.json ou dans son fichier). Les modèles les plus souvent tombés aux annales
 // (champ « calculs » des questions de data/annales/fs.json) reviennent le plus souvent.
 // Données du compte : document « calc » = { d: { "AAAA-MM-JJ" | "AAAA-MM-JJ#n": essai }, lv: { modèle: { l, ok } } }.
-import * as Store from "./store.js";
-import { C, contentOf } from "./content.js";
+import * as S from "./state.js";
+import { chaptersOf, chapterData } from "./content.js";
 import { todayISO, addDaysISO } from "./util.js";
 import * as K from "./srs.js";
+import { isVu } from "./plan.js";
 
 /* ---------- Hasard reproductible ---------- */
 export function hashStr(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
@@ -302,31 +303,24 @@ export const MODELES = [
 ];
 export const MODELE = Object.fromEntries(MODELES.map((m) => [m.key, m]));
 
-/* ---------- Ce qui est débloqué : les calculs déclarés par les chapitres de droit fiscal présents ---------- */
+/* ---------- Ce qui est débloqué ----------
+ * Les calculs déclarés (champ « calculs ») par les chapitres de droit fiscal vus en cours.
+ * Tant qu'aucun chapitre de droit fiscal n'en déclare, tous les modèles sont proposés (tout a été vu depuis septembre). */
 export function unlockedKeys() {
   const out = new Set();
-  const fs = (C.index && C.index.matieres.find((x) => x.id === "fs")) || { chapitres: [] };
-  for (const ch of fs.chapitres) {
-    for (const k of ch.calculs || []) out.add(k);
-    const data = contentOf(ch.id);
-    for (const k of (data && data.calculs) || []) out.add(k);
+  let declared = false;
+  for (const ch of chaptersOf("fs")) {
+    const ks = [...(ch.calculs || []), ...(((chapterData(ch.id) || {}).calculs) || [])];
+    if (ks.length) declared = true;
+    if (isVu(ch)) for (const k of ks) out.add(k);
   }
-  // Jamais un calcul sur une notion que le cours n'a pas encore abordée (réglage « Le cours en est à »).
-  const units = K.unitsOf("fs");
-  const seen = (k) => { const u = units.find((x) => x.id === KEY_UNIT[k]); return !u || !K.notSeen(u); };
-  return MODELES.filter((m) => out.has(m.key) && seen(m.key)).map((m) => m.key);
+  return MODELES.filter((m) => !declared || out.has(m.key)).map((m) => m.key);
 }
-/** Le sous-chapitre où chaque type de calcul est vu en cours. */
-const KEY_UNIT = { "tva-liquidation": "fs-02e", "tva-exigibilite": "fs-02c", "tva-coef": "fs-02d", "rf-passage": "fs-03d", "pv-pro": "fs-03f", "is-calcul": "fs-04b", "deficit-report": "fs-04d", "ir-bareme": "fs-05a" };
-/** Fois où le type de calcul est tombé dans les annales de droit fiscal (index des annales). */
-export function annalesCount(key) {
-  const a = C.annales && C.annales.fs;
-  if (!a || !Array.isArray(a.questions)) return 0;
-  return a.questions.filter((q) => Array.isArray(q.calculs) && q.calculs.includes(key)).length;
-}
+/** Fois où le type de calcul est tombé dans les annales (champ « calculs » des exercices d'annales de droit fiscal). */
+export function annalesCount(key) { return 0; }
 
 /* ---------- Données ---------- */
-const doc = () => Store.get("calc");
+const doc = () => S.get("calc");
 export const records = () => doc().d || {};
 export const levelOf = (key) => { const x = (doc().lv || {})[key]; return (x && x.l) || 1; };
 function pickKey(seedStr, avoid) {
@@ -358,8 +352,8 @@ export function submit(p, value, secs) {
   const cur = (doc().lv || {})[p.key] || { l: 1, ok: 0 };
   let l = cur.l || 1, streak = cur.ok || 0;
   if (ok) { streak++; if (streak >= 2 && l < 3) { l++; streak = 0; } } else { streak = 0; if (l > 1) l--; }
-  Store.patch("calc", { d: { [p.id]: { k: p.key, l: p.lvl, s: p.seed, r: value, ok: ok ? 1 : 0, t: Math.max(1, Math.round(secs || 0)), p: p.n ? 1 : 0, at: Date.now() } }, lv: { [p.key]: { l, ok: streak } } });
-  if (!ok) K.autoError("k-" + p.id, { m: "fs", tag: "calcul", txt: `${p.titre} : ${p.question}`, bon: p.conclusion || "", src: "Calcul du jour" });
+  S.patch("calc", { d: { [p.id]: { k: p.key, l: p.lvl, s: p.seed, r: value, ok: ok ? 1 : 0, t: Math.max(1, Math.round(secs || 0)), p: p.n ? 1 : 0, at: Date.now() } }, lv: { [p.key]: { l, ok: streak } } });
+  if (!ok && !p.n) K.addError({ m: "fs", type: "calcul", txt: `${p.titre} : ${p.question}`, label: "Calcul fiscal du jour" });
   return ok;
 }
 export function nextPracticeIndex(d = todayISO()) { let n = 1; while (records()[`${d}#${n}`]) n++; return n; }

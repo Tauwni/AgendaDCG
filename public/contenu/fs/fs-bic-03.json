@@ -1,0 +1,360 @@
+{
+ "id": "fs-bic-03",
+ "matiere": "fs",
+ "titre": "Imposition des produits (BIC)",
+ "maj": "2026-12-18",
+ "lignes": [
+  "fs-2.2"
+ ],
+ "pdf": {
+  "fiche": "contenu/pdf/fs/fs-bic-03-fiche.pdf"
+ },
+ "notions": [
+  {
+   "terme": "Évaluation des créances et des dettes",
+   "texte": "En euros : valeur nominale. En devises : converties au cours du jour de l'opération, puis au dernier cours à l'inventaire. On constate des écarts de conversion (actif ou passif) sans effet sur le résultat comptable. Fiscalement, ils compten",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D2 · Q2.2",
+    "Tombé 2024 · D2 · Q2.1 (dossier IS)",
+    "Tombé 2026 · D2 · Q2.2",
+    "Tombé 2026 · D2 · Q2.2 op. 9"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Imposition des produits d'exploitation",
+   "texte": "",
+   "gras": true,
+   "tombe": [
+    "Tombé 2026 · D2 · Q2.2 op. 10"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Imposition des produits financiers",
+   "texte": "",
+   "gras": true,
+   "tombe": [
+    "Tombé 2026 · D2 · Q2.2 op. 4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Indemnités d'assurance",
+   "texte": "",
+   "gras": true,
+   "tombe": [
+    "Tombé 2021 · D2 · Q2.3 (dossier IS)"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Dégrèvements d'impôt",
+   "texte": "Imposable si l'impôt remboursé avait été déduit ; sinon non imposable : à déduire.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 NC · D2 · Q2.1 (dossier IS)"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  }
+ ],
+ "feuille_de_route": {
+  "seances": [
+   {
+    "num": 1,
+    "titre": "Séance 1 (1 h)",
+    "etapes": [
+     {
+      "id": "e1",
+      "type": "fiche",
+      "titre": "Fiche ch. 9",
+      "source": "Cours · Ch 9 – Fiche",
+      "duree": 25,
+      "pdf": "contenu/pdf/fs/fs-bic-03-fiche.pdf"
+     },
+     {
+      "id": "e2",
+      "type": "fiche",
+      "titre": "Rattachement (art. 38-2 bis), devises, stocks (art. 38 ter ann. III)",
+      "source": "Cours · Fiche I",
+      "duree": 15,
+      "pdf": "contenu/pdf/fs/fs-bic-03-fiche.pdf"
+     },
+     {
+      "id": "e3",
+      "type": "exercice",
+      "titre": "Exemple 6 300 $ puis Lorgnon (subvention étalée) avec la trame",
+      "source": "Cours · Fiche I B, IV A",
+      "duree": 20,
+      "pdf": "contenu/pdf/fs/fs-bic-03-fiche.pdf"
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "titre": "Séance 2 (1 h)",
+    "etapes": [
+     {
+      "id": "e4",
+      "type": "exercice",
+      "titre": "Partie 1 « réponse unique » (QCM)",
+      "source": "Prof · Ch 9 – partie pratique non corrigée",
+      "duree": 15,
+      "pdf": "contenu/pdf/fs/fs-bic-03-prof.pdf",
+      "corrige": "contenu/pdf/fs/fs-bic-03-prof-corrige.pdf"
+     },
+     {
+      "id": "e5",
+      "type": "exercice",
+      "titre": "Application 1 (Prodec : subventions d'équipement)",
+      "source": "Prof",
+      "duree": 25,
+      "pdf": "contenu/pdf/fs/fs-bic-03-prof.pdf",
+      "corrige": "contenu/pdf/fs/fs-bic-03-prof-corrige.pdf"
+     },
+     {
+      "id": "e6",
+      "type": "exercice",
+      "titre": "Calculs du jour 9.1 à 9.3",
+      "source": "Annales",
+      "duree": 10,
+      "enonce": "Calculs à faire à la main, sans calculatrice (10 min).\n9.1 – 2022 D2 : créance 100 000 € → valeur au 31/12 : 104 000 €. Retraitement ?\n9.2 – 2026 D2 : subvention accordée 8 000 €, comptabilisée 3 000 €.\n9.3 – Lorgnon (cours, faute d'annale) : subvention 4 000 € ; machine 12 000 € ; amortissement N+1 2 400 €. Part imposée en N+1 ?\n\nRéponses (à regarder après) :\n9.1 : réintégrer 4 000 €.\n9.2 : réintégrer 5 000 €.\n9.3 : 4 000 × 2 400 / 12 000 = 800 €."
+     },
+     {
+      "id": "e7",
+      "type": "cartes",
+      "titre": "Cartes ch. 9",
+      "source": "Cartes",
+      "duree": 10
+     }
+    ]
+   },
+   {
+    "num": 3,
+    "titre": "WE (3 h)",
+    "etapes": [
+     {
+      "id": "e8",
+      "type": "annale",
+      "titre": "2022 D2 Q2.2 op. 2 (créance en dollars)",
+      "source": "Annale · Sujets, ex. 3",
+      "duree": 5,
+      "pdf": "contenu/pdf/fs/fs-bic-annales-sujets.pdf",
+      "corrige": "contenu/pdf/fs/fs-bic-annales-corrige.pdf"
+     },
+     {
+      "id": "e9",
+      "type": "annale",
+      "titre": "2026 D2 Q2.2 op. 4, 9, 10 (dividendes, change, subvention)",
+      "source": "Annale · Sujets, ex. 4",
+      "duree": 15,
+      "pdf": "contenu/pdf/fs/fs-bic-annales-sujets.pdf",
+      "corrige": "contenu/pdf/fs/fs-bic-annales-corrige.pdf"
+     },
+     {
+      "id": "e10",
+      "type": "exercice",
+      "titre": "Applications 2 et 3 (Brigon, Coman)",
+      "source": "Prof · Ch 9 – partie pratique",
+      "duree": 60,
+      "pdf": "contenu/pdf/fs/fs-bic-03-prof.pdf",
+      "corrige": "contenu/pdf/fs/fs-bic-03-prof-corrige.pdf"
+     },
+     {
+      "id": "e11",
+      "type": "cas",
+      "titre": "Application 4 (Décor : subvention, 2 hypothèses) + conseil",
+      "source": "Prof",
+      "duree": 30,
+      "pdf": "contenu/pdf/fs/fs-bic-03-prof.pdf",
+      "corrige": "contenu/pdf/fs/fs-bic-03-prof-corrige.pdf"
+     },
+     {
+      "id": "e12",
+      "type": "exercice",
+      "titre": "« Ensemble d'exercices produits et charges », ex. 1 à 6",
+      "source": "Prof · Ch 9 – ensemble d'exercices",
+      "duree": 60,
+      "pdf": "contenu/pdf/fs/fs-bic-03-prof-ensemble.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ "cartes": [
+  {
+   "id": "fs-bic-03-c01",
+   "recto": "Règle · Vente de biens : exercice d'imposition (art. 38-2 bis)",
+   "verso": "Exercice de la livraison (même avec réserve de propriété)",
+   "source": "Cours, ch. 9 (fiche)"
+  },
+  {
+   "id": "fs-bic-03-c02",
+   "recto": "Règle · Prestation de services",
+   "verso": "À l'achèvement ; continues : au fur et à mesure",
+   "source": "Cours, ch. 9 (fiche)"
+  },
+  {
+   "id": "fs-bic-03-c03",
+   "recto": "Règle · Contrat à long terme",
+   "verso": "Achèvement ou avancement, comme en comptabilité",
+   "source": "Cours, ch. 9 (fiche)"
+  },
+  {
+   "id": "fs-bic-03-c04",
+   "recto": "Règle · Travaux en cours à la clôture",
+   "verso": "Inscrits au coût de revient (en équilibre des charges)",
+   "source": "Cours, ch. 9 (fiche)"
+  },
+  {
+   "id": "fs-bic-03-c05",
+   "recto": "Définition · Écart de conversion passif",
+   "verso": "Gain latent sur devises : réintégré fiscalement",
+   "source": "Cours, ch. 9 (fiche)"
+  },
+  {
+   "id": "fs-bic-03-c06",
+   "recto": "Définition · Écart de conversion actif",
+   "verso": "Perte latente sur devises : déduite fiscalement",
+   "source": "Cours, ch. 9 (fiche)"
+  },
+  {
+   "id": "fs-bic-03-c07",
+   "recto": "Piège · Provision pour perte de change",
+   "verso": "Jamais déductible ; reprise non imposable",
+   "source": "Cours, ch. 9 (fiche)"
+  },
+  {
+   "id": "fs-bic-03-c08",
+   "recto": "Règle · Évaluation des stocks",
+   "verso": "Coût de revient ou cours du jour s'il est plus faible (dépréciation) ; CMUP ou PEPS",
+   "source": "Cours, ch. 9 (fiche)"
+  },
+  {
+   "id": "fs-bic-03-c09",
+   "recto": "Règle · Subvention de fonctionnement",
+   "verso": "Imposable l'exercice d'attribution",
+   "source": "Cours, ch. 9 (fiche)"
+  },
+  {
+   "id": "fs-bic-03-c10",
+   "recto": "Règle · Subvention d'investissement",
+   "verso": "Imposable à l'attribution, ou étalée sur option selon le bien financé",
+   "source": "Cours, ch. 9 (fiche)"
+  },
+  {
+   "id": "fs-bic-03-c11",
+   "recto": "Formule · Étalement d'une subvention sur un bien amortissable",
+   "verso": "Subvention × amortissement de l'année / valeur du bien",
+   "source": "Cours, ch. 9 (fiche)"
+  },
+  {
+   "id": "fs-bic-03-c12",
+   "recto": "Règle · Subvention étalée en compta mais imposée en N",
+   "verso": "N : réintégrer la part non comptabilisée ; ensuite : déduire les quotes-parts",
+   "source": "Cours, ch. 9 (fiche)"
+  },
+  {
+   "id": "fs-bic-03-c13",
+   "recto": "Règle · Revenus d'un immeuble au bilan non affecté",
+   "verso": "RF : à déduire, sauf accessoires (< 5 %)",
+   "source": "Cours, ch. 9 (fiche)"
+  },
+  {
+   "id": "fs-bic-03-c14",
+   "recto": "Règle · Dividendes de titres au bilan non liés à l'activité",
+   "verso": "RCM : déduire le produit, réintégrer les charges liées",
+   "source": "Cours, ch. 9 (fiche)"
+  },
+  {
+   "id": "fs-bic-03-c15",
+   "recto": "Règle · Plus-value de cession de VMP",
+   "verso": "Régime des plus-values : à déduire du résultat BIC",
+   "source": "Cours, ch. 9 (fiche)"
+  },
+  {
+   "id": "fs-bic-03-c16",
+   "recto": "Chiffre · Prime de remboursement étalée : conditions de l'exemple",
+   "verso": "Prime > 10 % du prix d'acquisition et prix d'émission < 90 % du remboursement",
+   "source": "Cours, ch. 9 (fiche)"
+  },
+  {
+   "id": "fs-bic-03-c17",
+   "recto": "Règle · Indemnité couvrant un stock volé",
+   "verso": "Produit imposable",
+   "source": "Cours, ch. 9 (fiche)"
+  },
+  {
+   "id": "fs-bic-03-c18",
+   "recto": "Règle · Indemnité homme-clé ou garantie d'emprunt",
+   "verso": "Profit imposable, immédiatement ou sur 5 exercices",
+   "source": "Cours, ch. 9 (fiche)"
+  },
+  {
+   "id": "fs-bic-03-c19",
+   "recto": "Règle · Dégrèvement d'impôt",
+   "verso": "Imposable si l'impôt était déduit ; sinon à déduire",
+   "source": "Cours, ch. 9 (fiche)"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "annee": 2022,
+   "dossier": 2,
+   "question": "2.2 op. 2",
+   "enonce": "Créance de 100 000 € (en dollars) valant 104 000 € au 31/12",
+   "reponse": "Gain latent = produit fiscal non comptabilisé → réintégrer 4 000 € (corrigé complet : Corrigé, ex. 3)"
+  },
+  {
+   "annee": 2026,
+   "dossier": 2,
+   "question": "2.2 op. 4",
+   "enonce": "3 000 € de dividendes de titres sans lien avec l'activité",
+   "reponse": "Imposables en RCM chez l'associé → déduire 3 000 € (corrigé complet : Corrigé, ex. 4)"
+  },
+  {
+   "annee": 2026,
+   "dossier": 2,
+   "question": "2.2 op. 9",
+   "enonce": "Perte latente provisionnée fin 2024 (200 €) ; gain de change de 400 € à l'encaissement en 2025",
+   "reponse": "Réintégrer l'ECA de N-1 (200 €), déduire la reprise de provision non imposable (200 €) ; gain sans retraitement (corrigé complet : Corrigé, ex. 4)"
+  },
+  {
+   "annee": 2026,
+   "dossier": 2,
+   "question": "2.2 op. 10",
+   "enonce": "Subvention d'exploitation de 8 000 € accordée en 2025, 3 000 € en produits",
+   "reponse": "Imposable l'exercice d'attribution → réintégrer 5 000 € (corrigé complet : Corrigé, ex. 4)"
+  },
+  {
+   "annee": 2024,
+   "dossier": 2,
+   "question": "2.1 op. 4 (dossier IS)",
+   "enonce": "Perte de change réalisée 2 200 € ; gain latent 3 000 € sur dette",
+   "reponse": "Perte déductible ; gain latent réintégré 3 000 € (corrigé complet : Annale 2024 corrigé)"
+  },
+  {
+   "annee": "2024 NC",
+   "dossier": 2,
+   "question": "2.1 h (dossier IS)",
+   "enonce": "Dégrèvement de taxe sur les salaires 420 €",
+   "reponse": "Impôt déductible → dégrèvement imposable, pas de retraitement (corrigé complet : Annale 2024 NC corrigé)"
+  },
+  {
+   "annee": 2021,
+   "dossier": 2,
+   "question": "2.3 (dossier IS)",
+   "enonce": "Indemnité homme-clé 100 000 €",
+   "reponse": "Imposable, étalement possible sur 5 ans (1/5 dès l'année) (corrigé complet : Annale 2021 corrigé)"
+  }
+ ],
+ "calculs": [
+  "rf-passage"
+ ]
+}

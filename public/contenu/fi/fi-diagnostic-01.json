@@ -1,0 +1,469 @@
+{
+ "id": "fi-diagnostic-01",
+ "matiere": "fi",
+ "titre": "Démarche de diagnostic financier et extra-financier",
+ "maj": "2026-12-18",
+ "lignes": [
+  "fi-1.1",
+  "fi-1.2"
+ ],
+ "pdf": {
+  "fiche": "contenu/pdf/fi/fi-diagnostic-01-fiche.pdf"
+ },
+ "notions": [
+  {
+   "terme": "Diagnostic financier",
+   "texte": "Étude des données comptables qui met en évidence les forces et faiblesses de l'entreprise pour porter un jugement ponctuel sur une situation et suggérer des décisions opérationnelles et stratégiques. · À quoi ça sert : Juger la santé financière de l'entreprise et préparer les décisions : financement, investissement, mesures pour corriger une situation.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Diagnostic extra-financier",
+   "texte": "Évaluation de la performance globale d'une entreprise en matière de durabilité et d'éthique, au travers de critères environnementaux, sociaux et de gouvernance (ESG). Les résultats peuvent l'inciter à faire évoluer sa stratégie ESG et orienter ses décisions d'investissement. · À quoi ça sert : Compléter la lecture financière par la durabilité (E, S, G) : orienter la stratégie ESG et les décisions d'investissement.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": true,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Solvabilité",
+   "texte": "Capacité à rembourser ses dettes. · À quoi ça sert : C'est ce que regarde d'abord le prêteur : sera-t-il remboursé ?",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Rentabilité",
+   "texte": "Résultat obtenu / capitaux investis (actif économique)",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Profitabilité",
+   "texte": "Résultat / chiffre d'affaires",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Bilan",
+   "texte": "Répertorie le patrimoine : ce que l'entreprise possède et ce qu'elle doit. Il donne une valeur financière à la structure et une image de l'évolution du patrimoine en respectant le principe du coût historique. C'est une photographie à un moment donné (état statique). · À quoi ça sert : Voir le patrimoine à une date : ce que l'entreprise possède et ce qu'elle doit, base du bilan fonctionnel (Ch 4).",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Réserves",
+   "texte": "Résultats antérieurs non distribués. · À quoi ça sert : Mesurer ce que l'entreprise a gardé de ses bénéfices passés : c'est de l'autofinancement accumulé.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Concours bancaire courant (CBC)",
+   "texte": "Découvert bancaire (solde créditeur de banque). · À quoi ça sert : Le repérer pour le sortir des emprunts : il va en trésorerie passive, pas en ressources stables.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Compte de résultat",
+   "texte": "Document obligatoire qui présente l'ensemble des produits et des charges d'une période et détermine le résultat de l'exercice (produits − charges ; positif = bénéfice, négatif = perte). · À quoi ça sert : Comprendre comment se forme le résultat de l'exercice ; base des SIG et de la CAF (Ch 2).",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Consommation (stocks achetés)",
+   "texte": "Consommation = SI + achats − SF = achats + (SI − SF)",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Production réelle (stocks produits)",
+   "texte": "Production réelle = ventes de produits finis + (SF − SI)",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Compte de résultat par destination",
+   "texte": "Document interne issu de la comptabilité analytique, sans obligation de publication, destiné aux dirigeants. Structure : coût de production des ventes, coût de distribution, coût administratif. · À quoi ça sert : Aider les dirigeants à piloter les coûts (production, distribution, administration) ; il ne sert pas aux comparaisons externes.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Annexe",
+   "texte": "Forme avec le bilan et le compte de résultat un tout indissociable (décret du 29 novembre 1983) ; comporte « toutes les informations d'importance significative destinées à compléter et à commenter celles données par le bilan et le compte de résultat ». Elle fournit des informations absentes des états financiers qui aident à leur compréhension. · À quoi ça sert : Trouver ce que le bilan et le compte de résultat ne montrent pas : méthodes, détails des postes, engagements hors bilan (crédit-bail).",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Tableau des immobilisations (2054)",
+   "texte": "VB fin = VB début + acquisitions (valeur brute) − cessions (valeur d'origine)",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Tableau des amortissements (2055)",
+   "texte": "Amortissements fin = début + dotations (681) − diminutions (amortissements soldés lors des cessions)",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Tableau des provisions (2056)",
+   "texte": "Provisions fin = début + dotations (681) − reprises (781)",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Crédit-bail lu dans l'annexe (comme si l'entreprise était propriétaire)",
+   "texte": "Dotation = (valeur d'origine − valeur résiduelle) / durée ; charges financières = redevance − dotation",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  }
+ ],
+ "feuille_de_route": {
+  "seances": [
+   {
+    "num": 1,
+    "titre": "Séance 1 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e1",
+      "type": "cours",
+      "titre": "Lire · Partie I : diagnostic financier et extra-financier, acteurs, travaux, rentabilité et profitabilité",
+      "source": "cours Ch01 p. 2-4",
+      "duree": 25
+     },
+     {
+      "id": "e2",
+      "type": "fiche",
+      "titre": "Définitions · diagnostic financier, diagnostic extra-financier (ESG), rentabilité, profitabilité : sens et utilité",
+      "source": "fiche Ch 1, partie I",
+      "duree": 15
+     },
+     {
+      "id": "e3",
+      "type": "cartes",
+      "titre": "Rappel à vide · les acteurs du diagnostic et ce que chacun cherche",
+      "source": "feuille blanche",
+      "duree": 10
+     },
+     {
+      "id": "e4",
+      "type": "annale",
+      "titre": "Exercice (annale) · 2024 NC D1 Q1.1, objectifs du diagnostic fonctionnel (~0,5 pt)",
+      "source": "DCG UE6 2024 NC - Sujet, dossier 1",
+      "duree": 5,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2024ncd1.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     },
+     {
+      "id": "e5",
+      "type": "exercice",
+      "titre": "Correction · 2024 NC Q1.1",
+      "source": "DCG UE6 2024 NC - Corrigé",
+      "duree": 5
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "titre": "Séance 2 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e6",
+      "type": "cours",
+      "titre": "Lire · Partie II : bilan, compte de résultat par nature et par destination, annexe",
+      "source": "cours Ch01 p. 4-10",
+      "duree": 30
+     },
+     {
+      "id": "e7",
+      "type": "fiche",
+      "titre": "Définitions · actif, passif, les niveaux de résultat, compte de résultat par destination, annexe : sens et utilité",
+      "source": "fiche Ch 1, parties II à IV",
+      "duree": 15
+     },
+     {
+      "id": "e8",
+      "type": "cartes",
+      "titre": "Rappel à vide · ce qu'on trouve dans chaque document de synthèse",
+      "source": "feuille blanche",
+      "duree": 15
+     }
+    ]
+   },
+   {
+    "num": 3,
+    "titre": "Séance 3 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e9",
+      "type": "exercice",
+      "titre": "Exercice (prof) · Application 1, articulation des documents de synthèse",
+      "source": "cours Ch01 p. 11-12",
+      "duree": 25
+     },
+     {
+      "id": "e10",
+      "type": "exercice",
+      "titre": "Exercice (prof) · Application 2, compte de résultat par nature",
+      "source": "cours Ch01 p. 13-14",
+      "duree": 20
+     },
+     {
+      "id": "e11",
+      "type": "exercice",
+      "titre": "Exercice (inventé, Nouveau 2027) · citer un indicateur E, un S et un G pour une PME industrielle et dire à quoi il sert",
+      "source": "énoncé ci-dessous",
+      "duree": 10
+     },
+     {
+      "id": "e12",
+      "type": "synthese",
+      "titre": "Commentaire · en 3 lignes, la différence entre rentabilité et profitabilité",
+      "source": "fiche Ch 1, partie I",
+      "duree": 5
+     }
+    ]
+   }
+  ]
+ },
+ "cartes": [
+  {
+   "id": "fi-diagnostic-01-c01",
+   "recto": "Qu'est-ce que le diagnostic financier ?",
+   "verso": "L'étude des données comptables qui met en évidence forces et faiblesses pour juger une situation et suggérer des décisions opérationnelles et stratégiques.",
+   "source": "I.A, p. 2"
+  },
+  {
+   "id": "fi-diagnostic-01-c02",
+   "recto": "Les 4 objectifs du diagnostic financier ?",
+   "verso": "Apprécier la situation financière ; mesurer performances et risques ; décider financement et investissement ; proposer des mesures correctrices.",
+   "source": "I.A, p. 2",
+   "tombe": [
+    "Tombé 2024 NC · D1 · Q1.1"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-01-c03",
+   "recto": "Diagnostic extra-financier : sur quoi repose-t-il ?",
+   "verso": "Sur l'évaluation de la performance globale en durabilité et éthique, par des critères ESG.",
+   "source": "I.B, p. 2"
+  },
+  {
+   "id": "fi-diagnostic-01-c04",
+   "recto": "Deux indicateurs sociaux ESG cités par le cours ?",
+   "verso": "Par exemple : taux d'accidents du travail, taux de formation, taux d'absentéisme, égalité des genres, dialogue social.",
+   "source": "I.B, p. 2"
+  },
+  {
+   "id": "fi-diagnostic-01-c05",
+   "recto": "Qu'apprécie le banquier à court terme ?",
+   "verso": "La solvabilité, le fonds de roulement, le BFR et la trésorerie.",
+   "source": "I.C, p. 3"
+  },
+  {
+   "id": "fi-diagnostic-01-c06",
+   "recto": "Rentabilité contre profitabilité ?",
+   "verso": "Rentabilité = résultat / capitaux investis ; profitabilité = résultat / CA. Lecture : seul le dénominateur change, l'interprétation aussi (efficacité du capital contre marge sur les ventes).",
+   "source": "I.E, p. 4"
+  },
+  {
+   "id": "fi-diagnostic-01-c07",
+   "recto": "ETE et ITE ?",
+   "verso": "Excédent ou insuffisance de trésorerie d'exploitation : tient compte des décalages entre flux réels et encaissements/décaissements.",
+   "source": "I.D, p. 4"
+  },
+  {
+   "id": "fi-diagnostic-01-c08",
+   "recto": "Vrai ou faux : le bilan comptable réévalue un terrain qui a pris de la valeur.",
+   "verso": "Faux : coût historique ; on déprécie en cas de baisse, jamais on ne réévalue.",
+   "source": "II.A, p. 4-5"
+  },
+  {
+   "id": "fi-diagnostic-01-c09",
+   "recto": "Que contient le cycle de financement ?",
+   "verso": "Capitaux propres et emprunts, hors concours bancaires courants (classe 1).",
+   "source": "II.A, p. 5"
+  },
+  {
+   "id": "fi-diagnostic-01-c10",
+   "recto": "Consommation de marchandises ?",
+   "verso": "Achats + (SI − SF). Variation positive = déstockage.",
+   "source": "II.B, p. 8"
+  },
+  {
+   "id": "fi-diagnostic-01-c11",
+   "recto": "Production réelle ?",
+   "verso": "Ventes de produits finis + (SF − SI).",
+   "source": "II.B, p. 8"
+  },
+  {
+   "id": "fi-diagnostic-01-c12",
+   "recto": "Où vont les comptes 757 et 747 ?",
+   "verso": "757 (prix de cession) : autres produits d'exploitation ; 747 (quote-part de subvention d'investissement) : subventions d'exploitation.",
+   "source": "II.B, p. 7"
+  },
+  {
+   "id": "fi-diagnostic-01-c13",
+   "recto": "Les 4 rubriques de l'annexe ?",
+   "verso": "Faits caractéristiques ; règles et méthodes comptables ; compléments sur bilan et CR ; engagements hors bilan.",
+   "source": "II.C, p. 8"
+  },
+  {
+   "id": "fi-diagnostic-01-c14",
+   "recto": "Tableau des immobilisations : formule ?",
+   "verso": "VB fin = VB début + acquisitions − cessions (valeur d'origine).",
+   "source": "II.C, p. 9"
+  },
+  {
+   "id": "fi-diagnostic-01-c15",
+   "recto": "Tableau des amortissements : formule ?",
+   "verso": "Amortissements fin = début + dotations − amortissements soldés lors des cessions.",
+   "source": "II.C, p. 9"
+  },
+  {
+   "id": "fi-diagnostic-01-c16",
+   "recto": "Vrai ou faux : le CA net du compte de résultat est un poste comptable.",
+   "verso": "Faux : c'est l'addition des CA (négoce, biens, services).",
+   "source": "Appl. II, p. 14"
+  },
+  {
+   "id": "fi-diagnostic-01-c17",
+   "recto": "Où sont enregistrées les charges d'intérim ?",
+   "verso": "En autres achats et charges externes.",
+   "source": "Appl. II, p. 14"
+  },
+  {
+   "id": "fi-diagnostic-01-c18",
+   "recto": "Crédit-bail : dotation et intérêts ?",
+   "verso": "Dotation = (valeur d'origine − valeur résiduelle) / durée ; intérêts = redevance − dotation.",
+   "source": "Appl. V, p. 19"
+  },
+  {
+   "id": "fi-diagnostic-01-c19",
+   "recto": "Crédit-bail Marie : 50 000 €, VR 5 000, 6 ans, redevance 8 916,30 €. Dotation et intérêts ?",
+   "verso": "7 500 € ; 8 916,30 − 7 500 = 1 416,30 €.",
+   "source": "Appl. V, p. 19"
+  },
+  {
+   "id": "fi-diagnostic-01-c20",
+   "recto": "Le CR par destination est-il publié ?",
+   "verso": "Non : document interne (comptabilité analytique), destiné aux dirigeants, non normé.",
+   "source": "Appl. III, p. 15"
+  },
+  {
+   "id": "fi-diagnostic-01-c21",
+   "recto": "Approche par composants : depuis quand ?",
+   "verso": "1er janvier 2005 : elle pose la question de la durée économique.",
+   "source": "Appl. V, p. 18"
+  },
+  {
+   "id": "fi-diagnostic-01-c22",
+   "recto": "Que déposer au greffe ?",
+   "verso": "Bilan, CR, annexes, rapport de gestion, PV d'approbation (ou extrait d'affectation), rapport du CAC le cas échéant.",
+   "source": "Appl. V, p. 19"
+  },
+  {
+   "id": "fi-diagnostic-01-c23",
+   "recto": "Marie : emprunts à terme en N ?",
+   "verso": "16 500 − 1 200 de CBC = 15 300 k€.",
+   "source": "Appl. I, p. 12"
+  },
+  {
+   "id": "fi-diagnostic-01-c24",
+   "recto": "Méthodes de valorisation des stocks citées ?",
+   "verso": "CMP, LIFO, FIFO : chacune a un impact sur le résultat.",
+   "source": "Appl. V, p. 18"
+  },
+  {
+   "id": "fi-diagnostic-01-c25",
+   "recto": "Quel bilan privilégier en analyse financière ?",
+   "verso": "Le bilan financier, en valeur de marché. En 2027, il est fourni : on l'interprète.",
+   "source": "II.A, p. 5",
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.5"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-01-c26",
+   "recto": "À quoi sert le diagnostic extra-financier ?",
+   "verso": "À évaluer la durabilité (E, S, G) pour faire évoluer la stratégie ESG et orienter les investissements. Nouveau 2027.",
+   "source": "I.B, p. 2"
+  },
+  {
+   "id": "fi-diagnostic-01-c27",
+   "recto": "Vrai ou faux : le prix de cession d'une immobilisation est toujours un produit exceptionnel.",
+   "verso": "Faux : le cours le range en autres produits d'exploitation (757, PCG 2025). Suivre le compte de résultat du sujet.",
+   "source": "II.B, p. 7"
+  },
+  {
+   "id": "fi-diagnostic-01-cj",
+   "recto": "Que vérifier d'abord dans une consigne, selon le jury ?",
+   "verso": "Le verbe (rappeler, expliquer, analyser…) : la réponse doit y correspondre, et finir par une conclusion d'une phrase.",
+   "source": "Rapports de jury DCG 2025 et 2026"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Rappeler aux époux Valtif les objectifs d'un diagnostic financier réalisé à part",
+   "annee": 2024,
+   "session": "2024 Nouvelle-Calédonie",
+   "dossier": 1,
+   "question": "1.1",
+   "enonce": "Rappeler aux époux Valtif les objectifs d'un diagnostic financier réalisé à partir de l'analyse fonctionnelle du bilan.",
+   "reponse": "Le diagnostic financier étudie les documents de synthèse (bilan, compte de résultat, annexe) pour dégager les grandes tendances de l'activité, de la structure financière et de la trésorerie, puis proposer des actions correctrices ou des préconisations sur les choix futurs. Le bilan fonctionnel découpe le bilan par cycle (investissement, financement, exploitation) et permet d'apprécier l'équilibre financier. Il sert d'abord aux dirigeants, mais aussi aux autres parties prenantes : salariés, clients, fournisseurs, investisseurs, prêteurs.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2024 NC D1 Q1.1 ; corrigé de référence : DCG UE6 2024 NC – Corrigé, dossier 1, Q1.1"
+  },
+  {
+   "regle": "Intérêt et composition du bilan financier (le cours le présente comme le bilan à privilégier, en valeur de marché)",
+   "annee": 2020,
+   "dossier": 1,
+   "question": "1.5",
+   "enonce": "Expliquer l'intérêt pour une entreprise de construire un bilan financier et présenter brièvement les éléments qui le composent.",
+   "reponse": "Le bilan financier montre l'aptitude de l'entreprise à faire face à ses engagements : il mesure le risque de faillite par la solvabilité et la liquidité, évalue le patrimoine et sert souvent aux banques pour accorder un crédit. Il est établi après répartition du résultat. Actif classé par liquidité croissante (à plus d'un an, à moins d'un an) ; passif par exigibilité croissante (capitaux propres retraités et dettes à long terme = capitaux permanents, puis dettes à moins d'un an). Éléments en valeur de marché ; actifs fictifs exclus (capital non appelé, frais de recherche) ; plus ou moins-values en capitaux propres.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2020 D1 Q1.5 ; corrigé de référence : DCG UE6 2020 – Corrigé, dossier 1, Q1.5"
+  },
+  {
+   "regle": "Construire un bilan financier (valeur de marché, échéances)",
+   "annee": 2020,
+   "dossier": 1,
+   "question": "1.6",
+   "enonce": "Construire le bilan financier pour l'année 2019. En 2027 le bilan financier est fourni : la question devient « lire le bilan financier et dire ce qu'il montre ».",
+   "reponse": "Bilan financier 2019 (corrigé) : actif à plus d'un an 803 500, actif à moins d'un an 1 042 567, capitaux permanents 1 541 411 (capitaux propres retraités 1 355 761 + dettes financières à long terme 185 650), dettes à moins d'un an 304 656, total 1 846 067. Capitaux propres retraités = 1 336 672 − 10 000 (capital non appelé) − 2 000 (frais de recherche) − 1 550 (brevets) + 110 000 (plus-value sur terrain 220 000 × 1,5) − 77 361 (dividendes 25 % × 309 444). Totaux vérifiés : 803 500 + 1 042 567 = 1 846 067 = 1 541 411 + 304 656. Lecture : les capitaux permanents couvrent largement l'actif à plus d'un an.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2020 D1 Q1.6 ; corrigé de référence : DCG UE6 2020 – Corrigé, dossier 1, Q1.6"
+  }
+ ],
+ "deja_tombe_statut": "Chaque réponse type renvoie au corrigé du thème Diagnostic financier."
+}

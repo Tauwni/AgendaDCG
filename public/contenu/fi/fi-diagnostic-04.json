@@ -1,0 +1,471 @@
+{
+ "id": "fi-diagnostic-04",
+ "matiere": "fi",
+ "titre": "Structure financière",
+ "maj": "2026-12-18",
+ "lignes": [
+  "fi-1.4"
+ ],
+ "pdf": {
+  "fiche": "contenu/pdf/fi/fi-diagnostic-04-fiche.pdf"
+ },
+ "notions": [
+  {
+   "terme": "Bilan fonctionnel",
+   "texte": "Bilan préconisé par le plan comptable dont les postes sont classés selon la fonction à laquelle ils se rapportent, en emplois (actif, en valeurs brutes, créateurs de valeur) et ressources (passif, qui ont un coût). Il indique d'où vient l'argent et à quoi il est employé ; il analyse la structure financière et vérifie l'équilibre financier. · À quoi ça sert : Juger l'équilibre financier : les ressources stables financent-elles les emplois stables, puis le BFR ? Base du FRNG, du BFR et de la trésorerie nette.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.1",
+    "Tombé 2024 NC · D1 · Q1.2"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Fonds de roulement net global",
+   "texte": "Partie des ressources durables qui finance l'actif circulant ; garantie de liquidité : plus il est important, plus la garantie est grande. · À quoi ça sert : Mesurer la marge de sécurité de l'équilibre : la part des ressources stables qui reste pour financer le cycle d'exploitation.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.2",
+    "Tombé 2024 NC · D1 · Q1.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "FRNG",
+   "texte": "Haut de bilan : FRNG = capitaux propres + dettes financières stables − actif immobilisé ; bas de bilan : FRNG = (ACE + ACHE + AT) − (PCE + PCHE + PT)",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.2",
+    "Tombé 2024 NC · D1 · Q1.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Besoin en fonds de roulement",
+   "texte": "Décalage entre les flux réels (achats, production, ventes) et leurs contreparties monétaires, par exemple entre le paiement des clients et celui des fournisseurs. · À quoi ça sert : Mesurer ce que le cycle d'exploitation immobilise en argent à cause des délais clients, des stocks et des délais fournisseurs.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "BFR",
+   "texte": "BFR = (ACE + ACHE) − (DE + DHE) = BFRE + BFRHE",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "BFRE",
+   "texte": "BFRE = actif circulant d'exploitation − dettes d'exploitation",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.2",
+    "Tombé 2024 NC · D1 · Q1.3",
+    "Tombé 2024 · D1 · Q1.2"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "BFRHE",
+   "texte": "BFRHE = ACHE − DHE",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.2",
+    "Tombé 2024 NC · D1 · Q1.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Trésorerie nette",
+   "texte": "Trésorerie = AT − PT = FRNG − BFR",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.2",
+    "Tombé 2024 NC · D1 · Q1.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  }
+ ],
+ "feuille_de_route": {
+  "seances": [
+   {
+    "num": 1,
+    "titre": "Séance 1 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e1",
+      "type": "cours",
+      "titre": "Lire · I.A à I.C : définition, méthodes de calcul et tableau de synthèse du bilan fonctionnel",
+      "source": "cours Ch04 p. 2-7",
+      "duree": 40
+     },
+     {
+      "id": "e2",
+      "type": "fiche",
+      "titre": "Définitions · bilan fonctionnel, emplois stables, ressources stables, actif circulant d'exploitation et hors exploitation, trésorerie",
+      "source": "fiche Ch 4, partie I",
+      "duree": 20
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "titre": "Séance 2 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e3",
+      "type": "cours",
+      "titre": "Lire · I.D application corrigée Propharma SA",
+      "source": "cours Ch04 p. 7-11",
+      "duree": 30
+     },
+     {
+      "id": "e4",
+      "type": "fiche",
+      "titre": "Règle · le tableau des retraitements et reclassements ; EENE Hors programme 2027",
+      "source": "fiche Ch 4, partie I",
+      "duree": 15
+     },
+     {
+      "id": "e5",
+      "type": "cartes",
+      "titre": "Rappel à vide · où va chaque poste du bilan comptable",
+      "source": "feuille blanche",
+      "duree": 15
+     }
+    ]
+   },
+   {
+    "num": 3,
+    "titre": "Séance 3 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e6",
+      "type": "cours",
+      "titre": "Lire · II et III : FRNG, BFRE, BFRHE, trésorerie nette, étude dynamique",
+      "source": "cours Ch04 p. 12-15",
+      "duree": 30
+     },
+     {
+      "id": "e7",
+      "type": "fiche",
+      "titre": "Définitions · FRNG, BFR, BFRE, BFRHE, trésorerie nette : sens et utilité",
+      "source": "fiche Ch 4, partie II",
+      "duree": 20
+     },
+     {
+      "id": "e8",
+      "type": "cartes",
+      "titre": "Rappel à vide · TN = FRNG − BFR, et la lecture d'un BFR négatif",
+      "source": "feuille blanche",
+      "duree": 10
+     }
+    ]
+   },
+   {
+    "num": 4,
+    "titre": "Séance 4 · week-end · 3 h",
+    "etapes": [
+     {
+      "id": "e9",
+      "type": "exercice",
+      "titre": "Calcul (prof) · Application 1, BFR, BFRE, BFRHE",
+      "source": "cours Ch04 p. 15-16",
+      "duree": 30
+     },
+     {
+      "id": "e10",
+      "type": "exercice",
+      "titre": "Calcul (prof, Adaptée 2027) · Application 2, reclassements et retraitements, sans les EENE",
+      "source": "cours Ch04 p. 17-19",
+      "duree": 45
+     },
+     {
+      "id": "e11",
+      "type": "annale",
+      "titre": "Exercice (annale, Adaptée 2027) · 2023 D1 Q1.1-1.2, bilan fonctionnel et agrégats, sans les EENE (~3,5 pts)",
+      "source": "DCG UE6 2023 - Sujet",
+      "duree": 32,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2023d1.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     },
+     {
+      "id": "e12",
+      "type": "annale",
+      "titre": "Exercice (annale, Adaptée 2027) · 2024 NC D1 Q1.2-1.3, bilan fonctionnel et agrégats, sans les EENE (~3 pts)",
+      "source": "DCG UE6 2024 NC - Sujet, annexe A",
+      "duree": 27,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2024ncd1.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     },
+     {
+      "id": "e13",
+      "type": "annale",
+      "titre": "Exercice (annale) · 2024 D1 Q1.2, pourquoi suivre le BFRE (~1 pt)",
+      "source": "DCG UE6 2024 - Sujet p. 4",
+      "duree": 9,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2024d1.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     },
+     {
+      "id": "e14",
+      "type": "synthese",
+      "titre": "Commentaire · l'équilibre fonctionnel de MARINE SERVICES 2022 en Constat → Cause → Conséquence",
+      "source": "tes résultats 2023",
+      "duree": 15
+     },
+     {
+      "id": "e15",
+      "type": "exercice",
+      "titre": "Correction · corrigés 2023, 2024 NC, 2024",
+      "source": "corrigés officiels",
+      "duree": 22
+     }
+    ]
+   }
+  ]
+ },
+ "cartes": [
+  {
+   "id": "fi-diagnostic-04-c01",
+   "recto": "Bilan fonctionnel : définition ?",
+   "verso": "Bilan classé par fonctions (investissement, financement, exploitation) en emplois bruts et ressources.",
+   "source": "I.A, p. 2",
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.1",
+    "Tombé 2024 NC · D1 · Q1.2"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-04-c02",
+   "recto": "Où va le capital souscrit non appelé (109) ?",
+   "verso": "Pas à l'actif : il est déduit des capitaux propres.",
+   "source": "I.B, p. 2"
+  },
+  {
+   "id": "fi-diagnostic-04-c03",
+   "recto": "Crédit-bail dans le bilan fonctionnel ?",
+   "verso": "VO à l'actif stable ; amortissements en capitaux propres ; VO − amortissements en dettes financières.",
+   "source": "I.B, p. 3",
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.1"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-04-c04",
+   "recto": "Écarts de conversion sur un poste d'actif ?",
+   "verso": "+ ECA − ECP (sur un passif : + ECP − ECA).",
+   "source": "I.B, p. 3"
+  },
+  {
+   "id": "fi-diagnostic-04-c05",
+   "recto": "Où vont les intérêts courus sur emprunts ?",
+   "verso": "Sortis des emprunts, en dettes hors exploitation.",
+   "source": "I.B, p. 4"
+  },
+  {
+   "id": "fi-diagnostic-04-c06",
+   "recto": "Où vont les concours bancaires courants ?",
+   "verso": "Sortis des emprunts, en trésorerie passive.",
+   "source": "I.B, p. 4"
+  },
+  {
+   "id": "fi-diagnostic-04-c08",
+   "recto": "Les dettes fiscales et sociales vont-elles toutes en exploitation ?",
+   "verso": "Non : l'IS (444) et les dividendes à payer (457) vont en hors exploitation.",
+   "source": "I.B, p. 4"
+  },
+  {
+   "id": "fi-diagnostic-04-c09",
+   "recto": "VMP : trésorerie ou ACHE ?",
+   "verso": "Trésorerie si facilement disponibles, sinon ACHE.",
+   "source": "I.B, p. 5"
+  },
+  {
+   "id": "fi-diagnostic-04-c10",
+   "recto": "Retraitement contre reclassement ?",
+   "verso": "Retraiter : intégrer un engagement hors bilan ; reclasser : changer un poste de cycle.",
+   "source": "I.B, p. 5"
+  },
+  {
+   "id": "fi-diagnostic-04-c11",
+   "recto": "Obligations cautionnées ?",
+   "verso": "Dette de TVA au dédouanement d'importations hors communauté : déduite des dettes d'exploitation.",
+   "source": "I.B, p. 4"
+  },
+  {
+   "id": "fi-diagnostic-04-c12",
+   "recto": "Propharma : dettes financières stables ?",
+   "verso": "16 900 − 1 200 + 4 000 − 500 − 400 = 18 800 k€.",
+   "source": "I.D, p. 11"
+  },
+  {
+   "id": "fi-diagnostic-04-c13",
+   "recto": "FRNG par le haut du bilan ?",
+   "verso": "Capitaux propres + dettes financières stables − actif immobilisé. Lecture : positif = les ressources stables financent les emplois stables.",
+   "source": "II.A, p. 12",
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.2",
+    "Tombé 2024 NC · D1 · Q1.3"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-04-c14",
+   "recto": "BFRE ?",
+   "verso": "Actif circulant d'exploitation − dettes d'exploitation.",
+   "source": "II.B, p. 13",
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.2",
+    "Tombé 2024 NC · D1 · Q1.3"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-04-c15",
+   "recto": "Trésorerie nette : deux calculs ?",
+   "verso": "AT − PT = FRNG − BFR.",
+   "source": "II.C, p. 14",
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.2",
+    "Tombé 2024 NC · D1 · Q1.3"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-04-c16",
+   "recto": "FR < BFR : conséquence ?",
+   "verso": "Le FR ne finance qu'une partie du BFR : le reste est financé par crédit bancaire.",
+   "source": "II.C, p. 14"
+  },
+  {
+   "id": "fi-diagnostic-04-c17",
+   "recto": "Vrai ou faux : un FRNG négatif est toujours un déséquilibre.",
+   "verso": "Faux : la grande distribution, avec un crédit fournisseur stable, peut avoir un FRNG négatif.",
+   "source": "II.A, p. 12"
+  },
+  {
+   "id": "fi-diagnostic-04-c18",
+   "recto": "Variable d'ajustement entre FR et BFR ?",
+   "verso": "La trésorerie.",
+   "source": "III, p. 15"
+  },
+  {
+   "id": "fi-diagnostic-04-c19",
+   "recto": "Opérations qui font varier le FR de façon discontinue ?",
+   "verso": "Augmentation de capital, emprunts, remboursements, dividendes, acquisitions d'immobilisations.",
+   "source": "III, p. 15"
+  },
+  {
+   "id": "fi-diagnostic-04-c20",
+   "recto": "Propharma : FRNG, BFRE, BFRHE, trésorerie ?",
+   "verso": "4 850 ; 8 200 ; −1 300 ; −2 050 k€.",
+   "source": "II, p. 12-14"
+  },
+  {
+   "id": "fi-diagnostic-04-c21",
+   "recto": "Mamat : que conseiller face à une trésorerie négative durable ?",
+   "verso": "Augmenter les capitaux stables (capital ou emprunt) pour réduire les CBC, plus coûteux.",
+   "source": "VI, p. 26"
+  },
+  {
+   "id": "fi-diagnostic-04-c22",
+   "recto": "Limite du bilan fonctionnel à la clôture ?",
+   "verso": "Il peut ne pas représenter la situation normale de l'année.",
+   "source": "VI, p. 26"
+  },
+  {
+   "id": "fi-diagnostic-04-c23",
+   "recto": "Faut-il retraiter les EENE en 2027 ?",
+   "verso": "Non : ils ne sont plus à traiter (programme 2027). Les annales 2023 et 2024 NC qui les retraitent sont Adaptées 2027.",
+   "source": "I.B, p. 3-5",
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.1",
+    "Tombé 2024 NC · D1 · Q1.2"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-04-c24",
+   "recto": "BFR négatif : toujours une bonne nouvelle ?",
+   "verso": "Non : favorable à la trésorerie, mais mauvais signe s'il vient de retards de paiement aux fournisseurs.",
+   "source": "II.B, p. 13"
+  },
+  {
+   "id": "fi-diagnostic-04-cj",
+   "recto": "Bilan fonctionnel à l'examen : quel recoupement montrer ?",
+   "verso": "FRNG − BFR = trésorerie active − trésorerie passive, puis une phrase sur l'équilibre.",
+   "source": "Rapports de jury DCG 2025 et 2026"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Construire le bilan fonctionnel avec retraitements et reclassements",
+   "annee": 2023,
+   "dossier": 1,
+   "question": "1.1",
+   "enonce": "Rappeler l'utilité d'un bilan fonctionnel pour madame Delmar et l'établir de manière détaillée pour 2022 avec les retraitements et reclassements nécessaires.",
+   "reponse": "Le bilan fonctionnel classe les postes par cycle (investissement, financement, exploitation) pour étudier l'équilibre financier : les ressources stables doivent financer tous les emplois stables (FRNG positif), puis l'excédent doit couvrir le BFR. Corrigé : emplois stables 971 000 ; ressources stables 1 982 000 (692 000 − 50 000 capital non appelé + 65 000 + 510 000 + 1 077 000 − 300 000 CBC − 12 000 ICNE) ; ACE 1 630 000 ; ACHE 41 000 ; TA 66 000 ; PCE 387 000 ; PCHE 19 000 ; TP 320 000 ; total 2 708 000 (vérifié). Adaptée 2027 : sans les EENE (20 000), ACE 1 610 000 et TP 300 000, total 2 688 000. Lecture : les ressources stables représentent environ deux fois les emplois stables.",
+   "adaptee2027": true,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2023 D1 Q1.1 ; corrigé de référence : DCG UE6 2023 – Corrigé, dossier 1, Q1.1"
+  },
+  {
+   "regle": "Calculer FRNG, BFRE, BFRHE et trésorerie nette",
+   "annee": 2023,
+   "dossier": 1,
+   "question": "1.2",
+   "enonce": "Calculer le FRNG, le BFRE, le BFRHE et la trésorerie nette pour 2022.",
+   "reponse": "FRNG = 1 982 000 − 971 000 = 1 011 000. BFRE = 1 630 000 − 387 000 = 1 243 000. BFRHE = 41 000 − 19 000 = 22 000. BFR = 1 265 000. TN = 1 011 000 − 1 265 000 = −254 000 = 66 000 − 320 000. Adaptée 2027 (sans EENE) : BFRE 1 223 000, BFR 1 245 000, TN −234 000 = 66 000 − 300 000. Calculs refaits : exacts. Lecture : le FRNG est large mais ne couvre pas le BFR, gonflé par les clients et les stocks : la trésorerie est négative et l'entreprise dépend des concours bancaires.",
+   "adaptee2027": true,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2023 D1 Q1.2 ; corrigé de référence : DCG UE6 2023 – Corrigé, dossier 1, Q1.2"
+  },
+  {
+   "regle": "Construire le bilan fonctionnel avec retraitements et reclassements",
+   "annee": 2024,
+   "session": "2024 Nouvelle-Calédonie",
+   "dossier": 1,
+   "question": "1.2",
+   "enonce": "Construire le bilan fonctionnel de la société CORY pour 2023 avec les retraitements et reclassements nécessaires.",
+   "reponse": "Corrigé : emplois stables 1 904 050 (actif brut 1 906 050 − ICNE sur prêts 2 000) ; ressources stables 2 293 369 (capitaux propres 821 719 + provisions 3 000 + amortissements 996 650 + dettes financières 505 000 − 27 000 CBC − 6 000 ICNE = 472 000) ; ACE 492 750 ; PCE 209 840 ; ACHE 6 900 ; PCHE 24 500 ; TA 161 009 ; TP 37 000 ; total 2 564 709 (vérifié des deux côtés). Adaptée 2027 : sans les EENE (10 000), ACE 482 750 et TP 27 000. Lecture : les ressources stables dépassent les emplois stables : le FRNG est positif.",
+   "adaptee2027": true,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2024 NC D1 Q1.2 ; corrigé de référence : DCG UE6 2024 NC – Corrigé, dossier 1, Q1.2"
+  },
+  {
+   "regle": "Compléter le tableau des agrégats fonctionnels",
+   "annee": 2024,
+   "session": "2024 Nouvelle-Calédonie",
+   "dossier": 1,
+   "question": "1.3",
+   "enonce": "Compléter le tableau des agrégats de l'analyse fonctionnelle pour 2023 (annexe A).",
+   "reponse": "FRNG = 389 319 ; BFRE = 282 910 ; BFRHE = −17 600 ; BFR = 265 310 ; TN = 124 009 (= 161 009 − 37 000), en hausse de 119 350. Calculs refaits : exacts. Adaptée 2027 (sans EENE) : BFRE 272 910, BFR 255 310, TN 134 009 = 161 009 − 27 000. Lecture : le FRNG couvre tout le BFR, la trésorerie nette est positive et en forte hausse : l'équilibre financier est respecté.",
+   "adaptee2027": true,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2024 NC D1 Q1.3 ; corrigé de référence : DCG UE6 2024 NC – Corrigé, dossier 1, Q1.3"
+  },
+  {
+   "regle": "Importance du suivi du BFRE",
+   "annee": 2024,
+   "dossier": 1,
+   "question": "1.2",
+   "enonce": "Expliquer pourquoi le suivi de l'évolution du BFRE est essentiel pour BATI CONSTRUCTION.",
+   "reponse": "La variation du BFRE fait passer d'un flux potentiel (EBE) à un flux réel (ETE) en intégrant les décalages de paiement (risque d'effet de ciseaux). Toute hausse du BFRE doit être financée par le FRNG ; sinon la trésorerie se dégrade (moins de disponibilités, plus de concours bancaires). Ici, la trésorerie baisse fortement et l'entreprise a accordé des délais supplémentaires à ses clients : suivre le BFRE mesure cet impact.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2024 D1 Q1.2 ; corrigé de référence : DCG UE6 2024 – Corrigé, dossier 1, Q1.2"
+  },
+  {
+   "regle": "Objectifs d'un diagnostic par l'analyse fonctionnelle",
+   "annee": 2024,
+   "session": "2024 Nouvelle-Calédonie",
+   "dossier": 1,
+   "question": "1.1",
+   "enonce": "Rappeler les objectifs d'un diagnostic financier réalisé à partir de l'analyse fonctionnelle du bilan (réponse au chapitre 1).",
+   "reponse": "Dégager les tendances (activité, structure, trésorerie) et proposer des actions ; le bilan fonctionnel découpe par cycle et permet d'apprécier l'équilibre financier.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2024 NC D1 Q1.1 ; corrigé de référence : DCG UE6 2024 NC – Corrigé, dossier 1, Q1.1"
+  }
+ ],
+ "deja_tombe_statut": "Chaque réponse type renvoie au corrigé du thème Diagnostic financier."
+}

@@ -1,45 +1,22 @@
 ---
 name: ajout-cours
-description: Ajouter ou mettre à jour un cours (chapitre DCG) dans Verdict à partir d'un cours, d'un PDF ou de notes donnés par l'utilisateur, puis vérifier et pousser sur main pour que Netlify se mette à jour. Utiliser dès que l'utilisateur donne un nouveau cours, chapitre, fiche, flashcards ou annales.
+description: Ajouter ou mettre à jour un cours (chapitre DCG) dans Verdict v13 à partir d'un cours, d'un PDF, de notes ou d'un « bloc de données » Verdict, puis vérifier et pousser sur main pour que Netlify se mette à jour. Utiliser dès que l'utilisateur donne un nouveau cours, chapitre, fiche, flashcards, annales ou un bloc de données.
 ---
 
-# Ajouter un cours dans Verdict
+# Ajouter un cours dans Verdict (v13)
 
-Verdict est un site statique : `public/` est publié tel quel par Netlify à chaque push sur `main`. Pas de build. **Ne modifie que des données** (`public/data/`, `public/docs/`) sauf demande explicite.
+Verdict est un site statique : `public/` est publié tel quel par Netlify à chaque push sur `main`. Pas de build.
+**Le format du contenu est décrit dans `MAJ.md` (à la racine du dépôt) : lis-le en entier avant tout ajout.**
+Le contenu est dans `public/contenu/` (même arborescence que l'artefact Claude « Verdict », dossier `contenu/`).
+`public/data/` et `public/docs/` sont l'archive de l'ancienne version : n'y touche pas.
 
-## 1. Repérer le chapitre
-- Ouvre `public/data/index.json` : `matieres[]` (`so`, `fs`, `cp`, `fi`…) et leurs `chapitres[]` (`id` du type `fs-03`, `num`, `titre`, `contenu`, `sous`).
-- Le fichier du chapitre est `public/data/<matière>/<id>.json`. S'il existe, lis-le en entier avant d'y toucher et **complète** : ne supprime jamais de cartes existantes (leurs `id` portent la progression des utilisateurs).
-- Prends un chapitre voisin déjà rempli (ex. `public/data/fs/fs-03.json`) comme modèle exact du format.
-
-## 2. Format du fichier chapitre
-Clés principales (garde celles du modèle, même vides) :
-- `id`, `matiere`, `num`, `titre`, `maj` (date AAAA-MM-JJ du jour)
-- `sous_chapitres` : `[{id, num, titre}]`, chaque `id` commence par l'id du chapitre (`fs-03a`).
-- `fiche.sections[]` : `{titre, blocs[]}` ; bloc = `{type, titre, texte, tombe?}`. `tombe` = liste de références d'annales existantes dans `public/data/annales/<matière>.json`.
-- `cartes[]` : `{id, niveau, type, recto, verso, source, sous, tombe?}`. `id` unique et stable (`fs-03-c041`, continue la numérotation). **Verso court (≤ 220 caractères)** : une carte = une réponse.
-- `deja_tombe`, `points_cles`, `seances`, `sujets[]` (sujet `pdf` éventuel), `pdf` (`{fiche, tombe, …}` → chemins `docs/…pdf`).
-- Écris en français, fidèle au cours fourni. N'invente pas de références d'annales.
-
-## 3. Index et PDF
-- Dans `index.json`, passe `contenu` du chapitre à `true` (et ajoute-le s'il manque), mets `maj` à la date du jour.
-- Les PDF vont dans `public/docs/` et sont référencés `docs/<nom>.pdf`.
-
-## 4. Vérifier (obligatoire)
-```
-node scripts/verifier.mjs
-```
-Il doit afficher `OK`. Corrige toute erreur `✗` ; corrige aussi les `⚠` (verso trop long, annale inconnue). Ne pousse jamais si le script sort en erreur.
-
-## 5. Publier
-```
-git add public scripts
-git commit -m "Cours : <matière> <id> <titre>"
-git push origin main
-```
-Netlify redéploie tout seul en ~1 min. Pas de pull request.
+## Étapes
+1. Lis `MAJ.md`, `public/contenu/programme.json` et les fichiers que tu vas modifier.
+2. Applique l'ajout (ou le bloc de données) au format de `MAJ.md` : chapitre `public/contenu/<matière>/<id>.json`, thème `public/contenu/<matière>/<thème>.json`, PDF dans `public/contenu/pdf/<matière>/`, chemins écrits `contenu/pdf/…`. Passe `"contenu": true` dans `programme.json`. Ne change jamais un identifiant existant.
+3. Vérifie : `node scripts/verifier.mjs` doit afficher `OK`.
+4. Publie : `git add public && git commit -m "Contenu : <matière> <id>" && git push origin main`. Netlify redéploie en ~1 min.
+5. Si l'artefact Claude « Verdict » doit aussi recevoir le contenu, republie-y les mêmes fichiers (chemins sans `public/`).
 
 ## Interdits
+- Ne touche pas à `public/js/`, `public/css/`, `netlify/`, `netlify.toml` pour un ajout de contenu.
 - Pas de nom de personne dans les pages publiques.
-- Ne touche pas à `public/js/`, `netlify/`, `netlify.toml` pour un ajout de cours.
-- Ne change pas les `id` de cartes existantes.

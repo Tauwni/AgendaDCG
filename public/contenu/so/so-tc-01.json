@@ -1,0 +1,126 @@
+{
+ "id": "so-tc-01",
+ "matiere": "so",
+ "titre": "La notion de société",
+ "maj": "2026-12-18",
+ "lignes": [
+  "so-1",
+  "so-3.2"
+ ],
+ "pdf": {
+  "fiche": null
+ },
+ "notions": [],
+ "feuille_de_route": {
+  "seances": [
+   {
+    "num": 1,
+    "titre": "Lire le cours et les sources du droit (semaine · 1 h)",
+    "etapes": [
+     {
+      "id": "e1",
+      "type": "cours",
+      "titre": "Lire le cours, parties I à III : groupements, sources, évolution du droit des sociétés",
+      "source": "Cours Ch 1 p. 1-4",
+      "duree": 20
+     },
+     {
+      "id": "e2",
+      "type": "cours",
+      "titre": "Lire le cours, partie IV : choisir une structure pour l'entrepreneur individuel",
+      "source": "Cours Ch 1 p. 5-6",
+      "duree": 15
+     },
+     {
+      "id": "e3",
+      "type": "exercice",
+      "titre": "Application 2 : identifier deux sources du droit (loi Macron, ordonnance 2016)",
+      "source": "Ch 1 partie pratique, App. 2",
+      "duree": 15,
+      "enonce": "Q1. Identifiez les deux sources du droit proposées. Q2. Indiquez à quel besoin économique répond la création de sociétés d'exercice en commun avocat / expert-comptable.",
+      "lignes": [
+       "so-1"
+      ]
+     },
+     {
+      "id": "e4",
+      "type": "synthese",
+      "titre": "Rappel à vide : les catégories de groupements et les sources (externes, formelles, informelles)",
+      "source": "Sans support",
+      "duree": 10
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "titre": "Cas pratiques : choisir la forme (semaine · 1 h)",
+    "etapes": [
+     {
+      "id": "e5",
+      "type": "exercice",
+      "titre": "Application 1 : conseiller la forme juridique dans 4 cas (Camille, Amandine, Hugo, Gaspard et Martin)",
+      "source": "Ch 1 partie pratique, App. 1",
+      "duree": 20,
+      "lignes": [
+       "so-3.2"
+      ]
+     },
+     {
+      "id": "e6",
+      "type": "annale",
+      "titre": "DCG 2022 · D1 · Q1.1 : entreprendre seule, quelle forme pour Sonia Kacem ?",
+      "source": "Sujet DCG 2022, dossier 1",
+      "duree": 14,
+      "enonce": "Présenter à Sonia Kacem les possibilités qui s'offrent à elle pour entreprendre seule et proposer la forme qui semble la plus adaptée à sa situation.",
+      "lignes": [
+       "so-3.2"
+      ]
+     },
+     {
+      "id": "e7",
+      "type": "exercice",
+      "titre": "Application 3 : Johanna Gallet, entreprise individuelle ou société (Q1 à Q3)",
+      "source": "Ch 1 partie pratique, App. 3",
+      "duree": 25,
+      "lignes": [
+       "so-3.2"
+      ]
+     }
+    ]
+   },
+   {
+    "num": 3,
+    "titre": "Arrêt et mémorisation (semaine · 45 min)",
+    "etapes": [
+     {
+      "id": "e8",
+      "type": "exercice",
+      "titre": "Arrêt à analyser : Cass. com., 2 mars 1982, société ou association ? (faits, procédure, problème de droit, solution, portée)",
+      "source": "Ch 1 partie pratique, App. 4",
+      "duree": 35,
+      "lignes": [
+       "so-1"
+      ]
+     },
+     {
+      "id": "e9",
+      "type": "fiche",
+      "titre": "Relire la fiche du chapitre",
+      "source": "Fiche Ch 1",
+      "duree": 5
+     },
+     {
+      "id": "e10",
+      "type": "cartes",
+      "titre": "Cartes du chapitre",
+      "source": "Cartes Ch 1",
+      "duree": 10
+     }
+    ]
+   }
+  ]
+ },
+ "cartes": [],
+ "deja_tombe": [],
+ "deja_tombe_statut": "Feuille de route proposée le 18/12/2026, à valider par Tony. La fiche, les cartes et « Déjà tombé » arrivent avec l'étape Chapitre."
+}

@@ -1,0 +1,134 @@
+{
+ "id": "so-tc-03",
+ "matiere": "so",
+ "titre": "La naissance de la société",
+ "maj": "2026-12-18",
+ "lignes": [
+  "so-2.2"
+ ],
+ "pdf": {
+  "fiche": null
+ },
+ "notions": [],
+ "feuille_de_route": {
+  "seances": [
+   {
+    "num": 1,
+    "titre": "Personnalité morale et attributs (semaine · 1 h)",
+    "etapes": [
+     {
+      "id": "e1",
+      "type": "cours",
+      "titre": "Lire le cours, partie 1, I à III : statuts, formalités (JAL, greffe, BODACC), attributs, représentation",
+      "source": "Cours Ch 3 partie 1",
+      "duree": 30
+     },
+     {
+      "id": "e2",
+      "type": "exercice",
+      "titre": "Application 7 : SARL Papet'rit, la domiciliation chez Éric Gardon et la dette de 700 €",
+      "source": "Cours Ch 3-4 partie pratique, App. 7",
+      "duree": 20,
+      "lignes": [
+       "so-2.2"
+      ]
+     },
+     {
+      "id": "e3",
+      "type": "synthese",
+      "titre": "Rappel à vide : schéma des formalités de constitution, dans l'ordre",
+      "source": "Sans support",
+      "duree": 10
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "titre": "La société en formation (semaine · 1 h)",
+    "etapes": [
+     {
+      "id": "e4",
+      "type": "cours",
+      "titre": "Lire le cours, partie 1, IV : la société en formation et les 3 modes de reprise des actes",
+      "source": "Cours Ch 3 partie 1",
+      "duree": 15
+     },
+     {
+      "id": "e5",
+      "type": "exercice",
+      "titre": "Application 6 : SARL JTHD, compte bancaire bloqué et reprise des actes de Juliette",
+      "source": "Cours Ch 3-4 partie pratique, App. 6",
+      "duree": 20,
+      "lignes": [
+       "so-2.2"
+      ]
+     },
+     {
+      "id": "e6",
+      "type": "exercice",
+      "titre": "Application 5 : Agir et associés, 5 situations à régler (dénomination, acte avant immatriculation, démarrage)",
+      "source": "Cours Ch 3-4 partie pratique, App. 5",
+      "duree": 25,
+      "lignes": [
+       "so-2.2"
+      ]
+     }
+    ]
+   },
+   {
+    "num": 3,
+    "titre": "Annale, arrêt et document à critiquer (week-end · 1 h 30)",
+    "etapes": [
+     {
+      "id": "e7",
+      "type": "annale",
+      "titre": "DCG 2022 · D1 · Q1.2 : rédiger l'avis de constitution de la SARL SK Mobility",
+      "source": "Sujet DCG 2022, dossier 1 (document 1)",
+      "duree": 14,
+      "enonce": "Rédiger l'avis de constitution à paraître dans un support habilité à recevoir des annonces légales.",
+      "lignes": [
+       "so-2.2"
+      ]
+     },
+     {
+      "id": "e8",
+      "type": "exercice",
+      "titre": "Arrêt à analyser : un acte conclu par une société en formation (parties, faits, argument du pourvoi, problème de droit, solution, portée)",
+      "source": "Cours Ch 3-4 partie pratique, App. 8",
+      "duree": 35,
+      "lignes": [
+       "so-2.2"
+      ]
+     },
+     {
+      "id": "e9",
+      "type": "exercice",
+      "titre": "Document à critiquer : l'annonce légale de la SASU Boost (repérer les erreurs, les corriger avec l'article, dire la phase suivante)",
+      "source": "Cours Ch 3-4 partie pratique, App. 20",
+      "duree": 20,
+      "lignes": [
+       "so-2.2"
+      ]
+     },
+     {
+      "id": "e10",
+      "type": "fiche",
+      "titre": "Relire la fiche du chapitre",
+      "source": "Fiche Ch 3 P1",
+      "duree": 10
+     },
+     {
+      "id": "e11",
+      "type": "cartes",
+      "titre": "Cartes du chapitre",
+      "source": "Cartes Ch 3 P1",
+      "duree": 10
+     }
+    ]
+   }
+  ]
+ },
+ "cartes": [],
+ "deja_tombe": [],
+ "deja_tombe_statut": "Feuille de route proposée le 18/12/2026, à valider par Tony. La fiche, les cartes et « Déjà tombé » arrivent avec l'étape Chapitre."
+}

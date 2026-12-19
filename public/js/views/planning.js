@@ -1,163 +1,106 @@
-// Verdict · Planning : vues jour, semaine et mois. Tout se modifie : type du jour, créneaux, congés, contrôles.
+// Verdict · Planning : la semaine (ou le jour sur téléphone), les phases, la semaine surchargée et les boutons.
 import * as P from "../plan.js";
 import * as S from "../state.js";
-import { SUBJECTS, subjShort, phaseOf } from "../content.js";
+import * as H from "../horaires.js";
+import { subjName, subjShort, phaseOf, exams } from "../content.js";
 import { seg } from "../ui.js";
-import { h, icon, todayISO, addDaysISO, mondayISO, fmtDay, fh, fmtDur, cap, parseISO, iso, MOIS, JOURS_L, JOURS_C, dowISO, daysBetween, plural } from "../util.js";
-import { V, render, go } from "./shared.js";
-import { slotRow, dayTypeSheet, addSlotSheet, rangeSheet, imprevuSheet, controlSheet, dot } from "./parts.js";
-import { dayTone, forecastCard } from "./home.js";
+import { h, icon, todayISO, addDaysISO, mondayISO, fmtDay, fmtDur, plural, cap, dowISO, JOURS_C, daysBetween } from "../util.js";
+import { V, render, dot } from "./shared.js";
+import * as Ses from "./seance.js";
+import { cantToday, addControlSheet, profSheet, congeSheet, toggleNoCourse, extraSlotSheet } from "./actions.js";
 
-const TONES = [["pro", "Entreprise"], ["ecole", "École"], ["we", "Week-end"], ["off", "Congé, férié"]];
-const toneLegend = () => h("div", { class: "legend-tones", "aria-label": "Code couleur des jours" }, TONES.map(([k, t]) => h("span", { class: k }, h("i"), t)));
-
-/** Rien avant le début du programme : on ne remonte pas avant le lundi du départ. */
-const clampDate = (d) => (d < P.firstDay() ? P.firstDay() : d);
-const setDate = (d) => { V.plan.date = clampDate(d); render(); };
-const setMode = (m) => { V.plan.mode = m; render(); };
-
-function shift(n) {
-  const d = V.plan.date, mode = V.plan.mode;
-  if (mode === "jour") return setDate(addDaysISO(d, n));
-  if (mode === "semaine") return setDate(addDaysISO(d, 7 * n));
-  const x = parseISO(d), m1 = iso(new Date(x.getFullYear(), x.getMonth() + n, 1));
-  setDate(m1.slice(0, 7) === P.firstDay().slice(0, 7) ? P.firstDay() : m1);
+function slotView(s, day, compact) {
+  const real = todayISO();
+  const doneAll = s.tasks.length && s.tasks.every((t) => S.isDone(t.key));
+  return h("li", { class: "pl-slot m-" + (s.m || "mix") + (s.cancelled ? " off" : "") + (doneAll ? " done" : "") },
+    h("div", { class: "pl-sh" },
+      h("span", { class: "pl-time" }, H.slotTime(s)),
+      h("span", { class: "pl-kind" }, s.m && subjShort(s.m) ? [dot(s.m), subjShort(s.m)] : null, h("span", { class: "muted" }, H.KIND[s.kind])),
+      s.extraId ? h("button", { type: "button", class: "icon-btn sm", "aria-label": "Retirer cette séance", on: { click: () => { P.removeExtraSlot(s.date, s.extraId); render(); } } }, icon("trash", 15)) : null),
+    s.cancelled ? h("p", { class: "muted small" }, "Annulé") : null,
+    h("ul", { class: "pl-tasks" }, P.timeline(s).map(({ t, at }) => {
+      const ok = S.isDone(t.key);
+      return h("li", { class: ok ? "done" : "" },
+        h("button", { type: "button", class: "pl-task", disabled: day.date > real && !compact ? false : false, on: { click: () => Ses.launch(s.tasks, s.tasks.indexOf(t)) } },
+          ok ? icon("check", 14) : t.retard ? h("span", { class: "badge late" }, "Retard") : null,
+          h("small", { class: "pl-at" }, H.fmtH(at)), h("span", null, t.label), h("small", { class: "muted" }, fmtDur(t.dur))));
+    })));
 }
-/** Sur téléphone, glisser vers la gauche ou la droite change de jour, de semaine ou de mois. */
-function swipe(el) {
-  let x0 = null, y0 = 0, t0 = 0;
-  el.addEventListener("touchstart", (e) => {
-    const t = e.touches[0];
-    x0 = null;
-    if (e.touches.length !== 1 || t.clientX < 24 || t.clientX > window.innerWidth - 24) return; // bords : gestes du système
-    if (e.target.closest && e.target.closest("input, textarea, select, .sheet")) return;
-    for (let n = e.target; n && n !== el; n = n.parentElement) { // une zone qui défile en largeur garde son geste
-      if (n.scrollWidth > n.clientWidth + 2 && /auto|scroll/.test(getComputedStyle(n).overflowX)) return;
-    }
-    x0 = t.clientX; y0 = t.clientY; t0 = Date.now();
-  }, { passive: true });
-  el.addEventListener("touchend", (e) => {
-    if (x0 == null) return;
-    const t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0;
-    x0 = null;
-    if (Date.now() - t0 < 700 && Math.abs(dx) > 70 && Math.abs(dy) < 50 && Math.abs(dx) > 2 * Math.abs(dy)) shift(dx < 0 ? 1 : -1);
-  }, { passive: true });
-  return el;
-}
-function title() {
-  const d = V.plan.date, mode = V.plan.mode;
-  if (mode === "jour") return cap(fmtDay(d));
-  if (mode === "semaine") { const m = mondayISO(d); return `Semaine du ${fmtDay(m, { weekday: false, short: true })} au ${fmtDay(addDaysISO(m, 6), { weekday: false, short: true })}`; }
-  const x = parseISO(d);
-  return cap(MOIS[x.getMonth()]) + " " + x.getFullYear();
+function dayCol(d, sim, compact) {
+  const day = P.dayPlan(d), real = todayISO();
+  if (!day) return null;
+  const blocks = V.plan.fixes ? day.items.filter((x) => !x.kind) : [];
+  const total = day.slots.reduce((a, s) => a + s.dur, 0);
+  return h("div", { class: "pl-day" + (d === real ? " today" : "") + (d < real ? " past" : "") + " t-" + day.type },
+    h("div", { class: "pl-dh" }, h("b", null, cap(compact ? JOURS_C[dowISO(d)] + " " + Number(d.slice(8)) : fmtDay(d))), h("span", { class: "badge soft" }, H.DAY_LABEL[day.type]), total ? h("small", { class: "muted" }, fmtDur(total)) : null),
+    day.note && day.type === "libre" ? h("p", { class: "muted small" }, day.note) : null,
+    blocks.length ? h("ul", { class: "pl-blocks" }, blocks.map((b) => h("li", null, H.slotTime(b), " · ", b.titre))) : null,
+    day.slots.length ? h("ul", { class: "pl-slots" }, day.slots.filter((s) => !s.past || s.tasks.length).map((s) => slotView(s, day, compact))) : h("p", { class: "muted small pl-free" }, day.type === "libre" ? "Libre" : "Pas de séance"));
 }
 
-function dayHead(day, opts = {}) {
-  const info = day.info, counted = day.slots.filter(P.isCounted), done = counted.filter((s) => s.v).length;
-  const ctrls = P.upcomingControls(day.date).filter((c) => c.date === day.date);
-  return h("div", { class: "day-head" },
-    h("div", { class: "day-title" },
-      h(opts.small ? "h3" : "h2", null, opts.small ? cap(fmtDay(day.date, { short: true })) : cap(fmtDay(day.date))),
-      day.date === todayISO() ? h("span", { class: "chip-today" }, "Aujourd'hui") : null),
-    h("div", { class: "day-side" },
-      h("button", { type: "button", class: "type-chip t-" + info.type, "aria-label": "Type du jour : " + P.typeLabel(info) + ". Modifier", on: { click: () => dayTypeSheet(day.date) } },
-        info.locked ? icon("lock", 13) : null, P.typeLabel(info), P.WITH_SUBJECTS.has(info.type) && info.matieres.length ? " · " + info.matieres.map(subjShort).join(" + ") : ""),
-      ctrls.map((c) => h("button", { type: "button", class: "type-chip ctrl", "aria-label": P.ctrlLabel(c) + (c.heure ? " à " + fh(c.heure) : "") + ". Modifier", on: { click: () => controlSheet(c) } }, icon("flag", 13), P.ctrlName(c) + " " + subjShort(c.m).toLowerCase() + (c.heure && !opts.small ? " · " + fh(c.heure) : ""))),
-      counted.length ? h("span", { class: "count" }, `${done}/${counted.length}`) : null));
+function phaseBanner(d) {
+  const ph = phaseOf(d);
+  const ps = [{ n: 1, nom: "Tout revoir" }, { n: 2, nom: "Couvrir le programme" }, { n: 3, nom: "Sujets complets" }, { n: 4, nom: "Sprint final" }];
+  return h("div", { class: "phases", role: "list" }, ps.map((p) => h("span", { role: "listitem", class: "phase" + (ph && ph.n === p.n ? " on" : ph && ph.n > p.n ? " past" : "") }, h("b", null, p.n), p.nom)));
 }
 
-function weekStrip(date) {
-  const mon = mondayISO(date), today = todayISO();
-  return h("div", { class: "strip", role: "group", "aria-label": "Jours de la semaine" },
-    [...Array(7)].map((_, i) => {
-      const d = addDaysISO(mon, i), day = P.planDay(d), c = day.slots.filter(P.isCounted), dn = c.filter((s) => s.v).length;
-      return h("button", { type: "button", class: "strip-d t-" + day.info.type + " tone-" + dayTone(day.info.type) + (d === today ? " today" : ""), "aria-pressed": String(d === date), "aria-label": `${fmtDay(d)}, ${dn} sur ${c.length}`, on: { click: () => setDate(d) } },
-        h("span", { class: "sl" }, JOURS_L[i]), h("span", { class: "sn" }, String(parseISO(d).getDate())),
-        h("span", { class: "sp" }, h("i", { style: { width: (c.length ? Math.round((100 * dn) / c.length) : 0) + "%" } })));
-    }));
-}
-
-function dayView() {
-  const d = V.plan.date, day = P.planDay(d), ph = phaseOf(d);
-  const rows = day.slots.filter((s) => !s.removed || s.removedWhy === "imprevu" || s.removedWhy === "supprime");
-  return h("div", { class: "plan-day" },
-    weekStrip(d),
-    h("section", { class: "panel day tone-" + dayTone(day.info.type) + (d === todayISO() ? " today" : "") },
-      dayHead(day),
-      h("p", { class: "muted small" }, ph.nom + " · " + ph.court.toLowerCase() + (day.info.note ? " · " + day.info.note : "")),
-      rows.length ? h("ul", { class: "rows" }, rows.map((s) => slotRow(s, { editable: true }))) : h("p", { class: "empty" }, day.info.type === "repos" ? "Repos : rien n'est prévu." : "Aucun créneau."),
-      h("div", { class: "btns" },
-        h("button", { type: "button", class: "btn sm", on: { click: () => addSlotSheet(d) } }, icon("plus", 15), "Ajouter un créneau"),
-        h("button", { type: "button", class: "btn sm ghost", on: { click: () => dayTypeSheet(d) } }, icon("pencil", 15), "Type du jour"))));
-}
-
-function weekView() {
-  const mon = mondayISO(V.plan.date), today = todayISO(), st = P.weekStats(mon);
-  const warn = mon > mondayISO(today) ? P.weekWarning(mon) : null;
-  const pct = st.total ? Math.round((100 * st.done) / st.total) : 0;
-  return h("div", { class: "plan-week" },
-    h("div", { class: "week-sum" },
-      h("span", null, h("b", null, `${st.done}/${st.total}`), " lignes · ", pct + " %"),
-      h("span", null, "Prévu : " + fmtDur(P.weekLoad(mon))),
-      h("span", null, "Fait : " + fmtDur(st.minutes))),
-    warn ? h("p", { class: "note-warm" }, `Semaine chargée : ${fmtDur(warn.load)} prévues, au-dessus de ${warn.rythme ? "ton rythme (" + fmtDur(warn.avg) + ")" : "la semaine type"}. Allège-la avant qu'elle commence.`) : null,
-    h("div", { class: "week-grid" }, [...Array(7)].map((_, i) => {
-      const d = addDaysISO(mon, i), day = P.planDay(d);
-      const rows = day.slots.filter((s) => !s.removed && !s.info);
-      return h("section", { class: "panel wday tone-" + dayTone(day.info.type) + (d === today ? " today" : "") },
-        dayHead(day, { small: true }),
-        rows.length ? h("ul", { class: "rows" }, rows.map((s) => slotRow(s, { compact: true }))) : h("p", { class: "empty small" }, day.info.type === "repos" ? "Repos" : "Rien de prévu"),
-        h("button", { type: "button", class: "link-btn", on: { click: () => { V.plan.mode = "jour"; setDate(d); } } }, "Détail du jour"));
+function coveragePanel() {
+  const ph = phaseOf(todayISO());
+  if (!ph || ph.n !== 2) return null;
+  return h("section", { class: "panel" }, h("h3", null, icon("target", 18), "Première couverture du programme"),
+    h("ul", { class: "cov-list" }, ["so", "fs", "fi", "cp"].map((m) => {
+      const c = P.coverage(m);
+      return h("li", { class: "cov-row" }, dot(m), h("b", null, subjName(m)),
+        h("span", { class: "muted small" }, c.rythme ? "au rythme du cours" : `avant le ${fmtDay(c.limit, { short: true })}`),
+        h("span", { class: "badge cov-" + c.state }, P.COV_LABEL[c.state]), c.tot ? h("small", { class: "muted" }, Math.round(c.pct * 100) + " %") : null);
     })));
 }
 
-const TINY = { entreprise: "Ent.", cours: "Cours", conge: "Congé", ferie: "Férié", repos: "Repos", charge: "Charg.", samedi: "W-E", dimanche: "W-E" };
-const SHORT = { entreprise: "Entreprise", cours: "Cours", conge: "Congé", ferie: "Férié", repos: "Repos", charge: "Chargée", samedi: "Week-end", dimanche: "Week-end" };
-function monthView() {
-  const x = parseISO(V.plan.date), first = iso(new Date(x.getFullYear(), x.getMonth(), 1));
-  // Les semaines d'avant le départ ne s'affichent pas : la grille commence au lundi du premier jour.
-  const f0 = mondayISO(P.firstDay()), start = mondayISO(first) < f0 ? f0 : mondayISO(first), today = todayISO(), month = x.getMonth();
-  const ctrl = {};
-  for (const c of P.upcomingControls(addDaysISO(start, -1))) (ctrl[c.date] = ctrl[c.date] || []).push(c);
-  const cells = [];
-  for (let i = 0; i < 42; i++) {
-    const d = addDaysISO(start, i), dd = parseISO(d);
-    if (i % 7 === 0 && d > first && dd.getMonth() !== month) break; // semaine entière hors du mois : on s'arrête
-    const info = P.dayInfo(d), out = dd.getMonth() !== month;
-    if (d < P.firstDay()) { cells.push(h("span", { class: "mcell pre", "aria-hidden": "true" }, h("span", { class: "mn" }, String(dd.getDate())))); continue; }
-    cells.push(h("button", { type: "button", class: `mcell t-${info.type} tone-${dayTone(info.type)}${out ? " out" : ""}${d === today ? " today" : ""}${d < today ? " past" : ""}`, "aria-label": `${fmtDay(d)} : ${P.typeLabel(info)}${info.locked ? ", verrouillé" : ""}${(ctrl[d] || []).map((c) => ", " + P.ctrlLabel(c)).join("")}. Modifier`, on: { click: () => dayTypeSheet(d) } },
-      h("span", { class: "mn" }, String(dd.getDate())),
-      h("span", { class: "mt" }, SHORT[info.type] || ""),
-      h("span", { class: "ms", "aria-hidden": "true" }, TINY[info.type] || ""),
-      P.WITH_SUBJECTS.has(info.type) && info.matieres.length ? h("span", { class: "mm" }, info.matieres.map((m) => dot(m))) : null,
-      h("span", { class: "mi" }, info.locked ? icon("lock", 12) : null, (ctrl[d] || []).length ? icon("flag", 12) : null)));
-  }
-  return h("div", { class: "plan-month" },
-    h("div", { class: "mgrid head" }, JOURS_C.map((j) => h("span", null, j))),
-    h("div", { class: "mgrid" }, cells),
-    h("ul", { class: "legend" }, ["entreprise", "cours", "conge", "ferie", "repos", "charge", "samedi"].map((k) => h("li", { class: "t-" + k }, h("i"), SHORT[k]))),
-    h("p", { class: "muted small" }, "Touche un jour pour changer son type, ses matières ou le verrouiller. Changer le type applique tout de suite le bon modèle de journée."));
+function overloadPanel(mon) {
+  const ov = P.overload(mon);
+  if (!ov || (!ov.spill.length && !ov.threats.length)) return null;
+  return h("section", { class: "panel overload" },
+    h("h3", null, icon("alert", 18), "Semaine surchargée"),
+    ov.spill.length ? [h("p", null, `${plural(ov.spill.length, "tâche part", "tâches partent")} la semaine suivante :`),
+      h("ul", { class: "plain-list" }, ov.spill.slice(0, 8).map((x) => h("li", null, dot(x.t.m), x.t.label, h("small", { class: "muted" }, x.at ? ` → ${fmtDay(x.at, { short: true })}` : " → pas encore de place"))))] : null,
+    ov.threats.map((t) => h("div", { class: "threat" },
+      h("p", null, h("b", null, t.c ? P.ctrlLabel(t.c) : t.cov ? `Couverture de ${subjName(t.cov.m).toLowerCase()}` : "Date limite"),
+        ` : il manque ${fmtDur(t.min)} avant le ${fmtDay(t.deadline, { short: true })}. À toi de choisir :`),
+      h("div", { class: "btns" },
+        h("button", { type: "button", class: "btn sm primary", on: { click: () => extraSlotSheet({ date: todayISO(), max: t.deadline, m: t.c ? t.c.m : t.cov ? t.cov.m : null, why: `Il manque ${fmtDur(t.min)} avant le ${fmtDay(t.deadline, { short: true })}.` }) } }, icon("plus", 15), "Ajouter une séance"),
+        h("button", { type: "button", class: "btn sm", on: { click: congeSheet } }, "Poser un congé"),
+        h("button", { type: "button", class: "btn sm ghost", on: { click: () => { P.acceptThreat(t.id); render(); } } }, "Laisser comme ça")))));
 }
 
 export default function planning() {
-  if (V.plan.date < P.firstDay()) V.plan.date = P.firstDay();
-  const mode = V.plan.mode, today = P.viewDay(), f = P.firstDay();
-  const atStart = mode === "jour" ? V.plan.date <= f : mode === "semaine" ? mondayISO(V.plan.date) <= mondayISO(f) : V.plan.date.slice(0, 7) <= f.slice(0, 7);
-  const isToday = mode === "jour" ? V.plan.date === today : mode === "semaine" ? mondayISO(V.plan.date) === mondayISO(today) : V.plan.date.slice(0, 7) === today.slice(0, 7);
-  return swipe(h("div", { class: "view planning" },
-    h("div", { class: "plan-head" },
-      seg([["jour", "Jour"], ["semaine", "Semaine"], ["mois", "Mois"]], mode, setMode, "Affichage"),
-      h("div", { class: "plan-nav" },
-        h("button", { type: "button", class: "icon-btn", "aria-label": "Précédent", disabled: atStart, on: { click: () => shift(-1) } }, icon("left")),
-        h("strong", { class: "plan-title" }, title()),
-        h("button", { type: "button", class: "icon-btn", "aria-label": "Suivant", on: { click: () => shift(1) } }, icon("right")),
-        !isToday ? h("button", { type: "button", class: "btn sm", on: { click: () => setDate(today) } }, today > todayISO() ? "Départ" : "Aujourd'hui") : null)),
-    h("div", { class: "tools" },
-      h("button", { type: "button", class: "btn sm", on: { click: imprevuSheet } }, icon("bolt", 15), "Imprévu"),
-      h("button", { type: "button", class: "btn sm", on: { click: () => rangeSheet(mode === "jour" ? V.plan.date : undefined) } }, icon("palm", 15), "Je suis en congé"),
-      h("button", { type: "button", class: "btn sm", on: { click: () => controlSheet(null, mode === "jour" ? V.plan.date : undefined) } }, icon("flag", 15), "Contrôle ou DST"),
-      h("button", { type: "button", class: "btn sm ghost", on: { click: () => go("plus", { section: "semaine" }) } }, icon("list", 15), "Semaine type")),
-    mode === "jour" ? dayView() : mode === "semaine" ? weekView() : monthView(),
-    toneLegend(),
-    forecastCard(today)));
+  const prof = S.profile(), sim = P.simulate();
+  if (!prof || !sim) return h("div", { class: "view" });
+  const d0 = V.plan.date < prof.jour1 ? prof.jour1 : V.plan.date;
+  const week = V.plan.mode === "semaine", mon = mondayISO(d0);
+  P.simulate(addDaysISO(mon, 13));
+  const days = week ? [0, 1, 2, 3, 4, 5, 6].map((i) => addDaysISO(mon, i)) : [d0];
+  const step = (n) => { V.plan.date = addDaysISO(d0, n * (week ? 7 : 1)); render(); };
+  const noC = H.noCourse(prof, addDaysISO(mon, 3));
+  const real = todayISO();
+  return h("div", { class: "view planning" },
+    phaseBanner(d0),
+    h("div", { class: "pl-bar" },
+      h("div", { class: "btns" },
+        h("button", { type: "button", class: "icon-btn", "aria-label": week ? "Semaine précédente" : "Jour précédent", on: { click: () => step(-1) } }, icon("left")),
+        h("b", { class: "pl-title" }, week ? `Semaine du ${fmtDay(mon, { short: true, weekday: false })}` : cap(fmtDay(d0))),
+        h("button", { type: "button", class: "icon-btn", "aria-label": week ? "Semaine suivante" : "Jour suivant", on: { click: () => step(1) } }, icon("right")),
+        h("button", { type: "button", class: "btn sm ghost", on: { click: () => { V.plan.date = real; render(); } } }, "Aujourd'hui")),
+      h("div", { class: "btns" },
+        seg([["jour", "Jour"], ["semaine", "Semaine"]], V.plan.mode, (v) => { V.plan.mode = v; render(); }, "Affichage"),
+        h("label", { class: "mini-chk" }, h("input", { type: "checkbox", checked: V.plan.fixes, on: { change: (e) => { V.plan.fixes = e.target.checked; render(); } } }), "Repas, travail, sport"))),
+    h("div", { class: "pl-actions btns" },
+      real >= prof.jour1 ? h("button", { type: "button", class: "btn sm", on: { click: cantToday } }, "Je ne peux pas aujourd'hui") : null,
+      h("button", { type: "button", class: "btn sm", on: { click: () => addControlSheet({}) } }, icon("plus", 15), "Ajouter un contrôle"),
+      h("button", { type: "button", class: "btn sm", on: { click: profSheet } }, icon("book", 15), "Le prof a avancé"),
+      h("button", { type: "button", class: "btn sm", on: { click: congeSheet } }, icon("palm", 15), "Congé"),
+      h("button", { type: "button", class: "btn sm" + (noC ? " on" : ""), "aria-pressed": String(noC), on: { click: () => toggleNoCourse(mon) } }, noC ? "Semaine sans cours ✓" : "Semaine sans cours")),
+    overloadPanel(mon),
+    coveragePanel(),
+    h("div", { class: week ? "pl-week" : "pl-one" }, days.map((d) => dayCol(d, sim, week))),
+    h("p", { class: "muted small" }, `${H.modelName(prof, d0)} · ${fmtDur(H.weekMinutes(prof, mon))} de séances cette semaine. Rien n'est placé pendant un repas, le sport ou la soirée libre.`));
 }

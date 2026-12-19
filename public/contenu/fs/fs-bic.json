@@ -1,0 +1,137 @@
+{
+ "id": "fs-bic",
+ "matiere": "fs",
+ "maj": "2026-12-18",
+ "annales": {
+  "sujet": "contenu/pdf/fs/fs-bic-annales-sujets.pdf",
+  "corrige": "contenu/pdf/fs/fs-bic-annales-corrige.pdf",
+  "exercices": [
+   {
+    "id": "xsz2027d2",
+    "source": "Sujet zéro 2027 · dossier 2 · Q2.1 (location meublée) · pas une annale",
+    "chapitres": [
+     "fs-bic-02",
+     "fs-bic-07"
+    ],
+    "points": 1.5,
+    "temps": 14,
+    "pdf": "contenu/pdf/fs/fs-bic-annales-sujets.pdf",
+    "corrige": "contenu/pdf/fs/fs-bic-annales-corrige.pdf",
+    "lignes": [
+     "fs-3.1"
+    ]
+   },
+   {
+    "id": "x2024d2",
+    "source": "DCG 2024 · dossier 2 · Q2.3 et 2.4 (option IR et déficits)",
+    "chapitres": [
+     "fs-bic-02",
+     "fs-bic-07"
+    ],
+    "points": 2.5,
+    "temps": 23,
+    "pdf": "contenu/pdf/fs/fs-bic-annales-sujets.pdf",
+    "corrige": "contenu/pdf/fs/fs-bic-annales-corrige.pdf",
+    "lignes": [
+     "fs-2.2",
+     "fs-2.4"
+    ]
+   },
+   {
+    "id": "x2022d2",
+    "source": "DCG 2022 · dossier 2 · Q2.1, 2.2, 2.4, 2.5, 2.6 (SARL Vernaton)",
+    "chapitres": [
+     "fs-bic-02",
+     "fs-bic-03",
+     "fs-bic-04",
+     "fs-bic-06",
+     "fs-bic-07"
+    ],
+    "points": 9,
+    "temps": 81,
+    "pdf": "contenu/pdf/fs/fs-bic-annales-sujets.pdf",
+    "corrige": "contenu/pdf/fs/fs-bic-annales-corrige.pdf",
+    "lignes": [
+     "fs-2.2"
+    ]
+   },
+   {
+    "id": "x2026d2",
+    "source": "DCG 2026 · dossier 2 · Q2.1 à 2.4 (SARL Agrivision)",
+    "chapitres": [
+     "fs-bic-02",
+     "fs-bic-03",
+     "fs-bic-04",
+     "fs-bic-05",
+     "fs-bic-06",
+     "fs-bic-07"
+    ],
+    "points": 9,
+    "temps": 81,
+    "pdf": "contenu/pdf/fs/fs-bic-annales-sujets.pdf",
+    "corrige": "contenu/pdf/fs/fs-bic-annales-corrige.pdf",
+    "lignes": [
+     "fs-2.2",
+     "fs-2.4"
+    ]
+   }
+  ]
+ },
+ "eval": {
+  "exercices": [
+   {
+    "id": "ev1",
+    "titre": "EURL Amand (cas de synthèse n° 1 du prof)",
+    "chapitres": [
+     "fs-bic-04",
+     "fs-bic-05",
+     "fs-bic-06"
+    ],
+    "temps": 45,
+    "pdf": "contenu/pdf/fs/fs-bic-ev1.pdf",
+    "corrige": "contenu/pdf/fs/fs-bic-ev1-corrige.pdf"
+   },
+   {
+    "id": "ev2",
+    "titre": "EURL Heiss (cas de synthèse n° 2 du prof)",
+    "chapitres": [
+     "fs-bic-03",
+     "fs-bic-04",
+     "fs-bic-05",
+     "fs-bic-06"
+    ],
+    "temps": 90,
+    "pdf": "contenu/pdf/fs/fs-bic-ev2.pdf",
+    "corrige": "contenu/pdf/fs/fs-bic-ev2-corrige.pdf"
+   },
+   {
+    "id": "ev3",
+    "titre": "SARL DCG (devoir groupé sur table, sujet 3)",
+    "chapitres": [
+     "fs-bic-02",
+     "fs-bic-04",
+     "fs-bic-05",
+     "fs-bic-06"
+    ],
+    "temps": 75,
+    "pdf": "contenu/pdf/fs/fs-bic-ev3.pdf",
+    "corrige": "contenu/pdf/fs/fs-bic-ev3-corrige.pdf"
+   },
+   {
+    "id": "ev4",
+    "titre": "Entreprise Vénabili (devoir groupé sur table, sujet 1 · Adaptée 2027)",
+    "chapitres": [
+     "fs-bic-02",
+     "fs-bic-03",
+     "fs-bic-04",
+     "fs-bic-05",
+     "fs-bic-06"
+    ],
+    "temps": 90,
+    "pdf": "contenu/pdf/fs/fs-bic-ev4.pdf",
+    "corrige": "contenu/pdf/fs/fs-bic-ev4-corrige.pdf"
+   }
+  ],
+  "sujets": []
+ }
+}

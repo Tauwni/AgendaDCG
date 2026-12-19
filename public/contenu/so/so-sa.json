@@ -1,0 +1,12 @@
+{
+  "id": "so-sa",
+  "matiere": "so",
+  "maj": "2026-12-18",
+  "annales": { "sujet": null, "corrige": null, "exercices": [] },
+  "eval": {
+    "exercices": [],
+    "sujets": [
+      { "id": "so-sa-cas-synthese", "titre": "Cas de synthèse de la SA (devoir à rendre le jeudi 7 janvier 2027)", "pdf": null, "corrige": null, "controle": "so-devoir-sa", "note": "Les cas donnés par le prof arrivent avec le Projet Droit des sociétés." }
+    ]
+  }
+}

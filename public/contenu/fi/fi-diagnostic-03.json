@@ -1,0 +1,483 @@
+{
+ "id": "fi-diagnostic-03",
+ "matiere": "fi",
+ "titre": "Rentabilité et risques",
+ "maj": "2026-12-18",
+ "lignes": [
+  "fi-1.3"
+ ],
+ "pdf": {
+  "fiche": "contenu/pdf/fi/fi-diagnostic-03-fiche.pdf"
+ },
+ "notions": [
+  {
+   "terme": "Coût variable",
+   "texte": "Ensemble des charges variables, directes et indirectes, supposées exactement proportionnelles aux quantités fabriquées (en réalité : charge variable si sa corrélation avec l'activité est satisfaisante). Si l'activité double, il double ; si elle disparaît, il est nul. · À quoi ça sert : Séparer ce qui bouge avec l'activité de ce qui ne bouge pas, pour calculer le seuil de rentabilité et mesurer le risque d'exploitation.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Charges fixes et variables",
+   "texte": "Fixes : montant indépendant du niveau d'activité (CA). Variables : montant proportionnel au niveau d'activité. · À quoi ça sert : Séparer ce qui varie avec l'activité de ce qui reste fixe, pour calculer le seuil de rentabilité et mesurer le risque d'exploitation.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Marge sur coût variable",
+   "texte": "MCV = CA − coûts variables ; taux de MCV = MCV / CA × 100",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Seuil de rentabilité (ou de profitabilité)",
+   "texte": "Chiffre d'affaires pour lequel l'entreprise couvre la totalité de ses charges, variables et fixes : ni perte ni bénéfice. Il est atteint quand la MCV couvre les charges fixes. · À quoi ça sert : Savoir quel CA minimum couvre toutes les charges : base de la mesure du risque d'exploitation.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Résultat",
+   "texte": "Résultat = CA − charges totales = MCV − charges fixes",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Seuil de rentabilité",
+   "texte": "SR = charges fixes / taux de MCV ; SR en volume = SR en valeur / prix unitaire",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Point mort",
+   "texte": "Point mort = SR / CA × 12 mois (ou × 360 jours)",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Marge de sécurité",
+   "texte": "MS = CA − SR",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Indice de sécurité",
+   "texte": "IS = (CA − SR) / CA = MS / CA",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Levier d'exploitation (opérationnel)",
+   "texte": "Levier = (Δ résultat / résultat) / (Δ CA / CA) = MCV / résultat d'exploitation",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.2"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "CA nécessaire pour un résultat visé",
+   "texte": "CA = (résultat visé + charges fixes) / taux de MCV",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Rentabilité",
+   "texte": "Rapport entre ce qui est obtenu (résultat) et ce qui est investi. · À quoi ça sert : Juger si les capitaux engagés (par les associés ou par tous les financeurs) sont bien rémunérés.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Capitaux économiques et financiers",
+   "texte": "Capitaux économiques = actifs immobilisés + BFR ; capitaux financiers = capitaux propres + dettes financières nettes (dettes financières − trésorerie)",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Rentabilité financière (des capitaux propres)",
+   "texte": "Rf = résultat net / capitaux propres hors résultat × 100",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Rentabilité économique",
+   "texte": "Re = résultat d'exploitation net d'IS / (capitaux propres hors résultat net + dettes financières) × 100 = résultat d'exploitation net d'IS / capitaux économiques",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Effet de levier financier",
+   "texte": "Capacité à augmenter la rentabilité des capitaux propres en finançant une partie des capitaux économiques par des capitaux empruntés à un taux plus faible que la rentabilité économique. Effet de levier = Rf − Re. Le rapport D/K est le levier financier : plus les dettes sont importantes, plus l'effet est important. · À quoi ça sert : Savoir si s'endetter améliore la rentabilité des associés (levier) ou la dégrade (effet massue).",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.4",
+    "Tombé 2024 · D2 · Q2.5"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Formule de l'effet de levier",
+   "texte": "Rf = Re + (Re − i) × D/K",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  }
+ ],
+ "feuille_de_route": {
+  "seances": [
+   {
+    "num": 1,
+    "titre": "Séance 1 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e1",
+      "type": "cours",
+      "titre": "Lire · I et II : compte de résultat différentiel, seuil de rentabilité, point mort, marge et indice de sécurité, levier d'exploitation",
+      "source": "cours Ch03 p. 2-4",
+      "duree": 30
+     },
+     {
+      "id": "e2",
+      "type": "fiche",
+      "titre": "Définitions · charges fixes et variables, MCV, seuil de rentabilité, point mort, indice de sécurité, levier d'exploitation",
+      "source": "fiche Ch 3, parties I-II",
+      "duree": 15
+     },
+     {
+      "id": "e3",
+      "type": "cartes",
+      "titre": "Rappel à vide · les formules du risque d'exploitation",
+      "source": "feuille blanche",
+      "duree": 15
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "titre": "Séance 2 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e4",
+      "type": "cours",
+      "titre": "Lire · III : rentabilité financière, rentabilité économique, effet de levier financier",
+      "source": "cours Ch03 p. 5-7",
+      "duree": 30
+     },
+     {
+      "id": "e5",
+      "type": "fiche",
+      "titre": "Définitions · rentabilité économique, rentabilité financière, effet de levier, effet massue",
+      "source": "fiche Ch 3, partie III",
+      "duree": 15
+     },
+     {
+      "id": "e6",
+      "type": "cartes",
+      "titre": "Rappel à vide · la formule du levier et le cas où le taux d'intérêt dépasse la rentabilité économique",
+      "source": "feuille blanche",
+      "duree": 15
+     }
+    ]
+   },
+   {
+    "num": 3,
+    "titre": "Séance 3 · week-end · 2 h",
+    "etapes": [
+     {
+      "id": "e7",
+      "type": "exercice",
+      "titre": "Calcul (prof) · Application 1, charges fixes et variables, seuil de rentabilité, marge et indice de sécurité",
+      "source": "cours Ch03 p. 8-9",
+      "duree": 40
+     },
+     {
+      "id": "e8",
+      "type": "exercice",
+      "titre": "Calcul (prof) · Application 2, rentabilité économique, financière et effet de levier",
+      "source": "cours Ch03 p. 10",
+      "duree": 25
+     },
+     {
+      "id": "e9",
+      "type": "annale",
+      "titre": "Exercice (annale, dossier entier) · 2024 D2 Q2.1-2.5, BRICK'AVENIR (4,5 pts)",
+      "source": "DCG UE6 2024 - Sujet p. 4 et document 6",
+      "duree": 41,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2024d2.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     },
+     {
+      "id": "e10",
+      "type": "synthese",
+      "titre": "Correction et commentaire · corrigé 2024 D2 ; rédiger la Q2.5 en Constat → Cause → Conséquence → Recommandation",
+      "source": "DCG UE6 2024 - Corrigé",
+      "duree": 20
+     }
+    ]
+   }
+  ]
+ },
+ "cartes": [
+  {
+   "id": "fi-diagnostic-03-c01",
+   "recto": "Taux de marge sur coût variable ?",
+   "verso": "MCV / CA × 100, avec MCV = CA − coûts variables.",
+   "source": "I.A, p. 2"
+  },
+  {
+   "id": "fi-diagnostic-03-c02",
+   "recto": "Seuil de rentabilité ?",
+   "verso": "CA pour lequel toutes les charges sont couvertes : résultat nul (MCV = CF).",
+   "source": "II.A, p. 3",
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.1"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-03-c03",
+   "recto": "Formule du seuil de rentabilité ?",
+   "verso": "SR = charges fixes / taux de MCV.",
+   "source": "II.A, p. 3",
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.1"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-03-c04",
+   "recto": "Point mort ?",
+   "verso": "SR / CA × 12 mois (ou × 360 jours) : une date.",
+   "source": "II.B, p. 3"
+  },
+  {
+   "id": "fi-diagnostic-03-c05",
+   "recto": "Indice de sécurité ?",
+   "verso": "(CA − SR) / CA = marge de sécurité / CA.",
+   "source": "II.C, p. 4",
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.1"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-03-c06",
+   "recto": "3 actions pour abaisser le point mort ?",
+   "verso": "Réduire les charges fixes, réduire le coût variable unitaire, augmenter le prix de vente.",
+   "source": "II.C, p. 4"
+  },
+  {
+   "id": "fi-diagnostic-03-c07",
+   "recto": "Levier d'exploitation ?",
+   "verso": "(ΔR/R) / (ΔCA/CA) = MCV / résultat d'exploitation.",
+   "source": "II.D, p. 4",
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.2"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-03-c08",
+   "recto": "Capitaux économiques ?",
+   "verso": "Actifs immobilisés + BFR (= CP + dettes financières nettes).",
+   "source": "III, p. 5"
+  },
+  {
+   "id": "fi-diagnostic-03-c09",
+   "recto": "Rentabilité financière ?",
+   "verso": "Résultat net / capitaux propres hors résultat.",
+   "source": "III.A, p. 5",
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.4"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-03-c10",
+   "recto": "Rentabilité économique ?",
+   "verso": "Résultat d'exploitation net d'IS / capitaux économiques.",
+   "source": "III.B, p. 6",
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.3"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-03-c11",
+   "recto": "Formule de l'effet de levier ?",
+   "verso": "Rf = Re + (Re − i) × D/K.",
+   "source": "III.C, p. 6",
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.4"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-03-c12",
+   "recto": "Effet de massue ?",
+   "verso": "Effet de levier négatif quand le taux d'intérêt dépasse la rentabilité économique.",
+   "source": "III.D, p. 7",
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.5"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-03-c13",
+   "recto": "Quand l'effet de levier augmente-t-il ?",
+   "verso": "Quand l'endettement augmente et quand le taux d'intérêt baisse.",
+   "source": "III.D, p. 7",
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.5"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-03-c14",
+   "recto": "Vrai ou faux : la rentabilité financière est un indicateur fiable.",
+   "verso": "Faux selon le cours : on peut préférer le résultat courant pour éviter l'exceptionnel.",
+   "source": "III.A, p. 5"
+  },
+  {
+   "id": "fi-diagnostic-03-c15",
+   "recto": "CA pour atteindre un résultat visé ?",
+   "verso": "(Résultat visé + CF) / taux de MCV.",
+   "source": "Appl. 1, p. 9"
+  },
+  {
+   "id": "fi-diagnostic-03-c16",
+   "recto": "Skate&Co : SR, MS et IS ?",
+   "verso": "347 222,22 € (6 945 skates) ; 152 777,78 € ; 30,56 %.",
+   "source": "Appl. 1, p. 9"
+  },
+  {
+   "id": "fi-diagnostic-03-c17",
+   "recto": "SR en volume 6 944,44 : quelle réponse ?",
+   "verso": "6 945 : arrondi obligatoire à l'unité supérieure.",
+   "source": "Appl. 1, p. 9"
+  },
+  {
+   "id": "fi-diagnostic-03-c18",
+   "recto": "Levier : CA 1 000 000, CV 600 000, CF 300 000 ?",
+   "verso": "MCV 400 000 / résultat 100 000 = 4.",
+   "source": "II.D, p. 4"
+  },
+  {
+   "id": "fi-diagnostic-03-c19",
+   "recto": "Entreprise X : Re 6,67 %, i 4 %, D/K 0,5. Rf ?",
+   "verso": "8 % avant IS (6 % après IS).",
+   "source": "III.C, p. 7"
+  },
+  {
+   "id": "fi-diagnostic-03-c20",
+   "recto": "Clarisse H3 (D/K 7/3, i 4,5 %) avec Re 3 % ?",
+   "verso": "Rf = −0,5 % : effet de massue de −3,5 %.",
+   "source": "Appl. 2, p. 11"
+  },
+  {
+   "id": "fi-diagnostic-03-c21",
+   "recto": "Sébastien : capitaux investis ?",
+   "verso": "400 000 + 96/360 × 1 500 000 = 800 000 €.",
+   "source": "Appl. 3, p. 12"
+  },
+  {
+   "id": "fi-diagnostic-03-c22",
+   "recto": "Sophie : Rf faible et endettement élevé ?",
+   "verso": "Plus on est endetté, plus la Re exigée est forte (massue).",
+   "source": "Appl. 4, p. 13"
+  },
+  {
+   "id": "fi-diagnostic-03-cj",
+   "recto": "Effet de levier calculé : que manque-t-il souvent selon le jury ?",
+   "verso": "L'interprétation : favorable ou non (Re après IS comparée à i après IS) et une conclusion d'une phrase.",
+   "source": "Rapports de jury DCG 2025 et 2026"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Seuil de rentabilité et indice de sécurité",
+   "annee": 2024,
+   "dossier": 2,
+   "question": "2.1",
+   "enonce": "Calculer le risque d'exploitation de BRICK'AVENIR à l'aide du seuil de rentabilité d'exploitation et de l'indice de sécurité. Interpréter.",
+   "reponse": "Taux de MCV = 753 600 / 2 512 000 = 30 %. Charges fixes = 477 000 + 185 000 = 662 000. SR = 662 000 / 0,30 = 2 206 667 €. Marge de sécurité = 2 512 000 − 2 206 667 = 305 333 €. Indice de sécurité = 305 333 / 2 512 000 = 12,2 %. L'entreprise devient bénéficiaire au-delà de 2 206 667 € de CA ; une baisse du CA de plus de 12 % la ferait passer en perte : risque d'exploitation élevé (sous le repère de 30 % du cours). Calculs refaits : exacts.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2024 D2 Q2.1 ; corrigé de référence : DCG UE6 2024 – Corrigé, dossier 2, Q2.1"
+  },
+  {
+   "regle": "Levier d'exploitation (autre indicateur du risque d'exploitation)",
+   "annee": 2024,
+   "dossier": 2,
+   "question": "2.2",
+   "enonce": "Proposer un autre indicateur et montrer sa pertinence dans la mesure du risque d'exploitation (aucun calcul n'est exigé).",
+   "reponse": "Le levier d'exploitation (opérationnel) : élasticité du résultat d'exploitation à une variation du CA ; plus il est élevé, plus le risque est fort. Sont aussi acceptés : le point mort (plus il est tardif, plus le risque est grand) et la marge de sécurité (baisse de CA possible avant les pertes, en euros).",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2024 D2 Q2.2 ; corrigé de référence : DCG UE6 2024 – Corrigé, dossier 2, Q2.2"
+  },
+  {
+   "regle": "Rentabilité économique après IS",
+   "annee": 2024,
+   "dossier": 2,
+   "question": "2.3",
+   "enonce": "Définir la rentabilité économique et la calculer après IS pour BRICK'AVENIR.",
+   "reponse": "Rendement des capitaux investis (actif économique), indépendant de la structure financière. Re avant IS = 91 600 / [(600 000 − 49 950) + 500 000] = 91 600 / 1 050 050 = 8,72 % ; après IS : 8,72 % × 0,75 = 6,54 %. Calcul refait : exact. Lecture : chaque euro d'actif économique rapporte 6,54 centimes après impôt, à comparer au coût de la dette après impôt (3,75 %, Q2.4).",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2024 D2 Q2.3 ; corrigé de référence : DCG UE6 2024 – Corrigé, dossier 2, Q2.3"
+  },
+  {
+   "regle": "Taux d'intérêt des dettes et rentabilité financière (effet de levier)",
+   "annee": 2024,
+   "dossier": 2,
+   "question": "2.4",
+   "enonce": "Déterminer le taux d'intérêt des dettes financières et l'utiliser pour calculer la rentabilité financière.",
+   "reponse": "i = 25 000 / 500 000 = 5 % ; après IS 3,75 %. Rf = Re' + (Re' − i') × D/K = 6,54 % + (6,54 % − 3,75 %) × 500 000 / 550 050 = 9,08 %. Vérification : 49 950 / 550 050 = 9,08 %. Effet de levier positif (Re' > i'). Lecture : l'endettement relève la rentabilité des capitaux propres de 2,54 points ; il deviendrait défavorable si Re après impôt passait sous 3,75 %.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2024 D2 Q2.4 ; corrigé de référence : DCG UE6 2024 – Corrigé, dossier 2, Q2.4"
+  },
+  {
+   "regle": "Améliorer la rentabilité financière par l'endettement (effet de levier ou de massue)",
+   "annee": 2024,
+   "dossier": 2,
+   "question": "2.5",
+   "enonce": "Comparer avec la situation de BATI CONSTRUCTION et expliquer comment sa rentabilité financière pourrait être améliorée.",
+   "reponse": "BATI CONSTRUCTION a des rentabilités inférieures à BRICK'AVENIR, et une Re après IS sous celle du secteur (2,06 % contre 4 %). Deux leviers : améliorer la Re (exploitation plus rentable, matériel plus performant) ou augmenter l'effet de levier en s'endettant, puisque Rf > Re et que son endettement est encore modéré (48 %).",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2024 D2 Q2.5 ; corrigé de référence : DCG UE6 2024 – Corrigé, dossier 2, Q2.5"
+  }
+ ],
+ "deja_tombe_statut": "Chaque réponse type renvoie au corrigé du thème Diagnostic financier."
+}

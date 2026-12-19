@@ -1,0 +1,677 @@
+{
+ "id": "fi-diagnostic-05",
+ "matiere": "fi",
+ "titre": "Tableaux de flux",
+ "maj": "2026-12-18",
+ "lignes": [
+  "fi-1.5"
+ ],
+ "pdf": {
+  "fiche": "contenu/pdf/fi/fi-diagnostic-05-fiche.pdf"
+ },
+ "notions": [
+  {
+   "terme": "Objectif des tableaux de flux",
+   "texte": "Comprendre comment la trésorerie a été générée et pourquoi elle a évolué entre deux dates (vision dynamique), alors que SIG et bilan fonctionnel décrivent la performance et la situation à une date. Sans trésorerie, l'entreprise peut vite être en cessation de paiements : il faut surtout expliquer les diminutions. · À quoi ça sert : Comprendre d'où vient et où va la trésorerie de l'exercice, au-delà de la photo statique du bilan.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Tableau des emplois et des ressources",
+   "texte": "Document de synthèse du système développé du PCG qui présente les emplois et ressources de l'exercice pour comprendre la politique de financement et d'investissement et expliquer les variations du patrimoine. Version dynamique du bilan fonctionnel (trésorerie = FRNG − BFR). Obligatoire sous certaines conditions de taille (loi du 1er mars 1984). · À quoi ça sert : Expliquer la variation du FRNG puis de la trésorerie : comment l'entreprise a financé ses investissements, ses remboursements et ses dividendes.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Équation dynamique",
+   "texte": "Δ trésorerie = Δ FRNG − Δ BFR",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Dividendes versés en N",
+   "texte": "Dividendes N = résultat N-1 − variation des réserves et du RAN − réserves (et primes) incorporées au capital en N",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.4",
+    "Tombé 2026 · D1 · Q1.2"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Acquisitions d'immobilisations corporelles",
+   "texte": "Augmentations de l'exercice (en-cours et acomptes compris) − diminution des immobilisations en cours et acomptes",
+   "gras": true,
+   "tombe": [
+    "Tombé 2021 · D1 · Q1.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Charges à répartir (frais d'émission d'emprunt)",
+   "texte": "Montant fin N-1 + augmentation de N (à inscrire au tableau) − amortissement direct = montant fin N",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Tableau de flux de trésorerie",
+   "texte": "Décrit les entrées et sorties effectives de liquidités (dénouement monétaire, pas variation des valeurs comptables) pour expliquer pourquoi et comment la trésorerie a évolué. Lecture accessible, préféré par les marchés, actionnaires, banques et agences de notation. Il respecte les trois cycles (exploitation, investissement, financement) et ne retient que les flux financiers : démarche dynamique, non patrimoniale, qui montre les choix stratégiques. · À quoi ça sert : Voir d'où vient réellement l'argent (activité, investissement, financement) et prévenir la défaillance.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2021 · D1 · Q1.5",
+    "Tombé 2022 · D1 · Q1.3",
+    "Tombé 2026 · D1 · Q1.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Excédent de trésorerie d'exploitation (ETE)",
+   "texte": "Trésorerie gagnée ou perdue du fait des opérations d'exploitation : encaissements − décaissements d'exploitation. L'EBE et la CAF ne sont que des flux de fonds (surplus potentiels). L'ETE ne dépend ni des variations de stocks ni des amortissements et provisions : calculable à tout moment, c'est un indicateur du risque de défaillance plus sensible que l'EBE. · À quoi ça sert : Savoir si le cœur de métier dégage réellement de la trésorerie après les décalages clients, stocks et fournisseurs.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.3",
+    "Tombé 2020 · D1 · Q1.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "ETE (méthode directe)",
+   "texte": "ETE = produits d'exploitation encaissés − charges d'exploitation décaissées",
+   "gras": true,
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "ETE (méthode indirecte)",
+   "texte": "ETE = EBE − variation du BFRE (variation du BFR pour la trésorerie d'activité)",
+   "gras": true,
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Flux de trésorerie d'activité",
+   "texte": "(EBE + autres produits encaissables hors cessions − autres charges décaissables) − variation du BFR (BFRE + BFRHE hors dettes et créances sur immobilisations et capital appelé non versé)",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.4",
+    "Tombé 2025 · D1 · Q1.3",
+    "Tombé 2026 · D1 · Q1.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Effet ciseaux",
+   "texte": "Une hausse du CA n'améliore pas forcément la trésorerie : elle augmente l'EBE mais aussi le BFRE. Il y a effet ciseaux quand le BFRE augmente plus vite que l'EBE : la croissance réduit la trésorerie. Causes : forte baisse des prix pour gagner des parts de marché, hausse d'un facteur de production ou de distribution, coût élevé de l'innovation, dégradation des délais de paiement. · À quoi ça sert : Repérer à temps une croissance qui consomme plus de trésorerie qu'elle n'en crée.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.2"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Flux lié à l'investissement",
+   "texte": "Encaissements (cessions + créances sur immobilisations N-1 − N ; remboursements de prêts) − décaissements (acquisitions + dettes sur immobilisations N-1 − N ; prêts accordés)",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Flux lié au financement",
+   "texte": "Encaissements (augmentation de capital en numéraire − capital non appelé − capital appelé non versé + subventions reçues + nouveaux emprunts) − décaissements (remboursements + dividendes)",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Nouveaux emprunts et subventions reçues",
+   "texte": "Nouveaux emprunts = dettes N − dettes N-1 + remboursements ; subvention reçue = subvention N − N-1 + quote-part virée",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Variation de trésorerie",
+   "texte": "Flux d'activité + flux d'investissement + flux de financement",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  }
+ ],
+ "feuille_de_route": {
+  "seances": [
+   {
+    "num": 1,
+    "titre": "Séance 1 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e1",
+      "type": "cours",
+      "titre": "Lire · I les tableaux de flux de fonds ; II.A-B limites du bilan fonctionnel et définition du tableau emplois-ressources",
+      "source": "cours Ch05 p. 2-5",
+      "duree": 30
+     },
+     {
+      "id": "e2",
+      "type": "fiche",
+      "titre": "Définitions · flux de fonds, tableau emplois-ressources, variations du FRNG, du BFR et de la trésorerie",
+      "source": "fiche Ch 5, partie I",
+      "duree": 15
+     },
+     {
+      "id": "e3",
+      "type": "cartes",
+      "titre": "Rappel à vide · la logique partie I / partie II",
+      "source": "feuille blanche",
+      "duree": 15
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "titre": "Séance 2 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e4",
+      "type": "cours",
+      "titre": "Lire · II.C partie I : emplois, précisions (dividendes, cessions, charges à répartir), ressources",
+      "source": "cours Ch05 p. 5-12",
+      "duree": 40
+     },
+     {
+      "id": "e5",
+      "type": "fiche",
+      "titre": "Règle · retrouver dividendes versés, acquisitions, remboursements, cessions, augmentation de capital",
+      "source": "fiche Ch 5, partie I",
+      "duree": 20
+     }
+    ]
+   },
+   {
+    "num": 3,
+    "titre": "Séance 3 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e6",
+      "type": "cours",
+      "titre": "Lire · II.D-E partie II et commentaire du tableau",
+      "source": "cours Ch05 p. 12-15",
+      "duree": 30
+     },
+     {
+      "id": "e7",
+      "type": "exercice",
+      "titre": "Calcul (prof) · Application 1, Corens 1re partie",
+      "source": "cours Ch05 p. 25-28",
+      "duree": 30
+     }
+    ]
+   },
+   {
+    "num": 4,
+    "titre": "Séance 4 · week-end · 2 h",
+    "etapes": [
+     {
+      "id": "e8",
+      "type": "annale",
+      "titre": "Exercice (annale) · 2021 D1 Q1.2-1.4, tableau de financement avec crédit-bail et analyse de la variation de trésorerie (~6 pts)",
+      "source": "DCG UE6 2021 - Sujet, annexe 1",
+      "duree": 54,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2021d1.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     },
+     {
+      "id": "e9",
+      "type": "annale",
+      "titre": "Exercice (annale) · 2023 D1 Q1.3-1.4, utilité du tableau de financement et justification de 3 montants (~2 pts)",
+      "source": "DCG UE6 2023 - Sujet, document 6",
+      "duree": 18,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2023d1.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     },
+     {
+      "id": "e10",
+      "type": "exercice",
+      "titre": "Correction · corrigés 2021 et 2023",
+      "source": "corrigés officiels",
+      "duree": 30
+     },
+     {
+      "id": "e11",
+      "type": "cartes",
+      "titre": "Rappel à vide · les formules de la partie I",
+      "source": "feuille blanche",
+      "duree": 15
+     }
+    ]
+   },
+   {
+    "num": 5,
+    "titre": "Séance 5 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e12",
+      "type": "cours",
+      "titre": "Lire · III les flux de trésorerie : flux et non-flux, ETE et ses modes de calcul, flux d'investissement et de financement, différences avec le tableau emplois-ressources",
+      "source": "cours Ch05 p. 15-24",
+      "duree": 45
+     },
+     {
+      "id": "e13",
+      "type": "fiche",
+      "titre": "Définitions · ETE, FNTA, flux d'investissement, flux de financement ; ETE = EBE − variation du BFRE",
+      "source": "fiche Ch 5, partie II",
+      "duree": 15
+     }
+    ]
+   },
+   {
+    "num": 6,
+    "titre": "Séance 6 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e14",
+      "type": "exercice",
+      "titre": "Exercice (prof, Adaptée 2027) · Application 4 MIAGE : calculer le FNTA et lire le tableau, sans le construire",
+      "source": "cours Ch05 p. 37-39",
+      "duree": 20
+     },
+     {
+      "id": "e15",
+      "type": "annale",
+      "titre": "Exercice (annale) · 2022 D1 Q1.3-1.4, intérêt du FNTA, FNTA et flux d'investissement (~2 pts)",
+      "source": "DCG UE6 2022 - Sujet",
+      "duree": 18,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2022d1.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     },
+     {
+      "id": "e16",
+      "type": "annale",
+      "titre": "Exercice (annale, Adaptée 2027) · 2024 D1 Q1.3 : calculer le FNTA et commenter le tableau, sans compléter l'annexe A (~2,5 pts)",
+      "source": "DCG UE6 2024 - Sujet",
+      "duree": 23,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2024d1.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ "cartes": [
+  {
+   "id": "fi-diagnostic-05-c01",
+   "recto": "À quoi sert la 1re partie du tableau des emplois et des ressources ?",
+   "verso": "Expliquer l'origine de la variation du FRNG (ressources stables − emplois stables).",
+   "source": "II.B, p. 4",
+   "tombe": [
+    "Tombé 2021 · D1 · Q1.3",
+    "Tombé 2023 · D1 · Q1.4",
+    "Tombé 2026 · D1 · Q1.2"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-05-c02",
+   "recto": "Équation dynamique du TER ?",
+   "verso": "Δ trésorerie = Δ FRNG − Δ BFR.",
+   "source": "II.B, p. 5"
+  },
+  {
+   "id": "fi-diagnostic-05-c03",
+   "recto": "Dividendes versés en N ?",
+   "verso": "Résultat N-1 − variation des réserves et RAN − réserves incorporées au capital.",
+   "source": "II.C, p. 6",
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.4",
+    "Tombé 2026 · D1 · Q1.2"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-05-c04",
+   "recto": "Immobilisations en cours : quelle acquisition retenir ?",
+   "verso": "Augmentations − diminution des en-cours (virement = jeu d'écritures).",
+   "source": "II.C, p. 8"
+  },
+  {
+   "id": "fi-diagnostic-05-c05",
+   "recto": "Vrai ou faux : l'incorporation de réserves au capital est une ressource du TER.",
+   "verso": "Faux : ce n'est pas un flux.",
+   "source": "II.C, p. 11"
+  },
+  {
+   "id": "fi-diagnostic-05-c06",
+   "recto": "Poste de passif qui diminue : besoin ou dégagement ?",
+   "verso": "Besoin (emploi).",
+   "source": "II.D, p. 12"
+  },
+  {
+   "id": "fi-diagnostic-05-c07",
+   "recto": "Les 4 ressources durables du TER ?",
+   "verso": "CAF, cessions d'actifs, augmentation de capital, augmentation des dettes financières.",
+   "source": "II.E, p. 13"
+  },
+  {
+   "id": "fi-diagnostic-05-c08",
+   "recto": "Croissance interne ou externe dans le TER ?",
+   "verso": "Interne si les immobilisations corporelles dominent ; externe si les financières dominent.",
+   "source": "II.E, p. 13"
+  },
+  {
+   "id": "fi-diagnostic-05-c09",
+   "recto": "Limites du bilan fonctionnel comblées par le TER ?",
+   "verso": "Investissements, endettement contracté, dividendes, CAF.",
+   "source": "II.A, p. 4",
+   "tombe": [
+    "Tombé 2021 · D1 · Q1.2",
+    "Tombé 2023 · D1 · Q1.3",
+    "Tombé 2026 · D1 · Q1.1"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-05-c10",
+   "recto": "Charges à répartir : prendre le solde du 481 ?",
+   "verso": "Non : l'augmentation de l'exercice (2055 cadre C ou reconstitution).",
+   "source": "II.C, p. 9"
+  },
+  {
+   "id": "fi-diagnostic-05-c11",
+   "recto": "Biga : remboursement de dettes financières ?",
+   "verso": "(900 − 195 − 148) − (1 200 − 110 − 22) = 511 k€.",
+   "source": "V, p. 33"
+  },
+  {
+   "id": "fi-diagnostic-05-c12",
+   "recto": "Corens : emprunt contracté en N ?",
+   "verso": "46 000 − 15 000 + 9 000 = 40 000 €.",
+   "source": "IV, p. 28"
+  },
+  {
+   "id": "fi-diagnostic-05-c13",
+   "recto": "ETE ?",
+   "verso": "Encaissements − décaissements d'exploitation : trésorerie réellement dégagée par l'exploitation.",
+   "source": "III.C, p. 17",
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.3",
+    "Tombé 2020 · D1 · Q1.4"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-05-c14",
+   "recto": "ETE par la méthode indirecte ?",
+   "verso": "ETE = EBE − variation du BFRE. Lecture : positif, l'exploitation dégage de la trésorerie ; négatif (ITE), elle en consomme.",
+   "source": "III.C, p. 18",
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.4"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-05-c15",
+   "recto": "Pourquoi l'EBE ne suffit-il pas ?",
+   "verso": "C'est un flux de fonds potentiel : il ignore les décalages de stocks, créances et dettes.",
+   "source": "VII, p. 37",
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.3"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-05-c16",
+   "recto": "Effet ciseaux ?",
+   "verso": "Le BFRE augmente plus vite que l'EBE : la croissance réduit la trésorerie.",
+   "source": "III.C, p. 18",
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.2"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-05-c17",
+   "recto": "Flux d'activité contre flux d'exploitation ?",
+   "verso": "FNTA = CAF − variation du BFR lié à l'activité (inclut financier, exceptionnel, IS). Réel, alors que la CAF est potentielle.",
+   "source": "III.A, p. 16",
+   "tombe": [
+    "Tombé 2025 · D1 · Q1.3",
+    "Tombé 2026 · D1 · Q1.4"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-05-c18",
+   "recto": "Flux d'investissement ?",
+   "verso": "Cessions ± créances sur immobilisations + prêts remboursés − acquisitions ± dettes sur immobilisations − prêts accordés.",
+   "source": "III.C, p. 22",
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.4"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-05-c19",
+   "recto": "Flux de financement ?",
+   "verso": "Capital en numéraire versé + subventions + nouveaux emprunts − remboursements − dividendes.",
+   "source": "III.C, p. 22"
+  },
+  {
+   "id": "fi-diagnostic-05-c20",
+   "recto": "Crédit-bail et EENE dans le tableau OEC ?",
+   "verso": "Ils ne sont pas retraités dans le tableau OEC. En 2027, le TFT se lit seulement, et les EENE sont hors programme.",
+   "source": "III.C, p. 19"
+  },
+  {
+   "id": "fi-diagnostic-05-c21",
+   "recto": "Trois exemples de non-flux ?",
+   "verso": "Dotations, incorporation de réserves, variations de stocks (aussi CCA/PCA, capital non appelé).",
+   "source": "III.B, p. 17"
+  },
+  {
+   "id": "fi-diagnostic-05-c22",
+   "recto": "ETEX : ETE et flux d'activité ?",
+   "verso": "62 000 € et 48 000 €.",
+   "source": "III.C, p. 21"
+  },
+  {
+   "id": "fi-diagnostic-05-c23",
+   "recto": "MIAGE : flux de financement ?",
+   "verso": "480 + 400 + 10 − 600 − 20 = 270 k€.",
+   "source": "VII, p. 39"
+  },
+  {
+   "id": "fi-diagnostic-05-c24",
+   "recto": "Principale différence TER / TFT ?",
+   "verso": "Le TER explique le FRNG (trésorerie résiduelle) ; le TFT explique la trésorerie et isole l'exploitation.",
+   "source": "III.D, p. 23",
+   "tombe": [
+    "Tombé 2021 · D1 · Q1.5"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-05-c25",
+   "recto": "En 2027, construit-on le tableau de flux de trésorerie ?",
+   "verso": "Non : on le lit et on l'analyse. On calcule seulement l'ETE (ou ITE) et le FNTA.",
+   "source": "III, p. 15-24",
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.3"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-05-cj",
+   "recto": "« En précisant votre démarche » : qu'attend le jury ?",
+   "verso": "La formule posée avant les chiffres (FNTA = CAF − variation du BFR lié à l'activité), puis l'interprétation.",
+   "source": "Rapports de jury DCG 2025 et 2026"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "En quoi le tableau de financement complète l'analyse des SIG",
+   "annee": 2021,
+   "dossier": 1,
+   "question": "1.2",
+   "enonce": "Indiquer en quoi le tableau de financement complète l'analyse des SIG.",
+   "reponse": "Il recense des flux de fonds de l'exercice et donne une analyse dynamique fondée sur ΔT = ΔFRNG − ΔBFR. Il montre comment la variation du FRNG s'est faite, comment les investissements sont financés (fonds propres, dettes, financement interne ou externe), si les variations du BFRE et du BFRHE ont été couvertes par des ressources stables, et pourquoi la trésorerie a évolué.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2021 D1 Q1.2 ; corrigé de référence : DCG UE6 2021 – Corrigé, dossier 1, Q1.2"
+  },
+  {
+   "regle": "Compléter le tableau de financement (parties I et II), dont retraitement du crédit-bail",
+   "annee": 2021,
+   "dossier": 1,
+   "question": "1.3",
+   "enonce": "Justifier les acquisitions d'immobilisations corporelles et compléter le tableau de financement avec le retraitement du crédit-bail (parties I et II).",
+   "reponse": "Acquisitions = 135 180 − 2 000 (virement d'acomptes) + 40 000 (crédit-bail) = 173 180. Dividendes 6 400 ; CAF retraitée = 1 600 + 39 954 + 8 000 (dotation CB) − 1 650 + 2 000 − 2 500 − 4 000 = 43 404 (même montant depuis l'EBE) ; cessions 2 500 + 500 ; subvention reçue 20 000 ; nouvelles dettes 90 000 + 40 000 (CB) = 130 000 ; remboursements 22 000 + 8 000 (CB) = 30 000. Emplois 209 580, ressources 196 404 : ΔFRNG = −13 176. Partie II : exploitation −8 124, hors exploitation +1 200, trésorerie +20 100 (dégagement). Totaux refaits : exacts. Lecture : les emplois dépassent les ressources stables, le FRNG baisse : les investissements ne sont pas entièrement financés par des ressources durables.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2021 D1 Q1.3 ; corrigé de référence : DCG UE6 2021 – Corrigé, dossier 1, Q1.3"
+  },
+  {
+   "regle": "Analyser la variation de trésorerie avec les deux parties du tableau",
+   "annee": 2021,
+   "dossier": 1,
+   "question": "1.4",
+   "enonce": "Analyser la variation de trésorerie à l'aide des deux parties du tableau de financement.",
+   "reponse": "La trésorerie baisse de 20 100 : le FRNG diminue de 13 176 (les investissements, importants, dépassent la CAF malgré l'emprunt, le crédit-bail et la subvention) et le BFR augmente de 6 924 (créances d'exploitation +9 100). Le BFR reste négatif (distribution : peu de créances, beaucoup de dettes fournisseurs). Les disponibilités restent confortables : elles auraient pu financer une partie de l'investissement.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2021 D1 Q1.4 ; corrigé de référence : DCG UE6 2021 – Corrigé, dossier 1, Q1.4"
+  },
+  {
+   "regle": "Intérêt d'une analyse par les flux de trésorerie",
+   "annee": 2021,
+   "dossier": 1,
+   "question": "1.5",
+   "enonce": "Rédiger une courte note sur l'apport d'une analyse par les flux de trésorerie.",
+   "reponse": "Le tableau de financement donne la variation de trésorerie sans en expliquer l'origine monétaire. Le tableau de flux de trésorerie (ΔT = flux d'activité + d'investissement + de financement) regroupe les encaissements et décaissements réels, montre l'écart entre CA, résultat et trésorerie et vérifie l'équilibre recettes / dépenses : c'est un outil de prévention de la défaillance.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2021 D1 Q1.5 ; corrigé de référence : DCG UE6 2021 – Corrigé, dossier 1, Q1.5"
+  },
+  {
+   "regle": "En quoi le tableau de financement complète l'analyse (SIG, analyse fonctionnelle)",
+   "annee": 2023,
+   "dossier": 1,
+   "question": "1.3",
+   "enonce": "Préciser en quoi le tableau de financement complète l'analyse fonctionnelle.",
+   "reponse": "Il explique ce qui s'est passé entre le bilan d'ouverture et celui de clôture : emplois et ressources de l'exercice, articulation des politiques d'investissement et de financement et conséquences sur la trésorerie (analyse dynamique, alors que le bilan fonctionnel est statique).",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2023 D1 Q1.3 ; corrigé de référence : DCG UE6 2023 – Corrigé, dossier 1, Q1.3"
+  },
+  {
+   "regle": "Retrouver distributions, remboursements et augmentation des capitaux propres du tableau de financement",
+   "annee": 2023,
+   "dossier": 1,
+   "question": "1.4",
+   "enonce": "Retrouver les distributions mises en paiement, le remboursement des dettes financières et l'augmentation des autres capitaux propres du tableau de financement.",
+   "reponse": "Autres capitaux propres : nouvelle subvention 80 000 + quote-part virée 10 000 = 90 000. Remboursements : dettes stables 495 000 (807 600 − 304 000 − 8 600) + 360 000 − X = 765 000, donc X = 90 000. Distributions = 33 000 − 12 000 (Δ réserves) − 1 000 (Δ RAN) = 20 000. Calculs refaits : exacts. Lecture : l'entreprise rembourse 90 000 mais emprunte 360 000 : son endettement augmente nettement ; la distribution (20 000) reste modeste.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2023 D1 Q1.4 ; corrigé de référence : DCG UE6 2023 – Corrigé, dossier 1, Q1.4"
+  },
+  {
+   "regle": "Intérêt du tableau emplois-ressources (deux arguments)",
+   "annee": 2026,
+   "dossier": 1,
+   "question": "1.1",
+   "enonce": "Expliquer l'intérêt d'un tableau emplois-ressources pour l'analyse financière (au moins deux arguments).",
+   "reponse": "Il explique l'évolution de la trésorerie nette par l'écart entre la variation du FRNG et celle du BFR. Partie I : comment évoluent les ressources durables et les emplois stables (montants identifiables). Partie II : effet des décalages de paiement (stocks, créances, fournisseurs), en particulier du BFRE, sur la trésorerie.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2026 D1 Q1.1 ; corrigé de référence : DCG UE6 2026 – Corrigé (Compta Online, non officiel), dossier 1, Q1.1"
+  },
+  {
+   "regle": "Justifier dividendes, remboursements, CAF, acquisitions et cessions du tableau emplois-ressources",
+   "annee": 2026,
+   "dossier": 1,
+   "question": "1.2",
+   "enonce": "Justifier les dividendes, le remboursement de dettes financières, la CAF, les acquisitions d'immobilisations corporelles et les cessions du tableau emplois-ressources.",
+   "reponse": "Dividendes = 4 847 − 4 025 (réserves) − 141 (RAN) = 681. Remboursements = 304 400 − 267 000 = 37 400 (aucun nouvel emprunt ; dettes hors ICNE). CAF = 3 233 + 101 945 − 900 + 4 428 − 4 150 = 104 556. Acquisitions = 2 738 664 + 6 278 − 2 740 830 = 4 112. Cessions = produits de cession 4 150. Calculs refaits : exacts. Lecture : la CAF (104 556) couvre largement les acquisitions (4 112) et les remboursements (37 400) : l'entreprise se désendette sans nouvel emprunt.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2026 D1 Q1.2 ; corrigé de référence : DCG UE6 2026 – Corrigé (Compta Online, non officiel), dossier 1, Q1.2"
+  },
+  {
+   "regle": "Calculer l'ETE / flux de trésorerie d'exploitation",
+   "annee": 2020,
+   "dossier": 1,
+   "question": "1.4",
+   "enonce": "Calculer le flux de trésorerie d'exploitation pour 2019 et justifier s'il est suffisamment élevé.",
+   "reponse": "BFRE 2019 = 531 355, 2018 = 417 693 : variation +113 662. ETE = 683 961 − 113 662 = 570 299 ; flux de trésorerie d'exploitation = 570 299 + 11 200 − 64 327 = 517 172. Confortable : la variation du BFRE ne prend que 17 % de l'EBE et le flux couvre presque intérêts (8 500), dividendes (100 000), investissements (148 000) et remboursements (300 000). À surveiller : créances clients +23 %, plus vite que l'EBE (+12 %). Calculs refaits : exacts.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2020 D1 Q1.4 ; corrigé de référence : DCG UE6 2020 – Corrigé, dossier 1, Q1.4"
+  },
+  {
+   "regle": "Intérêt du flux de trésorerie (activité) en complément de la CAF",
+   "annee": 2022,
+   "dossier": 1,
+   "question": "1.3",
+   "enonce": "Préciser l'intérêt de calculer un flux de trésorerie d'activité en complément de la CAF.",
+   "reponse": "La CAF n'est qu'une trésorerie potentielle (flux de fonds). Le remboursement des dettes ne peut se faire qu'avec une trésorerie réelle : le flux d'activité neutralise les décalages de paiement, c'est-à-dire la variation du BFR lié à l'activité.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2022 D1 Q1.3 ; corrigé de référence : DCG UE6 2022 – Corrigé, dossier 1, Q1.3"
+  },
+  {
+   "regle": "Flux liés à l'activité et à l'investissement",
+   "annee": 2022,
+   "dossier": 1,
+   "question": "1.4",
+   "enonce": "Déterminer le flux de trésorerie lié à l'activité et le flux lié aux opérations d'investissement.",
+   "reponse": "Variation du BFR lié à l'activité = 317 666 − 283 548 = 34 118 ; flux d'activité = 125 663 − 34 118 = 91 545. Flux d'investissement = −50 660 + 1 500 − 1 994 (dettes sur immobilisations) = −51 154. Calculs refaits : exacts.\nÉcart : le corrigé place la hausse des VMP (+90 000) dans le BFR lié à l'activité ; ton cours les range en trésorerie (ou en hors exploitation selon le sujet). À vérifier avec ton prof. Lecture : le flux d'activité (91 545) couvre presque deux fois les investissements nets (51 154) : l'entreprise autofinance ses investissements.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2022 D1 Q1.4 ; corrigé de référence : DCG UE6 2022 – Corrigé, dossier 1, Q1.4"
+  },
+  {
+   "regle": "Compléter un tableau de flux de trésorerie",
+   "annee": 2024,
+   "dossier": 1,
+   "question": "1.3",
+   "enonce": "Compléter le tableau de flux de trésorerie 2023 (annexe A). En 2027 : calculer le FNTA et commenter le tableau.",
+   "reponse": "FNT d'exploitation = 85 591 − 322 565 − 2 171 = −239 145 ; + produits financiers 3 841 − charges financières 2 767 + exceptionnel 4 264 − 4 242 − IS 4 944 + variation du BFRHE 10 249 = FNTA −232 744 (même résultat par CAF : 67 011 − 299 755 en optique OEC). Investissement = −151 418 + 17 500 = −133 918. Financement = 181 777 − 85 238 = 96 539. Variation de trésorerie = −270 123. Calculs refaits : exacts. Lecture : l'activité consomme de la trésorerie (BFRE +322 565, délais clients) ; l'emprunt ne compense pas.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2024 D1 Q1.3 ; corrigé de référence : DCG UE6 2024 – Corrigé, dossier 1, Q1.3"
+  },
+  {
+   "regle": "Calculer le flux de trésorerie d'activité (FNTA)",
+   "annee": 2025,
+   "dossier": 1,
+   "question": "1.3",
+   "enonce": "Rappeler l'intérêt du FNTA puis le calculer pour 2024.",
+   "reponse": "La CAF est potentielle, le FNTA est réel : il intègre les encaissements et décaissements, détecte plus tôt les difficultés (CAF positive mais trésorerie en baisse), met en évidence l'effet ciseaux et la capacité à financer investissements et dette. FNTA = 101 804 − 64 401 (BFRE +72 882, BFRHE −8 481) = 37 403. Calcul refait : exact (le corrigé écrit ensuite 37 408 par erreur de frappe). Lecture : FNTA positif mais près de trois fois plus faible que la CAF : la hausse du BFR absorbe environ 63 % de la CAF.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2025 D1 Q1.3 ; corrigé de référence : DCG UE6 2025 – Corrigé, dossier 1, Q1.3"
+  },
+  {
+   "regle": "Ce que le FNTA apporte à l'analyse",
+   "annee": 2026,
+   "dossier": 1,
+   "question": "1.3",
+   "enonce": "Montrer ce que le FNTA apporte aux préoccupations des gérants.",
+   "reponse": "Le tableau emplois-ressources montre une baisse de trésorerie de 33 507 ; le FNTA dit si l'activité elle-même génère de la trésorerie une fois les décalages de paiement éliminés, ou si la baisse vient des investissements ou des remboursements.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2026 D1 Q1.3 ; corrigé de référence : DCG UE6 2026 – Corrigé (Compta Online, non officiel), dossier 1, Q1.3"
+  },
+  {
+   "regle": "Calculer le FNTA (CAF − variation du BFR lié à l'activité)",
+   "annee": 2026,
+   "dossier": 1,
+   "question": "1.4",
+   "enonce": "Déterminer le FNTA de 2025 en précisant la démarche.",
+   "reponse": "FNTA = CAF − variation du BFR lié à l'activité = 104 556 − 114 118 (BFRE) − 6 552 (autres créances liées à l'activité) + 20 650 (autres dettes liées à l'activité) = 4 536. Calcul refait : exact. L'activité ne dégage presque plus de trésorerie : la hausse du BFRE absorbe toute la CAF.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2026 D1 Q1.4 ; corrigé de référence : DCG UE6 2026 – Corrigé (Compta Online, non officiel), dossier 1, Q1.4"
+  }
+ ],
+ "deja_tombe_statut": "Chaque réponse type renvoie au corrigé du thème Diagnostic financier."
+}

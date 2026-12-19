@@ -1,133 +1,132 @@
-// Verdict · contenu rangé à part du code : data/index.json, data/calendrier.json, data/modeles.json,
-// et un fichier JSON par chapitre, chargé seulement quand on ouvre sa matière.
-import { addDaysISO, eachDay, daysBetween } from "./util.js";
+// Verdict · contenu commun à toute la classe, rangé à part du code (dossier contenu/, voir MAJ.md).
+// programme.json (matières, thèmes, chapitres), calendrier.json (examens, phases, contrôles),
+// profils.json (Tony, Ethan et les modèles d'horaires), programme-officiel.json (lignes du programme 2027),
+// puis un fichier par chapitre et par thème, chargés au démarrage.
+import { addDaysISO, daysBetween } from "./util.js";
 
-const CACHE = "verdict-contenu-v1";
-export const C = { index: null, cal: null, mod: null, calMap: {}, chapters: {}, annales: {}, rev: 0 };
+const CACHE = "verdict-contenu-v13";
+export const C = { prog: null, cal: null, prof: null, off: null, chapters: {}, themes: {}, rev: 0, details: false };
 export const SUBJECTS = ["so", "fs", "fi", "cp"];
 const FALLBACK = {
-  so: { id: "so", ue: "UE2", nom: "Droit des sociétés", court: "Sociétés" },
-  fs: { id: "fs", ue: "UE4", nom: "Droit fiscal", court: "Fiscal" },
-  fi: { id: "fi", ue: "UE6", nom: "Finance d'entreprise", court: "Finance" },
-  cp: { id: "cp", ue: "UE10", nom: "Comptabilité approfondie", court: "Compta appro" },
+  so: { id: "so", ue: "UE 2", nom: "Droit des sociétés", court: "Sociétés", rangement: "forme juridique", themes: [] },
+  fs: { id: "fs", ue: "UE 4", nom: "Droit fiscal", court: "Fiscal", rangement: "impôt", themes: [] },
+  fi: { id: "fi", ue: "UE 6", nom: "Finance d'entreprise", court: "Finance", rangement: "thème", themes: [] },
+  cp: { id: "cp", ue: "UE 10", nom: "Comptabilité approfondie", court: "Compta appro", rangement: "thème", themes: [] },
 };
-export const subj = (m) => (C.index && C.index.matieres.find((x) => x.id === m)) || FALLBACK[m] || { id: m, nom: m === "mix" ? "Toutes matières" : m === "dev" ? "Devoirs" : "", court: m === "mix" ? "Toutes" : m === "dev" ? "Devoirs" : "" };
+const EXTRA = { mix: { nom: "Toutes matières", court: "Mix" }, gen: { nom: "Organisation", court: "Organisation" } };
+export const subj = (m) => (C.prog && (C.prog.matieres || []).find((x) => x.id === m)) || FALLBACK[m] || EXTRA[m] || { id: m, nom: "", court: "" };
 export const subjName = (m) => subj(m).nom;
 export const subjShort = (m) => subj(m).court;
+export const subjUE = (m) => subj(m).ue || "";
 
 async function getJSON(path) {
   const r = await fetch(path, { cache: "no-cache" });
   if (!r.ok) throw new Error(path + " : " + r.status);
   return r.json();
 }
-function apply(x) {
-  C.index = x.index; C.cal = x.cal; C.mod = x.mod;
-  const map = {};
-  for (const p of x.cal.plages || []) for (const d of eachDay(p.du, p.au)) map[d] = { type: p.type, matieres: p.matieres || null, note: p.note || "" };
-  for (const j of x.cal.jours || []) map[j.date] = { type: j.type, matieres: j.matieres || null, note: j.note || "" };
-  C.calMap = map;
-  C.rev++;
+function apply(x) { C.prog = x.prog; C.cal = x.cal; C.prof = x.prof; C.off = x.off || { lignes: [] }; index(); C.rev++; }
+
+/* ---------- Index : thèmes et chapitres, dans l'ordre du cours ---------- */
+let IDX = { chap: {}, theme: {}, bySubject: {} };
+function index() {
+  const chap = {}, theme = {}, bySubject = {};
+  for (const m of SUBJECTS) {
+    const s = subj(m), themes = (s.themes || []).slice().sort((a, b) => (a.ordre || 0) - (b.ordre || 0));
+    const list = [];
+    themes.forEach((t, ti) => {
+      theme[t.id] = { ...t, m, ti };
+      (t.chapitres || []).slice().sort((a, b) => (a.ordre || 0) - (b.ordre || 0)).forEach((c, ci) => {
+        const x = { ...c, m, theme: t.id, themeNom: t.nom, ti, ci };
+        chap[c.id] = x; list.push(x);
+      });
+    });
+    // Ordre du cours : « ordreCours » s'il est donné, sinon l'ordre des thèmes puis des chapitres.
+    list.sort((a, b) => (a.ordreCours != null && b.ordreCours != null ? a.ordreCours - b.ordreCours : a.ti - b.ti || a.ci - b.ci));
+    bySubject[m] = { themes: themes.map((t) => theme[t.id]), chapters: list };
+  }
+  IDX = { chap, theme, bySubject };
 }
+export const themesOf = (m) => (IDX.bySubject[m] || { themes: [] }).themes;
+export const chaptersOf = (m) => (IDX.bySubject[m] || { chapters: [] }).chapters;
+export const chaptersOfTheme = (tid) => chaptersOf((IDX.theme[tid] || {}).m).filter((c) => c.theme === tid);
+export const allChapters = () => SUBJECTS.flatMap(chaptersOf);
+export const chapterMeta = (id) => IDX.chap[id] || null;
+export const themeMeta = (id) => IDX.theme[id] || null;
+export const chapterData = (id) => C.chapters[id] || null;
+export const themeData = (id) => C.themes[id] || null;
+export const sujetsComplets = (m) => (subj(m).sujetsComplets || []).slice().sort((a, b) => (b.annee || 0) - (a.annee || 0));
+
 export async function loadBase(onUpdate) {
   let cached = null;
   try { cached = JSON.parse(localStorage.getItem(CACHE) || "null"); } catch (e) { cached = null; }
-  if (cached && cached.index && cached.cal && cached.mod) apply(cached);
-  const fresh = Promise.all([getJSON("data/index.json"), getJSON("data/calendrier.json"), getJSON("data/modeles.json")])
-    .then(([index, cal, mod]) => {
-      const x = { index, cal, mod };
+  if (cached && cached.prog && cached.cal && cached.prof) apply(cached);
+  const fresh = Promise.all(["programme", "calendrier", "profils", "programme-officiel"].map((f) => getJSON(`contenu/${f}.json`).catch((e) => (f === "programme-officiel" ? { lignes: [] } : Promise.reject(e)))))
+    .then(([prog, cal, prof, off]) => {
+      const x = { prog, cal, prof, off };
       const same = cached && JSON.stringify(cached) === JSON.stringify(x);
       if (!same) { apply(x); try { localStorage.setItem(CACHE, JSON.stringify(x)); } catch (e) { /* plein */ } if (cached && onUpdate) onUpdate(); }
-      return true;
+      return loadDetails(onUpdate);
     });
-  if (cached && cached.index) { fresh.catch(() => {}); return; }
+  if (cached && cached.prog) { fresh.catch(() => {}); loadDetails(onUpdate); return; }
   await fresh;
 }
+/** Fichiers des chapitres et des thèmes marqués « contenu » : chargés une fois, en parallèle. */
+const tried = new Set();
+export function loadDetails(onUpdate) {
+  const jobs = [];
+  for (const m of SUBJECTS) {
+    for (const t of themesOf(m)) if (t.contenu && !tried.has("t:" + t.id)) {
+      tried.add("t:" + t.id);
+      jobs.push(getJSON(`contenu/${m}/${t.fichier || t.id + ".json"}`).then((d) => { C.themes[t.id] = d; }).catch(() => { C.themes[t.id] = null; }));
+    }
+    for (const c of chaptersOf(m)) if (c.contenu && !tried.has("c:" + c.id)) {
+      tried.add("c:" + c.id);
+      jobs.push(getJSON(`contenu/${m}/${c.fichier || c.id + ".json"}`).then((d) => { C.chapters[c.id] = d; }).catch(() => { C.chapters[c.id] = null; }));
+    }
+  }
+  if (!jobs.length) { C.details = true; return Promise.resolve(true); }
+  return Promise.all(jobs).then(() => { C.details = true; C.rev++; if (onUpdate) onUpdate(); return true; });
+}
 
-/* ---------- Chapitres ---------- */
-export function indexChapters(m) {
-  const s = C.index && C.index.matieres.find((x) => x.id === m);
-  return s ? s.chapitres : [];
+/* ---------- Feuille de route d'un chapitre : étapes à plat, dans l'ordre ---------- */
+export function stepsOf(chId) {
+  const d = chapterData(chId);
+  const fr = d && d.feuille_de_route;
+  if (!fr) return [];
+  const out = [];
+  const seances = Array.isArray(fr.seances) ? fr.seances : [{ num: 1, etapes: fr.etapes || [] }];
+  seances.forEach((se, si) => (se.etapes || []).forEach((e, ei) => out.push({
+    ...e, id: e.id || `s${si + 1}e${ei + 1}`, seance: se.num || si + 1, seanceTitre: se.titre || "", ord: si * 100 + ei,
+    dur: Math.max(5, Number(e.duree) || 30),
+  })));
+  return out;
 }
-/* ---------- Sujets d'avant la réforme (2019 et avant, sujet zéro de 2019) : écartés partout ---------- */
-const PRE_REF = /^(so|fs|fi|cp)-(20(0\d|1\d)|sz)-/;
-/** Une question d'annales d'avant la réforme (session 2019 ou plus ancienne, ancien sujet zéro). */
-export const preReform = (q) => !!q && ((Number(q.annee) > 0 && Number(q.annee) < 2020) || PRE_REF.test(String(q.id || q.ref || "")));
-/** Retire d'un texte les renvois à l'ancien sujet zéro ou à une session 2019. */
-const OLD_TXT = [/\s*;\s*(?:session\s+)?2019, dossier \d+, question [\d.]+/gi, /\b2019, dossier \d+, question [\d.]+\s*;\s*/gi];
-const cleanTxt = (t) => typeof t === "string" ? OLD_TXT.reduce((x, re) => x.replace(re, ""), t) : t;
-function cleanAnnales(x) {
-  if (!x || !Array.isArray(x.questions)) return x;
-  return { ...x, questions: x.questions.filter((q) => !preReform(q)), sessions: (x.sessions || []).filter((y) => !/^(19|20(0|1))\d$|^2019|^sujet zéro$/i.test(String(y))), autres: (x.autres || []).filter((a) => !/2019/.test(a)), manquantes: (x.manquantes || []).filter((a) => !/2019/.test(String(a))) };
-}
-// Chapitres dont les 4 PDF (fiche, déjà tombé, sujet, corrigé) sont dans docs/ même si leur fichier ne les cite pas.
-const DOCS_ALL = /^fi-0[1-7]$/;
-export function cleanChapter(d) {
-  if (!d || typeof d !== "object") return d;
-  if (!d.pdf && DOCS_ALL.test(d.id || "")) d.pdf = Object.fromEntries(["fiche", "tombe", "sujet", "corrige"].map((k) => [k, `docs/${d.id}-${k}.pdf`]));
-  if (Array.isArray(d.deja_tombe)) d.deja_tombe = d.deja_tombe.filter((t) => !preReform(t)).map((t) => ({ ...t, question: cleanTxt(t.question), texte: cleanTxt(t.texte) }));
-  // Renvois aux questions d'annales (listes d'identifiants) : on enlève ceux d'avant la réforme.
-  const walk = (o) => {
-    if (Array.isArray(o)) { for (let i = o.length - 1; i >= 0; i--) { if (typeof o[i] === "string" && PRE_REF.test(o[i])) o.splice(i, 1); else walk(o[i]); } }
-    else if (o && typeof o === "object") for (const k in o) walk(o[k]);
-  };
-  walk(d);
-  return d;
-}
-/** Nombre de questions officielles (depuis 2020) tombées sur un chapitre : sert à passer d'abord ce qui tombe le plus. */
-export function tombeCount(id) {
-  const d = contentOf(id);
-  let n = d && Array.isArray(d.deja_tombe) ? d.deja_tombe.filter((t) => !t.sous || t.sous === id || d.id === id).length : 0;
-  const m = id.split("-")[0], idx = C.annales[m];
-  if (idx && Array.isArray(idx.questions)) n += idx.questions.filter((q) => Array.isArray(q.chapitres) && q.chapitres.includes(id) && !(d && (d.deja_tombe || []).some((t) => t.ref === q.id))).length;
-  return n;
-}
-/** Charge les fichiers de contenu d'une matière (fiches, cartes, déjà tombé). */
-const tried = new Set(), loading = {};
-export const triedChapter = (id) => tried.has(id);
-export function loadSubject(m) {
-  const list = indexChapters(m).filter((c) => c.contenu && !tried.has(c.id));
-  if (!list.length) return loading[m] || Promise.resolve(true);
-  for (const c of list) tried.add(c.id);
-  loading[m] = Promise.all(list.map((c) => getJSON(`data/${m}/${c.fichier || c.id + ".json"}`)
-    .then((data) => { C.chapters[c.id] = cleanChapter(data); })
-    .catch(() => { C.chapters[c.id] = null; })))
-    .then(() => { C.rev++; return true; });
-  return loading[m];
-}
-export function contentOf(id) {
-  if (C.chapters[id]) return C.chapters[id];
-  for (const m of SUBJECTS) for (const c of indexChapters(m)) if (Array.isArray(c.sous) && c.sous.some((x) => x.id === id)) return C.chapters[c.id] || null;
-  return null;
-}
-/** Matière d'un chapitre ou d'un sous-chapitre. */
-export function subjectOfChapter(id) {
-  for (const m of SUBJECTS) for (const c of indexChapters(m)) if (c.id === id || (Array.isArray(c.sous) && c.sous.some((x) => x.id === id))) return m;
-  return null;
-}
-/** Index des annales officielles d'une matière (data/annales/<m>.json), chargé à la demande. */
-const annalesP = {};
-export function loadAnnales(m) {
-  const path = C.index && C.index.annales && C.index.annales[m];
-  if (!path) return Promise.resolve(null);
-  if (!annalesP[m]) annalesP[m] = getJSON(path).then((x) => { C.annales[m] = cleanAnnales(x); C.rev++; return C.annales[m]; }).catch(() => { C.annales[m] = null; return null; });
-  return annalesP[m];
-}
-/** Charge le contenu de toutes les matières (recherche, pile du jour). */
-export const loadAll = () => Promise.all(SUBJECTS.map(loadSubject));
-export const calDay = (d) => C.calMap[d] || null;
+/** Exercices d'annales d'un thème (onglet Annales). */
+export const themeExercises = (tid) => { const d = themeData(tid); return (d && d.annales && Array.isArray(d.annales.exercices)) ? d.annales.exercices : []; };
+export const themeEval = (tid) => { const d = themeData(tid); return (d && d.eval) || { exercices: [], sujets: [] }; };
+
+/* ---------- Calendrier ---------- */
+export const cal = () => C.cal || {};
+export const jour1 = () => cal().jour1 || "2026-12-21";
+export const exams = () => (cal().examens || []).slice().sort((a, b) => (a.date < b.date ? -1 : 1));
+export const examOf = (m) => exams().find((e) => e.m === m) || null;
+export const phases = () => cal().phases || [];
 export function phaseOf(d) {
-  const ph = C.cal.phases;
+  const ph = phases();
   for (const p of ph) if (d >= p.du && d <= p.au) return p;
-  return d < ph[0].du ? ph[0] : ph[ph.length - 1];
+  return ph.length ? (d < ph[0].du ? null : ph[ph.length - 1]) : null;
 }
-export const objectif = () => (C.cal && C.cal.objectif) || "2027-05-20";
-/** Mode examens : les 15 jours avant la première épreuve, plus de nouveau chapitre ni de nouvelle carte, seulement des annales et du déjà tombé. */
-export function examWindow() {
-  const ds = ((C.cal && C.cal.epreuves) || []).map((e) => e.date).filter(Boolean).sort();
-  const first = ds[0] || objectif(), last = ds[ds.length - 1] || objectif();
-  return { start: addDaysISO(first, -15), first, last };
-}
-export const examMode = (d) => { const w = examWindow(); return d >= w.start && d <= w.last; };
-export const startDate = () => (C.cal && C.cal.debut) || "2026-11-30";
-export const weekIndex = (monday) => Math.floor(daysBetween(startDate(), monday) / 7);
+export const isFreeDay = (d) => (cal().joursLibres || []).some((j) => j.date === d);
+export const freeDayNote = (d) => ((cal().joursLibres || []).find((j) => j.date === d) || {}).note || "Jour libre";
+export const noCourseCal = (d) => (cal().sansCours || []).some((p) => d >= p.du && d <= p.au);
+export const courseDays = () => (cal().cours && cal().cours.jours) || [3, 4];
+export const sujetZeroOn = (d) => (cal().sujetsZero || []).find((z) => z.date === d) || null;
+export const examOn = (d) => exams().find((e) => e.date === d) || null;
+/** La prochaine épreuve à partir d'une date (le jour même compte jusqu'à la fin de l'épreuve). */
+export const nextExam = (d) => exams().find((e) => e.date >= d) || null;
+export const lastSujetZero = () => ((cal().sujetsZero || []).map((z) => z.date).sort().pop()) || "2027-05-21";
+export const daysTo = (from, to) => daysBetween(from, to);
 export { addDaysISO };
+
+/* ---------- Programme officiel 2027 (Carte du programme) ---------- */
+export const officialLines = (m) => ((C.off && C.off.lignes) || []).filter((l) => !m || l.m === m);

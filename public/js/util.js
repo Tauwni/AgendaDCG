@@ -50,6 +50,7 @@ export const endStop = (s) => (/[.!?…]$/.test(String(s).trim()) ? String(s).tr
 export const plural = (n, one, many) => `${n} ${n > 1 ? many || one + "s" : one}`;
 export const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
 export const sum = (arr, f = (x) => x) => arr.reduce((a, x) => a + f(x), 0);
+export function hashStr(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
 export const uid = () => Math.random().toString(36).slice(2, 8) + Date.now().toString(36).slice(-4);
 export const isObj = (o) => o !== null && typeof o === "object" && !Array.isArray(o);
 export const clone = (o) => (o === undefined ? undefined : JSON.parse(JSON.stringify(o)));
@@ -120,6 +121,8 @@ const P = {
   left: "M15 5l-7 7 7 7",
   right: "M9 5l7 7-7 7",
   up: "M5 15l7-7 7 7",
+  down: "M5 9l7 7 7-7",
+  paper: "M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h5",
   clock: "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2",
   bolt: "M13 2 4 14h7l-1 8 9-12h-7z",
   sun: "M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4",
@@ -144,6 +147,12 @@ const P = {
   eye: "M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z",
   undo: "M9 14 4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3",
   copy: "M8 8h12v12H8zM4 16V4h12",
+  gear: "M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM19.4 13.5a7.6 7.6 0 0 0 0-3l2-1.6-2-3.4-2.4 1a7.5 7.5 0 0 0-2.6-1.5L14 2.5h-4l-.4 2.5A7.5 7.5 0 0 0 7 6.5l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 0 0 0 3l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 0 0 2.6 1.5l.4 2.5h4l.4-2.5a7.5 7.5 0 0 0 2.6-1.5l2.4 1 2-3.4z",
+  user: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0",
+  report: "M5 21V4M5 4h11l-2 4 2 4H5M12 7v2.5M12 11h.01",
+  fullscreen: "M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5",
+  skip: "M5 5l9 7-9 7zM18 5v14",
+  briefcase: "M4 8h16v12H4zM9 8V5h6v3M4 13h16",
 };
 export function icon(name, size = 20, cls) {
   const s = h("svg", { viewBox: "0 0 24 24", width: size, height: size, fill: "none", stroke: "currentColor", "stroke-width": "1.9", "stroke-linecap": "round", "stroke-linejoin": "round", "aria-hidden": "true", class: "ic" + (cls ? " " + cls : "") });

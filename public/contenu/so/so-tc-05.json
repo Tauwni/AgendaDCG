@@ -1,0 +1,143 @@
+{
+ "id": "so-tc-05",
+ "matiere": "so",
+ "titre": "Les contrôles de la société (AMF hors programme 2027)",
+ "maj": "2026-12-18",
+ "lignes": [
+  "so-2.3"
+ ],
+ "pdf": {
+  "fiche": null
+ },
+ "notions": [],
+ "feuille_de_route": {
+  "seances": [
+   {
+    "num": 1,
+    "titre": "Contrôle interne et nomination du CAC (semaine · 1 h)",
+    "etapes": [
+     {
+      "id": "e1",
+      "type": "cours",
+      "titre": "Lire le cours, partie 3, I : organes de contrôle, rapport de gestion, rapport sur le gouvernement d'entreprise, déclaration de performance extra-financière, plan de vigilance",
+      "source": "Cours Ch 3 partie 3",
+      "duree": 25
+     },
+     {
+      "id": "e2",
+      "type": "cours",
+      "titre": "Lire le cours, partie 3, II.A : seuils de nomination du CAC, indépendance, durée du mandat (sauter la partie III, AMF : hors programme 2027)",
+      "source": "Cours Ch 3 partie 3",
+      "duree": 15
+     },
+     {
+      "id": "e3",
+      "type": "exercice",
+      "titre": "Application 2, Q1 : le beau-frère du président peut-il être nommé CAC ?",
+      "source": "Cours Ch 3-4 partie pratique, App. 2",
+      "duree": 10,
+      "lignes": [
+       "so-2.3"
+      ]
+     },
+     {
+      "id": "e4",
+      "type": "synthese",
+      "titre": "Rappel à vide : les seuils de nomination du CAC (tableau)",
+      "source": "Sans support",
+      "duree": 10
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "titre": "Missions du CAC (semaine · 1 h)",
+    "etapes": [
+     {
+      "id": "e5",
+      "type": "cours",
+      "titre": "Lire le cours, partie 3, II.B-C : missions (certification, conventions réglementées, prévention, révélation), fin des fonctions",
+      "source": "Cours Ch 3 partie 3",
+      "duree": 15
+     },
+     {
+      "id": "e6",
+      "type": "exercice",
+      "titre": "Application 19 : groupe Inédit Immo, Q1, Q3, Q7 et Q8 (obligation de nommer, M. Dumez, missions, anomalies)",
+      "source": "Cours Ch 3-4 partie pratique, App. 19",
+      "duree": 30,
+      "lignes": [
+       "so-2.3"
+      ]
+     },
+     {
+      "id": "e7",
+      "type": "annale",
+      "titre": "DCG 2025 · D1 · Q1.2 : le CAC est-il obligatoire pour la SA Varfloris ?",
+      "source": "Sujet DCG 2025, dossier 1",
+      "duree": 17,
+      "enonce": "Certains actionnaires estiment que le recours au CAC est très coûteux. Indiquer si le recours au commissaire aux comptes est obligatoire pour la SA Varfloris.",
+      "lignes": [
+       "so-2.3"
+      ]
+     }
+    ]
+   },
+   {
+    "num": 3,
+    "titre": "Annale et document (week-end · 1 h 30)",
+    "etapes": [
+     {
+      "id": "e8",
+      "type": "annale",
+      "titre": "DCG 2024 Nouvelle-Calédonie · D1 · Q1.5 : peut-on remplacer le cabinet Fiducie par le cabinet Fiaxi ?",
+      "source": "Sujet DCG 2024 NC, dossier 1",
+      "duree": 19,
+      "enonce": "Expliquer si juridiquement le remplacement du cabinet Fiducie par le cabinet Fiaxi vous semble possible.",
+      "lignes": [
+       "so-2.3"
+      ]
+     },
+     {
+      "id": "e9",
+      "type": "exercice",
+      "titre": "Application 18 : Dufour et associés, irrégularités, révélation des faits délictueux, démission impossible (avec l'article 19 du code de déontologie)",
+      "source": "Cours Ch 3-4 partie pratique, App. 18",
+      "duree": 25,
+      "lignes": [
+       "so-2.3"
+      ]
+     },
+     {
+      "id": "e10",
+      "type": "exercice",
+      "titre": "Application 2, Q2 et Q3 : obstacle aux vérifications du CAC, CAC qui se tait",
+      "source": "Cours Ch 3-4 partie pratique, App. 2",
+      "duree": 15,
+      "lignes": [
+       "so-2.3",
+       "so-4.2"
+      ]
+     },
+     {
+      "id": "e11",
+      "type": "fiche",
+      "titre": "Relire la fiche du chapitre",
+      "source": "Fiche Ch 3 P3",
+      "duree": 10
+     },
+     {
+      "id": "e12",
+      "type": "cartes",
+      "titre": "Cartes du chapitre",
+      "source": "Cartes Ch 3 P3",
+      "duree": 15
+     }
+    ]
+   }
+  ]
+ },
+ "cartes": [],
+ "deja_tombe": [],
+ "deja_tombe_statut": "Feuille de route proposée le 18/12/2026, à valider par Tony. La fiche, les cartes et « Déjà tombé » arrivent avec l'étape Chapitre."
+}

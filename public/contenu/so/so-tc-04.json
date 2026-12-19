@@ -1,0 +1,210 @@
+{
+ "id": "so-tc-04",
+ "matiere": "so",
+ "titre": "Le fonctionnement : dirigeants et associés",
+ "maj": "2026-12-18",
+ "lignes": [
+  "so-2.3"
+ ],
+ "pdf": {
+  "fiche": null
+ },
+ "notions": [],
+ "feuille_de_route": {
+  "seances": [
+   {
+    "num": 1,
+    "titre": "Le statut des dirigeants (semaine · 1 h)",
+    "etapes": [
+     {
+      "id": "e1",
+      "type": "cours",
+      "titre": "Lire le cours, partie 2, I.A-B : représentant légal, dirigeant de droit / de fait, capacité, incompatibilités, interdictions",
+      "source": "Cours Ch 3 partie 2",
+      "duree": 25
+     },
+     {
+      "id": "e2",
+      "type": "exercice",
+      "titre": "Application 9 : statut des dirigeants, 4 cas (SA Bateau, SNC À l'évidence, SARL Patrimoine, SCI)",
+      "source": "Cours Ch 3-4 partie pratique, App. 9",
+      "duree": 25,
+      "lignes": [
+       "so-2.3"
+      ]
+     },
+     {
+      "id": "e3",
+      "type": "synthese",
+      "titre": "Rappel à vide : qui dirige quelle société (tableau)",
+      "source": "Sans support",
+      "duree": 10
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "titre": "Pouvoirs et responsabilités (semaine · 1 h)",
+    "etapes": [
+     {
+      "id": "e4",
+      "type": "cours",
+      "titre": "Lire le cours, partie 2, I.D : les pouvoirs des dirigeants (rapports avec les tiers, entre associés)",
+      "source": "Cours Ch 3 partie 2",
+      "duree": 15
+     },
+     {
+      "id": "e5",
+      "type": "exercice",
+      "titre": "Application 10 : pouvoirs des dirigeants, 4 questions",
+      "source": "Cours Ch 3-4 partie pratique, App. 10",
+      "duree": 25,
+      "lignes": [
+       "so-2.3"
+      ]
+     },
+     {
+      "id": "e6",
+      "type": "cours",
+      "titre": "Lire le cours, partie 2, I.E : responsabilité civile (conditions, action individuelle, action ut singuli), pénale et fiscale",
+      "source": "Cours Ch 3 partie 2",
+      "duree": 20
+     }
+    ]
+   },
+   {
+    "num": 3,
+    "titre": "Responsabilité du dirigeant (semaine · 1 h)",
+    "etapes": [
+     {
+      "id": "e7",
+      "type": "exercice",
+      "titre": "Application 13 : SARL La Cave, actes de Margaux Delannoy, action des associés, rôle d'Émilien (dirigeant de fait)",
+      "source": "Cours Ch 3-4 partie pratique, App. 13",
+      "duree": 30,
+      "lignes": [
+       "so-2.3"
+      ]
+     },
+     {
+      "id": "e8",
+      "type": "annale",
+      "titre": "DCG 2020 · D1 · Q1.3 : à quelles conditions la SAS Les Tricots Normands obtient-elle réparation de son préjudice ?",
+      "source": "Sujet DCG 2020, dossier 1",
+      "duree": 18,
+      "enonce": "Analyser les conditions de réparation du préjudice de la SAS « Les Tricots Normands » (agissements de l'ancien directeur général, préjudice de 30 000 €).",
+      "lignes": [
+       "so-2.3"
+      ]
+     },
+     {
+      "id": "e9",
+      "type": "synthese",
+      "titre": "Rappel à vide : faute, préjudice, lien de causalité ; action individuelle ou sociale",
+      "source": "Sans support",
+      "duree": 10
+     }
+    ]
+   },
+   {
+    "num": 4,
+    "titre": "Rémunération, cumul et associés (semaine · 1 h)",
+    "etapes": [
+     {
+      "id": "e10",
+      "type": "exercice",
+      "titre": "Application 12, Q2 et Q5 : les rémunérations du dirigeant, l'intérêt du cumul mandat / contrat de travail",
+      "source": "Cours Ch 3-4 partie pratique, App. 12",
+      "duree": 15,
+      "lignes": [
+       "so-2.3"
+      ]
+     },
+     {
+      "id": "e11",
+      "type": "annale",
+      "titre": "DCG 2024 · D2 · Q2.3 : la présidente de la SAS RORR peut-elle conclure un contrat de travail avec la société ?",
+      "source": "Sujet DCG 2024, dossier 2",
+      "duree": 20,
+      "enonce": "Fatia souhaite sécuriser sa situation en cas de révocation de son mandat social en concluant un contrat de travail avec la société RORR. Indiquer si c'est possible.",
+      "lignes": [
+       "so-2.3"
+      ]
+     },
+     {
+      "id": "e12",
+      "type": "cours",
+      "titre": "Lire le cours, partie 2, II : droits des associés, assemblées, quorum et majorité, AGO, AGE",
+      "source": "Cours Ch 3 partie 2",
+      "duree": 25
+     }
+    ]
+   },
+   {
+    "num": 5,
+    "titre": "Associés, annales et arrêt (week-end · 2 h)",
+    "etapes": [
+     {
+      "id": "e13",
+      "type": "exercice",
+      "titre": "Application 16 : SARL BioCocoon, un associé à 4 % peut-il obtenir les factures fournisseurs ?",
+      "source": "Cours Ch 3-4 partie pratique, App. 16",
+      "duree": 15,
+      "lignes": [
+       "so-2.3"
+      ]
+     },
+     {
+      "id": "e14",
+      "type": "annale",
+      "titre": "DCG 2023 · D1 · Q1.1 : Rémi Le Quintrec peut-il obtenir un expert de gestion ?",
+      "source": "Sujet DCG 2023, dossier 1 (document 1)",
+      "duree": 16,
+      "enonce": "En vous appuyant sur le document 1, apprécier si Rémi Le Quintrec peut obtenir la désignation d'un expert sur la gestion de la société.",
+      "lignes": [
+       "so-2.3"
+      ]
+     },
+     {
+      "id": "e16",
+      "type": "annale",
+      "titre": "DCG 2022 · D3 · Q3.2 : sur quel fondement engager la responsabilité de la présidente Flavie Volondat ?",
+      "source": "Sujet DCG 2022, dossier 3",
+      "duree": 18,
+      "enonce": "Expliquer sur quel fondement les associés peuvent engager la responsabilité de Flavie Volondat pour réparer le préjudice subi par la SAS.",
+      "lignes": [
+       "so-2.3"
+      ]
+     },
+     {
+      "id": "e17",
+      "type": "exercice",
+      "titre": "Arrêt à analyser : SARL Géolocalise, responsabilité du dirigeant (problème de droit, positions de la cour d'appel et de la Cour de cassation, conseil, portée)",
+      "source": "Cours Ch 3-4 partie pratique, App. 14",
+      "duree": 35,
+      "lignes": [
+       "so-2.3"
+      ]
+     },
+     {
+      "id": "e18",
+      "type": "fiche",
+      "titre": "Relire la fiche du chapitre",
+      "source": "Fiche Ch 3 P2",
+      "duree": 10
+     },
+     {
+      "id": "e19",
+      "type": "cartes",
+      "titre": "Cartes du chapitre",
+      "source": "Cartes Ch 3 P2",
+      "duree": 15
+     }
+    ]
+   }
+  ]
+ },
+ "cartes": [],
+ "deja_tombe": [],
+ "deja_tombe_statut": "Feuille de route proposée le 18/12/2026, à valider par Tony. La fiche, les cartes et « Déjà tombé » arrivent avec l'étape Chapitre."
+}

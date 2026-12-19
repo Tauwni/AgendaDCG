@@ -1,0 +1,105 @@
+{
+ "id": "so-tc-06",
+ "matiere": "so",
+ "titre": "La société sans personnalité juridique (SEP, société créée de fait)",
+ "maj": "2026-12-18",
+ "lignes": [
+  "so-2.2"
+ ],
+ "pdf": {
+  "fiche": null
+ },
+ "notions": [],
+ "feuille_de_route": {
+  "seances": [
+   {
+    "num": 1,
+    "titre": "SEP et société créée de fait (semaine · 1 h)",
+    "etapes": [
+     {
+      "id": "e1",
+      "type": "cours",
+      "titre": "Lire le cours : la SEP (occulte, ostensible), la société créée de fait, la société de fait",
+      "source": "Cours Ch 4 p. 1-3",
+      "duree": 20
+     },
+     {
+      "id": "e2",
+      "type": "exercice",
+      "titre": "Application 25 : Arch et I-Bat, forme adaptée, qui paie la facture de 75 000 €, effet de la SEP révélée",
+      "source": "Cours Ch 3-4 partie pratique, App. 25",
+      "duree": 25,
+      "lignes": [
+       "so-2.2"
+      ]
+     },
+     {
+      "id": "e3",
+      "type": "synthese",
+      "titre": "Rappel à vide : tableau SEP occulte / ostensible / société créée de fait (dettes, solidaire ou conjointe)",
+      "source": "Sans support",
+      "duree": 10
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "titre": "Arrêt et mémorisation (semaine · 50 min)",
+    "etapes": [
+     {
+      "id": "e4",
+      "type": "exercice",
+      "titre": "Arrêt à analyser : Cass. com., 10 avril 2019, L'Antre du Hobbit, dissolution d'une société créée de fait",
+      "source": "Cours Ch 3-4 partie pratique, App. 26",
+      "duree": 35,
+      "lignes": [
+       "so-2.2"
+      ]
+     },
+     {
+      "id": "e5",
+      "type": "fiche",
+      "titre": "Relire la fiche du chapitre",
+      "source": "Fiche Ch 4",
+      "duree": 5
+     },
+     {
+      "id": "e6",
+      "type": "cartes",
+      "titre": "Cartes du chapitre",
+      "source": "Cartes Ch 4",
+      "duree": 10
+     }
+    ]
+   },
+   {
+    "num": 3,
+    "titre": "Épreuve du thème Tronc commun (week-end · 2 h)",
+    "etapes": [
+     {
+      "id": "e7",
+      "type": "annale",
+      "titre": "Épreuve du thème en temps réel : DCG 2023 · dossier 3 complet (9 points), créer la société BioTech",
+      "source": "Sujet DCG 2023, dossier 3 (documents 3 et 4)",
+      "duree": 81,
+      "enonce": "Q3.1 Procédure de l'apport de Paul (bien commun) et risques. Q3.2 Rédiger la clause sur l'arrivée de nouveaux associés. Q3.3 L'achat des serveurs pourra-t-il être mis à la charge de la société ? Q3.4 Conséquences d'un démarrage sans immatriculation. Q3.5 Schématiser le processus menant à la personnalité morale.",
+      "lignes": [
+       "so-2.1",
+       "so-2.2"
+      ]
+     },
+     {
+      "id": "e8",
+      "type": "synthese",
+      "titre": "Se corriger avec le corrigé 2023, noter ses erreurs dans le carnet",
+      "source": "Corrigé DCG 2023, dossier 3",
+      "duree": 30
+     }
+    ]
+   }
+  ]
+ },
+ "cartes": [],
+ "deja_tombe": [],
+ "deja_tombe_statut": "Feuille de route proposée le 18/12/2026, à valider par Tony. La fiche, les cartes et « Déjà tombé » arrivent avec l'étape Chapitre."
+}

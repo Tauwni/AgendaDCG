@@ -1,0 +1,350 @@
+{
+ "id": "fs-bic-02",
+ "matiere": "fs",
+ "titre": "Principes et champ d'application des BIC",
+ "maj": "2026-12-18",
+ "lignes": [
+  "fs-2.2",
+  "fs-2.4",
+  "fs-3.1"
+ ],
+ "pdf": {
+  "fiche": "contenu/pdf/fs/fs-bic-02-fiche.pdf"
+ },
+ "notions": [
+  {
+   "terme": "SARL de famille",
+   "texte": "SARL formée de personnes ayant des liens familiaux directs (père, mère, grands-parents, frère, sœur, fils, fille…). Elle peut opter pour l'IR : option permanente, prise à l'unanimité des associés, révocable une fois.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D2 · Q2.1",
+    "Tombé 2026 · D2 · Q2.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Revenu global",
+   "texte": "somme de toutes les catégories de l'IR (BA + BNC + BIC + TS + …).\\",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Activité non professionnelle",
+   "texte": "aucun membre du foyer fiscal ne participe personnellement, directement et de manière continue à l'activité.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Activités imposables (quoi ?)",
+   "texte": "la location meublée d'un appartement relève des BIC (art. 35).",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D2 · Q2.6"
+   ],
+   "nouveau2027": true,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Personnes imposables (qui ?)",
+   "texte": "Option temporaire pour l'IR (SAS, SARL, SA) : elle dure 5 ans et doit être faite dans les 90 jours du premier exercice concerné. Toutes les conditions sont cumulatives :",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D2 · Q2.1",
+    "Tombé 2024 · D2 · Q2.3",
+    "Tombé 2026 · D2 · Q2.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Règles d'imputation des déficits",
+   "texte": "associé gérant (déficit professionnel → revenu global) / associée sans activité (déficit non professionnel → BIC non professionnels).",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Activités imposées en BIC à titre accessoire (art. 155 CGI)",
+   "texte": "Activités agricoles ou libérales rattachées aux BIC si l'activité commerciale est prépondérante et s'il existe des liens étroits entre les deux activités.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": true,
+   "horsProgramme2027": false
+  }
+ ],
+ "feuille_de_route": {
+  "seances": [
+   {
+    "num": 1,
+    "titre": "Séance 1 (1 h)",
+    "etapes": [
+     {
+      "id": "e1",
+      "type": "fiche",
+      "titre": "Fiche ch. 8",
+      "source": "Cours · Ch 8 – Fiche",
+      "duree": 20,
+      "pdf": "contenu/pdf/fs/fs-bic-02-fiche.pdf"
+     },
+     {
+      "id": "e2",
+      "type": "fiche",
+      "titre": "Art. 34, 35, 155 ; SARL de famille ; option 5 ans (5 conditions)",
+      "source": "Cours · Fiche I",
+      "duree": 15,
+      "pdf": "contenu/pdf/fs/fs-bic-02-fiche.pdf"
+     },
+     {
+      "id": "e3",
+      "type": "fiche",
+      "titre": "Patrimoine professionnel, produits accessoires (5 % / 10 %), déficit pro / non pro",
+      "source": "Cours · Fiche II, IV",
+      "duree": 10,
+      "pdf": "contenu/pdf/fs/fs-bic-02-fiche.pdf"
+     },
+     {
+      "id": "e4",
+      "type": "exercice",
+      "titre": "Les 4 cas chiffrés « produits accessoires » avec le schéma",
+      "source": "Cours · Fiche II",
+      "duree": 15,
+      "pdf": "contenu/pdf/fs/fs-bic-02-fiche.pdf"
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "titre": "Séance 2 (1 h)",
+    "etapes": [
+     {
+      "id": "e5",
+      "type": "exercice",
+      "titre": "Application 3 (cabinet Grude : relève ou non des BIC)",
+      "source": "Prof · Ch 8 – partie pratique non corrigée",
+      "duree": 15,
+      "pdf": "contenu/pdf/fs/fs-bic-02-prof.pdf",
+      "corrige": "contenu/pdf/fs/fs-bic-02-prof-corrige.pdf"
+     },
+     {
+      "id": "e6",
+      "type": "annale",
+      "titre": "2022 D2 Q2.1 : conditions de l'option IR d'une SARL de famille",
+      "source": "Annale · Sujets, ex. 3",
+      "duree": 9,
+      "pdf": "contenu/pdf/fs/fs-bic-annales-sujets.pdf",
+      "corrige": "contenu/pdf/fs/fs-bic-annales-corrige.pdf"
+     },
+     {
+      "id": "e7",
+      "type": "annale",
+      "titre": "2024 D2 Q2.3 et Q2.4 : option temporaire + déficits (≈ 2,5 pts)",
+      "source": "Annale · Sujets, ex. 2",
+      "duree": 23,
+      "pdf": "contenu/pdf/fs/fs-bic-annales-sujets.pdf",
+      "corrige": "contenu/pdf/fs/fs-bic-annales-corrige.pdf"
+     },
+     {
+      "id": "e8",
+      "type": "cartes",
+      "titre": "Cartes ch. 8",
+      "source": "Cartes",
+      "duree": 10
+     }
+    ]
+   },
+   {
+    "num": 3,
+    "titre": "Séance 3 (1 h)",
+    "etapes": [
+     {
+      "id": "e9",
+      "type": "cas",
+      "titre": "Application 4 (Hubron : déficits BIC et location meublée) avec conseil au client",
+      "source": "Prof · Ch 8 – partie pratique",
+      "duree": 40,
+      "pdf": "contenu/pdf/fs/fs-bic-02-prof.pdf",
+      "corrige": "contenu/pdf/fs/fs-bic-02-prof-corrige.pdf"
+     },
+     {
+      "id": "e10",
+      "type": "exercice",
+      "titre": "Calculs du jour 8.1 à 8.3",
+      "source": "Annales",
+      "duree": 10,
+      "enonce": "Calculs à faire à la main, sans calculatrice (10 min).\n8.1 – 2024 D2 : Nicolas 35 %, Adèle 25 %, SARL Résina le reste. Part des personnes physiques ? Seuils remplis ? → 35 + 25 = 60 % ≥ 50 % ; dirigeant 35 % ≥ 34 %\n8.2 – 2026 D2 : dividendes sans lien 3 000 € ; CA 2 400 000 €. Part des produits ?\n8.3 – 2026 D2 : résultat commun 200 000 € ; Jean 40 %, Judith 40 %, Pierre 20 %. Parts ?\n\nRéponses (à regarder après) :\n8.1 : oui.\n8.2 : 3 000 / 2 400 000 = 0,125 % < 5 % (accessoires possibles sur demande ; le corrigé les impose en RCM).\n8.3 : 80 000 / 80 000 / 40 000 €."
+     }
+    ]
+   }
+  ]
+ },
+ "cartes": [
+  {
+   "id": "fs-bic-02-c01",
+   "recto": "Règle · BIC par nature (art. 34)",
+   "verso": "Achat-revente, services, location de meubles, transport, commission, courtage, banque, hôtellerie-restauration",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c02",
+   "recto": "Règle · BIC par la loi (art. 35)",
+   "verso": "Marchands de biens, lotisseurs, promotion, location d'établissement équipé, location meublée, marchés à terme (option)",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c03",
+   "recto": "Règle · BIC à titre accessoire (art. 155) : 2 conditions",
+   "verso": "Activité commerciale prépondérante + liens étroits avec l'activité agricole ou libérale",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c04",
+   "recto": "Règle · Imposables obligatoirement en BIC",
+   "verso": "Exploitants individuels",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c05",
+   "recto": "Règle · Imposables de plein droit (option IS possible)",
+   "verso": "Associés de SNC, commandités de SCS, sociétés en participation, de fait, EURL à associé personne physique",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c06",
+   "recto": "Définition · SARL de famille",
+   "verso": "SARL entre parents en ligne directe, frères et sœurs… ; option IR permanente, à l'unanimité, révocable une fois",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c07",
+   "recto": "Chiffre · Option IR temporaire : durée et délai",
+   "verso": "5 ans ; dans les 90 jours du 1er exercice",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c08",
+   "recto": "Chiffre · Option IR temporaire : conditions chiffrées",
+   "verso": "< 5 ans d'existence ; < 50 salariés ; CA ou bilan < 10 M€ ; 50 % personnes physiques ; 34 % dirigeants ; non cotée",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c09",
+   "recto": "Piège · Entrée d'un tiers dans une SARL de famille",
+   "verso": "Perte du statut → IS",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c10",
+   "recto": "Règle · Territorialité BIC",
+   "verso": "Domicile fiscal en France → imposition de tous les bénéfices, France et étranger (sauf convention)",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c11",
+   "recto": "Définition · Unicité du patrimoine",
+   "verso": "L'exploitant n'a qu'un patrimoine ; le bilan définit la part professionnelle",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c12",
+   "recto": "Règle · Bien non inscrit au bilan mais lié à l'activité",
+   "verso": "Ses produits et charges restent dans le résultat BIC",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c13",
+   "recto": "Règle · Bien au bilan non lié à l'activité",
+   "verso": "Produits exclus du BIC (RF, RCM), sauf produits accessoires",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c14",
+   "recto": "Chiffre · Produits accessoires",
+   "verso": "≤ 5 % des produits, ou 10 % si 5 % respecté en N-1 + demande expresse",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c15",
+   "recto": "Piège · Produits accessoires : charges",
+   "verso": "Déductibles seulement à hauteur des produits",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c16",
+   "recto": "Règle · Année d'imposition (exercice = année civile)",
+   "verso": "L'année civile suivante",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c17",
+   "recto": "Chiffre · Date limite de déclaration",
+   "verso": "2e jour ouvré après le 1er mai",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c18",
+   "recto": "Règle · Déficit BIC professionnel",
+   "verso": "Revenu global de l'année, puis 6 années suivantes",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c19",
+   "recto": "Règle · Déficit BIC non professionnel",
+   "verso": "Seulement sur BIC non pro de l'année et des 6 suivantes",
+   "source": "Cours, ch. 8 (fiche)"
+  },
+  {
+   "id": "fs-bic-02-c20",
+   "recto": "Définition · Activité non professionnelle",
+   "verso": "Aucun membre du foyer n'y participe personnellement, directement et continûment",
+   "source": "Cours, ch. 8 (fiche)"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "annee": 2022,
+   "dossier": 2,
+   "question": "2.1",
+   "enonce": "Présenter les conditions permettant à la SARL Vernaton d'imposer ses résultats à l'IR",
+   "reponse": "SARL de famille (frère et sœur), activité industrielle → option pour le régime des sociétés de personnes possible (exercée depuis la création) (corrigé complet : Corrigé, ex. 3 Q2.1)"
+  },
+  {
+   "annee": 2022,
+   "dossier": 2,
+   "question": "2.6",
+   "enonce": "Catégorie des loyers de l'appartement meublé de M. Gratin et montant imposable",
+   "reponse": "Location meublée = BIC (art. 35) ; 6 000 € < seuil micro → micro-BIC, abattement 50 % → 3 000 € (corrigé complet : Corrigé, ex. 3 Q2.6)"
+  },
+  {
+   "annee": 2024,
+   "dossier": 2,
+   "question": "2.3",
+   "enonce": "Justifier la faisabilité de l'option IR pour la SARL Poxindu",
+   "reponse": "< 5 ans, industrielle, non cotée, 15 salariés, CA 5 M€ < 10 M€, 60 % personnes physiques ≥ 50 %, gérant 35 % ≥ 34 % → option 5 ans possible (corrigé complet : Corrigé, ex. 2 Q2.3)"
+  },
+  {
+   "annee": 2024,
+   "dossier": 2,
+   "question": "2.4",
+   "enonce": "Conséquences d'un déficit pour chaque associé (option IR) et pour la SARL (sans option)",
+   "reponse": "Nicolas (actif) : déficit BIC pro sur revenu global ; Adèle (sans activité) : BIC non pro sur revenus de même nature ; Résina (IS) : intègre sa part dans son résultat. Sans option : déficit reportable par la société (corrigé complet : Corrigé, ex. 2 Q2.4)"
+  },
+  {
+   "annee": 2026,
+   "dossier": 2,
+   "question": "2.4 (partie SARL)",
+   "enonce": "Conséquences pour la SARL Agrivision de la vente des parts du père à M. Boué",
+   "reponse": "Associé hors famille → perte du statut de SARL de famille → imposition à l'IS (corrigé complet : Corrigé, ex. 4 Q2.4)"
+  }
+ ],
+ "calculs": [
+  "deficit-report"
+ ]
+}

@@ -6,6 +6,7 @@ export const config = { path: "/api/*" };
 
 const users = () => getStore({ name: "verdict-users", consistency: "strong" });
 const data = () => getStore({ name: "verdict-data", consistency: "strong" });
+const sigs = () => getStore({ name: "verdict-signalements", consistency: "strong" });
 const MAX_FAILS = 5, LOCK_MS = 15 * 60 * 1000, MAX_DOC = 900 * 1024;
 
 let secretCache = null;
@@ -86,6 +87,32 @@ export default async (req) => {
       const s = JSON.stringify(next);
       if (s.length > MAX_DOC) return json({ error: "Document trop gros." }, 413);
       await data().set(key, s);
+      return json({ ok: true });
+    }
+    // Signalements d'erreurs : visibles de toute la classe ; chacun ajoute les siens ; l'état (à corriger, corrigé) se change
+    // depuis l'écran « Signalements » (réservé à Tony dans l'appli ; VERDICT_ADMINS = pseudos autorisés, séparés par des virgules).
+    if (parts[0] === "signalements" && m === "GET") {
+      const { blobs } = await sigs().list();
+      const items = (await Promise.all(blobs.slice(-500).map(async (x) => ({ key: x.key, ...((await sigs().get(x.key, { type: "json" })) || {}) })))).filter((x) => x.cible);
+      return json({ items });
+    }
+    if (parts[0] === "signalements" && m === "POST") {
+      const b = await req.json().catch(() => ({}));
+      const str = (v, n) => String(v || "").slice(0, n);
+      if (!b.cible || !b.texte) return json({ error: "Signalement incomplet." }, 400);
+      const rid = "s" + randomBytes(6).toString("hex");
+      await sigs().setJSON(id + "/" + rid, { cible: str(b.cible, 200), libelle: str(b.libelle, 300), texte: str(b.texte, 300), prenom: str(b.prenom, 30), at: Date.now(), etat: "a_corriger", owner: id, rid });
+      return json({ ok: true, rid });
+    }
+    if (parts[0] === "signalements" && parts[1] && parts[2] && m === "PUT") {
+      const admins = String(Netlify.env.get("VERDICT_ADMINS") || "").split(",").map(keyOf).filter(Boolean);
+      if (admins.length && !admins.includes(id)) return json({ error: "Réservé à Tony." }, 403);
+      const key = keyOf(parts[1]) + "/" + String(parts[2]).replace(/[^a-z0-9]/gi, "");
+      const cur = await sigs().get(key, { type: "json" });
+      if (!cur) return json({ error: "Introuvable." }, 404);
+      const b = await req.json().catch(() => ({}));
+      cur.etat = b.etat === "corrige" ? "corrige" : "a_corriger";
+      await sigs().setJSON(key, cur);
       return json({ ok: true });
     }
     if (parts[0] === "me" && m === "GET") { const u = await users().get(id, { type: "json" }); return json({ pseudo: u ? u.pseudo : id }); }

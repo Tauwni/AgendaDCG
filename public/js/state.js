@@ -1,108 +1,116 @@
-// Verdict · lecture et écriture des données du compte, par petits morceaux.
-// Documents : prefs, chap, tpl (semaine type et créneaux récurrents), rot, moves, ctrl, et un document par mois (d-AAAA-MM) pour les journées.
+// Verdict · profil choisi et progression personnelle.
+// Chaque profil range ses données dans des documents du compte préfixés « p_<profil>_ » :
+// cfg (réglages, horaires, congés), t (état des tâches et des étapes), d-AAAA-MM (journées figées),
+// ctl (contrôles et devoirs), k (cartes), err (carnet d'erreurs), calc (calcul du jour), tro (trophées).
+// Les données des versions précédentes (prefs, chap, d-…) restent dans le compte et dans la sauvegarde, sans être lues.
 import * as Store from "./store.js";
-import { todayISO } from "./util.js";
-import { C, indexChapters, SUBJECTS } from "./content.js";
+import { C, jour1 } from "./content.js";
+import { todayISO, uid, isObj, clone } from "./util.js";
 
 const EMPTY = Object.freeze({});
+const LS = "verdict-profil-v13";
+let pid = null;
+try { pid = localStorage.getItem(LS) || null; } catch (e) { pid = null; }
+
+export const profileId = () => pid;
+export const D = (name) => `p_${pid}_${name}`;
+export const get = (name) => (pid ? Store.get(D(name)) : EMPTY);
+export const patch = (name, p) => { if (pid) Store.patch(D(name), p); };
+
+/* ---------- Choix du profil (gardé sur l'appareil et sur le compte) ---------- */
+export function setProfile(id) {
+  pid = id || null;
+  try { if (pid) localStorage.setItem(LS, pid); else localStorage.removeItem(LS); } catch (e) { /* stockage bloqué */ }
+  if (pid) Store.patch("moi", { pid, at: Date.now() });
+}
+/** Au retour du compte : si l'appareil n'a pas encore de profil, on reprend celui du compte. */
+export function adoptAccountProfile() {
+  if (pid) return false;
+  const m = Store.get("moi");
+  if (m && m.pid && profileExists(m.pid)) { pid = m.pid; try { localStorage.setItem(LS, pid); } catch (e) { /* bloqué */ } return true; }
+  return false;
+}
+export const baseProfiles = () => ((C.prof && C.prof.profils) || []);
+export const createdProfiles = () => Object.entries(Store.get("profils").p || EMPTY).filter(([, x]) => x && !x.x).map(([id, x]) => ({ id, ...x, cree: true }));
+export const profileExists = (id) => baseProfiles().some((p) => p.id === id) || createdProfiles().some((p) => p.id === id);
+export function registerCreated(id, prenom) { Store.patch("profils", { p: { [id]: { prenom, at: Date.now() } } }); }
+export const newProfileId = () => "c" + uid();
+
+/** Le profil actif : base (profils.json) + réglages enregistrés (cfg). */
+export function profile() {
+  if (!pid) return null;
+  const base = baseProfiles().find((p) => p.id === pid) || null, cfg = get("cfg");
+  const created = createdProfiles().find((p) => p.id === pid);
+  if (!base && !created && !cfg.prenom) return null;
+  const periodes = [...((base && base.periodes) || []), ...Object.values(cfg.periodes || EMPTY).filter((x) => x && !x.x)].sort((a, b) => (a.du < b.du ? -1 : a.du > b.du ? 1 : 0));
+  const conges = [...((base && base.conges) || []).map((c, i) => ({ id: "b" + i, ...c })), ...Object.entries(cfg.conges || EMPTY).filter(([, x]) => x && !x.x).map(([id, x]) => ({ id, ...x }))]
+    .filter((c) => !(cfg.congesX || EMPTY)[c.id]);
+  return {
+    id: pid,
+    prenom: cfg.prenom || (base && base.prenom) || (created && created.prenom) || "Moi",
+    couleur: cfg.couleur || (base && base.couleur) || "vert",
+    jour1: (base && base.jour1) || cfg.jour1 || jour1(),
+    admin: !!(base && base.admin),
+    base, cfg, periodes, conges,
+    fixes: [...((base && base.fixes) || []), ...((cfg.fixes && Object.values(cfg.fixes)) || []).filter((x) => x && !x.x)],
+    options: (base && base.options) || [],
+    note: (base && base.note) || "",
+    modeles: { ...((C.prof && C.prof.modeles) || {}), ...(cfg.modeles || {}) },
+  };
+}
+export const setCfg = (p) => patch("cfg", p);
+
+/* ---------- État des tâches (étapes, exercices, créneaux fixes) ---------- */
+// t.k[clé] = { e: "ok" | "rate" | "later" | "cours", d: "AAAA-MM-JJ", at, ok: [dates de réussite], n: essais }
+export const statusMap = () => get("t").k || EMPTY;
+export const statusOf = (key) => statusMap()[key] || null;
+export const isDone = (key) => { const s = statusOf(key); return !!(s && s.e === "ok"); };
+export function setStatus(key, e, extra = {}) {
+  const cur = statusOf(key) || {}, d = todayISO();
+  const rec = { e, d, at: Date.now(), n: (cur.n || 0) + (e === "ok" || e === "rate" ? 1 : 0), ...extra };
+  if (e === "ok") rec.ok = [...(cur.ok || []).filter((x) => x !== d), d].slice(-12);
+  patch("t", { k: { [key]: rec } });
+  return cur;
+}
+/** Annuler : remet l'état précédent tel quel. */
+export const restoreStatus = (key, was) => patch("t", { k: { [key]: was && Object.keys(was).length ? { ...was } : { e: null, d: null, at: Date.now() } } });
+
+/* ---------- Journées : plan figé, créneaux annulés ---------- */
 const monthDoc = (d) => "d-" + d.slice(0, 7);
+export function dayRec(d) { const m = get(monthDoc(d)); return (m.j && m.j[d]) || EMPTY; }
+export const patchDay = (d, p) => patch(monthDoc(d), { j: { [d]: p } });
+export const freezeDay = (d, plan) => patchDay(d, { p: plan, fz: Date.now() });
 
-/* ---------- Réglages ---------- */
-export const prefs = () => Store.get("prefs");
-export const pref = (k, def) => { const v = prefs()[k]; return v === undefined || v === null ? def : v; };
-export const setPref = (k, v) => Store.patch("prefs", { [k]: v });
-export const DEFAULT_TRIGGER = "Quand j'ai fini de manger, je pose mon téléphone dans une autre pièce, j'ouvre Verdict et je lance le minuteur.";
-/** Règles de départ par moment : une phrase « quand… je… » qui colle à la journée. */
-export const RULE_CTX = [
-  ["soir", "Soir après l'entreprise", "Quand j'ai fini de manger, je pose mon téléphone dans une autre pièce, j'ouvre Verdict et je lance le minuteur."],
-  ["ecole", "Jour d'école", "Dès que je rentre de l'école, avant de m'asseoir sur le canapé, je fais le « à chaud » (10 min). Après manger, je lance la séance du soir."],
-  ["weekend", "Week-end", "Après la salle et la douche, à 10 h je m'installe au bureau avec mon café et je lance la première séance. L'après-midi après la dernière coche est libre."],
-  ["conge", "Congé ou férié", "À 10 h, je m'installe au bureau pour la séance du matin. Une fois cochée, la journée est à moi jusqu'à 14 h."],
-];
-export const ruleCtx = (type) => (type === "cours" ? "ecole" : type === "samedi" || type === "dimanche" ? "weekend" : type === "conge" || type === "ferie" || type === "repos" ? "conge" : "soir");
-export function ruleFor(type) {
-  const k = ruleCtx(type), mine = (pref("regles", {}) || {})[k];
-  if (typeof mine === "string") return mine;
-  if (k === "soir") { const old = pref("declencheur", null); if (typeof old === "string") return old; }
-  return RULE_CTX.find((x) => x[0] === k)[2];
-}
+/* ---------- Contrôles et devoirs personnels ---------- */
+export const ctlDoc = () => get("ctl");
+export const putControl = (id, c) => patch("ctl", { c: { [id]: c } });
+export const setBarre = (id, on) => patch("ctl", { b: { [id]: on ? 1 : 0 } });
+export const isBarre = (id) => !!((ctlDoc().b || EMPTY)[id]);
 
-/* ---------- Journées ---------- */
-export function dayRec(d) { const m = Store.get(monthDoc(d)); return (m.j && m.j[d]) || EMPTY; }
-export const patchDay = (d, p) => Store.patch(monthDoc(d), { j: { [d]: p } });
-export function checkOf(d, id) { const c = dayRec(d).c; return (c && c[id] && c[id].v) || 0; }
-export function setCheck(d, slot, v) {
-  patchDay(d, { c: { [slot.id]: { v, at: Date.now(), m: slot.subject || "", min: v === 2 ? 5 : v ? slot.dur || 0 : 0 } } });
-}
-export function noteOf(d, id) { const n = dayRec(d).n; return (n && n[id]) || ""; }
-export const setNote = (d, id, text) => patchDay(d, { n: { [id]: text } });
-export const setDayType = (d, t, m) => patchDay(d, { t: t || null, m: m || null });
-export const setDayLock = (d, on) => patchDay(d, { lk: on ? 1 : 0 });
-export const setEnergy = (d, e) => patchDay(d, { en: e || null });
-export const overrideSlot = (d, id, o) => patchDay(d, { o: { [id]: o } });
-export const addCustomSlot = (d, id, c) => patchDay(d, { a: { [id]: c } });
+/* ---------- Chapitres vus en cours (« Le prof a avancé ») ---------- */
+export const vuPerso = () => get("cfg").vu || EMPTY;
+export const setVu = (id, on) => setCfg({ vu: { [id]: on ? todayISO() : null } });
 
-/* ---------- Semaine type (versions datées) ---------- */
-export const tplVersions = () => Store.get("tpl").v || EMPTY;
-export const saveTemplate = (from, key, slots) => Store.patch("tpl", { v: { [from]: { [key]: slots } } });
-/** Annuler une modification de la semaine type : on remet toutes les versions telles qu'elles étaient. */
-export const restoreTemplates = (v) => Store.replace("tpl", { ...Store.get("tpl"), v: v || {} });
-/** Créneaux qui reviennent chaque semaine : { jours, du, au, debut, duree, type, matiere, titre… }. */
-export const recurring = () => Store.get("tpl").r || EMPTY;
-export const putRecurring = (id, c) => Store.patch("tpl", { r: { [id]: c } });
+/* ---------- Réglages simples ---------- */
+export const pref = (k, def) => { const v = (get("cfg").pr || EMPTY)[k]; return v === undefined || v === null ? def : v; };
+export const setPref = (k, v) => setCfg({ pr: { [k]: v } });
 
-/* ---------- Rotation figée par semaine ---------- */
-export function rotStored(monday) { const w = Store.get("rot").w; return (w && w[monday]) || null; }
-export const setRot = (monday, map) => Store.patch("rot", { w: { [monday]: map } });
-
-/* ---------- Reports automatiques et imprévus ---------- */
-export const moves = () => Store.get("moves").m || EMPTY;
-export const putMove = (id, rec) => Store.patch("moves", { m: { [id]: rec } });
-export const putMoves = (map) => Store.patch("moves", { m: map });
-
-/* ---------- Contrôles de l'UFA ---------- */
-export const controls = () => Store.get("ctrl").c || EMPTY;
-export const putControl = (id, c) => Store.patch("ctrl", { c: { [id]: c } });
-/** Les contrôles communs du calendrier de l'UFA (toute la classe) complétés ou remplacés par ceux de l'appli. */
-export function controlsMerged() {
-  const all = {};
-  for (const c of (C.cal && C.cal.controles) || []) if (c && c.id) all[c.id] = { ...c, cal: true };
-  for (const [id, c] of Object.entries(controls())) if (c) all[id] = { ...(all[id] || {}), ...c };
-  return all;
+/* ---------- Sauvegarde ---------- */
+export const backupText = () => JSON.stringify({ app: "verdict", v: 2, le: new Date().toISOString(), profil: pid, docs: Store.exportAll() });
+/** Restaure une sauvegarde. v2 : tout est remplacé. v1 (avant la refonte) : ses documents sont remis tels quels dans le compte,
+ *  sans effacer la progression de la nouvelle version (ils ne sont plus lus par l'appli). */
+export function restoreBackup(text) {
+  let r = null;
+  try { r = JSON.parse(text); } catch (e) { r = null; }
+  if (!r || r.app !== "verdict" || !isObj(r.docs)) return { ok: false, msg: "Ce texte n'est pas une sauvegarde de Verdict." };
+  const old = !(Number(r.v) >= 2);
+  if (!old) for (const id of Store.ids()) if (!(id in r.docs)) Store.replace(id, {});
+  let n = 0;
+  for (const id in r.docs) if (isObj(r.docs[id])) { Store.replace(id, clone(r.docs[id])); n++; }
+  return { ok: true, old, n, msg: old ? `Ancienne sauvegarde restaurée (${n} documents) : elle est remise dans ton compte, à l'abri. La nouvelle version repart de zéro et n'efface rien.` : `Sauvegarde restaurée (${n} documents).` };
 }
-
-/* ---------- Chapitres : état (À faire, En cours, Appris, Revu) ---------- */
-// Tous les chapitres envoyés ont été vus en cours : on part de là. « En révision » = celui qu'on travaille en ce moment.
-export const STATE_NAMES = ["Vu en cours", "En révision", "Appris", "Revu"];
-export function chapState(id) { const c = Store.get("chap").c; return (c && c[id]) || EMPTY; }
-export function setChapState(id, s) {
-  const cur = chapState(id), today = todayISO();
-  const rec = { s, d: s ? today : null, at: Date.now() };
-  if (s >= 2 && !cur.ap) rec.ap = today;
-  if (s < 2) rec.ap = null;
-  Store.patch("chap", { c: { [id]: rec } });
+/** Efface la progression du profil actif (rien d'autre). */
+export function resetProfile() {
+  const pre = `p_${pid}_`;
+  for (const id of Store.ids()) if (id.startsWith(pre) && id !== D("cfg")) Store.replace(id, {});
 }
-/** Annuler : remet l'enregistrement précédent tel quel (dates comprises). */
-export const restoreChapState = (id, was) => Store.patch("chap", { c: { [id]: { s: was.s || 0, d: was.d || null, ap: was.ap || null, at: Date.now() } } });
-export function persoChapters(m) {
-  const p = Store.get("chap").perso || EMPTY;
-  return Object.entries(p).filter(([, c]) => c && !c.x && c.m === m).map(([id, c]) => ({ id, num: c.num || "", titre: c.titre || "Chapitre", perso: true, contenu: false }));
-}
-export const addPersoChapter = (id, m, titre, num) => Store.patch("chap", { perso: { [id]: { m, titre, num: num || "", at: Date.now() } } });
-export const removePersoChapter = (id) => Store.patch("chap", { perso: { [id]: { x: 1 } } });
-export const allChapters = (m) => [...indexChapters(m), ...persoChapters(m)];
-export function chapterById(id) {
-  for (const m of SUBJECTS) for (const c of allChapters(m)) {
-    if (c.id === id) return { ...c, m };
-    if (Array.isArray(c.sous)) { const s = c.sous.find((x) => x.id === id); if (s) return { ...s, m, parent: c.id, contenu: c.contenu, parentTitre: c.titre }; }
-  }
-  return null;
-}
-/** Un chapitre est appris quand il est marqué Appris ou Revu, ou quand tous ses sous-chapitres le sont. */
-export function chapLearned(ch) {
-  if (chapState(ch.id).s >= 2) return true;
-  return Array.isArray(ch.sous) && ch.sous.length > 0 && ch.sous.every((x) => chapState(x.id).s >= 2);
-}
-/** Séances du soir d'un chapitre faites (index → date). */
-export const sessionsDone = (id) => (Store.get("chap").se || EMPTY)[id] || EMPTY;
-export const setSessionDone = (id, i, on) => Store.patch("chap", { se: { [id]: { [i]: on ? todayISO() : null } } });

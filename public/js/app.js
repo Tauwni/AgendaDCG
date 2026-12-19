@@ -1,157 +1,138 @@
-// Verdict · démarrage : données de l'appareil, contenu, compte, navigation (barre latérale ou barre du bas).
-import { needsGate, gate } from "./views/auth.js";
+// Verdict · démarrage : données de l'appareil et du compte, contenu commun, choix du profil, navigation.
 import * as Store from "./store.js";
-import { loadBase } from "./content.js";
+import { loadBase, C, exams } from "./content.js";
 import * as S from "./state.js";
 import * as P from "./plan.js";
-import * as Timer from "./timer.js";
+import * as G from "./signal.js";
+import * as Tro from "./trophees.js";
+import * as K from "./srs.js";
+import * as X from "./calcul.js";
 import { toast, keepFocus, sheetOpen, downloadsReady, openSheet } from "./ui.js";
-import { h, icon, todayISO, mondayISO, isDesktop, reducedMotion, relDay, cap, plural } from "./util.js";
-import { tagline } from "./phrases.js";
-import { V, TABS, setRender, go } from "./views/shared.js";
+import { h, icon, todayISO, isDesktop, reducedMotion, daysBetween, fmtDay, plural } from "./util.js";
+import { V, TABS, setRender, go, dot } from "./views/shared.js";
 import home from "./views/home.js";
 import planning from "./views/planning.js";
 import reviser from "./views/reviser.js";
 import progres from "./views/progres.js";
-import plus from "./views/plus.js";
+import reglages, { applyColor } from "./views/reglages.js";
+import { pickerView } from "./views/profil.js";
 import { openSearch } from "./views/search.js";
-import * as Tro from "./trophees.js";
-import * as K from "./srs.js";
-import * as X from "./calcul.js";
 import { celebrate } from "./views/trophees.js";
-import * as Rappels from "./rappels.js";
+import * as Ses from "./views/seance.js";
+import { needsGate, gate } from "./views/auth.js";
 
-const VIEWS = { aujourdhui: home, planning, reviser, progres, plus };
-const TITLES = { aujourdhui: "Aujourd'hui", planning: "Planning", reviser: "Réviser", progres: "Progrès", plus: "Plus" };
+const VIEWS = { aujourdhui: home, planning, reviser, progres, reglages };
 let ready = false, raf = 0, dailyDone = "";
 
-/** Calcul du jour : en haut, à côté de la synchronisation ; un point tant qu'il n'est pas fait. */
+/* ---------- Barre du haut : compte à rebours, phase, chapitres appris, série, recherche ---------- */
+function topBar() {
+  const prof = S.profile();
+  if (!prof) return [h("h1", { class: "top-t" }, "Verdict")];
+  const t = todayISO(), ex = exams().find((e) => e.date >= t) || exams()[0];
+  const ph = P.phaseLabel(t), lc = P.learnedCount(), sk = P.streak();
+  const cd = ex ? h("button", { type: "button", class: "tb-chip cd", title: "Comptes à rebours par matière", on: { click: () => openSheet("Comptes à rebours", () => h("ul", { class: "cd-list" }, exams().map((e) => h("li", { class: "cd-row" }, dot(e.m), h("b", null, `${e.ue} · ${fmtDay(e.date, { short: true })}`), h("span", { class: "cd-j" }, "J-" + Math.max(0, daysBetween(t, e.date))))))) } },
+    h("b", null, "J-" + Math.max(0, daysBetween(t, ex.date))), h("span", { class: "tb-sub" }, " · " + fmtDay(ex.date, { weekday: false }).replace(/ 20\d\d$/, ""))) : null;
+  return [
+    h("div", { class: "tb-l" },
+      cd,
+      h("button", { type: "button", class: "tb-chip ph", title: "Phase", on: { click: () => go("planning") } }, h("b", null, ph.nom), ph.txt ? h("span", { class: "tb-sub" }, " · " + ph.txt) : null),
+      h("button", { type: "button", class: "tb-chip ch", title: "Chapitres appris sur le total", on: { click: learnedSheet } }, icon("book", 15), h("b", null, `${lc.n}/${lc.total}`), h("span", null, " appris")),
+      h("span", { class: "tb-chip sk" + (sk.cur ? " on" : ""), title: `Série : ${plural(sk.cur, "jour")} de suite (record ${sk.best})` }, icon("flame", 15), h("b", null, String(sk.cur)))),
+    h("div", { class: "top-r" },
+      Store.Sync.status === "error" || Store.Sync.status === "offline" ? h("button", { type: "button", class: "sync-pill s-" + Store.Sync.status, title: Store.Sync.message, on: { click: Store.retry } }, h("span", { class: "sync-dot s-" + Store.Sync.status }), h("span", { class: "sync-t" }, Store.Sync.status === "error" ? "Erreur" : "Hors ligne")) : null,
+      calcPill(),
+      h("button", { type: "button", class: "icon-btn gear", "aria-label": "Réglages", title: "Réglages", "aria-current": V.tab === "reglages" ? "page" : null, on: { click: () => go("reglages") } }, icon("gear")),
+      h("button", { type: "button", class: "icon-btn", "aria-label": "Rechercher", title: "Rechercher (/)", on: { click: openSearch } }, icon("search"))),
+  ];
+}
+/** Calcul fiscal du jour : toujours en haut à droite, lancé d'un clic (un point tant qu'il n'est pas fait). */
 function calcPill() {
-  let pb;
-  try { pb = X.problem(); } catch (e) { return null; }
-  if (!pb) return null;
-  const done = !!pb.rec, on = V.tab === "reviser" && V.rev.tab === "calcul" && !V.rev.chapter;
-  return h("button", { type: "button", class: "calc-pill" + (done ? " done" : " todo") + (on ? " on" : ""), "aria-label": "Calcul du jour : " + (done ? "fait aujourd'hui" : "à faire"), title: "Calcul du jour · " + (done ? "fait" : "à faire"), on: { click: () => go("reviser", { tab: "calcul" }) } },
+  let p = null;
+  try { p = X.problem(); } catch (e) { p = null; }
+  if (!p) return null;
+  const done = !!p.rec || S.isDone(`fx:${todayISO()}:calcul`);
+  return h("button", { type: "button", class: "calc-pill" + (done ? " done" : " todo"), title: "Calcul fiscal du jour · " + (done ? "fait" : "à faire"), "aria-label": "Calcul fiscal du jour : " + (done ? "fait" : "à faire"), on: { click: () => Ses.launch(P.calcTask()) } },
     icon(done ? "check" : "calc", 16), h("span", { class: "calc-t" }, "Calcul du jour"), done ? null : h("span", { class: "calc-dot", "aria-hidden": "true" }));
 }
-function syncPill() {
-  const s = Store.Sync;
-  const txt = { local: "Sur cet appareil", loading: "Synchronisation…", ok: "Synchronisé", saving: "Enregistrement…", offline: "Hors ligne", error: "Erreur d'enregistrement" }[s.status] || "";
-  return h("button", { type: "button", class: "sync-pill s-" + s.status, title: s.message || txt, on: { click: () => { if (s.status === "error" || s.status === "offline") Store.retry(); else go("plus", { section: "compte" }); } } },
-    h("span", { class: "sync-dot s-" + s.status }), h("span", { class: "sync-t" }, txt));
+/** « 0/37 appris » : ce que ça compte, matière par matière. */
+function learnedSheet() {
+  openSheet("Chapitres appris", () => [
+    h("p", { class: "muted" }, "Un chapitre est appris quand toute sa feuille de route est faite. Tant que sa feuille de route n'est pas arrivée de ton Projet, il compte comme appris quand tu as fait sa séance « Revoir »."),
+    h("ul", { class: "cd-list" }, ["so", "fs", "fi", "cp"].map((m) => { const s = P.subjectStats(m); return h("li", { class: "cd-row" }, dot(m), h("b", null, P.subjName(m)), h("span", { class: "cd-j" }, `${s.learned}/${s.chapters}`)); })),
+  ]);
 }
-/** Régularité : une petite pastille en haut (jours de suite) ; le détail s'ouvre au toucher. */
-function streakPill() {
-  let sk, miss = false;
-  try { sk = P.streak(); miss = P.missedYesterday(); } catch (e) { return null; }
-  if (todayISO() < P.firstDay()) return null;
-  const open = () => openSheet("Régularité", () => {
-    const late = P.lateLines(), today = todayISO();
-    return [
-      h("div", { class: "streak-big" }, icon("flame", 28), h("b", null, String(sk.cur)), h("span", null, sk.cur > 1 ? "jours de suite" : "jour de suite")),
-      h("p", { class: "muted" }, sk.best > sk.cur ? `Record : ${plural(sk.best, "jour")}.` : sk.cur ? "C'est ton record. Continue." : "Une journée tenue lance la série."),
-      h("p", { class: "muted small" }, "Une journée compte comme tenue quand toutes ses lignes importantes sont cochées (la version minimum compte)."),
-      miss ? h("p", { class: "note-warm" }, "Hier, pause. Aujourd'hui, 5 minutes suffisent pour repartir : on ne rate pas deux jours de suite.") : null,
-      late.length ? h("div", null, h("p", { class: "lab" }, plural(late.length, "ligne en retard", "lignes en retard")),
-        h("ul", { class: "adj-list" }, late.slice(0, 6).map((s) => h("li", null, `${cap(relDay(s.date, today))} · ${s.label}`)))) : null,
-    ];
-  });
-  return h("button", { type: "button", class: "streak-pill" + (miss ? " warn" : sk.cur ? " on" : ""), title: "Régularité", "aria-label": `Régularité : ${plural(sk.cur, "jour")} de suite`, on: { click: open } },
-    icon("flame", 15), h("b", null, String(sk.cur)), h("span", { class: "sp-t" }, sk.cur > 1 ? " jours" : " jour"));
-}
-/** Pastille de la navigation : cartes à réviser aujourd'hui (le calcul du jour a sa propre pastille en haut). */
-function navBadges() {
-  const out = {};
-  try {
-    const p = K.pile(), n = p.due.length + p.fresh.length;
-    if (n) out.reviser = { n, say: n > 1 ? `${n} cartes à réviser` : "1 carte à réviser" };
-  } catch (e) { /* contenu pas encore prêt */ }
-  return out;
-}
-function nav(cls, badges) {
+function nav(cls) {
+  const n = (() => { try { return K.pileCount(); } catch (e) { return 0; } })();
   return TABS.map(([k, label, ic]) => {
-    const b = badges[k];
-    return h("button", { type: "button", class: cls, "aria-current": V.tab === k ? "page" : null, "aria-label": b ? `${label} : ${b.say}` : label, title: b ? `${label} · ${b.say}` : label, on: { click: () => go(k) } },
-      h("span", { class: "nav-ic" }, icon(ic, 22), b ? h("span", { class: "nbadge" + (b.n ? "" : " dot"), "aria-hidden": "true" }, b.n ? (b.n > 99 ? "99+" : String(b.n)) : "") : null),
+    const b = k === "reviser" && n ? n : 0;
+    return h("button", { type: "button", class: cls, "aria-current": V.tab === k ? "page" : null, "aria-label": b ? `${label} : ${b} cartes` : label, title: label, on: { click: () => go(k) } },
+      h("span", { class: "nav-ic" }, icon(ic, 22), b ? h("span", { class: "nbadge", "aria-hidden": "true" }, b > 99 ? "99+" : String(b)) : null),
       h("span", { class: "lbl" }, label),
-      // Barre dépliée : la pastille passe au bout de la ligne, à côté du mot, sans le recouvrir.
-      b && cls === "side-btn" ? h("span", { class: "nb-end" + (b.n ? "" : " dot"), "aria-hidden": "true" }, b.n ? (b.n > 99 ? "99+" : String(b.n)) : "") : null);
+      b && cls === "side-btn" ? h("span", { class: "nb-end", "aria-hidden": "true" }, b > 99 ? "99+" : String(b)) : null);
   });
 }
 function renderShell() {
-  const badges = navBadges();
-  document.getElementById("side").replaceChildren(
-    h("div", { class: "brand", title: tagline(todayISO()) }, h("span", { class: "logo", "aria-hidden": "true" }, "V"), h("span", { class: "brand-t" }, "Verdict")),
-    h("nav", { class: "side-nav", "aria-label": "Navigation" }, nav("side-btn", badges)),
-    h("div", { class: "side-foot" },
-      h("button", { type: "button", class: "side-btn", "aria-label": "Rechercher", title: "Rechercher", on: { click: openSearch } }, icon("search", 22), h("span", { class: "lbl" }, "Rechercher"))));
-  document.getElementById("bnav").replaceChildren(h("div", { class: "bnav-in" }, nav("bnav-btn", badges)));
-  document.getElementById("top").replaceChildren(
-    h("h1", { class: "top-t" }, TITLES[V.tab]),
-    h("div", { class: "top-r" }, streakPill(), calcPill(), syncPill(),
-      h("button", { type: "button", class: "icon-btn", "aria-label": "Rechercher", on: { click: openSearch } }, icon("search"))));
+  const prof = S.profile();
+  document.body.classList.toggle("no-prof", !prof);
+  document.getElementById("side").replaceChildren(...[
+    h("div", { class: "brand" }, h("span", { class: "logo", "aria-hidden": "true" }, "V"), h("span", { class: "brand-t" }, "Verdict")),
+    prof ? h("nav", { class: "side-nav", "aria-label": "Navigation" }, nav("side-btn")) : null,
+    prof ? h("div", { class: "side-foot" }, h("button", { type: "button", class: "side-btn", "aria-current": V.tab === "reglages" ? "page" : null, on: { click: () => go("reglages") } }, h("span", { class: "nav-ic" }, icon("gear", 22)), h("span", { class: "lbl" }, "Réglages · " + prof.prenom))) : null].filter(Boolean));
+  document.getElementById("bnav").replaceChildren(...(prof ? [h("div", { class: "bnav-in" }, nav("bnav-btn"))] : []));
+  document.getElementById("top").replaceChildren(...topBar());
 }
 function renderNow() {
   raf = 0;
   if (!ready) return;
+  applyColor();
   renderShell();
   const main = document.getElementById("main");
+  if (!S.profile()) { main.replaceChildren(pickerView(() => { dailyDone = ""; daily(); go("aujourdhui"); })); return; }
   keepFocus(() => {
-    const view = (VIEWS[V.tab] || home)();
+    let view;
+    try { view = (VIEWS[V.tab] || home)(); }
+    catch (e) { console.error(e); view = h("div", { class: "view" }, h("section", { class: "panel" }, h("h2", null, "Oups"), h("p", null, "Cet écran n'a pas pu s'afficher. Recharge la page ; si ça continue, signale-le."), h("p", { class: "muted small" }, String(e && e.message)))); }
     if (V.enter) { view.classList.add("enter"); V.enter = false; }
     main.replaceChildren(view);
   });
   if (V.restoreY != null) { const y = V.restoreY; V.restoreY = null; try { window.scrollTo(0, y); } catch (e) { /* sans effet */ } }
-  Timer.renderBar();
+  Ses.renderBar();
   try { const fresh = Tro.tick(); if (fresh.length) celebrate(fresh); } catch (e) { console.warn("trophées", e); }
 }
 const render = () => { if (!raf) raf = requestAnimationFrame(renderNow); };
 setRender(render);
 
-/** Bouton « haut de page » sur les longues pages, et raccourcis clavier (/ ou Ctrl+K pour chercher). */
 function helpers() {
   const busy = () => sheetOpen() || document.body.classList.contains("no-scroll") || !!document.querySelector(".tro-pop");
-  const btn = h("button", { type: "button", class: "to-top", "aria-label": "Revenir en haut de la page", title: "Haut de page", hidden: true, on: { click: () => { window.scrollTo({ top: 0, behavior: reducedMotion() ? "auto" : "smooth" }); try { document.getElementById("main").focus({ preventScroll: true }); } catch (e) { /* sans effet */ } } } }, icon("up", 22));
+  const btn = h("button", { type: "button", class: "to-top", "aria-label": "Revenir en haut de la page", hidden: true, on: { click: () => window.scrollTo({ top: 0, behavior: reducedMotion() ? "auto" : "smooth" }) } }, icon("up", 22));
   document.body.append(btn);
   let tk = 0;
-  const upd = () => { tk = 0; const show = window.scrollY > 900 && !busy(); if (btn.hidden === show) btn.hidden = !show; };
-  window.addEventListener("scroll", () => { if (!tk) tk = requestAnimationFrame(upd); }, { passive: true });
+  window.addEventListener("scroll", () => { if (!tk) tk = requestAnimationFrame(() => { tk = 0; const show = window.scrollY > 900 && !busy(); if (btn.hidden === show) btn.hidden = !show; }); }, { passive: true });
   document.addEventListener("keydown", (e) => {
-    if (e.defaultPrevented || busy()) return;
+    if (e.defaultPrevented || busy() || !S.profile()) return;
     const a = document.activeElement, typing = a && (a.tagName === "INPUT" || a.tagName === "TEXTAREA" || a.tagName === "SELECT" || a.isContentEditable);
-    if ((e.key === "k" || e.key === "K") && (e.metaKey || e.ctrlKey) && !e.altKey && !e.shiftKey) { e.preventDefault(); openSearch(); }
+    if ((e.key === "k" || e.key === "K") && (e.metaKey || e.ctrlKey)) { e.preventDefault(); openSearch(); }
     else if (e.key === "/" && !typing && !e.metaKey && !e.ctrlKey && !e.altKey) { e.preventDefault(); openSearch(); }
   });
 }
 
-/** Une fois par jour : figer la rotation de la semaine et replacer les séances manquées. */
+/** Une fois par jour (contenu et compte chargés) : figer le plan du jour ; les créneaux manqués passent en retard. */
 function daily() {
   const today = todayISO();
-  if (dailyDone === today) return;
+  if (dailyDone === today || !S.profile() || !C.details) return;
+  if (Store.Sync.kind === "compte" && !Store.Sync.loaded) return;
   dailyDone = today;
-  try {
-    if (!S.pref("premierJour", null)) S.setPref("premierJour", today);
-    P.freezeWeek(mondayISO(today));
-    // Après une vraie pause, on propose de repartir d'aujourd'hui plutôt que de tout replacer d'un coup.
-    const pause = P.pauseInfo();
-    if (pause) { V.reprise = pause; render(); }
-    else {
-      V.reprise = null;
-      const n = P.adaptMissed();
-      if (n) toast(n > 1 ? `${n} séances manquées ont été replacées : détail sur l'accueil.` : "Une séance manquée a été replacée : détail sur l'accueil.");
-    }
-    P.prune();
-  } catch (e) { console.error(e); }
+  try { P.freezeToday(); } catch (e) { console.error(e); }
+  render();
 }
 
 async function boot() {
+  // Sur le site (hors claude.ai) : connexion par pseudo et mot de passe avant tout.
   if (needsGate()) await gate();
   const main = document.getElementById("main");
   Store.loadLocal();
-  try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) { /* stockage durable refusé */ }
   Store.setAnnouncer((msg) => toast(msg, { error: true, action: { label: "Réessayer", fn: Store.retry } }));
-  Timer.load();
-  try { await loadBase(render); }
+  try { await loadBase(() => { daily(); render(); }); }
   catch (e) {
     main.replaceChildren(h("div", { class: "view" }, h("section", { class: "panel" }, h("h2", null, "Contenu introuvable"), h("p", null, "Les fichiers de Verdict n'ont pas pu être chargés. Vérifie ta connexion puis recharge la page."))));
     return;
@@ -160,24 +141,24 @@ async function boot() {
   if (VIEWS[hash]) V.tab = hash;
   ready = true;
   helpers();
-  Store.onChange(() => { if (Store.Sync.loaded && dailyDone !== todayISO()) daily(); render(); });
-  Timer.onTimer(() => { Timer.renderBar(); render(); });
+  Ses.restore();
+  G.start();
+  G.onSignals(render);
+  Store.onChange(() => { if (S.adoptAccountProfile()) V.enter = true; daily(); render(); });
   render();
   downloadsReady();
   const connected = await Store.connect();
-  // Sans réponse du compte, on n'écrit rien d'automatique : les reports partent de données à jour.
   if (!connected) daily();
   window.addEventListener("hashchange", () => { const t = (location.hash || "").replace("#", ""); if (VIEWS[t] && t !== V.tab) go(t); });
   let lastDay = todayISO(), lastWide = isDesktop();
   setInterval(() => {
     const d = todayISO();
-    try { Rappels.tick(() => go("aujourdhui")); } catch (e) { /* un rappel raté ne bloque rien */ }
     if (d !== lastDay) { lastDay = d; if (V.plan.date < d) V.plan.date = d; daily(); render(); return; }
     const a = document.activeElement;
-    if (sheetOpen() || (a && (a.tagName === "INPUT" || a.tagName === "TEXTAREA" || a.tagName === "SELECT"))) return;
+    if (sheetOpen() || document.body.classList.contains("no-scroll") || (a && (a.tagName === "INPUT" || a.tagName === "TEXTAREA" || a.tagName === "SELECT"))) return;
     if (V.tab === "aujourdhui" || V.tab === "planning") render();
   }, 60000);
   window.addEventListener("resize", () => { const w = isDesktop(); if (w !== lastWide) { lastWide = w; render(); } });
-  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") { if (todayISO() !== dailyDone) daily(); render(); } });
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") { daily(); render(); } });
 }
 boot();

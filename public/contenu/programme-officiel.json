@@ -1,0 +1,377 @@
+{
+ "maj": "2026-12-18",
+ "session": 2027,
+ "lignes": [
+  {
+   "id": "so-1",
+   "m": "so",
+   "code": "1",
+   "texte": "Contexte juridique : les sources du droit des affaires",
+   "dansMonCours": true
+  },
+  {
+   "id": "so-2.1",
+   "m": "so",
+   "code": "2.1",
+   "texte": "Validité du contrat de société",
+   "dansMonCours": true
+  },
+  {
+   "id": "so-2.2",
+   "m": "so",
+   "code": "2.2",
+   "texte": "Acquisition de la personnalité juridique ; société sans personnalité juridique (SEP, société de fait, société créée de fait)",
+   "dansMonCours": true
+  },
+  {
+   "id": "so-2.3",
+   "m": "so",
+   "code": "2.3",
+   "texte": "Fonctionnement de la société : dirigeant, associés, intérêt social, commissaire aux comptes",
+   "dansMonCours": true
+  },
+  {
+   "id": "so-2.4",
+   "m": "so",
+   "code": "2.4",
+   "texte": "Transformation de la société",
+   "dansMonCours": true
+  },
+  {
+   "id": "so-2.5",
+   "m": "so",
+   "code": "2.5",
+   "texte": "Dissolution et liquidation (procédures collectives exclues)",
+   "dansMonCours": true
+  },
+  {
+   "id": "so-3.1",
+   "m": "so",
+   "code": "3.1",
+   "texte": "Fonds de commerce et bail commercial",
+   "dansMonCours": false
+  },
+  {
+   "id": "so-3.2",
+   "m": "so",
+   "code": "3.2",
+   "texte": "Forme sociétaire adaptée au client : SNC, SARL/EURL, SA, SAS/SASU ; utilité des sociétés civiles, SCM, SCP, SEL, GAEC, EARL, associations, coopératives",
+   "dansMonCours": true
+  },
+  {
+   "id": "so-3.3",
+   "m": "so",
+   "code": "3.3",
+   "texte": "Financement : augmentation et réduction du capital, actions de préférence, emprunt obligataire",
+   "dansMonCours": true
+  },
+  {
+   "id": "so-4.1",
+   "m": "so",
+   "code": "4.1",
+   "texte": "Environnement pénal : grandes étapes de la procédure pénale, personne pénalement responsable",
+   "dansMonCours": true
+  },
+  {
+   "id": "so-4.2",
+   "m": "so",
+   "code": "4.2",
+   "texte": "Repérage des infractions dans les affaires",
+   "dansMonCours": true
+  },
+  {
+   "id": "fi-1.1",
+   "m": "fi",
+   "code": "1.1",
+   "texte": "Mettre en œuvre une démarche de diagnostic financier et extra-financier",
+   "dansMonCours": true
+  },
+  {
+   "id": "fi-1.2",
+   "m": "fi",
+   "code": "1.2",
+   "texte": "Analyser l'activité (SIG, SIG retraités, CAF)",
+   "dansMonCours": true
+  },
+  {
+   "id": "fi-1.3",
+   "m": "fi",
+   "code": "1.3",
+   "texte": "Appréhender la rentabilité et les risques (seuil de rentabilité, leviers, effet de levier financier)",
+   "dansMonCours": true
+  },
+  {
+   "id": "fi-1.4",
+   "m": "fi",
+   "code": "1.4",
+   "texte": "Étudier la structure financière (bilan fonctionnel, FRNG, BFR, trésorerie ; bilan financier fourni)",
+   "dansMonCours": true
+  },
+  {
+   "id": "fi-1.5",
+   "m": "fi",
+   "code": "1.5",
+   "texte": "Exploiter les tableaux de flux (tableau emplois-ressources, ETE, FNTA ; TFT lu et analysé)",
+   "dansMonCours": true
+  },
+  {
+   "id": "fi-1.6",
+   "m": "fi",
+   "code": "1.6",
+   "texte": "Interpréter les ratios",
+   "dansMonCours": true
+  },
+  {
+   "id": "fi-1.7",
+   "m": "fi",
+   "code": "1.7",
+   "texte": "Intégrer le contexte de performance durable (diagnostic financier et ESG)",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-1.1",
+   "m": "cp",
+   "code": "1.1",
+   "texte": "Normalisateurs (IASB, ANC, AMF) et référentiels comptables applicables en France (comptes individuels et consolidés)",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-1.2",
+   "m": "cp",
+   "code": "1.2",
+   "texte": "Principes comptables et autres règles fondamentales ; rôle d'un cadre conceptuel",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-1.3",
+   "m": "cp",
+   "code": "1.3",
+   "texte": "Comparaison PCG / IFRS : juste valeur et prééminence de la réalité sur l'apparence",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-2.1",
+   "m": "cp",
+   "code": "2.1",
+   "texte": "Actifs : définition, catégories, conditions d'activation, principes d'évaluation",
+   "dansMonCours": false
+  },
+  {
+   "id": "cp-2.2",
+   "m": "cp",
+   "code": "2.2",
+   "texte": "Immobilisations corporelles et incorporelles : coût d'entrée, coûts d'emprunt dédiés, amortissements (comptable, fiscal, dérogatoire), dépréciation, démantèlement, sortie",
+   "dansMonCours": false
+  },
+  {
+   "id": "cp-2.2-cb",
+   "m": "cp",
+   "code": "2.2",
+   "texte": "Location-financement côté preneur : crédit-bail mobilier et immobilier, divergences PCG / IFRS",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-2.3",
+   "m": "cp",
+   "code": "2.3",
+   "texte": "Stocks : coûts d'acquisition et de production, méthodes de valorisation, quotas d'émission de gaz à effet de serre",
+   "dansMonCours": false
+  },
+  {
+   "id": "cp-2.4",
+   "m": "cp",
+   "code": "2.4",
+   "texte": "Actifs financiers : titres (entrée, inventaire, sortie), rachat de ses propres actions, obligations, DPS et DA",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-3.1-cap",
+   "m": "cp",
+   "code": "3.1",
+   "texte": "Variations du capital : apports initiaux, augmentation, réduction, frais, libération partielle, versements anticipés, retardataires et défaillants, DPS et DA",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-3.1-aff",
+   "m": "cp",
+   "code": "3.1",
+   "texte": "Affectation du résultat, dividendes en actions, acomptes sur dividendes",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-3.1-pr",
+   "m": "cp",
+   "code": "3.1",
+   "texte": "Provisions réglementées : définition et principes de comptabilisation",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-3.2-pass",
+   "m": "cp",
+   "code": "3.2",
+   "texte": "Passifs externes : définition et conditions d'inscription (provisions, dettes, charges à payer, passifs éventuels)",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-3.2-prov",
+   "m": "cp",
+   "code": "3.2",
+   "texte": "Provisions particulières : retraites, restructuration, démantèlement, gros entretien ou grandes révisions",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-3.2-dev",
+   "m": "cp",
+   "code": "3.2",
+   "texte": "Opérations en devises : écarts de conversion, provision pour pertes de change (limitation, position globale), gains et pertes de change",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-3.2-ehb",
+   "m": "cp",
+   "code": "3.2",
+   "texte": "Engagements financiers et passifs éventuels hors bilan (classe 8)",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-3.2-eo",
+   "m": "cp",
+   "code": "3.2",
+   "texte": "Emprunts obligataires ordinaires in fine, avec ou sans prime ; rachat de ses propres obligations",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-4.1",
+   "m": "cp",
+   "code": "4.1",
+   "texte": "Résultat exceptionnel selon le PCG",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-4.2",
+   "m": "cp",
+   "code": "4.2",
+   "texte": "Événements postérieurs à la clôture",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-4.3",
+   "m": "cp",
+   "code": "4.3",
+   "texte": "Contrats à long terme (bénéficiaires et déficitaires)",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-4.4",
+   "m": "cp",
+   "code": "4.4",
+   "texte": "Participation, intéressement et plans d'épargne",
+   "dansMonCours": false
+  },
+  {
+   "id": "cp-4.5",
+   "m": "cp",
+   "code": "4.5",
+   "texte": "Impôt sur les sociétés : contributions, acomptes, crédits d'impôt, carry-back",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-4.6",
+   "m": "cp",
+   "code": "4.6",
+   "texte": "Aides aux entreprises : subventions, aides à l'emploi, abandons de créances",
+   "dansMonCours": false
+  },
+  {
+   "id": "cp-4.7",
+   "m": "cp",
+   "code": "4.7",
+   "texte": "Changements comptables (méthodes, estimations, corrections d'erreurs)",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-5.1",
+   "m": "cp",
+   "code": "5.1",
+   "texte": "Incidence des écritures sur le bilan et le compte de résultat",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-5.2",
+   "m": "cp",
+   "code": "5.2",
+   "texte": "Annexe : rôle, cas d'exonération, informations à fournir, tableaux (changements comptables, variation des capitaux propres, engagements hors bilan, crédit-bail)",
+   "dansMonCours": true
+  },
+  {
+   "id": "cp-6",
+   "m": "cp",
+   "code": "6",
+   "texte": "Associations : cadre comptable et spécificités",
+   "dansMonCours": false
+  },
+  {
+   "id": "fs-1.1",
+   "m": "fs",
+   "code": "1.1",
+   "texte": "Se repérer et agir dans le contexte fiscal français : sources du droit fiscal, principaux impôts et taxes, administration fiscale, éthique fiscale, contrôle fiscal",
+   "dansMonCours": true
+  },
+  {
+   "id": "fs-1.2",
+   "m": "fs",
+   "code": "1.2",
+   "texte": "Aider le contribuable à organiser son environnement fiscal : agenda fiscal, conséquences des retards de déclaration ou de paiement, veille fiscale",
+   "dansMonCours": false
+  },
+  {
+   "id": "fs-2.1",
+   "m": "fs",
+   "code": "2.1",
+   "texte": "Conduire le processus de la TVA dans le cadre des différents régimes d'imposition",
+   "dansMonCours": true
+  },
+  {
+   "id": "fs-2.2",
+   "m": "fs",
+   "code": "2.2",
+   "texte": "Déterminer le résultat imposable dans le cadre des BIC et mesurer les impacts sur l'entité et les personnes physiques liées",
+   "dansMonCours": true
+  },
+  {
+   "id": "fs-2.3",
+   "m": "fs",
+   "code": "2.3",
+   "texte": "Déterminer le résultat imposable dans le cadre de l'IS et mesurer les impacts sur l'entité et les personnes physiques liées",
+   "dansMonCours": true
+  },
+  {
+   "id": "fs-2.4",
+   "m": "fs",
+   "code": "2.4",
+   "texte": "Accompagner la prise de décision en matière d'imposition des bénéfices (BIC/IR et IS)",
+   "dansMonCours": true
+  },
+  {
+   "id": "fs-3.1",
+   "m": "fs",
+   "code": "3.1",
+   "texte": "Conduire le processus de l'impôt sur le revenu",
+   "dansMonCours": true
+  },
+  {
+   "id": "fs-3.2",
+   "m": "fs",
+   "code": "3.2",
+   "texte": "Identifier les prélèvements sociaux",
+   "dansMonCours": true
+  },
+  {
+   "id": "fs-3.3",
+   "m": "fs",
+   "code": "3.3",
+   "texte": "Identifier et évaluer la charge fiscale liée au patrimoine de la personne physique (IFI)",
+   "dansMonCours": true
+  }
+ ]
+}

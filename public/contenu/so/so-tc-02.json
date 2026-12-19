@@ -1,0 +1,198 @@
+{
+ "id": "so-tc-02",
+ "matiere": "so",
+ "titre": "La société-contrat",
+ "maj": "2026-12-18",
+ "lignes": [
+  "so-2.1"
+ ],
+ "pdf": {
+  "fiche": null
+ },
+ "notions": [],
+ "feuille_de_route": {
+  "seances": [
+   {
+    "num": 1,
+    "titre": "Définition, intérêt social, conditions de validité (semaine · 1 h)",
+    "etapes": [
+     {
+      "id": "e1",
+      "type": "cours",
+      "titre": "Lire le cours, parties I à IV : définition (art. 1832 C. civ.), nature, intérêt social, consentement, capacité, contenu licite",
+      "source": "Cours Ch 2 p. 1-5",
+      "duree": 30
+     },
+     {
+      "id": "e2",
+      "type": "exercice",
+      "titre": "Application 5, Q2 et Q4 : le dol peut-il faire annuler la SARL Food&Co ? Le délai de l'action en nullité",
+      "source": "Ch 2 partie pratique, App. 5",
+      "duree": 20,
+      "lignes": [
+       "so-2.1"
+      ]
+     },
+     {
+      "id": "e3",
+      "type": "synthese",
+      "titre": "Rappel à vide : les 3 vices du consentement, les régimes de protection, abus de majorité / de minorité",
+      "source": "Sans support",
+      "duree": 10
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "titre": "Associés et apports (semaine · 1 h)",
+    "etapes": [
+     {
+      "id": "e4",
+      "type": "cours",
+      "titre": "Lire le cours, partie V.A-B : associés, restrictions, les 3 apports, régime matrimonial, capital social",
+      "source": "Cours Ch 2 p. 5-10",
+      "duree": 30
+     },
+     {
+      "id": "e5",
+      "type": "exercice",
+      "titre": "Application 3, Q1 à Q4 : Spirul'IN, capacité des associés, nature des apports, apport en industrie, capital",
+      "source": "Ch 2 partie pratique, App. 3",
+      "duree": 25,
+      "lignes": [
+       "so-2.1"
+      ]
+     },
+     {
+      "id": "e6",
+      "type": "synthese",
+      "titre": "Rappel à vide : libération des apports en numéraire par forme (tableau)",
+      "source": "Sans support",
+      "duree": 5
+     }
+    ]
+   },
+   {
+    "num": 3,
+    "titre": "Résultat, pertes, dettes (semaine · 1 h)",
+    "etapes": [
+     {
+      "id": "e7",
+      "type": "cours",
+      "titre": "Lire le cours, partie V.C-E : entreprise commune, partage du résultat, contribution aux pertes, obligation aux dettes",
+      "source": "Cours Ch 2 p. 10-12",
+      "duree": 15
+     },
+     {
+      "id": "e8",
+      "type": "exercice",
+      "titre": "Application 3, Q5 à Q7 : répartition du bénéfice, commissaire aux apports, volonté de s'associer",
+      "source": "Ch 2 partie pratique, App. 3",
+      "duree": 15,
+      "lignes": [
+       "so-2.1"
+      ]
+     },
+     {
+      "id": "e9",
+      "type": "annale",
+      "titre": "DCG 2022 · D1 · Q1.3 : l'apport du véhicule devait-il être évalué par un commissaire aux apports ?",
+      "source": "Sujet DCG 2022, dossier 1",
+      "duree": 14,
+      "enonce": "Analyser si l'apport du véhicule aurait dû faire l'objet d'une évaluation par un commissaire aux apports.",
+      "lignes": [
+       "so-2.1"
+      ]
+     },
+     {
+      "id": "e10",
+      "type": "annale",
+      "titre": "DCG 2024 · D1 · Q1.4 : les associés de la SAS RORR paieront-ils personnellement les dettes ?",
+      "source": "Sujet DCG 2024, dossier 1",
+      "duree": 18,
+      "enonce": "Téo, Valentine et Akim craignent, en tant qu'associés, de supporter personnellement les conséquences financières (salaire du secrétaire, redressement URSSAF). Apprécier si cette crainte est fondée.",
+      "lignes": [
+       "so-2.1"
+      ]
+     }
+    ]
+   },
+   {
+    "num": 4,
+    "titre": "Régime matrimonial, intérêt social, document à critiquer (week-end · 2 h)",
+    "etapes": [
+     {
+      "id": "e11",
+      "type": "exercice",
+      "titre": "Application 2 : SARL Bioskin, le mari d'Anne Paude peut-il obtenir la nullité de l'apport ou revendiquer des parts ?",
+      "source": "Ch 2 partie pratique, App. 2",
+      "duree": 25,
+      "lignes": [
+       "so-2.1"
+      ]
+     },
+     {
+      "id": "e12",
+      "type": "exercice",
+      "titre": "Application 4 : SNC Deshorts, bilan de constitution et droits d'Hélène",
+      "source": "Ch 2 partie pratique, App. 4",
+      "duree": 25,
+      "lignes": [
+       "so-2.1"
+      ]
+     },
+     {
+      "id": "e13",
+      "type": "exercice",
+      "titre": "Application 1 : vers quelle société s'orienter vu les futurs associés (mineur émancipé, interdit, apport en industrie) ?",
+      "source": "Ch 2 partie pratique, App. 1",
+      "duree": 20,
+      "lignes": [
+       "so-2.1"
+      ]
+     },
+     {
+      "id": "e14",
+      "type": "annale",
+      "titre": "DCG 2023 · D1 · Q1.3 : l'augmentation de la rémunération du gérant majoritaire est-elle un abus de majorité ?",
+      "source": "Sujet DCG 2023, dossier 1 (document 2)",
+      "duree": 16,
+      "enonce": "En vous appuyant sur le document 2, apprécier si Patrick Vertou a raison de ne pas s'inquiéter.",
+      "lignes": [
+       "so-2.1",
+       "so-2.3"
+      ]
+     },
+     {
+      "id": "e15",
+      "type": "exercice",
+      "titre": "Document à critiquer : la note de Léonie Dubois (erreurs sur la capacité, le nombre d'associés et l'obligation aux dettes ; l'erreur sur les pouvoirs du gérant de SNC se traitera au thème SNC)",
+      "source": "Sujet DCG 2026, dossier 2, Q2.1 (document 2)",
+      "duree": 15,
+      "enonce": "Expliquer les erreurs commises par Léonie Dubois dans sa note, en indiquant les règles exactes à mobiliser.",
+      "lignes": [
+       "so-2.1"
+      ]
+     },
+     {
+      "id": "e16",
+      "type": "fiche",
+      "titre": "Relire la fiche du chapitre",
+      "source": "Fiche Ch 2",
+      "duree": 10
+     },
+     {
+      "id": "e17",
+      "type": "cartes",
+      "titre": "Cartes du chapitre",
+      "source": "Cartes Ch 2",
+      "duree": 15
+     }
+    ]
+   }
+  ]
+ },
+ "cartes": [],
+ "deja_tombe": [],
+ "deja_tombe_statut": "Feuille de route proposée le 18/12/2026, à valider par Tony. La fiche, les cartes et « Déjà tombé » arrivent avec l'étape Chapitre."
+}

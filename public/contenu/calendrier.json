@@ -1,0 +1,42 @@
+{
+  "maj": "2026-12-18",
+  "jour1": "2026-12-21",
+  "examens": [
+    { "m": "cp", "ue": "UE 10", "date": "2027-05-24", "debut": "09:30", "fin": "12:30" },
+    { "m": "so", "ue": "UE 2", "date": "2027-05-25", "debut": "09:30", "fin": "12:30" },
+    { "m": "fi", "ue": "UE 6", "date": "2027-05-28", "debut": "09:30", "fin": "12:30" },
+    { "m": "fs", "ue": "UE 4", "date": "2027-06-01", "debut": "09:30", "fin": "12:30" }
+  ],
+  "phases": [
+    { "n": 1, "id": "revoir", "nom": "Tout revoir", "du": "2026-12-21", "au": "2027-01-31" },
+    { "n": 2, "id": "couvrir", "nom": "Couvrir le programme", "du": "2027-02-01", "au": "2027-03-28",
+      "limites": { "so": "2027-02-28", "fs": "2027-03-14", "fi": "2027-03-28", "cp": null } },
+    { "n": 3, "id": "sujets", "nom": "Sujets complets", "du": "2027-03-29", "au": "2027-05-09" },
+    { "n": 4, "id": "sprint", "nom": "Sprint final", "du": "2027-05-10", "au": "2027-06-01" }
+  ],
+  "sujetsZero": [
+    { "date": "2027-05-15", "m": "cp" },
+    { "date": "2027-05-16", "m": "so" },
+    { "date": "2027-05-19", "m": "fi" },
+    { "date": "2027-05-21", "m": "fs" }
+  ],
+  "rappels": [
+    { "id": "conge-examen", "du": "2027-01-04", "au": "2027-01-31", "texte": "Demander le congé examen (5 jours) au cabinet." },
+    { "id": "inscriptions", "du": "2027-01-18", "au": "2027-02-22", "texte": "Inscriptions à l'examen : du 18 janvier au 22 février 2027 à 12h." }
+  ],
+  "joursLibres": [
+    { "date": "2026-12-24", "note": "Veille de Noël" },
+    { "date": "2026-12-25", "note": "Noël" },
+    { "date": "2027-01-01", "note": "Jour de l'an" }
+  ],
+  "sansCours": [
+    { "du": "2026-12-21", "au": "2027-01-03", "note": "Vacances de Noël" }
+  ],
+  "cours": { "jours": [3, 4], "debut": "09:00", "fin": "17:00" },
+  "controles": [
+    { "id": "so-devoir-sa", "type": "devoir", "m": "so", "date": "2027-01-07", "titre": "Devoir : cas de synthèse de la SA", "theme": "so-sa", "chapitres": [], "seances": 4, "duree": 60, "note": "Cas donnés par le prof, rangés dans l'Éval du thème SA." },
+    { "id": "fi-ds-diagnostic", "type": "ds", "m": "fi", "date": null, "titre": "DS de finance · thème 1 (diagnostic)", "chapitres": [], "note": "Reporté après les vacances : date à saisir." },
+    { "id": "so-dst-janv", "type": "dst", "m": "so", "date": "2027-01-14", "titre": "DST de droit des sociétés", "cumulatif": true, "chapitres": [], "duree": 180, "note": "Tous les chapitres vus en cours depuis septembre." },
+    { "id": "cp-dst-janv", "type": "dst", "m": "cp", "date": "2027-01-15", "titre": "DST de compta approfondie", "cumulatif": true, "chapitres": [], "duree": 180, "note": "Tous les chapitres vus en cours depuis septembre." }
+  ]
+}

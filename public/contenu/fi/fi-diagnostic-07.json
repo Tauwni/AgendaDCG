@@ -1,0 +1,486 @@
+{
+ "id": "fi-diagnostic-07",
+ "matiere": "fi",
+ "titre": "Diagnostic de performance globale",
+ "maj": "2026-12-18",
+ "lignes": [
+  "fi-1.6",
+  "fi-1.7"
+ ],
+ "pdf": {
+  "fiche": "contenu/pdf/fi/fi-diagnostic-07-fiche.pdf"
+ },
+ "notions": [
+  {
+   "terme": "Diagnostic financier",
+   "texte": "Analyse des données comptables et financières d'une entreprise pour évaluer sa situation, sa performance et ses perspectives, généralement à partir du bilan, du compte de résultat et parfois du tableau de flux de trésorerie. · À quoi ça sert : Évaluer la situation, la performance et les perspectives de l'entreprise pour éclairer une décision (prêter, investir, réorganiser).",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Performance durable",
+   "texte": "Capacité d'une entreprise à atteindre ses objectifs économiques en intégrant les critères ESG sur le long terme. Les entreprises ne sont plus évaluées uniquement sur leurs résultats financiers : la performance durable doit être intégrée dans le diagnostic. · À quoi ça sert : Intégrer au diagnostic les risques et les gains liés à l'environnement, au social et à la gouvernance, que la seule lecture des comptes ne montre pas.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": true,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Règle des 80/20 (loi de Pareto)",
+   "texte": "20 % des causes génèrent 80 % des résultats : privilégier les causes les plus importantes pour expliquer au moins 80 % des effets.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Taux d'évolution",
+   "texte": "(Valeur N − valeur N-1) / valeur N-1 × 100",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Taux d'exportation",
+   "texte": "CA export / CA total × 100",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Rendement du personnel",
+   "texte": "CA / frais de personnel",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Productivité du personnel",
+   "texte": "Valeur ajoutée / frais de personnel",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Part du personnel dans la valeur ajoutée",
+   "texte": "Frais de personnel / valeur ajoutée × 100",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Résultat par le point mort",
+   "texte": "Marge sur coût variable − frais fixes ; frais fixes = ACE + impôts et taxes + frais de personnel + dotations aux amortissements",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Taux de marge nette",
+   "texte": "Résultat net / CA × 100",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Taux de marge brute (EBE / CA)",
+   "texte": "EBE / CA × 100",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  }
+ ],
+ "feuille_de_route": {
+  "seances": [
+   {
+    "num": 1,
+    "titre": "Séance 1 · semaine · 1 h",
+    "etapes": [
+     {
+      "id": "e1",
+      "type": "cours",
+      "titre": "Lire · I à III : démarche du diagnostic, performance durable, recommandations",
+      "source": "cours Ch07 p. 2-4",
+      "duree": 25
+     },
+     {
+      "id": "e2",
+      "type": "fiche",
+      "titre": "Définitions · performance globale, performance durable, RSE, critères ESG",
+      "source": "fiche Ch 7",
+      "duree": 10
+     },
+     {
+      "id": "e3",
+      "type": "synthese",
+      "titre": "Commentaire (prof) · Application 1, diagnostic de l'activité et de la profitabilité",
+      "source": "cours Ch07 p. 5-8",
+      "duree": 25
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "titre": "Séance 2 · week-end · 2 h",
+    "etapes": [
+     {
+      "id": "e4",
+      "type": "synthese",
+      "titre": "Commentaire (prof, Nouveau 2027) · Application 2 Fleur d'érable, accompagner une TPE vers la performance globale",
+      "source": "cours Ch07 p. 9-13",
+      "duree": 40
+     },
+     {
+      "id": "e5",
+      "type": "annale",
+      "titre": "Exercice (annale) · 2025 D1 Q1.4, diagnostic profitabilité, équilibre, trésorerie de BIEN-VIVRE (~3 pts)",
+      "source": "DCG UE6 2025 - Sujet, documents 1 à 6",
+      "duree": 27,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2025d1.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     },
+     {
+      "id": "e6",
+      "type": "annale",
+      "titre": "Exercice (annale) · 2023 D1 Q1.5, commentaire structuré pour madame Delmar (~2,5 pts)",
+      "source": "DCG UE6 2023 - Sujet",
+      "duree": 23,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2023d1.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     },
+     {
+      "id": "e7",
+      "type": "synthese",
+      "titre": "Correction et plan type · corrigés 2025 et 2023, puis ton plan type de commentaire sur une page",
+      "source": "corrigés officiels",
+      "duree": 30
+     }
+    ]
+   },
+   {
+    "num": 3,
+    "titre": "Séance 3 · week-end · 2 h 10 · Épreuve du thème",
+    "etapes": [
+     {
+      "id": "e8",
+      "type": "annale",
+      "titre": "Épreuve (annale, temps réel) · DCG 2026 dossier 1, InfoPro, en entier sans le cours (8 pts)",
+      "source": "Sujets du thème, exercice DCG 2026 · dossier 1",
+      "duree": 72,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-x2026d1.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     },
+     {
+      "id": "e9",
+      "type": "annale",
+      "titre": "Épreuve (annale, temps réel) · Sujet zéro 2027 dossier 1, BIEN-VIVRE, en entier sans le cours (6 pts)",
+      "source": "Sujets du thème, exercice Sujet zéro 2027 · dossier 1",
+      "duree": 54,
+      "pdf": "contenu/pdf/fi/fi-diagnostic-xsz.pdf",
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ "cartes": [
+  {
+   "id": "fi-diagnostic-07-c01",
+   "recto": "Les 4 étapes du diagnostic financier ?",
+   "verso": "Base de connaissances ; réalité économique et outils (SIG, ratios) ; analyses (activité, rentabilité, structure, flux, ratios) ; synthèse.",
+   "source": "I, p. 2",
+   "tombe": [
+    "Tombé 2026 · D1 · Q1.6",
+    "Tombé 2025 · D1 · Q1.4",
+    "Tombé 2024 · D1 · Q1.4",
+    "Tombé 2023 · D1 · Q1.5",
+    "Tombé 2022 · D1 · Q1.5",
+    "Tombé 2024 NC · D1 · Q1.5"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-07-c02",
+   "recto": "Que contient la synthèse du diagnostic ?",
+   "verso": "Les points forts, les points faibles et des propositions de plans d'actions.",
+   "source": "I, p. 2",
+   "tombe": [
+    "Tombé 2026 · D1 · Q1.6",
+    "Tombé 2025 · D1 · Q1.4",
+    "Tombé 2024 · D1 · Q1.4",
+    "Tombé 2023 · D1 · Q1.5",
+    "Tombé 2022 · D1 · Q1.5",
+    "Tombé 2024 NC · D1 · Q1.5"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-07-c03",
+   "recto": "Performance durable ?",
+   "verso": "Capacité à atteindre ses objectifs économiques en intégrant les critères ESG sur le long terme.",
+   "source": "II, p. 3"
+  },
+  {
+   "id": "fi-diagnostic-07-c04",
+   "recto": "Les 4 apports de la performance durable ?",
+   "verso": "Anticiper les risques ; améliorer la rentabilité future ; renforcer la crédibilité financière ; soutenir la pérennité.",
+   "source": "II, p. 3"
+  },
+  {
+   "id": "fi-diagnostic-07-c05",
+   "recto": "Les 3 familles de risques à anticiper ?",
+   "verso": "Réglementaires (taxes carbone), énergétiques et climatiques (coût de l'énergie, décarbonation), sociaux (conflits, arrêts de travail).",
+   "source": "II, p. 3"
+  },
+  {
+   "id": "fi-diagnostic-07-c06",
+   "recto": "Crédibilité financière grâce à l'ESG ?",
+   "verso": "S'aligner sur les attentes des investisseurs, accéder aux financements verts, obtenir des subventions.",
+   "source": "II, p. 3"
+  },
+  {
+   "id": "fi-diagnostic-07-c07",
+   "recto": "Exemples de données E, S et G ?",
+   "verso": "E : pollution, déchets, économie circulaire. S : santé-sécurité, dialogue social, absentéisme, diversité. G : éthique, composition du CA, transparence, cybersécurité.",
+   "source": "II, p. 3"
+  },
+  {
+   "id": "fi-diagnostic-07-c08",
+   "recto": "Dans le temps et dans l'espace ?",
+   "verso": "Temps : évolution N / N-1. Espace : comparaison au secteur.",
+   "source": "III, p. 3",
+   "tombe": [
+    "Tombé 2026 · D1 · Q1.6",
+    "Tombé 2025 · D1 · Q1.4",
+    "Tombé 2024 · D1 · Q1.4",
+    "Tombé 2023 · D1 · Q1.5",
+    "Tombé 2022 · D1 · Q1.5",
+    "Tombé 2024 NC · D1 · Q1.5"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-07-c09",
+   "recto": "Sources internes et externes du diagnostic ?",
+   "verso": "Internes : états financiers, SIG, bilan fonctionnel, ratios, tableau de flux, annexe. Externes : étude de marché, syndicat professionnel, CCI.",
+   "source": "III, p. 3"
+  },
+  {
+   "id": "fi-diagnostic-07-c10",
+   "recto": "Les 3 points du modèle économique à étudier ?",
+   "verso": "L'offre et le positionnement face aux clients et aux fournisseurs ; la place dans le cycle de vie ; la maturité de l'organisation.",
+   "source": "III, p. 3"
+  },
+  {
+   "id": "fi-diagnostic-07-c11",
+   "recto": "Objectif général de l'analyste financier ?",
+   "verso": "Comprendre l'évolution passée par les flux ; juger l'évolution future (situation financière et environnementale) ; se rapprocher d'une norme sectorielle.",
+   "source": "III, p. 4"
+  },
+  {
+   "id": "fi-diagnostic-07-c12",
+   "recto": "Règle des 80/20 ?",
+   "verso": "20 % des causes génèrent 80 % des résultats : expliquer au moins 80 % des effets par les causes principales.",
+   "source": "III, p. 4"
+  },
+  {
+   "id": "fi-diagnostic-07-c13",
+   "recto": "Données que le décideur prend en compte ?",
+   "verso": "Objectives quantitatives (diagnostic financier, documents ESG) et subjectives ou qualitatives.",
+   "source": "III, p. 4"
+  },
+  {
+   "id": "fi-diagnostic-07-c14",
+   "recto": "Règle d'or à l'examen ?",
+   "verso": "Bien lire les questions posées et y répondre précisément.",
+   "source": "III, p. 4",
+   "tombe": [
+    "Tombé 2026 · D1 · Q1.6",
+    "Tombé 2025 · D1 · Q1.4",
+    "Tombé 2024 · D1 · Q1.4",
+    "Tombé 2023 · D1 · Q1.5",
+    "Tombé 2022 · D1 · Q1.5",
+    "Tombé 2024 NC · D1 · Q1.5"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-07-c15",
+   "recto": "Forme idéale d'un diagnostic à l'examen ?",
+   "verso": "Un rapport avec les calculs en annexe ; la longueur n'est pas un critère de qualité ; style et orthographe soignés.",
+   "source": "III, p. 4",
+   "tombe": [
+    "Tombé 2026 · D1 · Q1.6",
+    "Tombé 2025 · D1 · Q1.4",
+    "Tombé 2024 · D1 · Q1.4",
+    "Tombé 2023 · D1 · Q1.5",
+    "Tombé 2022 · D1 · Q1.5",
+    "Tombé 2024 NC · D1 · Q1.5"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-07-c16",
+   "recto": "Productivité et rendement du personnel ?",
+   "verso": "Productivité = VA / frais de personnel ; rendement = CA / frais de personnel.",
+   "source": "IV, p. 6"
+  },
+  {
+   "id": "fi-diagnostic-07-c17",
+   "recto": "Frais fixes dans le point mort de Bébé-Doux ?",
+   "verso": "ACE + impôts et taxes + frais de personnel + dotations aux amortissements.",
+   "source": "IV, p. 6"
+  },
+  {
+   "id": "fi-diagnostic-07-c18",
+   "recto": "CA qui baisse plus que le secteur : conclusion ?",
+   "verso": "L'entreprise perd des parts de marché.",
+   "source": "IV, p. 7"
+  },
+  {
+   "id": "fi-diagnostic-07-c19",
+   "recto": "Les 3 leviers de profitabilité de Bébé-Doux ?",
+   "verso": "Taux de marge (+7 points), frais généraux (−47,3 %), frais de personnel (−20,1 %).",
+   "source": "IV, p. 7"
+  },
+  {
+   "id": "fi-diagnostic-07-c20",
+   "recto": "Pourquoi la surface entretenue n'est pas un indicateur RSE ?",
+   "verso": "Elle mesure le volume d'activité ; il faut la relier à l'eau par m², au CO₂ par chantier, aux déchets valorisés.",
+   "source": "V, p. 12"
+  },
+  {
+   "id": "fi-diagnostic-07-c21",
+   "recto": "Indicateurs RSE adaptés aux espaces verts ?",
+   "verso": "Eau, valorisation des déchets verts, CO₂ des véhicules et engins, formations sécurité, part de matériel électrique.",
+   "source": "V, p. 12"
+  },
+  {
+   "id": "fi-diagnostic-07-c22",
+   "recto": "Comment la RSE améliore la performance financière ?",
+   "verso": "Moins de charges (eau), nouveaux revenus (déchets valorisés), moins d'accidents et d'arrêts (formations).",
+   "source": "V, p. 13"
+  },
+  {
+   "id": "fi-diagnostic-07-c23",
+   "recto": "Rôle de l'expert-comptable pour une TPE sans obligation RSE ?",
+   "verso": "Diagnostic RSE par un premier rapport VSME volontaire, puis accompagnement dans des actions cohérentes.",
+   "source": "V, p. 13"
+  },
+  {
+   "id": "fi-diagnostic-07-c24",
+   "recto": "Bébé-Doux : productivité N et N-1 ?",
+   "verso": "1,33 € de VA pour 1 € de frais de personnel en N, contre 1,11 € en N-1.",
+   "source": "IV, p. 6-7"
+  },
+  {
+   "id": "fi-diagnostic-07-c25",
+   "recto": "Bébé-Doux : résultat par le point mort en N ?",
+   "verso": "13 684 − 12 891 = 793 k€ (−558 en N-1).",
+   "source": "IV, p. 6"
+  },
+  {
+   "id": "fi-diagnostic-07-c26",
+   "recto": "Fleur d'érable : CA et résultat net en N ?",
+   "verso": "CA −7,45 % ; RN +20,89 % (78 891 €) ; marge nette 13,82 %.",
+   "source": "V, p. 11"
+  },
+  {
+   "id": "fi-diagnostic-07-c27",
+   "recto": "Fleur d'érable : pourquoi le BFRE augmente de 47 059 € ?",
+   "verso": "Créances clients +20 078 € et dettes d'exploitation −26 981 €.",
+   "source": "V, p. 12"
+  },
+  {
+   "id": "fi-diagnostic-07-c28",
+   "recto": "Plan type du commentaire de synthèse à l'examen ?",
+   "verso": "Une partie par axe demandé ; dans chacune : constat chiffré (N−1, secteur) → cause → conséquence → recommandation si demandée. Conclusion : points forts, points faibles, point à surveiller.",
+   "source": "III, p. 4 et corrigés 2022-2026",
+   "tombe": [
+    "Tombé 2025 · D1 · Q1.4",
+    "Tombé 2026 · D1 · Q1.6"
+   ]
+  },
+  {
+   "id": "fi-diagnostic-07-c29",
+   "recto": "Faut-il calculer des indicateurs ESG à l'examen 2027 ?",
+   "verso": "Non : les données ESG sont fournies ; on les utilise de manière qualitative pour enrichir la lecture financière (Nouveau 2027).",
+   "source": "II, p. 3"
+  },
+  {
+   "id": "fi-diagnostic-07-cj",
+   "recto": "Comment finir une analyse de la situation financière ?",
+   "verso": "Points forts, points faibles, point à surveiller, puis une conclusion d'une phrase qui répond à la question.",
+   "source": "Rapports de jury DCG 2025 et 2026"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Rédiger un diagnostic de synthèse à partir des calculs et des documents (activité et profitabilité, équilibre financier, trésorerie)",
+   "annee": 2022,
+   "dossier": 1,
+   "question": "1.5",
+   "enonce": "Rédiger un commentaire structuré sur les deux axes qui préoccupent M. Lepoix (autonomie financière et capacité de remboursement ; aptitude à produire de la trésorerie).",
+   "reponse": "Constat : taux d'endettement 7 % (secteur 17 %) et capacité de remboursement 0,59 an (secteur 1,59), en amélioration. Cause : l'entreprise s'autofinance largement (réserves accumulées). Conséquence : elle peut emprunter pour son extension et profiter de l'effet de levier. Trésorerie : le flux d'activité dépasse les investissements ; la variation du BFR prélève une part de la CAF (hausse des VMP et des créances clients). Points forts : autonomie financière, remboursement rapide, investissements autofinancés. Point faible : créances clients en hausse plus vite que les dettes fournisseurs. Point à surveiller : le BFR. Conclusion : situation financière saine, le projet d'extension peut être financé.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2022 D1 Q1.5 ; corrigé de référence : DCG UE6 2022 – Corrigé, dossier 1, Q1.5"
+  },
+  {
+   "regle": "Rédiger un diagnostic de synthèse à partir des calculs et des documents (activité et profitabilité, équilibre financier, trésorerie)",
+   "annee": 2023,
+   "dossier": 1,
+   "question": "1.5",
+   "enonce": "À partir de la base documentaire et des questions précédentes, rédiger un commentaire structuré sur les préoccupations de Mme Delmar.",
+   "reponse": "Équilibre. Constat : FRNG 1 011 000 < BFR 1 265 000, trésorerie nette −254 000. Cause : clients et stocks très élevés. Conséquence : dépendance aux concours bancaires ; le tableau de financement montre une légère amélioration (trésorerie +26 000), trop modeste ; l'endettement augmente. Activité. Constat : CA +12,5 % mais VA +1,9 %. Cause : hausse des prix d'achat. EBE +13,1 % et REX +35,8 % grâce aux charges de personnel (+4 %) ; taux de marge commerciale supérieur au secteur. Conséquence : après le RCAI, la profitabilité chute à cause des charges d'intérêts (3 fois le secteur). Points forts : croissance, marge commerciale. Points faibles : trésorerie négative, frais financiers. Point à surveiller : endettement et BFR. Conclusion : équilibre fragile, profitabilité réduite. Adaptée 2027 : sans EENE, BFR 1 245 000 et trésorerie nette −234 000.",
+   "adaptee2027": true,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2023 D1 Q1.5 ; corrigé de référence : DCG UE6 2023 – Corrigé, dossier 1, Q1.5"
+  },
+  {
+   "regle": "Rédiger un diagnostic de synthèse à partir des calculs et des documents (activité et profitabilité, équilibre financier, trésorerie)",
+   "annee": 2024,
+   "dossier": 1,
+   "question": "1.4",
+   "enonce": "À l'aide des réponses précédentes et des documents, réaliser un diagnostic financier permettant au directeur de comprendre l'évolution de la trésorerie.",
+   "reponse": "Constat : la trésorerie d'exploitation est très négative malgré un EBE positif mais faible ; trésorerie nette en baisse mais encore positive. Cause : le BFRE augmente (créances clients en hausse alors que le CA baisse, encours en hausse, dettes fournisseurs en baisse). Conséquence : le flux d'activité ne finance pas les acquisitions (matériel 151 418), financées par l'emprunt (+181 777) et en puisant dans la trésorerie (VMP et disponibilités −250 000 environ) ; nouveaux concours bancaires. Point fort : capacité à emprunter. Points faibles : délais clients, flux d'activité négatif. Point à surveiller : le compte clients et les encours de chantiers. Conclusion : la trésorerie baisse parce que l'activité en consomme ; cette situation ne peut pas durer.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2024 D1 Q1.4 ; corrigé de référence : DCG UE6 2024 – Corrigé, dossier 1, Q1.4"
+  },
+  {
+   "regle": "Rédiger un diagnostic de synthèse à partir des calculs et des documents (activité et profitabilité, équilibre financier, trésorerie)",
+   "annee": 2024,
+   "session": "2024 Nouvelle-Calédonie",
+   "dossier": 1,
+   "question": "1.5",
+   "enonce": "Proposer une analyse de la situation financière de la société CORY et de son évolution, et juger de sa capacité à réaliser un investissement.",
+   "reponse": "Constat : FRNG +48 334 (+14,17 %) malgré la baisse des dettes financières ; BFR −71 016 (−21,12 %) ; trésorerie dégagée, CBC fortement réduits. Cause : hausse des capitaux propres, meilleure maîtrise des stocks et des créances diverses. Conséquence : marge de manœuvre pour financer un investissement. Points forts : autonomie financière, trésorerie disponible, résultat positif. Point faible : endettement encore assez élevé (61 %). Point à surveiller : le niveau d'endettement si l'investissement est financé par emprunt. Conclusion : l'entreprise est en mesure de réaliser un investissement important. Calculs refaits : exacts.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2024 NC D1 Q1.5 ; corrigé de référence : DCG UE6 2024 NC – Corrigé, dossier 1, Q1.5"
+  },
+  {
+   "regle": "Rédiger un diagnostic de synthèse à partir des calculs et des documents (activité et profitabilité, équilibre financier, trésorerie)",
+   "annee": 2025,
+   "dossier": 1,
+   "question": "1.4",
+   "enonce": "Réaliser le diagnostic de BIEN-VIVRE : profitabilité et activité, équilibre financier, trésorerie.",
+   "reponse": "Activité. Constat : CA +5,16 % mais VA −5,91 %, EBE −16 %, résultat net −6,81 % ; profitabilité nette 6,70 %. Cause : consommations en hausse plus vite que le CA. Équilibre. Constat : FRNG 238 061 (+45 160), endettement 20 % (102 656 / 505 702), dettes remboursables en environ 1 an de CAF. Trésorerie. Constat : 41 437, en baisse de 18 699. Cause : le BFR (+63 859, dont BFRE +72 882) augmente plus que le FRNG. Conséquence : FNTA de 37 403 seulement. Points forts : croissance du CA, faible endettement. Points faibles : profitabilité en baisse, trésorerie en recul. Point à surveiller : le BFRE. Conclusion : la croissance n'est pas encore bien maîtrisée : elle consomme de la trésorerie.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2025 D1 Q1.4 ; corrigé de référence : DCG UE6 2025 – Corrigé, dossier 1, Q1.4"
+  },
+  {
+   "regle": "Rédiger un diagnostic de synthèse à partir des calculs et des documents (activité et profitabilité, équilibre financier, trésorerie)",
+   "annee": 2026,
+   "dossier": 1,
+   "question": "1.6",
+   "enonce": "Analyser la situation financière : activité et profitabilité, équilibre financier, trésorerie.",
+   "reponse": "Activité. Constat : marge commerciale en légère baisse, VA −7,91 %, EBE −6,76 %, résultat d'exploitation −31 %. Cause : matières consommées +14,5 % (pression des fournisseurs sur les prix), malgré la baisse des charges de personnel. Équilibre. Constat : désendettement, ratios d'endettement améliorés, FRNG +66 513 ; investissements couverts par la CAF. Trésorerie. Constat : −33 507. Cause : le BFRE (1 050 885) augmente de 114 118 (créances en hausse, dettes d'exploitation en baisse, délai fournisseurs réduit). Conséquence : FNTA presque nul (4 536). Points forts : désendettement, FRNG en hausse. Points faibles : profitabilité et trésorerie en baisse. Point à surveiller : les délais clients et fournisseurs (le délai fournisseurs du secteur est plus long). Conclusion : la dégradation vient de l'activité et du BFRE, pas de la structure financière.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du thème (Finance UE6 – Diagnostic financier – Corrigé), DCG 2026 D1 Q1.6 ; corrigé de référence : DCG UE6 2026 – Corrigé (Compta Online, non officiel), dossier 1, Q1.6"
+  }
+ ],
+ "deja_tombe_statut": "Chaque réponse type renvoie au corrigé du thème Diagnostic financier."
+}
