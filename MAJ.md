@@ -1,5 +1,7 @@
 # Verdict · mode d'emploi des mises à jour de contenu (v13)
 
+> **Depuis le 26 décembre 2026, tout se publie directement dans le dépôt GitHub `Tauwni/AgendaDCG` (dossier `public/contenu/`) : le site se met à jour tout seul. Ne passe plus par l'artefact.** Les chemins `contenu/…` ci-dessous sont dans `public/`.
+
 Verdict est l'appli de révision du DCG 2027, ouverte à toute la classe. Le **contenu** (fiches, feuilles de route, cartes, annales, corrigés) est **commun** ; la **progression** (cases cochées, planning, carnet d'erreurs, devoirs, séries) est **personnelle** et rangée dans le compte de chacun.
 
 Ce fichier dit à une conversation de Projet comment ajouter du contenu **sans jamais toucher au code**.
