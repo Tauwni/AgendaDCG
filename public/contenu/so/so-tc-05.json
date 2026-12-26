@@ -2,14 +2,116 @@
  "id": "so-tc-05",
  "matiere": "so",
  "titre": "Les contrôles de la société (AMF hors programme 2027)",
- "maj": "2026-12-18",
+ "maj": "2026-12-26",
  "lignes": [
   "so-2.3"
  ],
  "pdf": {
-  "fiche": null
+  "fiche": "contenu/pdf/so/so-tc-05-fiche.pdf"
  },
- "notions": [],
+ "notions": [
+  {
+   "terme": "Conseil de surveillance",
+   "texte": "Seul organe de contrôle permanent de la gestion.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Rapport de gestion",
+   "texte": "Rapport annuel des dirigeants sur l'exercice, l'évolution, les risques.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Rapport sur le gouvernement d'entreprise",
+   "texte": "SA, SCA : mandats, conventions, délégations, diversité (art. L. 225-37-4 C. com.).",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Déclaration de performance extra-financière",
+   "texte": "Grandes sociétés : conséquences sociales et environnementales, intégrée au rapport de gestion.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Plan de vigilance",
+   "texte": "5 000 ou 10 000 salariés : prévenir les atteintes graves aux droits humains et à l'environnement.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Seuils de nomination du CAC",
+   "texte": "2 sur 3 : 4 M€ de bilan, 8 M€ de CA HT, 50 salariés (cours ; 5 M€ / 10 M€ dans le corrigé 2025).",
+   "gras": true,
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.6",
+    "Tombé 2025 · D1 · Q1.2"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Incompatibilités du CAC",
+   "texte": "Générales, spéciales (liens familiaux), temporaires (5 ans).",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Mandat du CAC",
+   "texte": "6 exercices, nommé par l'AG.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 NC · D1 · Q1.5"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Certification",
+   "texte": "Comptes réguliers, sincères, image fidèle : sans réserve, avec réserves ou refus.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Révélation des faits délictueux",
+   "texte": "Au procureur ; sinon 5 ans et 75 000 €.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Récusation / relèvement",
+   "texte": "Demandés en justice (5 % du capital notamment).",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "AMF",
+   "texte": "Autorité des sociétés cotées : hors programme 2027.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": true
+  }
+ ],
  "feuille_de_route": {
   "seances": [
    {
@@ -137,7 +239,195 @@
    }
   ]
  },
- "cartes": [],
- "deja_tombe": [],
- "deja_tombe_statut": "Feuille de route proposée le 18/12/2026, à valider par Tony. La fiche, les cartes et « Déjà tombé » arrivent avec l'étape Chapitre."
+ "cartes": [
+  {
+   "recto": "Organe de contrôle permanent de la gestion ?",
+   "verso": "Le conseil de surveillance.",
+   "source": "Cours Ch 3 P3, I.A",
+   "id": "so-tc-05-c01"
+  },
+  {
+   "recto": "SAS : conseil de surveillance obligatoire ?",
+   "verso": "Non, seulement si les statuts le prévoient.",
+   "source": "Cours Ch 3 P3, I.A",
+   "id": "so-tc-05-c02"
+  },
+  {
+   "recto": "Petite entreprise dispensée d'info R&D : seuils ?",
+   "verso": "Ne pas dépasser 2 des 3 : 4 M€ bilan, 8 M€ CA, 50 salariés.",
+   "source": "Cours Ch 3 P3, I.B.1",
+   "id": "so-tc-05-c03"
+  },
+  {
+   "recto": "Qui présente le rapport sur le gouvernement d'entreprise ?",
+   "verso": "Le CA (SA) ou le conseil de surveillance (SA, SCA), joint au rapport de gestion.",
+   "source": "Art. L. 225-37-4 C. com.",
+   "id": "so-tc-05-c04"
+  },
+  {
+   "recto": "DPEF d'une société non cotée : seuils ?",
+   "verso": "Plus de 500 salariés et bilan ou CA > 100 M€.",
+   "source": "Cours Ch 3 P3, I.B.3",
+   "id": "so-tc-05-c05"
+  },
+  {
+   "recto": "Combien de temps la DPEF reste-t-elle en ligne ?",
+   "verso": "5 ans.",
+   "source": "Cours Ch 3 P3, I.B.3",
+   "id": "so-tc-05-c06"
+  },
+  {
+   "recto": "Plan de vigilance : sociétés concernées ?",
+   "verso": "5 000 salariés (siège en France) ou 10 000 (siège en France ou à l'étranger), filiales comprises, 2 exercices.",
+   "source": "Art. L. 225-102-3 C. com.",
+   "id": "so-tc-05-c07"
+  },
+  {
+   "recto": "Seuils de nomination obligatoire du CAC (cours) ?",
+   "verso": "2 des 3 : 4 M€ bilan, 8 M€ CA HT, 50 salariés.",
+   "source": "Cours Ch 3 P3, II.A.1",
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.6",
+    "Tombé 2025 · D1 · Q1.2"
+   ],
+   "id": "so-tc-05-c08"
+  },
+  {
+   "recto": "CAC obligatoire sous les seuils : 3 cas ?",
+   "verso": "Société contrôlante ou contrôlée ; décision du juge (associés à 10 %) ; demande d'associés à 1/3 du capital.",
+   "source": "Corrigé DCG 2020 D1 Q1.6",
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.6"
+   ],
+   "id": "so-tc-05-c09"
+  },
+  {
+   "recto": "CAC et expert-comptable de la même société ?",
+   "verso": "Impossible.",
+   "source": "Cours Ch 3 P3, II",
+   "id": "so-tc-05-c10"
+  },
+  {
+   "recto": "Le beau-frère du président peut-il être CAC ?",
+   "verso": "Non : lien familial avec une fonction sensible (incompatibilité spéciale).",
+   "source": "Cours Ch 3 P3, II.A.2",
+   "id": "so-tc-05-c11"
+  },
+  {
+   "recto": "Sanction du non-respect des incompatibilités ?",
+   "verso": "6 mois et 7 500 €.",
+   "source": "Cours Ch 3 P3, II.A.2",
+   "id": "so-tc-05-c12"
+  },
+  {
+   "recto": "Durée du mandat du CAC ?",
+   "verso": "6 exercices, renouvelable.",
+   "source": "Cours Ch 3 P3, II.A.3",
+   "tombe": [
+    "Tombé 2024 NC · D1 · Q1.5"
+   ],
+   "id": "so-tc-05-c13"
+  },
+  {
+   "recto": "CAC suppléant obligatoire quand ?",
+   "verso": "Si le titulaire est une personne physique ou une société unipersonnelle (Sapin II).",
+   "source": "Cours Ch 3 P3, II.A.3",
+   "id": "so-tc-05-c14"
+  },
+  {
+   "recto": "AG tenue sans CAC alors qu'il était obligatoire ?",
+   "verso": "Délibérations nulles.",
+   "source": "Cours Ch 3 P3, II.A.3",
+   "id": "so-tc-05-c15"
+  },
+  {
+   "recto": "Les 3 qualités des comptes certifiées ?",
+   "verso": "Régularité, sincérité, image fidèle.",
+   "source": "Cours Ch 3 P3, II.B.1",
+   "id": "so-tc-05-c16"
+  },
+  {
+   "recto": "Les 3 opinions du CAC ?",
+   "verso": "Certification sans réserve, avec réserves, refus de certifier.",
+   "source": "Cours Ch 3 P3, application corrigée",
+   "id": "so-tc-05-c17"
+  },
+  {
+   "recto": "Dirigeant qui fait obstacle aux vérifications du CAC ?",
+   "verso": "Délit d'entrave : 5 ans et 75 000 €.",
+   "source": "Cours Ch 3 P3, II.B.1",
+   "id": "so-tc-05-c18"
+  },
+  {
+   "recto": "CAC qui découvre un détournement : obligation ?",
+   "verso": "Révéler les faits délictueux au procureur ; sinon 5 ans et 75 000 €.",
+   "source": "Cours Ch 3 P3, II.B.3",
+   "id": "so-tc-05-c19"
+  },
+  {
+   "recto": "Violation du secret professionnel par le CAC ?",
+   "verso": "1 an et 15 000 €.",
+   "source": "Cours Ch 3 P3, II.B",
+   "id": "so-tc-05-c20"
+  },
+  {
+   "recto": "Rapport spécial du CAC : sur quoi ?",
+   "verso": "Les conventions réglementées.",
+   "source": "Cours Ch 3 P3, II.B.2",
+   "id": "so-tc-05-c21"
+  },
+  {
+   "recto": "Qui peut demander la récusation du CAC ?",
+   "verso": "Organe d'administration ou de direction, associés à 5 %, CSE, ministère public, AMF.",
+   "source": "Cours Ch 3 P3, II.C",
+   "id": "so-tc-05-c22"
+  },
+  {
+   "recto": "Démission du CAC : conditions ?",
+   "verso": "Motivée, non intempestive.",
+   "source": "Cours Ch 3 P3, II.C",
+   "id": "so-tc-05-c23"
+  },
+  {
+   "recto": "Mandat du CAC arrivé à terme : peut-on le remplacer ?",
+   "verso": "Oui, l'AGO nomme le nouveau ; ce n'est pas une révocation.",
+   "source": "Corrigé DCG 2024 NC D1 Q1.5",
+   "tombe": [
+    "Tombé 2024 NC · D1 · Q1.5"
+   ],
+   "id": "so-tc-05-c24"
+  },
+  {
+   "recto": "3 responsabilités du CAC ?",
+   "verso": "Civile, pénale, disciplinaire (avertissement, suspension < 5 ans, radiation).",
+   "source": "Cours Ch 3 P3, II.D",
+   "id": "so-tc-05-c25"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Obligation de nommer un CAC (SAS)",
+   "annee": 2020,
+   "dossier": 1,
+   "question": "1.6",
+   "enonce": "La SAS Les Tricots Normands (près de 280 salariés, 44 M€ de CA HT) doit-elle désigner un CAC ?",
+   "reponse": "Une SAS doit nommer un CAC si elle dépasse 2 des 3 seuils : 8 M€ de CA HT, 4 M€ de bilan, 50 salariés ; sous les seuils, c'est aussi obligatoire si elle contrôle ou est contrôlée, sur décision du juge (associés à 10 %) ou à la demande d'associés détenant 1/3 du capital. Avec 280 salariés et 44 M€ de CA, elle dépasse deux seuils : elle doit nommer un CAC."
+  },
+  {
+   "regle": "CAC obligatoire en SA",
+   "annee": 2025,
+   "dossier": 1,
+   "question": "1.2",
+   "enonce": "La SA Varfloris (254 salariés, 59,8 M€ de CA) peut-elle se passer d'un commissaire aux comptes ?",
+   "reponse": "La nomination d'un CAC est obligatoire en SA dès que 2 des 3 seuils sont dépassés (corrigé 2025 : 5 M€ de bilan, 10 M€ de CA HT, 50 salariés ; ton cours : 4 M€ et 8 M€). Avec 254 salariés et près de 60 M€ de CA, elle dépasse deux seuils : elle doit nommer un CAC. Écart de seuils à faire confirmer par ton prof."
+  },
+  {
+   "regle": "Remplacement du CAC",
+   "annee": 2024,
+   "dossier": 1,
+   "question": "1.5",
+   "enonce": "(Sujet Nouvelle-Calédonie) Le remplacement du cabinet Fiducie par le cabinet Fiaxi comme CAC de la SA Medic Group est-il juridiquement possible ?",
+   "reponse": "Les CAC sont nommés pour 6 exercices par l'AGO ; l'arrivée du terme met fin à leurs fonctions. Le mandat de Fiducie était arrivé à échéance : ce n'est pas une révocation, l'AGO pouvait choisir librement le cabinet Fiaxi. Le remplacement est donc possible."
+  }
+ ]
 }

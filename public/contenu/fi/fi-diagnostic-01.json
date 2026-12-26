@@ -2,7 +2,7 @@
  "id": "fi-diagnostic-01",
  "matiere": "fi",
  "titre": "Démarche de diagnostic financier et extra-financier",
- "maj": "2026-12-18",
+ "maj": "2026-12-26",
  "lignes": [
   "fi-1.1",
   "fi-1.2"
@@ -189,7 +189,8 @@
       "type": "exercice",
       "titre": "Correction · 2024 NC Q1.1",
       "source": "DCG UE6 2024 NC - Corrigé",
-      "duree": 5
+      "duree": 5,
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
      }
     ]
    },
@@ -243,7 +244,8 @@
       "type": "exercice",
       "titre": "Exercice (inventé, Nouveau 2027) · citer un indicateur E, un S et un G pour une PME industrielle et dire à quoi il sert",
       "source": "énoncé ci-dessous",
-      "duree": 10
+      "duree": 10,
+      "enonce": "Exercice inventé (Nouveau 2027). Pour une PME industrielle, cite un indicateur environnemental (E), un indicateur social (S) et un indicateur de gouvernance (G). Pour chacun, dis en une phrase à quoi il sert dans le diagnostic."
      },
      {
       "id": "e12",

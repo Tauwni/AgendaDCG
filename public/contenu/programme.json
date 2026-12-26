@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18",
+ "maj": "2026-12-26",
  "matieres": [
   {
    "id": "so",
@@ -401,7 +401,7 @@
        "ordre": 1,
        "ordreCours": 2,
        "vu": true,
-       "contenu": false
+       "contenu": true
       },
       {
        "id": "fs-tva-02",
@@ -762,7 +762,7 @@
        "ordre": 1,
        "ordreCours": 1,
        "vu": true,
-       "contenu": false
+       "contenu": true
       },
       {
        "id": "cp-capitaux-02",

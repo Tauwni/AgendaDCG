@@ -2,7 +2,7 @@
  "id": "fi-diagnostic-04",
  "matiere": "fi",
  "titre": "Structure financière",
- "maj": "2026-12-18",
+ "maj": "2026-12-26",
  "lignes": [
   "fi-1.4"
  ],
@@ -227,7 +227,8 @@
       "type": "exercice",
       "titre": "Correction · corrigés 2023, 2024 NC, 2024",
       "source": "corrigés officiels",
-      "duree": 22
+      "duree": 22,
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
      }
     ]
    }

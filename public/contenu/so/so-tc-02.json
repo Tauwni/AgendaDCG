@@ -2,14 +2,170 @@
  "id": "so-tc-02",
  "matiere": "so",
  "titre": "La société-contrat",
- "maj": "2026-12-18",
+ "maj": "2026-12-26",
  "lignes": [
   "so-2.1"
  ],
  "pdf": {
-  "fiche": null
+  "fiche": "contenu/pdf/so/so-tc-02-fiche.pdf"
  },
- "notions": [],
+ "notions": [
+  {
+   "terme": "Société (art. 1832 C. civ.)",
+   "texte": "Contrat entre 2 personnes ou plus (ou acte d'une seule) : apports, entreprise commune, partage du bénéfice ou de l'économie, contribution aux pertes.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Intérêt social",
+   "texte": "Intérêt propre de la société (conception moderne) ; art. 1833 C. civ. depuis la loi PACTE.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Abus de majorité",
+   "texte": "Décision des majoritaires contraire à l'intérêt social, prise pour les favoriser au détriment des minoritaires.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Abus de minorité",
+   "texte": "Blocage par les minoritaires d'une décision essentielle à la société.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Vices du consentement",
+   "texte": "Erreur, dol, violence (art. 1130 C. civ.).",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Capacité commerciale",
+   "texte": "Exigée dans la SNC, la SCS et pour les commandités de SCA.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2026 · D2 · Q2.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Affectio societatis",
+   "texte": "Volonté de collaborer sur un pied d'égalité à l'œuvre commune.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Apport en nature",
+   "texte": "Bien autre que l'argent, intégralement libéré à la constitution ; commissaire aux apports selon la forme.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Commissaire aux apports",
+   "texte": "Évalue les apports en nature ; écarté à l'unanimité = responsabilité solidaire 5 ans.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Apport en industrie",
+   "texte": "Travail ou savoir-faire ; hors capital ; interdit en SA.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Bien commun",
+   "texte": "Acquis à titre onéreux pendant le mariage ; apport soumis à information ou autorisation du conjoint.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Revendication de la qualité d'associé",
+   "texte": "Droit du conjoint pour la moitié des parts sociales.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Capital social",
+   "texte": "Apports en numéraire et en nature ; ne pas confondre avec les capitaux propres.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Clause léonine",
+   "texte": "Clause qui donne tout le bénéfice à un associé, en exclut un, ou répartit les pertes sur un seul : interdite.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Contribution aux pertes",
+   "texte": "Rapports associés-société ; limitée aux apports dans les sociétés de capitaux.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Obligation aux dettes",
+   "texte": "Rapports associés-tiers ; indéfinie, solidaire ou conjointe dans les sociétés de personnes.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.4",
+    "Tombé 2026 · D2 · Q2.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Nullité relative / absolue",
+   "texte": "Relative : protège une personne, confirmable. Absolue : intérêt général, tout intéressé. Prescription 3 ans.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  }
+ ],
  "feuille_de_route": {
   "seances": [
    {
@@ -192,7 +348,234 @@
    }
   ]
  },
- "cartes": [],
- "deja_tombe": [],
- "deja_tombe_statut": "Feuille de route proposée le 18/12/2026, à valider par Tony. La fiche, les cartes et « Déjà tombé » arrivent avec l'étape Chapitre."
+ "cartes": [
+  {
+   "recto": "Les 5 éléments de l'art. 1832 C. civ. ?",
+   "verso": "Associés, apports, entreprise commune, partage du résultat, contribution aux pertes (+ affectio societatis).",
+   "source": "Cours Ch 2, V",
+   "id": "so-tc-02-c01"
+  },
+  {
+   "recto": "Conception moderne de l'intérêt social ?",
+   "verso": "Intérêt propre de la société, au-delà des associés, qui concilie les parties prenantes et assure sa pérennité.",
+   "source": "Cours Ch 2, III.A",
+   "id": "so-tc-02-c02"
+  },
+  {
+   "recto": "Où l'intérêt social est-il écrit depuis 2019 ?",
+   "verso": "Art. 1833 C. civ. (loi PACTE), sans être défini.",
+   "source": "Cours Ch 2, III.A",
+   "id": "so-tc-02-c03"
+  },
+  {
+   "recto": "Dirigeant qui agit contre l'intérêt social : sanction ?",
+   "verso": "Faute de gestion = juste motif de révocation.",
+   "source": "Cours Ch 2, III.B",
+   "id": "so-tc-02-c04"
+  },
+  {
+   "recto": "Abus de majorité : définition et sanction ?",
+   "verso": "Décision des majoritaires contraire à l'intérêt social, pour les favoriser au détriment des minoritaires ; nullité de la décision (et dommages-intérêts).",
+   "source": "Cours Ch 2, III.C ; corrigé 2023",
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.3"
+   ],
+   "id": "so-tc-02-c05"
+  },
+  {
+   "recto": "Abus de minorité : exemple et sanction du juge ?",
+   "verso": "Vote contre une augmentation de capital vitale ; le juge peut nommer un mandataire qui vote à la place.",
+   "source": "Cours Ch 2, III.C",
+   "id": "so-tc-02-c06"
+  },
+  {
+   "recto": "Les 4 conditions du dol ?",
+   "verso": "Manœuvres ou dissimulation, intention de tromper, élément déterminant, pour provoquer le consentement.",
+   "source": "Cours Ch 2, IV.A",
+   "id": "so-tc-02-c07"
+  },
+  {
+   "recto": "Mineur émancipé : peut-il être associé de SNC ?",
+   "verso": "Seulement s'il a obtenu la capacité commerciale du juge des tutelles.",
+   "source": "Cours Ch 2, V.A.3.b",
+   "id": "so-tc-02-c08"
+  },
+  {
+   "recto": "Curatelle : apports qui exigent l'assistance du curateur ?",
+   "verso": "Fonds de commerce, immeuble, instruments financiers non cotés, et tout apport qui modifie le patrimoine.",
+   "source": "Cours Ch 2, IV.B.2",
+   "id": "so-tc-02-c09"
+  },
+  {
+   "recto": "Expert-comptable associé de SNC ?",
+   "verso": "Non : incompatibilité, pas de capacité commerciale.",
+   "source": "Cours Ch 2, V.A.3.a",
+   "id": "so-tc-02-c10"
+  },
+  {
+   "recto": "Libération des apports en numéraire en SARL ?",
+   "verso": "1/5 à la constitution, solde dans les 5 ans de l'immatriculation.",
+   "source": "Cours Ch 2, V.B.1",
+   "id": "so-tc-02-c11"
+  },
+  {
+   "recto": "Libération des apports en numéraire en SA ?",
+   "verso": "La moitié à la constitution, solde dans les 5 ans de l'immatriculation.",
+   "source": "Cours Ch 2, V.B.1",
+   "id": "so-tc-02-c12"
+  },
+  {
+   "recto": "Délai de dépôt des fonds et déblocage ?",
+   "verso": "8 jours ; retrait sur certificat du greffier constatant l'immatriculation.",
+   "source": "Cours Ch 2, V.B.1",
+   "id": "so-tc-02-c13"
+  },
+  {
+   "recto": "Apport en nature en pleine propriété : garanties dues ?",
+   "verso": "Garantie d'éviction et des vices cachés.",
+   "source": "Cours Ch 2, V.B.2",
+   "id": "so-tc-02-c14"
+  },
+  {
+   "recto": "Associés qui écartent l'évaluation du commissaire aux apports : risque ?",
+   "verso": "Responsabilité solidaire pendant 5 ans envers les tiers sur la valeur retenue (et pénale).",
+   "source": "Cours Ch 2, V.B.2.c",
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.3"
+   ],
+   "id": "so-tc-02-c15"
+  },
+  {
+   "recto": "SARL : CAA évitable à quelles conditions ?",
+   "verso": "Aucun apport > 30 000 €, total ≤ moitié du capital, unanimité.",
+   "source": "Corrigé DCG 2022 D1 Q1.3",
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.3"
+   ],
+   "id": "so-tc-02-c16"
+  },
+  {
+   "recto": "Part de l'apporteur en industrie, sans clause ?",
+   "verso": "Celle de l'associé qui a le moins apporté.",
+   "source": "Cours Ch 2, V.B.3",
+   "id": "so-tc-02-c17"
+  },
+  {
+   "recto": "Bien commun apporté à une SARL : obligation ?",
+   "verso": "Informer le conjoint et le justifier dans l'acte ; sinon nullité de l'apport (2 ans).",
+   "source": "Cours Ch 2, V.B.4 ; corrigé 2023",
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.1"
+   ],
+   "id": "so-tc-02-c18"
+  },
+  {
+   "recto": "Biens communs dont l'apport exige l'autorisation du conjoint ?",
+   "verso": "Fonds de commerce, immeuble, parts sociales.",
+   "source": "Cours Ch 2, V.B.4",
+   "id": "so-tc-02-c19"
+  },
+  {
+   "recto": "Conjoint d'un apporteur en SARL : droit ?",
+   "verso": "Revendiquer la qualité d'associé pour la moitié des parts (agrément opposable s'il le fait après l'apport).",
+   "source": "Cours Ch 2, V.B.4.b",
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.1"
+   ],
+   "id": "so-tc-02-c20"
+  },
+  {
+   "recto": "Apport d'un bien commun à une SAS par un seul époux ?",
+   "verso": "Seul l'apporteur est associé ; dividendes communs.",
+   "source": "Cours Ch 2, V.B.4.b",
+   "id": "so-tc-02-c21"
+  },
+  {
+   "recto": "Capitaux propres = ?",
+   "verso": "Capital + réserves + report à nouveau ± résultat de l'exercice.",
+   "source": "Cours Ch 2, V.B.5",
+   "id": "so-tc-02-c22"
+  },
+  {
+   "recto": "Clause léonine ?",
+   "verso": "Clause qui attribue tout le bénéfice à un associé, en exclut un, ou met toutes les pertes sur un seul : interdite.",
+   "source": "Cours Ch 2, V.D-E",
+   "id": "so-tc-02-c23"
+  },
+  {
+   "recto": "Obligation aux dettes solidaire : effet ?",
+   "verso": "Le créancier poursuit un associé pour le tout ; celui-ci a une action récursoire contre les autres.",
+   "source": "Cours Ch 2, V.E",
+   "tombe": [
+    "Tombé 2026 · D2 · Q2.1"
+   ],
+   "id": "so-tc-02-c24"
+  },
+  {
+   "recto": "SCM, A 80 %, B 20 %, dette 15 000 € : qui paie quoi ?",
+   "verso": "Conjointe : A 12 000 €, B 3 000 €.",
+   "source": "Cours Ch 2, exemple SCM Tex",
+   "id": "so-tc-02-c25"
+  },
+  {
+   "recto": "Vice du consentement dans une SARL : nullité ?",
+   "verso": "Non, sauf si tous les associés fondateurs sont atteints ; délai 3 ans.",
+   "source": "Cours Ch 2, VI.A.1",
+   "id": "so-tc-02-c26"
+  },
+  {
+   "recto": "Nullité de société : effet rétroactif ?",
+   "verso": "Non, elle ne vaut que pour l'avenir ; régularisation possible jusqu'au jugement.",
+   "source": "Cours Ch 2, VI.B",
+   "id": "so-tc-02-c27"
+  },
+  {
+   "recto": "Nullité absolue : qui peut agir ?",
+   "verso": "Toute personne ayant un intérêt légitime (créancier) et le ministère public ; 3 ans.",
+   "source": "Cours Ch 2, VI.A.1",
+   "id": "so-tc-02-c28"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Évaluation de l'apport en nature par un commissaire aux apports",
+   "annee": 2022,
+   "dossier": 1,
+   "question": "1.3",
+   "enonce": "SARL SK Mobility, capital 10 000 €, apport d'un véhicule évalué 6 000 € sans commissaire aux apports. Fallait-il en désigner un ?",
+   "reponse": "Dans une SARL, les apports en nature sont évalués par un commissaire aux apports, sauf si aucun apport ne dépasse 30 000 €, que leur total ne dépasse pas la moitié du capital et que les associés sont unanimes. Ici l'apport de 6 000 € dépasse la moitié du capital (5 000 €) : le commissaire aux apports était obligatoire."
+  },
+  {
+   "regle": "Abus de majorité et intérêt social",
+   "annee": 2023,
+   "dossier": 1,
+   "question": "1.3",
+   "enonce": "Le gérant majoritaire veut faire augmenter sa rémunération en AGO alors que la société est en difficulté (document : Cass. 15 janvier 2020). A-t-il raison de ne pas s'inquiéter ?",
+   "reponse": "La rémunération du gérant est votée à la majorité, le gérant associé votant. Mais une décision prise pour favoriser les majoritaires, contraire à l'intérêt social apprécié au regard de la situation financière, est un abus de majorité, sanctionné par la nullité (et des dommages-intérêts). Patrick Vertou obtiendra le vote, mais la société étant en difficulté, la décision risque d'être annulée : il a tort de ne pas s'inquiéter."
+  },
+  {
+   "regle": "Apport d'un bien commun",
+   "annee": 2023,
+   "dossier": 3,
+   "question": "3.1",
+   "enonce": "Paul, marié sous le régime légal, apporte 10 000 € d'épargne du couple à la SARL BioTech sans avoir prévenu son mari. Quelle procédure, quels risques ?",
+   "reponse": "Sous la communauté réduite aux acquêts, l'épargne acquise pendant le mariage est un bien commun. Son apport à une société à parts sociales exige d'informer le conjoint et de le justifier dans l'acte ; l'autorisation n'est exigée que pour un immeuble, un fonds de commerce ou des parts sociales. Paul doit donc informer son mari ; sinon celui-ci pourra demander la nullité de l'apport dans les 2 ans. Informé, le mari pourra revendiquer la qualité d'associé pour la moitié des parts."
+  },
+  {
+   "regle": "Responsabilité limitée des associés de SAS",
+   "annee": 2024,
+   "dossier": 1,
+   "question": "1.4",
+   "enonce": "Les associés de la SAS RORR craignent de payer personnellement un redressement URSSAF et le salaire d'un secrétaire. Crainte fondée ?",
+   "reponse": "Dans une SAS, les associés ne supportent les pertes qu'à concurrence de leurs apports (art. L. 227-1 C. com.) et ne répondent pas des dettes sociales. C'est la société RORR qui paiera : la crainte des associés n'est pas fondée."
+  },
+  {
+   "regle": "Nombre d'associés et obligation aux dettes (note à critiquer)",
+   "annee": 2026,
+   "dossier": 2,
+   "question": "2.1",
+   "enonce": "Corriger la note de Léonie Dubois sur la SNC (« on peut la créer seul », « responsabilité indéfinie et conjointe », « le gérant engage la société au-delà de l'objet »).",
+   "reponse": "Une SNC suppose au moins deux associés (pas de SNC unipersonnelle). Les associés répondent des dettes indéfiniment et solidairement, pas conjointement : un créancier peut réclamer tout à un seul associé, qui se retourne ensuite contre les autres. Le gérant de SNC n'engage la société que dans la limite de l'objet social (à voir au thème SNC). Corrigé non officiel (proposition Compta Online)."
+  }
+ ]
 }

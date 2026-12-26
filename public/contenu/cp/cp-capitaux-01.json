@@ -1,0 +1,619 @@
+{
+ "id": "cp-capitaux-01",
+ "matiere": "cp",
+ "titre": "Constitution de la société : apports et libération",
+ "maj": "2026-12-26",
+ "lignes": [
+  "cp-3.1-cap"
+ ],
+ "pdf": {
+  "fiche": "contenu/pdf/cp/cp-capitaux-01-fiche.pdf"
+ },
+ "notions": [
+  {
+   "terme": "Apport en numéraire",
+   "texte": "Apport d'argent. Libéré d'au moins 50 % à la constitution en SA et SAS, 20 % en SARL ; solde dans les 5 ans.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.1",
+    "Tombé 2024 NC · D2 · Q2.2"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Apport en nature",
+   "texte": "Apport d'un bien (machine, local, brevet, titres, créance). Libéré en totalité dès la constitution.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.1",
+    "Tombé 2024 NC · D2 · Q2.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Apport en industrie",
+   "texte": "Apport d'un savoir-faire. Interdit en SA, autorisé en SARL et SAS ; il n'entre pas dans le capital et ses titres sont inaliénables.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Commissaire aux apports (CAA)",
+   "texte": "Il évalue les apports en nature dans un rapport annexé aux statuts. Obligatoire en SA ; dispense possible en SARL et SAS si chaque bien ≤ 30 000 € et total ≤ 50 % du capital.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Libération",
+   "texte": "Versement réel de l'apport à la société, après l'appel des fonds.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.1",
+    "Tombé 2024 NC · D2 · Q2.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Versement anticipé",
+   "texte": "Un associé verse tout son apport sans attendre les appels suivants : compte 4564.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 NC · D2 · Q2.3",
+    "Tombé 2024 NC · D2 · Q2.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Actionnaire retardataire",
+   "texte": "Il verse sa part en retard : la société peut lui facturer des intérêts (763) et des frais (708).",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Actionnaire défaillant",
+   "texte": "Il refuse de verser malgré la mise en demeure (4566) : la société peut vendre ses actions.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Frais de constitution",
+   "texte": "Frais engagés pour créer la société : en charges (méthode de référence) ou à l'actif en 2011, amortis sur 5 ans maximum sans prorata.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.3",
+    "Tombé 2024 NC · D2 · Q2.5",
+    "Tombé 2024 NC · D2 · Q2.6"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Compte d'attente (471)",
+   "texte": "Reçoit l'écart quand une créance apportée sous sa valeur nominale est enregistrée à sa valeur nominale.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Apport de dettes",
+   "texte": "La société reprend les dettes de l'apporteur : apport net = biens − dettes reprises.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 NC · D2 · Q2.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  }
+ ],
+ "feuille_de_route": {
+  "seances": [
+   {
+    "num": 1,
+    "titre": "Séance 1 · semaine · 1 h · Règles",
+    "etapes": [
+     {
+      "id": "e1",
+      "type": "cours",
+      "titre": "Lire · apports, commissaire aux apports, libération, versement anticipé, défaillants, frais, créances et dettes",
+      "source": "cours Ch 1 p. 1-3",
+      "duree": 25
+     },
+     {
+      "id": "e2",
+      "type": "fiche",
+      "titre": "Définitions · apport en numéraire, en nature, en industrie ; versement anticipé ; retardataire, défaillant",
+      "source": "fiche Ch 1, parties I à IV",
+      "duree": 10
+     },
+     {
+      "id": "e3",
+      "type": "fiche",
+      "titre": "Chiffres · libération par forme de société, dispense de commissaire aux apports",
+      "source": "fiche Ch 1, parties I et II",
+      "duree": 10
+     },
+     {
+      "id": "e4",
+      "type": "fiche",
+      "titre": "Règle · frais de constitution et dividendes",
+      "source": "fiche Ch 1, partie V",
+      "duree": 10
+     },
+     {
+      "id": "e5",
+      "type": "cartes",
+      "titre": "Rappel à vide · tableau de libération et règle des frais",
+      "source": "feuille blanche",
+      "duree": 5
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "titre": "Séance 2 · semaine · 1 h · Écritures types",
+    "etapes": [
+     {
+      "id": "e6",
+      "type": "fiche",
+      "titre": "Écriture type · promesse, appel, virements pour ordre, versement (JALIBER, LIBERTAR)",
+      "source": "fiche Ch 1, partie II",
+      "duree": 20
+     },
+     {
+      "id": "e7",
+      "type": "fiche",
+      "titre": "Écriture type · versement anticipé (MARC)",
+      "source": "fiche Ch 1, partie III",
+      "duree": 10
+     },
+     {
+      "id": "e8",
+      "type": "fiche",
+      "titre": "Écriture type · actionnaire défaillant (MARCEL)",
+      "source": "fiche Ch 1, partie IV",
+      "duree": 20
+     },
+     {
+      "id": "e9",
+      "type": "fiche",
+      "titre": "Écriture type · apports de créances et de dettes",
+      "source": "fiche Ch 1, partie VI",
+      "duree": 10
+     }
+    ]
+   },
+   {
+    "num": 3,
+    "titre": "Séance 3 · week-end · 3 h · Exercices",
+    "etapes": [
+     {
+      "id": "e10",
+      "type": "fiche",
+      "titre": "Écriture type · frais de constitution, en charges ou à l'actif",
+      "source": "fiche Ch 1, partie V",
+      "duree": 10
+     },
+     {
+      "id": "e11",
+      "type": "annale",
+      "titre": "Exercice (annale) · 2024 D1 Q1.1-1.4, SAS LoSOUDtiX (~5,2 pts)",
+      "source": "DCG UE10 2024 - Sujet, dossier 1",
+      "duree": 47,
+      "pdf": "contenu/pdf/cp/cp-capitaux-x2024d1.pdf",
+      "corrige": "contenu/pdf/cp/cp-capitaux-01-corrige.pdf",
+      "lignes": [
+       "cp-3.1-cap"
+      ]
+     },
+     {
+      "id": "e12",
+      "type": "exercice",
+      "titre": "Correction · 2024 D1 Q1.1-1.4",
+      "source": "corrigé du chapitre",
+      "duree": 15,
+      "corrige": "contenu/pdf/cp/cp-capitaux-01-corrige.pdf"
+     },
+     {
+      "id": "e13",
+      "type": "annale",
+      "titre": "Exercice (annale) · 2024 NC D2 Q2.1-2.6, SAS ÉNERGÉTIC (~5,6 pts)",
+      "source": "DCG UE10 2024 NC - Sujet, dossier 2",
+      "duree": 50,
+      "pdf": "contenu/pdf/cp/cp-capitaux-x2024ncd2.pdf",
+      "corrige": "contenu/pdf/cp/cp-capitaux-01-corrige.pdf",
+      "lignes": [
+       "cp-3.1-cap"
+      ]
+     },
+     {
+      "id": "e14",
+      "type": "exercice",
+      "titre": "Correction · 2024 NC D2 Q2.1-2.6",
+      "source": "corrigé du chapitre",
+      "duree": 15,
+      "corrige": "contenu/pdf/cp/cp-capitaux-01-corrige.pdf"
+     },
+     {
+      "id": "e15",
+      "type": "exercice",
+      "titre": "Exercice du prof · BARBAT : anticipation, retard, défaillance",
+      "source": "cours p. 14, TOP EXO 1",
+      "duree": 30,
+      "enonce": "BARBAT SA est créée le 01/01/N avec un capital en numéraire de 1 000 000 € (actions de 100 €). Statuts signés le 01/01/N ; minimum légal appelé le 05/01/N, à verser le 10/01/N. 01/05/N : appel de 25 % du capital, à verser le 01/06/N. ROBERT (500 actions) se libère de tout son apport. TOPELEC (1 000 actions) ne verse que le 01/07/N ; on lui facture 20 € HT de frais et 100 € d'intérêts. KEVIN (800 actions) ne verse rien malgré une mise en demeure : ses actions sont vendues le 15/07/N à M. GALLOIT pour 62 000 € (3e quart compris). Le 20/07/N, on lui facture 20 € HT de frais et 180 € d'intérêts ; le 25/07/N, on lui verse le solde. 01/05/N+1 : appel du reste, versé sans problème le 01/06/N+1. 1) Comptabilise la promesse, l'appel et le versement du minimum légal. 2) Comptabilise les autres écritures. 3) Calcule le résultat de KEVIN.",
+      "corrige": "contenu/pdf/cp/cp-capitaux-01-corrige.pdf",
+      "lignes": [
+       "cp-3.1-cap"
+      ]
+     },
+     {
+      "id": "e16",
+      "type": "exercice",
+      "titre": "Correction · BARBAT",
+      "source": "corrigé du chapitre",
+      "duree": 15,
+      "corrige": "contenu/pdf/cp/cp-capitaux-01-corrige.pdf"
+     }
+    ]
+   },
+   {
+    "num": 4,
+    "titre": "Séance 4 · semaine · 1 h · Exercice court et impact",
+    "etapes": [
+     {
+      "id": "e17",
+      "type": "exercice",
+      "titre": "Exercice du prof · CREA Q1-2 : apport d'une créance et de dettes",
+      "source": "cours p. 15, TOP EXO 3",
+      "duree": 30,
+      "enonce": "Le 15/05/N, la SA CREA est créée avec 80 000 actions de 100 €. M. CREA apporte : éléments incorporels 800 000 €, mobilier et matériel de bureau 500 000 €, marchandises 400 000 €, créance client de nominal 1 200 000 € apportée à 1 000 000 €, dettes fournisseurs 700 000 €, terrain 750 000 €, construction 2 250 000 €, espèces 1 000 000 €. Les autres actionnaires apportent 2 000 000 € en espèces. Le capital est libéré du minimum légal, mais M. CREA verse la totalité de ses apports. Frais : droits d'enregistrement 500 €, honoraires 2 000 €, publicité légale 200 €, selon la méthode de référence. 1) Quelle est la répartition du capital et la part de M. CREA ? 2) Enregistre la constitution.",
+      "corrige": "contenu/pdf/cp/cp-capitaux-01-corrige.pdf",
+      "lignes": [
+       "cp-3.1-cap"
+      ]
+     },
+     {
+      "id": "e18",
+      "type": "exercice",
+      "titre": "Impact sur le bilan et le compte de résultat · bilan de création, frais en charges ou à l'actif",
+      "source": "cours p. 10-11, application démonstrative Q4",
+      "duree": 20,
+      "enonce": "Le 1/1/N, quatre amis créent une SAS (actions de 100 €) : A apporte 50 000 €, B un fourgon de 28 000 €, C un PC de 2 000 €, D 20 000 €. Seul le minimum légal est appelé et versé. Publicité de création : 2 000 €, facture du 5/1/N payée fin de mois, comptabilisée pour maximiser le résultat (TVA ignorée). Établis le bilan au 05/01/N, puis dis ce qui change si les frais sont passés en charges.",
+      "corrige": "contenu/pdf/cp/cp-capitaux-01-corrige.pdf",
+      "lignes": [
+       "cp-3.1-cap",
+       "cp-5.1"
+      ]
+     },
+     {
+      "id": "e19",
+      "type": "cartes",
+      "titre": "Rappel à vide · cartes du chapitre",
+      "source": "cartes",
+      "duree": 10
+     }
+    ]
+   }
+  ]
+ },
+ "cartes": [
+  {
+   "id": "cp-capitaux-01-c01",
+   "recto": "Qu'est-ce qu'un apport en nature ?",
+   "verso": "L'apport d'un bien autre que de l'argent : machine, local, brevet, fonds de commerce, titres, créance.",
+   "source": "Cours p. 1",
+   "tombe": [
+    "Tombé 2024 NC · D2 · Q2.1"
+   ]
+  },
+  {
+   "id": "cp-capitaux-01-c02",
+   "recto": "Que comprend le capital social ?",
+   "verso": "Les apports en numéraire et les apports en nature. Pas les apports en industrie.",
+   "source": "Cours p. 1",
+   "tombe": [
+    "Tombé 2024 NC · D2 · Q2.2"
+   ]
+  },
+  {
+   "id": "cp-capitaux-01-c03",
+   "recto": "Apport en industrie : dans quelles sociétés ?",
+   "verso": "Autorisé en SARL et en SAS, interdit en SA.",
+   "source": "Cours p. 1"
+  },
+  {
+   "id": "cp-capitaux-01-c04",
+   "recto": "Quels droits donne un apport en industrie ?",
+   "verso": "Des parts, une part des bénéfices et le vote en AG ; les titres sont inaliénables.",
+   "source": "Cours p. 1"
+  },
+  {
+   "id": "cp-capitaux-01-c05",
+   "recto": "Commissaire aux apports : quel est son rôle ?",
+   "verso": "Évaluer les apports en nature dans un rapport annexé aux statuts.",
+   "source": "Cours p. 1"
+  },
+  {
+   "id": "cp-capitaux-01-c06",
+   "recto": "SARL ou SAS : quand la dispense de commissaire aux apports est-elle possible ?",
+   "verso": "Si aucun bien ne dépasse 30 000 € ET si le total des biens ne dépasse pas 50 % du capital.",
+   "source": "Cours p. 1"
+  },
+  {
+   "id": "cp-capitaux-01-c07",
+   "recto": "SARL : machine de 35 000 €, four de 5 000 €, 60 000 € en argent. CAA obligatoire ?",
+   "verso": "Oui : la machine dépasse 30 000 €.",
+   "source": "Cours p. 1"
+  },
+  {
+   "id": "cp-capitaux-01-c08",
+   "recto": "Libération minimale du numéraire à la constitution d'une SA ou d'une SAS ?",
+   "verso": "50 %.",
+   "source": "Cours p. 2",
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.1"
+   ]
+  },
+  {
+   "id": "cp-capitaux-01-c09",
+   "recto": "Libération minimale du numéraire à la constitution d'une SARL ?",
+   "verso": "20 %.",
+   "source": "Cours p. 2"
+  },
+  {
+   "id": "cp-capitaux-01-c10",
+   "recto": "Délai pour libérer le solde du numéraire ?",
+   "verso": "5 ans après l'immatriculation au RCS, en une ou plusieurs fois.",
+   "source": "Cours p. 2"
+  },
+  {
+   "id": "cp-capitaux-01-c11",
+   "recto": "Quand libérer un apport en nature ?",
+   "verso": "En totalité dès la constitution.",
+   "source": "Cours p. 2",
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.1"
+   ]
+  },
+  {
+   "id": "cp-capitaux-01-c12",
+   "recto": "Écriture : promesse d'apport ?",
+   "verso": "Débit 45611 et 45615 ; crédit 1011.",
+   "source": "Cours p. 3",
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.1"
+   ]
+  },
+  {
+   "id": "cp-capitaux-01-c13",
+   "recto": "Écriture : appel du minimum à la constitution ?",
+   "verso": "Débit 45621 (appelé) et 109 (non appelé) ; crédit 45615. Puis 1011 / 1012.",
+   "source": "Cours p. 4",
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.1"
+   ]
+  },
+  {
+   "id": "cp-capitaux-01-c14",
+   "recto": "Écriture : appel d'un quart suivant ?",
+   "verso": "Débit 45621 ; crédit 109. Puis 1011 / 1012.",
+   "source": "Cours p. 4",
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.4",
+    "Tombé 2024 NC · D2 · Q2.4"
+   ]
+  },
+  {
+   "id": "cp-capitaux-01-c15",
+   "recto": "Écriture : versement des fonds appelés ?",
+   "verso": "Débit 512 ; crédit 45621. Puis 1012 / 1013.",
+   "source": "Cours p. 4",
+   "tombe": [
+    "Tombé 2024 NC · D2 · Q2.4"
+   ]
+  },
+  {
+   "id": "cp-capitaux-01-c16",
+   "recto": "Piège : 45621 ou 45625 ?",
+   "verso": "45621 en SA et SAS ; 45625 en SARL et autres sociétés.",
+   "source": "Cours p. 3"
+  },
+  {
+   "id": "cp-capitaux-01-c17",
+   "recto": "Quel compte pour un versement anticipé ?",
+   "verso": "4564 Associés – versements anticipés : crédité à l'avance, débité à l'appel suivant.",
+   "source": "Cours p. 2 et 5",
+   "tombe": [
+    "Tombé 2024 NC · D2 · Q2.3",
+    "Tombé 2024 NC · D2 · Q2.4"
+   ]
+  },
+  {
+   "id": "cp-capitaux-01-c18",
+   "recto": "Quels comptes pour les intérêts de retard et les frais refacturés ?",
+   "verso": "763 pour les intérêts, 708 pour les frais (avec 44571).",
+   "source": "Cours p. 2",
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.4"
+   ]
+  },
+  {
+   "id": "cp-capitaux-01-c19",
+   "recto": "Que peut faire la société face à un actionnaire défaillant ?",
+   "verso": "Mise en demeure, intérêts et frais, puis vente de ses actions.",
+   "source": "Cours p. 2"
+  },
+  {
+   "id": "cp-capitaux-01-c20",
+   "recto": "Écriture : un défaillant ne verse pas sa part de l'appel ?",
+   "verso": "Débit 512 (reçu des autres) et 4566 (sa part) ; crédit 45621.",
+   "source": "Cours p. 6"
+  },
+  {
+   "id": "cp-capitaux-01-c21",
+   "recto": "Méthode de référence pour les frais de constitution ?",
+   "verso": "L'inscription en charges.",
+   "source": "Cours p. 2",
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.3",
+    "Tombé 2024 NC · D2 · Q2.5"
+   ]
+  },
+  {
+   "id": "cp-capitaux-01-c22",
+   "recto": "Frais de constitution à l'actif : compte et amortissement ?",
+   "verso": "2011, amorti en linéaire sur 5 ans maximum, sans prorata temporis.",
+   "source": "Cours p. 3",
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.3",
+    "Tombé 2024 NC · D2 · Q2.6"
+   ]
+  },
+  {
+   "id": "cp-capitaux-01-c23",
+   "recto": "Frais de constitution non amortis : peut-on verser un dividende ?",
+   "verso": "Non, sauf si les réserves libres couvrent les frais non encore amortis.",
+   "source": "Cours p. 3",
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.3"
+   ]
+  },
+  {
+   "id": "cp-capitaux-01-c24",
+   "recto": "Créance de 230 000 € apportée pour 200 000 €, enregistrée au nominal : où va l'écart ?",
+   "verso": "30 000 € au crédit du 471 Compte d'attente.",
+   "source": "Cours p. 7"
+  },
+  {
+   "id": "cp-capitaux-01-c25",
+   "recto": "Immeuble de 5 000 000 € apporté avec un emprunt de 1 000 000 € : quel apport net ?",
+   "verso": "4 000 000 € : le bien moins la dette reprise.",
+   "source": "Cours p. 8",
+   "tombe": [
+    "Tombé 2024 NC · D2 · Q2.1"
+   ]
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Constitution avec libération partielle",
+   "annee": 2024,
+   "dossier": 1,
+   "question": "1.1",
+   "enonce": "Évaluer et comptabiliser dans le journal de la SAS LoSOUDtiX les opérations du 10 janvier 2023 (numéraire 900 000 €, terrain 100 000 €, minimum légal, fonds chez le notaire).",
+   "reponse": "Nature libérée à 100 % : 100 000 €. Numéraire libéré à 50 % : 450 000 €. Appelé : 550 000 € ; non appelé : 450 000 €. Promesse : débit 45611 100 000 et 45615 900 000, crédit 1011 1 000 000. Appel : débit 45621 550 000 et 109 450 000, crédit 45611 100 000 et 45615 900 000 ; virement 1011 / 1012 550 000. Libération : débit 211 100 000 et 4671 450 000, crédit 45621 550 000 ; virement 1012 / 1013 550 000.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du chapitre 1 (Constitution : corrigé des exercices), DCG 2024 D1 Q1.1"
+  },
+  {
+   "regle": "Bilan de création",
+   "annee": 2024,
+   "dossier": 1,
+   "question": "1.2",
+   "enonce": "Présenter le bilan de LoSOUDtiX après les écritures du 10 janvier 2023.",
+   "reponse": "Actif : capital souscrit – non appelé 450 000, terrains 100 000, notaire 450 000. Passif : capital 1 000 000 (dont versé 550 000). Total : 1 000 000 € de chaque côté.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du chapitre 1 (Constitution : corrigé des exercices), DCG 2024 D1 Q1.2"
+  },
+  {
+   "regle": "Frais de constitution",
+   "annee": 2024,
+   "dossier": 1,
+   "question": "1.3",
+   "enonce": "Exposer les traitements comptables de la facture du notaire, leurs conséquences, et la méthode retenue.",
+   "reponse": "Frais de constitution de 3 270 € HT. En charges (méthode de référence) : tout pèse sur le premier résultat, les dividendes restent possibles. À l'actif (2011) : charge étalée sur 5 ans maximum (654 € par an), pas de dividende avant amortissement complet sauf réserves libres suffisantes. La société suit les méthodes de référence : elle passe les frais en charges.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du chapitre 1 (Constitution : corrigé des exercices), DCG 2024 D1 Q1.3"
+  },
+  {
+   "regle": "Appel d'un quart et actionnaire retardataire",
+   "annee": 2024,
+   "dossier": 1,
+   "question": "1.4",
+   "enonce": "Évaluer et comptabiliser l'appel d'un quart du numéraire du 1er novembre 2023 et le versement en retard de Gers Logistic (100 € d'intérêts).",
+   "reponse": "Appel : 900 000 × 25 % = 225 000 €. Débit 45621, crédit 109 ; virement 1011 / 1012. Le 30/11 : débit 512 200 000 et 4566 25 000, crédit 45621 225 000 ; virement 1012 / 1013 200 000. Le 12/12 : débit 512 25 100, crédit 4566 25 000 et 763 100 ; virement 1012 / 1013 25 000.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du chapitre 1 (Constitution : corrigé des exercices), DCG 2024 D1 Q1.4"
+  },
+  {
+   "regle": "Apport en nature net des dettes",
+   "annee": 2024,
+   "session": "2024 Nouvelle-Calédonie",
+   "dossier": 2,
+   "question": "2.1",
+   "enonce": "Identifier la nature des apports de monsieur Haïb et évaluer leur montant.",
+   "reponse": "Apport en nature, net des dettes reprises : 50 000 + 15 000 + 10 000 + 5 000 + 5 000 − 25 000 − 10 000 = 50 000 €.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du chapitre 1 (Constitution : corrigé des exercices), DCG 2024 NC D2 Q2.1"
+  },
+  {
+   "regle": "Capital et apports en numéraire",
+   "annee": 2024,
+   "session": "2024 Nouvelle-Calédonie",
+   "dossier": 2,
+   "question": "2.2",
+   "enonce": "Déterminer le capital de la SAS ÉNERGÉTIC, puis les apports en numéraire et le nombre d'actions de chacun.",
+   "reponse": "Capital : 37 500 (1011) + 162 500 (1013) = 200 000 €, soit 2 000 actions. Nature : 50 000 € (500 actions). Numéraire : 150 000 € (1 500 actions), dont Aux Délices d'Émilie 40 000 € (400) et les autres 110 000 € (1 100).",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du chapitre 1 (Constitution : corrigé des exercices), DCG 2024 NC D2 Q2.2"
+  },
+  {
+   "regle": "Versement anticipé",
+   "annee": 2024,
+   "session": "2024 Nouvelle-Calédonie",
+   "dossier": 2,
+   "question": "2.3",
+   "enonce": "Calculer la fraction du numéraire appelée, le nombre d'actions de monsieur Klein et l'intérêt d'un versement anticipé.",
+   "reponse": "Appelé : 150 000 − 75 000 = 75 000 €, soit la moitié. Le 4564 (10 000 €) est la moitié non appelée de son apport : N × 100 × ½ = 10 000, donc 200 actions. La société dispose plus tôt de trésorerie pour démarrer.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du chapitre 1 (Constitution : corrigé des exercices), DCG 2024 NC D2 Q2.3"
+  },
+  {
+   "regle": "Appel et libération avec versement anticipé",
+   "annee": 2024,
+   "session": "2024 Nouvelle-Calédonie",
+   "dossier": 2,
+   "question": "2.4",
+   "enonce": "Reconstituer les écritures d'appel et de libération de juin 2023.",
+   "reponse": "Quart appelé : 37 500 €. 1/06 : débit 45621, crédit 109 ; virement 1011 / 1012. 30/06 : débit 512 32 500 et 4564 5 000, crédit 45621 37 500 ; virement 1012 / 1013 37 500.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du chapitre 1 (Constitution : corrigé des exercices), DCG 2024 NC D2 Q2.4"
+  },
+  {
+   "regle": "Méthode de référence des frais de constitution",
+   "annee": 2024,
+   "session": "2024 Nouvelle-Calédonie",
+   "dossier": 2,
+   "question": "2.5",
+   "enonce": "Dire si la SAS ÉNERGÉTIC a opté pour la méthode de référence pour ses frais de constitution.",
+   "reponse": "Non. Les 5 000 € figurent au compte 2011, donc à l'actif, alors que la méthode de référence est l'inscription en charges (PCG, art. 212-9).",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du chapitre 1 (Constitution : corrigé des exercices), DCG 2024 NC D2 Q2.5"
+  },
+  {
+   "regle": "Amortissement des frais et effet sur le résultat",
+   "annee": 2024,
+   "session": "2024 Nouvelle-Calédonie",
+   "dossier": 2,
+   "question": "2.6",
+   "enonce": "Comptabiliser l'inventaire des frais de constitution et comparer l'effet des deux méthodes sur le résultat 2023.",
+   "reponse": "5 000 / 5 = 1 000 € : débit 68111, crédit 28011. En charges, le résultat 2023 baisse de 5 000 € ; à l'actif, il ne baisse que de 1 000 €. L'activation étale donc la charge sur 5 ans.",
+   "adaptee2027": false,
+   "renvoi": "Corrigé du chapitre 1 (Constitution : corrigé des exercices), DCG 2024 NC D2 Q2.6"
+  }
+ ],
+ "deja_tombe_statut": "Chaque réponse type renvoie au corrigé du chapitre."
+}

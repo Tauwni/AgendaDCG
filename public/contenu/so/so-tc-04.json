@@ -2,14 +2,128 @@
  "id": "so-tc-04",
  "matiere": "so",
  "titre": "Le fonctionnement : dirigeants et associés",
- "maj": "2026-12-18",
+ "maj": "2026-12-26",
  "lignes": [
   "so-2.3"
  ],
  "pdf": {
-  "fiche": null
+  "fiche": "contenu/pdf/so/so-tc-04-fiche.pdf"
  },
- "notions": [],
+ "notions": [
+  {
+   "terme": "Représentant légal",
+   "texte": "Seul habilité à représenter la société envers les tiers.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Dirigeant de fait",
+   "texte": "Personne non mandatée qui dirige effectivement ; responsable comme un dirigeant de droit.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Clause limitative de pouvoirs",
+   "texte": "Inopposable aux tiers ; sa violation justifie la révocation.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D2 · Q2.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Dépassement de l'objet social",
+   "texte": "Engage la société de capitaux (sauf tiers de mauvaise foi), pas la société de personnes.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D2 · Q2.1",
+    "Tombé 2024 · D1 · Q1.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Responsabilité civile du dirigeant",
+   "texte": "Faute (gestion, statuts, loi), préjudice, lien de causalité.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.3",
+    "Tombé 2021 · D5 · Q5.2",
+    "Tombé 2022 · D3 · Q3.2"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Action ut singuli",
+   "texte": "Action sociale exercée par un ou des associés pour réparer le préjudice de la société.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.3",
+    "Tombé 2021 · D5 · Q5.2",
+    "Tombé 2022 · D3 · Q3.2"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Faute séparable des fonctions",
+   "texte": "Intentionnelle, d'une particulière gravité, incompatible avec les fonctions : condition de la responsabilité envers les tiers.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Cumul mandat social / contrat de travail",
+   "texte": "Emploi effectif, fonctions distinctes, subordination.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Expertise de gestion",
+   "texte": "Expert désigné en justice sur une ou plusieurs opérations (SARL : 1/10 du capital).",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Quorum",
+   "texte": "Capital minimum présent ou représenté pour délibérer ; absent des sociétés de personnes.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Majorité absolue / relative",
+   "texte": "Absolue : moitié des voix + 1. Relative : majorité des voix émises.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "AGO / AGE",
+   "texte": "AGO : décisions courantes et approbation annuelle des comptes. AGE : modification des statuts.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  }
+ ],
  "feuille_de_route": {
   "seances": [
    {
@@ -204,7 +318,262 @@
    }
   ]
  },
- "cartes": [],
- "deja_tombe": [],
- "deja_tombe_statut": "Feuille de route proposée le 18/12/2026, à valider par Tony. La fiche, les cartes et « Déjà tombé » arrivent avec l'étape Chapitre."
+ "cartes": [
+  {
+   "recto": "Dirigeant de fait : définition ?",
+   "verso": "Personne non mandatée qui exerce une activité positive de direction dans des fonctions déterminantes ; responsable comme un dirigeant de droit.",
+   "source": "Cours Ch 3 P2, I.A.2",
+   "id": "so-tc-04-c01"
+  },
+  {
+   "recto": "Représentant légal de la SA classique ?",
+   "verso": "Le directeur général (PDG en cas de cumul), et les DG délégués.",
+   "source": "Cours Ch 3 P2, I.A.3",
+   "id": "so-tc-04-c02"
+  },
+  {
+   "recto": "Représentant légal de la SA moderne ?",
+   "verso": "Le président du directoire (ou DG unique).",
+   "source": "Cours Ch 3 P2, I.A.3",
+   "id": "so-tc-04-c03"
+  },
+  {
+   "recto": "Dirigeants obligatoirement personnes physiques ?",
+   "verso": "Gérant de SARL, président du CA, DG, DGD, président et membres du directoire.",
+   "source": "Cours Ch 3 P2, I.B.1",
+   "id": "so-tc-04-c04"
+  },
+  {
+   "recto": "Mineur non émancipé gérant d'EURL : conditions ?",
+   "verso": "Autorisation des représentants légaux, objet non commercial, actes d'administration seulement (loi du 15 juin 2010).",
+   "source": "Cours Ch 3 P2, I.B.2",
+   "id": "so-tc-04-c05"
+  },
+  {
+   "recto": "Mineur émancipé gérant associé de SNC ?",
+   "verso": "Oui s'il a la capacité commerciale accordée par le juge des tutelles.",
+   "source": "Cours Ch 3 P2, I.B.2",
+   "id": "so-tc-04-c06"
+  },
+  {
+   "recto": "Majeur sous curatelle dirigeant ?",
+   "verso": "Non, dans aucune forme (tableau du cours).",
+   "source": "Cours Ch 3 P2, I.B.2",
+   "id": "so-tc-04-c07"
+  },
+  {
+   "recto": "Expert-comptable dirigeant de société commerciale ?",
+   "verso": "Possible depuis 2010 (plus d'incompatibilité).",
+   "source": "Cours Ch 3 P2, I.B.3",
+   "id": "so-tc-04-c08"
+  },
+  {
+   "recto": "Publicité de la nomination d'un dirigeant ?",
+   "verso": "Avis JAL, dépôt au greffe (RCS), BODACC.",
+   "source": "Cours Ch 3 P2, I.C",
+   "id": "so-tc-04-c09"
+  },
+  {
+   "recto": "SARL : acte hors objet social, tiers de bonne foi ?",
+   "verso": "La société est engagée.",
+   "source": "Cours Ch 3 P2, I.D",
+   "tombe": [
+    "Tombé 2022 · D2 · Q2.1"
+   ],
+   "id": "so-tc-04-c10"
+  },
+  {
+   "recto": "SNC : acte hors objet social ?",
+   "verso": "La société n'est pas engagée (pouvoirs dans la limite de l'objet).",
+   "source": "Cours Ch 3 P2, I.D",
+   "id": "so-tc-04-c11"
+  },
+  {
+   "recto": "Clause limitative de pouvoirs : effet envers les tiers ?",
+   "verso": "Inopposable ; sa violation peut justifier la révocation.",
+   "source": "Cours Ch 3 P2, application Galicier",
+   "tombe": [
+    "Tombé 2022 · D2 · Q2.1"
+   ],
+   "id": "so-tc-04-c12"
+  },
+  {
+   "recto": "Tiers de mauvaise foi : la publication des statuts suffit-elle ?",
+   "verso": "Non.",
+   "source": "Cours Ch 3 P2, I.D",
+   "id": "so-tc-04-c13"
+  },
+  {
+   "recto": "3 conditions de la responsabilité civile du dirigeant ?",
+   "verso": "Faute (gestion, statuts, loi), préjudice, lien de causalité.",
+   "source": "Cours Ch 3 P2, I.E.1",
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.3",
+    "Tombé 2022 · D3 · Q3.2"
+   ],
+   "id": "so-tc-04-c14"
+  },
+  {
+   "recto": "Action ut singuli : qui ?",
+   "verso": "Un associé, ou un groupe d'associés (SA, SARL ; 5 % du capital selon les corrigés), pour la société.",
+   "source": "Cours Ch 3 P2 ; corrigés 2020-2022",
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.3",
+    "Tombé 2021 · D5 · Q5.2",
+    "Tombé 2022 · D3 · Q3.2"
+   ],
+   "id": "so-tc-04-c15"
+  },
+  {
+   "recto": "Action individuelle de l'associé : condition ?",
+   "verso": "Un préjudice personnel distinct de celui de la société.",
+   "source": "Corrigé DCG 2021 D5 Q5.2",
+   "tombe": [
+    "Tombé 2021 · D5 · Q5.2"
+   ],
+   "id": "so-tc-04-c16"
+  },
+  {
+   "recto": "Faute séparable des fonctions : 3 critères ?",
+   "verso": "Intentionnelle, particulièrement grave, incompatible avec l'exercice normal des fonctions.",
+   "source": "Cass. com., 20 mai 2003",
+   "id": "so-tc-04-c17"
+  },
+  {
+   "recto": "Responsabilité fiscale du dirigeant ?",
+   "verso": "Manœuvres frauduleuses ou manquements graves et répétés rendant impossible le recouvrement : il paie les impôts de la société.",
+   "source": "Cours Ch 3 P2, I.E.2",
+   "id": "so-tc-04-c18"
+  },
+  {
+   "recto": "Cumul mandat social et contrat de travail : conditions ?",
+   "verso": "Emploi effectif, fonctions distinctes, subordination.",
+   "source": "Corrigé DCG 2024 D2 Q2.3",
+   "tombe": [
+    "Tombé 2024 · D2 · Q2.3"
+   ],
+   "id": "so-tc-04-c19"
+  },
+  {
+   "recto": "Causes de cessation des fonctions ?",
+   "verso": "Terme, décès, limite d'âge, perte d'une qualité, démission, révocation.",
+   "source": "Cours Ch 3 P2, I.F",
+   "id": "so-tc-04-c20"
+  },
+  {
+   "recto": "Expertise de gestion en SARL : seuil et objet ?",
+   "verso": "1/10 du capital ; une ou plusieurs opérations identifiées.",
+   "source": "Corrigé DCG 2023 D1 Q1.1",
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.1"
+   ],
+   "id": "so-tc-04-c21"
+  },
+  {
+   "recto": "Droit d'alerte de l'associé ?",
+   "verso": "Interpeller le dirigeant sur des faits qui menacent la continuité de l'exploitation.",
+   "source": "Cours Ch 3 P2, II.A.1",
+   "id": "so-tc-04-c22"
+  },
+  {
+   "recto": "Amortissement du capital ?",
+   "verso": "Remboursement du nominal des titres avant liquidation.",
+   "source": "Cours Ch 3 P2, II.A.2",
+   "id": "so-tc-04-c23"
+  },
+  {
+   "recto": "Usufruitier de parts : vote minimum ?",
+   "verso": "L'affectation des résultats.",
+   "source": "Cours Ch 3 P2, II.B.1",
+   "id": "so-tc-04-c24"
+  },
+  {
+   "recto": "Quorum dans une SNC ?",
+   "verso": "Pas de quorum dans les sociétés de personnes.",
+   "source": "Cours Ch 3 P2, II.B.2",
+   "id": "so-tc-04-c25"
+  },
+  {
+   "recto": "Majorité absolue / relative ?",
+   "verso": "Absolue : moitié des voix + 1. Relative : majorité des voix émises.",
+   "source": "Cours Ch 3 P2, II.B.2",
+   "id": "so-tc-04-c26"
+  },
+  {
+   "recto": "AGO obligatoire dans toutes les sociétés ?",
+   "verso": "Oui, l'AGO annuelle d'approbation des comptes.",
+   "source": "Cours Ch 3 P2, II.B.3",
+   "id": "so-tc-04-c27"
+  },
+  {
+   "recto": "Changer la dénomination sociale : quelle assemblée ?",
+   "verso": "L'AGE (modification des statuts).",
+   "source": "Cours Ch 3 P2, II.B.4",
+   "id": "so-tc-04-c28"
+  },
+  {
+   "recto": "Polimair : 2 000 parts, majorité absolue = ?",
+   "verso": "1 001 parts.",
+   "source": "Cours Ch 3 P2, application Polimair",
+   "id": "so-tc-04-c29"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Réparation du préjudice causé par le dirigeant",
+   "annee": 2020,
+   "dossier": 1,
+   "question": "1.3",
+   "enonce": "Le DG de la SAS Les Tricots Normands, révoqué, est poursuivi pour abus de biens sociaux (préjudice de 30 000 €). Conditions de réparation du préjudice de la SAS ?",
+   "reponse": "La responsabilité civile du dirigeant suppose une faute (violation de la loi, des statuts ou faute de gestion), un préjudice et un lien de causalité. Le préjudice de la société se répare par l'action sociale : ut universi par le président, ou ut singuli par un associé ou un groupe d'associés. La faute étant une infraction poursuivie par le parquet, la société peut se porter partie civile. Ici l'ABS est une violation de la loi : la SAS, représentée par son président, se constituera partie civile pour obtenir réparation."
+  },
+  {
+   "regle": "Responsabilité civile du DG engagée par les actionnaires",
+   "annee": 2021,
+   "dossier": 5,
+   "question": "5.2",
+   "enonce": "Le DG de la SA a repris seul un cautionnement sans autorisation du CA. Les actionnaires peuvent-ils engager sa responsabilité civile ?",
+   "reponse": "Il faut une faute, un préjudice et un lien de causalité. Les actionnaires agissent pour leur préjudice personnel s'il est distinct de celui de la société, ou pour la société par l'action ut singuli (seul ou à 5 % du capital). Le DG a commis une faute, mais le cautionnement non autorisé est inopposable à la société : pas de préjudice, donc pas de responsabilité."
+  },
+  {
+   "regle": "Pouvoirs du gérant de SARL, clause limitative",
+   "annee": 2022,
+   "dossier": 2,
+   "question": "2.1",
+   "enonce": "La gérante a passé une commande au-delà du seuil statutaire de 10 000 € sans l'accord des associés. La SARL est-elle engagée ?",
+   "reponse": "Le gérant de SARL a les pouvoirs les plus étendus ; la société est engagée même hors objet social envers les tiers de bonne foi, et les clauses limitatives sont inopposables aux tiers. Sonia Kacem a violé les statuts, mais la SARL SK Mobility est engagée par la commande."
+  },
+  {
+   "regle": "Fondement de la responsabilité du président de SAS",
+   "annee": 2022,
+   "dossier": 3,
+   "question": "3.2",
+   "enonce": "La présidente n'a pas assuré un bien, causant un préjudice à la SAS. Sur quel fondement les associés peuvent-ils agir ?",
+   "reponse": "Responsabilité civile du président envers la société : faute (loi, statuts, gestion), lien de causalité, préjudice. Les associés exercent l'action sociale : ut singuli par un associé sans seuil, ou par un groupe d'au moins 5 % du capital. Ne pas assurer constitue une faute de gestion qui cause un préjudice : les associés peuvent agir par l'action sociale ut singuli."
+  },
+  {
+   "regle": "Expertise de gestion",
+   "annee": 2023,
+   "dossier": 1,
+   "question": "1.1",
+   "enonce": "Rémi Le Quintrec, 800 parts sur 5 000, peut-il obtenir la désignation d'un expert sur la gestion de la SARL ?",
+   "reponse": "Les associés représentant au moins 1/10 du capital peuvent demander en justice un expert chargé d'un rapport sur une ou plusieurs opérations de gestion. Rémi détient 16 % du capital : il peut l'obtenir, mais seulement pour des opérations identifiées, pas pour toute la situation financière."
+  },
+  {
+   "regle": "Engagement de la SAS par le président",
+   "annee": 2024,
+   "dossier": 1,
+   "question": "1.1",
+   "enonce": "La SAS est-elle engagée par le contrat de travail signé par son président pour embaucher un secrétaire ?",
+   "reponse": "Le président de SAS représente la société ; elle est engagée par ses actes même hors objet social, sauf tiers qui savait ou ne pouvait ignorer le dépassement ; les limitations statutaires sont inopposables aux tiers. L'embauche d'un secrétaire est un acte de gestion courante conforme à l'objet : la SAS est engagée."
+  },
+  {
+   "regle": "Cumul mandat social et contrat de travail",
+   "annee": 2024,
+   "dossier": 2,
+   "question": "2.3",
+   "enonce": "La nouvelle présidente de la SAS RORR peut-elle conclure un contrat de travail avec la société ?",
+   "reponse": "Le cumul est possible si le contrat correspond à un emploi effectif, si les fonctions et rémunérations sont nettement séparées de celles du mandat et si le salarié est subordonné à la société. Fatia animerait des ateliers (emploi réel, distinct) et n'est pas majoritaire : elle peut conclure ce contrat de travail."
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "id": "fi-diagnostic-05",
  "matiere": "fi",
  "titre": "Tableaux de flux",
- "maj": "2026-12-18",
+ "maj": "2026-12-26",
  "lignes": [
   "fi-1.5"
  ],
@@ -259,7 +259,8 @@
       "type": "exercice",
       "titre": "Correction · corrigés 2021 et 2023",
       "source": "corrigés officiels",
-      "duree": 30
+      "duree": 30,
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
      },
      {
       "id": "e11",

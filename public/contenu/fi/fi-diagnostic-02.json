@@ -2,7 +2,7 @@
  "id": "fi-diagnostic-02",
  "matiere": "fi",
  "titre": "Analyse de l'activité",
- "maj": "2026-12-18",
+ "maj": "2026-12-26",
  "lignes": [
   "fi-1.2"
  ],
@@ -246,7 +246,8 @@
       "type": "exercice",
       "titre": "Correction · corrigés 2020, 2021, 2025",
       "source": "corrigés officiels",
-      "duree": 28
+      "duree": 28,
+      "corrige": "contenu/pdf/fi/fi-diagnostic-corrige.pdf"
      }
     ]
    },

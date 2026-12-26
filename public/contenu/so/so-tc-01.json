@@ -2,15 +2,86 @@
  "id": "so-tc-01",
  "matiere": "so",
  "titre": "La notion de société",
- "maj": "2026-12-18",
+ "maj": "2026-12-26",
  "lignes": [
   "so-1",
   "so-3.2"
  ],
  "pdf": {
-  "fiche": null
+  "fiche": "contenu/pdf/so/so-tc-01-fiche.pdf"
  },
- "notions": [],
+ "notions": [
+  {
+   "terme": "Personne morale",
+   "texte": "Groupement doté de la personnalité juridique, titulaire de droits et d'obligations distincts de ceux de ses membres.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Société de capitaux / de personnes",
+   "texte": "Capitaux : seul le capital compte (SA, SAS). Personnes : la personne des associés compte plus (SNC). SARL : hybride.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Groupement à but non lucratif",
+   "texte": "Association, syndicat, congrégation, fondation : pas de partage de bénéfices.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Société d'économie mixte",
+   "texte": "Forme commerciale, apports publics (majoritaires) et privés : SETE.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Sources du droit des sociétés",
+   "texte": "Externes (directives, règlements européens) ; internes formelles (codes, lois, ordonnances) et informelles (jurisprudence, doctrine).",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Confusion des patrimoines",
+   "texte": "Entrepreneur individuel classique : tous ses biens répondent de toutes ses dettes (résidence principale insaisissable).",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "EIRL",
+   "texte": "Patrimoine affecté à l'activité, responsabilité limitée aux biens affectés (2010). Statut à vérifier avec le prof (loi du 14 février 2022).",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Choix de la forme sociale",
+   "texte": "Selon le pouvoir, la responsabilité, la souplesse, l'entrée au capital, le financement.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  }
+ ],
  "feuille_de_route": {
   "seances": [
    {
@@ -120,7 +191,184 @@
    }
   ]
  },
- "cartes": [],
- "deja_tombe": [],
- "deja_tombe_statut": "Feuille de route proposée le 18/12/2026, à valider par Tony. La fiche, les cartes et « Déjà tombé » arrivent avec l'étape Chapitre."
+ "cartes": [
+  {
+   "recto": "Qu'est-ce qui distingue une société d'une association ?",
+   "verso": "Le but lucratif : la société partage bénéfices ou économies ; l'association peut faire des bénéfices mais ne les partage pas.",
+   "source": "Cours Ch 1, I.A",
+   "id": "so-tc-01-c01"
+  },
+  {
+   "recto": "Société civile ou commerciale : le critère ?",
+   "verso": "L'activité : civile (ex. SCM) ou commerciale/industrielle, régie par le Code de commerce (SA, SARL).",
+   "source": "Cours Ch 1, I.A.2",
+   "id": "so-tc-01-c02"
+  },
+  {
+   "recto": "Société de capitaux : définition et exemples ?",
+   "verso": "Seul le capital apporté compte : SA, SAS.",
+   "source": "Cours Ch 1, I.A.2",
+   "id": "so-tc-01-c03"
+  },
+  {
+   "recto": "Société de personnes : définition et exemple ?",
+   "verso": "La personne des associés compte plus que le capital : SNC.",
+   "source": "Cours Ch 1, I.A.2",
+   "id": "so-tc-01-c04"
+  },
+  {
+   "recto": "Pourquoi la SARL est-elle dite hybride ?",
+   "verso": "Elle est à la fois société de capitaux et société de personnes.",
+   "source": "Cours Ch 1, I.A.2",
+   "id": "so-tc-01-c05"
+  },
+  {
+   "recto": "Citez les 4 groupements privés à but non lucratif.",
+   "verso": "Association, syndicat, congrégation, fondation.",
+   "source": "Cours Ch 1, I.A.2.b",
+   "id": "so-tc-01-c06"
+  },
+  {
+   "recto": "Fondation : définition ?",
+   "verso": "Groupement auquel des personnes consacrent des biens (dons, legs) pour une action culturelle, scientifique, de bienfaisance (Fondation Abbé-Pierre).",
+   "source": "Cours Ch 1, I.A.2.b",
+   "id": "so-tc-01-c07"
+  },
+  {
+   "recto": "Société d'économie mixte : caractéristiques ?",
+   "verso": "Forme de société commerciale, apports publics et privés, apports publics majoritaires par principe (SETE).",
+   "source": "Cours Ch 1, I.C",
+   "id": "so-tc-01-c08"
+  },
+  {
+   "recto": "Groupement d'intérêt public : texte et objet ?",
+   "verso": "Loi du 17 mai 2011 ; personnes publiques (entre elles ou avec des privées) exerçant ensemble une activité d'intérêt général à but non lucratif.",
+   "source": "Cours Ch 1, I.C",
+   "id": "so-tc-01-c09"
+  },
+  {
+   "recto": "Principale source externe du droit des sociétés ?",
+   "verso": "Les directives européennes (harmonisation), après le traité de Rome du 25 mars 1957 (liberté d'établissement).",
+   "source": "Cours Ch 1, II.A",
+   "id": "so-tc-01-c10"
+  },
+  {
+   "recto": "Que contient le Livre II du Code de commerce ?",
+   "verso": "Les sociétés commerciales (SARL, SA, SNC, SCS, SCA, SAS), le GIE, le pénal, les commissaires aux comptes.",
+   "source": "Cours Ch 1, II.B.1",
+   "id": "so-tc-01-c11"
+  },
+  {
+   "recto": "Où trouve-t-on les règles communes à toutes les sociétés ?",
+   "verso": "Dans le Code civil (avec la société civile et la société en participation).",
+   "source": "Cours Ch 1, II.B.1",
+   "id": "so-tc-01-c12"
+  },
+  {
+   "recto": "Sources informelles du droit des sociétés ?",
+   "verso": "La jurisprudence et la doctrine.",
+   "source": "Cours Ch 1, II.B.2",
+   "id": "so-tc-01-c13"
+  },
+  {
+   "recto": "Date de création de la SARL ?",
+   "verso": "Loi du 7 mars 1925.",
+   "source": "Cours Ch 1, III.A.2",
+   "id": "so-tc-01-c14"
+  },
+  {
+   "recto": "Dates de la SAS et de la SASU ?",
+   "verso": "SAS : 1994 ; SASU : 1999.",
+   "source": "Cours Ch 1, III.A.2",
+   "id": "so-tc-01-c15"
+  },
+  {
+   "recto": "Ordonnance du 18 septembre 2000 : apport ?",
+   "verso": "Refonte en un nouveau Code de commerce : 1 800 articles, 9 livres.",
+   "source": "Cours Ch 1, III.B.1",
+   "id": "so-tc-01-c16"
+  },
+  {
+   "recto": "Entrepreneur individuel classique : quel risque patrimonial ?",
+   "verso": "Confusion des patrimoines : tous ses biens répondent de toutes ses dettes, sauf la résidence principale (insaisissable).",
+   "source": "Cours Ch 1, IV.A",
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.1"
+   ],
+   "id": "so-tc-01-c17"
+  },
+  {
+   "recto": "Intérêt de l'EIRL (cours) ?",
+   "verso": "Patrimoine affecté : responsabilité limitée aux biens affectés à l'activité.",
+   "source": "Cours Ch 1, IV.A",
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.1"
+   ],
+   "id": "so-tc-01-c18"
+  },
+  {
+   "recto": "5 raisons de passer en société ?",
+   "verso": "Patrimoine, protection sociale, fiscalité, financement, transmission.",
+   "source": "Cours Ch 1, IV.B",
+   "id": "so-tc-01-c19"
+  },
+  {
+   "recto": "Entreprendre seul et être dirigeant : quelles formes ?",
+   "verso": "EURL, SASU (SELARLU, SELASU pour les professions libérales).",
+   "source": "Cours Ch 1, IV.C",
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.1"
+   ],
+   "id": "so-tc-01-c20"
+  },
+  {
+   "recto": "Pouvoir réparti également entre associés : quelle forme ?",
+   "verso": "La SNC.",
+   "source": "Cours Ch 1, IV.C",
+   "id": "so-tc-01-c21"
+  },
+  {
+   "recto": "Forme la plus souple ?",
+   "verso": "La SAS : fonctionnement aménagé librement dans les statuts.",
+   "source": "Cours Ch 1, IV.C",
+   "id": "so-tc-01-c22"
+  },
+  {
+   "recto": "Forme au financement le plus facile ?",
+   "verso": "La SA : emprunts, marchés financiers, offre au public de titres.",
+   "source": "Cours Ch 1, IV.C",
+   "id": "so-tc-01-c23"
+  },
+  {
+   "recto": "Mise en société d'une EI : 2 façons pour le fonds ?",
+   "verso": "Apport en nature contre des titres, ou cession à la société.",
+   "source": "Cours Ch 1, IV.D",
+   "id": "so-tc-01-c24"
+  },
+  {
+   "recto": "Commissaire aux apports pour la mise en société d'une EI ?",
+   "verso": "Plus obligatoire depuis la loi Sapin II.",
+   "source": "Cours Ch 1, IV.D",
+   "id": "so-tc-01-c25"
+  },
+  {
+   "recto": "Piège : la micro-entreprise est-elle une forme juridique ?",
+   "verso": "Non : ce n'est pas une forme d'organisation juridique de l'entreprise.",
+   "source": "Corrigé DCG 2022 D1 Q1.1",
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.1"
+   ],
+   "id": "so-tc-01-c26"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Choix d'une structure pour entreprendre seul",
+   "annee": 2022,
+   "dossier": 1,
+   "question": "1.1",
+   "enonce": "Sonia Kacem veut entreprendre seule mais se laisser la possibilité d'avoir des associés plus tard. Présenter les possibilités et proposer la forme la plus adaptée.",
+   "reponse": "Pour entreprendre seul, l'entrepreneur peut rester entrepreneur individuel (patrimoines confondus, sauf la résidence principale insaisissable), adopter l'EIRL (patrimoine affecté ; plus possible depuis la loi du 14 février 2022, réponse actualisée acceptée) ou créer une société unipersonnelle, personne morale distincte : EURL ou SASU. Sonia veut pouvoir accueillir des associés : la société (EURL ou SASU) est la forme la plus adaptée."
+  }
+ ]
 }

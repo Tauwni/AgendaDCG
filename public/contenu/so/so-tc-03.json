@@ -2,14 +2,105 @@
  "id": "so-tc-03",
  "matiere": "so",
  "titre": "La naissance de la société",
- "maj": "2026-12-18",
+ "maj": "2026-12-26",
  "lignes": [
   "so-2.2"
  ],
  "pdf": {
-  "fiche": null
+  "fiche": "contenu/pdf/so/so-tc-03-fiche.pdf"
  },
- "notions": [],
+ "notions": [
+  {
+   "terme": "Immatriculation",
+   "texte": "Au RCS (RNE) : donne la personnalité morale.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.5"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Statuts",
+   "texte": "Écrit qui matérialise le contrat de société ; 6 mentions obligatoires.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Prorogation",
+   "texte": "Unanimité (ou majorité de modification des statuts) ; consultation 1 an avant le terme (art. 1844-6 C. civ.).",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Avis de constitution",
+   "texte": "Dans un JAL du département du siège, avant l'immatriculation.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.2"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "BODACC",
+   "texte": "Avis inséré par le greffier dans les 8 jours de l'immatriculation.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.5"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Dénomination sociale",
+   "texte": "Nom de la société, suivi de sa forme, disponible et licite.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Siège social",
+   "texte": "Direction administrative : nationalité, formalités, tribunal compétent.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Spécialité statutaire",
+   "texte": "Le représentant agit dans les limites de l'objet social.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Société en formation",
+   "texte": "Constituée, pas encore immatriculée ; ceux qui agissent sont tenus solidairement et indéfiniment (art. L. 210-6 C. com.).",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Reprise des engagements",
+   "texte": "État annexé, mandat (non général), décision des associés ; effet rétroactif.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  }
+ ],
  "feuille_de_route": {
   "seances": [
    {
@@ -128,7 +219,214 @@
    }
   ]
  },
- "cartes": [],
- "deja_tombe": [],
- "deja_tombe_statut": "Feuille de route proposée le 18/12/2026, à valider par Tony. La fiche, les cartes et « Déjà tombé » arrivent avec l'étape Chapitre."
+ "cartes": [
+  {
+   "recto": "Quand la société acquiert-elle la personnalité morale ?",
+   "verso": "À son immatriculation au RCS (RNE).",
+   "source": "Cours Ch 3 P1, I",
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.5"
+   ],
+   "id": "so-tc-03-c01"
+  },
+  {
+   "recto": "Statuts notariés obligatoires quand ?",
+   "verso": "Apport d'un immeuble ou d'un droit au bail de plus de 12 ans.",
+   "source": "Cours Ch 3 P1, I.A",
+   "id": "so-tc-03-c02"
+  },
+  {
+   "recto": "Les 6 mentions obligatoires des statuts ?",
+   "verso": "Forme, dénomination, durée, siège, objet, capital (et sa répartition).",
+   "source": "Cours Ch 3 P1, I.A",
+   "id": "so-tc-03-c03"
+  },
+  {
+   "recto": "Durée maximale d'une société ?",
+   "verso": "99 ans, prorogeable.",
+   "source": "Cours Ch 3 P1, I.A",
+   "id": "so-tc-03-c04"
+  },
+  {
+   "recto": "Prorogation : majorité et délai de consultation ?",
+   "verso": "Unanimité (ou majorité de modification des statuts si prévue) ; consultation 1 an au moins avant l'expiration.",
+   "source": "Art. 1844-6 C. civ.",
+   "id": "so-tc-03-c05"
+  },
+  {
+   "recto": "Statuts à enregistrer aux impôts : quand et dans quel délai ?",
+   "verso": "Dans le mois, si apport d'un fonds de commerce ou d'un immeuble, ou statuts notariés.",
+   "source": "Cours Ch 3 P1, I.A",
+   "id": "so-tc-03-c06"
+  },
+  {
+   "recto": "Contenu de l'avis de constitution ?",
+   "verso": "Identification de la société, associés indéfiniment responsables, dirigeants.",
+   "source": "Cours Ch 3 P1, I.B.1",
+   "tombe": [
+    "Tombé 2022 · D1 · Q1.2"
+   ],
+   "id": "so-tc-03-c07"
+  },
+  {
+   "recto": "Ordre : avis au JAL et demande d'immatriculation ?",
+   "verso": "Avis après la signature des statuts et avant la demande d'immatriculation.",
+   "source": "Cours Ch 3 P1, application LEMBDA",
+   "id": "so-tc-03-c08"
+  },
+  {
+   "recto": "Pièces de la demande d'immatriculation (4 au moins) ?",
+   "verso": "Statuts, attestation JAL, nomination des dirigeants, attestation de dépôt des fonds (+ rapport CAA, bénéficiaires effectifs).",
+   "source": "Cours Ch 3 P1, I.B.2",
+   "id": "so-tc-03-c09"
+  },
+  {
+   "recto": "Bénéficiaire effectif déclaré ?",
+   "verso": "Personne physique qui détient plus de 25 % du capital ou des votes, ou contrôle les organes.",
+   "source": "Cours Ch 3 P1, I.B.2",
+   "id": "so-tc-03-c10"
+  },
+  {
+   "recto": "Délai d'insertion au BODACC ?",
+   "verso": "8 jours après l'immatriculation, par le greffier.",
+   "source": "Cours Ch 3 P1, I.B.3",
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.5"
+   ],
+   "id": "so-tc-03-c11"
+  },
+  {
+   "recto": "Défaut de publicité : nullité de la société ?",
+   "verso": "Non, sauf SNC et SCS (régularisable).",
+   "source": "Cours Ch 3 P1, I.B.4",
+   "id": "so-tc-03-c12"
+  },
+  {
+   "recto": "Sapin II : apport du fonds d'une EI à son EURL/SASU ?",
+   "verso": "Pas de publicité au JAL ni au BODACC.",
+   "source": "Cours Ch 3 P1, I.B.3",
+   "id": "so-tc-03-c13"
+  },
+  {
+   "recto": "Dénomination sociale sur une facture : obligation ?",
+   "verso": "Précédée ou suivie de la forme de la société (« SARL »).",
+   "source": "Cours Ch 3 P1, II.A",
+   "id": "so-tc-03-c14"
+  },
+  {
+   "recto": "Siège au domicile du dirigeant : combien de temps ?",
+   "verso": "5 ans maximum depuis l'immatriculation (sauf si la loi permet le permanent).",
+   "source": "Cours Ch 3 P1, II.B.2",
+   "id": "so-tc-03-c15"
+  },
+  {
+   "recto": "Siège dans les locaux d'une autre société : condition ?",
+   "verso": "Un contrat écrit de domiciliation.",
+   "source": "Cours Ch 3 P1, II.B.2",
+   "id": "so-tc-03-c16"
+  },
+  {
+   "recto": "3 rôles du siège social ?",
+   "verso": "Nationalité (loi applicable), lieu des formalités, tribunal compétent.",
+   "source": "Cours Ch 3 P1, II.B.1",
+   "id": "so-tc-03-c17"
+  },
+  {
+   "recto": "Spécialité légale / statutaire ?",
+   "verso": "Légale : partager bénéfices ou économies. Statutaire : agir dans l'objet social.",
+   "source": "Cours Ch 3 P1, III",
+   "id": "so-tc-03-c18"
+  },
+  {
+   "recto": "Qui répond d'un acte passé pour une société en formation ?",
+   "verso": "Celui qui a agi, solidairement et indéfiniment, sauf reprise par la société immatriculée.",
+   "source": "Art. L. 210-6 C. com.",
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.3"
+   ],
+   "id": "so-tc-03-c19"
+  },
+  {
+   "recto": "Condition préalable à la reprise d'un acte ?",
+   "verso": "Acte signé au nom et pour le compte de la société en formation, identifiée.",
+   "source": "Cours Ch 3 P1, IV.B",
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.3"
+   ],
+   "id": "so-tc-03-c20"
+  },
+  {
+   "recto": "3 modalités de reprise ?",
+   "verso": "État annexé aux statuts ; mandat (non général) ; décision des associés après l'immatriculation.",
+   "source": "Cours Ch 3 P1, IV.B",
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.3"
+   ],
+   "id": "so-tc-03-c21"
+  },
+  {
+   "recto": "Reprise par décision des associés : majorité ?",
+   "verso": "Majorité (sauf clause contraire), après l'immatriculation.",
+   "source": "Cours Ch 3 P1, IV.B",
+   "id": "so-tc-03-c22"
+  },
+  {
+   "recto": "Mandat général d'agir pour la société en formation : reprise auto ?",
+   "verso": "Non : il faut une décision expresse des associés.",
+   "source": "Corrigé DCG 2023 D3 Q3.3",
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.3"
+   ],
+   "id": "so-tc-03-c23"
+  },
+  {
+   "recto": "Effet de la reprise ?",
+   "verso": "Engagements réputés souscrits dès l'origine par la société ; signataire déchargé.",
+   "source": "Art. L. 210-6 C. com.",
+   "id": "so-tc-03-c24"
+  },
+  {
+   "recto": "Activité commerciale démarrée sans immatriculation ?",
+   "verso": "Société de fait (ou créée de fait) : associés tenus indéfiniment et solidairement.",
+   "source": "Corrigé DCG 2023 D3 Q3.4",
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.4"
+   ],
+   "id": "so-tc-03-c25"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Avis de constitution",
+   "annee": 2022,
+   "dossier": 1,
+   "question": "1.2",
+   "enonce": "Rédiger l'avis de constitution de la SARL SK Mobility à paraître dans un support habilité à recevoir des annonces légales.",
+   "reponse": "Avis de constitution. Par acte sous signature privée du 10 septembre 2016 à Besançon, il a été constitué une SARL : dénomination SK Mobility ; siège 10 rue Marie Curie, 25640 Champoux ; capital 10 000 € ; objet : location de vélos à assistance électrique, trottinettes électriques et accessoires ; gérance : Mme Sonia Kacem et Mme Louise Oréo (avec leurs adresses) ; durée 99 ans à compter de l'immatriculation au RCS."
+  },
+  {
+   "regle": "Reprise des actes de la société en formation",
+   "annee": 2023,
+   "dossier": 3,
+   "question": "3.3",
+   "enonce": "Paul a acheté des serveurs avant l'immatriculation avec un mandat rédigé en termes généraux (document 4). L'achat pourra-t-il être mis à la charge de la société ?",
+   "reponse": "La société n'a la personnalité qu'à l'immatriculation ; les actes antérieurs restent à la charge de leur auteur (art. L. 210-6 C. com.), sauf reprise : automatique si l'acte figure dans un état annexé aux statuts ou s'il est fait en vertu d'un mandat spécial, sinon par décision expresse des associés après l'immatriculation. L'acte doit être conclu au nom de la société en formation et préparer son activité ; la reprise est rétroactive. Ici le mandat est général : pas de reprise automatique, il faudra une décision des associés pour que la société supporte l'achat des serveurs."
+  },
+  {
+   "regle": "Démarrage d'activité sans immatriculation",
+   "annee": 2023,
+   "dossier": 3,
+   "question": "3.4",
+   "enonce": "Conséquences d'un démarrage de l'activité de la SARL BioTech avant son immatriculation.",
+   "reponse": "Sans immatriculation, la société n'a pas d'existence juridique : c'est une société de fait (ou créée de fait). Les associés qui agissent comme tels au vu et au su des tiers sont tenus des actes des autres, solidairement si la société est commerciale. L'activité étant commerciale, les associés de BioTech seraient tenus indéfiniment et solidairement des dettes liées à l'activité."
+  },
+  {
+   "regle": "Processus d'acquisition de la personnalité morale",
+   "annee": 2023,
+   "dossier": 3,
+   "question": "3.5",
+   "enonce": "Schématiser le processus administratif aboutissant à l'acquisition de la personnalité morale.",
+   "reponse": "Un schéma avec des flèches (pas une liste) : signature des statuts → avis de constitution dans un support d'annonces légales → dépôt du dossier au guichet unique (ou greffe) → immatriculation au RNE/RCS (personnalité morale) → insertion au BODACC."
+  }
+ ]
 }

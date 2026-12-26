@@ -1,0 +1,140 @@
+{
+ "id": "fs-tva-01",
+ "matiere": "fs",
+ "titre": "Principes et champ d'application de la TVA",
+ "maj": "2026-12-26",
+ "lignes": [
+  "fs-2.1"
+ ],
+ "pdf": {
+  "fiche": "contenu/pdf/fs/fs-tva-01-fiche.pdf"
+ },
+ "notions": [
+  {
+   "terme": "TVA due",
+   "texte": "TVA collectée (exigible) − TVA déductible",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Crédit de TVA",
+   "texte": "TVA déductible supérieure à la TVA collectée : reportée sur la période suivante ou remboursée sous conditions",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Opération imposable par nature (art. 256-1 CGI)",
+   "texte": "Livraison de biens ou prestation de services, à titre onéreux, par un assujetti agissant en tant que tel : 3 critères cumulatifs",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 NC · D1 · Q1.1"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Assujetti",
+   "texte": "Personne qui exerce de manière habituelle et indépendante une activité économique, quel que soit son statut juridique",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Opération hors champ",
+   "texte": "Ne remplit pas les critères de l'article 256-1 : dividende, plus-value sur titres, indemnité sans contrepartie",
+   "gras": true,
+   "tombe": [
+    "Tombé 2025 · D1 · Q1.2",
+    "Tombé sujet zéro 2027 · D1 · Q1.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Opération exonérée",
+   "texte": "Entre dans le champ de la TVA, mais la loi la dispense de taxe : pas de TVA collectée ni, en principe, de déduction de la TVA d'amont",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Livraison à soi-même (LASM)",
+   "texte": "L'entreprise immobilise, consomme ou attribue à son personnel, à ses dirigeants ou à des tiers des biens ou services qu'elle a produits",
+   "gras": true,
+   "tombe": [
+    "Tombé 2026 · D1 · Q1.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Enseignement et formation professionnelle",
+   "texte": "Exonérés, sans option possible",
+   "gras": true,
+   "tombe": [
+    "Tombé 2024 · D1 · Q1.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Durée de l'option",
+   "texte": "5 ans en général, 10 ans pour les locations d'immeubles",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Revente occasionnelle d'un bien mobilier d'investissement",
+   "texte": "Taxée si le bien a ouvert droit à déduction, même partielle, quel que soit l'acheteur",
+   "gras": true,
+   "tombe": [
+    "Tombé 2025 · D1 · Q1.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Location de locaux nus à usage professionnel",
+   "texte": "Exonérée, taxée sur option ; si le locataire n'est pas assujetti, son accord est mentionné dans le bail",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D1 · Q1.3",
+    "Tombé 2023 · D1 · Q1.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Immeuble neuf ou terrain à bâtir cédé par un assujetti",
+   "texte": "Achevé depuis moins de 5 ans, ou terrain constructible : taxé de plein droit",
+   "gras": true,
+   "tombe": [
+    "Tombé sujet zéro 2027 · D1 · Q1.3"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Immeuble de plus de 5 ans cédé par un assujetti",
+   "texte": "Exonéré, option possible ; sans TVA, le cédant reverse une partie de la TVA déduite",
+   "gras": true,
+   "tombe": [
+    "Tombé 2020 · D1 · Q1.3",
+    "Tombé 2024 · D1 · Q1.5"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  }
+ ],
+ "cartes": [],
+ "deja_tombe": [],
+ "deja_tombe_statut": "Les questions déjà tombées de ce chapitre arrivent bientôt ; leurs badges sont déjà sur la fiche."
+}

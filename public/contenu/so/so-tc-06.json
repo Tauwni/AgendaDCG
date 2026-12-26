@@ -2,14 +2,59 @@
  "id": "so-tc-06",
  "matiere": "so",
  "titre": "La société sans personnalité juridique (SEP, société créée de fait)",
- "maj": "2026-12-18",
+ "maj": "2026-12-26",
  "lignes": [
   "so-2.2"
  ],
  "pdf": {
-  "fiche": null
+  "fiche": "contenu/pdf/so/so-tc-06-fiche.pdf"
  },
- "notions": [],
+ "notions": [
+  {
+   "terme": "Société en participation",
+   "texte": "Société volontairement non immatriculée, sans personnalité morale.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "SEP occulte / ostensible",
+   "texte": "Occulte : inconnue des tiers, le gérant est seul tenu. Ostensible : tous les associés tenus.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Société créée de fait",
+   "texte": "Comportement d'associés sans en avoir conscience, constaté par le juge.",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Société de fait",
+   "texte": "Société voulue mais irrégulière (annulée, non immatriculée, dissoute non publiée).",
+   "gras": true,
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.4"
+   ],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  },
+  {
+   "terme": "Indivision",
+   "texte": "Biens acquis pendant l'activité, partagés à parts égales à défaut d'accord.",
+   "gras": true,
+   "tombe": [],
+   "nouveau2027": false,
+   "horsProgramme2027": false
+  }
+ ],
  "feuille_de_route": {
   "seances": [
    {
@@ -99,7 +144,139 @@
    }
   ]
  },
- "cartes": [],
- "deja_tombe": [],
- "deja_tombe_statut": "Feuille de route proposée le 18/12/2026, à valider par Tony. La fiche, les cartes et « Déjà tombé » arrivent avec l'étape Chapitre."
+ "cartes": [
+  {
+   "recto": "SEP : 3 conséquences de l'absence de personnalité morale ?",
+   "verso": "Pas de patrimoine, pas de poursuite par les créanciers, pas d'action en justice.",
+   "source": "Cours Ch 4, I.A.1",
+   "id": "so-tc-06-c01"
+  },
+  {
+   "recto": "SEP occulte : qui paie les dettes ?",
+   "verso": "Le gérant, en principe seul ; les tiers n'ont pas d'action contre les participants.",
+   "source": "Cours Ch 4, I.A.2",
+   "id": "so-tc-06-c02"
+  },
+  {
+   "recto": "SEP ostensible commerciale : responsabilité des associés ?",
+   "verso": "Tous tenus, solidairement.",
+   "source": "Cours Ch 4, I.C.2",
+   "id": "so-tc-06-c03"
+  },
+  {
+   "recto": "SEP ostensible civile : responsabilité ?",
+   "verso": "Conjointe.",
+   "source": "Cours Ch 4, I.C.2",
+   "id": "so-tc-06-c04"
+  },
+  {
+   "recto": "SEP occulte à objet commercial : qui doit avoir la capacité commerciale ?",
+   "verso": "Seul le gérant.",
+   "source": "Cours Ch 4, I.B",
+   "id": "so-tc-06-c05"
+  },
+  {
+   "recto": "SEP : statuts obligatoires ?",
+   "verso": "Non, mais conseillés ; l'administration fiscale doit être informée.",
+   "source": "Cours Ch 4, I.B",
+   "id": "so-tc-06-c06"
+  },
+  {
+   "recto": "SEP sans gérant désigné ?",
+   "verso": "Tous les associés sont gérants.",
+   "source": "Cours Ch 4, I.C.1",
+   "id": "so-tc-06-c07"
+  },
+  {
+   "recto": "SEP commerciale, statuts muets : quelles règles ?",
+   "verso": "Celles de la SNC (société civile si objet civil).",
+   "source": "Cours Ch 4, I.C.1",
+   "id": "so-tc-06-c08"
+  },
+  {
+   "recto": "Gérant de SEP envers les tiers ?",
+   "verso": "Il traite en son nom personnel, seul responsable ; clauses limitatives inopposables.",
+   "source": "Cours Ch 4, I.C.1.b",
+   "id": "so-tc-06-c09"
+  },
+  {
+   "recto": "Cession des parts d'une SEP ?",
+   "verso": "Unanimité (ou statuts), acte écrit notifié aux autres.",
+   "source": "Cours Ch 4, I.C.2.b",
+   "id": "so-tc-06-c10"
+  },
+  {
+   "recto": "Dissolution de la SEP : publicité ?",
+   "verso": "Aucune (pas de personnalité morale).",
+   "source": "Cours Ch 4, I.D.1",
+   "id": "so-tc-06-c11"
+  },
+  {
+   "recto": "Liquidation de la SEP : biens indivis ?",
+   "verso": "Partagés en principe par tête ; chacun reprend son apport en nature.",
+   "source": "Cours Ch 4, I.D.2",
+   "id": "so-tc-06-c12"
+  },
+  {
+   "recto": "Société créée de fait : définition ?",
+   "verso": "Personnes qui se comportent comme des associés sans en avoir conscience ; constatée par le juge.",
+   "source": "Cours Ch 4, II.A",
+   "id": "so-tc-06-c13"
+  },
+  {
+   "recto": "Éléments à prouver pour une société créée de fait ?",
+   "verso": "Apports, affectio societatis, participation aux bénéfices et aux pertes, séparément.",
+   "source": "Cours Ch 4, II.B ; Cass. civ. 1re, 20 janv. 2010",
+   "id": "so-tc-06-c14"
+  },
+  {
+   "recto": "Société créée de fait commerciale : dettes ?",
+   "verso": "Associés tenus indéfiniment et solidairement.",
+   "source": "Cours Ch 4, II.B.2.a",
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.4"
+   ],
+   "id": "so-tc-06-c15"
+  },
+  {
+   "recto": "Société créée de fait : partage sans accord ni apports chiffrés ?",
+   "verso": "À parts égales.",
+   "source": "Cours Ch 4, II.B.2.b",
+   "id": "so-tc-06-c16"
+  },
+  {
+   "recto": "Biens acquis pendant une société créée de fait ?",
+   "verso": "Indivis, partagés selon l'accord ou à parts égales.",
+   "source": "Cours Ch 4, II.B.2.b",
+   "id": "so-tc-06-c17"
+  },
+  {
+   "recto": "Société de fait : 3 hypothèses ?",
+   "verso": "Société annulée ; en formation qui exerce sans immatriculation ; dissoute sans publicité qui continue.",
+   "source": "Cours Ch 4, II.C",
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.4"
+   ],
+   "id": "so-tc-06-c18"
+  },
+  {
+   "recto": "Activité commerciale démarrée avant l'immatriculation ?",
+   "verso": "Société de fait (ou créée de fait) : associés tenus indéfiniment et solidairement.",
+   "source": "Corrigé DCG 2023 D3 Q3.4",
+   "tombe": [
+    "Tombé 2023 · D3 · Q3.4"
+   ],
+   "id": "so-tc-06-c19"
+  }
+ ],
+ "deja_tombe": [
+  {
+   "regle": "Démarrage d'activité sans immatriculation",
+   "annee": 2023,
+   "dossier": 3,
+   "question": "3.4",
+   "enonce": "Conséquences d'un démarrage de l'activité de la SARL BioTech avant son immatriculation.",
+   "reponse": "Sans immatriculation, la société n'a pas d'existence juridique : c'est une société de fait (ou créée de fait, les deux sont acceptés). Les associés qui agissent comme tels au vu et au su des tiers sont tenus des actes des autres, solidairement si la société est commerciale. L'activité étant commerciale, les associés seraient tenus indéfiniment et solidairement des dettes."
+  }
+ ]
 }
