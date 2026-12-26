@@ -7,6 +7,7 @@ export const config = { path: "/api/*" };
 const users = () => getStore({ name: "verdict-users", consistency: "strong" });
 const data = () => getStore({ name: "verdict-data", consistency: "strong" });
 const sigs = () => getStore({ name: "verdict-signalements", consistency: "strong" });
+const classe = () => getStore({ name: "verdict-classe", consistency: "strong" });
 const MAX_FAILS = 5, LOCK_MS = 15 * 60 * 1000, MAX_DOC = 900 * 1024;
 
 let secretCache = null;
@@ -23,6 +24,21 @@ const eq = (a, b) => { const x = Buffer.from(String(a)), y = Buffer.from(String(
 const hash = (pass, salt) => scryptSync(String(pass), salt, 32).toString("hex");
 const json = (d, status = 200) => new Response(JSON.stringify(d), { status, headers: { "content-type": "application/json", "cache-control": "no-store" } });
 const keyOf = (pseudo) => String(pseudo || "").trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9_.-]/g, "");
+// Administrateurs (suppression pour toute la classe, état des signalements) : VERDICT_ADMINS, sinon les pseudos de Tony.
+const isAdmin = (id) => String(Netlify.env.get("VERDICT_ADMINS") || "tony,tauwni").split(",").map(keyOf).includes(id);
+// Éléments de la classe : un blob par élément ; gardés en mémoire tant que leur version (etag) ne change pas.
+const CL_TYPES = new Set(["ctrl", "vu", "semaine", "info"]), MAX_CL = 1500, clCache = new Map();
+async function classeItems() {
+  const { blobs } = await classe().list();
+  const out = await Promise.all(blobs.map(async (b) => {
+    const c = clCache.get(b.key);
+    if (c && c.etag === b.etag) return c.v;
+    const v = await classe().get(b.key, { type: "json" });
+    clCache.set(b.key, { etag: b.etag, v });
+    return v;
+  }));
+  return out.filter(Boolean).map(({ type, id, data, by, cre, at }) => ({ type, id, data, by, cre, at }));
+}
 const isObj = (v) => v && typeof v === "object" && !Array.isArray(v);
 function merge(t, p) {
   for (const k of Object.keys(p)) {
@@ -75,7 +91,9 @@ export default async (req) => {
       const { blobs } = await data().list({ prefix: id + "/" });
       const out = {};
       await Promise.all(blobs.map(async (x) => { out[x.key.slice(id.length + 1)] = await data().get(x.key, { type: "json" }); }));
-      return json({ docs: out });
+      // Une panne du côté classe ne doit jamais empêcher de lire sa progression.
+      const cl = await classeItems().catch(() => null);
+      return json({ docs: out, ...(cl ? { classe: cl } : {}), admin: isAdmin(id) });
     }
     if (parts[0] === "data" && parts[1] && m === "PUT") {
       const doc = parts[1].replace(/[^a-zA-Z0-9_.-]/g, "");
@@ -87,6 +105,22 @@ export default async (req) => {
       const s = JSON.stringify(next);
       if (s.length > MAX_DOC) return json({ error: "Document trop gros." }, 413);
       await data().set(key, s);
+      return json({ ok: true });
+    }
+    // Partagé avec toute la classe : contrôles et devoirs, chapitres vus, semaines sans cours, infos (prof absent…).
+    // Tout compte peut ajouter ou corriger ; supprimer est réservé à l'auteur et aux administrateurs. Les 5 dernières versions sont gardées.
+    if (parts[0] === "classe" && parts[1] && parts[2] && m === "PUT") {
+      const type = parts[1], cid = String(parts[2]).replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 60);
+      const b = await req.json().catch(() => null);
+      if (!CL_TYPES.has(type) || !cid || !b || !isObj(b.data) || JSON.stringify(b.data).length > 6000) return json({ error: "Élément invalide." }, 400);
+      const key = type + "/" + cid, cur = await classe().get(key, { type: "json" });
+      if (!cur && (await classe().list()).blobs.length >= MAX_CL) return json({ error: "Trop d'éléments partagés." }, 413);
+      const u = await users().get(id, { type: "json" });
+      if (!u) return json({ error: "Session expirée : reconnecte-toi." }, 401);
+      if (b.data.x && cur && cur.creId !== id && !isAdmin(id)) return json({ error: `Seul ${cur.cre || "l'auteur"} peut le supprimer pour toute la classe.` }, 403);
+      const next = { type, id: cid, data: { ...((cur && cur.data) || {}), ...b.data }, by: u.pseudo, cre: cur ? cur.cre : u.pseudo, creId: cur ? cur.creId : id, at: Date.now(),
+        hist: [...((cur && cur.hist) || []), ...(cur ? [{ data: cur.data, by: cur.by, at: cur.at }] : [])].slice(-5) };
+      await classe().setJSON(key, next);
       return json({ ok: true });
     }
     // Signalements d'erreurs : visibles de toute la classe ; chacun ajoute les siens ; l'état (à corriger, corrigé) se change
@@ -105,8 +139,7 @@ export default async (req) => {
       return json({ ok: true, rid });
     }
     if (parts[0] === "signalements" && parts[1] && parts[2] && m === "PUT") {
-      const admins = String(Netlify.env.get("VERDICT_ADMINS") || "").split(",").map(keyOf).filter(Boolean);
-      if (admins.length && !admins.includes(id)) return json({ error: "Réservé à Tony." }, 403);
+      if (!isAdmin(id)) return json({ error: "Réservé à Tony." }, 403);
       const key = keyOf(parts[1]) + "/" + String(parts[2]).replace(/[^a-z0-9]/gi, "");
       const cur = await sigs().get(key, { type: "json" });
       if (!cur) return json({ error: "Introuvable." }, 404);

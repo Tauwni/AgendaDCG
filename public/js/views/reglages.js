@@ -7,17 +7,13 @@ import * as Store from "../store.js";
 import { toast, confirmBtn, saveFile, foldAttrs, openSheet } from "../ui.js";
 import { h, icon, todayISO, fmtDay, fmtDur, mondayISO, isISO, uid } from "../util.js";
 import { V, render, go } from "./shared.js";
-import { wizard } from "./profil.js";
+import { wizard, modeleSheet } from "./profil.js";
+import { applyTheme, wheel, wheelBusy } from "../theme.js";
+import { VERSION, DATE, NOTES } from "../version.js";
 import { testSound } from "./seance.js";
 import { congeSheet } from "./actions.js";
 
-export const COLORS = [["vert", "Vert", "#13604a"], ["violet", "Violet", "#6b3fa0"], ["bleu", "Bleu", "#1f5fa8"], ["bordeaux", "Bordeaux", "#9b2a4a"], ["ambre", "Ambre", "#9a5b10"], ["ardoise", "Ardoise", "#3d5566"]];
-export function applyColor() {
-  const p = S.profile(), c = (p && p.couleur) || "vert";
-  document.documentElement.dataset.accent = c;
-  const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute("content", { vert: "#0f3d2e", violet: "#2e1a47", bleu: "#0f2a4a", bordeaux: "#3d0f1f", ambre: "#3d2606", ardoise: "#1c2a33" }[c] || "#0f3d2e");
-}
+export function applyColor() { if (!wheelBusy()) { const p = S.profile(); applyTheme((p && p.couleur) || "vert"); } }
 
 const section = (id, title, ic, ...kids) => h("details", { class: "panel fold-panel", id: "s-" + id, ...foldAttrs("regl:" + id, id === "profil") },
   h("summary", null, icon(ic, 18), h("span", null, title)), h("div", { class: "fold-body" }, kids));
@@ -76,17 +72,26 @@ export default function reglages() {
   const prof = S.profile();
   if (!prof) return h("div", { class: "view" });
   const sync = Store.Sync;
-  const syncTxt = { local: "Sur cet appareil", loading: "Synchronisation…", ok: "Synchronisé avec ton compte Claude", saving: "Enregistrement…", offline: "Hors ligne", error: "Enregistrement impossible" }[sync.status] || sync.status;
+  const syncTxt = { local: "Sur cet appareil", loading: "Synchronisation…", ok: "Synchronisé avec ton compte", saving: "Enregistrement…", offline: "Hors ligne", error: "Enregistrement impossible" }[sync.status] || sync.status;
   const focus = V.regl.section;
   if (focus) { V.regl.section = null; setTimeout(() => { const el = document.getElementById("s-" + focus); if (el) { el.open = true; el.scrollIntoView({ block: "start" }); } }, 30); }
-  const dej = prof.cfg.dejWE || {};
+  const dej = prof.cfg.dejWE || {}, ses = !Store.hasClaude() ? Store.session() : null, others = S.otherSpaces();
   return h("div", { class: "view reglages" },
-    section("profil", `Profil · ${prof.prenom}`, "user",
-      h("p", null, `Tu révises en tant que `, h("b", null, prof.prenom), `. Jour 1 : ${fmtDay(prof.jour1)}.`),
-      h("div", { class: "btns" },
-        h("button", { type: "button", class: "btn sm", on: { click: () => { S.setProfile(null); try { localStorage.removeItem("verdict-profil-v13"); } catch (e) { /* bloqué */ } render(); } } }, icon("user", 15), "Changer de profil")),
-      h("p", { class: "lab" }, "Couleur"),
-      h("div", { class: "chips colors" }, COLORS.map(([k, l, c]) => h("button", { type: "button", class: "chip" + (prof.couleur === k ? " on" : ""), "aria-pressed": String(prof.couleur === k), on: { click: () => { S.setCfg({ couleur: k }); applyColor(); render(); } } }, h("span", { class: "sw", style: { background: c } }), l)))),
+    section("profil", ses ? `Mon compte · ${ses.pseudo}` : "Mon compte", "user",
+      h("p", null, h("span", { class: "sync-dot s-" + sync.status }), " ", ses ? ["Connecté en tant que ", h("b", null, ses.pseudo), ". Tout ce que tu fais est enregistré sur ce compte."] : Store.hasClaude() ? "Dans l'artefact, ton compte est ton compte Claude. La connexion par pseudo et mot de passe est sur le site verdictdcg.netlify.app." : syncTxt),
+      ses ? h("div", { class: "btns" }, confirmBtn("Se déconnecter", "Confirmer la déconnexion", () => {
+        if (Store.hasPending()) { Store.retry(); toast("Tes derniers changements ne sont pas encore envoyés : réessaie dans quelques secondes, avec du réseau.", { error: true }); return; }
+        Store.logout();
+      }, "btn sm warn")) : null,
+      h("p", { class: "lab" }, "Modèle d'horaires"),
+      h("p", null, h("b", null, prof.base ? "Modèle " + prof.base.prenom : "Mes propres horaires"), h("span", { class: "muted" }, ` · Jour 1 : ${fmtDay(prof.jour1)}`)),
+      h("div", { class: "btns" }, h("button", { type: "button", class: "btn sm", on: { click: modeleSheet } }, icon("clock", 15), "Changer de modèle")),
+      others.length ? [h("p", { class: "lab" }, "Autres progressions sur ce compte"), h("p", { class: "muted small" }, "Avant la 13.2, chaque profil avait la sienne. Rien n'est effacé en passant de l'une à l'autre."),
+        h("div", { class: "btns" }, others.map((o) => confirmBtn(`${o.nom} · ${o.n} étape${o.n > 1 ? "s" : ""}`, "Confirmer : reprendre celle-ci", () => { S.useSpace(o.id); toast("Progression reprise."); render(); }, "btn sm")))] : null),
+    section("couleur", "Couleur", "sun",
+      wheel(prof.couleur, (hex) => { S.setCfg({ couleur: hex }); render(); }),
+      h("p", { class: "muted small" }, "Tourne autour de la roue pour la teinte, rapproche-toi du centre pour l'adoucir. Les dégradés, le mode clair et le mode sombre suivent tout seuls."),
+      h("div", { class: "btns" }, h("button", { type: "button", class: "btn sm ghost", on: { click: () => { const was = prof.couleur; S.setCfg({ couleur: "vert" }); render(); toast("Vert d'origine.", { undo: () => { S.setCfg({ couleur: was }); render(); } }); } } }, "Remettre le vert d'origine"))),
     section("horaires", "Horaires", "clock",
       h("p", { class: "muted small" }, prof.note || "Tes horaires de travail, de repas et de sport : les séances ne tombent jamais dessus."),
       periodsList(prof),
@@ -111,10 +116,13 @@ export default function reglages() {
       h("p", null, h("span", { class: "sync-dot s-" + sync.status }), " ", syncTxt),
       sync.message ? h("p", { class: "muted small" }, sync.message) : null,
       sync.status === "error" || sync.status === "offline" ? h("div", { class: "btns" }, h("button", { type: "button", class: "btn sm", on: { click: Store.retry } }, icon("sync", 15), "Réessayer")) : null,
-      Store.session && Store.session() ? h("div", { class: "btns" }, h("span", { class: "badge soft" }, "Connecté : " + Store.session().pseudo), confirmBtn("Se déconnecter", "Confirmer la déconnexion", () => Store.logout(), "btn sm ghost")) : null,
       h("p", { class: "muted small" }, Store.session && Store.session() ? "Connecte-toi avec le même pseudo sur tous tes appareils : ta progression suit." : "Ouvre le même lien Verdict, connecté au même compte Claude, sur tous tes appareils : ta progression suit. Chaque compte a sa propre progression."),
-      backup(), transfer()),
+      backup(), Store.hasClaude() ? transfer() : null),
     section("zero", "Repartir de zéro", "undo",
-      h("p", { class: "muted small" }, `Efface la progression de ${prof.prenom} (cases cochées, cartes, carnet, devoirs, trophées). Les réglages et horaires restent.`),
-      confirmBtn("Effacer ma progression", "Confirmer : tout effacer", () => { S.resetProfile(); toast("Progression remise à zéro."); render(); })));
+      h("p", { class: "muted small" }, `Efface la progression de ton compte (cases cochées, cartes, carnet, devoirs, trophées). Les réglages et horaires restent.`),
+      confirmBtn("Effacer ma progression", "Confirmer : tout effacer", () => { S.resetProfile(); toast("Progression remise à zéro."); render(); })),
+    section("version", `Version ${VERSION}`, "note",
+      h("p", null, h("span", { class: "ver-n" }, "Verdict " + VERSION), h("span", { class: "muted" }, ` · ${fmtDay(DATE, { weekday: false, year: true })}`)),
+      h("div", { class: "ver-list" }, NOTES.map(([v, d, list]) => h("div", null, h("b", null, `${v} · ${d}`), h("ul", { class: "tips" }, list.map((x) => h("li", null, x)))))),
+      h("div", { class: "btns" }, h("button", { type: "button", class: "btn sm", on: { click: () => location.reload() } }, icon("sync", 15), "Recharger la dernière version"))));
 }

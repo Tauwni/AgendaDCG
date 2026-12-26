@@ -2,7 +2,7 @@
  "id": "fs-bic-05",
  "matiere": "fs",
  "titre": "Amortissements, dépréciations et provisions",
- "maj": "2026-12-18",
+ "maj": "2026-12-19",
  "lignes": [
   "fs-2.2"
  ],
@@ -178,7 +178,7 @@
       "source": "Prof · Ch 11 et 12 – exercices corrigés à faire",
       "duree": 70,
       "pdf": "contenu/pdf/fs/fs-bic-cas-11-12.pdf",
-      "corrige": "contenu/pdf/fs/fs-bic-cas-11-12-corrige.pdf"
+      "corrige": "contenu/pdf/fs/fs-bic-cas-11-12-corrige-v2.pdf"
      },
      {
       "id": "e11",

@@ -2,7 +2,7 @@
  "id": "fs-bic-07",
  "matiere": "fs",
  "titre": "Détermination du résultat imposable (BIC)",
- "maj": "2026-12-18",
+ "maj": "2026-12-19",
  "lignes": [
   "fs-2.2",
   "fs-2.4"
@@ -24,7 +24,8 @@
    "texte": "Toutes les entreprises individuelles qui respectent les seuils (sauf certaines activités : marchands de biens, lotisseurs, constructeurs…). Obligations allégées : registre des achats et livre-journal des recettes (comptabilité d'encaissemen",
    "gras": true,
    "tombe": [
-    "Tombé 2022 · D2 · Q2.6"
+    "Tombé 2022 · D2 · Q2.6",
+    "Tombé Sujet zéro 2027 · D2 · Q2.1"
    ],
    "nouveau2027": false,
    "horsProgramme2027": false
@@ -364,6 +365,13 @@
    "question": "2.1 op. 2 (dossier IS)",
    "enonce": "SARL associée à 10 % d'une SNC en déficit de 20 000 €",
    "reponse": "Déduire sa quote-part : 2 000 € (corrigé complet : Annale 2023 corrigé)"
+  },
+  {
+   "annee": "Sujet zéro 2027",
+   "dossier": 2,
+   "question": "2.1",
+   "enonce": "Époux Serano (LMNP) : loyers 1 500 € par mois, charges 8 200 €, appartement 200 000 € et meubles 14 000 €. Quel régime d'imposition des loyers est le plus favorable ?",
+   "reponse": "Location meublée = BIC (art. 35). Loyers 18 000 € ≤ seuil micro → micro-BIC : 18 000 − 50 % = 9 000 € imposables. Réel : 18 000 − 8 200 − amortissement limité à 9 800 € = 0 €. Conseil : opter pour le réel. Seuil : sujet 77 700 €, cours 72 600 €, même conclusion (corrigé complet : Corrigé, ex. 1)"
   }
  ],
  "cas_entree": {

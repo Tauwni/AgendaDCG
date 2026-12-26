@@ -1336,3 +1336,23 @@ button.tb-chip:hover { border-color: var(--brand2); }
 .auth-tab { border: 0; background: transparent; padding: 10px; border-radius: 9px; font-weight: 700; color: inherit; cursor: pointer; min-height: 44px; }
 .auth-tab.on { background: var(--card, #fff); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
 .auth-err { color: var(--danger); font-weight: 600; margin: 0; min-height: 0; } .auth-err:empty { display: none; }
+
+/* ---------- 13.2 : roue de couleur, dégradés, modèles, infos de classe, version ---------- */
+.side { background: linear-gradient(185deg, var(--brand) 25%, color-mix(in srgb, var(--brand) 55%, var(--brand3, var(--brand2))) 100%); }
+.tb-chip.cd, .ses-timer { background: linear-gradient(120deg, var(--brand), color-mix(in srgb, var(--brand) 45%, var(--brand3, var(--brand2)))); }
+.btn.primary, .now-card .btn.primary, .picker-btn .av { background: linear-gradient(120deg, color-mix(in srgb, var(--brand2) 85%, var(--brand)), var(--brand2) 55%, var(--brand3, var(--brand2))); }
+.btn.primary:hover, .now-card .btn.primary:hover { background: var(--brand2); }
+body { background: radial-gradient(90vw 60vh at 100% 0%, color-mix(in srgb, var(--jade) 13%, transparent), transparent 70%), radial-gradient(80vw 50vh at 0% 100%, color-mix(in srgb, var(--brand3, var(--jade)) 9%, transparent), transparent 70%), var(--bg); background-attachment: fixed; }
+.cw-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
+.cw { position: relative; width: min(220px, 60vw); aspect-ratio: 1; border-radius: 50%; touch-action: none; cursor: crosshair; flex: none; background: radial-gradient(circle closest-side, #8a8a8a, transparent), conic-gradient(#f00, #ff0, #0f0, #0ff, #00f, #f0f, #f00); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.35), var(--shadow); }
+.cw-knob { position: absolute; width: 28px; height: 28px; margin: -14px 0 0 -14px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 1px 6px rgba(0, 0, 0, 0.5); pointer-events: none; }
+.cw-side { display: grid; gap: 10px; min-width: 140px; flex: 1; max-width: 240px; }
+.cw-prev { height: 56px; border-radius: 14px; background: linear-gradient(120deg, var(--brand), var(--brand2) 55%, var(--jade)); }
+.picker-btn small { font-size: 0.82rem; line-height: 1.35; color: var(--ink2); }
+.picker-list.mod { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.info-row { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line2); }
+.info-row:first-child { border-top: 0; }
+.info-row > div { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.pl-info { display: flex; gap: 6px; padding: 6px 8px; border-radius: 8px; background: var(--warn-bg); font-size: 0.8rem; font-weight: 700; }
+.ver-n { font: 700 1.5rem/1 var(--fd); }
+.ver-list { display: grid; gap: 10px; }

@@ -3,6 +3,8 @@ import * as P from "../plan.js";
 import * as S from "../state.js";
 import * as T from "../trophees.js";
 import * as G from "../signal.js";
+import * as Cl from "../classe.js";
+import * as Store from "../store.js";
 import { SUBJECTS, subjName, subjShort, subjUE, officialLines, exams, phaseOf } from "../content.js";
 import { seg, ring } from "../ui.js";
 import { h, icon, todayISO, daysBetween, fmtDay, fmtDur, plural } from "../util.js";
@@ -59,9 +61,9 @@ function stats() {
 }
 
 export default function progres() {
-  const prof = S.profile(), tab = V.prog.tab;
+  const admin = Cl.isAdmin() || (Store.hasClaude() && S.profileId() === "tony"), tab = V.prog.tab;
   return h("div", { class: "view progres" },
-    h("div", { class: "tabs" }, [["carte", "Carte du programme"], ["stats", "Statistiques"], ["trophees", "Trophées"], ...(prof && prof.admin ? [["signalements", `Signalements${G.pending().length ? " · " + G.pending().length : ""}`]] : [])]
+    h("div", { class: "tabs" }, [["carte", "Carte du programme"], ["stats", "Statistiques"], ["trophees", "Trophées"], ...(admin ? [["signalements", `Signalements${G.pending().length ? " · " + G.pending().length : ""}`]] : [])]
       .map(([k, l]) => h("button", { type: "button", class: "tab", "aria-selected": String(tab === k), on: { click: () => { V.prog.tab = k; render(); } } }, l))),
-    tab === "stats" ? [countdowns(), stats()] : tab === "trophees" ? trophiesPage() : tab === "signalements" && prof && prof.admin ? signalementsPanel() : programmeMap());
+    tab === "stats" ? [countdowns(), stats()] : tab === "trophees" ? trophiesPage() : tab === "signalements" && admin ? signalementsPanel() : programmeMap());
 }

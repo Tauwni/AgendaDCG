@@ -7,6 +7,7 @@
 //    passe « En retard » : prochain rattrapage libre de la semaine, sinon prochaine séance de sa matière (la moins urgente glisse).
 import * as S from "./state.js";
 import * as H from "./horaires.js";
+import * as Cl from "./classe.js";
 import * as Store from "./store.js";
 import { C, SUBJECTS, subjName, subjShort, chaptersOf, chapterMeta, chapterData, themesOf, themeMeta, stepsOf, themeExercises, themeEval,
   phaseOf, phases, exams, examOf, nextExam, lastSujetZero, sujetsComplets, cal, allChapters } from "./content.js";
@@ -22,7 +23,10 @@ const ORDER = () => exams().map((e) => e.m).filter((m) => SUBJECTS.includes(m));
 export function controls() {
   const all = {};
   for (const c of cal().controles || []) if (c && c.id) all[c.id] = { ...c, commun: true };
-  for (const [id, c] of Object.entries(S.ctlDoc().c || {})) if (c) all[id] = { ...(all[id] || {}), ...c, id };
+  // Classe (partagé) et personnel : la modification la plus récente l'emporte.
+  const add = [...Cl.all("ctrl").map((x) => ({ ...x.data, id: x.id, at: x.at, classe: true, perso: false, auteur: x.by, cre: x.cre })),
+    ...Object.entries(S.ctlDoc().c || {}).filter(([, c]) => c).map(([id, c]) => ({ ...c, id, perso: true }))].sort((a, b) => (a.at || 0) - (b.at || 0));
+  for (const c of add) all[c.id] = { ...(all[c.id] || {}), ...c };
   return Object.values(all).filter((c) => !c.x).map((c) => ({ ...c, cumulatif: !!c.cumulatif || (c.chapitres || []).length >= 4 }))
     .sort((a, b) => (a.date || "9999") < (b.date || "9999") ? -1 : 1);
 }
@@ -30,7 +34,7 @@ export const datedControls = () => controls().filter((c) => c.date);
 export const ctrlLabel = (c) => c.titre || `${CTRL_TYPES[c.type] || "Contrôle"} de ${subjName(c.m).toLowerCase()}`;
 
 /* ---------- Chapitres : vus en cours, appris ---------- */
-export const isVu = (ch) => !!(ch && (ch.vu || S.vuPerso()[ch.id]));
+export const isVu = (ch) => { if (!ch) return false; if (ch.vu) return true; const c = Cl.vu(ch.id); return c == null ? !!S.vuPerso()[ch.id] : c; };
 export function chapterProgress(id) {
   const steps = stepsOf(id), keys = steps.map((s) => `st:${id}:${s.id}`);
   const done = keys.filter((k) => S.isDone(k)).length;

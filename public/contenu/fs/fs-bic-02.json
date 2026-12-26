@@ -2,7 +2,7 @@
  "id": "fs-bic-02",
  "matiere": "fs",
  "titre": "Principes et champ d'application des BIC",
- "maj": "2026-12-18",
+ "maj": "2026-12-19",
  "lignes": [
   "fs-2.2",
   "fs-2.4",
@@ -44,7 +44,8 @@
    "texte": "la location meublée d'un appartement relève des BIC (art. 35).",
    "gras": true,
    "tombe": [
-    "Tombé 2022 · D2 · Q2.6"
+    "Tombé 2022 · D2 · Q2.6",
+    "Tombé Sujet zéro 2027 · D2 · Q2.1"
    ],
    "nouveau2027": true,
    "horsProgramme2027": false
@@ -342,6 +343,13 @@
    "question": "2.4 (partie SARL)",
    "enonce": "Conséquences pour la SARL Agrivision de la vente des parts du père à M. Boué",
    "reponse": "Associé hors famille → perte du statut de SARL de famille → imposition à l'IS (corrigé complet : Corrigé, ex. 4 Q2.4)"
+  },
+  {
+   "annee": "Sujet zéro 2027",
+   "dossier": 2,
+   "question": "2.1",
+   "enonce": "Époux Serano (LMNP) : loyers 1 500 € par mois, charges 8 200 €, appartement 200 000 € et meubles 14 000 €. Quel régime d'imposition des loyers est le plus favorable ?",
+   "reponse": "Location meublée = BIC (art. 35). Loyers 18 000 € ≤ seuil micro → micro-BIC : 18 000 − 50 % = 9 000 € imposables. Réel : 18 000 − 8 200 − amortissement limité à 9 800 € = 0 €. Conseil : opter pour le réel. Seuil : sujet 77 700 €, cours 72 600 €, même conclusion (corrigé complet : Corrigé, ex. 1)"
   }
  ],
  "calculs": [

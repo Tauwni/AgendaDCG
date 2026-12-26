@@ -4,6 +4,7 @@ import { loadBase, C, exams } from "./content.js";
 import * as S from "./state.js";
 import * as P from "./plan.js";
 import * as G from "./signal.js";
+import * as Cl from "./classe.js";
 import * as Tro from "./trophees.js";
 import * as K from "./srs.js";
 import * as X from "./calcul.js";
@@ -22,7 +23,7 @@ import * as Ses from "./views/seance.js";
 import { needsGate, gate } from "./views/auth.js";
 
 const VIEWS = { aujourdhui: home, planning, reviser, progres, reglages };
-let ready = false, raf = 0, dailyDone = "";
+let ready = false, tried = false, raf = 0, dailyDone = "";
 
 /* ---------- Barre du haut : compte à rebours, phase, chapitres appris, série, recherche ---------- */
 function topBar() {
@@ -77,7 +78,7 @@ function renderShell() {
   document.getElementById("side").replaceChildren(...[
     h("div", { class: "brand" }, h("span", { class: "logo", "aria-hidden": "true" }, "V"), h("span", { class: "brand-t" }, "Verdict")),
     prof ? h("nav", { class: "side-nav", "aria-label": "Navigation" }, nav("side-btn")) : null,
-    prof ? h("div", { class: "side-foot" }, h("button", { type: "button", class: "side-btn", "aria-current": V.tab === "reglages" ? "page" : null, on: { click: () => go("reglages") } }, h("span", { class: "nav-ic" }, icon("gear", 22)), h("span", { class: "lbl" }, "Réglages · " + prof.prenom))) : null].filter(Boolean));
+    prof ? h("div", { class: "side-foot" }, h("button", { type: "button", class: "side-btn", "aria-current": V.tab === "reglages" ? "page" : null, on: { click: () => go("reglages") } }, h("span", { class: "nav-ic" }, icon("gear", 22)), h("span", { class: "lbl" }, "Réglages"))) : null].filter(Boolean));
   document.getElementById("bnav").replaceChildren(...(prof ? [h("div", { class: "bnav-in" }, nav("bnav-btn"))] : []));
   document.getElementById("top").replaceChildren(...topBar());
 }
@@ -87,6 +88,13 @@ function renderNow() {
   applyColor();
   renderShell();
   const main = document.getElementById("main");
+  // Compte pas encore lu : on attend, pour ne pas proposer de modèle à quelqu'un qui en a déjà un.
+  if (!S.profile() && (!tried || (Store.Sync.kind !== "appareil" && !Store.Sync.loaded))) {
+    const bad = Store.Sync.status === "offline" || Store.Sync.status === "error";
+    main.replaceChildren(h("div", { class: "boot" }, h("span", { class: "logo", "aria-hidden": "true" }, "V"), h("p", null, bad ? Store.Sync.message || "Compte injoignable." : "Chargement de ton compte…"),
+      bad ? h("button", { type: "button", class: "btn", on: { click: () => location.reload() } }, "Réessayer") : null));
+    return;
+  }
   if (!S.profile()) { main.replaceChildren(pickerView(() => { dailyDone = ""; daily(); go("aujourdhui"); })); return; }
   keepFocus(() => {
     let view;
@@ -120,7 +128,7 @@ function helpers() {
 function daily() {
   const today = todayISO();
   if (dailyDone === today || !S.profile() || !C.details) return;
-  if (Store.Sync.kind === "compte" && !Store.Sync.loaded) return;
+  if (!tried || (Store.Sync.kind !== "appareil" && !Store.Sync.loaded)) return;
   dailyDone = today;
   try { P.freezeToday(); } catch (e) { console.error(e); }
   render();
@@ -143,12 +151,15 @@ async function boot() {
   helpers();
   Ses.restore();
   G.start();
+  Cl.start();
+  Cl.onClasse(render);
   G.onSignals(render);
-  Store.onChange(() => { if (S.adoptAccountProfile()) V.enter = true; daily(); render(); });
+  Store.onChange(() => { daily(); render(); });
   render();
   downloadsReady();
-  const connected = await Store.connect();
-  if (!connected) daily();
+  await Store.connect();
+  tried = true;
+  daily(); render();
   window.addEventListener("hashchange", () => { const t = (location.hash || "").replace("#", ""); if (VIEWS[t] && t !== V.tab) go(t); });
   let lastDay = todayISO(), lastWide = isDesktop();
   setInterval(() => {

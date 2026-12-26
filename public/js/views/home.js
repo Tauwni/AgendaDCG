@@ -8,7 +8,8 @@ import { toast } from "../ui.js";
 import { h, icon, todayISO, nowMin, fmtDay, fmtDur, relDay, plural, cap, addDaysISO, mondayISO, daysBetween } from "../util.js";
 import { render, go, dot } from "./shared.js";
 import * as Ses from "./seance.js";
-import { cantToday, cantSlot, addControlSheet } from "./actions.js";
+import { cantToday, cantSlot, addControlSheet, infoSheet, infoLabel } from "./actions.js";
+import * as Cl from "../classe.js";
 
 const undone = (s) => s.tasks.filter((t) => !S.isDone(t.key));
 function ctxOf(t) {
@@ -98,16 +99,25 @@ function devoirsPanel() {
   const list = P.controls().filter((c) => !c.date || c.date >= addDaysISO(today, -7));
   return h("section", { class: "panel" },
     h("div", { class: "panel-head" }, h("h3", null, icon("paper", 18), "Devoirs"),
-      h("button", { type: "button", class: "btn sm", on: { click: () => addControlSheet({}) } }, icon("plus", 15), "Ajouter un contrôle")),
+      h("button", { type: "button", class: "btn sm", on: { click: () => addControlSheet({}) } }, icon("plus", 15), "Ajouter")),
+    h("p", { class: "muted small" }, "Partagés avec la classe. Barrer un devoir ne vaut que pour toi."),
     list.length ? h("ul", { class: "dv-list" }, list.map((c) => {
       const b = S.isBarre(c.id);
       return h("li", { class: "dv-row" + (b ? " barre" : "") },
         h("button", { type: "button", class: "dv-main", "aria-pressed": String(b), title: b ? "Remettre" : "Barrer", on: { click: () => { if (!c.date) return addControlSheet({ ...c }); S.setBarre(c.id, !b); render(); } } },
           h("span", { class: "up-d" }, c.date ? [h("b", null, String(Number(c.date.slice(8)))), h("small", null, fmtDay(c.date, { short: true, weekday: false }).split(" ")[1])] : h("small", null, "date ?")),
           h("span", { class: "dv-t" }, h("span", { class: "dv-l" }, dot(c.m), P.ctrlLabel(c)),
-            h("small", { class: "muted" }, c.date ? `${cap(relDay(c.date))}${c.cumulatif ? " · cumulatif" : ""}${c.note ? " · " + c.note : ""}` : c.note || "Date à saisir"))),
-        !c.date ? h("button", { type: "button", class: "btn sm primary", on: { click: () => addControlSheet({ ...c }) } }, "Saisir la date") : null);
+            h("small", { class: "muted" }, c.date ? `${cap(relDay(c.date))}${c.cumulatif ? " · cumulatif" : ""}${c.perso ? " · juste moi" : c.auteur ? " · par " + c.auteur : ""}${c.note ? " · " + c.note : ""}` : c.note || "Date à saisir"))),
+        !c.date ? h("button", { type: "button", class: "btn sm primary", on: { click: () => addControlSheet({ ...c }) } }, "Saisir la date") : h("button", { type: "button", class: "icon-btn sm", "aria-label": "Modifier " + P.ctrlLabel(c), on: { click: () => addControlSheet({ ...c }) } }, icon("pencil", 16)));
     })) : h("p", { class: "empty" }, "Aucun devoir."));
+}
+
+function classePanel() {
+  const t = todayISO(), list = Cl.infos().filter((x) => x.data.date >= t).slice(0, 8);
+  return h("section", { class: "panel" },
+    h("div", { class: "panel-head" }, h("h3", null, icon("flag", 18), "Infos de la classe"), h("button", { type: "button", class: "btn sm", on: { click: () => infoSheet() } }, icon("plus", 15), "Prof absent, info")),
+    list.length ? h("ul", { class: "plain-list" }, list.map((x) => h("li", { class: "info-row" }, h("div", null, h("b", null, infoLabel(x)), h("small", { class: "muted" }, `${cap(relDay(x.data.date))}${x.by ? " · par " + x.by : ""}`)),
+      h("button", { type: "button", class: "icon-btn sm", "aria-label": "Modifier", on: { click: () => infoSheet(x) } }, icon("pencil", 16))))) : h("p", { class: "muted small" }, "Rien à signaler."));
 }
 
 function overloadNote() {
@@ -125,5 +135,5 @@ export default function home() {
     nowCard(day, sim),
     reminders(),
     overloadNote(),
-    h("div", { class: "home-duo" }, myDay(day), h("div", { class: "home-side" }, catchUpPanel(), devoirsPanel())));
+    h("div", { class: "home-duo" }, myDay(day), h("div", { class: "home-side" }, catchUpPanel(), devoirsPanel(), classePanel())));
 }

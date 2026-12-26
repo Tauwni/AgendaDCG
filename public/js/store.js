@@ -302,7 +302,10 @@ export async function receiveTransfer(input) {
 const SESSION_LS = "verdict-session-v1";
 export function session() { try { return JSON.parse(localStorage.getItem(SESSION_LS) || "null"); } catch (e) { return null; } }
 export const hasClaude = () => !!(window.claude && typeof window.claude.use === "function");
-async function api(path, opt = {}, token) {
+/** Données de la classe reçues avec celles du compte (voir classe.js). */
+let classeFn = null;
+export const onClasseData = (fn) => { classeFn = fn; };
+export async function api(path, opt = {}, token) {
   let r;
   try { r = await fetch("/api/" + path, { ...opt, headers: { "content-type": "application/json", ...(token ? { authorization: "Bearer " + token } : {}) } }); }
   catch (e) { throw Object.assign(new Error("Pas de réseau : réessaie."), { code: "unavailable" }); }
@@ -318,7 +321,7 @@ export async function auth(kind, pseudo, password) {
   return j;
 }
 export function logout() {
-  try { localStorage.removeItem(SESSION_LS); localStorage.removeItem(LS); } catch (e) { /* stockage bloqué */ }
+  try { for (const k of [SESSION_LS, LS, "verdict-profil-v13", "verdict-seance-v13"]) localStorage.removeItem(k); } catch (e) { /* stockage bloqué */ }
   location.reload();
 }
 async function netlifyDriver() {
@@ -331,11 +334,15 @@ async function netlifyDriver() {
     pseudo: s.pseudo,
     subscribe(onChanges, onErr) {
       clearInterval(timer); if (onVis) document.removeEventListener("visibilitychange", onVis);
+      let first = true;
       const pull = async () => {
+        const t0 = Date.now();
         try {
           const j = await api("data", {}, s.token), ch = [];
           for (const id of Object.keys(j.docs || {})) { const str = JSON.stringify(j.docs[id]); if (last[id] !== str) { last[id] = str; ch.push({ type: "modified", id, data: j.docs[id] }); } }
-          onChanges(ch, { fromCache: false });
+          if (classeFn && Array.isArray(j.classe)) classeFn(j.classe, t0, !!j.admin);
+          // Rien de neuf : on ne redessine pas l'écran pour rien.
+          if (ch.length || first) { first = false; onChanges(ch, { fromCache: false }); }
         } catch (e) { clearInterval(timer); if (e.code === "revoked") { try { localStorage.removeItem(SESSION_LS); } catch (x) { /* */ } } onErr(e); }
       };
       onVis = () => { if (document.visibilityState === "visible") pull(); };

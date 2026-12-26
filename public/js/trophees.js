@@ -68,7 +68,7 @@ export function status() {
   return { rows, plat, count: n + (plat.done ? 1 : 0), total: LIST.length + 1 };
 }
 export function tick() {
-  if (!S.profileId() || (Store.Sync.kind === "compte" && !Store.Sync.loaded)) return [];
+  if (!S.profileId() || (Store.Sync.kind !== "appareil" && !Store.Sync.loaded)) return [];
   const s = status(), fresh = s.rows.filter((r) => r.ready && !r.done);
   const add = {}, today = todayISO();
   for (const r of fresh) add[r.id] = today;

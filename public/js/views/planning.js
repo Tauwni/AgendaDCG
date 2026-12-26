@@ -7,7 +7,8 @@ import { seg } from "../ui.js";
 import { h, icon, todayISO, addDaysISO, mondayISO, fmtDay, fmtDur, plural, cap, dowISO, JOURS_C, daysBetween } from "../util.js";
 import { V, render, dot } from "./shared.js";
 import * as Ses from "./seance.js";
-import { cantToday, addControlSheet, profSheet, congeSheet, toggleNoCourse, extraSlotSheet } from "./actions.js";
+import * as Cl from "../classe.js";
+import { infoSheet, infoLabel, cantToday, addControlSheet, profSheet, congeSheet, toggleNoCourse, extraSlotSheet } from "./actions.js";
 
 function slotView(s, day, compact) {
   const real = todayISO();
@@ -34,6 +35,7 @@ function dayCol(d, sim, compact) {
   return h("div", { class: "pl-day" + (d === real ? " today" : "") + (d < real ? " past" : "") + " t-" + day.type },
     h("div", { class: "pl-dh" }, h("b", null, cap(compact ? JOURS_C[dowISO(d)] + " " + Number(d.slice(8)) : fmtDay(d))), h("span", { class: "badge soft" }, H.DAY_LABEL[day.type]), total ? h("small", { class: "muted" }, fmtDur(total)) : null),
     day.note && day.type === "libre" ? h("p", { class: "muted small" }, day.note) : null,
+    Cl.infosOn(d).map((x) => h("p", { class: "pl-info" }, infoLabel(x))),
     blocks.length ? h("ul", { class: "pl-blocks" }, blocks.map((b) => h("li", null, H.slotTime(b), " · ", b.titre))) : null,
     day.slots.length ? h("ul", { class: "pl-slots" }, day.slots.filter((s) => !s.past || s.tasks.length).map((s) => slotView(s, day, compact))) : h("p", { class: "muted small pl-free" }, day.type === "libre" ? "Libre" : "Pas de séance"));
 }
@@ -97,6 +99,7 @@ export default function planning() {
       real >= prof.jour1 ? h("button", { type: "button", class: "btn sm", on: { click: cantToday } }, "Je ne peux pas aujourd'hui") : null,
       h("button", { type: "button", class: "btn sm", on: { click: () => addControlSheet({}) } }, icon("plus", 15), "Ajouter un contrôle"),
       h("button", { type: "button", class: "btn sm", on: { click: profSheet } }, icon("book", 15), "Le prof a avancé"),
+      h("button", { type: "button", class: "btn sm", on: { click: () => infoSheet() } }, icon("flag", 15), "Prof absent, info"),
       h("button", { type: "button", class: "btn sm", on: { click: congeSheet } }, icon("palm", 15), "Congé"),
       h("button", { type: "button", class: "btn sm" + (noC ? " on" : ""), "aria-pressed": String(noC), on: { click: () => toggleNoCourse(mon) } }, noC ? "Semaine sans cours ✓" : "Semaine sans cours")),
     overloadPanel(mon),

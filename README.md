@@ -14,10 +14,10 @@ Application de révision du DCG : planning adaptatif, fiches, sujets et corrigé
 |---|---|
 | `public/index.html` | l'application |
 | `public/js/` | le code, découpé en modules chargés à la demande |
-| `public/data/` | les cours, chapitres, cartes et calendrier (JSON) |
-| `public/docs/` | les fiches, sujets et corrigés en PDF |
+| `public/contenu/` | les cours, chapitres, cartes, annales et calendrier (format : `MAJ.md`) |
+| `public/data/`, `public/docs/` | archive de l'ancienne version |
 | `public/presentation/` | la page de présentation |
 | `public/img/` | logo et icônes |
-| `netlify/functions/api.mjs` | comptes et sauvegarde (Netlify Blobs) |
+| `netlify/functions/api.mjs` | comptes, sauvegarde, données partagées de la classe et signalements (Netlify Blobs) |
 
 Le site est servi par Netlify depuis `public/`, sans étape de build. Les comptes et la progression sont gardés dans Netlify Blobs ; les mots de passe sont chiffrés (scrypt).

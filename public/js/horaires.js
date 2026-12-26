@@ -3,6 +3,7 @@
 // Un profil a une suite de périodes datées (« à partir du … ») : changer d'horaires ne touche jamais au passé.
 import { C, isFreeDay, freeDayNote, noCourseCal, courseDays, sujetZeroOn, examOn, subjUE, subjName, exams } from "./content.js";
 import * as S from "./state.js";
+import * as Cl from "./classe.js";
 import { hm, mm, dowISO, mondayISO, addDaysISO } from "./util.js";
 
 export const KIND = {
@@ -28,7 +29,9 @@ export const modelName = (prof, d) => { const m = modelAt(prof, d); return (m &&
 export const inConge = (prof, d) => prof.conges.find((c) => d >= c.du && d <= c.au) || null;
 /** Semaine sans cours : calendrier de la classe, ou réglage personnel pour la semaine. */
 export function noCourse(prof, d) {
-  const mon = mondayISO(d), ov = (prof.cfg.sansCours || {})[mon];
+  // Réglage de la classe d'abord, puis l'ancien réglage personnel, puis le calendrier.
+  if (Cl.coursAnnules(d)) return true;
+  const mon = mondayISO(d), cl = Cl.semaine(mon), ov = cl != null ? cl : (prof.cfg.sansCours || {})[mon];
   if (ov === 1) return true;
   if (ov === 0) return false;
   return noCourseCal(d);
@@ -41,7 +44,12 @@ export function dayType(prof, d) {
   if (wd === 5) return "samedi";
   if (wd === 6) return "dimanche";
   if (inConge(prof, d)) return "conge";
-  if (courseDays().includes(wd) && !noCourse(prof, d)) return "cours";
+  if (courseDays().includes(wd)) {
+    // Journée déjà figée : une info de classe reçue en cours de route ne défait pas le plan du jour.
+    const fz = Object.keys(S.dayRec(d).p || {});
+    if (fz.some((k) => /^(chaud|devoirs)-/.test(k))) return "cours";
+    if (!fz.length && !noCourse(prof, d)) return "cours";
+  }
   return "semaine";
 }
 export const DAY_LABEL = { libre: "Jour libre", conge: "Congé", cours: "Cours", semaine: "Semaine", samedi: "Samedi", dimanche: "Dimanche" };
@@ -63,12 +71,14 @@ export function frame(prof, d) {
     raw = (j[type] || (type === "cours" ? j.semaine : type === "conge" ? null : null) || []).map((x) => ({ ...x }));
     if (type === "conge" && !j.conge) raw = defaultConge();
   }
+  // Cours annulés : on est libre dans la journée, seuls les créneaux du soir restent.
+  if (type === "semaine" && Cl.coursAnnules(d)) raw = raw.filter((x) => x.t !== "bloc");
   const wd = dowISO(d);
   // Déjeuner du week-end modifiable.
   const dej = prof.cfg.dejWE;
   if (dej && (type === "samedi" || type === "dimanche")) raw = raw.map((x) => (x.t === "repas" && /déjeuner/i.test(x.titre || "") ? { ...x, debut: dej.debut, fin: dej.fin } : x));
   // Créneaux fixes communs à tous les modèles du profil (sport…).
-  for (const f of prof.fixes) if ((f.jours || []).includes(wd) && !raw.some((x) => x.t === f.t && x.debut === f.debut)) raw.push({ t: f.t, titre: f.titre, debut: f.debut, fin: f.fin });
+  for (const f of prof.fixes) if ((!f.du || (f.du <= d && d < f.avant)) && (f.jours || []).includes(wd) && !raw.some((x) => x.t === f.t && x.debut === f.debut)) raw.push({ t: f.t, titre: f.titre, debut: f.debut, fin: f.fin });
   // Séances ajoutées à la main (semaine surchargée).
   for (const [id, x] of Object.entries((prof.cfg.extra || {})[d] || {})) if (x && !x.x) raw.push({ t: "extra", debut: x.debut, fin: x.fin, m: x.m || null, extraId: id });
   // Créneau « cartes » du soir : seulement si le profil a choisi d'y faire ses cartes (sinon elles vont dans une séance).
